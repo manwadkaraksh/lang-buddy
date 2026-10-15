@@ -1,0 +1,29 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# env files (keys live here, never commit)
+.env
+.env.*
+!.env.example
+
+# local-only notes that may hold credentials
+metadata.txt
+
+# testing
+coverage
+playwright-report
+test-results
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+.vercel
+.claude/settings.local.json

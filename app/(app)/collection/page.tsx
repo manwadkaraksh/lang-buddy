@@ -28,7 +28,9 @@ export default async function Page({
             className={cn(
               "flex min-h-11 min-w-24 items-center justify-center rounded-md px-4 text-sm font-medium text-ink-2 transition-colors duration-200",
               "focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring",
-              current === id && "bg-surface text-ink",
+              // Selected view: fill + semibold + Senf underline (not fill alone).
+              current === id &&
+                "bg-surface font-semibold text-ink underline decoration-senf decoration-[3px] underline-offset-8",
             )}
           >
             {label}
@@ -36,7 +38,7 @@ export default async function Page({
         ))}
       </nav>
       {current === "words" ? (
-        <ComingSoon title="Words" subtitle="Wortschatz" milestone={2} />
+        <ComingSoon title="Words" subtitle={<span lang="de">Wortschatz</span>} milestone={2} />
       ) : (
         <ComingSoon title="Notes" subtitle="Grammar Guide and My notes" milestone={2} />
       )}

@@ -22,9 +22,9 @@ export default async function LoginPage({
 
   const scene = (
     <figure>
-      <blockquote className="font-german text-2xl leading-snug md:text-4xl">{line.german}</blockquote>
+      <blockquote lang="de" className="font-german text-2xl leading-snug md:text-4xl">{line.german}</blockquote>
       <p className="mt-1 opacity-70 md:mt-2 md:text-lg">{line.english}</p>
-      <figcaption className="mt-2 text-sm uppercase tracking-widest opacity-70">{line.speaker}</figcaption>
+      <figcaption className="mt-2 text-label uppercase opacity-70">{line.speaker}</figcaption>
     </figure>
   );
 

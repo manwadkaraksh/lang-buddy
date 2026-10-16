@@ -138,7 +138,7 @@ export function OnboardingForm() {
             </p>
           </div>
           <div className="rounded-lg border bg-surface p-4">
-            <p className="text-xs uppercase tracking-widest text-ink-2">Module 1 · Lesson 1</p>
+            <p className="text-label uppercase text-ink-2">Module 1 · Lesson 1</p>
             <p className="font-german text-xl">Hello, Moin, Servus</p>
           </div>
           <Button asChild size="lg" className="w-full">

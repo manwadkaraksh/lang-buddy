@@ -21,7 +21,7 @@ Next.js (App Router) · React · TypeScript (strict) · Tailwind + shadcn/ui · 
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Dev server |
-| `npm run lint` | ESLint |
+| `npm run lint` | ESLint with jsx-a11y accessibility rules; fails on any warning |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm test` | Vitest |
 

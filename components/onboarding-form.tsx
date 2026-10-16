@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { saveProfile } from "@/app/onboarding/actions";
@@ -21,6 +21,17 @@ export function OnboardingForm() {
 
   // Once the server action has saved the profile we are on the hand-off step.
   const step = state?.saved ? STEPS : stepState;
+
+  // Each step replaces the last one, which would drop keyboard focus onto <body>.
+  // Move it to the new step's heading instead (skipped on first render).
+  const isFirstRender = useRef(true);
+  useEffect(() => {
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+      return;
+    }
+    document.getElementById("step-heading")?.focus();
+  }, [step]);
 
   return (
     <div className="space-y-6">
@@ -51,7 +62,7 @@ export function OnboardingForm() {
             setStep(2);
           }}
         >
-          <h1 className="font-german text-3xl font-semibold">Wie heißt du?</h1>
+          <h1 id="step-heading" tabIndex={-1} className="font-german text-3xl font-semibold outline-none">Wie heißt du?</h1>
           <div className="space-y-2">
             <Label htmlFor="displayName">What should we call you?</Label>
             <Input
@@ -60,7 +71,6 @@ export function OnboardingForm() {
               onChange={(e) => setName(e.target.value)}
               maxLength={40}
               autoComplete="given-name"
-              autoFocus
               aria-invalid={Boolean(nameError)}
               aria-describedby="name-error"
             />
@@ -78,7 +88,7 @@ export function OnboardingForm() {
         <form action={action} className="space-y-6">
           <input type="hidden" name="displayName" value={name} />
           <div className="space-y-1">
-            <h1 className="font-german text-3xl font-semibold">Wie viel Zeit hast du?</h1>
+            <h1 id="step-heading" tabIndex={-1} className="font-german text-3xl font-semibold outline-none">Wie viel Zeit hast du?</h1>
             <p className="text-ink-2">Pick a daily goal. You can change it later.</p>
           </div>
           <fieldset className="grid grid-cols-3 gap-3">
@@ -119,7 +129,7 @@ export function OnboardingForm() {
       {step === 3 && (
         <div className="space-y-6">
           <div className="space-y-1">
-            <h1 className="font-german text-3xl font-semibold">Hallo, {name.trim()}!</h1>
+            <h1 id="step-heading" tabIndex={-1} className="font-german text-3xl font-semibold outline-none">Hallo, {name.trim()}!</h1>
             <p className="text-ink-2">
               You start at level A1. Your first lesson is ready: Maya has just arrived in Berlin.
             </p>

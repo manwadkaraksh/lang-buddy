@@ -2,13 +2,14 @@
 
 import { useActionState, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Check } from "lucide-react";
 import { saveProfile } from "@/app/onboarding/actions";
 import { DAILY_GOAL_OPTIONS, DEFAULT_DAILY_GOAL } from "@/lib/profile/schema";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { FormError } from "@/components/form-error";
 
 const STEPS = 3;
 
@@ -62,7 +63,9 @@ export function OnboardingForm() {
             setStep(2);
           }}
         >
-          <h1 id="step-heading" tabIndex={-1} className="font-german text-3xl font-semibold outline-none">Wie heißt du?</h1>
+          <h1 id="step-heading" tabIndex={-1} lang="de" className="font-german text-title-lg outline-none">
+            Wie heißt du?
+          </h1>
           <div className="space-y-2">
             <Label htmlFor="displayName">What should we call you?</Label>
             <Input
@@ -74,9 +77,7 @@ export function OnboardingForm() {
               aria-invalid={Boolean(nameError)}
               aria-describedby="name-error"
             />
-            <p id="name-error" role="alert" className="text-sm text-destructive empty:hidden">
-              {nameError}
-            </p>
+            <FormError id="name-error">{nameError}</FormError>
           </div>
           <Button type="submit" size="lg" className="w-full">
             Continue
@@ -88,7 +89,9 @@ export function OnboardingForm() {
         <form action={action} className="space-y-6">
           <input type="hidden" name="displayName" value={name} />
           <div className="space-y-1">
-            <h1 id="step-heading" tabIndex={-1} className="font-german text-3xl font-semibold outline-none">Wie viel Zeit hast du?</h1>
+            <h1 id="step-heading" tabIndex={-1} lang="de" className="font-german text-title-lg outline-none">
+              Wie viel Zeit hast du?
+            </h1>
             <p className="text-ink-2">Pick a daily goal. You can change it later.</p>
           </div>
           <fieldset className="grid grid-cols-3 gap-3">
@@ -97,8 +100,9 @@ export function OnboardingForm() {
               <label
                 key={m}
                 className={cn(
-                  "flex min-h-24 cursor-pointer flex-col items-center justify-center rounded-lg border bg-surface transition-colors duration-200",
-                  "has-[:checked]:border-senf has-[:checked]:bg-senf/15 has-[:checked]:ring-2 has-[:checked]:ring-senf",
+                  "relative flex min-h-24 cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-input bg-surface transition-colors duration-200",
+                  // Selected = thicker ink border, wash fill and a check icon, so it isn't colour alone.
+                  "has-[:checked]:border-ink has-[:checked]:bg-senf-wash",
                   "has-[:focus-visible]:ring-[3px] has-[:focus-visible]:ring-ring",
                 )}
               >
@@ -110,16 +114,13 @@ export function OnboardingForm() {
                   onChange={() => setGoal(m)}
                   className="sr-only"
                 />
-                <span className="font-german text-3xl font-semibold">{m}</span>
+                {goal === m && <Check size={18} aria-hidden className="absolute right-2 top-2" />}
+                <span className="font-german text-title-lg">{m}</span>
                 <span className="text-sm text-ink-2">minutes</span>
               </label>
             ))}
           </fieldset>
-          {state?.error && (
-            <p role="alert" className="text-sm text-destructive">
-              {state.error}
-            </p>
-          )}
+          <FormError>{state?.error}</FormError>
           <Button type="submit" size="lg" className="w-full" disabled={pending}>
             {pending ? "Saving…" : "Continue"}
           </Button>
@@ -129,7 +130,9 @@ export function OnboardingForm() {
       {step === 3 && (
         <div className="space-y-6">
           <div className="space-y-1">
-            <h1 id="step-heading" tabIndex={-1} className="font-german text-3xl font-semibold outline-none">Hallo, {name.trim()}!</h1>
+            <h1 id="step-heading" tabIndex={-1} className="font-german text-title-lg outline-none">
+              <span lang="de">Hallo</span>, {name.trim()}!
+            </h1>
             <p className="text-ink-2">
               You start at level A1. Your first lesson is ready: Maya has just arrived in Berlin.
             </p>

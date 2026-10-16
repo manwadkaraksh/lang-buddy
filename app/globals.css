@@ -82,6 +82,14 @@
   html {
     font-size: 17px; /* base text 17px; all sizes in rem follow the browser setting */
   }
+  /* German compounds are long. At 200% text a heading can be wider than a phone,
+     so let it hyphenate (uses the element's lang="de") and break as a last resort. */
+  h1,
+  h2,
+  h3 {
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
   body {
     @apply bg-background text-foreground;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;

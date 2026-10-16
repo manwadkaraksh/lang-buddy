@@ -29,7 +29,7 @@ export default async function LoginPage({
   );
 
   return (
-    <div className="grid min-h-dvh md:grid-cols-2">
+    <div className="grid min-h-dvh grid-cols-1 md:grid-cols-2">
       {/* Phones: wordmark and scene line above the form */}
       <header className="space-y-4 px-6 pt-6 md:hidden">
         <Wordmark />

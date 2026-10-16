@@ -23,9 +23,10 @@ Next.js (App Router) · React · TypeScript (strict) · Tailwind + shadcn/ui · 
 | `npm run dev` | Dev server |
 | `npm run lint` | ESLint with jsx-a11y accessibility rules; fails on any warning |
 | `npm run typecheck` | `tsc --noEmit` |
-| `npm test` | Vitest |
+| `npm test` | Vitest unit tests |
+| `npm run test:e2e` | Playwright smoke tests plus axe accessibility checks (first time: `npx playwright install chromium`) |
 
-CI (GitHub Actions) runs lint, type-check and tests on every push.
+CI (GitHub Actions) runs lint, type-check and unit tests, plus Playwright and axe checks in a separate job, on every push and pull request. The e2e job uses placeholder Supabase values and only covers signed-out pages; signed-in flows need a test Supabase project and are not covered yet.
 
 ## Auth notes
 

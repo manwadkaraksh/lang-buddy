@@ -48,10 +48,17 @@ export default {
         surface: "hsl(var(--surface))",
         ink: { DEFAULT: "hsl(var(--ink))", 2: "hsl(var(--ink-2))" },
         line: "hsl(var(--line))",
-        senf: { DEFAULT: "hsl(var(--senf))", ink: "hsl(var(--senf-ink))" },
-        der: "hsl(var(--der))",
-        die: "hsl(var(--die))",
-        das: "hsl(var(--das))",
+        senf: { DEFAULT: "hsl(var(--senf))", ink: "hsl(var(--senf-ink))", wash: "hsl(var(--senf-wash))" },
+        der: { DEFAULT: "hsl(var(--der))", wash: "hsl(var(--der-wash))" },
+        die: { DEFAULT: "hsl(var(--die))", wash: "hsl(var(--die-wash))" },
+        das: { DEFAULT: "hsl(var(--das))", wash: "hsl(var(--das-wash))" },
+      },
+      // Root is 17px, so these rem values give the PRD 9.1 scale: 34 / 22 / 20 / 17 / 15 / 12.
+      fontSize: {
+        "title-lg": ["2rem", { lineHeight: "1.2", fontWeight: "600" }],
+        title: ["1.3rem", { lineHeight: "1.3", fontWeight: "650" }],
+        german: ["1.15rem", { lineHeight: "1.5", fontWeight: "400" }],
+        label: ["0.7rem", { lineHeight: "1.4", letterSpacing: "0.08em", fontWeight: "600" }],
       },
       fontFamily: {
         german: ["var(--font-literata)", "Georgia", "serif"],

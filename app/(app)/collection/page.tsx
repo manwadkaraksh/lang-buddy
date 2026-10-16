@@ -27,7 +27,7 @@ export default async function Page({
             aria-current={current === id ? "page" : undefined}
             className={cn(
               "flex min-h-11 min-w-24 items-center justify-center rounded-md px-4 text-sm font-medium text-ink-2 transition-colors duration-200",
-              "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+              "focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring",
               current === id && "bg-surface text-ink",
             )}
           >

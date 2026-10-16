@@ -200,7 +200,7 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
           <button
             type="submit"
             disabled={demoPending}
-            className="min-h-11 rounded-md px-2 text-senf-ink underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            className="min-h-11 rounded-md px-2 text-senf-ink underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
           >
             {demoPending ? "Opening the demo…" : "Try the demo account"}
           </button>

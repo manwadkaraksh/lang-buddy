@@ -34,7 +34,7 @@ export function AppNav() {
                 className={cn(
                   "flex min-h-14 flex-col items-center justify-center gap-1 text-xs text-muted-foreground",
                   "md:min-h-11 md:flex-row md:justify-start md:gap-3 md:rounded-md md:px-3 md:text-sm",
-                  "hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring transition-colors duration-200",
+                  "hover:text-foreground focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring transition-colors duration-200",
                   active && "font-medium text-ink md:bg-secondary",
                 )}
               >

@@ -99,7 +99,7 @@ export function OnboardingForm() {
                 className={cn(
                   "flex min-h-24 cursor-pointer flex-col items-center justify-center rounded-lg border bg-surface transition-colors duration-200",
                   "has-[:checked]:border-senf has-[:checked]:bg-senf/15 has-[:checked]:ring-2 has-[:checked]:ring-senf",
-                  "has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ring",
+                  "has-[:focus-visible]:ring-[3px] has-[:focus-visible]:ring-ring",
                 )}
               >
                 <input

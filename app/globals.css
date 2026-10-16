@@ -21,8 +21,8 @@
     --destructive: 3 60% 49%;
     --destructive-foreground: 0 0% 100%;
     --border: 51 11% 87%;
-    --input: 51 11% 80%;
-    --ring: 42 100% 24%;
+    --input: 45 4% 52%; /* 3.6:1 on --surface (WCAG 1.4.11) */
+    --ring: 42 100% 24%; /* focus ring: senf-ink in light (6.7:1), senf in dark */
     --radius: 0.875rem;
 
     /* Lang Buddy tokens (PRD 9.1) */
@@ -36,6 +36,10 @@
     --der: 217 69% 46%;
     --die: 3 60% 49%;
     --das: 148 59% 30%;
+    --senf-wash: 44 81% 91%;
+    --der-wash: 217 73% 94%;
+    --die-wash: 6 74% 95%;
+    --das-wash: 144 37% 92%;
   }
   .dark {
     --background: 60 3% 6%;
@@ -55,7 +59,7 @@
     --destructive: 4 100% 73%;
     --destructive-foreground: 60 4% 10%;
     --border: 45 5% 17%;
-    --input: 45 5% 24%;
+    --input: 40 5% 45%; /* 3.7:1 on --surface */
     --ring: 43 86% 64%;
 
     --bg: 60 3% 6%;
@@ -68,6 +72,10 @@
     --der: 220 100% 74%;
     --die: 4 100% 73%;
     --das: 146 50% 57%;
+    --senf-wash: 42 36% 13%;
+    --der-wash: 220 37% 16%;
+    --die-wash: 6 38% 17%;
+    --das-wash: 141 37% 14%;
   }
 }
 

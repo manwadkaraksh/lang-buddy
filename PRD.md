@@ -115,7 +115,7 @@ All user-owned tables have `user_id` referencing `auth.users`, Row Level Securit
 | `reviews` | FSRS schedule per saved word | `word_id`, `user_id`, FSRS card fields (`due`, `stability`, `difficulty`, `reps`, `lapses`, `state`, `last_review`) |
 | `notes` | System and personal notes | `id`, `owner_id` (null = system note), `title`, `rule`, `body` (markdown), `examples` (jsonb), `exceptions`, `topic`, `level`, `tags` (text[]), `source` ('system', 'chat', 'lesson', 'manual'), `lesson_id`, `search` (tsvector), `created_at` |
 | `saved_notes` | Bookmarks of system notes | `user_id`, `note_id`, `created_at` |
-| `quiz_attempts` | Every quiz answer | `id`, `user_id`, `word_id` or `note_id` or `lesson_id`, `question_type`, `correct`, `answered_at` |
+| `quiz_attempts` | Every quiz answer | `id`, `user_id`, `word_id` or `note_id` or `lesson_id`, `question_type`, `topic` (one of the note topics: Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other; used to find weak spots), `correct`, `answered_at` |
 | `speaking_attempts` | Every pronunciation try | `id`, `user_id`, `reference_text`, `accuracy`, `fluency`, `completeness`, `pron_score`, `flagged_words` (jsonb), `created_at` |
 | `dictionary_entries` | Cached lookups shared by all users | `lemma`, `article`, `plural`, `part_of_speech`, `english`, `forms` (jsonb), `example`, `source` |
 | `chat_messages` | Tutor chat history | `id`, `user_id`, `conversation_id`, `role`, `content`, `created_at` |
@@ -126,8 +126,16 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 
 ### 8.1 Account and profile
 - Sign up and log in with an email magic link (no passwords) using Supabase Auth. Supabase's built-in email sender is fine for development; note in the README that a custom SMTP service (for example Resend) must be configured before real users arrive.
-- First-time onboarding asks for name and daily goal; level is A1 in this version.
-- **Done when:** a new user can sign up, log out, log in again and see their name.
+- **Sign-in screen** (custom, not the auth library's default UI; follows 9.1). Desktop: a split layout. The left panel uses `--ink` as its background and shows the Lang Buddy wordmark, one scene line from the course in Literata with its English below and the speaker's name (rotate through the cast on each visit), and a one-line description of the app. The right side is the normal light surface with the heading "Willkommen", the line "Sign in or create your account. We'll email you a link, so there's no password to remember.", one email field and one Senf button, "Email me a sign-in link". Phones: the panel collapses to the wordmark and the scene line above the form; the field and button stay visible above the keyboard. The same form signs in and signs up.
+- **Check-your-email state:** heading "Schau in dein Postfach" with "Check your inbox" below; shows the address the link went to and how long it's valid; "Open Gmail" and "Open Outlook" buttons; a resend button with a visible countdown; and "Change email" to fix a typo.
+- **Every state has kind, specific copy:** sending (spinner, button keeps its width), invalid email, too many attempts, expired or already-used link (offer to send a new one), and network error.
+- **Form details:** `type="email"`, `autocomplete="email"`, Enter submits, errors announced to screen readers (`aria-live`), visible focus rings, small print linking Terms and Privacy Policy.
+- **Branded email:** replace Supabase's default magic-link template with a short Lang Buddy email (wordmark, one Senf button "Sign in to Lang Buddy", plain-text fallback link).
+- **Room for social login:** leave space above the email field for "Continue with Google" and "Continue with Apple" with an "or" divider, so adding them later doesn't need a redesign.
+- **Demo link:** a quiet "Try the demo account" text link below the form signs straight into the seeded demo learner (see 12).
+- **Branded surroundings:** favicon and app icon, page title "Sign in · Lang Buddy", and an Open Graph preview image.
+- **Onboarding** (first sign-in only), three steps with a step counter and Back button: (1) "Wie heißt du?" with a name field; (2) daily goal as three large cards, 10, 20 or 30 minutes, with 10 preselected; (3) straight into Module 1, Lesson 1, not an empty Today screen. Level is A1 in this version and isn't asked.
+- **Done when:** a new user can sign up, log out, log in again and see their name; an expired link shows the expired state with a resend option; and the demo link signs into the demo account.
 
 ### 8.2 Tutor chat
 - A chat screen where the learner can ask anything or paste a sentence from class.
@@ -139,10 +147,12 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 ### 8.3 One-Click Word Collector
 - Tapping or selecting a German word anywhere (chat, lessons, notes, translator) opens a small card: base form, article, plural, part of speech, English meaning, an example sentence, and a play button.
 - Lookups use the word plus its sentence for context. Check `dictionary_entries` first; call Claude only on a miss, then cache the result.
-- A "Save to Wortschatz" button saves it and creates its FSRS review card.
+- On phones the card is a bottom sheet over the current screen (swipe down or tap outside to close); on desktop it is a popover next to the word. The underlying text stays visible.
+- A "Save to Collection" button saves it and creates its FSRS review card. After saving, the card closes with a short "Saved" toast and an Undo. Words already saved show "Saved" instead, and carry a small mark wherever they appear in the app.
 - **Done when:** tapping "Büchern" in a sentence shows *das Buch, die Bücher*, and saving it makes it appear in the Wortschatz.
 
 ### 8.4 Wortschatz (vocabulary log)
+- Lives in the Collection tab as the Words view (see section 9). The screen subtitle can say *Wortschatz*.
 - A list of saved words with search, filter by source and by article, and sort by date or by "needs practice".
 - Each row shows article (colour-coded: der blue, die red, das green), plural, meaning and a play button.
 - **Done when:** saved words appear here and can be deleted.
@@ -158,6 +168,7 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - **Done when:** both directions work and words can be saved from the result.
 
 ### 8.7 Notes (Grammar Guide and My notes)
+- Lives in the Collection tab as the Notes view (see section 9).
 - A Notes screen with two tabs: Grammar Guide (system notes) and My notes (personal notes and bookmarked system notes), plus search and topic filters (Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other).
 - A note card shows the rule in one line, the body, examples with play buttons, exceptions, and buttons: Save (for system notes), Edit and Delete (for personal notes), Quiz me.
 - Learners can create a personal note by hand.
@@ -211,13 +222,62 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 
 ### 8.12 Progress
 - A progress screen: lessons completed per module, words saved (total and this week), quiz accuracy by topic, average pronunciation score over time, and a daily streak.
+- Reached from the progress summary card on Today; it is not a tab.
+- Insight first, number second, chart last. Order on screen: (1) this week in one sentence ("4 days, 2 lessons, 23 new words"); (2) **Focus next**: up to three weak topics, found by grouping recent `quiz_attempts` mistakes by `topic`, each with a one-line explanation and a "Practise this" button that starts a short quiz on that topic; (3) a calendar of active days for the last few weeks; (4) lessons done per module as rings matching the course map; (5) details: accuracy by topic, pronunciation over time, word counts.
+- Tone: write insights the way a kind teacher would. Specific, short, never guilt-tripping. After a gap, say "Welcome back", never "You lost your streak". Alongside the daily streak, show a weekly goal (days practised out of the learner's target) so one missed day doesn't erase progress.
 - **Done when:** the numbers match the learner's activity.
 
 ## 9. Screens and navigation
 
-Bottom navigation on phones, sidebar on desktop: **Today** (the home screen: the next lesson to continue, words due for review, one speaking exercise, and the streak; this is what makes the app more than a chat box, so it opens first), **Learn** (course map), **Chat**, **Wortschatz**, **Notes**, **Practice** (quiz, speaking), and a top-bar search that opens the dictionary. The translator is reachable from the Chat screen and the dictionary search.
+Five tabs (Apple's guidance is three to five): bottom navigation on phones, sidebar on desktop, each with an icon and a text label.
 
-Design: clean and calm, mobile first, large tap targets, light and dark mode. Use shadcn/ui components.
+- **Today** (the home screen, opens first; this is what makes the app more than a chat box). Top to bottom: a one-sentence teacher insight from the weak-topic logic in 8.12 (for example "You're mixing up *die* and *der* on words ending in *-ung*. They're always *die*. Five minutes on that would help most."), with a button to practise it; the next lesson to continue, with the only filled primary button on the screen; words due for review, shown with a time estimate ("6 words, about 3 min"); one optional speaking exercise that can be skipped without penalty; and a progress summary card (streak plus weekly goal) that opens the Progress screen.
+- **Learn:** the course map.
+- **Ask:** tutor chat, with the translator inside it.
+- **Practice:** Quiz me, speaking practice, and practice by weak topic.
+- **Collection:** a Words / Notes segmented switch. Words is the Wortschatz (8.4); Notes is Grammar Guide and My notes (8.7). The tab is called Collection because an A1 beginner doesn't know the word *Wortschatz* yet.
+- A top-bar search on every screen opens the dictionary. The translator is also reachable from the dictionary search.
+
+Interaction rules: one primary (filled) button per screen; quick tasks (word card, save note, quiz feedback) open as sheets over the current screen instead of new pages; prefer Undo to confirmation dialogs, except for deleting everything; empty states explain how to fill them ("Tap any German word in a lesson to save it here").
+
+### 9.1 Visual design
+
+Calm, warm, grown-up, mobile first, light and dark mode. Use shadcn/ui components, themed through CSS variables. No mascots, XP or leaderboards. The full reasoning is in the design walkthrough: https://claude.ai/artifact/8Fx7ZfyEdECqBBrMLQKLe4
+
+**Colour tokens** (light / dark). All text colours pass WCAG AA on cards.
+
+| Token | Light | Dark | Use |
+| --- | --- | --- | --- |
+| `--bg` | `#F3F3EF` | `#111110` | Page background |
+| `--surface` | `#FFFFFF` | `#1C1C1A` | Cards, sheets |
+| `--ink` | `#1B1B19` | `#F0EEE8` | Main text |
+| `--ink-2` | `#5E5C57` | `#A3A09A` | English translations, captions |
+| `--line` | `#E2E1DB` | `#2E2D2A` | Dividers, borders |
+| `--senf` | `#E9B633` | `#F2C552` | Brand accent: primary button fill (always with dark text `#1B1B19`), progress |
+| `--senf-ink` | `#7A5600` | `#F2C552` | Links and small accent text |
+| `--der` | `#2463C7` | `#7AA7FF` | Masculine article |
+| `--die` | `#C93A32` | `#FF8177` | Feminine and plural article |
+| `--das` | `#1F7A4A` | `#5BC98A` | Neuter article |
+
+- Blue, red and green are reserved for der/die/das, so the brand accent is a mustard yellow ("Senf"). Never use white text on `--senf`.
+- Article colour appears only as a small pill with the article text printed inside it (for example a red pill reading *die* before *Zeitung*). Colour never carries meaning alone, which also covers red-green colour blindness.
+- Quiz right/wrong feedback uses a full-width banner with an icon and words ("Richtig!", "Not quite"), never an article-style pill, so feedback and grammar colour don't get confused.
+
+**Typography**
+
+- German text (scene lines, examples, word cards, greetings, module titles) uses **Literata** (Google Fonts, via `next/font`), so learners can tell German from English at a glance.
+- Interface and English use the system font stack (`-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`).
+- Base text 17px, all sizes in `rem` so they follow the browser's text-size setting. Scale: large title 34 (Literata 600), title 22, German line 19–20 (Literata 400), body 17, secondary 15 in `--ink-2`, labels 12 uppercase with letter-spacing.
+
+**Spacing, shape and motion**
+
+- 4px spacing grid (4, 8, 12, 16, 24, 32, 48). Cards: 16 padding, 12 gap.
+- Radius: 12 buttons, 14 cards, 22 sheets, full for pills.
+- Flat cards on the tinted background; shadows only on floating elements (sheets, popovers).
+- Tap targets at least 44×44px; quiz answer buttons full width.
+- Motion 200–300ms ease-out; sheets rise from the tapped element. Respect `prefers-reduced-motion`.
+- One icon family (Lucide), always with text labels in navigation.
+- No timers on quizzes by default.
 
 ## 10. Non-functional requirements
 
@@ -229,7 +289,7 @@ Design: clean and calm, mobile first, large tap targets, light and dark mode. Us
 ## 11. Milestones
 
 1. **Foundations:** create the Next.js project (starting from Supabase's official template, `npx create-next-app -e with-supabase`, is fine), Tailwind, shadcn/ui, Supabase client setup, auth screens, profile, layout and navigation, first Supabase migration, deploy to Vercel.
-2. **Chat, Word Collector, Wortschatz, dictionary, translator, My notes:** sections 8.2 to 8.7 (personal notes and chat suggestions; the Grammar Guide content comes in milestone 4).
+2. **Ask (chat), Word Collector, Collection (Words and My notes), dictionary, translator:** sections 8.2 to 8.7 (personal notes and chat suggestions; the Grammar Guide content comes in milestone 4).
 3. **Quizzes and progress:** sections 8.8 and 8.12.
 4. **Course and Grammar Guide:** section 8.9 (converter, schema, seed, course map, lesson player; start with Module 1, then the rest) and the system notes in 8.7.
 5. **Audio:** sections 8.10 and 8.11.
@@ -238,7 +298,7 @@ Stop for review after each milestone.
 
 ## 12. Portfolio deliverables
 
-- **README:** what the app does, a screenshot or short GIF, a live demo link with a demo account, an architecture diagram, the tech stack, key decisions and trade-offs (for example why FSRS, how audio and lookups are cached, how AI costs are capped), and how to run it locally.
+- **README:** a short design case study (the one-line job, personas, the five-tab decision, the der/die/das colour constraint, German in a serif), what the app does, a screenshot or short GIF, a live demo link with a demo account, an architecture diagram, the tech stack, key decisions and trade-offs (for example why FSRS, how audio and lookups are cached, how AI costs are capped), and how to run it locally.
 - **docs/decisions/:** short decision records (one Markdown file per significant choice) written as choices are made.
 - **CI badge** and test commands in the README.
 - **Demo mode:** a seeded demo account with saved words, notes and progress, so a reviewer sees a lived-in app without signing up.

@@ -13,7 +13,13 @@ export default async function AppLayout({ children }: { children: React.ReactNod
 
   return (
     <div className="flex min-h-svh flex-col">
-      <header className="flex h-14 items-center gap-3 border-b bg-surface px-4">
+      <a
+        href="#main"
+        className="sr-only z-50 rounded-md bg-surface px-4 py-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+      >
+        Skip to content
+      </a>
+      <header className="flex min-h-14 flex-wrap items-center gap-x-3 border-b bg-surface px-4 py-1">
         <Wordmark href="/today" />
         {/* Placeholder: becomes the dictionary search in Milestone 2 */}
         <div className="ml-auto flex items-center gap-1">
@@ -21,7 +27,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
             type="button"
             disabled
             aria-label="Dictionary search (coming soon)"
-            className="rounded-md p-2 text-muted-foreground disabled:opacity-60"
+            className="flex size-11 items-center justify-center rounded-md text-muted-foreground disabled:opacity-60"
           >
             <Search size={18} aria-hidden />
           </button>
@@ -31,8 +37,12 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         </div>
       </header>
       <div className="flex flex-1">
+        {/* main comes first in the DOM so Tab reaches the page before the bottom bar;
+            the sidebar is moved back to the left on desktop with md:order-first. */}
+        <main id="main" tabIndex={-1} className="flex-1 p-4 pb-32 outline-none md:p-8 md:pb-8">
+          {children}
+        </main>
         <AppNav />
-        <main className="flex-1 p-4 pb-24 md:p-8 md:pb-8">{children}</main>
       </div>
     </div>
   );

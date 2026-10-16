@@ -8,11 +8,11 @@ describe("onboardingSchema", () => {
   });
 
   it("rejects an empty name", () => {
-    expect(onboardingSchema.safeParse({ displayName: "   ", dailyGoalMinutes: "15" }).success).toBe(false);
+    expect(onboardingSchema.safeParse({ displayName: "   ", dailyGoalMinutes: "10" }).success).toBe(false);
   });
 
   it("rejects a goal that is not offered", () => {
-    expect(onboardingSchema.safeParse({ displayName: "A", dailyGoalMinutes: "7" }).success).toBe(false);
+    expect(onboardingSchema.safeParse({ displayName: "A", dailyGoalMinutes: "15" }).success).toBe(false);
   });
 
   it("rejects a missing goal", () => {

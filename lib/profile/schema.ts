@@ -1,6 +1,8 @@
 import { z } from "zod";
 
-export const DAILY_GOAL_OPTIONS = [10, 15, 20, 30] as const;
+export const DAILY_GOAL_OPTIONS = [10, 20, 30] as const;
+
+export const DEFAULT_DAILY_GOAL = 10;
 
 export const onboardingSchema = z.object({
   displayName: z

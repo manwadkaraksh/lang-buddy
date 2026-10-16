@@ -1,47 +1,138 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
+import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 import { saveProfile } from "@/app/onboarding/actions";
-import { DAILY_GOAL_OPTIONS } from "@/lib/profile/schema";
+import { DAILY_GOAL_OPTIONS, DEFAULT_DAILY_GOAL } from "@/lib/profile/schema";
+import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
+const STEPS = 3;
+
 export function OnboardingForm() {
+  const [stepState, setStep] = useState(1);
+  const [name, setName] = useState("");
+  const [goal, setGoal] = useState<number>(DEFAULT_DAILY_GOAL);
+  const [nameError, setNameError] = useState("");
   const [state, action, pending] = useActionState(saveProfile, undefined);
 
+  // Once the server action has saved the profile we are on the hand-off step.
+  const step = state?.saved ? STEPS : stepState;
+
   return (
-    <form action={action} className="space-y-6">
-      <div className="space-y-2">
-        <Label htmlFor="displayName">What should we call you?</Label>
-        <Input id="displayName" name="displayName" required maxLength={40} autoComplete="given-name" />
+    <div className="space-y-6">
+      <div className="flex min-h-11 items-center justify-between">
+        {step > 1 && step < STEPS ? (
+          <Button type="button" variant="ghost" size="sm" onClick={() => setStep(step - 1)}>
+            <ArrowLeft aria-hidden /> Back
+          </Button>
+        ) : (
+          <span />
+        )}
+        <p className="text-sm text-ink-2" aria-live="polite">
+          Step {step} of {STEPS}
+        </p>
       </div>
 
-      <fieldset className="space-y-2">
-        <legend className="text-sm font-medium">Daily goal</legend>
-        <div className="grid grid-cols-2 gap-2">
-          {DAILY_GOAL_OPTIONS.map((m) => (
-            <label
-              key={m}
-              className="flex min-h-12 cursor-pointer items-center justify-center rounded-md border text-sm has-[:checked]:border-primary has-[:checked]:bg-accent has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ring"
-            >
-              <input type="radio" name="dailyGoalMinutes" value={m} defaultChecked={m === 15} className="sr-only" />
-              {m} min / day
-            </label>
-          ))}
-        </div>
-      </fieldset>
-
-      <p className="text-sm text-muted-foreground">Level: A1 (the only level in this version).</p>
-
-      {state?.error && (
-        <p role="alert" className="text-sm text-destructive">
-          {state.error}
-        </p>
+      {step === 1 && (
+        <form
+          noValidate
+          className="space-y-6"
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (!name.trim()) {
+              setNameError("Please tell us what to call you.");
+              return;
+            }
+            setNameError("");
+            setStep(2);
+          }}
+        >
+          <h1 className="font-german text-3xl font-semibold">Wie heißt du?</h1>
+          <div className="space-y-2">
+            <Label htmlFor="displayName">What should we call you?</Label>
+            <Input
+              id="displayName"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              maxLength={40}
+              autoComplete="given-name"
+              autoFocus
+              aria-invalid={Boolean(nameError)}
+              aria-describedby="name-error"
+            />
+            <p id="name-error" role="alert" className="text-sm text-destructive empty:hidden">
+              {nameError}
+            </p>
+          </div>
+          <Button type="submit" size="lg" className="w-full">
+            Continue
+          </Button>
+        </form>
       )}
-      <Button type="submit" className="w-full" disabled={pending}>
-        {pending ? "Saving…" : "Start learning"}
-      </Button>
-    </form>
+
+      {step === 2 && (
+        <form action={action} className="space-y-6">
+          <input type="hidden" name="displayName" value={name} />
+          <div className="space-y-1">
+            <h1 className="font-german text-3xl font-semibold">Wie viel Zeit hast du?</h1>
+            <p className="text-ink-2">Pick a daily goal. You can change it later.</p>
+          </div>
+          <fieldset className="grid grid-cols-3 gap-3">
+            <legend className="sr-only">Daily goal in minutes</legend>
+            {DAILY_GOAL_OPTIONS.map((m) => (
+              <label
+                key={m}
+                className={cn(
+                  "flex min-h-24 cursor-pointer flex-col items-center justify-center rounded-lg border bg-surface transition-colors duration-200",
+                  "has-[:checked]:border-senf has-[:checked]:bg-senf/15 has-[:checked]:ring-2 has-[:checked]:ring-senf",
+                  "has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ring",
+                )}
+              >
+                <input
+                  type="radio"
+                  name="dailyGoalMinutes"
+                  value={m}
+                  checked={goal === m}
+                  onChange={() => setGoal(m)}
+                  className="sr-only"
+                />
+                <span className="font-german text-3xl font-semibold">{m}</span>
+                <span className="text-sm text-ink-2">minutes</span>
+              </label>
+            ))}
+          </fieldset>
+          {state?.error && (
+            <p role="alert" className="text-sm text-destructive">
+              {state.error}
+            </p>
+          )}
+          <Button type="submit" size="lg" className="w-full" disabled={pending}>
+            {pending ? "Saving…" : "Continue"}
+          </Button>
+        </form>
+      )}
+
+      {step === 3 && (
+        <div className="space-y-6">
+          <div className="space-y-1">
+            <h1 className="font-german text-3xl font-semibold">Hallo, {name.trim()}!</h1>
+            <p className="text-ink-2">
+              You start at level A1. Your first lesson is ready: Maya has just arrived in Berlin.
+            </p>
+          </div>
+          <div className="rounded-lg border bg-surface p-4">
+            <p className="text-xs uppercase tracking-widest text-ink-2">Module 1 · Lesson 1</p>
+            <p className="font-german text-xl">Hello, Moin, Servus</p>
+          </div>
+          <Button asChild size="lg" className="w-full">
+            <Link href="/learn/module-1/lesson-1">Start Lesson 1</Link>
+          </Button>
+        </div>
+      )}
+    </div>
   );
 }

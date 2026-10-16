@@ -4,8 +4,9 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { onboardingSchema } from "@/lib/profile/schema";
 
-export type OnboardingState = { error?: string } | undefined;
+export type OnboardingState = { error?: string; saved?: boolean } | undefined;
 
+// Saves the answers; the form moves on to the last step itself.
 // A server action runs on the server but is called from a form: the browser
 // never sees this code. We re-validate here because client checks can be bypassed.
 export async function saveProfile(
@@ -34,5 +35,5 @@ export async function saveProfile(
     .eq("id", user.id);
   if (error) return { error: "Could not save your profile. Please try again." };
 
-  redirect("/today");
+  return { saved: true };
 }

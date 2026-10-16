@@ -1,9 +1,9 @@
-import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Search } from "lucide-react";
 import { requireProfile } from "@/lib/profile/queries";
 import { AppNav } from "@/components/app-nav";
 import { LogoutButton } from "@/components/logout-button";
+import { Wordmark } from "@/components/wordmark";
 import { ThemeSwitcher } from "@/components/theme-switcher";
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
@@ -13,10 +13,8 @@ export default async function AppLayout({ children }: { children: React.ReactNod
 
   return (
     <div className="flex min-h-svh flex-col">
-      <header className="flex h-14 items-center gap-3 border-b px-4">
-        <Link href="/today" className="font-semibold">
-          Lang Buddy
-        </Link>
+      <header className="flex h-14 items-center gap-3 border-b bg-surface px-4">
+        <Wordmark href="/today" />
         {/* Placeholder: becomes the dictionary search in Milestone 2 */}
         <div className="ml-auto flex items-center gap-1">
           <button

@@ -2,16 +2,16 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, Dumbbell, GraduationCap, Home, MessageCircle, NotebookPen } from "lucide-react";
+import { Dumbbell, GraduationCap, Home, Library, MessageCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+// Five tabs (PRD section 9), each with an icon and a text label.
 const ITEMS = [
   { href: "/today", label: "Today", icon: Home },
   { href: "/learn", label: "Learn", icon: GraduationCap },
-  { href: "/chat", label: "Chat", icon: MessageCircle },
-  { href: "/wortschatz", label: "Wortschatz", icon: BookOpen },
-  { href: "/notes", label: "Notes", icon: NotebookPen },
+  { href: "/ask", label: "Ask", icon: MessageCircle },
   { href: "/practice", label: "Practice", icon: Dumbbell },
+  { href: "/collection", label: "Collection", icon: Library },
 ] as const;
 
 /** Sidebar on desktop (md+), fixed bottom bar on phones. One list, two layouts. */
@@ -21,7 +21,7 @@ export function AppNav() {
   return (
     <nav
       aria-label="Main"
-      className="fixed inset-x-0 bottom-0 z-20 border-t bg-background md:static md:w-52 md:shrink-0 md:border-r md:border-t-0"
+      className="fixed inset-x-0 bottom-0 z-20 border-t bg-surface md:static md:w-56 md:shrink-0 md:border-r md:border-t-0"
     >
       <ul className="flex md:flex-col md:gap-1 md:p-3">
         {ITEMS.map(({ href, label, icon: Icon }) => {
@@ -32,13 +32,13 @@ export function AppNav() {
                 href={href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "flex min-h-14 flex-col items-center justify-center gap-1 text-[11px] text-muted-foreground",
+                  "flex min-h-14 flex-col items-center justify-center gap-1 text-xs text-muted-foreground",
                   "md:min-h-11 md:flex-row md:justify-start md:gap-3 md:rounded-md md:px-3 md:text-sm",
-                  "hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
-                  active && "font-medium text-foreground md:bg-accent",
+                  "hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring transition-colors duration-200",
+                  active && "font-medium text-ink md:bg-secondary",
                 )}
               >
-                <Icon size={20} aria-hidden />
+                <Icon size={22} aria-hidden />
                 {label}
               </Link>
             </li>

@@ -1,0 +1,45 @@
+import Link from "next/link";
+import { cn } from "@/lib/utils";
+import { ComingSoon } from "@/components/coming-soon";
+
+export const metadata = { title: "Collection" };
+
+const VIEWS = [
+  { id: "words", label: "Words" },
+  { id: "notes", label: "Notes" },
+] as const;
+
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<{ view?: string }>;
+}) {
+  const { view } = await searchParams;
+  const current = view === "notes" ? "notes" : "words";
+
+  return (
+    <div className="max-w-2xl space-y-6">
+      <nav aria-label="Collection view" className="inline-flex rounded-md bg-secondary p-1">
+        {VIEWS.map(({ id, label }) => (
+          <Link
+            key={id}
+            href={`/collection?view=${id}`}
+            aria-current={current === id ? "page" : undefined}
+            className={cn(
+              "flex min-h-11 min-w-24 items-center justify-center rounded-md px-4 text-sm font-medium text-ink-2 transition-colors duration-200",
+              "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+              current === id && "bg-surface text-ink",
+            )}
+          >
+            {label}
+          </Link>
+        ))}
+      </nav>
+      {current === "words" ? (
+        <ComingSoon title="Words" subtitle="Wortschatz" milestone={2} />
+      ) : (
+        <ComingSoon title="Notes" subtitle="Grammar Guide and My notes" milestone={2} />
+      )}
+    </div>
+  );
+}

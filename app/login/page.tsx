@@ -1,28 +1,55 @@
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { LoginForm } from "@/components/login-form";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Wordmark } from "@/components/wordmark";
+import { pickSceneLine } from "@/lib/auth/scene-lines";
 
-export const metadata = { title: "Sign in · Lang Buddy" };
+export const metadata = { title: "Sign in" };
 
-export default async function LoginPage() {
+export default async function LoginPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ error?: string }>;
+}) {
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
   if (user) redirect("/today");
 
+  const { error } = await searchParams;
+  const line = pickSceneLine(); // a different cast member on each visit
+
+  const scene = (
+    <figure>
+      <blockquote className="font-german text-2xl leading-snug md:text-4xl">{line.german}</blockquote>
+      <p className="mt-1 opacity-70 md:mt-2 md:text-lg">{line.english}</p>
+      <figcaption className="mt-2 text-sm uppercase tracking-widest opacity-70">{line.speaker}</figcaption>
+    </figure>
+  );
+
   return (
-    <main className="flex min-h-svh items-center justify-center p-6">
-      <Card className="w-full max-w-sm">
-        <CardHeader>
-          <CardTitle className="text-2xl">Lang Buddy</CardTitle>
-          <CardDescription>
-            Learn German from A1. No password: we email you a sign-in link.
-          </CardDescription>
-        </CardHeader>
-        <CardContent>
-          <LoginForm />
-        </CardContent>
-      </Card>
-    </main>
+    <div className="grid min-h-dvh md:grid-cols-2">
+      {/* Phones: wordmark and scene line above the form */}
+      <header className="space-y-4 px-6 pt-6 md:hidden">
+        <Wordmark />
+        {scene}
+      </header>
+
+      {/* Desktop: dark left panel */}
+      <aside className="hidden flex-col justify-between bg-ink p-12 text-background md:flex">
+        <Wordmark className="text-background" />
+        {scene}
+        <p className="max-w-sm opacity-70">
+          Learn German from A1 with a calm course, an AI tutor and your own vocabulary.
+        </p>
+      </aside>
+
+      <main className="flex items-start justify-center px-6 py-8 md:items-center md:p-12">
+        <div className="w-full max-w-sm">
+          <LoginForm linkProblem={error === "link_expired" ? "expired" : undefined} />
+        </div>
+      </main>
+    </div>
   );
 }

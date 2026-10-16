@@ -1,7 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
-const PUBLIC_PREFIXES = ["/login", "/auth"];
+const PUBLIC_PREFIXES = ["/login", "/auth", "/terms", "/privacy", "/icon", "/apple-icon", "/opengraph-image"];
 
 /**
  * Runs on every request. Refreshes the Supabase session cookie and sends

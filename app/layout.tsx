@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Literata } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import "./globals.css";
 
@@ -7,16 +7,35 @@ const defaultUrl = process.env.VERCEL_URL
   ? `https://${process.env.VERCEL_URL}`
   : "http://localhost:3000";
 
+const DESCRIPTION =
+  "Learn German from A1 with an AI tutor, your own vocabulary and quizzes built from your mistakes.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(defaultUrl),
-  title: "Lang Buddy",
-  description: "Learn German from A1 with an AI tutor, your own vocabulary and quizzes built from your mistakes.",
+  title: { default: "Lang Buddy", template: "%s · Lang Buddy" },
+  description: DESCRIPTION,
+  openGraph: {
+    title: "Lang Buddy",
+    description: DESCRIPTION,
+    siteName: "Lang Buddy",
+    type: "website",
+  },
+  twitter: { card: "summary_large_image", title: "Lang Buddy", description: DESCRIPTION },
 };
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#F3F3EF" },
+    { media: "(prefers-color-scheme: dark)", color: "#111110" },
+  ],
+};
+
+// German text (scene lines, greetings, word cards) is set in a serif so it
+// stands apart from the English interface at a glance.
+const literata = Literata({
+  variable: "--font-literata",
   display: "swap",
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
 });
 
 export default function RootLayout({
@@ -26,7 +45,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${geistSans.className} antialiased`}>
+      <body className={`${literata.variable} antialiased`} suppressHydrationWarning>
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

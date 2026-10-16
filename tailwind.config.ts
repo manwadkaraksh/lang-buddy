@@ -45,18 +45,22 @@ export default {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
-        chart: {
-          "1": "hsl(var(--chart-1))",
-          "2": "hsl(var(--chart-2))",
-          "3": "hsl(var(--chart-3))",
-          "4": "hsl(var(--chart-4))",
-          "5": "hsl(var(--chart-5))",
-        },
+        surface: "hsl(var(--surface))",
+        ink: { DEFAULT: "hsl(var(--ink))", 2: "hsl(var(--ink-2))" },
+        line: "hsl(var(--line))",
+        senf: { DEFAULT: "hsl(var(--senf))", ink: "hsl(var(--senf-ink))" },
+        der: "hsl(var(--der))",
+        die: "hsl(var(--die))",
+        das: "hsl(var(--das))",
+      },
+      fontFamily: {
+        german: ["var(--font-literata)", "Georgia", "serif"],
       },
       borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
+        lg: "var(--radius)", /* cards 14 */
+        md: "0.75rem", /* buttons 12 */
         sm: "calc(var(--radius) - 4px)",
+        sheet: "1.375rem",
       },
     },
   },

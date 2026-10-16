@@ -17,6 +17,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { FormError } from "@/components/form-error";
 
 type Status = "idle" | "sending" | "sent";
 
@@ -29,6 +30,11 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
   const [demoError, setDemoError] = useState<string>();
   const [demoPending, startDemo] = useTransition();
   const inputRef = useRef<HTMLInputElement>(null);
+
+  // The form is replaced by the check-your-email state; keep keyboard focus on screen.
+  useEffect(() => {
+    if (status === "sent") document.getElementById("sent-heading")?.focus();
+  }, [status]);
 
   useEffect(() => {
     if (secondsLeft <= 0) return;
@@ -70,7 +76,9 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
     return (
       <div className="space-y-6">
         <div className="space-y-1">
-          <h1 className="font-german text-3xl font-semibold">Schau in dein Postfach</h1>
+          <h1 id="sent-heading" tabIndex={-1} lang="de" className="font-german text-title-lg outline-none">
+            Schau in dein Postfach
+          </h1>
           <p className="text-ink-2">Check your inbox</p>
         </div>
         <p>
@@ -80,22 +88,20 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
         <div className="grid grid-cols-2 gap-3">
           <Button asChild variant="outline">
             <a href="https://mail.google.com" target="_blank" rel="noopener noreferrer">
-              <Mail aria-hidden /> Open Gmail
+              <Mail aria-hidden /> Open Gmail<span className="sr-only"> (opens in a new tab)</span>
             </a>
           </Button>
           <Button asChild variant="outline">
             <a href="https://outlook.live.com/mail" target="_blank" rel="noopener noreferrer">
-              <Mail aria-hidden /> Open Outlook
+              <Mail aria-hidden /> Open Outlook<span className="sr-only"> (opens in a new tab)</span>
             </a>
           </Button>
         </div>
         <div className="space-y-3 text-sm">
-          <p role="alert" className="text-destructive empty:hidden">
-            {error ? ERROR_COPY[error] : ""}
-          </p>
+          <FormError>{error ? ERROR_COPY[error] : undefined}</FormError>
           <Button
             type="button"
-            variant="secondary"
+            variant="outline"
             className="w-full"
             disabled={secondsLeft > 0 || resending}
             onClick={() => void send("sent")}
@@ -133,7 +139,9 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
   return (
     <div className="space-y-6">
       <div className="space-y-2">
-        <h1 className="font-german text-4xl font-semibold">Willkommen</h1>
+        <h1 lang="de" className="font-german text-title-lg">
+          Willkommen
+        </h1>
         <p className="text-ink-2">
           Sign in or create your account. We&apos;ll email you a link, so there&apos;s no password to
           remember.
@@ -173,9 +181,7 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
             aria-invalid={error === "invalid_email"}
             aria-describedby="email-error"
           />
-          <p id="email-error" role="alert" className="text-sm text-destructive empty:hidden">
-            {error ? ERROR_COPY[error] : ""}
-          </p>
+          <FormError id="email-error">{error ? ERROR_COPY[error] : undefined}</FormError>
         </div>
         <Button type="submit" size="lg" className="w-full" disabled={sending}>
           {sending ? (
@@ -205,16 +211,14 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
             {demoPending ? "Opening the demo…" : "Try the demo account"}
           </button>
         </form>
-        <p role="alert" className="text-destructive empty:hidden">
-          {demoError ?? ""}
-        </p>
+        <FormError>{demoError}</FormError>
         <p className="text-ink-2">
           By continuing you agree to our{" "}
-          <Link href="/terms" className="text-senf-ink underline underline-offset-4">
+          <Link href="/terms" className="text-senf-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring">
             Terms
           </Link>{" "}
           and{" "}
-          <Link href="/privacy" className="text-senf-ink underline underline-offset-4">
+          <Link href="/privacy" className="text-senf-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring">
             Privacy Policy
           </Link>
           .

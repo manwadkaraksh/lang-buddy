@@ -18,8 +18,6 @@
     --muted-foreground: 43 4% 35%;
     --accent: 51 11% 90%;
     --accent-foreground: 60 4% 10%;
-    --destructive: 3 60% 49%;
-    --destructive-foreground: 0 0% 100%;
     --border: 51 11% 87%;
     --input: 45 4% 52%; /* 3.6:1 on --surface (WCAG 1.4.11) */
     --ring: 42 100% 24%; /* focus ring: senf-ink in light (6.7:1), senf in dark */
@@ -56,8 +54,6 @@
     --muted-foreground: 40 5% 62%;
     --accent: 45 5% 17%;
     --accent-foreground: 45 21% 93%;
-    --destructive: 4 100% 73%;
-    --destructive-foreground: 60 4% 10%;
     --border: 45 5% 17%;
     --input: 40 5% 45%; /* 3.7:1 on --surface */
     --ring: 43 86% 64%;

@@ -27,3 +27,5 @@ test-results
 *.tsbuildinfo
 .vercel
 .claude/settings.local.json
+.claude/skills
+CLAUDE.md

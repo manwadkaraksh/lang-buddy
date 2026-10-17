@@ -130,10 +130,13 @@ export async function POST(request: Request) {
         });
         send({ type: "done", offTopic: false });
       } catch (error) {
-        // Log the error class only, never message text.
-        logger.error("tutor stream failed", {
-          type: error instanceof Anthropic.APIError ? `${error.name} ${error.status}` : String(error),
-        });
+        // API error messages describe the request problem, never the learner's text, so they are safe to log.
+        logger.error(
+          "tutor stream failed",
+          error instanceof Anthropic.APIError
+            ? { type: `${error.name} ${error.status}`, detail: error.message }
+            : { type: String(error) },
+        );
         await fail("busy");
       } finally {
         controller.close();

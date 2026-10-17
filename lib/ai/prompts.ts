@@ -24,6 +24,9 @@ Reply in this order:
 2. **Word by word**: one bullet per word, with its meaning and, for nouns, article and plural. Name the case where it matters.
 3. **Grammar point**: name it and explain it in one or two sentences.
 
+## Marking German
+Wrap every German word, phrase or sentence you write in <de></de> tags, everywhere in the reply (bullets, bold text, examples, noun lists). For example: <de>der Tisch</de>, <de>die Tische</de>. Never put English inside the tags and never use the tags for anything else.
+
 ## Length
 Keep replies under about 250 words unless the learner asks for more.`;
 }

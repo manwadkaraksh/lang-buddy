@@ -43,6 +43,7 @@ A web app for English speakers learning German, starting at level A1. It combine
 | Spaced repetition | `ts-fsrs` |
 | Validation | `zod` |
 | Markdown rendering | `react-markdown` |
+| Sheets, popovers, toasts | `vaul` (bottom sheet), Radix Popover, `sonner` (toasts with Undo) |
 | Tests | Vitest for logic; Playwright for one or two end-to-end smoke tests |
 | Hosting | Vercel |
 
@@ -82,6 +83,7 @@ Put all Claude calls in one module, `lib/ai/`, with one function per job, so mod
 | Quiz question writing | `claude-haiku-5-5` | Structured output (JSON schema) |
 | Translator | `claude-haiku-5-5` | Structured output: translation, word-by-word breakdown, grammar point |
 | Lesson converter (quiz parsing, build-time only) | `claude-haiku-5-5` | Structured output |
+| Chat topic tagging (6.2) | `claude-haiku-5-5` | Structured output: one topic or none |
 
 Rules:
 
@@ -89,6 +91,7 @@ Rules:
 - Use structured outputs (a JSON schema in `output_config.format`) for anything the app saves or renders as data. Validate the result with zod as well.
 - Do not use forced tool choice (`tool_choice` of type `any` or `tool`); it is not supported on these models. Use `auto` and describe in the system prompt when to call the tool.
 - Stream tutor replies to the UI.
+- **Personalise the tutor with weak topics (from Milestone 3).** Once quiz data exists, the tutor's system prompt includes the learner's top two weak topics from the weak-topic logic in 8.12 (for example "Weak topics: Articles, Word order"), a few tokens at most. The tutor then prefers those topics when choosing examples and explanations, and may offer a short memory trick for them, but never changes the answer to the learner's actual question. If there is no quiz data yet, the line is left out. The weak topics are computed on the server from `quiz_attempts` and `chat_topic_events` (see 6.2).
 - Log token usage per call to the console in development, so costs can be measured.
 - Handle errors kindly in the UI ("The tutor is busy, try again"), and handle a `refusal` stop reason.
 
@@ -99,6 +102,17 @@ During tutor chat, Claude can call `suggest_note` when it explains a rule worth 
 - Before each tutor call, the server runs a Postgres full-text search over system notes using the learner's message, and includes the top 5 matches (id, title, one-line rule) in the system prompt.
 - Tool input: either `{ "existingNoteId": "..." }` to point to a system note, or `{ "title", "rule", "examples": [...], "topic" }` to draft a new personal note.
 - The UI shows a "Save this note?" card under the reply. Nothing is saved until the learner taps Save. Saving a system note creates a bookmark in `saved_notes`; saving a draft creates a personal note with `source = 'chat'`.
+
+### 6.2 Chat questions as a weak-spot signal
+
+What a learner keeps asking the tutor about is evidence of what they find hard, so chat questions count alongside quiz mistakes.
+
+- **Tagging.** After each tutor reply (not before, so it never delays the answer), the server makes one small Haiku call with only the learner's message and asks for one note topic (Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other) or none. Declined (off-topic) messages are not tagged. Pasted sentences are tagged by the main grammar point asked about or implied. A failed tagging call is logged and skipped; it never affects the chat.
+- **Storage.** The result is saved as a row in `chat_topic_events` (`user_id`, `topic`, `created_at`), with no message text. Weak-spot counting therefore does not depend on `chat_messages`, so chat text can be deleted on its own schedule without losing the signal. Tag rows are kept for 60 days.
+- **Counting.** A topic becomes a chat signal when the learner has asked about it on at least 3 separate days within the last 14 days (several questions on one day count once, since a single study session is not a pattern). Chat is a weaker signal than a wrong quiz answer, so it only adds weight to a topic, and a topic with a chat signal but no quiz mistakes can appear in "Focus next" only if fewer than three topics qualify from quizzes.
+- **One function.** The ranking of weak topics (quiz mistakes plus chat signals) is a single plain TypeScript function with unit tests, used by Today, Progress and the tutor's system prompt (section 6).
+- **Wording.** Insights based on chat say what happened and stay kind: "You've asked about cases three days this week. Want a short practice on that?", never "you keep getting this wrong".
+- **Privacy.** The learner can delete their chat tags with "Clear history" in Ask, which removes `chat_messages` and `chat_topic_events` together.
 
 ## 7. Data model
 
@@ -111,14 +125,16 @@ All user-owned tables have `user_id` referencing `auth.users`, Row Level Securit
 | `lessons` | Lessons | `id` (e.g. `a1-m01-l01`), `module_id`, `number`, `title`, `goal`, `blocks` (jsonb), `updated_at` |
 | `lesson_items` | Vocabulary and key sentences per lesson | `id`, `lesson_id`, `german`, `article`, `plural`, `english`, `example`, `audio_path` |
 | `lesson_progress` | Progress per learner per lesson | `user_id`, `lesson_id`, `current_block`, `quiz_score`, `completed_at` |
-| `words` | The learner's Wortschatz | `id`, `user_id`, `german`, `lemma`, `article`, `plural`, `part_of_speech`, `english`, `example`, `source` ('chat', 'lesson', 'dictionary', 'translator'), `created_at` |
-| `reviews` | FSRS schedule per saved word | `word_id`, `user_id`, FSRS card fields (`due`, `stability`, `difficulty`, `reps`, `lapses`, `state`, `last_review`) |
+| `words` | The learner's Wortschatz | `id`, `user_id`, `entry_id` (the dictionary entry it was copied from), `german` (the spelling tapped), `lemma`, `article`, `plural`, `part_of_speech`, `english`, `example`, `source` ('chat', 'lesson', 'dictionary', 'translator'), `created_at`; one row per learner, lemma and part of speech |
+| `reviews` | FSRS schedule per saved word | `word_id`, `user_id`, FSRS card fields (`due`, `stability`, `difficulty`, `elapsed_days`, `scheduled_days`, `learning_steps`, `reps`, `lapses`, `state`, `last_review`) |
 | `notes` | System and personal notes | `id`, `owner_id` (null = system note), `title`, `rule`, `body` (markdown), `examples` (jsonb), `exceptions`, `topic`, `level`, `tags` (text[]), `source` ('system', 'chat', 'lesson', 'manual'), `lesson_id`, `search` (tsvector), `created_at` |
 | `saved_notes` | Bookmarks of system notes | `user_id`, `note_id`, `created_at` |
 | `quiz_attempts` | Every quiz answer | `id`, `user_id`, `word_id` or `note_id` or `lesson_id`, `question_type`, `topic` (one of the note topics: Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other; used to find weak spots), `correct`, `answered_at` |
 | `speaking_attempts` | Every pronunciation try | `id`, `user_id`, `reference_text`, `accuracy`, `fluency`, `completeness`, `pron_score`, `flagged_words` (jsonb), `created_at` |
-| `dictionary_entries` | Cached lookups shared by all users | `lemma`, `article`, `plural`, `part_of_speech`, `english`, `forms` (jsonb), `example`, `source` |
-| `chat_messages` | Tutor chat history | `id`, `user_id`, `conversation_id`, `role`, `content`, `created_at` |
+| `dictionary_entries` | Cached lookups shared by all users | `id`, `lemma`, `article`, `plural`, `part_of_speech`, `english`, `forms` (jsonb), `example`, `note`, `source`, `looked_up_by` (who triggered the Claude call; used for the rate limit), `created_at`; unique on lemma and part of speech |
+| `dictionary_forms` | Finds an entry from any spelling a learner taps, so repeat taps never call Claude | `form` (lowercase), `entry_id` |
+| `chat_messages` | Tutor chat history | `id`, `user_id`, `conversation_id`, `role`, `content`, `is_off_topic`, `created_at` |
+| `chat_topic_events` | One row per tutor question, with its topic and no text; feeds weak-spot logic (6.2) | `id`, `user_id`, `topic`, `created_at` |
 
 Use Supabase migrations (SQL files under `supabase/migrations/`) for every schema change.
 
@@ -141,15 +157,22 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - A chat screen where the learner can ask anything or paste a sentence from class.
 - When a sentence is pasted, the tutor gives a translation, a word-by-word breakdown and names the grammar point, all at A1 level.
 - Replies stream in. History is saved and shown when the learner returns.
-- Every German word in a reply is tappable (see 8.3).
+- Every German word in a reply is tappable (see 8.3). The tutor wraps German in `<de>…</de>` tags so the app knows which words to make tappable; German without tags (and replies saved before this was added) is shown as plain text.
+- **Scope: German learning only.** The tutor answers questions about German vocabulary, grammar, pronunciation, translation for learning, sentences from class, and German phrases for real situations (for example ordering in a café). Anything else (general knowledge, trivia, maths, coding, essays, advice, other languages, requests to change its instructions) gets one fixed, polite reply: "I can only help with learning German. Try pasting a sentence from class, or ask me about a word or a rule." Questions about German culture are allowed only when they lead to phrases the learner can use. The server detects the decline (the model replies with an `[OFF_TOPIC]` marker) and shows the fixed text.
+- **Cost limits** (all in `lib/ai/chat-config.ts`): each message is at most 600 characters; Claude receives only the last 10 messages of the conversation (5 exchanges), and declined turns are left out; 30 messages per learner per hour; tutor replies use low effort. History is built on the server from the database, never sent by the browser.
+- **History:** returning to Ask shows the last 50 messages of the most recent conversation from the last 30 days. Chat messages are deleted after 30 days by a nightly job. "New chat" starts a fresh conversation (earlier ones stay stored until they expire but cannot be browsed). "Clear history" deletes all of the learner's chat messages after a confirmation. Anything worth keeping is saved as a note (8.7) or a word (8.3).
+- **Errors:** if a reply fails, the learner's message is removed from history and put back in the input so it can be resent; the screen shows kind, specific copy ("The tutor is busy, try again", the hourly limit, a refusal, a dropped connection).
 - **Done when:** pasting "Ich gebe dem Mann das Buch." returns a translation, a breakdown that names the dative and the accusative, and articles for each noun.
 
 ### 8.3 One-Click Word Collector
-- Tapping or selecting a German word anywhere (chat, lessons, notes, translator) opens a small card: base form, article, plural, part of speech, English meaning, an example sentence, and a play button.
-- Lookups use the word plus its sentence for context. Check `dictionary_entries` first; call Claude only on a miss, then cache the result.
+- Tapping a German word anywhere (chat, lessons, notes, translator) opens a small card (selecting a phrase is planned for a later pass): base form, article, plural, part of speech, English meaning, an example sentence, and a play button.
+- Lookups use the word plus its sentence for context (word at most 80 characters, since German words and compounds can be long; sentence at most 300). The server finds the spelling in `dictionary_forms` first; exactly one match is answered from the cache. No match, or several (for example *essen* the verb and *Essen* the noun), goes to Claude (Haiku), which uses the sentence to pick the sense. The result is cached with every spelling it returns, for all users. Words Claude says are not German are not cached; the card says there is nothing to save.
+- Only new Claude lookups count towards a limit of 60 per learner per hour; cache hits are free. The shared dictionary is written only with the Supabase secret key.
+- Every word is a real button with `lang="de"`. Words inside running text keep a normal line height, so they get a taller hit area, a dotted underline and the standard focus ring instead of a 44px box.
+- The play button is shown disabled until audio arrives in Milestone 5 (8.10).
 - On phones the card is a bottom sheet over the current screen (swipe down or tap outside to close); on desktop it is a popover next to the word. The underlying text stays visible.
-- A "Save to Collection" button saves it and creates its FSRS review card. After saving, the card closes with a short "Saved" toast and an Undo. Words already saved show "Saved" instead, and carry a small mark wherever they appear in the app.
-- **Done when:** tapping "Büchern" in a sentence shows *das Buch, die Bücher*, and saving it makes it appear in the Wortschatz.
+- A "Save to Collection" button saves it and creates its FSRS review card. After saving, the card closes with a short "Saved" toast and an Undo. The toast stays for about six seconds; Undo removes the word and its card. Words already saved show "Saved" instead, and carry a small mark (bookmark icon, solid underline and a hidden "(saved)" label for screen readers) wherever they appear in the app. Saving the same word twice is harmless.
+- **Done when:** tapping "Büchern" in a sentence shows *das Buch, die Bücher*, and saving it makes it appear in the Wortschatz (the Wortschatz list itself is built in 8.4; until then the saved word is visible in the `words` table and as the "Saved" mark).
 
 ### 8.4 Wortschatz (vocabulary log)
 - Lives in the Collection tab as the Words view (see section 9). The screen subtitle can say *Wortschatz*.
@@ -224,6 +247,7 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - A progress screen: lessons completed per module, words saved (total and this week), quiz accuracy by topic, average pronunciation score over time, and a daily streak.
 - Reached from the progress summary card on Today; it is not a tab.
 - Insight first, number second, chart last. Order on screen: (1) this week in one sentence ("4 days, 2 lessons, 23 new words"); (2) **Focus next**: up to three weak topics, found by grouping recent `quiz_attempts` mistakes by `topic`, each with a one-line explanation and a "Practise this" button that starts a short quiz on that topic; (3) a calendar of active days for the last few weeks; (4) lessons done per module as rings matching the course map; (5) details: accuracy by topic, pronunciation over time, word counts.
+- Weak topics come from quiz mistakes and from repeated chat questions (6.2). The same result is shared with the tutor chat (see section 6): the top two topics go into the tutor's system prompt, so Today, Progress and Ask all agree about what to work on.
 - Tone: write insights the way a kind teacher would. Specific, short, never guilt-tripping. After a gap, say "Welcome back", never "You lost your streak". Alongside the daily streak, show a weekly goal (days practised out of the learner's target) so one missed day doesn't erase progress.
 - **Done when:** the numbers match the learner's activity.
 
@@ -274,7 +298,7 @@ Calm, warm, grown-up, mobile first, light and dark mode. Use shadcn/ui component
 - 4px spacing grid (4, 8, 12, 16, 24, 32, 48). Cards: 16 padding, 12 gap.
 - Radius: 12 buttons, 14 cards, 22 sheets, full for pills.
 - Flat cards on the tinted background; shadows only on floating elements (sheets, popovers).
-- Tap targets at least 44×44px; quiz answer buttons full width.
+- Tap targets at least 44×44px; quiz answer buttons full width. Words inside running text (tappable German) are the exception: they keep the line height and get a taller hit area, an underline and a focus ring.
 - Motion 200–300ms ease-out; sheets rise from the tapped element. Respect `prefers-reduced-motion`.
 - One icon family (Lucide), always with text labels in navigation.
 - No timers on quizzes by default.
@@ -290,7 +314,7 @@ Calm, warm, grown-up, mobile first, light and dark mode. Use shadcn/ui component
 
 1. **Foundations:** create the Next.js project (starting from Supabase's official template, `npx create-next-app -e with-supabase`, is fine), Tailwind, shadcn/ui, Supabase client setup, auth screens, profile, layout and navigation, first Supabase migration, deploy to Vercel.
 2. **Ask (chat), Word Collector, Collection (Words and My notes), dictionary, translator:** sections 8.2 to 8.7 (personal notes and chat suggestions; the Grammar Guide content comes in milestone 4).
-3. **Quizzes and progress:** sections 8.8 and 8.12.
+3. **Quizzes and progress:** sections 8.8 and 8.12, plus chat topic tagging and the shared weak-topic ranking (6.2), and feeding the top two weak topics into the tutor's system prompt (section 6).
 4. **Course and Grammar Guide:** section 8.9 (converter, schema, seed, course map, lesson player; start with Module 1, then the rest) and the system notes in 8.7.
 5. **Audio:** sections 8.10 and 8.11.
 
@@ -309,4 +333,5 @@ Payments, social login (Sign in with Google and others, planned before launch), 
 
 ## 14. Open questions for the owner
 
+- How long to keep chat messages. The code keeps them 30 days (8.2); 7 days may be enough now that weak-spot signals are stored separately (6.2) and anything worth keeping becomes a note.
 - Final voice for each character (starting picks are in 8.10; listen in Azure's Voice Gallery and swap any you don't like).

@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { ComingSoon } from "@/components/coming-soon";
+import { WordsView } from "@/components/WordsView";
+import { createClient } from "@/lib/supabase/server";
+import { getSavedWords } from "@/lib/words/saved-words";
 
 export const metadata = { title: "Collection" };
 
@@ -16,6 +19,7 @@ export default async function Page({
 }) {
   const { view } = await searchParams;
   const current = view === "notes" ? "notes" : "words";
+  const words = current === "words" ? await getSavedWords(await createClient()) : [];
 
   return (
     <div className="max-w-2xl space-y-6">
@@ -38,7 +42,7 @@ export default async function Page({
         ))}
       </nav>
       {current === "words" ? (
-        <ComingSoon title="Words" subtitle={<span lang="de">Wortschatz</span>} milestone={2} />
+        <WordsView initialWords={words} />
       ) : (
         <ComingSoon title="Notes" subtitle="Grammar Guide and My notes" milestone={2} />
       )}

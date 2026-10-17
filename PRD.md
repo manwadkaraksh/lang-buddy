@@ -177,8 +177,13 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 
 ### 8.4 Wortschatz (vocabulary log)
 - Lives in the Collection tab as the Words view (see section 9). The screen subtitle can say *Wortschatz*.
-- A list of saved words with search, filter by source and by article, and sort by date or by "needs practice".
-- Each row shows article (colour-coded: der blue, die red, das green), plural, meaning and a play button.
+- A list of saved words with search, filter by source and by article, and sort by date or by "needs practice". All words are loaded once and searched, filtered and sorted in the browser, so results update instantly (no pagination at A1 volumes).
+- **Search** looks at the German spelling, the base form, the plural and the English meaning. It ignores capitals and accents and treats ß as "ss", so "Strasse" finds *Straße* on an English keyboard.
+- **Filters** are native dropdowns: source (all, chat, lesson, dictionary, translator) and article (all, der, die, das, no article). A polite live region announces the number of words shown.
+- **"Needs practice"** sorts by most lapses first, then by the card that has been due longest, then newest. Before any quiz exists this puts words saved longest ago and never practised first.
+- Each row shows the article as a pill (der blue, die red, das green, with the article printed inside), the base form, the plural, the meaning, where it was saved from, a play button and a delete button. The base form is tappable and opens the usual word card (8.3). The play button is shown disabled until audio arrives in Milestone 5 (8.10).
+- **Delete** removes the word and its review card at once, with a "Word deleted" toast and Undo (no confirmation, per section 9). Undo puts the word and its card back exactly as they were, schedule included. The saved mark disappears from the rest of the app on delete and returns on Undo.
+- Empty states: with no words, "Tap any German word in a tutor reply to save it here" with a link to Ask; with no matches, "No words match your search" with a button to clear search and filters.
 - **Done when:** saved words appear here and can be deleted.
 
 ### 8.5 Dictionary

@@ -6,6 +6,8 @@ import { logger } from "@/lib/logger";
 import { MAX_WORD_CHARS } from "@/lib/words/config";
 import { findEntryById } from "@/lib/words/dictionary";
 import { newReviewRow } from "@/lib/words/new-review-card";
+import { SAVED_WORD_SELECT, toSavedWord, type SavedWordRow } from "@/lib/words/saved-words";
+import { snapshotToRows, toSnapshot, wordSnapshotSchema, type WordSnapshot } from "@/lib/words/snapshot";
 
 const saveSchema = z.object({
   entryId: z.string().uuid(),
@@ -75,10 +77,57 @@ export async function saveWord(input: z.input<typeof saveSchema>): Promise<SaveW
   return { ok: true, wordId: word.id as string };
 }
 
-/** Undo for saveWord. The review card goes with it (on delete cascade). RLS limits this to the learner's own words. */
-export async function deleteWord(wordId: string): Promise<{ ok: boolean }> {
+export type DeleteWordResult = { ok: true; snapshot: WordSnapshot } | { ok: false };
+
+/**
+ * Deletes one of the learner's words (the review card goes with it, on delete cascade) and returns
+ * what was removed, so Undo can put it back exactly as it was. RLS limits this to the learner's own words.
+ * Also the Undo for saveWord, which ignores the snapshot.
+ */
+export async function deleteWord(wordId: string): Promise<DeleteWordResult> {
   if (!z.string().uuid().safeParse(wordId).success) return { ok: false };
   const supabase = await createClient();
+
+  const { data: row } = await supabase
+    .from("words")
+    .select(SAVED_WORD_SELECT)
+    .eq("id", wordId)
+    .returns<SavedWordRow[]>()
+    .maybeSingle();
+  if (!row) return { ok: false };
+
   const { error } = await supabase.from("words").delete().eq("id", wordId);
-  return { ok: !error };
+  if (error) return { ok: false };
+
+  return { ok: true, snapshot: toSnapshot(toSavedWord(row)) };
+}
+
+/** Undo for deleteWord: puts a deleted word and its card back. The owner is always the signed-in learner. */
+export async function restoreWord(input: unknown): Promise<{ ok: boolean }> {
+  const parsed = wordSnapshotSchema.safeParse(input);
+  if (!parsed.success) return { ok: false };
+
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) return { ok: false };
+
+  const { word, review } = snapshotToRows(user.id, parsed.data);
+  const { error } = await supabase.from("words").insert(word);
+  if (error && error.code !== "23505") {
+    logger.error("restore word failed", { code: error.code });
+    return { ok: false };
+  }
+
+  // Words saved before cards existed would have none; give them a fresh one.
+  const { error: reviewError } = await supabase
+    .from("reviews")
+    .insert(review ?? newReviewRow(user.id, word.id));
+  if (reviewError && reviewError.code !== "23505") {
+    await supabase.from("words").delete().eq("id", word.id);
+    logger.error("restore review card failed", { code: reviewError.code });
+    return { ok: false };
+  }
+  return { ok: true };
 }

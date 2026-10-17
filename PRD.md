@@ -10,8 +10,7 @@ Product requirements for the first version of a German learning web app. This fi
 - Keep secrets out of the code. All keys live in `.env.local`, which is never committed. Never print a key.
 - All calls to Claude, Azure and the Supabase secret key happen on the server (Next.js route handlers or server actions), never in the browser.
 - Use the current official docs and SDKs for each service. For the Claude API, use the official `@anthropic-ai/sdk` package and check the current API docs (or the claude-api skill) rather than memory.
-- Plan and build one feature at a time. For each feature: show the plan (files, packages, how any server-side Claude call is set up), wait for approval, build it, explain what was built and wait for approval again, and only then commit.
-- After each commit, add an entry to `docs/decisions.md` (files created, changed or deleted; why each decision was taken; how it serves the app's goal) and commit that too.
+- Commit to git after each working step with a clear message.
 - Keep this PRD and the code in sync: any decision or behaviour change updates the PRD in the same step.
 - Prefer simple, readable code over clever code. Keep files small.
 - Write tests for the logic that matters most: the quiz selection logic, the lesson converter and the lesson schema validation. Add Playwright smoke tests for sign-in, a lesson and a quiz.
@@ -325,7 +324,7 @@ Stop for review after each milestone.
 ## 12. Portfolio deliverables
 
 - **README:** a short design case study (the one-line job, personas, the five-tab decision, the der/die/das colour constraint, German in a serif), what the app does, a screenshot or short GIF, a live demo link with a demo account, an architecture diagram, the tech stack, key decisions and trade-offs (for example why FSRS, how audio and lookups are cached, how AI costs are capped), and how to run it locally.
-- **docs/decisions.md:** one running decision log, with an entry added after every commit (files created, changed or deleted; why each choice was made; how it serves the app's goal).
+- **docs/decisions/:** short decision records (one Markdown file per significant choice) written as choices are made.
 - **CI badge** and test commands in the README.
 - **Demo mode:** a seeded demo account with saved words, notes and progress, so a reviewer sees a lived-in app without signing up.
 

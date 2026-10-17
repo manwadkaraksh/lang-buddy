@@ -12,7 +12,7 @@ export function WordRow({ word, onDelete }: { word: SavedWord; onDelete: (word: 
       <div className="min-w-0 flex-1 space-y-1">
         <p className="font-german text-german break-words">
           {word.article && <ArticlePill article={word.article} className="mr-2 align-middle" />}
-          <TappableText text={word.lemma} context={word.example ?? word.lemma} />
+          <TappableText text={word.lemma} context={word.example ?? word.lemma} source={word.source} />
         </p>
         {word.plural && (
           <p lang="de" className="font-german text-ink-2">

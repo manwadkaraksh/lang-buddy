@@ -1,8 +1,9 @@
+import Link from "next/link";
 import { redirect } from "next/navigation";
-import { Search } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import { requireProfile } from "@/lib/profile/queries";
 import { createClient } from "@/lib/supabase/server";
-import { getSavedForms } from "@/lib/words/saved-forms";
+import { getSavedMarks } from "@/lib/words/saved-forms";
 import { AppToaster } from "@/components/AppToaster";
 import { SavedWordsProvider } from "@/components/SavedWordsProvider";
 import { WordCardHost } from "@/components/WordCardHost";
@@ -15,10 +16,10 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const { profile } = await requireProfile();
   // No name yet means onboarding is not finished.
   if (!profile?.display_name) redirect("/onboarding");
-  const savedForms = await getSavedForms(await createClient());
+  const savedMarks = await getSavedMarks(await createClient());
 
   return (
-    <SavedWordsProvider initialForms={savedForms}>
+    <SavedWordsProvider initialForms={savedMarks.forms} initialEntryIds={savedMarks.entryIds}>
       <WordCardHost>
         <div className="flex min-h-svh flex-col">
           <a
@@ -29,16 +30,15 @@ export default async function AppLayout({ children }: { children: React.ReactNod
           </a>
           <header className="flex min-h-14 flex-wrap items-center gap-x-3 border-b bg-surface px-4 py-1">
             <Wordmark href="/today" />
-            {/* Placeholder: becomes the dictionary search in Milestone 2 */}
             <div className="ml-auto flex items-center gap-1">
-              <button
-                type="button"
-                disabled
-                aria-label="Dictionary search (coming soon)"
-                className="flex size-11 items-center justify-center rounded-md text-muted-foreground disabled:opacity-60"
+              {/* Named "Dictionary" with a book, not a magnifier, so it is not mistaken for searching the app. */}
+              <Link
+                href="/dictionary"
+                className="flex min-h-11 items-center gap-2 rounded-md px-3 text-sm font-medium hover:bg-accent focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
               >
-                <Search size={18} aria-hidden />
-              </button>
+                <BookOpen size={18} aria-hidden />
+                Dictionary
+              </Link>
               <span className="hidden text-sm text-muted-foreground sm:inline">{profile.display_name}</span>
               <ThemeSwitcher />
               <LogoutButton />

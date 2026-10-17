@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select } from "@/components/ui/select";
+import { isSingleWord } from "@/lib/words/dictionary-search";
 import {
   SOURCE_LABELS,
   listWords,
@@ -50,7 +51,7 @@ export function WordsView({ initialWords }: { initialWords: SavedWord[] }) {
       return;
     }
     setWords((prev) => prev.filter((w) => w.id !== word.id));
-    saved.unmark(spellingsOf(word));
+    saved.unmark(spellingsOf(word), word.entryId);
     // The button that had focus is gone, so keep keyboard users in the list.
     summaryRef.current?.focus();
 
@@ -63,7 +64,7 @@ export function WordsView({ initialWords }: { initialWords: SavedWord[] }) {
           const restored = await restoreWord(result.snapshot);
           if (restored.ok) {
             setWords((prev) => [...prev, { ...result.snapshot, forms: word.forms }]);
-            saved.markSaved(spellingsOf(word));
+            saved.markSaved(spellingsOf(word), word.entryId);
           } else {
             toast("We couldn't bring that word back. You can save it again from a tutor reply.");
           }
@@ -150,6 +151,14 @@ export function WordsView({ initialWords }: { initialWords: SavedWord[] }) {
           {visible.length === 0 ? (
             <div className="space-y-2 rounded-lg border bg-surface p-4">
               <p>No words match your search.</p>
+              {isSingleWord(query) && (
+                <Link
+                  href={`/dictionary?q=${encodeURIComponent(query.trim())}`}
+                  className="flex min-h-11 items-center text-senf-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+                >
+                  Look up &ldquo;{query.trim()}&rdquo; in the Dictionary
+                </Link>
+              )}
               <Button type="button" variant="outline" onClick={clearFilters}>
                 Clear search and filters
               </Button>

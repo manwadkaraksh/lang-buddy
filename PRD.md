@@ -132,8 +132,8 @@ All user-owned tables have `user_id` referencing `auth.users`, Row Level Securit
 | `saved_notes` | Bookmarks of system notes | `user_id`, `note_id`, `created_at` |
 | `quiz_attempts` | Every quiz answer | `id`, `user_id`, `word_id` or `note_id` or `lesson_id`, `question_type`, `topic` (one of the note topics: Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other; used to find weak spots), `correct`, `answered_at` |
 | `speaking_attempts` | Every pronunciation try | `id`, `user_id`, `reference_text`, `accuracy`, `fluency`, `completeness`, `pron_score`, `flagged_words` (jsonb), `created_at` |
-| `dictionary_entries` | Cached lookups shared by all users | `id`, `lemma`, `article`, `plural`, `part_of_speech`, `english`, `forms` (jsonb), `example`, `note`, `source`, `looked_up_by` (who triggered the Claude call; used for the rate limit), `created_at`; unique on lemma and part of speech |
-| `dictionary_forms` | Finds an entry from any spelling a learner taps, so repeat taps never call Claude | `form` (lowercase), `entry_id` |
+| `dictionary_entries` | Cached lookups shared by all users | `id`, `lemma`, `article`, `plural`, `part_of_speech`, `english`, `forms` (jsonb; the other spellings with correct capitals, such as Zeitung, Zeitungen), `example`, `note`, `source`, `looked_up_by` (who triggered the Claude call; used for the rate limit), `created_at`; unique on lemma and part of speech |
+| `dictionary_forms` | Finds an entry from any spelling a learner taps, so repeat taps never call Claude | `form` (lowercase), `entry_id`, `fully_searched` (true once a dictionary search has looked for every meaning of this spelling) |
 | `chat_messages` | Tutor chat history | `id`, `user_id`, `conversation_id`, `role`, `content`, `is_off_topic`, `created_at` |
 | `chat_topic_events` | One row per tutor question, with its topic and no text; feeds weak-spot logic (6.2) | `id`, `user_id`, `topic`, `created_at` |
 
@@ -183,13 +183,17 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - **"Needs practice"** sorts by most lapses first, then by the card that has been due longest, then newest. Before any quiz exists this puts words saved longest ago and never practised first.
 - Each row shows the article as a pill (der blue, die red, das green, with the article printed inside), the base form, the plural, the meaning, where it was saved from, a play button and a delete button. The base form is tappable and opens the usual word card (8.3). The play button is shown disabled until audio arrives in Milestone 5 (8.10).
 - **Delete** removes the word and its review card at once, with a "Word deleted" toast and Undo (no confirmation, per section 9). Undo puts the word and its card back exactly as they were, schedule included. The saved mark disappears from the rest of the app on delete and returns on Undo.
-- Empty states: with no words, "Tap any German word in a tutor reply to save it here" with a link to Ask; with no matches, "No words match your search" with a button to clear search and filters.
+- Empty states: with no words, "Tap any German word in a tutor reply to save it here" with a link to Ask; with no matches, "No words match your search" with a link to look the word up in the Dictionary (when the search is a single word) and a button to clear search and filters. The search box is labelled "Search your words" so it is not mistaken for the Dictionary.
 - **Done when:** saved words appear here and can be deleted.
 
 ### 8.5 Dictionary
-- A search box. Results show article, plural, forms, meaning, a level-appropriate note and an example, with play and save buttons.
+- A full page at `/dictionary`, titled "Dictionary" (subtitle *Wörterbuch*), opened from the labelled "Dictionary" button in the top bar (see section 9). It is a page, not a sheet: an entry has its own Save button and a tappable example sentence, which would put sheets on top of sheets. The searched word is in the URL (`?q=`), so a search can be linked and Back returns to the previous one.
+- A search box labelled "Look up a German word". A search runs when the learner submits it (Enter or the Search button), never on each keystroke. One word at a time: a phrase gets the hint "Search one word at a time. For phrases, the translator will help." English words are not translated here; they get "doesn't look like a German word" (English to German is the translator, 8.6).
+- Each result shows the article as a pill, the base form, the plural, the other forms (spelled with correct capitals), the English meaning, a level-appropriate note, an example sentence whose words are tappable, a Play button (disabled until Milestone 5, 8.10) and "Save to Collection". Saved entries show "Saved". Only the first card on the screen uses the filled button.
+- **Words that share a spelling show every meaning.** Searching *essen* or *Essen* shows both *essen* (verb, to eat) and *das Essen* (noun, food, meal), each as its own card with its own Save button, up to three entries. Capital letters in the search are ignored. A word is marked saved by its dictionary entry, so saving the verb does not mark the noun as saved.
+- **Server:** the same `/api/words/lookup` route as the Word Collector (8.3). With a sentence it returns the one entry that fits; without one (a dictionary search) it returns every entry for the spelling. The server finds the spelling in `dictionary_forms`; it answers from the cache only when every row for that spelling has `fully_searched` set, because a word first cached from a chat tap holds only the meaning that fit its sentence. Otherwise one Claude (Haiku) call returns every entry, they are cached for all users, and the spelling is marked. The 60 new lookups per hour limit applies; the typed word is not corrected, and words Claude says are not German are not cached.
 - Data comes from the `dictionary_entries` cache, filled by Claude lookups. (Later: import Wiktionary data from kaikki.org; attribute Wiktionary, CC BY-SA.)
-- **Done when:** searching "Zeitung" shows *die Zeitung, die Zeitungen*.
+- **Done when:** searching "Zeitung" shows *die Zeitung, die Zeitungen*, and searching "essen" shows both the verb and the noun.
 
 ### 8.6 Translator
 - A text box (up to about 500 characters) with a direction switch (English to German, German to English).
@@ -266,7 +270,7 @@ Five tabs (Apple's guidance is three to five): bottom navigation on phones, side
 - **Ask:** tutor chat, with the translator inside it.
 - **Practice:** Quiz me, speaking practice, and practice by weak topic.
 - **Collection:** a Words / Notes segmented switch. Words is the Wortschatz (8.4); Notes is Grammar Guide and My notes (8.7). The tab is called Collection because an A1 beginner doesn't know the word *Wortschatz* yet.
-- A top-bar search on every screen opens the dictionary. The translator is also reachable from the dictionary search.
+- A "Dictionary" button in the top bar on every screen (a book icon plus the visible word, never a bare magnifier, so it is not mistaken for searching the app) opens the Dictionary page (8.5). The translator is also reachable from the Dictionary.
 
 Interaction rules: one primary (filled) button per screen; quick tasks (word card, save note, quiz feedback) open as sheets over the current screen instead of new pages; prefer Undo to confirmation dialogs, except for deleting everything; empty states explain how to fill them ("Tap any German word in a lesson to save it here").
 

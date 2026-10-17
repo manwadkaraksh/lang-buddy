@@ -13,8 +13,15 @@ export type WordEntry = {
 
 export type LookupErrorKind = "unauthorized" | "invalid" | "rate_limited" | "busy";
 
-/** What /api/words/lookup returns. */
-export type LookupResponse = { entry: WordEntry } | { notGerman: true } | { error: LookupErrorKind };
+/**
+ * What /api/words/lookup returns: one entry for a word in a sentence, or every entry
+ * that shares the spelling for a dictionary search (no sentence).
+ */
+export type LookupResponse =
+  | { entry: WordEntry }
+  | { entries: WordEntry[] }
+  | { notGerman: true }
+  | { error: LookupErrorKind };
 
 export const LOOKUP_ERROR_COPY: Record<LookupErrorKind, string> = {
   unauthorized: "Your session has ended. Please sign in again.",

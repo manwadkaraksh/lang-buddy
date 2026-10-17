@@ -1,5 +1,6 @@
 import type { LookupResult } from "@/lib/ai/lookup-schema";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { displayForms, formsToStore, type CachedMatch } from "@/lib/words/resolve-lookup";
 import type { WordEntry } from "@/lib/words/types";
 
 // Data access for the shared dictionary cache. Uses the secret key, so server code only.
@@ -32,14 +33,22 @@ export function toWordEntry(row: EntryRow): WordEntry {
   };
 }
 
-export async function findEntriesByForm(form: string): Promise<WordEntry[]> {
+/** Every cached entry for a lowercase spelling, with whether that spelling was searched for all its meanings. */
+export async function findFormMatches(form: string): Promise<CachedMatch[]> {
   const { data, error } = await createAdminClient()
     .from("dictionary_forms")
-    .select(`dictionary_entries (${ENTRY_COLUMNS})`)
+    .select(`fully_searched, dictionary_entries (${ENTRY_COLUMNS})`)
     .eq("form", form);
   if (error) throw error;
-  const rows = (data ?? []).flatMap((r) => (r.dictionary_entries ? [r.dictionary_entries as unknown as EntryRow] : []));
-  return rows.map(toWordEntry);
+  return (data ?? []).flatMap((r) =>
+    r.dictionary_entries
+      ? [{ entry: toWordEntry(r.dictionary_entries as unknown as EntryRow), fullySearched: r.fully_searched as boolean }]
+      : [],
+  );
+}
+
+export async function findEntriesByForm(form: string): Promise<WordEntry[]> {
+  return (await findFormMatches(form)).map((match) => match.entry);
 }
 
 export async function findEntryById(id: string): Promise<WordEntry | null> {
@@ -52,8 +61,11 @@ export async function findEntryById(id: string): Promise<WordEntry | null> {
   return data ? toWordEntry(data as EntryRow) : null;
 }
 
-/** Saves a new entry (or refreshes the same lemma and part of speech) and the spellings that find it. */
-export async function storeEntry(result: LookupResult, forms: string[], userId: string): Promise<WordEntry> {
+/**
+ * Saves a new entry (or refreshes the same lemma and part of speech) and the spellings that find it.
+ * `spellings` are lowercase and only find the entry; the entry's own `forms` keep their capital letters.
+ */
+export async function storeEntry(result: LookupResult, spellings: string[], userId: string): Promise<WordEntry> {
   const admin = createAdminClient();
   const { data, error } = await admin
     .from("dictionary_entries")
@@ -64,7 +76,7 @@ export async function storeEntry(result: LookupResult, forms: string[], userId: 
         plural: result.plural,
         part_of_speech: result.partOfSpeech,
         english: result.english,
-        forms,
+        forms: displayForms(result),
         example: result.example,
         note: result.note,
         looked_up_by: userId,
@@ -78,12 +90,26 @@ export async function storeEntry(result: LookupResult, forms: string[], userId: 
   const { error: formsError } = await admin
     .from("dictionary_forms")
     .upsert(
-      forms.map((form) => ({ form, entry_id: data.id })),
+      spellings.map((form) => ({ form, entry_id: data.id })),
       { onConflict: "form,entry_id", ignoreDuplicates: true },
     );
   if (formsError) throw formsError;
 
   return toWordEntry(data as EntryRow);
+}
+
+/**
+ * Stores everything a dictionary search found, marks the typed spelling as fully searched, and
+ * returns what the cache now holds for it, so the first answer matches every later one.
+ */
+export async function storeSearchResults(results: LookupResult[], word: string, userId: string): Promise<WordEntry[]> {
+  for (const result of results) await storeEntry(result, formsToStore(word, result), userId);
+
+  const form = word.toLowerCase();
+  const { error } = await createAdminClient().from("dictionary_forms").update({ fully_searched: true }).eq("form", form);
+  if (error) throw error;
+
+  return findEntriesByForm(form);
 }
 
 /** New (uncached) lookups this learner triggered in the last hour; cache hits never count. */

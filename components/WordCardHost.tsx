@@ -2,13 +2,12 @@
 
 import { createContext, useCallback, useContext, useMemo, useRef, useState } from "react";
 import * as Popover from "@radix-ui/react-popover";
-import { toast } from "sonner";
 import { Drawer } from "vaul";
-import { deleteWord, saveWord } from "@/app/(app)/words/actions";
 import { useSavedWords } from "@/components/SavedWordsProvider";
 import { WordCard, type CardState } from "@/components/WordCard";
 import { useMediaQuery } from "@/hooks/use-media-query";
-import { LOOKUP_ERROR_COPY, type LookupResponse } from "@/lib/words/types";
+import { useSaveWord } from "@/hooks/use-save-word";
+import { fetchLookup } from "@/lib/words/lookup-client";
 
 type OpenWordArgs = {
   word: string;
@@ -33,11 +32,10 @@ export function useWordCard() {
  */
 export function WordCardHost({ children }: { children: React.ReactNode }) {
   const saved = useSavedWords();
+  const { save, isSaving, saveFailed, resetSaveFailure } = useSaveWord();
   const isDesktop = useMediaQuery("(min-width: 768px)");
   const [isOpen, setIsOpen] = useState(false);
   const [card, setCard] = useState<CardState>({ status: "loading", word: "" });
-  const [isSaving, setIsSaving] = useState(false);
-  const [saveFailed, setSaveFailed] = useState(false);
   const triggerRef = useRef<HTMLElement | null>(null);
   const lastArgs = useRef<OpenWordArgs | null>(null);
   const requestId = useRef(0);
@@ -45,33 +43,22 @@ export function WordCardHost({ children }: { children: React.ReactNode }) {
   const lookUp = useCallback(async (args: OpenWordArgs) => {
     const id = ++requestId.current;
     setCard({ status: "loading", word: args.word });
-    try {
-      const response = await fetch("/api/words/lookup", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ word: args.word, sentence: args.sentence }),
-      });
-      const data = (await response.json().catch(() => null)) as LookupResponse | null;
-      if (id !== requestId.current) return; // a newer tap replaced this one
-      if (data && "entry" in data) setCard({ status: "ready", word: args.word, entry: data.entry });
-      else if (data && "notGerman" in data) setCard({ status: "not_german", word: args.word });
-      else setCard({ status: "error", word: args.word, message: LOOKUP_ERROR_COPY[data && "error" in data ? data.error : "busy"] });
-    } catch {
-      if (id === requestId.current) {
-        setCard({ status: "error", word: args.word, message: "The connection dropped. Check your internet and try again." });
-      }
-    }
+    const outcome = await fetchLookup(args.word, args.sentence);
+    if (id !== requestId.current) return; // a newer tap replaced this one
+    if (outcome.status === "ready") setCard({ status: "ready", word: args.word, entry: outcome.entries[0] });
+    else if (outcome.status === "not_german") setCard({ status: "not_german", word: args.word });
+    else setCard({ status: "error", word: args.word, message: outcome.message });
   }, []);
 
   const openWord = useCallback(
     (args: OpenWordArgs) => {
       lastArgs.current = args;
       triggerRef.current = args.trigger;
-      setSaveFailed(false);
+      resetSaveFailure();
       setIsOpen(true);
       void lookUp(args);
     },
-    [lookUp],
+    [lookUp, resetSaveFailure],
   );
 
   const close = useCallback(() => {
@@ -81,30 +68,12 @@ export function WordCardHost({ children }: { children: React.ReactNode }) {
 
   async function handleSave() {
     if (card.status !== "ready") return;
-    const { entry, word } = card;
-    setIsSaving(true);
-    setSaveFailed(false);
-    const result = await saveWord({ entryId: entry.id, german: word, source: lastArgs.current?.source ?? "chat" });
-    setIsSaving(false);
-    if (!result.ok) {
-      setSaveFailed(true);
-      return;
-    }
-    const forms = [word, entry.lemma, ...entry.forms];
-    saved.markSaved(forms);
-    close();
-    toast("Saved", {
-      description: entry.lemma,
-      duration: 6000,
-      action: {
-        label: "Undo",
-        onClick: async () => {
-          const undone = await deleteWord(result.wordId);
-          if (undone.ok) saved.unmark(forms);
-          else toast("We couldn't undo that. You can delete the word from your Collection.");
-        },
-      },
+    const isSavedNow = await save({
+      entry: card.entry,
+      german: card.word,
+      source: lastArgs.current?.source ?? "chat",
     });
+    if (isSavedNow) close();
   }
 
   function returnFocus(event: Event) {
@@ -113,7 +82,8 @@ export function WordCardHost({ children }: { children: React.ReactNode }) {
     if (trigger?.isConnected) trigger.focus();
   }
 
-  const isCardSaved = card.status === "ready" && (saved.isSaved(card.entry.lemma) || saved.isSaved(card.word));
+  // By entry, not spelling, so saving essen (verb) does not mark Essen (noun) as saved.
+  const isCardSaved = card.status === "ready" && saved.isEntrySaved(card.entry.id);
   const content = (
     <WordCard
       state={card}

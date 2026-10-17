@@ -11,8 +11,17 @@ import { sentenceAround, tokenize } from "@/lib/words/tokenize";
  * German text where every word is a real button that opens the word card.
  * Saved words get a small mark and are announced as saved.
  * `context` is the longer text the words came from, used to find the sentence for the lookup.
+ * `source` is where the text is shown, so a saved word is filed under the right category.
  */
-export function TappableText({ text, context = text }: { text: string; context?: string }) {
+export function TappableText({
+  text,
+  context = text,
+  source = "chat",
+}: {
+  text: string;
+  context?: string;
+  source?: "chat" | "lesson" | "dictionary" | "translator";
+}) {
   const openWord = useWordCard();
   const saved = useSavedWords();
 
@@ -30,6 +39,7 @@ export function TappableText({ text, context = text }: { text: string; context?:
                 word: token.text,
                 sentence: sentenceAround(context, token.text, MAX_CONTEXT_CHARS),
                 trigger: event.currentTarget,
+                source,
               })
             }
             // Generous vertical padding gives a bigger tap area than the line of text itself.

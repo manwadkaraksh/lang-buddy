@@ -1,15 +1,22 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
-import { LookupFailedError, lookupWord } from "@/lib/ai/lookup-word";
+import { LookupFailedError, lookupWord, lookupWordEntries } from "@/lib/ai/lookup-word";
 import { createClient } from "@/lib/supabase/server";
 import { logger } from "@/lib/logger";
 import { LOOKUPS_PER_HOUR, MAX_CONTEXT_CHARS, MAX_WORD_CHARS } from "@/lib/words/config";
-import { countLookupsLastHour, findEntriesByForm, storeEntry } from "@/lib/words/dictionary";
-import { resolveLookup } from "@/lib/words/resolve-lookup";
+import {
+  countLookupsLastHour,
+  findEntriesByForm,
+  findFormMatches,
+  storeEntry,
+  storeSearchResults,
+} from "@/lib/words/dictionary";
+import { isSingleWord } from "@/lib/words/dictionary-search";
+import { resolveLookup, resolveSearch } from "@/lib/words/resolve-lookup";
 import type { LookupErrorKind, LookupResponse } from "@/lib/words/types";
 
 const bodySchema = z.object({
-  word: z.string().trim().min(1).max(MAX_WORD_CHARS),
+  word: z.string().trim().min(1).max(MAX_WORD_CHARS).refine(isSingleWord),
   sentence: z.string().trim().max(MAX_CONTEXT_CHARS).default(""),
 });
 
@@ -24,6 +31,9 @@ function fail(error: LookupErrorKind, status: number) {
 /**
  * POST /api/words/lookup. Cache first; Claude (Haiku) only on a miss, and the
  * answer is cached for every learner. The user id comes from the session.
+ *
+ * With a sentence (a tapped word) it returns the one entry that fits the sentence.
+ * Without one (a dictionary search) it returns every entry that shares the spelling.
  */
 export async function POST(request: Request) {
   const supabase = await createClient();
@@ -36,15 +46,31 @@ export async function POST(request: Request) {
   if (!parsed.success) return fail("invalid", 400);
   const { word, sentence } = parsed.data;
 
+  // Only a real Claude call counts towards the hourly limit.
+  async function assertUnderLimit(userId: string) {
+    if ((await countLookupsLastHour(userId)) >= LOOKUPS_PER_HOUR) throw new RateLimitedError();
+  }
+
   try {
     const { data: profile } = await supabase.from("profiles").select("level").eq("id", user.id).maybeSingle();
     const level = profile?.level ?? "A1";
 
+    if (sentence === "") {
+      const searched = await resolveSearch(word, {
+        findCached: findFormMatches,
+        askClaude: async (w) => {
+          await assertUnderLimit(user.id);
+          return lookupWordEntries({ word: w, level });
+        },
+        store: (results, w) => storeSearchResults(results, w, user.id),
+      });
+      return "notGerman" in searched ? respond({ notGerman: true }) : respond({ entries: searched.entries });
+    }
+
     const resolved = await resolveLookup(word, sentence, {
       findCached: findEntriesByForm,
       askClaude: async (w, s) => {
-        // Only a real Claude call counts towards the hourly limit.
-        if ((await countLookupsLastHour(user.id)) >= LOOKUPS_PER_HOUR) throw new RateLimitedError();
+        await assertUnderLimit(user.id);
         return lookupWord({ word: w, sentence: s, level });
       },
       store: (result, forms) => storeEntry(result, forms, user.id),

@@ -5,32 +5,52 @@ import { createContext, useCallback, useContext, useMemo, useState } from "react
 type SavedWords = {
   /** True if this spelling belongs to a word the learner has saved. */
   isSaved: (form: string) => boolean;
-  markSaved: (forms: string[]) => void;
-  unmark: (forms: string[]) => void;
+  /** True if this exact dictionary entry is saved. Unlike a spelling, it tells essen (verb) from Essen (noun). */
+  isEntrySaved: (entryId: string) => boolean;
+  markSaved: (forms: string[], entryId?: string | null) => void;
+  unmark: (forms: string[], entryId?: string | null) => void;
 };
 
 const SavedWordsContext = createContext<SavedWords | null>(null);
 
-/** Holds every spelling of the learner's saved words so they can be marked wherever they appear. */
-export function SavedWordsProvider({ initialForms, children }: { initialForms: string[]; children: React.ReactNode }) {
+/** Holds every spelling and dictionary entry of the learner's saved words so they can be marked wherever they appear. */
+export function SavedWordsProvider({
+  initialForms,
+  initialEntryIds,
+  children,
+}: {
+  initialForms: string[];
+  initialEntryIds: string[];
+  children: React.ReactNode;
+}) {
   const [forms, setForms] = useState(() => new Set(initialForms));
+  const [entryIds, setEntryIds] = useState(() => new Set(initialEntryIds));
 
   const isSaved = useCallback((form: string) => forms.has(form.toLowerCase()), [forms]);
-  const markSaved = useCallback(
-    (added: string[]) => setForms((prev) => new Set([...prev, ...added.map((f) => f.toLowerCase())])),
-    [],
-  );
-  const unmark = useCallback(
-    (removed: string[]) =>
-      setForms((prev) => {
+  const isEntrySaved = useCallback((entryId: string) => entryIds.has(entryId), [entryIds]);
+  const markSaved = useCallback((added: string[], entryId?: string | null) => {
+    setForms((prev) => new Set([...prev, ...added.map((f) => f.toLowerCase())]));
+    if (entryId) setEntryIds((prev) => new Set(prev).add(entryId));
+  }, []);
+  const unmark = useCallback((removed: string[], entryId?: string | null) => {
+    setForms((prev) => {
+      const next = new Set(prev);
+      for (const form of removed) next.delete(form.toLowerCase());
+      return next;
+    });
+    if (entryId) {
+      setEntryIds((prev) => {
         const next = new Set(prev);
-        for (const form of removed) next.delete(form.toLowerCase());
+        next.delete(entryId);
         return next;
-      }),
-    [],
-  );
+      });
+    }
+  }, []);
 
-  const value = useMemo(() => ({ isSaved, markSaved, unmark }), [isSaved, markSaved, unmark]);
+  const value = useMemo(
+    () => ({ isSaved, isEntrySaved, markSaved, unmark }),
+    [isSaved, isEntrySaved, markSaved, unmark],
+  );
   return <SavedWordsContext.Provider value={value}>{children}</SavedWordsContext.Provider>;
 }
 

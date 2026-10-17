@@ -1,0 +1,147 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import { Search } from "lucide-react";
+import { DictionaryEntryCard } from "@/components/DictionaryEntryCard";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { MAX_WORD_CHARS } from "@/lib/words/config";
+import { isSingleWord } from "@/lib/words/dictionary-search";
+import { fetchLookup, type LookupOutcome } from "@/lib/words/lookup-client";
+
+type Result = { query: string; attempt: number; outcome: LookupOutcome };
+
+/**
+ * The Dictionary page. The searched word lives in the URL (?q=), so a search can be linked and
+ * Back returns to the previous one. A search runs on submit only, never per keystroke.
+ */
+export function DictionaryView({ query }: { query: string }) {
+  const router = useRouter();
+  const [text, setText] = useState(query);
+  const [seenQuery, setSeenQuery] = useState(query);
+  const [attempt, setAttempt] = useState(0);
+  const [result, setResult] = useState<Result | null>(null);
+
+  // Back and Forward change the URL without touching the input, so keep the two in step.
+  if (seenQuery !== query) {
+    setSeenQuery(query);
+    setText(query);
+  }
+
+  const canSearch = query !== "" && query.length <= MAX_WORD_CHARS && isSingleWord(query);
+  const outcome = result && result.query === query && result.attempt === attempt ? result.outcome : null;
+  const isLoading = canSearch && outcome === null;
+
+  useEffect(() => {
+    if (!canSearch) return;
+    let isCurrent = true;
+    void fetchLookup(query).then((found) => {
+      if (isCurrent) setResult({ query, attempt, outcome: found });
+    });
+    return () => {
+      isCurrent = false;
+    };
+  }, [canSearch, query, attempt]);
+
+  function handleSubmit(event: React.FormEvent) {
+    event.preventDefault();
+    const next = text.trim();
+    if (!next) return;
+    if (next === query) setAttempt((n) => n + 1);
+    else router.push(`/dictionary?q=${encodeURIComponent(next)}`);
+  }
+
+  return (
+    <section className="max-w-2xl space-y-4">
+      <div>
+        <h1 className="font-german text-title-lg">Dictionary</h1>
+        <p className="text-ink-2">
+          <span lang="de">Wörterbuch</span>
+        </p>
+      </div>
+
+      <form role="search" aria-label="Dictionary" onSubmit={handleSubmit} className="space-y-2">
+        <Label htmlFor="dictionary-search">Look up a German word</Label>
+        <div className="flex gap-2">
+          <Input
+            id="dictionary-search"
+            type="search"
+            lang="de"
+            autoComplete="off"
+            autoCapitalize="off"
+            autoCorrect="off"
+            spellCheck={false}
+            enterKeyHint="search"
+            maxLength={MAX_WORD_CHARS}
+            value={text}
+            onChange={(event) => setText(event.target.value)}
+            placeholder="For example Zeitung"
+          />
+          <Button type="submit" variant="outline">
+            <Search aria-hidden /> Search
+          </Button>
+        </div>
+      </form>
+
+      <div aria-live="polite" aria-busy={isLoading} className="space-y-3">
+        {query === "" && (
+          <p className="text-ink-2">
+            Type a German word to see its article, plural, meaning and an example. Then save it to your Collection.
+          </p>
+        )}
+
+        {query !== "" && !canSearch && (
+          <p>Search one word at a time. For phrases, the translator will help.</p>
+        )}
+
+        {isLoading && (
+          <div className="space-y-3 rounded-lg border bg-surface p-4">
+            <p className="text-ink-2">Looking up &ldquo;{query}&rdquo;…</p>
+            <div aria-hidden className="space-y-2 motion-safe:animate-pulse">
+              <div className="h-6 w-1/2 rounded-md bg-line" />
+              <div className="h-4 w-3/4 rounded-md bg-line" />
+              <div className="h-4 w-2/3 rounded-md bg-line" />
+            </div>
+          </div>
+        )}
+
+        {outcome?.status === "not_german" && (
+          <p>
+            &ldquo;{query}&rdquo; doesn&apos;t look like a German word. Check the spelling, or use the translator to
+            find the German for an English word.
+          </p>
+        )}
+
+        {outcome?.status === "error" && (
+          <div className="space-y-2">
+            <p>{outcome.message}</p>
+            <Button type="button" variant="outline" onClick={() => setAttempt((n) => n + 1)}>
+              Try again
+            </Button>
+          </div>
+        )}
+
+        {outcome?.status === "ready" && (
+          <>
+            <p className="text-ink-2">
+              {outcome.entries.length === 1
+                ? "1 entry for "
+                : `${outcome.entries.length} entries for `}
+              <span lang="de">&ldquo;{query}&rdquo;</span>
+              {outcome.entries.length > 1 && ". More than one word is spelled this way."}
+            </p>
+            <ul className="space-y-3">
+              {outcome.entries.map((entry, index) => (
+                <li key={entry.id}>
+                  <DictionaryEntryCard entry={entry} isPrimary={index === 0} />
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </div>
+    </section>
+  );
+}

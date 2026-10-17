@@ -1,17 +1,32 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Search } from "lucide-react";
 import { DictionaryEntryCard } from "@/components/DictionaryEntryCard";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { MAX_TRANSLATE_CHARS, type Direction } from "@/lib/translator/config";
 import { MAX_WORD_CHARS } from "@/lib/words/config";
 import { isSingleWord } from "@/lib/words/dictionary-search";
 import { fetchLookup, type LookupOutcome } from "@/lib/words/lookup-client";
 
 type Result = { query: string; attempt: number; outcome: LookupOutcome };
+
+/** A link to the Translator in Ask with the text filled in. Nothing is sent until the learner presses Translate. */
+function TranslatorLink({ text, direction, children }: { text: string; direction: Direction; children: React.ReactNode }) {
+  const params = new URLSearchParams({ view: "translator", dir: direction, text: text.slice(0, MAX_TRANSLATE_CHARS) });
+  return (
+    <Link
+      href={`/ask?${params.toString()}`}
+      className="flex min-h-11 items-center text-senf-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+    >
+      {children}
+    </Link>
+  );
+}
 
 /**
  * The Dictionary page. The searched word lives in the URL (?q=), so a search can be linked and
@@ -93,7 +108,12 @@ export function DictionaryView({ query }: { query: string }) {
         )}
 
         {query !== "" && !canSearch && (
-          <p>Search one word at a time. For phrases, the translator will help.</p>
+          <div className="space-y-1">
+            <p>Search one word at a time. For phrases, the translator will help.</p>
+            <TranslatorLink text={query} direction="de-en">
+              Translate this phrase
+            </TranslatorLink>
+          </div>
         )}
 
         {isLoading && (
@@ -108,10 +128,15 @@ export function DictionaryView({ query }: { query: string }) {
         )}
 
         {outcome?.status === "not_german" && (
-          <p>
-            &ldquo;{query}&rdquo; doesn&apos;t look like a German word. Check the spelling, or use the translator to
-            find the German for an English word.
-          </p>
+          <div className="space-y-1">
+            <p>
+              &ldquo;{query}&rdquo; doesn&apos;t look like a German word. Check the spelling, or use the translator to
+              find the German for an English word.
+            </p>
+            <TranslatorLink text={query} direction="en-de">
+              Translate &ldquo;{query}&rdquo; to German
+            </TranslatorLink>
+          </div>
         )}
 
         {outcome?.status === "error" && (

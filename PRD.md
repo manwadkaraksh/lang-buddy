@@ -82,7 +82,7 @@ Put all Claude calls in one module, `lib/ai/`, with one function per job, so mod
 | Tutor chat | `claude-opus-5-5` | Streaming text, plus optional `suggest_note` tool calls |
 | Word lookup (Word Collector and dictionary) | `claude-haiku-5-5` | Structured output (JSON schema) |
 | Quiz question writing | `claude-haiku-5-5` | Structured output (JSON schema) |
-| Translator | `claude-haiku-5-5` | Structured output: translation, word-by-word breakdown, grammar point |
+| Translator | `claude-haiku-5-5` | Structured output: status and the translation only |
 | Lesson converter (quiz parsing, build-time only) | `claude-haiku-5-5` | Structured output |
 | Chat topic tagging (6.2) | `claude-haiku-5-5` | Structured output: one topic or none |
 
@@ -135,6 +135,7 @@ All user-owned tables have `user_id` referencing `auth.users`, Row Level Securit
 | `dictionary_entries` | Cached lookups shared by all users | `id`, `lemma`, `article`, `plural`, `part_of_speech`, `english`, `forms` (jsonb; the other spellings with correct capitals, such as Zeitung, Zeitungen), `example`, `note`, `source`, `looked_up_by` (who triggered the Claude call; used for the rate limit), `created_at`; unique on lemma and part of speech |
 | `dictionary_forms` | Finds an entry from any spelling a learner taps, so repeat taps never call Claude | `form` (lowercase), `entry_id`, `fully_searched` (true once a dictionary search has looked for every meaning of this spelling) |
 | `chat_messages` | Tutor chat history | `id`, `user_id`, `conversation_id`, `role`, `content`, `is_off_topic`, `created_at` |
+| `translator_requests` | Counts translator requests for the hourly limit (8.6); stores no text | `id`, `user_id`, `direction` ('de-en', 'en-de'), `created_at`; rows deleted after a day |
 | `chat_topic_events` | One row per tutor question, with its topic and no text; feeds weak-spot logic (6.2) | `id`, `user_id`, `topic`, `created_at` |
 
 Use Supabase migrations (SQL files under `supabase/migrations/`) for every schema change.
@@ -188,7 +189,7 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 
 ### 8.5 Dictionary
 - A full page at `/dictionary`, titled "Dictionary" (subtitle *Wörterbuch*), opened from the labelled "Dictionary" button in the top bar (see section 9). It is a page, not a sheet: an entry has its own Save button and a tappable example sentence, which would put sheets on top of sheets. The searched word is in the URL (`?q=`), so a search can be linked and Back returns to the previous one.
-- A search box labelled "Look up a German word". A search runs when the learner submits it (Enter or the Search button), never on each keystroke. One word at a time: a phrase gets the hint "Search one word at a time. For phrases, the translator will help." English words are not translated here; they get "doesn't look like a German word" (English to German is the translator, 8.6).
+- A search box labelled "Look up a German word". A search runs when the learner submits it (Enter or the Search button), never on each keystroke. One word at a time: a phrase gets the hint "Search one word at a time. For phrases, the translator will help." with a link to the Translator (8.6). English words are not translated here; they get "doesn't look like a German word" (English to German is the translator, 8.6).
 - Each result shows the article as a pill, the base form, the plural, the other forms (spelled with correct capitals), the English meaning, a level-appropriate note, an example sentence whose words are tappable, a Play button (disabled until Milestone 5, 8.10) and "Save to Collection". Saved entries show "Saved". Only the first card on the screen uses the filled button.
 - **Words that share a spelling show every meaning.** Searching *essen* or *Essen* shows both *essen* (verb, to eat) and *das Essen* (noun, food, meal), each as its own card with its own Save button, up to three entries. Capital letters in the search are ignored. A word is marked saved by its dictionary entry, so saving the verb does not mark the noun as saved.
 - **Server:** the same `/api/words/lookup` route as the Word Collector (8.3). With a sentence it returns the one entry that fits; without one (a dictionary search) it returns every entry for the spelling. The server finds the spelling in `dictionary_forms`; it answers from the cache only when every row for that spelling has `fully_searched` set, because a word first cached from a chat tap holds only the meaning that fit its sentence. Otherwise one Claude (Haiku) call returns every entry, they are cached for all users, and the spelling is marked. The 60 new lookups per hour limit applies; the typed word is not corrected, and words Claude says are not German are not cached.
@@ -196,8 +197,12 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - **Done when:** searching "Zeitung" shows *die Zeitung, die Zeitungen*, and searching "essen" shows both the verb and the noun.
 
 ### 8.6 Translator
-- A text box (up to about 500 characters) with a direction switch (English to German, German to English).
-- Returns the translation, a word-by-word breakdown and the grammar point. Every German word is tappable.
+- Lives in the Ask tab as the second view of a **Chat | Translator** switch (`/ask?view=translator`). It sits beside the chat because the chat can also translate a pasted sentence; the Translator is the quick, cheap and predictable path (fixed two-box layout, German output tappable), and the chat is for follow-up questions.
+- Laid out like Google Translate: two boxes side by side on desktop (stacked on phones) with an arrow button between them. The left box is the text to translate (up to 500 characters, with a counter) and is labelled with its language; the right box shows the translation and nothing else (no word-by-word breakdown and no grammar notes, which the chat is for). The arrow button swaps the two languages (accessible name "Swap languages"); if a translation is on screen it becomes the new source text. German → English is the default, since the common need is understanding a sentence from class.
+- When the translation is German it is tappable and opens the usual word card (8.3); words saved from here are filed under "Translator". An English result is plain text.
+- **Server:** `POST /api/translate`, one structured Claude (Haiku) call (`client.messages.parse` with a JSON schema, low effort), not streamed, with a loading placeholder inside the result box. The text is wrapped in tags and treated as data, never instructions. Claude returns a `status`: `ok`, `wrong_language` (for example English pasted with German to English chosen: the screen offers "Translate from English instead") or `unusable` (gibberish; "We couldn't translate that"). Nothing is cached and no text is stored.
+- **Limit:** 30 translations per learner per hour, counted from `translator_requests` (a row with `user_id`, `direction` and `created_at` and no text, deleted after a day). A failed translation removes its own row, so it does not use up the allowance.
+- The Dictionary links here with the text filled in (not sent until the learner presses Translate): the phrase hint offers "Translate this phrase" (German → English) and the "doesn't look like a German word" message offers "Translate to German" (English → German).
 - **Done when:** both directions work and words can be saved from the result.
 
 ### 8.7 Notes (Grammar Guide and My notes)
@@ -267,7 +272,7 @@ Five tabs (Apple's guidance is three to five): bottom navigation on phones, side
 
 - **Today** (the home screen, opens first; this is what makes the app more than a chat box). Top to bottom: a one-sentence teacher insight from the weak-topic logic in 8.12 (for example "You're mixing up *die* and *der* on words ending in *-ung*. They're always *die*. Five minutes on that would help most."), with a button to practise it; the next lesson to continue, with the only filled primary button on the screen; words due for review, shown with a time estimate ("6 words, about 3 min"); one optional speaking exercise that can be skipped without penalty; and a progress summary card (streak plus weekly goal) that opens the Progress screen.
 - **Learn:** the course map.
-- **Ask:** tutor chat, with the translator inside it.
+- **Ask:** a Chat / Translator switch: the tutor chat (8.2) and the translator (8.6).
 - **Practice:** Quiz me, speaking practice, and practice by weak topic.
 - **Collection:** a Words / Notes segmented switch. Words is the Wortschatz (8.4); Notes is Grammar Guide and My notes (8.7). The tab is called Collection because an A1 beginner doesn't know the word *Wortschatz* yet.
 - A "Dictionary" button in the top bar on every screen (a book icon plus the visible word, never a bare magnifier, so it is not mistaken for searching the app) opens the Dictionary page (8.5). The translator is also reachable from the Dictionary.
@@ -315,7 +320,7 @@ Calm, warm, grown-up, mobile first, light and dark mode. Use shadcn/ui component
 
 ## 10. Non-functional requirements
 
-- **Security:** Row Level Security on every table; secret keys only on the server; rate-limit AI routes per user (for example 30 tutor messages per hour) to protect costs.
+- **Security:** Row Level Security on every table; secret keys only on the server; rate-limit AI routes per user (30 tutor messages, 30 translations and 60 new dictionary lookups per hour) to protect costs.
 - **Performance:** cache dictionary lookups and audio; stream chat.
 - **Accessibility:** keyboard usable, labelled buttons, good contrast.
 - **Cost logging:** log Claude token usage and Azure characters per request in development.

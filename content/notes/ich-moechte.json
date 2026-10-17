@@ -1,0 +1,22 @@
+{
+  "key": "ich-moechte",
+  "title": "ich möchte: saying what you would like",
+  "topic": "Verbs",
+  "rule": "Use ich möchte (I would like) to order or ask politely. Add a noun, or a second verb in the infinitive at the end of the sentence.",
+  "body": "**möchte**: ich möchte, du möchtest, er/sie/es möchte, wir möchten, ihr möchtet, sie/Sie möchten\n\n- With a noun: *Ich möchte einen Kaffee.*\n- With a second verb, which goes to the end: *Ich möchte Deutsch lernen.*\n\nTo say you like something in general, use *mögen*: *Ich mag Kaffee.*",
+  "examples": [
+    {
+      "german": "Ich möchte einen Kaffee, bitte.",
+      "english": "I would like a coffee, please."
+    },
+    {
+      "german": "Ich möchte Deutsch lernen.",
+      "english": "I would like to learn German."
+    },
+    {
+      "german": "Möchten Sie etwas trinken?",
+      "english": "Would you like something to drink?"
+    }
+  ],
+  "exceptions": "The singular forms ich möchte and er möchte have no ending, unlike regular verbs (ich lerne, er lernt)."
+}

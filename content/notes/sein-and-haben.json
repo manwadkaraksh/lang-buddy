@@ -1,0 +1,26 @@
+{
+  "key": "sein-and-haben",
+  "title": "sein and haben",
+  "topic": "Verbs",
+  "rule": "sein (to be) and haben (to have) are irregular. Learn all their forms first, because you need them in almost every conversation.",
+  "body": "**sein**: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind\n\n**haben**: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben\n\nNotice that *du hast* and *er hat* lose the b of haben.",
+  "examples": [
+    {
+      "german": "Ich bin müde.",
+      "english": "I am tired."
+    },
+    {
+      "german": "Du bist nett.",
+      "english": "You are nice."
+    },
+    {
+      "german": "Sie hat einen Hund.",
+      "english": "She has a dog."
+    },
+    {
+      "german": "Wir haben Hunger.",
+      "english": "We are hungry."
+    }
+  ],
+  "exceptions": "Neither verb follows the regular pattern of -e, -st, -t, -en, -t, -en, so they cannot be worked out from the infinitive."
+}

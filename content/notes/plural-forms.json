@@ -1,0 +1,22 @@
+{
+  "key": "plural-forms",
+  "title": "Making plurals",
+  "topic": "Plurals",
+  "rule": "German has several plural endings, so learn the plural together with each noun. In the plural the article is always die.",
+  "body": "The common patterns:\n\n- add **-e**: der Tisch → die Tische\n- add **-n or -en**: die Lampe → die Lampen, die Frau → die Frauen\n- add **-er** (and an umlaut when possible): das Kind → die Kinder, das Buch → die Bücher\n- add an **umlaut** only: der Apfel → die Äpfel\n- **no change**: der Lehrer → die Lehrer\n- add **-s**: das Auto → die Autos\n\nMost feminine nouns take **-n or -en**, which makes them the easiest group.",
+  "examples": [
+    {
+      "german": "Ich habe zwei Bücher.",
+      "english": "I have two books."
+    },
+    {
+      "german": "Die Kinder spielen.",
+      "english": "The children are playing."
+    },
+    {
+      "german": "Wir haben drei Autos.",
+      "english": "We have three cars."
+    }
+  ],
+  "exceptions": "These are tendencies, not laws. A few feminine nouns change their vowel instead: die Mutter → die Mütter, die Hand → die Hände."
+}

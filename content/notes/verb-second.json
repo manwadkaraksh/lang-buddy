@@ -1,0 +1,26 @@
+{
+  "key": "verb-second",
+  "title": "The verb comes second",
+  "topic": "Word order",
+  "rule": "In a statement, the conjugated verb is always the second element. The first place can hold the subject or something else.",
+  "body": "You can start the sentence with the subject or with another element, such as a time. The verb stays in second place, and the subject then moves after it.\n\nQuestions work differently:\n\n- **Yes/no questions** start with the verb: *Lernst du Deutsch?*\n- **Question words** come first, then the verb: *Was lernst du?*",
+  "examples": [
+    {
+      "german": "Ich lerne heute Deutsch.",
+      "english": "I am learning German today."
+    },
+    {
+      "german": "Heute lerne ich Deutsch.",
+      "english": "Today I am learning German."
+    },
+    {
+      "german": "Am Montag gehe ich schwimmen.",
+      "english": "On Monday I go swimming."
+    },
+    {
+      "german": "Lernst du Deutsch?",
+      "english": "Are you learning German?"
+    }
+  ],
+  "exceptions": "\"Second\" means second element, not second word. \"Am Montag\" is one element, so the verb follows it directly."
+}

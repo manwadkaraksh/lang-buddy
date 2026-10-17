@@ -1,6 +1,8 @@
-import { ComingSoon } from "@/components/coming-soon";
+import { GuideView } from "@/components/GuideView";
+import { MyNotesView } from "@/components/MyNotesView";
 import { ViewSwitch } from "@/components/ViewSwitch";
 import { WordsView } from "@/components/WordsView";
+import { getBookmarkedIds, getGuideNotes, getMyNotes, parseTopic } from "@/lib/notes/notes";
 import { createClient } from "@/lib/supabase/server";
 import { getSavedWords } from "@/lib/words/saved-words";
 
@@ -11,22 +13,47 @@ const VIEWS = [
   { id: "notes", label: "Notes" },
 ] as const;
 
+const NOTE_TABS = [
+  { id: "guide", label: "Grammar Guide" },
+  { id: "mine", label: "My notes" },
+] as const;
+
 export default async function Page({
   searchParams,
 }: {
-  searchParams: Promise<{ view?: string }>;
+  searchParams: Promise<{ view?: string; tab?: string; q?: string; topic?: string }>;
 }) {
-  const { view } = await searchParams;
+  const { view, tab, q, topic } = await searchParams;
   const current = view === "notes" ? "notes" : "words";
-  const words = current === "words" ? await getSavedWords(await createClient()) : [];
+  const noteTab = tab === "mine" ? "mine" : "guide";
+  const supabase = await createClient();
 
   return (
     <div className="max-w-2xl space-y-6">
       <ViewSwitch label="Collection view" basePath="/collection" views={VIEWS} current={current} />
       {current === "words" ? (
-        <WordsView initialWords={words} />
+        <WordsView initialWords={await getSavedWords(supabase)} />
       ) : (
-        <ComingSoon title="Notes" subtitle="Grammar Guide and My notes" milestone={2} />
+        <div className="space-y-4">
+          <ViewSwitch
+            label="Notes view"
+            basePath="/collection"
+            views={NOTE_TABS}
+            current={noteTab}
+            param="tab"
+            params={{ view: "notes" }}
+          />
+          {noteTab === "guide" ? (
+            <GuideView
+              notes={await getGuideNotes(supabase, { query: (q ?? "").slice(0, 200), topic: parseTopic(topic) })}
+              bookmarkedIds={await getBookmarkedIds(supabase)}
+              query={(q ?? "").slice(0, 200)}
+              topic={parseTopic(topic)}
+            />
+          ) : (
+            <MyNotesView initialNotes={await getMyNotes(supabase)} />
+          )}
+        </div>
       )}
     </div>
   );

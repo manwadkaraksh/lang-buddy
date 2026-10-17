@@ -1,0 +1,26 @@
+{
+  "key": "dative-case",
+  "title": "The dative: who receives something",
+  "topic": "Cases",
+  "rule": "The dative marks the indirect object (who receives something) and follows certain prepositions and verbs: dem, der, dem, den.",
+  "body": "In \"I give the man the book\", the man receives the book, so he is in the dative, and the book is in the accusative.\n\n- masculine: **dem** / einem\n- neuter: **dem** / einem\n- feminine: **der** / einer\n- plural: **den** (and the noun adds -n)\n\nThese prepositions are always followed by the dative: **mit, nach, bei, von, zu, aus, seit**.\n\nA few verbs also take the dative: **helfen, danken, gefallen**.",
+  "examples": [
+    {
+      "german": "Ich gebe dem Mann das Buch.",
+      "english": "I give the man the book."
+    },
+    {
+      "german": "Ich fahre mit dem Bus.",
+      "english": "I go by bus."
+    },
+    {
+      "german": "Ich helfe der Frau.",
+      "english": "I help the woman."
+    },
+    {
+      "german": "Er spielt mit den Kindern.",
+      "english": "He plays with the children."
+    }
+  ],
+  "exceptions": "In the dative plural the noun adds -n (den Kindern), unless the plural already ends in -n or -s (den Frauen, den Autos)."
+}

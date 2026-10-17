@@ -128,7 +128,7 @@ All user-owned tables have `user_id` referencing `auth.users`, Row Level Securit
 | `lesson_progress` | Progress per learner per lesson | `user_id`, `lesson_id`, `current_block`, `quiz_score`, `completed_at` |
 | `words` | The learner's Wortschatz | `id`, `user_id`, `entry_id` (the dictionary entry it was copied from), `german` (the spelling tapped), `lemma`, `article`, `plural`, `part_of_speech`, `english`, `example`, `source` ('chat', 'lesson', 'dictionary', 'translator'), `created_at`; one row per learner, lemma and part of speech |
 | `reviews` | FSRS schedule per saved word | `word_id`, `user_id`, FSRS card fields (`due`, `stability`, `difficulty`, `elapsed_days`, `scheduled_days`, `learning_steps`, `reps`, `lapses`, `state`, `last_review`) |
-| `notes` | System and personal notes | `id`, `owner_id` (null = system note), `title`, `rule`, `body` (markdown), `examples` (jsonb), `exceptions`, `topic`, `level`, `tags` (text[]), `source` ('system', 'chat', 'lesson', 'manual'), `lesson_id`, `search` (tsvector), `created_at` |
+| `notes` | System and personal notes | `id`, `owner_id` (null = system note), `title`, `rule`, `body` (markdown), `examples` (jsonb), `exceptions`, `topic`, `level`, `tags` (text[]), `source` ('system', 'chat', 'lesson', 'manual'), `lesson_id`, `seed_key` (stable key of a system note, used by the seed script), `search` (tsvector, generated), `created_at`, `updated_at` |
 | `saved_notes` | Bookmarks of system notes | `user_id`, `note_id`, `created_at` |
 | `quiz_attempts` | Every quiz answer | `id`, `user_id`, `word_id` or `note_id` or `lesson_id`, `question_type`, `topic` (one of the note topics: Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other; used to find weak spots), `correct`, `answered_at` |
 | `speaking_attempts` | Every pronunciation try | `id`, `user_id`, `reference_text`, `accuracy`, `fluency`, `completeness`, `pron_score`, `flagged_words` (jsonb), `created_at` |
@@ -206,12 +206,14 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - **Done when:** both directions work and words can be saved from the result.
 
 ### 8.7 Notes (Grammar Guide and My notes)
-- Lives in the Collection tab as the Notes view (see section 9).
-- A Notes screen with two tabs: Grammar Guide (system notes) and My notes (personal notes and bookmarked system notes), plus search and topic filters (Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other).
-- A note card shows the rule in one line, the body, examples with play buttons, exceptions, and buttons: Save (for system notes), Edit and Delete (for personal notes), Quiz me.
-- Learners can create a personal note by hand.
-- Chat suggestions work as described in 6.1.
-- System notes are seeded from files in `content/notes/` (one JSON or Markdown file per note), written from the course's Watch out lists and rule boxes. Rules must be honest: say "almost always" where there are exceptions, and list the exceptions.
+- Lives in the Collection tab as the Notes view (`/collection?view=notes`, see section 9). Under the Words | Notes switch is a second switch, **Grammar Guide | My notes** (`&tab=guide` or `&tab=mine`).
+- **Grammar Guide** (system notes, the same for every learner): a search box and a topic dropdown (Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other). A search runs when submitted (Enter or the Search button) and is kept in the URL (`?q=`, `?topic=`). It is a Postgres full-text search (`simple` configuration, because notes mix English and German): any word counts, a word also matches longer forms, and common words ("how", "the") are ignored. Best matches come first.
+- **My notes:** the learner's own notes plus the Grammar Guide notes they bookmarked (labelled "Grammar Guide"), newest first, with a search box and topic dropdown that filter in the browser. A **New note** button (the one filled button) opens a sheet (bottom sheet on phones, side panel on desktop) with title, the rule in one line, topic, details (Markdown), up to 5 German examples with their English, and exceptions. Edit opens the same sheet.
+- A note card shows the topic, title, the rule in one line, the body (Markdown; links and HTML are not rendered), examples (tappable German, with a Play button that waits for Milestone 5), exceptions ("Watch out"), and buttons: **Bookmark** (Grammar Guide notes; a toggle), **Edit** and **Delete** (personal notes), **Remove bookmark** (bookmarked notes in My notes), and **Quiz me** (disabled until the quiz in 8.8). Delete shows a toast with Undo. Words saved from a note's examples are filed under "Lesson".
+- Empty states teach: "Bookmark a Grammar Guide note, or write your own."
+- Limits: title 80 characters, rule 200, details 2000, exceptions 500, 5 examples of 200 characters each. A learner can only write personal notes; system notes are written only by the seed script (secret key).
+- Chat suggestions work as described in 6.1 (built after the Notes view).
+- System notes are seeded from files in `content/notes/` (one JSON file per note: `key`, `title`, `topic`, `rule`, `body`, `examples`, `exceptions`) with `npm run seed:notes`, which upserts by `key` and is safe to run again. Until the course arrives (Milestone 4) there are 11 starter notes. Rules must be honest: say "almost always" where there are exceptions, and list the exceptions.
 - **Done when:** a learner can browse system notes, bookmark one, accept a chat suggestion, and write their own note.
 
 ### 8.8 Adaptive Quiz Generator
@@ -274,7 +276,7 @@ Five tabs (Apple's guidance is three to five): bottom navigation on phones, side
 - **Learn:** the course map.
 - **Ask:** a Chat / Translator switch: the tutor chat (8.2) and the translator (8.6).
 - **Practice:** Quiz me, speaking practice, and practice by weak topic.
-- **Collection:** a Words / Notes segmented switch. Words is the Wortschatz (8.4); Notes is Grammar Guide and My notes (8.7). The tab is called Collection because an A1 beginner doesn't know the word *Wortschatz* yet.
+- **Collection:** a Words / Notes segmented switch. Words is the Wortschatz (8.4); Notes has a second Grammar Guide / My notes switch (8.7). The tab is called Collection because an A1 beginner doesn't know the word *Wortschatz* yet.
 - A "Dictionary" button in the top bar on every screen (a book icon plus the visible word, never a bare magnifier, so it is not mistaken for searching the app) opens the Dictionary page (8.5). The translator is also reachable from the Dictionary.
 
 Interaction rules: one primary (filled) button per screen; quick tasks (word card, save note, quiz feedback) open as sheets over the current screen instead of new pages; prefer Undo to confirmation dialogs, except for deleting everything; empty states explain how to fill them ("Tap any German word in a lesson to save it here").

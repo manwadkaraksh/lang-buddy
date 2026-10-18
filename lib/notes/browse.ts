@@ -1,0 +1,182 @@
+import { NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
+import type { Note } from "@/lib/notes/types";
+import { normalizeForSearch, type AppliedFilter } from "@/lib/words/list";
+
+// How the Notes screen searches, filters, sorts and describes notes. Pure functions, so they are easy to test.
+
+export type NoteKind = "all" | "curated" | "personal";
+export type NoteDateRange = "any" | "7" | "30";
+export type NoteSort = "newest" | "oldest" | "title";
+
+/** Everything the learner has chosen on the Notes screen. It lives in the URL, so it survives a reload. */
+export type NoteBrowse = {
+  query: string;
+  kind: NoteKind;
+  /** "all" or one of the note topics. */
+  topic: string;
+  date: NoteDateRange;
+  sort: NoteSort;
+};
+
+export const NO_NOTE_BROWSE: NoteBrowse = { query: "", kind: "all", topic: "all", date: "any", sort: "newest" };
+
+export const NOTE_SORT_OPTIONS: { value: NoteSort; label: string }[] = [
+  { value: "newest", label: "Newest first" },
+  { value: "oldest", label: "Oldest first" },
+  { value: "title", label: "Title A to Z" },
+];
+
+export const NOTE_DATE_LABELS: Record<Exclude<NoteDateRange, "any">, string> = {
+  "7": "Last 7 days",
+  "30": "Last 30 days",
+};
+
+export const KIND_LABELS: Record<Exclude<NoteKind, "all">, string> = { curated: "Curated", personal: "Personal" };
+
+const MAX_QUERY_CHARS = 200;
+
+/** The topic as the learner sees it: a note with no topic is filed under "Other". */
+export const topicLabel = (topic: string) => (topic === "Other" ? "No topic" : topic);
+
+/** Reads the choices from the URL. Anything unknown falls back to the default, so a hand-edited link cannot break the page. */
+export function parseNoteBrowse(params: Record<string, string | undefined>): NoteBrowse {
+  const kind: NoteKind =
+    params.type === "curated" || params.type === "personal"
+      ? params.type
+      : // Old links to "My notes" open the personal notes.
+        params.tab === "mine"
+        ? "personal"
+        : "all";
+  return {
+    query: (params.q ?? "").slice(0, MAX_QUERY_CHARS),
+    kind,
+    topic: NOTE_TOPICS.find((topic) => topic === params.topic) ?? "all",
+    date: params.date === "7" || params.date === "30" ? params.date : "any",
+    sort: params.sort === "oldest" || params.sort === "title" ? params.sort : "newest",
+  };
+}
+
+/** The choices that differ from the defaults, as URL parameters. */
+export function noteBrowseParams(browse: NoteBrowse): Record<string, string> {
+  const params: Record<string, string> = {};
+  if (browse.query.trim() !== "") params.q = browse.query;
+  if (browse.kind !== "all") params.type = browse.kind;
+  if (browse.topic !== "all") params.topic = browse.topic;
+  if (browse.date !== "any") params.date = browse.date;
+  if (browse.sort !== "newest") params.sort = browse.sort;
+  return params;
+}
+
+const DAY = 24 * 60 * 60 * 1000;
+
+const addedAt = (note: Note) => Date.parse(note.addedAt);
+
+/** Searches title, rule, body, examples, exceptions and topic, filters, then sorts. `now` is a parameter so dates can be tested. */
+export function browseNotes(notes: Note[], browse: NoteBrowse, now = Date.now()): Note[] {
+  const needles = normalizeForSearch(browse.query).split(/\s+/).filter(Boolean);
+  const since = browse.date === "any" ? null : now - Number(browse.date) * DAY;
+
+  const matches = notes.filter((note) => {
+    if (browse.kind === "curated" && !note.isSystem) return false;
+    if (browse.kind === "personal" && note.isSystem) return false;
+    if (browse.topic !== "all" && note.topic !== browse.topic) return false;
+    if (since !== null && addedAt(note) < since) return false;
+    if (needles.length === 0) return true;
+    const haystack = normalizeForSearch(
+      [
+        note.title,
+        note.rule,
+        note.body,
+        note.exceptions,
+        topicLabel(note.topic),
+        ...note.examples.map((e) => `${e.german} ${e.english}`),
+      ].join(" "),
+    );
+    return needles.every((needle) => haystack.includes(needle));
+  });
+
+  const byNewest = (a: Note, b: Note) => addedAt(b) - addedAt(a);
+  if (browse.sort === "oldest") return matches.sort((a, b) => -byNewest(a, b));
+  if (browse.sort === "title") {
+    return matches.sort(
+      (a, b) => normalizeForSearch(a.title).localeCompare(normalizeForSearch(b.title), "de") || byNewest(a, b),
+    );
+  }
+  return matches.sort(byNewest);
+}
+
+/** The topics that at least one note has, in the usual order, with how many notes each. */
+export function noteTopics(notes: Note[]): { topic: NoteTopic; count: number }[] {
+  return NOTE_TOPICS.map((topic) => ({ topic, count: notes.filter((note) => note.topic === topic).length })).filter(
+    ({ count }) => count > 0,
+  );
+}
+
+/** One chip per active filter (the search is not a chip). */
+export function appliedNoteFilters(browse: NoteBrowse): AppliedFilter[] {
+  const applied: AppliedFilter[] = [];
+  if (browse.kind !== "all") applied.push({ key: "kind", label: KIND_LABELS[browse.kind] });
+  if (browse.topic !== "all") applied.push({ key: "topic", label: topicLabel(browse.topic) });
+  if (browse.date !== "any") applied.push({ key: "date", label: NOTE_DATE_LABELS[browse.date] });
+  return applied;
+}
+
+export function withoutNoteFilter(browse: NoteBrowse, key: string): NoteBrowse {
+  if (key === "kind") return { ...browse, kind: "all" };
+  if (key === "topic") return { ...browse, topic: "all" };
+  if (key === "date") return { ...browse, date: "any" };
+  return browse;
+}
+
+/** Clears the filters but keeps the search and the sort. */
+export const clearNoteFilters = (browse: NoteBrowse): NoteBrowse => ({
+  ...browse,
+  kind: "all",
+  topic: "all",
+  date: "any",
+});
+
+const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+/**
+ * "Sun, 18-10-2026". Written in UTC, so the server and the browser always print the same text (no hydration mismatch);
+ * the cost is that a note saved just after midnight in a time zone ahead of UTC shows the day before.
+ */
+export function formatNoteDate(iso: string): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return "";
+  const two = (value: number) => String(value).padStart(2, "0");
+  return `${WEEKDAYS[date.getUTCDay()]}, ${two(date.getUTCDate())}-${two(date.getUTCMonth() + 1)}-${date.getUTCFullYear()}`;
+}
+
+/** Removes Markdown marks so a note can be shown as a few plain lines. */
+export function plainText(markdown: string): string {
+  return markdown
+    .replace(/^\s*\|?[\s:|-]+\|[\s:|-]*$/gm, " ") // table divider rows
+    .replace(/\|/g, " ")
+    .replace(/^\s*#{1,6}\s+/gm, "")
+    .replace(/^\s*[-*+]\s+/gm, "")
+    .replace(/[*_`]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** The few lines shown on a card: the rule, then the start of the body. */
+export function notePreview(note: Note): string {
+  return [note.rule, plainText(note.body)].filter(Boolean).join(" ");
+}
+
+const WORDS_PER_MINUTE = 180;
+
+/** Estimated reading time in minutes, at least 1. */
+export function readMinutes(note: Note): number {
+  const text = [
+    note.title,
+    note.rule,
+    plainText(note.body),
+    note.exceptions,
+    ...note.examples.map((e) => `${e.german} ${e.english}`),
+  ].join(" ");
+  const words = text.split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.ceil(words / WORDS_PER_MINUTE));
+}

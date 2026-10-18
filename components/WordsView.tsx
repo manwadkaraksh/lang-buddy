@@ -7,6 +7,7 @@ import { toast } from "sonner";
 import { deleteWord, restoreWord } from "@/app/(app)/words/actions";
 import { FilterChips } from "@/components/FilterChips";
 import { useSavedWords } from "@/components/SavedWordsProvider";
+import { SegmentedControl } from "@/components/SegmentedControl";
 import { SORT_OPTIONS, WordFilters } from "@/components/WordFilters";
 import { WordGridCard } from "@/components/WordGridCard";
 import { Button } from "@/components/ui/button";
@@ -14,7 +15,6 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select } from "@/components/ui/select";
 import { useMediaQuery } from "@/hooks/use-media-query";
-import { cn } from "@/lib/utils";
 import { isSingleWord } from "@/lib/words/dictionary-search";
 import {
   NO_FILTERS,
@@ -30,11 +30,11 @@ import type { SavedWord } from "@/lib/words/snapshot";
 
 const spellingsOf = (word: SavedWord) => [word.german, word.lemma, ...word.forms];
 
-const ARTICLES: { value: ArticleFilter; label: string }[] = [
+const ARTICLES: { value: ArticleFilter; label: string; lang?: string }[] = [
   { value: "all", label: "All" },
-  { value: "der", label: "der" },
-  { value: "die", label: "die" },
-  { value: "das", label: "das" },
+  { value: "der", label: "der", lang: "de" },
+  { value: "die", label: "die", lang: "de" },
+  { value: "das", label: "das", lang: "de" },
 ];
 
 const countLabel = (count: number) => `${count} ${count === 1 ? "word" : "words"}`;
@@ -180,27 +180,12 @@ export function WordsView({ initialWords, switcher }: { initialWords: SavedWord[
           )}
 
           {filters.type === "noun" && (
-            <div role="group" aria-label="Article" className="inline-flex rounded-full border border-line bg-surface p-1">
-              {ARTICLES.map(({ value, label }) => {
-                const isSelected = filters.article === value;
-                return (
-                  <button
-                    key={value}
-                    type="button"
-                    aria-pressed={isSelected}
-                    onClick={() => setFilters((prev) => ({ ...prev, article: value }))}
-                    lang={value === "all" ? undefined : "de"}
-                    className={cn(
-                      "min-h-11 min-w-16 rounded-full px-4 text-sm font-semibold transition-colors",
-                      "focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring",
-                      isSelected ? "bg-brand-wash text-brand-ink" : "text-ink-2 hover:bg-accent",
-                    )}
-                  >
-                    {label}
-                  </button>
-                );
-              })}
-            </div>
+            <SegmentedControl
+              label="Article"
+              options={ARTICLES}
+              value={filters.article}
+              onChange={(article) => setFilters((prev) => ({ ...prev, article }))}
+            />
           )}
 
           {/* Announces the new count whenever search or filters change; also where focus lands after a delete. */}

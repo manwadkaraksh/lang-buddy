@@ -54,8 +54,14 @@ export default {
         der: { DEFAULT: "hsl(var(--der))", wash: "hsl(var(--der-wash))" },
         die: { DEFAULT: "hsl(var(--die))", wash: "hsl(var(--die-wash))" },
         das: { DEFAULT: "hsl(var(--das))", wash: "hsl(var(--das-wash))" },
+        sticky: {
+          bg: "hsl(var(--sticky-bg))",
+          border: "hsl(var(--sticky-border))",
+          "tag-bg": "hsl(var(--sticky-tag-bg))",
+          "tag-text": "hsl(var(--sticky-tag-text))",
+        },
       },
-      // Root is 17px. Headings are heavy and tightly spaced; labels are small bold capitals in the same typeface.
+      // Root is 16px. Headings are heavy and tightly spaced; labels are small bold capitals in the same typeface.
       fontSize: {
         "title-lg": ["2rem", { lineHeight: "1.1", fontWeight: "800", letterSpacing: "-0.04em" }],
         title: ["1.3rem", { lineHeight: "1.25", fontWeight: "800", letterSpacing: "-0.025em" }],

@@ -77,30 +77,11 @@ export async function getGuideNotes(
   return (data ?? []).map((row) => toNote(row));
 }
 
-/** The ids of the system notes the learner has bookmarked. */
-export async function getBookmarkedIds(supabase: SupabaseClient): Promise<string[]> {
-  const { data, error } = await supabase.from("saved_notes").select("note_id").returns<{ note_id: string }[]>();
-  if (error) throw new Error(`bookmarks load failed: ${error.code}`);
-  return (data ?? []).map((row) => row.note_id);
-}
-
-type BookmarkRow = { created_at: string; notes: NoteRow | NoteRow[] | null };
-
-/** My notes: the learner's own notes plus the system notes they bookmarked, newest first. */
-export async function getMyNotes(supabase: SupabaseClient): Promise<Note[]> {
-  const [own, bookmarks] = await Promise.all([
-    supabase.from("notes").select(NOTE_SELECT).not("owner_id", "is", null).returns<NoteRow[]>(),
-    supabase.from("saved_notes").select(`created_at, notes(${NOTE_SELECT})`).returns<BookmarkRow[]>(),
-  ]);
-  if (own.error) throw new Error(`my notes load failed: ${own.error.code}`);
-  if (bookmarks.error) throw new Error(`bookmarks load failed: ${bookmarks.error.code}`);
-
-  const notes = (own.data ?? []).map((row) => toNote(row));
-  for (const bookmark of bookmarks.data ?? []) {
-    const row = Array.isArray(bookmark.notes) ? bookmark.notes[0] : bookmark.notes;
-    if (row) notes.push(toNote(row, bookmark.created_at));
-  }
-  return notes.sort((a, b) => b.addedAt.localeCompare(a.addedAt));
+/** Every note the learner can see: the curated notes (the same for everyone) and their own. Row Level Security does the filtering. */
+export async function getAllNotes(supabase: SupabaseClient): Promise<Note[]> {
+  const { data, error } = await supabase.from("notes").select(NOTE_SELECT).returns<NoteRow[]>();
+  if (error) throw new Error(`notes load failed: ${error.code}`);
+  return (data ?? []).map((row) => toNote(row)).sort((a, b) => b.addedAt.localeCompare(a.addedAt));
 }
 
 /**

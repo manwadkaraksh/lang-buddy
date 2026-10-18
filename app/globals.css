@@ -53,6 +53,11 @@
     --der-wash: 217 73% 94%;
     --die-wash: 6 74% 95%;
     --das-wash: 144 37% 92%;
+    /* Personal notes are pale yellow sticky notes; curated notes use the normal card colours. */
+    --sticky-bg: 47 100% 91%;
+    --sticky-border: 45 62% 76%;
+    --sticky-tag-bg: 46 89% 80%;
+    --sticky-tag-text: 40 100% 18%;
   }
   .dark {
     --background: 160 10% 6%;
@@ -88,6 +93,10 @@
     --der-wash: 220 37% 16%;
     --die-wash: 6 38% 17%;
     --das-wash: 141 37% 14%;
+    --sticky-bg: 44 30% 15%;
+    --sticky-border: 44 32% 29%;
+    --sticky-tag-bg: 44 38% 24%;
+    --sticky-tag-text: 46 85% 72%;
   }
 }
 
@@ -96,7 +105,7 @@
     @apply border-border;
   }
   html {
-    font-size: 17px; /* base text 17px; all sizes in rem follow the browser setting */
+    font-size: 16px; /* the browser default; all sizes in rem follow the browser setting, and 2.75rem is exactly the 44px tap target */
   }
   /* One typeface for everything (English and German). German compounds are long. At 200% text a heading can be wider than a phone,
      so let it hyphenate (uses the element's lang="de") and break as a last resort. */

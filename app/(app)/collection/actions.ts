@@ -3,7 +3,7 @@
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
 import { logger } from "@/lib/logger";
-import { noteContentSchema } from "@/lib/notes/note-schema";
+import { personalNoteSchema } from "@/lib/notes/note-schema";
 import { NOTE_SELECT, toNote, type NoteRow } from "@/lib/notes/notes";
 import { noteSnapshotSchema, type NoteSnapshot } from "@/lib/notes/snapshot";
 import type { Note } from "@/lib/notes/types";
@@ -11,7 +11,7 @@ import type { Note } from "@/lib/notes/types";
 // Server actions for notes. The owner is always the signed-in learner, never something the browser sends,
 // and Row Level Security limits every query to the learner's own rows.
 
-const saveSchema = noteContentSchema.extend({ id: z.string().uuid().optional() });
+const saveSchema = personalNoteSchema.extend({ id: z.string().uuid().optional() });
 
 async function currentUserId() {
   const supabase = await createClient();
@@ -90,33 +90,6 @@ export async function restoreNote(input: unknown): Promise<{ ok: boolean }> {
   const { error } = await supabase.from("notes").insert({ ...rest, owner_id: userId, created_at: createdAt });
   if (error && error.code !== "23505") {
     logger.error("restore note failed", { code: error.code });
-    return { ok: false };
-  }
-  return { ok: true };
-}
-
-/** Bookmarks a Grammar Guide note. Bookmarking twice is harmless. */
-export async function bookmarkNote(noteId: string): Promise<{ ok: boolean }> {
-  if (!z.string().uuid().safeParse(noteId).success) return { ok: false };
-  const { supabase, userId } = await currentUserId();
-  if (!userId) return { ok: false };
-
-  const { error } = await supabase.from("saved_notes").insert({ user_id: userId, note_id: noteId });
-  if (error && error.code !== "23505") {
-    logger.error("bookmark note failed", { code: error.code });
-    return { ok: false };
-  }
-  return { ok: true };
-}
-
-export async function removeBookmark(noteId: string): Promise<{ ok: boolean }> {
-  if (!z.string().uuid().safeParse(noteId).success) return { ok: false };
-  const { supabase, userId } = await currentUserId();
-  if (!userId) return { ok: false };
-
-  const { error } = await supabase.from("saved_notes").delete().eq("note_id", noteId).eq("user_id", userId);
-  if (error) {
-    logger.error("remove bookmark failed", { code: error.code });
     return { ok: false };
   }
   return { ok: true };

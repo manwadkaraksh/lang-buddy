@@ -2,11 +2,10 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { NOTE_TOPICS } from "@/lib/notes/config";
-import { noteContentSchema, seedNoteSchema } from "@/lib/notes/note-schema";
+import { noteContentSchema, personalNoteSchema, seedNoteSchema } from "@/lib/notes/note-schema";
 import { toNote, parseTopic, type NoteRow } from "@/lib/notes/notes";
-import { buildTsQuery, filterNotes } from "@/lib/notes/search";
+import { buildTsQuery } from "@/lib/notes/search";
 import { noteSnapshotSchema } from "@/lib/notes/snapshot";
-import type { Note } from "@/lib/notes/types";
 
 const content = {
   title: "Dative",
@@ -16,20 +15,6 @@ const content = {
   exceptions: "",
   topic: "Cases" as const,
 };
-
-const note = (overrides: Partial<Note> = {}): Note => ({
-  id: "n1",
-  title: "The dative",
-  rule: "Marks who receives something.",
-  body: "Used after mit and nach.",
-  examples: [{ german: "Ich fahre mit dem Bus.", english: "I go by bus." }],
-  exceptions: "Nouns add -n.",
-  topic: "Cases",
-  isSystem: true,
-  addedAt: "2026-10-01T00:00:00Z",
-  updatedAt: "2026-10-01T00:00:00Z",
-  ...overrides,
-});
 
 describe("buildTsQuery", () => {
   it("makes an OR query where each word also matches longer forms", () => {
@@ -62,30 +47,6 @@ describe("buildTsQuery", () => {
   });
 });
 
-describe("filterNotes", () => {
-  const notes = [
-    note({ id: "a", title: "The dative", topic: "Cases" }),
-    note({ id: "b", title: "Plural forms", rule: "Learn each plural.", body: "", examples: [], exceptions: "", topic: "Plurals" }),
-  ];
-
-  it("returns everything for an empty search and no topic", () => {
-    expect(filterNotes(notes, "", "all")).toHaveLength(2);
-  });
-
-  it("matches words in any part of the note, ignoring case and accents", () => {
-    expect(filterNotes(notes, "BUS", "all").map((n) => n.id)).toEqual(["a"]);
-    expect(filterNotes(notes, "plural", "all").map((n) => n.id)).toEqual(["b"]);
-  });
-
-  it("needs every word to match", () => {
-    expect(filterNotes(notes, "dative plural", "all")).toHaveLength(0);
-  });
-
-  it("filters by topic", () => {
-    expect(filterNotes(notes, "", "Plurals").map((n) => n.id)).toEqual(["b"]);
-  });
-});
-
 describe("noteContentSchema", () => {
   it("accepts a normal note and trims text", () => {
     const parsed = noteContentSchema.parse({ ...content, title: "  Dative  " });
@@ -98,6 +59,14 @@ describe("noteContentSchema", () => {
     expect(noteContentSchema.safeParse({ ...content, topic: "Food" }).success).toBe(false);
     const many = Array.from({ length: 6 }, () => content.examples[0]);
     expect(noteContentSchema.safeParse({ ...content, examples: many }).success).toBe(false);
+  });
+});
+
+describe("personalNoteSchema", () => {
+  it("lets a learner's own note have no rule line, but still limits it", () => {
+    expect(personalNoteSchema.safeParse({ ...content, rule: "" }).success).toBe(true);
+    expect(personalNoteSchema.safeParse({ ...content, rule: "x".repeat(201) }).success).toBe(false);
+    expect(personalNoteSchema.safeParse({ ...content, title: " " }).success).toBe(false);
   });
 });
 

@@ -26,8 +26,8 @@ export async function clearChatHistory() {
 const messageIdSchema = z.string().uuid();
 
 /**
- * Saves the note the tutor suggested under a reply: a bookmark for a Grammar Guide note, or a new
- * personal note (source "chat") for a draft; the draft keeps the whole reply as its body, condensed to its gist when the reply is too long for a note. The suggestion and
+ * Saves the note the tutor suggested under a reply: a new personal note (source "chat") for a draft. A pointer to a
+ * curated note has nothing to save (the card links to it in Notes). The draft keeps the whole reply as its body, condensed to its gist when the reply is too long for a note. The suggestion and
  * the reply are read from the stored message, never taken from the browser. The reply is marked first, so pressing Save twice cannot save two notes.
  */
 export async function acceptNoteSuggestion(messageId: string): Promise<{ ok: boolean }> {
@@ -48,7 +48,7 @@ export async function acceptNoteSuggestion(messageId: string): Promise<{ ok: boo
   if (row.suggestion_state === "saved") return { ok: true };
 
   const suggestion = noteSuggestionSchema.safeParse(row.suggested_note);
-  if (!suggestion.success) return { ok: false };
+  if (!suggestion.success || suggestion.data.kind === "existing") return { ok: false };
 
   const { data: claimed } = await supabase
     .from("chat_messages")
@@ -74,20 +74,17 @@ export async function acceptNoteSuggestion(messageId: string): Promise<{ ok: boo
       return { ok: false };
     }
   }
-  const { error } =
-    note.kind === "existing"
-      ? await supabase.from("saved_notes").insert({ user_id: user.id, note_id: note.noteId })
-      : await supabase.from("notes").insert({
-          owner_id: user.id,
-          source: "chat",
-          title: note.title,
-          rule: note.rule,
-          // The whole reply the learner saw, tables and explanations included, read from the stored message.
-          body,
-          examples: note.examples,
-          exceptions: "",
-          topic: note.topic,
-        });
+  const { error } = await supabase.from("notes").insert({
+    owner_id: user.id,
+    source: "chat",
+    title: note.title,
+    rule: note.rule,
+    // The whole reply the learner saw, tables and explanations included, read from the stored message.
+    body,
+    examples: note.examples,
+    exceptions: "",
+    topic: note.topic,
+  });
 
   if (error && error.code !== "23505") {
     logger.error("accept note suggestion failed", { code: error.code });

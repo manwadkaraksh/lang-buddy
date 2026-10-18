@@ -24,6 +24,12 @@ export const noteContentSchema = z.object({
   topic: z.enum(NOTE_TOPICS),
 });
 
+/**
+ * A learner's own note. The rule line is optional: the editor has no rule field, so a new note has none, and older
+ * notes and notes saved from chat keep theirs.
+ */
+export const personalNoteSchema = noteContentSchema.extend({ rule: z.string().trim().max(MAX_RULE_CHARS) });
+
 /** A system note file in content/notes/. */
 export const seedNoteSchema = noteContentSchema.extend({
   key: z.string().regex(/^[a-z0-9-]+$/).max(60),

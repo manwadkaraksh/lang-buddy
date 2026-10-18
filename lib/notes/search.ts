@@ -1,6 +1,3 @@
-import { normalizeForSearch } from "@/lib/words/list";
-import type { Note } from "@/lib/notes/types";
-
 /**
  * Words too common to search on. Without this, "how do I say the" would match every note.
  * du, Sie, wo, ei and ie are deliberately not here: they are what a question about them is about.
@@ -29,17 +26,4 @@ export function buildTsQuery(text: string): string | null {
   }
   if (terms.size === 0) return null;
   return [...terms].map((term) => (term.length >= PREFIX_FROM ? `${term}:*` : term)).join(" | ");
-}
-
-/** Filters a list of notes in the browser by words in any part of the note and by topic. */
-export function filterNotes(notes: Note[], query: string, topic: string): Note[] {
-  const needles = normalizeForSearch(query).split(/\s+/).filter(Boolean);
-  return notes.filter((note) => {
-    if (topic !== "all" && note.topic !== topic) return false;
-    if (needles.length === 0) return true;
-    const haystack = normalizeForSearch(
-      [note.title, note.rule, note.body, note.exceptions, ...note.examples.map((e) => `${e.german} ${e.english}`)].join(" "),
-    );
-    return needles.every((needle) => haystack.includes(needle));
-  });
 }

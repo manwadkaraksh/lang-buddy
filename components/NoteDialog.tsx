@@ -1,0 +1,123 @@
+"use client";
+
+import { Trash2, X } from "lucide-react";
+import { NoteBody } from "@/components/NoteBody";
+import { NoteModal, NoteModalTitle } from "@/components/NoteModal";
+import { NoteTypeTag } from "@/components/NoteTypeTag";
+import { TappableText } from "@/components/TappableText";
+import { Button } from "@/components/ui/button";
+import { formatNoteDate, readMinutes, topicLabel } from "@/lib/notes/browse";
+import type { Note } from "@/lib/notes/types";
+
+/**
+ * An open note: a fixed header (type, topic, date, reading time, close), the full note in a scrolling body, and a
+ * fixed footer. Curated notes are read-only. A personal note can be edited or deleted; delete has no confirmation
+ * (the toast offers Undo instead). German in examples is tappable.
+ */
+export function NoteDialog({
+  note,
+  onClose,
+  onEdit,
+  onDelete,
+}: {
+  note: Note;
+  onClose: () => void;
+  onEdit: (note: Note) => void;
+  onDelete: (note: Note) => void;
+}) {
+  const date = formatNoteDate(note.addedAt);
+  const minutes = `${readMinutes(note)} min read`;
+
+  const header = (
+    <header className="flex shrink-0 items-center gap-3 border-b border-line px-5 py-3">
+      <NoteTypeTag isSystem={note.isSystem} label={note.isSystem ? "Curated by Lang Buddy" : "Personal note"} />
+      <p className="flex min-w-0 flex-1 flex-wrap items-center gap-x-3 text-sm text-ink-2 max-md:hidden">
+        <span className="text-label uppercase">
+          <span className="sr-only">Topic: </span>
+          {topicLabel(note.topic)}
+        </span>
+        <time dateTime={note.addedAt}>{date}</time>
+        <span>· {minutes}</span>
+      </p>
+      <p className="min-w-0 flex-1 text-sm text-ink-2 md:hidden">{minutes}</p>
+      <Button type="button" variant="ghost" size="icon" onClick={onClose} aria-label="Close note">
+        <X aria-hidden />
+      </Button>
+    </header>
+  );
+
+  const footer = note.isSystem ? (
+    <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-line px-5 py-3">
+      <p className="text-sm text-ink-2">Curated notes are read-only.</p>
+      <Button type="button" variant="outline" onClick={onClose} className="max-md:hidden">
+        Close
+      </Button>
+    </footer>
+  ) : (
+    <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-line px-5 py-3">
+      <Button type="button" variant="ghost" onClick={() => onDelete(note)}>
+        <Trash2 aria-hidden /> Delete<span className="sr-only"> {note.title}</span>
+      </Button>
+      <div className="flex gap-2">
+        <Button type="button" variant="outline" onClick={() => onEdit(note)}>
+          Edit<span className="sr-only"> {note.title}</span>
+        </Button>
+        <Button type="button" variant="outline" onClick={onClose} className="max-md:hidden">
+          Close
+        </Button>
+      </div>
+    </footer>
+  );
+
+  return (
+    <NoteModal
+      tone={note.isSystem ? "curated" : "personal"}
+      mobile="sheet"
+      onClose={onClose}
+      header={header}
+      footer={footer}
+      description={`${note.isSystem ? "A curated note by Lang Buddy" : "Your personal note"}. ${minutes}.`}
+    >
+      <div className="space-y-4 px-5 py-5">
+        <p className="flex flex-wrap items-center gap-x-3 text-sm text-ink-2 md:hidden">
+          <span className="text-label uppercase">
+            <span className="sr-only">Topic: </span>
+            {topicLabel(note.topic)}
+          </span>
+          <time dateTime={note.addedAt}>{date}</time>
+        </p>
+
+        <NoteModalTitle className="text-title-lg">{note.title}</NoteModalTitle>
+        {note.rule && <p className="text-lg font-semibold leading-snug">{note.rule}</p>}
+        {note.body && (
+          <div className="[&_ul>li]:relative [&_ul>li]:pl-5 [&_ul>li]:before:absolute [&_ul>li]:before:left-1 [&_ul>li]:before:text-ink-2 [&_ul>li]:before:content-['•']">
+            <NoteBody markdown={note.body} />
+          </div>
+        )}
+
+        {note.examples.length > 0 && (
+          <section aria-label="Examples" className="space-y-1">
+            <h3 className="text-label uppercase text-ink-2">Examples</h3>
+            <ul className="divide-y divide-line">
+              {note.examples.map((example, index) => (
+                <li key={index} className="py-2">
+                  <p className="text-german break-words">
+                    <TappableText text={example.german} source="lesson" />
+                  </p>
+                  {example.english && <p className="text-ink-2">{example.english}</p>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {note.exceptions && (
+          <section aria-label="Exceptions" className="space-y-1 rounded-md bg-brand-wash p-3">
+            <h3 className="text-label uppercase text-ink-2">Watch out</h3>
+            <p className="break-words">{note.exceptions}</p>
+          </section>
+        )}
+      </div>
+    </NoteModal>
+  );
+}

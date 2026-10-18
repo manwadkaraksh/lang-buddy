@@ -8,6 +8,8 @@ import { createOffTopicGate } from "@/lib/ai/off-topic-gate";
 import { OFF_TOPIC_REPLY } from "@/lib/ai/prompts";
 import { countMessagesLastHour, isOverHourlyLimit } from "@/lib/ai/rate-limit";
 import { streamTutorReply } from "@/lib/ai/tutor";
+import { findNoteMatches, loadSuggestionHistory } from "@/lib/notes/notes";
+import { isNewSuggestion, parseSuggestion } from "@/lib/notes/suggestion";
 import { logger } from "@/lib/logger";
 
 const bodySchema = z.object({
@@ -46,6 +48,8 @@ export async function POST(request: Request) {
 
   const { data: profile } = await supabase.from("profiles").select("level").eq("id", user.id).maybeSingle();
   const level = profile?.level ?? "A1";
+  // Grammar Guide notes close to this message: the tutor may point to one of them (PRD 6.1).
+  const noteMatches = await findNoteMatches(supabase, message);
 
   // Save the learner's message first, then build history from the database
   // (never trust the browser to send history: it could fake assistant turns).
@@ -87,14 +91,17 @@ export async function POST(request: Request) {
         const gate = createOffTopicGate();
         let reply = "";
         let stopReason: string | null = null;
+        let rawSuggestion: unknown = null;
 
-        for await (const event of streamTutorReply({ level, history, signal: request.signal })) {
+        for await (const event of streamTutorReply({ level, history, noteMatches, signal: request.signal })) {
           if (event.type === "text") {
             const visible = gate.push(event.text);
             if (visible) {
               reply += visible;
               send({ type: "delta", text: visible });
             }
+          } else if (event.type === "suggestion") {
+            rawSuggestion = event.input;
           } else {
             stopReason = event.stopReason;
           }
@@ -122,13 +129,32 @@ export async function POST(request: Request) {
 
         if (!reply.trim()) return await fail("busy");
 
-        await supabase.from("chat_messages").insert({
-          user_id: user.id,
-          conversation_id: conversationId,
-          role: "assistant",
-          content: reply,
+        // The tutor's suggestion is checked before anything is stored or shown; a bad one is dropped.
+        let suggestion = rawSuggestion === null ? null : parseSuggestion(rawSuggestion, noteMatches);
+        if (rawSuggestion !== null && !suggestion) logger.warn("tutor note suggestion rejected");
+        // Not offered again: a note the learner already has, or one they were already offered in this chat.
+        if (suggestion && !isNewSuggestion(suggestion, await loadSuggestionHistory(supabase, conversationId))) {
+          logger.info("tutor note suggestion skipped: already known");
+          suggestion = null;
+        }
+
+        const { data: stored } = await supabase
+          .from("chat_messages")
+          .insert({
+            user_id: user.id,
+            conversation_id: conversationId,
+            role: "assistant",
+            content: reply,
+            suggested_note: suggestion,
+          })
+          .select("id")
+          .single();
+        send({
+          type: "done",
+          offTopic: false,
+          // Without a stored reply there is nothing for Save to point at, so no card is offered.
+          ...(stored && suggestion ? { messageId: stored.id as string, suggestion } : {}),
         });
-        send({ type: "done", offTopic: false });
       } catch (error) {
         // API error messages describe the request problem, never the learner's text, so they are safe to log.
         logger.error(

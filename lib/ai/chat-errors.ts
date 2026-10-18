@@ -1,4 +1,5 @@
 import { MESSAGES_PER_HOUR } from "@/lib/ai/chat-config";
+import type { NoteSuggestion } from "@/lib/notes/suggestion";
 
 export type ChatErrorKind =
   | "unauthorized"
@@ -21,5 +22,5 @@ export const CHAT_ERROR_COPY: Record<ChatErrorKind, string> = {
 /** Events the chat route streams back, one JSON object per line. */
 export type ChatStreamEvent =
   | { type: "delta"; text: string }
-  | { type: "done"; offTopic: boolean; reply?: string }
+  | { type: "done"; offTopic: boolean; reply?: string; messageId?: string; suggestion?: NoteSuggestion }
   | { type: "error"; kind: ChatErrorKind };

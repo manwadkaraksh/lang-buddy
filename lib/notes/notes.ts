@@ -1,6 +1,15 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { GUIDE_SEARCH_LIMIT, NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
+import { logger } from "@/lib/logger";
 import { buildTsQuery } from "@/lib/notes/search";
+import {
+  MAX_NOTE_MATCHES,
+  noteSuggestionSchema,
+  normalizeTitle,
+  suggestionKey,
+  type NoteMatch,
+  type SuggestionHistory,
+} from "@/lib/notes/suggestion";
 import type { Note, NoteExample } from "@/lib/notes/types";
 
 // Data access for notes. Maps snake_case rows to camelCase at this boundary.
@@ -46,7 +55,7 @@ export function parseTopic(value: unknown): NoteTopic | null {
  */
 export async function getGuideNotes(
   supabase: SupabaseClient,
-  { query, topic }: { query: string; topic: NoteTopic | null },
+  { query, topic, limit = GUIDE_SEARCH_LIMIT }: { query: string; topic: NoteTopic | null; limit?: number },
 ): Promise<Note[]> {
   const tsQuery = buildTsQuery(query);
   if (query.trim() !== "" && tsQuery === null) return [];
@@ -55,7 +64,7 @@ export async function getGuideNotes(
     const { data, error } = await supabase.rpc("search_system_notes", {
       query_text: tsQuery,
       topic_filter: topic,
-      result_limit: GUIDE_SEARCH_LIMIT,
+      result_limit: limit,
     });
     if (error) throw new Error(`grammar guide search failed: ${error.code}`);
     return ((data ?? []) as NoteRow[]).map((row) => toNote(row));
@@ -92,4 +101,54 @@ export async function getMyNotes(supabase: SupabaseClient): Promise<Note[]> {
     if (row) notes.push(toNote(row, bookmark.created_at));
   }
   return notes.sort((a, b) => b.addedAt.localeCompare(a.addedAt));
+}
+
+/**
+ * The Grammar Guide notes closest to a learner's message, for the tutor to point to (PRD 6.1).
+ * A failed search is logged and returns nothing, so it never stops the chat.
+ */
+export async function findNoteMatches(supabase: SupabaseClient, message: string): Promise<NoteMatch[]> {
+  try {
+    const notes = await getGuideNotes(supabase, { query: message, topic: null, limit: MAX_NOTE_MATCHES });
+    return notes.map(({ id, title, rule }) => ({ id, title, rule }));
+  } catch (error) {
+    logger.warn("note match search failed", { error: String(error) });
+    return [];
+  }
+}
+
+/**
+ * What the learner already has and what they were already offered in this conversation, for
+ * `isNewSuggestion`. If a lookup fails it is logged and treated as empty: better one repeat than no card.
+ */
+export async function loadSuggestionHistory(
+  supabase: SupabaseClient,
+  conversationId: string,
+): Promise<SuggestionHistory> {
+  const [bookmarks, titles, offered] = await Promise.all([
+    supabase.from("saved_notes").select("note_id").returns<{ note_id: string }[]>(),
+    supabase.from("notes").select("title").returns<{ title: string }[]>(),
+    supabase
+      .from("chat_messages")
+      .select("suggested_note")
+      .eq("conversation_id", conversationId)
+      .not("suggested_note", "is", null)
+      .returns<{ suggested_note: unknown }[]>(),
+  ]);
+  if (bookmarks.error || titles.error || offered.error) {
+    logger.warn("suggestion history lookup failed", {
+      code: bookmarks.error?.code ?? titles.error?.code ?? offered.error?.code,
+    });
+  }
+
+  const suggestedKeys = new Set<string>();
+  for (const row of offered.data ?? []) {
+    const parsed = noteSuggestionSchema.safeParse(row.suggested_note);
+    if (parsed.success) suggestedKeys.add(suggestionKey(parsed.data));
+  }
+  return {
+    bookmarkedIds: new Set((bookmarks.data ?? []).map((row) => row.note_id)),
+    noteTitles: new Set((titles.data ?? []).map((row) => normalizeTitle(row.title))),
+    suggestedKeys,
+  };
 }

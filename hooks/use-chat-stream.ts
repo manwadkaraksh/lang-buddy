@@ -2,8 +2,15 @@
 
 import { useCallback, useRef, useState } from "react";
 import type { ChatErrorKind, ChatStreamEvent } from "@/lib/ai/chat-errors";
+import type { ChatSuggestion, SuggestionState } from "@/lib/notes/suggestion";
 
-export type ChatItem = { id: string; role: "user" | "assistant"; content: string };
+export type ChatItem = {
+  id: string;
+  role: "user" | "assistant";
+  content: string;
+  /** A note the tutor suggested under this reply. */
+  suggestion?: ChatSuggestion;
+};
 
 /**
  * Sends a message to /api/chat and reads the streamed reply (one JSON event per line).
@@ -65,8 +72,13 @@ export function useChatStream(initialConversationId: string, initialMessages: Ch
               setMessages((prev) => prev.map((m) => (m.id === replyId ? { ...m, content: m.content + event.text } : m)));
             } else if (event.type === "error") {
               return rollback(event.kind);
-            } else if (event.type === "done" && event.reply) {
-              setMessages((prev) => prev.map((m) => (m.id === replyId ? { ...m, content: event.reply! } : m)));
+            } else if (event.type === "done") {
+              const { reply, messageId, suggestion } = event;
+              if (reply) setMessages((prev) => prev.map((m) => (m.id === replyId ? { ...m, content: reply } : m)));
+              if (messageId && suggestion) {
+                const card: ChatSuggestion = { messageId, note: suggestion, state: null };
+                setMessages((prev) => prev.map((m) => (m.id === replyId ? { ...m, suggestion: card } : m)));
+              }
             }
           }
         }
@@ -89,5 +101,14 @@ export function useChatStream(initialConversationId: string, initialMessages: Ch
     setError(null);
   }, []);
 
-  return { messages, isStreaming, error, send, startNewChat };
+  /** Records the learner's answer to a suggestion (saved or dismissed) on the reply it sits under. */
+  const resolveSuggestion = useCallback((messageId: string, state: Exclude<SuggestionState, null>) => {
+    setMessages((prev) =>
+      prev.map((m) =>
+        m.suggestion?.messageId === messageId ? { ...m, suggestion: { ...m.suggestion, state } } : m,
+      ),
+    );
+  }, []);
+
+  return { messages, isStreaming, error, send, startNewChat, resolveSuggestion };
 }

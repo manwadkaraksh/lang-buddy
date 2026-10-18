@@ -18,7 +18,7 @@ export function ChatView({
   initialConversationId: string;
   initialMessages: ChatItem[];
 }) {
-  const { messages, isStreaming, error, send, startNewChat } = useChatStream(
+  const { messages, isStreaming, error, send, startNewChat, resolveSuggestion } = useChatStream(
     initialConversationId,
     initialMessages,
   );
@@ -113,6 +113,8 @@ export function ChatView({
             role={m.role}
             content={m.content}
             isWaiting={isWaiting && m.id === lastMessage.id}
+            suggestion={m.suggestion}
+            onSuggestionResolved={resolveSuggestion}
           />
         ))}
       </ol>

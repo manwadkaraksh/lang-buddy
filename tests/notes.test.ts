@@ -40,6 +40,11 @@ describe("buildTsQuery", () => {
     expect(buildTsQuery("How do I say the dative, the dative?")).toBe("dative:*");
   });
 
+  it("keeps the short words a question can be about, matching them exactly", () => {
+    expect(buildTsQuery("du or Sie to my teacher?")).toBe("du | sie | teacher:*");
+    expect(buildTsQuery("How do I pronounce ei and ie?")).toBe("pronounce:* | ei | ie");
+  });
+
   it("returns null when nothing searchable is left", () => {
     expect(buildTsQuery("")).toBeNull();
     expect(buildTsQuery("how do you say it")).toBeNull();

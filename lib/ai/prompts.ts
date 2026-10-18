@@ -1,3 +1,6 @@
+import { buildNotesPromptSection } from "@/lib/ai/suggest-note";
+import type { NoteMatch } from "@/lib/notes/suggestion";
+
 /** First characters of a reply that declines an off-topic question. The server detects and strips it. */
 export const OFF_TOPIC_MARKER = "[OFF_TOPIC]";
 
@@ -5,7 +8,7 @@ export const OFF_TOPIC_MARKER = "[OFF_TOPIC]";
 export const OFF_TOPIC_REPLY =
   "I can only help with learning German. Try pasting a sentence from class, or ask me about a word or a rule.";
 
-export function buildTutorSystemPrompt(level: string): string {
+export function buildTutorSystemPrompt(level: string, noteMatches: NoteMatch[] = []): string {
   return `You are Lang Buddy's German tutor for English speakers. The learner's level is ${level}.
 
 ## Scope
@@ -26,6 +29,8 @@ Reply in this order:
 
 ## Marking German
 Wrap every German word, phrase or sentence you write in <de></de> tags, everywhere in the reply (bullets, bold text, examples, noun lists). For example: <de>der Tisch</de>, <de>die Tische</de>. Never put English inside the tags and never use the tags for anything else.
+
+${buildNotesPromptSection(noteMatches)}
 
 ## Length
 Keep replies under about 250 words unless the learner asks for more.`;

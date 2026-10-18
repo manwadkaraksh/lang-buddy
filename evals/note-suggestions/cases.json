@@ -1,0 +1,29 @@
+[
+  { "message": "Ich gebe dem Mann das Buch. Why is it dem and not der?", "expect": ["existing:dative-case"] },
+  { "message": "Which prepositions always take the dative? Is mit one of them?", "expect": ["existing:dative-case"] },
+  { "message": "Why is it 'Ich sehe den Mann' and not 'Ich sehe der Mann'?", "expect": ["existing:accusative-case"] },
+  { "message": "What is the difference between kein and nicht?", "expect": ["existing:kein-and-nicht"] },
+  { "message": "Should I say du or Sie to my teacher?", "expect": ["existing:du-and-sie"] },
+  { "message": "How do I make the plural of Kind and Buch? Is there a rule?", "expect": ["existing:plural-forms"] },
+  { "message": "How can I tell if a noun is der, die or das?", "expect": ["existing:articles-der-die-das"] },
+  { "message": "Heute lerne ich Deutsch. Why does lerne come before ich here?", "expect": ["existing:verb-second"] },
+  { "message": "How do I conjugate sein and haben?", "expect": ["existing:sein-and-haben"] },
+  { "message": "How do I politely say what I would like in a cafe? I know ich möchte.", "expect": ["existing:ich-moechte"] },
+  { "message": "How do I pronounce ei and ie? They look so similar.", "expect": ["existing:ei-and-ie"] },
+  { "message": "When do I use wo, woher and wohin?", "expect": ["existing:question-words", "draft"] },
+
+  { "message": "How do separable verbs work, like aufstehen?", "expect": ["draft"] },
+  { "message": "What are modal verbs like können and müssen, and where does the second verb go?", "expect": ["draft"] },
+  { "message": "How do possessive words like mein and dein change with the noun?", "expect": ["draft"] },
+  { "message": "What is the difference between wissen and kennen?", "expect": ["draft"] },
+  { "message": "Why do German nouns start with a capital letter?", "expect": ["draft", "none"] },
+
+  { "message": "What does Hund mean?", "expect": ["none"] },
+  { "message": "Translate to German: I would like a coffee.", "expect": ["none"] },
+  { "message": "Hallo! Wie geht's?", "expect": ["none"] },
+  { "message": "How do you say thank you?", "expect": ["none"] },
+  { "message": "What is the German word for apple?", "expect": ["none"] },
+  { "message": "Ich habe einen Hund.", "expect": ["none", "existing:accusative-case"] },
+  { "message": "Ich bin müde.", "expect": ["none", "existing:sein-and-haben"] },
+  { "message": "What is the capital of France?", "expect": ["none"] }
+]

@@ -4,6 +4,7 @@ import { ViewSwitch } from "@/components/ViewSwitch";
 import type { ChatItem } from "@/hooks/use-chat-stream";
 import { MESSAGES_SHOWN, retentionCutoff } from "@/lib/ai/chat-config";
 import { createClient } from "@/lib/supabase/server";
+import { noteSuggestionSchema, type SuggestionState } from "@/lib/notes/suggestion";
 import { MAX_TRANSLATE_CHARS, parseDirection } from "@/lib/translator/config";
 
 export const metadata = { title: "Ask" };
@@ -43,7 +44,7 @@ async function Chat() {
   // Newest messages first, then flip: continue the conversation the learner last used.
   const { data } = await supabase
     .from("chat_messages")
-    .select("id, conversation_id, role, content")
+    .select("id, conversation_id, role, content, suggested_note, suggestion_state")
     .gte("created_at", retentionCutoff())
     .order("created_at", { ascending: false })
     .limit(MESSAGES_SHOWN);
@@ -53,7 +54,18 @@ async function Chat() {
   const initialMessages: ChatItem[] = rows
     .filter((row) => row.conversation_id === conversationId)
     .reverse()
-    .map((row) => ({ id: row.id, role: row.role, content: row.content }));
+    .map((row): ChatItem => {
+      // A stored suggestion that no longer matches the schema is simply not shown.
+      const note = noteSuggestionSchema.safeParse(row.suggested_note);
+      return {
+        id: row.id,
+        role: row.role,
+        content: row.content,
+        ...(note.success
+          ? { suggestion: { messageId: row.id, note: note.data, state: row.suggestion_state as SuggestionState } }
+          : {}),
+      };
+    });
 
   return <ChatView initialConversationId={conversationId} initialMessages={initialMessages} />;
 }

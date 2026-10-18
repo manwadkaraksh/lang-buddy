@@ -100,9 +100,13 @@ Rules:
 
 During tutor chat, Claude can call `suggest_note` when it explains a rule worth keeping.
 
-- Before each tutor call, the server runs a Postgres full-text search over system notes using the learner's message, and includes the top 5 matches (id, title, one-line rule) in the system prompt.
+- Before each tutor call, the server runs a Postgres full-text search over system notes using the learner's message (the same search as the Grammar Guide, 8.7), and includes the top 5 matches (id, title, one-line rule) in the system prompt as reference data, never instructions. A failed search is logged and the chat goes on without matches.
 - Tool input: either `{ "existingNoteId": "..." }` to point to a system note, or `{ "title", "rule", "examples": [...], "topic" }` to draft a new personal note.
-- The UI shows a "Save this note?" card under the reply. Nothing is saved until the learner taps Save. Saving a system note creates a bookmark in `saved_notes`; saving a draft creates a personal note with `source = 'chat'`.
+- The tool is offered with automatic tool choice. The tutor writes its reply first and then calls it, at most once, and only for a rule or pattern worth keeping (not for a single word, a plain translation, a greeting or a declined question). The server never answers the call; the turn ends there.
+- **Checks on the server before anything is shown:** an `existingNoteId` must be one of the 5 notes the tutor was shown (an invented id is dropped, and the title and rule shown come from our own copy); a draft must fit the note limits (title 80 characters, rule 200, at most 3 examples, a known topic). A suggestion that fails is logged and skipped; it never affects the reply.
+- **Not offered twice.** A suggestion is also dropped, in code, when the learner already bookmarked that Grammar Guide note, already has a note with that title, or was already offered the same thing earlier in the same conversation (even if they answered Not now).
+- The UI shows a "Save this note?" card under the reply (for a Grammar Guide note: "Add this Grammar Guide note to My notes?") with Save and Not now. Nothing is saved until the learner taps Save. Saving a system note creates a bookmark in `saved_notes`; saving a draft creates a personal note with `source = 'chat'`. Save is outlined, because the filled button on the Ask screen is Send.
+- **The card survives a reload.** The validated suggestion is stored on the reply (`chat_messages.suggested_note`) with its answer (`suggestion_state`: saved or dismissed). A saved card shows "Saved to My notes" with a link; a dismissed card disappears. The save is done on the server from the stored suggestion, not from anything the browser sends, and the reply is marked first, so pressing Save twice cannot save two notes. The suggestion is deleted with its message (30 days); a saved note stays.
 
 ### 6.2 Chat questions as a weak-spot signal
 
@@ -134,7 +138,7 @@ All user-owned tables have `user_id` referencing `auth.users`, Row Level Securit
 | `speaking_attempts` | Every pronunciation try | `id`, `user_id`, `reference_text`, `accuracy`, `fluency`, `completeness`, `pron_score`, `flagged_words` (jsonb), `created_at` |
 | `dictionary_entries` | Cached lookups shared by all users | `id`, `lemma`, `article`, `plural`, `part_of_speech`, `english`, `forms` (jsonb; the other spellings with correct capitals, such as Zeitung, Zeitungen), `example`, `note`, `source`, `looked_up_by` (who triggered the Claude call; used for the rate limit), `created_at`; unique on lemma and part of speech |
 | `dictionary_forms` | Finds an entry from any spelling a learner taps, so repeat taps never call Claude | `form` (lowercase), `entry_id`, `fully_searched` (true once a dictionary search has looked for every meaning of this spelling) |
-| `chat_messages` | Tutor chat history | `id`, `user_id`, `conversation_id`, `role`, `content`, `is_off_topic`, `created_at` |
+| `chat_messages` | Tutor chat history | `id`, `user_id`, `conversation_id`, `role`, `content`, `is_off_topic`, `suggested_note` (jsonb: the tutor's note suggestion, if any), `suggestion_state` (null, 'saved' or 'dismissed'), `created_at` |
 | `translator_requests` | Counts translator requests for the hourly limit (8.6); stores no text | `id`, `user_id`, `direction` ('de-en', 'en-de'), `created_at`; rows deleted after a day |
 | `chat_topic_events` | One row per tutor question, with its topic and no text; feeds weak-spot logic (6.2) | `id`, `user_id`, `topic`, `created_at` |
 
@@ -212,7 +216,7 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - A note card shows the topic, title, the rule in one line, the body (Markdown; links and HTML are not rendered), examples (tappable German, with a Play button that waits for Milestone 5), exceptions ("Watch out"), and buttons: **Bookmark** (Grammar Guide notes; a toggle), **Edit** and **Delete** (personal notes), **Remove bookmark** (bookmarked notes in My notes), and **Quiz me** (disabled until the quiz in 8.8). Delete shows a toast with Undo. Words saved from a note's examples are filed under "Lesson".
 - Empty states teach: "Bookmark a Grammar Guide note, or write your own."
 - Limits: title 80 characters, rule 200, details 2000, exceptions 500, 5 examples of 200 characters each. A learner can only write personal notes; system notes are written only by the seed script (secret key).
-- Chat suggestions work as described in 6.1 (built after the Notes view).
+- Chat suggestions work as described in 6.1: the tutor can offer a "Save this note?" card under a reply.
 - System notes are seeded from files in `content/notes/` (one JSON file per note: `key`, `title`, `topic`, `rule`, `body`, `examples`, `exceptions`) with `npm run seed:notes`, which upserts by `key` and is safe to run again. Until the course arrives (Milestone 4) there are 11 starter notes. Rules must be honest: say "almost always" where there are exceptions, and list the exceptions.
 - **Done when:** a learner can browse system notes, bookmark one, accept a chat suggestion, and write their own note.
 

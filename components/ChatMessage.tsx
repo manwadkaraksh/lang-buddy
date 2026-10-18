@@ -1,7 +1,9 @@
 import { Children } from "react";
 import ReactMarkdown from "react-markdown";
+import { NoteSuggestionCard } from "@/components/NoteSuggestionCard";
 import { TappableText } from "@/components/TappableText";
 import { cn } from "@/lib/utils";
+import type { ChatSuggestion, SuggestionState } from "@/lib/notes/suggestion";
 import { GERMAN_LINK_HREF, deTagsToMarkdown, stripDeTags } from "@/lib/words/de-tags";
 
 /**
@@ -18,14 +20,19 @@ export function ChatMessage({
   role,
   content,
   isWaiting = false,
+  suggestion,
+  onSuggestionResolved,
 }: {
   role: "user" | "assistant";
   content: string;
   isWaiting?: boolean;
+  /** A note the tutor suggested under this reply. */
+  suggestion?: ChatSuggestion;
+  onSuggestionResolved?: (messageId: string, state: Exclude<SuggestionState, null>) => void;
 }) {
   const isUser = role === "user";
   return (
-    <li className={cn("flex", isUser ? "justify-end" : "justify-start")}>
+    <li className={cn("flex flex-col gap-2", isUser ? "items-end" : "items-start")}>
       <div
         className={cn(
           "max-w-[85%] rounded-lg px-4 py-3",
@@ -52,6 +59,9 @@ export function ChatMessage({
           </div>
         )}
       </div>
+      {suggestion && onSuggestionResolved && (
+        <NoteSuggestionCard suggestion={suggestion} onResolved={onSuggestionResolved} />
+      )}
     </li>
   );
 }

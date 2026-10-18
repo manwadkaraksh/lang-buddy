@@ -8,7 +8,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "seed:notes": "tsx --env-file=.env.local scripts/seed-notes.ts"
+    "seed:notes": "tsx --env-file=.env.local scripts/seed-notes.ts",
+    "eval:notes": "tsx --env-file=.env.local scripts/eval-note-suggestions.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.135.0",

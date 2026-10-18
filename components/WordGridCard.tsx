@@ -11,7 +11,7 @@ export function WordGridCard({ word, onDelete }: { word: SavedWord; onDelete: (w
     <li className="flex flex-col gap-1 rounded-lg border bg-surface p-4 pb-2 max-md:p-3 max-md:pb-1">
       <p className="font-german text-german break-words">
         {word.article && <ArticlePill article={word.article} className="mr-2 align-middle" />}
-        <TappableText text={word.lemma} context={word.example ?? word.lemma} source={word.source} />
+        <TappableText text={word.lemma} context={word.example ?? word.lemma} source={word.source} showSavedMark={false} />
       </p>
       <p className="break-words text-ink-2">{word.english}</p>
       <div className="mt-auto flex flex-wrap items-center justify-between gap-x-2 pt-3">

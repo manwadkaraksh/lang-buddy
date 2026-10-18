@@ -13,17 +13,20 @@ import { sentenceAround, tokenize } from "@/lib/words/tokenize";
  * `context` is the longer text the words came from, used to find the sentence for the lookup.
  * `source` is where the text is shown, so a saved word is filed under the right category.
  * `emphasis` is a word (or words) to set in bold, such as the word a dictionary example is about.
+ * `showSavedMark` is turned off where every word is saved already (the Words page), so the mark would say nothing.
  */
 export function TappableText({
   text,
   context = text,
   source = "chat",
   emphasis = null,
+  showSavedMark = true,
 }: {
   text: string;
   context?: string;
   source?: "chat" | "lesson" | "dictionary" | "translator";
   emphasis?: string | null;
+  showSavedMark?: boolean;
 }) {
   const openWord = useWordCard();
   const saved = useSavedWords();
@@ -33,7 +36,7 @@ export function TappableText({
     <span lang="de" className="font-german">
       {tokenize(text).map((token, index) => {
         if (!token.isWord) return token.text;
-        const isSaved = saved.isSaved(token.text);
+        const isSaved = showSavedMark && saved.isSaved(token.text);
         return (
           <button
             key={index}

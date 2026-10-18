@@ -1,5 +1,18 @@
 import { describe, expect, it } from "vitest";
-import { filterWords, listWords, normalizeForSearch, searchWords, sortWords } from "@/lib/words/list";
+import {
+  NO_FILTERS,
+  appliedFilters,
+  countBySource,
+  filterWords,
+  listWords,
+  normalizeForSearch,
+  searchWords,
+  sortWords,
+  typeLabel,
+  withType,
+  withoutFilter,
+  wordTypes,
+} from "@/lib/words/list";
 import { toSavedWord, type SavedWordRow } from "@/lib/words/saved-words";
 import { snapshotToRows, toSnapshot, wordSnapshotSchema, type SavedWord } from "@/lib/words/snapshot";
 
@@ -69,17 +82,71 @@ describe("searchWords", () => {
 describe("filterWords", () => {
   const all = [buch, strasse, gehen];
 
-  it("filters by source", () => {
-    expect(filterWords(all, { source: "lesson", article: "all" })).toEqual([strasse]);
+  it("filters by source, several at once", () => {
+    expect(filterWords(all, { ...NO_FILTERS, sources: ["lesson"] })).toEqual([strasse]);
+    expect(filterWords(all, { ...NO_FILTERS, sources: ["lesson", "dictionary"] })).toEqual([strasse, gehen]);
   });
 
-  it("filters by article, including words with no article", () => {
-    expect(filterWords(all, { source: "all", article: "das" })).toEqual([buch]);
-    expect(filterWords(all, { source: "all", article: "none" })).toEqual([gehen]);
+  it("filters by word type, ignoring case", () => {
+    expect(filterWords(all, { ...NO_FILTERS, type: "verb" })).toEqual([gehen]);
+    expect(filterWords([word({ lemma: "Haus", partOfSpeech: "Noun" })], { ...NO_FILTERS, type: "noun" })).toHaveLength(1);
+  });
+
+  it("filters nouns by article", () => {
+    expect(filterWords(all, { ...NO_FILTERS, type: "noun", article: "das" })).toEqual([buch]);
   });
 
   it("combines filters", () => {
-    expect(filterWords(all, { source: "chat", article: "die" })).toEqual([]);
+    expect(filterWords(all, { ...NO_FILTERS, sources: ["chat"], type: "noun", article: "die" })).toEqual([]);
+  });
+
+  it("filters by when a word was saved", () => {
+    const now = Date.parse("2026-10-18T12:00:00+00:00");
+    const today = word({ lemma: "heute", createdAt: "2026-10-18T08:00:00+00:00" });
+    const lastWeek = word({ lemma: "gestern", createdAt: "2026-10-12T08:00:00+00:00" });
+    const lastMonth = word({ lemma: "alt", createdAt: "2026-09-25T08:00:00+00:00" });
+    const older = word({ lemma: "uralt", createdAt: "2026-08-01T08:00:00+00:00" });
+    const list = [today, lastWeek, lastMonth, older];
+    expect(filterWords(list, { ...NO_FILTERS, saved: "week" }, now)).toEqual([today, lastWeek]);
+    expect(filterWords(list, { ...NO_FILTERS, saved: "month" }, now)).toEqual([today, lastWeek, lastMonth]);
+    expect(filterWords(list, NO_FILTERS, now)).toEqual(list);
+  });
+});
+
+describe("filter helpers", () => {
+  it("lists the types the learner has, known ones first, with counts", () => {
+    const list = [gehen, buch, strasse, word({ lemma: "unter", partOfSpeech: "preposition" }), word({ lemma: "schnell", partOfSpeech: "adjective" })];
+    expect(wordTypes(list)).toEqual([
+      { key: "noun", count: 2 },
+      { key: "verb", count: 1 },
+      { key: "adjective", count: 1 },
+      { key: "preposition", count: 1 },
+    ]);
+    expect(typeLabel("noun")).toBe("Nouns");
+    expect(typeLabel("preposition")).toBe("Prepositions");
+  });
+
+  it("counts every source, including ones with no words", () => {
+    expect(countBySource([buch, strasse, gehen])).toEqual({ chat: 1, lesson: 1, dictionary: 1, translator: 0 });
+  });
+
+  it("makes one chip per active filter", () => {
+    expect(appliedFilters(NO_FILTERS)).toEqual([]);
+    expect(appliedFilters({ type: "noun", article: "der", sources: ["chat", "dictionary"], saved: "week" })).toEqual([
+      { key: "type", label: "Nouns" },
+      { key: "source:dictionary", label: "Dictionary" },
+      { key: "source:chat", label: "Chat" },
+      { key: "saved", label: "This week" },
+    ]);
+  });
+
+  it("removes only the filter of the chip, and resets the article with the type", () => {
+    const filters = { type: "noun", article: "die" as const, sources: ["chat" as const, "lesson" as const], saved: "month" as const };
+    expect(withoutFilter(filters, "source:chat").sources).toEqual(["lesson"]);
+    expect(withoutFilter(filters, "saved").saved).toBe("any");
+    expect(withoutFilter(filters, "type")).toMatchObject({ type: "all", article: "all", saved: "month" });
+    expect(withType(filters, "verb").article).toBe("all");
+    expect(withType(filters, "noun").article).toBe("die");
   });
 });
 
@@ -102,6 +169,17 @@ describe("sortWords", () => {
     expect(sortWords([newWord, oldWord], "needs-practice").map((w) => w.lemma)).toEqual(["alt", "neu"]);
   });
 
+  it("oldest puts the first saved word first", () => {
+    const older = word({ lemma: "alt", createdAt: "2026-10-01T10:00:00+00:00" });
+    const newer = word({ lemma: "neu", createdAt: "2026-10-05T10:00:00+00:00" });
+    expect(sortWords([newer, older], "oldest").map((w) => w.lemma)).toEqual(["alt", "neu"]);
+  });
+
+  it("az sorts by base form, ignoring case and accents", () => {
+    const list = [word({ lemma: "Zug" }), word({ lemma: "über" }), word({ lemma: "Apfel" })];
+    expect(sortWords(list, "az").map((w) => w.lemma)).toEqual(["Apfel", "über", "Zug"]);
+  });
+
   it("does not change the original list", () => {
     const list = [buch, strasse];
     sortWords(list, "newest");
@@ -111,7 +189,7 @@ describe("sortWords", () => {
 
 describe("listWords", () => {
   it("searches, filters and sorts together", () => {
-    const result = listWords([buch, strasse, gehen], "e", { source: "all", article: "die" }, "newest");
+    const result = listWords([buch, strasse, gehen], "e", { ...NO_FILTERS, type: "noun", article: "die" }, "newest");
     expect(result).toEqual([strasse]);
   });
 });

@@ -83,10 +83,18 @@ export async function POST(request: Request) {
       "word lookup failed",
       error instanceof Anthropic.APIError
         ? { type: `${error.name} ${error.status}`, detail: error.message }
-        : { type: error instanceof LookupFailedError ? error.message : String(error) },
+        : isDatabaseError(error)
+          ? // Supabase errors are plain objects, not Errors; their message names a column or table, never learner text.
+            { type: "database", code: error.code, detail: error.message }
+          : { type: error instanceof LookupFailedError ? error.message : String(error) },
     );
     return fail("busy", 503);
   }
 }
 
 class RateLimitedError extends Error {}
+
+/** A Supabase (PostgREST) error: an object with a code and a message. */
+function isDatabaseError(error: unknown): error is { code: string; message: string } {
+  return typeof error === "object" && error !== null && "code" in error && "message" in error;
+}

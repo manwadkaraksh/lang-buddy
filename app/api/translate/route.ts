@@ -3,10 +3,12 @@ import { z } from "zod";
 import { isOverHourlyLimit } from "@/lib/ai/rate-limit";
 import { TranslationFailedError, translateText } from "@/lib/ai/translate";
 import { logger } from "@/lib/logger";
+import { createTranslatedEntry, findEntryByLemma } from "@/lib/words/dictionary";
 import { createClient } from "@/lib/supabase/server";
 import { DIRECTIONS, MAX_TRANSLATE_CHARS, TRANSLATIONS_PER_HOUR } from "@/lib/translator/config";
 import { toTranslateResponse } from "@/lib/translator/normalize";
 import { countRequestsLastHour, recordRequest, removeRequest } from "@/lib/translator/rate-limit";
+import { resolveTranslatedWords } from "@/lib/translator/words";
 import type { TranslateErrorKind, TranslateResponse } from "@/lib/translator/types";
 
 const bodySchema = z.object({
@@ -23,8 +25,8 @@ function fail(error: TranslateErrorKind, status: number) {
 }
 
 /**
- * POST /api/translate. One structured Claude (Haiku) call per request; nothing is cached or stored
- * except a counter row for the hourly limit. The user id comes from the session.
+ * POST /api/translate. One structured Claude (Haiku) call per request; the learner's text and the translation
+ * are not stored. Stored: a counter row for the hourly limit, and shared dictionary entries for the words picked out. The user id comes from the session.
  */
 export async function POST(request: Request) {
   const supabase = await createClient();
@@ -46,7 +48,19 @@ export async function POST(request: Request) {
 
     const { data: profile } = await supabase.from("profiles").select("level").eq("id", user.id).maybeSingle();
     const result = await translateText({ text, direction, level: profile?.level ?? "A1" });
-    return respond(toTranslateResponse(result));
+    const normalized = toTranslateResponse(result);
+    if (!("translation" in normalized)) return respond(normalized);
+
+    // The words come from the German sentence: the text itself, or the translation when going into German.
+    // A failure here never costs the learner the translation; they just see no words.
+    const germanSentence = direction === "de-en" ? text : normalized.translation;
+    const words = await resolveTranslatedWords(
+      normalized.words,
+      germanSentence,
+      { findExisting: findEntryByLemma, create: createTranslatedEntry },
+      (wordError) => logger.error("translated word could not be stored", { type: String(wordError) }),
+    );
+    return respond({ translation: normalized.translation, words, hint: normalized.hint });
   } catch (error) {
     // A failed translation should not use up the learner's allowance.
     if (requestId) await removeRequest(supabase, requestId).catch(() => undefined);

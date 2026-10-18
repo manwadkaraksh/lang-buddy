@@ -15,13 +15,13 @@ import { fetchLookup, type LookupOutcome } from "@/lib/words/lookup-client";
 
 type Result = { query: string; attempt: number; outcome: LookupOutcome };
 
-/** A link to the Translator in Ask with the text filled in. Nothing is sent until the learner presses Translate. */
+/** A link to Translate in Ask with the text filled in. Nothing is sent until the learner presses Translate. */
 function TranslatorLink({ text, direction, children }: { text: string; direction: Direction; children: React.ReactNode }) {
   const params = new URLSearchParams({ view: "translator", dir: direction, text: text.slice(0, MAX_TRANSLATE_CHARS) });
   return (
     <Link
       href={`/ask?${params.toString()}`}
-      className="flex min-h-11 items-center text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+      className="flex min-h-11 items-center text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
     >
       {children}
     </Link>
@@ -109,7 +109,7 @@ export function DictionaryView({ query }: { query: string }) {
 
         {query !== "" && !canSearch && (
           <div className="space-y-1">
-            <p>Search one word at a time. For phrases, the translator will help.</p>
+            <p>Search one word at a time. For phrases, use Translate.</p>
             <TranslatorLink text={query} direction="de-en">
               Translate this phrase
             </TranslatorLink>
@@ -117,12 +117,18 @@ export function DictionaryView({ query }: { query: string }) {
         )}
 
         {isLoading && (
-          <div className="space-y-3 rounded-lg border bg-surface p-4">
-            <p className="text-ink-2">Looking up &ldquo;{query}&rdquo;…</p>
-            <div aria-hidden className="space-y-2 motion-safe:animate-pulse">
-              <div className="h-6 w-1/2 rounded-md bg-line" />
+          <div className="divide-y divide-line overflow-hidden rounded-lg border bg-surface">
+            <div className="space-y-3 p-5 md:p-6">
+              <p className="text-ink-2">Looking up &ldquo;{query}&rdquo;…</p>
+              <div aria-hidden className="space-y-2 motion-safe:animate-pulse">
+                <div className="h-5 w-1/4 rounded-md bg-line" />
+                <div className="h-8 w-2/3 rounded-md bg-line" />
+              </div>
+            </div>
+            <div aria-hidden className="space-y-3 p-5 motion-safe:animate-pulse md:p-6">
               <div className="h-4 w-3/4 rounded-md bg-line" />
               <div className="h-4 w-2/3 rounded-md bg-line" />
+              <div className="h-4 w-1/2 rounded-md bg-line" />
             </div>
           </div>
         )}
@@ -130,7 +136,7 @@ export function DictionaryView({ query }: { query: string }) {
         {outcome?.status === "not_german" && (
           <div className="space-y-1">
             <p>
-              &ldquo;{query}&rdquo; doesn&apos;t look like a German word. Check the spelling, or use the translator to
+              &ldquo;{query}&rdquo; doesn&apos;t look like a German word. Check the spelling, or use Translate to
               find the German for an English word.
             </p>
             <TranslatorLink text={query} direction="en-de">
@@ -158,9 +164,9 @@ export function DictionaryView({ query }: { query: string }) {
               {outcome.entries.length > 1 && ". More than one word is spelled this way."}
             </p>
             <ul className="space-y-3">
-              {outcome.entries.map((entry, index) => (
+              {outcome.entries.map((entry) => (
                 <li key={entry.id}>
-                  <DictionaryEntryCard entry={entry} isPrimary={index === 0} />
+                  <DictionaryEntryCard entry={entry} />
                 </li>
               ))}
             </ul>

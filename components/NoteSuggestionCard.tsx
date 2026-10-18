@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 // Links to act on, not buttons to look at: underlined, brand-coloured, with a 44px-tall hit area.
 const ACTION =
-  "inline-flex min-h-11 items-center rounded-sm px-0.5 font-semibold text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring disabled:opacity-50";
+  "inline-flex min-h-11 items-center rounded-sm px-0.5 font-semibold text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:opacity-50";
 
 /**
  * "Save this note?" under a tutor reply (PRD 6.1) as one quiet line of faded text with Save and Not now.

@@ -14,7 +14,7 @@ export function AppShell({ name, children }: { name: string; children: React.Rea
     <div className="flex h-dvh flex-col overflow-hidden">
       <a
         href="#main"
-        className="sr-only z-50 rounded-md bg-surface px-4 py-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+        className="sr-only z-50 rounded-md bg-surface px-4 py-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
       >
         Skip to content
       </a>
@@ -24,7 +24,7 @@ export function AppShell({ name, children }: { name: string; children: React.Rea
           {/* Named "Dictionary" with a book, not a magnifier, so it is not mistaken for searching the app. */}
           <Link
             href="/dictionary"
-            className="flex min-h-11 items-center gap-2 rounded-md px-3 text-sm font-medium hover:bg-accent focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+            className="flex min-h-11 items-center gap-2 rounded-md px-3 text-sm font-medium hover:bg-accent focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
           >
             <BookOpen size={18} aria-hidden />
             Dictionary

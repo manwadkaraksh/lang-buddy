@@ -85,7 +85,7 @@ export function MyNotesView({ initialNotes }: { initialNotes: Note[] }) {
           <p>Bookmark a Grammar Guide note, or write your own.</p>
           <Link
             href="/collection?view=notes&tab=guide"
-            className="flex min-h-11 items-center text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+            className="flex min-h-11 items-center text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
           >
             Open the Grammar Guide
           </Link>

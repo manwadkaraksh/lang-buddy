@@ -29,16 +29,19 @@ const STARTERS = [
 /**
  * The tutor chat. The page's scrolling area is <main>: the conversation scrolls in it and the
  * composer is pinned to its bottom edge, so nothing jumps when the keyboard or the reply length changes.
- * `switcher` is the Chat | Translator switch, shown in the sticky top row beside the chat actions.
+ * `switcher` is the Chat | Translate switch, shown in the sticky top row beside the chat actions.
  */
 export function ChatView({
   switcher,
   initialConversationId,
   initialMessages,
+  autoSend,
 }: {
   switcher: React.ReactNode;
   initialConversationId: string;
   initialMessages: ChatItem[];
+  /** A message to send once, as soon as the chat opens (from "See full conjugation"). */
+  autoSend?: string;
 }) {
   const { messages, isStreaming, error, send, startNewChat, resolveSuggestion } = useChatStream(
     initialConversationId,
@@ -52,6 +55,7 @@ export function ChatView({
   const keepRef = useRef<HTMLButtonElement>(null);
   const scrollerRef = useRef<HTMLElement | null>(null);
   const followRef = useRef(true);
+  const hasAutoSent = useRef(false);
 
   // Open at the newest message, then follow new text only while the learner is near the bottom.
   // Scrolling up to re-read something is never fought; "Jump to latest" brings them back.
@@ -81,6 +85,16 @@ export function ChatView({
     input.style.height = "auto";
     input.style.height = `${Math.min(input.scrollHeight, MAX_INPUT_HEIGHT_PX)}px`;
   }, [text]);
+
+  // Sends the message a link asked for, once, and clears it from the address so a reload does not send it again.
+  useEffect(() => {
+    if (!autoSend || hasAutoSent.current) return;
+    hasAutoSent.current = true;
+    window.history.replaceState(null, "", "/ask");
+    void send(autoSend).then((failedText) => {
+      if (failedText) setText(failedText); // give the text back so nothing is lost
+    });
+  }, [autoSend, send]);
 
   useEffect(() => {
     if (isConfirmingClear) keepRef.current?.focus();
@@ -174,7 +188,7 @@ export function ChatView({
                       setText(starter.text);
                       inputRef.current?.focus();
                     }}
-                    className="flex h-full min-h-11 w-full flex-col gap-1 rounded-lg border bg-surface p-5 text-left transition-colors duration-200 hover:bg-brand-wash focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+                    className="flex h-full min-h-11 w-full flex-col gap-1 rounded-lg border bg-surface p-5 text-left transition-colors duration-200 hover:bg-brand-wash focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
                   >
                     <span className="text-lg font-extrabold tracking-[-0.02em]">{starter.title}</span>
                     <span
@@ -190,7 +204,7 @@ export function ChatView({
           </div>
         ) : (
           // role="log" is a polite live region; aria-busy holds announcements until the reply is complete.
-          <ol role="log" aria-label="Conversation with your tutor" aria-busy={isStreaming} className="space-y-6">
+          <ol role="log" aria-label="Conversation with your tutor" aria-busy={isStreaming} className="space-y-4">
             {messages.map((m) => (
               <ChatMessage
                 key={m.id}
@@ -236,7 +250,7 @@ export function ChatView({
         <label htmlFor="chat-input" className="sr-only">
           Message to your tutor
         </label>
-        <div className="flex items-end gap-2 rounded-[1.75rem] border border-input bg-surface p-1.5 pl-3 focus-within:ring-[3px] focus-within:ring-ring">
+        <div className="flex items-end gap-2 rounded-[1.75rem] border border-input bg-surface p-1.5 pl-3 focus-within:border-ring">
           <textarea
             id="chat-input"
             ref={inputRef}

@@ -1,7 +1,8 @@
-import type { LookupListResult } from "@/lib/ai/lookup-list-schema";
+import type { LookupListResult, RichFields } from "@/lib/ai/lookup-list-schema";
 import type { LookupResult } from "@/lib/ai/lookup-schema";
 import { MAX_SEARCH_ENTRIES } from "@/lib/words/config";
 import { sortEntries } from "@/lib/words/dictionary-search";
+import { cleanInflections, cleanSenses, cleanTags } from "@/lib/words/entry-content";
 import type { WordEntry } from "@/lib/words/types";
 
 export type LookupDeps = {
@@ -49,8 +50,11 @@ export type SearchDeps = {
   findCached: (form: string) => Promise<CachedMatch[]>;
   askClaude: (word: string) => Promise<LookupListResult>;
   /** Saves the entries, marks the spelling as fully searched and returns what the cache now holds for it. */
-  store: (results: LookupResult[], word: string) => Promise<WordEntry[]>;
+  store: (results: SearchResult[], word: string) => Promise<WordEntry[]>;
 };
+
+/** A dictionary search result ready to store: a lookup result plus tags, meanings and forms. */
+export type SearchResult = LookupResult & RichFields;
 
 export type ResolvedSearch = { entries: WordEntry[]; fromCache: boolean } | { notGerman: true };
 
@@ -65,11 +69,22 @@ export async function resolveSearch(word: string, deps: SearchDeps): Promise<Res
   if (cached.length > 0 && cached.every((match) => match.fullySearched)) return fromCache();
 
   const list = await deps.askClaude(word);
-  const results: LookupResult[] = list.isGermanWord
+  const results: SearchResult[] = list.isGermanWord
     ? list.entries
         .filter((entry) => entry.lemma.trim())
         .slice(0, MAX_SEARCH_ENTRIES)
-        .map((entry) => ({ ...entry, isGermanWord: true }))
+        .map((entry) => {
+          const senses = cleanSenses(entry.senses);
+          return {
+            ...entry,
+            isGermanWord: true,
+            // The word card shows one example: the first meaning's.
+            example: senses[0]?.german ?? "",
+            tags: cleanTags(entry.tags),
+            senses,
+            inflections: cleanInflections(entry.inflections),
+          };
+        })
     : [];
 
   if (results.length === 0) {

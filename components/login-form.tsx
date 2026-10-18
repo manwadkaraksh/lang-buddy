@@ -206,7 +206,7 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
           <button
             type="submit"
             disabled={demoPending}
-            className="min-h-11 rounded-md px-2 text-brand-ink underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+            className="min-h-11 rounded-md px-2 text-brand-ink underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
           >
             {demoPending ? "Opening the demo…" : "Try the demo account"}
           </button>
@@ -214,11 +214,11 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
         <FormError>{demoError}</FormError>
         <p className="text-ink-2">
           By continuing you agree to our{" "}
-          <Link href="/terms" className="text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring">
+          <Link href="/terms" className="text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring">
             Terms
           </Link>{" "}
           and{" "}
-          <Link href="/privacy" className="text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring">
+          <Link href="/privacy" className="text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring">
             Privacy Policy
           </Link>
           .

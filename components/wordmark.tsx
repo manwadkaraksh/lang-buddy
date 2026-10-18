@@ -6,7 +6,7 @@ export function Wordmark({ className, href = "/" }: { className?: string; href?:
     <Link
       href={href}
       className={cn(
-        "inline-flex items-center gap-2 whitespace-nowrap rounded-full text-[1.4rem] font-extrabold tracking-[-0.04em] focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring",
+        "inline-flex items-center gap-2 whitespace-nowrap rounded-full text-[1.4rem] font-extrabold tracking-[-0.04em] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring",
         className,
       )}
     >

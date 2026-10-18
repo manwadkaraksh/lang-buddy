@@ -19,14 +19,3 @@ export function sortEntries(entries: WordEntry[], typed: string): WordEntry[] {
       a.partOfSpeech.localeCompare(b.partOfSpeech),
   );
 }
-
-/** The forms worth listing on an entry: not the base form or plural, which already have their own lines. */
-export function otherForms(entry: WordEntry): string[] {
-  const seen = new Set([entry.lemma, entry.plural ?? ""].map((form) => form.toLowerCase()));
-  return entry.forms.filter((form) => {
-    const key = form.toLowerCase();
-    if (!key || seen.has(key)) return false;
-    seen.add(key);
-    return true;
-  });
-}

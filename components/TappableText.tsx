@@ -12,18 +12,22 @@ import { sentenceAround, tokenize } from "@/lib/words/tokenize";
  * Saved words get a small mark and are announced as saved.
  * `context` is the longer text the words came from, used to find the sentence for the lookup.
  * `source` is where the text is shown, so a saved word is filed under the right category.
+ * `emphasis` is a word (or words) to set in bold, such as the word a dictionary example is about.
  */
 export function TappableText({
   text,
   context = text,
   source = "chat",
+  emphasis = null,
 }: {
   text: string;
   context?: string;
   source?: "chat" | "lesson" | "dictionary" | "translator";
+  emphasis?: string | null;
 }) {
   const openWord = useWordCard();
   const saved = useSavedWords();
+  const emphasised = new Set((emphasis ?? "").toLowerCase().split(/\s+/).filter(Boolean));
 
   return (
     <span lang="de" className="font-german">
@@ -45,8 +49,9 @@ export function TappableText({
             // Generous vertical padding gives a bigger tap area than the line of text itself. Browsers lay a
             // <button> out as inline-block, so the matching negative margin keeps the padding from stretching the line.
             className={cn(
-              "-mx-0.5 -my-2 inline cursor-pointer rounded-sm px-0.5 py-2 align-baseline underline decoration-dotted decoration-ink-2 underline-offset-4 hover:bg-brand-wash focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring",
+              "-mx-0.5 -my-2 inline cursor-pointer rounded-sm px-0.5 py-2 align-baseline underline decoration-dotted decoration-ink-2 underline-offset-4 hover:bg-brand-wash focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring",
               isSaved && "font-semibold decoration-solid",
+              emphasised.has(token.text.toLowerCase()) && "font-extrabold",
             )}
           >
             {token.text}

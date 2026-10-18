@@ -7,20 +7,21 @@ import { MESSAGES_SHOWN, retentionCutoff } from "@/lib/ai/chat-config";
 import { createClient } from "@/lib/supabase/server";
 import { noteSuggestionSchema, type SuggestionState } from "@/lib/notes/suggestion";
 import { MAX_TRANSLATE_CHARS, parseDirection } from "@/lib/translator/config";
+import { conjugationMessage, parseConjugationVerb } from "@/lib/words/conjugation-link";
 
 export const metadata = { title: "Ask" };
 
 const VIEWS = [
   { id: "chat", label: "Chat" },
-  { id: "translator", label: "Translator" },
+  { id: "translator", label: "Translate" },
 ] as const;
 
 export default async function Page({
   searchParams,
 }: {
-  searchParams: Promise<{ view?: string; text?: string | string[]; dir?: string }>;
+  searchParams: Promise<{ view?: string; text?: string | string[]; dir?: string; conjugate?: string | string[] }>;
 }) {
-  const { view, text, dir } = await searchParams;
+  const { view, text, dir, conjugate } = await searchParams;
   const current = view === "translator" ? "translator" : "chat";
 
   // Same switch, same place, in both views, so changing view never moves it.
@@ -42,12 +43,24 @@ export default async function Page({
   // The chat keeps its composer pinned to the bottom of the screen, so the page has no bottom padding of its own.
   return (
     <PageContainer className="flex flex-col pb-0 md:pb-0">
-      <Chat switcher={switcher} />
+      <Chat switcher={switcher} conjugateVerb={parseConjugationVerb(conjugate)} />
     </PageContainer>
   );
 }
 
-async function Chat({ switcher }: { switcher: React.ReactNode }) {
+async function Chat({ switcher, conjugateVerb }: { switcher: React.ReactNode; conjugateVerb: string | null }) {
+  // "See full conjugation" in the Dictionary: a fresh conversation that sends the question as soon as it opens.
+  if (conjugateVerb) {
+    return (
+      <ChatView
+        switcher={switcher}
+        initialConversationId={crypto.randomUUID()}
+        initialMessages={[]}
+        autoSend={conjugationMessage(conjugateVerb)}
+      />
+    );
+  }
+
   const supabase = await createClient();
 
   // Newest messages first, then flip: continue the conversation the learner last used.

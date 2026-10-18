@@ -109,7 +109,7 @@ export function GuideView({
           {isFiltering && (
             <Link
               href="/collection?view=notes&tab=guide"
-              className="flex min-h-11 items-center text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+              className="flex min-h-11 items-center text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
             >
               Clear search and topic
             </Link>

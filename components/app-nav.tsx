@@ -34,7 +34,7 @@ export function AppNav() {
                 className={cn(
                   "flex min-h-14 flex-col items-center justify-center gap-0.5 break-words px-1 text-center text-xs font-medium text-ink-2",
                   "md:min-h-11 md:flex-row md:justify-start md:gap-3 md:rounded-full md:px-4 md:text-left md:text-sm",
-                  "focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring transition-colors duration-200",
+                  "focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring transition-colors duration-200",
                   // The active tab is a heavier label in the brand colour plus a wash behind it: the icon on phones, the whole row on desktop.
                   // Other tabs light up on hover in the sidebar; the active one keeps its wash.
                   active ? "font-bold text-brand-ink md:bg-brand-wash" : "hover:text-ink md:hover:bg-secondary/50",

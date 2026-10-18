@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-const PARTS_OF_SPEECH = [
+export const PARTS_OF_SPEECH = [
   "noun",
   "verb",
   "adjective",

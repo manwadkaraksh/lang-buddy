@@ -13,7 +13,8 @@ export type NoteTopic = (typeof NOTE_TOPICS)[number];
 
 export const MAX_TITLE_CHARS = 80;
 export const MAX_RULE_CHARS = 200;
-export const MAX_BODY_CHARS = 2000;
+// Room for a whole tutor reply with a table: a note saved from chat keeps everything the learner saw.
+export const MAX_BODY_CHARS = 6000;
 export const MAX_EXCEPTIONS_CHARS = 500;
 export const MAX_EXAMPLES = 5;
 export const MAX_EXAMPLE_CHARS = 200;

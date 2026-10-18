@@ -3,3 +3,4 @@
 export const TUTOR_MODEL = "claude-opus-5-5";
 export const LOOKUP_MODEL = "claude-haiku-5-5";
 export const TRANSLATOR_MODEL = "claude-haiku-5-5";
+export const NOTE_CONDENSER_MODEL = "claude-haiku-5-5";

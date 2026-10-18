@@ -28,14 +28,16 @@ export default async function Page({
   const current = view === "notes" ? "notes" : "words";
   const noteTab = tab === "mine" ? "mine" : "guide";
   const supabase = await createClient();
+  const switcher = <ViewSwitch label="Collection view" basePath="/collection" views={VIEWS} current={current} />;
 
   return (
-    <PageContainer className="space-y-6">
-      <ViewSwitch label="Collection view" basePath="/collection" views={VIEWS} current={current} />
+    // Words is a grid that uses the whole width; Notes stays a reading column.
+    <PageContainer className={current === "words" ? "max-w-none space-y-6" : "space-y-6"}>
       {current === "words" ? (
-        <WordsView initialWords={await getSavedWords(supabase)} />
+        <WordsView initialWords={await getSavedWords(supabase)} switcher={switcher} />
       ) : (
         <div className="space-y-4">
+          {switcher}
           <ViewSwitch
             label="Notes view"
             basePath="/collection"

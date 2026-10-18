@@ -1,8 +1,22 @@
+import type { WordEntry } from "@/lib/words/types";
+
 export type TranslateErrorKind = "unauthorized" | "invalid" | "rate_limited" | "busy";
+
+/** A word of the German sentence worth learning, as Claude described it and after cleaning. */
+export type TranslatedWordInfo = {
+  lemma: string;
+  article: "der" | "die" | "das" | null;
+  plural: string | null;
+  partOfSpeech: string;
+  meaning: string;
+};
+
+/** A word under "Words in this sentence": its shared dictionary entry (so it can be saved) and what it means here. */
+export type TranslatedWord = { entry: WordEntry; meaning: string };
 
 /** What /api/translate returns. */
 export type TranslateResponse =
-  | { translation: string }
+  | { translation: string; words: TranslatedWord[]; hint: string | null }
   | { wrongLanguage: true }
   | { unusable: true }
   | { error: TranslateErrorKind };

@@ -3,6 +3,8 @@
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { logger } from "@/lib/logger";
+import { condenseNoteBody } from "@/lib/ai/condense-note";
+import { fitNoteBody } from "@/lib/notes/reply-body";
 import { noteSuggestionSchema } from "@/lib/notes/suggestion";
 import { createClient } from "@/lib/supabase/server";
 
@@ -25,8 +27,8 @@ const messageIdSchema = z.string().uuid();
 
 /**
  * Saves the note the tutor suggested under a reply: a bookmark for a Grammar Guide note, or a new
- * personal note (source "chat") for a draft. The suggestion is read from the stored reply, never taken
- * from the browser. The reply is marked first, so pressing Save twice cannot save two notes.
+ * personal note (source "chat") for a draft; the draft keeps the whole reply as its body, condensed to its gist when the reply is too long for a note. The suggestion and
+ * the reply are read from the stored message, never taken from the browser. The reply is marked first, so pressing Save twice cannot save two notes.
  */
 export async function acceptNoteSuggestion(messageId: string): Promise<{ ok: boolean }> {
   if (!messageIdSchema.safeParse(messageId).success) return { ok: false };
@@ -38,7 +40,7 @@ export async function acceptNoteSuggestion(messageId: string): Promise<{ ok: boo
 
   const { data: row } = await supabase
     .from("chat_messages")
-    .select("suggested_note, suggestion_state")
+    .select("suggested_note, suggestion_state, content")
     .eq("id", messageId)
     .eq("user_id", user.id)
     .maybeSingle();
@@ -58,6 +60,20 @@ export async function acceptNoteSuggestion(messageId: string): Promise<{ ok: boo
   if (!claimed || claimed.length === 0) return { ok: false };
 
   const note = suggestion.data;
+  // A draft keeps the whole reply. A reply too long for a note is condensed to its gist; if that fails the
+  // save fails (and the card comes back) rather than saving a cut-off note.
+  let body = "";
+  if (note.kind === "draft") {
+    try {
+      body = (await fitNoteBody(String(row.content ?? ""), condenseNoteBody)) ?? "";
+    } catch (error) {
+      logger.error("condense note failed", { type: String(error) });
+    }
+    if (!body) {
+      await supabase.from("chat_messages").update({ suggestion_state: null }).eq("id", messageId).eq("user_id", user.id);
+      return { ok: false };
+    }
+  }
   const { error } =
     note.kind === "existing"
       ? await supabase.from("saved_notes").insert({ user_id: user.id, note_id: note.noteId })
@@ -66,7 +82,8 @@ export async function acceptNoteSuggestion(messageId: string): Promise<{ ok: boo
           source: "chat",
           title: note.title,
           rule: note.rule,
-          body: "",
+          // The whole reply the learner saw, tables and explanations included, read from the stored message.
+          body,
           examples: note.examples,
           exceptions: "",
           topic: note.topic,

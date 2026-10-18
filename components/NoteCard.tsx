@@ -1,5 +1,5 @@
-import ReactMarkdown from "react-markdown";
 import { Volume2 } from "lucide-react";
+import { NoteBody } from "@/components/NoteBody";
 import { TappableText } from "@/components/TappableText";
 import { Button } from "@/components/ui/button";
 import type { Note } from "@/lib/notes/types";
@@ -22,14 +22,7 @@ export function NoteCard({ note, actions }: { note: Note; actions: React.ReactNo
         <p className="font-semibold">{note.rule}</p>
       </div>
 
-      {note.body && (
-        <div className="space-y-2 break-words [&_ol]:list-decimal [&_ol]:pl-5 [&_strong]:font-semibold [&_ul]:list-disc [&_ul]:space-y-1 [&_ul]:pl-5">
-          {/* Notes can't carry real links or HTML: links are dropped and only their text stays. */}
-          <ReactMarkdown urlTransform={() => ""} components={{ a: ({ children }) => <>{children}</> }}>
-            {note.body}
-          </ReactMarkdown>
-        </div>
-      )}
+      {note.body && <NoteBody markdown={note.body} />}
 
       {note.examples.length > 0 && (
         <section aria-label="Examples" className="space-y-1">

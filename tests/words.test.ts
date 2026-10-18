@@ -17,6 +17,9 @@ const buch: WordEntry = {
   forms: ["buch", "buches", "bücher", "büchern"],
   example: "Das Buch ist neu.",
   note: null,
+  tags: [],
+  senses: [],
+  inflections: [],
 };
 
 const buchResult: LookupResult = {

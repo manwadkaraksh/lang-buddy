@@ -8,7 +8,7 @@ export const TRANSLATIONS_PER_HOUR = 30;
 export const DIRECTIONS = ["de-en", "en-de"] as const;
 export type Direction = (typeof DIRECTIONS)[number];
 
-/** German to English first: the most common need is understanding a sentence from class. */
+/** German to English first: the most common need is understanding a German sentence. */
 export const DEFAULT_DIRECTION: Direction = "de-en";
 
 export const DIRECTION_LABELS: Record<Direction, { from: string; to: string }> = {

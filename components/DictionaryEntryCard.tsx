@@ -45,7 +45,7 @@ export function DictionaryEntryCard({ entry, isPrimary }: { entry: WordEntry; is
       </div>
 
       <p>{entry.english}</p>
-      <div className="rounded-md bg-senf-wash p-3">
+      <div className="rounded-md bg-brand-wash p-3">
         <p className="text-label uppercase text-ink-2">Example</p>
         <p className="text-german">
           <TappableText text={entry.example} source="dictionary" />

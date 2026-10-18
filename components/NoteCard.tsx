@@ -60,7 +60,7 @@ export function NoteCard({ note, actions }: { note: Note; actions: React.ReactNo
       )}
 
       {note.exceptions && (
-        <section aria-label="Exceptions" className="space-y-1 rounded-md bg-senf-wash p-3">
+        <section aria-label="Exceptions" className="space-y-1 rounded-md bg-brand-wash p-3">
           <h3 className="text-label uppercase text-ink-2">Watch out</h3>
           <p className="break-words">{note.exceptions}</p>
         </section>

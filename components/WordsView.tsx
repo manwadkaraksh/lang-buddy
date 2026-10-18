@@ -74,7 +74,7 @@ export function WordsView({ initialWords }: { initialWords: SavedWord[] }) {
   }
 
   return (
-    <section className="max-w-2xl space-y-4">
+    <section className="space-y-4">
       <div>
         <h1 className="font-german text-title-lg">Words</h1>
         <p className="text-ink-2">
@@ -87,7 +87,7 @@ export function WordsView({ initialWords }: { initialWords: SavedWord[] }) {
           <p>Tap any German word in a tutor reply to save it here.</p>
           <Link
             href="/ask"
-            className="inline-flex min-h-11 items-center text-senf-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+            className="inline-flex min-h-11 items-center text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
           >
             Go to Ask
           </Link>
@@ -154,7 +154,7 @@ export function WordsView({ initialWords }: { initialWords: SavedWord[] }) {
               {isSingleWord(query) && (
                 <Link
                   href={`/dictionary?q=${encodeURIComponent(query.trim())}`}
-                  className="flex min-h-11 items-center text-senf-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+                  className="flex min-h-11 items-center text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
                 >
                   Look up &ldquo;{query.trim()}&rdquo; in the Dictionary
                 </Link>

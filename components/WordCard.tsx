@@ -79,7 +79,7 @@ export function WordCard({
       {state.status === "ready" && (
         <>
           <p>{state.entry.english}</p>
-          <div className="rounded-md bg-senf-wash p-3">
+          <div className="rounded-md bg-brand-wash p-3">
             <p className="text-label uppercase text-ink-2">Example</p>
             <p lang="de" className="font-german text-german">
               {state.entry.example}

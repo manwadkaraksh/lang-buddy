@@ -102,7 +102,7 @@ export function OnboardingForm() {
                 className={cn(
                   "relative flex min-h-24 cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-input bg-surface transition-colors duration-200",
                   // Selected = thicker ink border, wash fill and a check icon, so it isn't colour alone.
-                  "has-[:checked]:border-ink has-[:checked]:bg-senf-wash",
+                  "has-[:checked]:border-ink has-[:checked]:bg-brand-wash",
                   "has-[:focus-visible]:ring-[3px] has-[:focus-visible]:ring-ring",
                 )}
               >

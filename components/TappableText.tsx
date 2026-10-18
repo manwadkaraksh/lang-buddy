@@ -42,9 +42,10 @@ export function TappableText({
                 source,
               })
             }
-            // Generous vertical padding gives a bigger tap area than the line of text itself.
+            // Generous vertical padding gives a bigger tap area than the line of text itself. Browsers lay a
+            // <button> out as inline-block, so the matching negative margin keeps the padding from stretching the line.
             className={cn(
-              "-mx-0.5 inline cursor-pointer rounded-sm px-0.5 py-2 align-baseline underline decoration-dotted decoration-ink-2 underline-offset-4 hover:bg-senf-wash focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring",
+              "-mx-0.5 -my-2 inline cursor-pointer rounded-sm px-0.5 py-2 align-baseline underline decoration-dotted decoration-ink-2 underline-offset-4 hover:bg-brand-wash focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring",
               isSaved && "font-semibold decoration-solid",
             )}
           >

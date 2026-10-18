@@ -1,3 +1,5 @@
+import { PageContainer } from "@/components/PageContainer";
+
 export function ComingSoon({
   title,
   subtitle,
@@ -8,10 +10,12 @@ export function ComingSoon({
   milestone: number;
 }) {
   return (
-    <section className="max-w-2xl space-y-2">
-      <h1 className="font-german text-title-lg">{title}</h1>
-      {subtitle && <p className="text-ink-2">{subtitle}</p>}
-      <p className="text-ink-2">Coming in Milestone {milestone}.</p>
-    </section>
+    <PageContainer>
+      <section className="space-y-2">
+        <h1 className="font-german text-title-lg">{title}</h1>
+        {subtitle && <p className="text-ink-2">{subtitle}</p>}
+        <p className="text-ink-2">Coming in Milestone {milestone}.</p>
+      </section>
+    </PageContainer>
   );
 }

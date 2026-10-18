@@ -23,18 +23,17 @@ export function ViewSwitch({
   params?: Record<string, string>;
 }) {
   return (
-    <nav aria-label={label} className="inline-flex rounded-md bg-secondary p-1">
+    <nav aria-label={label} className="inline-flex rounded-full bg-secondary p-1">
       {views.map(({ id, label: viewLabel }) => (
         <Link
           key={id}
           href={`${basePath}?${new URLSearchParams({ ...params, [param]: id }).toString()}`}
           aria-current={current === id ? "page" : undefined}
           className={cn(
-            "flex min-h-11 min-w-24 items-center justify-center rounded-md px-4 text-sm font-medium text-ink-2 transition-colors duration-200",
+            "flex min-h-11 min-w-24 items-center justify-center rounded-full px-5 text-sm font-semibold text-ink-2 transition-colors duration-200",
             "focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring",
-            // Selected view: fill + semibold + Senf underline (not fill alone).
-            current === id &&
-              "bg-surface font-semibold text-ink underline decoration-senf decoration-[3px] underline-offset-8",
+            // Selected view: a raised white thumb and darker text, plus aria-current for screen readers.
+            current === id && "bg-surface text-ink shadow-[0_1px_3px_rgba(0,0,0,0.12)]",
           )}
         >
           {viewLabel}

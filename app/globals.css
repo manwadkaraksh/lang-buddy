@@ -4,71 +4,73 @@
 
 @layer base {
   :root {
-    --background: 60 14% 95%;
-    --foreground: 60 4% 10%;
+    --background: 60 20% 98%;
+    --foreground: 120 3% 6%;
     --card: 0 0% 100%;
-    --card-foreground: 60 4% 10%;
+    --card-foreground: 120 3% 6%;
     --popover: 0 0% 100%;
-    --popover-foreground: 60 4% 10%;
-    --primary: 43 81% 56%;
-    --primary-foreground: 60 4% 10%;
-    --secondary: 51 11% 90%;
-    --secondary-foreground: 60 4% 10%;
-    --muted: 51 11% 90%;
-    --muted-foreground: 43 4% 35%;
-    --accent: 51 11% 90%;
-    --accent-foreground: 60 4% 10%;
-    --border: 51 11% 87%;
+    --popover-foreground: 120 3% 6%;
+    --primary: 152 48% 32%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 72 12% 92%;
+    --secondary-foreground: 120 3% 6%;
+    --muted: 72 12% 92%;
+    --muted-foreground: 75 4% 41%;
+    --accent: 72 12% 92%;
+    --accent-foreground: 120 3% 6%;
+    --border: 72 11% 91%;
     --input: 45 4% 52%; /* 3.6:1 on --surface (WCAG 1.4.11) */
-    --ring: 42 100% 24%; /* focus ring: senf-ink in light (6.7:1), senf in dark */
-    --radius: 0.875rem;
+    --ring: 153 55% 27%; /* focus ring: brand-ink in light (7:1), a lighter green in dark */
+    --radius: 1.75rem;
 
-    /* Lang Buddy tokens (PRD 9.1) */
-    --bg: 60 14% 95%;
+    /* Lang Buddy tokens */
+    --bg: 60 20% 98%;
     --surface: 0 0% 100%;
-    --ink: 60 4% 10%;
-    --ink-2: 43 4% 35%;
-    --line: 51 11% 87%;
-    --senf: 43 81% 56%;
-    --senf-ink: 42 100% 24%;
+    --ink: 120 3% 6%;
+    --ink-2: 75 5% 32%;
+    --line: 72 11% 91%;
+    --brand: 152 48% 32%; /* forest green; text on it is always white */
+    --brand-foreground: 0 0% 100%;
+    --brand-ink: 153 55% 27%; /* links and small accent text */
+    --brand-wash: 146 33% 92%;
     --der: 217 69% 46%;
     --die: 3 60% 49%;
     --das: 148 59% 30%;
-    --senf-wash: 44 81% 91%;
     --der-wash: 217 73% 94%;
     --die-wash: 6 74% 95%;
     --das-wash: 144 37% 92%;
   }
   .dark {
-    --background: 60 3% 6%;
-    --foreground: 45 21% 93%;
-    --card: 60 4% 11%;
-    --card-foreground: 45 21% 93%;
-    --popover: 60 4% 11%;
-    --popover-foreground: 45 21% 93%;
-    --primary: 43 86% 64%;
-    --primary-foreground: 60 4% 10%;
-    --secondary: 45 5% 17%;
-    --secondary-foreground: 45 21% 93%;
-    --muted: 45 5% 17%;
-    --muted-foreground: 40 5% 62%;
-    --accent: 45 5% 17%;
-    --accent-foreground: 45 21% 93%;
-    --border: 45 5% 17%;
-    --input: 40 5% 45%; /* 3.7:1 on --surface */
-    --ring: 43 86% 64%;
+    --background: 160 10% 6%;
+    --foreground: 90 15% 95%;
+    --card: 150 8% 10%;
+    --card-foreground: 90 15% 95%;
+    --popover: 150 8% 10%;
+    --popover-foreground: 90 15% 95%;
+    --primary: 152 48% 32%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 144 7% 14%;
+    --secondary-foreground: 90 15% 95%;
+    --muted: 144 7% 14%;
+    --muted-foreground: 112 4% 58%;
+    --accent: 144 6% 16%;
+    --accent-foreground: 90 15% 95%;
+    --border: 144 6% 16%;
+    --input: 112 4% 45%; /* 3.7:1 on --surface */
+    --ring: 147 51% 61%;
 
-    --bg: 60 3% 6%;
-    --surface: 60 4% 11%;
-    --ink: 45 21% 93%;
-    --ink-2: 40 5% 62%;
-    --line: 45 5% 17%;
-    --senf: 43 86% 64%;
-    --senf-ink: 43 86% 64%;
+    --bg: 160 10% 6%;
+    --surface: 150 8% 10%;
+    --ink: 90 15% 95%;
+    --ink-2: 113 4% 67%;
+    --line: 144 6% 16%;
+    --brand: 152 48% 32%;
+    --brand-foreground: 0 0% 100%;
+    --brand-ink: 147 51% 61%;
+    --brand-wash: 148 27% 12%;
     --der: 220 100% 74%;
     --die: 4 100% 73%;
     --das: 146 50% 57%;
-    --senf-wash: 42 36% 13%;
     --der-wash: 220 37% 16%;
     --die-wash: 6 38% 17%;
     --das-wash: 141 37% 14%;
@@ -82,7 +84,7 @@
   html {
     font-size: 17px; /* base text 17px; all sizes in rem follow the browser setting */
   }
-  /* German compounds are long. At 200% text a heading can be wider than a phone,
+  /* One typeface for everything (English and German). German compounds are long. At 200% text a heading can be wider than a phone,
      so let it hyphenate (uses the element's lang="de") and break as a last resort. */
   h1,
   h2,
@@ -92,7 +94,7 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   }
 }
 

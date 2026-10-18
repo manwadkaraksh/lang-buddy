@@ -7,18 +7,13 @@ import { Button } from "@/components/ui/button";
 import { DIRECTION_LABELS, MAX_TRANSLATE_CHARS, type Direction } from "@/lib/translator/config";
 import { fetchTranslation, type TranslateOutcome } from "@/lib/translator/translate-client";
 
-const EXAMPLES: Record<Direction, string> = {
-  "de-en": "Ich gebe dem Mann das Buch.",
-  "en-de": "Where is the train station?",
-};
-
 const OTHER: Record<Direction, Direction> = { "de-en": "en-de", "en-de": "de-en" };
 const LANG_CODE: Record<Direction, { from: "de" | "en"; to: "de" | "en" }> = {
   "de-en": { from: "de", to: "en" },
   "en-de": { from: "en", to: "de" },
 };
 
-const panel = "flex min-h-40 flex-col rounded-lg border bg-surface p-4";
+const panel = "flex min-h-40 flex-col rounded-lg border bg-surface p-5";
 
 /** The Translator view of the Ask tab: a source box and a result box, with an arrow between them to swap languages. */
 export function TranslatorView({
@@ -33,7 +28,6 @@ export function TranslatorView({
   const [isLoading, setIsLoading] = useState(false);
   const [shown, setShown] = useState<{ direction: Direction; outcome: TranslateOutcome } | null>(null);
   const requestId = useRef(0);
-  const inputRef = useRef<HTMLTextAreaElement>(null);
 
   async function translate(nextText: string, nextDirection: Direction) {
     const message = nextText.trim();
@@ -89,7 +83,6 @@ export function TranslatorView({
             </label>
             <textarea
               id="translator-input"
-              ref={inputRef}
               lang={code.from}
               value={text}
               onChange={(event) => setText(event.target.value)}
@@ -172,24 +165,6 @@ export function TranslatorView({
           </Button>
         </div>
       </form>
-
-      {!shown && !isLoading && text.trim() === "" && (
-        <div className="space-y-3 rounded-lg border bg-surface p-4">
-          <p>Try an example, or paste a sentence from class.</p>
-          <Button
-            type="button"
-            variant="outline"
-            size="sm"
-            lang={code.from}
-            onClick={() => {
-              setText(EXAMPLES[direction]);
-              inputRef.current?.focus();
-            }}
-          >
-            {EXAMPLES[direction]}
-          </Button>
-        </div>
-      )}
     </section>
   );
 }

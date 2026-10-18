@@ -3,14 +3,18 @@
 import { useState } from "react";
 import Link from "next/link";
 import { toast } from "sonner";
-import { Check } from "lucide-react";
 import { acceptNoteSuggestion, dismissNoteSuggestion } from "@/app/(app)/ask/actions";
-import { Button } from "@/components/ui/button";
 import type { ChatSuggestion, SuggestionState } from "@/lib/notes/suggestion";
+import { cn } from "@/lib/utils";
+
+// Links to act on, not buttons to look at: underlined, brand-coloured, with a 44px-tall hit area.
+const ACTION =
+  "inline-flex min-h-11 items-center rounded-sm px-0.5 font-semibold text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring disabled:opacity-50";
 
 /**
- * "Save this note?" under a tutor reply (PRD 6.1). Nothing is saved until the learner presses Save.
- * Save is outlined, not filled: the filled button on this screen is Send.
+ * "Save this note?" under a tutor reply (PRD 6.1) as one quiet line of faded text with Save and Not now.
+ * Nothing is saved until the learner presses Save. They are real <button>s, styled as links: they act, they
+ * do not navigate, so keyboards and screen readers should treat them as buttons.
  */
 export function NoteSuggestionCard({
   suggestion,
@@ -41,56 +45,36 @@ export function NoteSuggestionCard({
 
   if (state === "saved") {
     return (
-      <div className="flex max-w-[85%] flex-wrap items-center gap-x-3 rounded-lg border bg-surface px-4 py-3">
-        <p className="flex items-center gap-2">
-          <Check aria-hidden className="size-4" /> Saved to My notes: {note.title}
-        </p>
-        <Link
-          href="/collection?view=notes&tab=mine"
-          className="flex min-h-11 items-center text-senf-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
-        >
+      <p className="flex flex-wrap items-center gap-x-4 px-6 text-sm text-ink-2">
+        <span>Saved to My notes: {note.title}.</span>
+        <Link href="/collection?view=notes&tab=mine" className={cn(ACTION)}>
           Open My notes
         </Link>
-      </div>
+      </p>
     );
   }
 
   return (
-    <section aria-label="Note suggestion" className="max-w-[85%] space-y-3 rounded-lg border bg-senf-wash p-4">
-      <div className="space-y-1">
-        <h2 className="text-label uppercase text-ink-2">
-          {note.kind === "existing" ? "Add this Grammar Guide note to My notes?" : "Save this note?"}
-        </h2>
-        <p className="font-semibold">{note.title}</p>
-        <p>{note.rule}</p>
-        {note.kind === "draft" && note.examples.length > 0 && (
-          <ul className="space-y-1 pt-1">
-            {note.examples.map((example, index) => (
-              <li key={index}>
-                <span lang="de" className="font-german">
-                  {example.german}
-                </span>
-                {example.english && <span className="text-ink-2"> · {example.english}</span>}
-              </li>
-            ))}
-          </ul>
-        )}
-      </div>
-
+    <div role="group" aria-label="Note suggestion" className="px-6 text-sm text-ink-2">
+      <p className="flex flex-wrap items-center gap-x-4">
+        <span>
+          {note.kind === "existing" ? "Add to My notes?" : "Save this note?"} <span className="text-ink">{note.title}</span>
+          {note.rule ? `: ${note.rule}` : ""}
+        </span>
+        <span className="flex gap-4">
+          <button type="button" className={ACTION} disabled={isBusy} onClick={() => void handle("save")}>
+            Save<span className="sr-only"> note: {note.title}</span>
+          </button>
+          <button type="button" className={ACTION} disabled={isBusy} onClick={() => void handle("dismiss")}>
+            Not now<span className="sr-only"> for {note.title}</span>
+          </button>
+        </span>
+      </p>
       {failed && (
-        <p role="alert" className="text-sm">
+        <p role="alert" className="text-ink">
           We couldn&apos;t do that. Try again.
         </p>
       )}
-
-      <div className="flex flex-wrap gap-2">
-        <Button type="button" variant="outline" disabled={isBusy} onClick={() => void handle("save")}>
-          Save<span className="sr-only"> note: {note.title}</span>
-        </Button>
-        <Button type="button" variant="ghost" disabled={isBusy} onClick={() => void handle("dismiss")}>
-          Not now<span className="sr-only"> for {note.title}</span>
-        </Button>
-      </div>
-    </section>
+    </div>
   );
 }

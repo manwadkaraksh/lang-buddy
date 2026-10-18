@@ -44,26 +44,33 @@ export default {
         surface: "hsl(var(--surface))",
         ink: { DEFAULT: "hsl(var(--ink))", 2: "hsl(var(--ink-2))" },
         line: "hsl(var(--line))",
-        senf: { DEFAULT: "hsl(var(--senf))", ink: "hsl(var(--senf-ink))", wash: "hsl(var(--senf-wash))" },
+        brand: {
+          DEFAULT: "hsl(var(--brand))",
+          foreground: "hsl(var(--brand-foreground))",
+          ink: "hsl(var(--brand-ink))",
+          wash: "hsl(var(--brand-wash))",
+        },
         der: { DEFAULT: "hsl(var(--der))", wash: "hsl(var(--der-wash))" },
         die: { DEFAULT: "hsl(var(--die))", wash: "hsl(var(--die-wash))" },
         das: { DEFAULT: "hsl(var(--das))", wash: "hsl(var(--das-wash))" },
       },
-      // Root is 17px, so these rem values give the PRD 9.1 scale: 34 / 22 / 20 / 17 / 15 / 12.
+      // Root is 17px. Headings are heavy and tightly spaced; labels are small bold capitals in the same typeface.
       fontSize: {
-        "title-lg": ["2rem", { lineHeight: "1.2", fontWeight: "600" }],
-        title: ["1.3rem", { lineHeight: "1.3", fontWeight: "650" }],
-        german: ["1.15rem", { lineHeight: "1.5", fontWeight: "400" }],
-        label: ["0.7rem", { lineHeight: "1.4", letterSpacing: "0.08em", fontWeight: "600" }],
+        "title-lg": ["2rem", { lineHeight: "1.1", fontWeight: "800", letterSpacing: "-0.04em" }],
+        title: ["1.3rem", { lineHeight: "1.25", fontWeight: "800", letterSpacing: "-0.025em" }],
+        german: ["1.15rem", { lineHeight: "1.5", fontWeight: "600" }],
+        label: ["0.7rem", { lineHeight: "1.4", letterSpacing: "0.1em", fontWeight: "700" }],
       },
+      // One family for English and German; `font-german` stays as a name for "German text" but is the same face.
       fontFamily: {
-        german: ["var(--font-literata)", "Georgia", "serif"],
+        sans: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
+        german: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
       },
       borderRadius: {
-        lg: "var(--radius)", /* cards 14 */
-        md: "0.75rem", /* buttons 12 */
-        sm: "calc(var(--radius) - 4px)",
-        sheet: "1.375rem",
+        lg: "var(--radius)", /* cards 28 */
+        md: "1rem", /* inputs, menus, inner boxes 16 */
+        sm: "0.75rem",
+        sheet: "1.75rem",
       },
     },
   },

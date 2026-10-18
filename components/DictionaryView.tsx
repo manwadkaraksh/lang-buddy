@@ -21,7 +21,7 @@ function TranslatorLink({ text, direction, children }: { text: string; direction
   return (
     <Link
       href={`/ask?${params.toString()}`}
-      className="flex min-h-11 items-center text-senf-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
+      className="flex min-h-11 items-center text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring"
     >
       {children}
     </Link>
@@ -69,7 +69,7 @@ export function DictionaryView({ query }: { query: string }) {
   }
 
   return (
-    <section className="max-w-2xl space-y-4">
+    <section className="space-y-4">
       <div>
         <h1 className="font-german text-title-lg">Dictionary</h1>
         <p className="text-ink-2">

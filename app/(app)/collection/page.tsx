@@ -1,3 +1,4 @@
+import { PageContainer } from "@/components/PageContainer";
 import { GuideView } from "@/components/GuideView";
 import { MyNotesView } from "@/components/MyNotesView";
 import { ViewSwitch } from "@/components/ViewSwitch";
@@ -29,7 +30,7 @@ export default async function Page({
   const supabase = await createClient();
 
   return (
-    <div className="max-w-2xl space-y-6">
+    <PageContainer className="space-y-6">
       <ViewSwitch label="Collection view" basePath="/collection" views={VIEWS} current={current} />
       {current === "words" ? (
         <WordsView initialWords={await getSavedWords(supabase)} />
@@ -55,6 +56,6 @@ export default async function Page({
           )}
         </div>
       )}
-    </div>
+    </PageContainer>
   );
 }

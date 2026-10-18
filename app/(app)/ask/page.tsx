@@ -1,4 +1,5 @@
 import { ChatView } from "@/components/ChatView";
+import { PageContainer } from "@/components/PageContainer";
 import { TranslatorView } from "@/components/TranslatorView";
 import { ViewSwitch } from "@/components/ViewSwitch";
 import type { ChatItem } from "@/hooks/use-chat-stream";
@@ -22,23 +23,31 @@ export default async function Page({
   const { view, text, dir } = await searchParams;
   const current = view === "translator" ? "translator" : "chat";
 
-  return (
-    <div className="mx-auto max-w-2xl space-y-6">
-      <ViewSwitch label="Ask view" basePath="/ask" views={VIEWS} current={current} />
-      {current === "translator" ? (
+  // Same switch, same place, in both views, so changing view never moves it.
+  const switcher = <ViewSwitch label="Ask view" basePath="/ask" views={VIEWS} current={current} />;
+
+  if (current === "translator") {
+    return (
+      <PageContainer className="space-y-6">
+        {switcher}
         <TranslatorView
           // A link from the Dictionary can fill in the text; nothing is sent until the learner presses Translate.
           initialText={((Array.isArray(text) ? text[0] : text) ?? "").slice(0, MAX_TRANSLATE_CHARS)}
           initialDirection={parseDirection(dir)}
         />
-      ) : (
-        <Chat />
-      )}
-    </div>
+      </PageContainer>
+    );
+  }
+
+  // The chat keeps its composer pinned to the bottom of the screen, so the page has no bottom padding of its own.
+  return (
+    <PageContainer className="flex flex-col pb-0 md:pb-0">
+      <Chat switcher={switcher} />
+    </PageContainer>
   );
 }
 
-async function Chat() {
+async function Chat({ switcher }: { switcher: React.ReactNode }) {
   const supabase = await createClient();
 
   // Newest messages first, then flip: continue the conversation the learner last used.
@@ -67,5 +76,5 @@ async function Chat() {
       };
     });
 
-  return <ChatView initialConversationId={conversationId} initialMessages={initialMessages} />;
+  return <ChatView switcher={switcher} initialConversationId={conversationId} initialMessages={initialMessages} />;
 }

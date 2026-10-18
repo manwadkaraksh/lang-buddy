@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Literata } from "next/font/google";
+import { Hanken_Grotesk } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import "./globals.css";
 
@@ -24,16 +24,17 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
+  // Lets the layout use the phone safe-area insets (the home-indicator strip under the bottom bar).
+  viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#F3F3EF" },
-    { media: "(prefers-color-scheme: dark)", color: "#111110" },
+    { media: "(prefers-color-scheme: light)", color: "#FBFBF9" },
+    { media: "(prefers-color-scheme: dark)", color: "#0E1110" },
   ],
 };
 
-// German text (scene lines, greetings, word cards) is set in a serif so it
-// stands apart from the English interface at a glance.
-const literata = Literata({
-  variable: "--font-literata",
+// One typeface for the whole app, English and German alike. Heavy weights for headings, regular for reading.
+const sans = Hanken_Grotesk({
+  variable: "--font-sans",
   display: "swap",
   subsets: ["latin", "latin-ext"],
 });
@@ -45,7 +46,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${literata.variable} antialiased`} suppressHydrationWarning>
+      <body className={`${sans.variable} antialiased`} suppressHydrationWarning>
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

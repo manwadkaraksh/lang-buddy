@@ -15,18 +15,18 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 80,
-          background: "#1B1B19",
-          color: "#F3F3EF",
-          fontFamily: "Georgia, serif",
+          background: "#0E1110",
+          color: "#F2F4F0",
+          fontFamily: "Arial, Helvetica, sans-serif",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 24, fontSize: 64, fontWeight: 600 }}>
-          <div style={{ width: 80, height: 80, borderRadius: 18, background: "#E9B633" }} />
-          Lang Buddy
+        <div style={{ display: "flex", alignItems: "center", gap: 24, fontSize: 64, fontWeight: 800 }}>
+          <div style={{ width: 80, height: 80, borderRadius: 40, background: "#2B7A55" }} />
+          langbuddy
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
           <div style={{ fontSize: 72 }}>Moin! Gut geschlafen?</div>
-          <div style={{ fontSize: 36, color: "#A3A09A" }}>Learn German from A1, one calm lesson at a time.</div>
+          <div style={{ fontSize: 36, color: "#A9AFA8" }}>Learn German from A1, one calm lesson at a time.</div>
         </div>
       </div>
     ),

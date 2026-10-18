@@ -5,7 +5,7 @@
  *   "draft"                the tutor drafts a new note
  *   "none"                 the tutor suggests nothing
  * The Grammar Guide search and the tutor call are the real ones, so a run costs real money
- * (one Opus call per case per run) and the answers vary a little between runs.
+ * (one tutor call per case per run) and the answers vary a little between runs.
  *
  * Run: npm run eval:notes            (needs the Supabase and Anthropic keys in .env.local and the seeded notes)
  *      npm run eval:notes -- --runs 3

@@ -16,7 +16,7 @@ export type TutorEvent =
  * Streams the tutor's reply to the given history (oldest first, ending with the learner's message).
  * Yields text pieces as they arrive, then the suggest_note input if the tutor made a call, then one "end" event.
  *
- * - Opus 5.5 always thinks; effort "low" keeps it quick and cheap for chat.
+ * - Effort "low" keeps the tutor quick and cheap for chat.
  * - The suggest_note tool is offered with no tool_choice (automatic): forced tool use is not supported on
  *   this model. The server never answers the call; the turn simply ends with stop reason "tool_use".
  * - fallbacks "default": if a safety classifier wrongly declines, the API retries on

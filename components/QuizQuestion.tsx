@@ -1,0 +1,219 @@
+"use client";
+
+import { useRef, useState } from "react";
+import { Check, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { ArticlePill } from "@/components/ArticlePill";
+import { BLANK_MARK, type QuizQuestion as Question } from "@/lib/quiz/types";
+import { cn } from "@/lib/utils";
+
+const LABEL_CLASS = "text-label uppercase text-ink-2";
+const UMLAUTS = ["ä", "ö", "ü", "ß"] as const;
+
+const KIND_LABEL: Record<Question["kind"], string> = {
+  meaning: "Meaning",
+  article: "Article",
+  blank: "Fill in the blank",
+  plural: "Plural",
+};
+
+/** The German word as it is asked about: the article pill (when it would not give the answer away) and the word. */
+function GermanWord({ question, showArticle }: { question: Question; showArticle: boolean }) {
+  return (
+    <span className="inline-flex items-baseline gap-2">
+      {showArticle && question.article && <ArticlePill article={question.article} />}
+      <span lang="de" className="font-german">
+        {question.lemma}
+      </span>
+    </span>
+  );
+}
+
+function Prompt({ question }: { question: Question }) {
+  switch (question.kind) {
+    case "meaning":
+      return (
+        <>
+          What does <GermanWord question={question} showArticle /> mean?
+        </>
+      );
+    case "article":
+      return (
+        <>
+          Which article goes with <GermanWord question={question} showArticle={false} />?
+        </>
+      );
+    case "plural":
+      return (
+        <>
+          What is the plural of <GermanWord question={question} showArticle />?
+        </>
+      );
+    case "blank": {
+      const [before, after] = question.sentence.split(BLANK_MARK);
+      return (
+        <span lang="de" className="font-german">
+          {before}
+          <span
+            role="img"
+            aria-label="blank"
+            className="mx-1 inline-block min-w-14 border-b-2 border-ink align-baseline"
+          >
+            &nbsp;
+          </span>
+          {after}
+        </span>
+      );
+    }
+  }
+}
+
+/** A small English line under the question, so a new word is never a guessing game. */
+function hintFor(question: Question): string | null {
+  if (question.kind === "article" || question.kind === "plural") return question.english;
+  if (question.kind === "blank") return `The missing word is a form of ${question.lemma} (${question.english}).`;
+  return null;
+}
+
+function OptionButtons({
+  question,
+  given,
+  onAnswer,
+}: {
+  question: Extract<Question, { options: string[] }>;
+  given: string | null;
+  onAnswer: (given: string) => void;
+}) {
+  const isDone = given !== null;
+  const isGerman = question.kind !== "meaning";
+  return (
+    <div className={cn("grid gap-3", question.kind === "article" ? "grid-cols-3" : "grid-cols-1 sm:grid-cols-2")}>
+      {question.options.map((option) => {
+        const isRight = isDone && option === question.answer;
+        const isWrongPick = isDone && option === given && option !== question.answer;
+        return (
+          <button
+            key={option}
+            type="button"
+            disabled={isDone}
+            onClick={() => onAnswer(option)}
+            lang={isGerman ? "de" : undefined}
+            className={cn(
+              "flex min-h-11 w-full items-center justify-between gap-3 rounded-md border px-4 py-3 text-left text-base font-semibold transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none",
+              !isDone && "border-line bg-surface hover:bg-secondary/50",
+              isDone && "cursor-default border-line bg-surface text-ink-2",
+              isRight && "border-brand bg-brand-wash text-brand-ink",
+              isWrongPick && "border-ink bg-secondary text-ink",
+              question.kind === "article" && "justify-center",
+            )}
+          >
+            <span>{option}</span>
+            {isRight && <Check size={18} aria-hidden />}
+            {isWrongPick && <X size={18} aria-hidden />}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+function PluralForm({
+  given,
+  onAnswer,
+}: {
+  given: string | null;
+  onAnswer: (given: string) => void;
+}) {
+  const [typed, setTyped] = useState("");
+  const inputRef = useRef<HTMLInputElement>(null);
+  const isDone = given !== null;
+
+  function insert(letter: string) {
+    const input = inputRef.current;
+    if (!input) return;
+    input.setRangeText(letter, input.selectionStart ?? typed.length, input.selectionEnd ?? typed.length, "end");
+    setTyped(input.value);
+    input.focus();
+  }
+
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (!isDone && typed.trim()) onAnswer(typed);
+      }}
+    >
+      <label htmlFor="quiz-plural" className="block text-sm font-semibold text-ink-2">
+        Plural, without the article
+      </label>
+      <Input
+        ref={inputRef}
+        id="quiz-plural"
+        lang="de"
+        value={isDone ? given : typed}
+        onChange={(event) => setTyped(event.target.value)}
+        disabled={isDone}
+        autoComplete="off"
+        autoCapitalize="off"
+        spellCheck={false}
+      />
+      <div className="flex flex-wrap items-center gap-2">
+        {UMLAUTS.map((letter) => (
+          <Button
+            key={letter}
+            type="button"
+            variant="outline"
+            size="icon"
+            lang="de"
+            aria-label={`Insert ${letter}`}
+            disabled={isDone}
+            onClick={() => insert(letter)}
+          >
+            {letter}
+          </Button>
+        ))}
+        <Button type="submit" className="ml-auto" disabled={isDone || !typed.trim()}>
+          Check
+        </Button>
+      </div>
+    </form>
+  );
+}
+
+/**
+ * One quiz question. Multiple choice answers on tap; the plural is typed. `given` is the answer once the learner
+ * has answered (the question then locks and marks the right option with an icon as well as colour).
+ * The heading takes focus when the question changes, so keyboard and screen reader users start at the question.
+ */
+export function QuizQuestion({
+  question,
+  given,
+  onAnswer,
+  headingRef,
+}: {
+  question: Question;
+  given: string | null;
+  onAnswer: (given: string) => void;
+  headingRef: React.RefObject<HTMLHeadingElement | null>;
+}) {
+  const hint = hintFor(question);
+  return (
+    <div className="space-y-5">
+      <div className="space-y-2">
+        <p className={LABEL_CLASS}>{KIND_LABEL[question.kind]}</p>
+        <h2 ref={headingRef} tabIndex={-1} className="text-title outline-none">
+          <Prompt question={question} />
+        </h2>
+        {hint && <p className="text-ink-2">{hint}</p>}
+      </div>
+      {question.kind === "plural" ? (
+        // Remounted for every question, so the typed text never carries over.
+        <PluralForm key={question.id} given={given} onAnswer={onAnswer} />
+      ) : (
+        <OptionButtons question={question} given={given} onAnswer={onAnswer} />
+      )}
+    </div>
+  );
+}

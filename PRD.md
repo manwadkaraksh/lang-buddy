@@ -81,7 +81,7 @@ Put all Claude calls in one module, `lib/ai/`, with one function per job, so mod
 | --- | --- | --- |
 | Tutor chat | `claude-haiku-5-5` | Streaming text, plus optional `suggest_note` tool calls |
 | Word lookup (Word Collector and dictionary) | `claude-haiku-5-5` | Structured output (JSON schema): entries with tags, numbered meanings and a grid of forms |
-| Quiz question writing | `claude-haiku-5-5` | Structured output (JSON schema) |
+| Quiz question writing (wrong options, explanations and fill-in-the-blank sentences) | `claude-haiku-5-5` | Structured output (JSON schema), one call per quiz |
 | Translator | `claude-haiku-5-5` | Structured output: status, the translation, up to 6 words worth learning, and one grammar hint |
 | Note condenser (shortens a long reply saved as a note) | `claude-haiku-5-5` | Plain text, same language and format as the reply |
 | Lesson converter (quiz parsing, build-time only) | `claude-haiku-5-5` | Structured output |
@@ -135,12 +135,13 @@ All user-owned tables have `user_id` referencing `auth.users`, Row Level Securit
 | `reviews` | FSRS schedule per saved word | `word_id`, `user_id`, FSRS card fields (`due`, `stability`, `difficulty`, `elapsed_days`, `scheduled_days`, `learning_steps`, `reps`, `lapses`, `state`, `last_review`) |
 | `notes` | System and personal notes | `id`, `owner_id` (null = system note), `title`, `rule`, `body` (markdown), `examples` (jsonb), `exceptions`, `topic`, `level`, `tags` (text[]), `source` ('system', 'chat', 'lesson', 'manual'), `lesson_id`, `seed_key` (stable key of a system note, used by the seed script), `search` (tsvector, generated), `created_at`, `updated_at` |
 | `saved_notes` | Bookmarks of system notes. No longer used by the app (every curated note is always visible in Notes); the table is kept | `user_id`, `note_id`, `created_at` |
-| `quiz_attempts` | Every quiz answer | `id`, `user_id`, `word_id` or `note_id` or `lesson_id`, `question_type`, `topic` (one of the note topics: Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other; used to find weak spots), `correct`, `answered_at` |
+| `quiz_attempts` | Every quiz answer. A deleted word or note leaves its answers behind (`word_id` and `note_id` are set to null) so accuracy history survives | `id`, `user_id`, `word_id` or `note_id` or `lesson_id`, `question_type`, `topic` (one of the note topics: Articles, Cases, Verbs, Word order, Plurals, Pronunciation, Other; used to find weak spots), `correct`, `answered_at` |
 | `speaking_attempts` | Every pronunciation try | `id`, `user_id`, `reference_text`, `accuracy`, `fluency`, `completeness`, `pron_score`, `flagged_words` (jsonb), `created_at` |
 | `dictionary_entries` | Cached lookups shared by all users | `id`, `lemma`, `article`, `plural`, `part_of_speech`, `english`, `forms` (jsonb; the other spellings with correct capitals, such as Zeitung, Zeitungen), `example`, `note`, `tags` (short labels such as irregular, separable), `senses` (jsonb: numbered meanings, each with meaning, hint, German example, English and the key word), `inflections` (jsonb: label and value pairs such as Present / bleibt), `source`, `looked_up_by` (who triggered the Claude call, used for the rate limit; null for words added by the translator), `created_at`; unique on lemma and part of speech |
 | `dictionary_forms` | Finds an entry from any spelling a learner taps, so repeat taps never call Claude | `form` (lowercase), `entry_id`, `fully_searched` (true once a dictionary search has looked for every meaning of this spelling) |
 | `chat_messages` | Tutor chat history | `id`, `user_id`, `conversation_id`, `role`, `content`, `is_off_topic`, `suggested_note` (jsonb: the tutor's note suggestion, if any), `suggestion_state` (null, 'saved' or 'dismissed'), `created_at` |
 | `translator_requests` | Counts translator requests for the hourly limit (8.6); stores no text | `id`, `user_id`, `direction` ('de-en', 'en-de'), `created_at`; rows deleted after a day |
+| `quiz_requests` | Counts quizzes started for the hourly limit (8.8); stores no words or answers | `id`, `user_id`, `created_at`; rows deleted after a day |
 | `chat_topic_events` | One row per tutor question, with its topic and no text; feeds weak-spot logic (6.2) | `id`, `user_id`, `topic`, `created_at` |
 
 Use Supabase migrations (SQL files under `supabase/migrations/`) for every schema change.
@@ -230,11 +231,15 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - **Done when:** a learner can browse and search curated notes, filter by type, topic and date, open a note, accept a chat suggestion, and write, edit and delete their own note.
 
 ### 8.8 Adaptive Quiz Generator
-- One button: "Quiz me". It builds a 10-question quiz from the learner's words and notes.
-- Selection: first words that are due in FSRS, then words with the most wrong answers, then the most recently saved, up to 10. This logic is plain TypeScript, not AI, and has unit tests.
-- Question types: multiple choice meaning, choose the article (der/die/das), fill in the blank, type the plural. Claude writes the question text and wrong options; the app knows the right answers.
-- After each answer: instant feedback with a short explanation. Each answer is saved in `quiz_attempts` and updates the FSRS card.
-- **Done when:** a learner with at least 10 saved words can finish a quiz, and words answered wrong come back sooner.
+- One button: "Quiz me" on the Practice tab. It builds a quiz of up to 10 questions from the learner's saved words (quizzes from notes and by topic arrive with 8.12). The start card says how many words are due, in a sentence first. A learner needs at least 4 saved words; with fewer, Practice explains how to save words. A quiz has one question per word, so 4 to 9 words give a shorter quiz.
+- Selection: first words that are due in FSRS (the longest overdue first; a word never reviewed is due from the day it was saved), then words with the most wrong answers, then the most recently saved, up to 10. This logic is plain TypeScript, not AI, and has unit tests.
+- Question types: multiple choice meaning, choose the article (der/die/das), fill in the blank (choose the form), type the plural. Each word gets the kind used least so far in that quiz, among the kinds it can have (article and plural need a noun with an article and a plural), so a quiz mixes kinds. A typed plural forgives capitals and a leading "die", but umlauts and ß must be right.
+- **Who writes what.** The right answer always comes from the learner's own word, never from Claude. Article and plural questions are built in code with a templated explanation. One Haiku call per quiz writes the wrong options and a short explanation for meaning questions, and the sentence, answer, wrong options, explanation and a note topic for fill-in-the-blank. The server checks every question: a blank sentence needs exactly one gap and its answer must be a real form of the word (its base form, plural or dictionary forms), and wrong options are trimmed, de-duplicated and never equal to the answer. A question that fails becomes a meaning question built from the learner's other words as wrong options. If the call fails altogether, the whole quiz is built that way, so a quiz never fails because the AI did.
+- **Topics.** Each answer is saved with a topic: article questions are Articles, plural questions Plurals, meaning questions Other, and a fill-in-the-blank question uses the topic Claude picked from the note topics. The server sets the first three itself and does not take them from the browser.
+- After each answer: instant feedback in a bottom sheet on phones and a popover under the question on desktop, so the question stays visible. It has a banner with an icon and words ("Richtig!" or "Not quite"), the right answer, and a short explanation; Continue, Escape or swiping the sheet down moves on. The answer is checked in the browser for instant feedback; the server records the outcome, which only affects the learner's own schedule. Each answer is saved in `quiz_attempts` and updates the FSRS card: a right answer is "Good" and a wrong one is "Again" (a quiz cannot tell Hard or Easy apart).
+- At the end: one kind sentence about the round, then the score, then the words missed. If some answers could not be saved, a quiet line says so.
+- **Limit.** 10 quizzes per learner per hour (one Haiku call each). Over the limit the quiz does not start and a friendly message says to try again later.
+- **Done when:** a learner with at least 4 saved words can finish a quiz, and words answered wrong come back sooner.
 
 ### 8.9 A1 course (lessons)
 - Source content: the German A1 Course Path doc, 9 modules and 70 lessons, exported as one Markdown file per module into `content/source/de-a1/module-01.md` to `module-09.md`.
@@ -340,7 +345,7 @@ Calm, friendly, modern, mobile first, light and dark mode. shadcn/ui components 
 
 ## 10. Non-functional requirements
 
-- **Security:** Row Level Security on every table; secret keys only on the server; rate-limit AI routes per user (30 tutor messages, 30 translations and 60 new dictionary lookups per hour) to protect costs.
+- **Security:** Row Level Security on every table; secret keys only on the server; rate-limit AI routes per user (30 tutor messages, 30 translations, 60 new dictionary lookups and 10 quizzes per hour) to protect costs.
 - **Performance:** cache dictionary lookups and audio; stream chat.
 - **Accessibility:** keyboard usable, labelled buttons, good contrast.
 - **Cost logging:** log Claude token usage and Azure characters per request in development.

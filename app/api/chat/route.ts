@@ -10,6 +10,8 @@ import { OFF_TOPIC_REPLY } from "@/lib/ai/prompts";
 import { countMessagesLastHour, isOverHourlyLimit } from "@/lib/ai/rate-limit";
 import { tagChatTopic } from "@/lib/ai/tag-chat-topic";
 import { streamTutorReply } from "@/lib/ai/tutor";
+import { TUTOR_WEAK_TOPICS } from "@/lib/progress/config";
+import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
 import { findNoteMatches, loadSuggestionHistory } from "@/lib/notes/notes";
 import { isNewSuggestion, parseSuggestion } from "@/lib/notes/suggestion";
 import { logger } from "@/lib/logger";
@@ -52,6 +54,14 @@ export async function POST(request: Request) {
   const level = profile?.level ?? "A1";
   // Grammar Guide notes close to this message: the tutor may point to one of them (PRD 6.1).
   const noteMatches = await findNoteMatches(supabase, message);
+  // The two topics the learner finds hardest steer the tutor's examples (PRD section 6). A failure only means no line.
+  const weakTopics = await loadWeakTopics(supabase)
+    .then((weak) => weak.slice(0, TUTOR_WEAK_TOPICS).map((entry) => entry.topic))
+    .catch((error) => {
+      logger.error("weak topics failed", { type: String(error) });
+      return [];
+    });
+  logger.info("weak topics for the tutor", { topics: weakTopics });
 
   // Save the learner's message first, then build history from the database
   // (never trust the browser to send history: it could fake assistant turns).
@@ -114,7 +124,7 @@ export async function POST(request: Request) {
         let stopReason: string | null = null;
         let rawSuggestion: unknown = null;
 
-        for await (const event of streamTutorReply({ level, history, noteMatches, signal: request.signal })) {
+        for await (const event of streamTutorReply({ level, history, noteMatches, weakTopics, signal: request.signal })) {
           if (event.type === "text") {
             const visible = gate.push(event.text);
             if (visible) {

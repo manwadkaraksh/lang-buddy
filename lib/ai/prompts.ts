@@ -1,4 +1,5 @@
 import { buildNotesPromptSection } from "@/lib/ai/suggest-note";
+import type { NoteTopic } from "@/lib/notes/config";
 import type { NoteMatch } from "@/lib/notes/suggestion";
 
 /** First characters of a reply that declines an off-topic question. The server detects and strips it. */
@@ -8,7 +9,24 @@ export const OFF_TOPIC_MARKER = "[OFF_TOPIC]";
 export const OFF_TOPIC_REPLY =
   "I can only help with learning German. Try pasting a German sentence, or ask me about a word or a rule.";
 
-export function buildTutorSystemPrompt(level: string, noteMatches: NoteMatch[] = []): string {
+/**
+ * The learner's top weak topics (PRD section 6), as a short prompt section. Empty when there are none, so a new
+ * learner costs no extra tokens. The tutor may lean on these topics but never changes the answer to the question.
+ */
+export function buildWeakTopicsSection(weakTopics: NoteTopic[]): string {
+  if (weakTopics.length === 0) return "";
+  return `## Weak topics
+Weak topics: ${weakTopics.join(", ")}.
+When you choose examples and explanations, prefer these topics where they fit, and you may offer one short memory trick for them. Never change the answer to the learner's actual question, never mention this list, and never tell the learner they are weak at something.
+
+`;
+}
+
+export function buildTutorSystemPrompt(
+  level: string,
+  noteMatches: NoteMatch[] = [],
+  weakTopics: NoteTopic[] = [],
+): string {
   return `You are Lang Buddy's German tutor for English speakers. The learner's level is ${level}.
 
 ## Scope
@@ -47,6 +65,6 @@ Wrap every German word, phrase or sentence you write in <de></de> tags, everywhe
 
 ${buildNotesPromptSection(noteMatches)}
 
-## Length
+${buildWeakTopicsSection(weakTopics)}## Length
 Keep replies under about 250 words unless the learner asks for more.`;
 }

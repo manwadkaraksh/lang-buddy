@@ -3,6 +3,7 @@ import { getAnthropic } from "@/lib/ai/client";
 import { TUTOR_MODEL } from "@/lib/ai/models";
 import { buildTutorSystemPrompt } from "@/lib/ai/prompts";
 import { SUGGEST_NOTE_TOOL } from "@/lib/ai/suggest-note";
+import type { NoteTopic } from "@/lib/notes/config";
 import type { NoteMatch } from "@/lib/notes/suggestion";
 import { logClaudeUsage } from "@/lib/logger";
 
@@ -26,13 +27,15 @@ export async function* streamTutorReply(params: {
   level: string;
   history: Anthropic.Beta.BetaMessageParam[];
   noteMatches?: NoteMatch[];
+  /** The learner's top weak topics (PRD section 6); empty or missing for a new learner. */
+  weakTopics?: NoteTopic[];
   signal?: AbortSignal;
 }): AsyncGenerator<TutorEvent> {
   const stream = getAnthropic().beta.messages.stream(
     {
       model: TUTOR_MODEL,
       max_tokens: 2000,
-      system: buildTutorSystemPrompt(params.level, params.noteMatches),
+      system: buildTutorSystemPrompt(params.level, params.noteMatches, params.weakTopics),
       messages: params.history,
       tools: [SUGGEST_NOTE_TOOL],
       output_config: { effort: "low" },

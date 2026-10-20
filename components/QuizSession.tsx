@@ -45,7 +45,8 @@ export function QuizSession({
     const correct = question.kind === "plural" ? isPluralCorrect(value, question.answer) : value === question.answer;
     setGiven(value);
     setResults((previous) => [...previous, { question, correct }]);
-    void recordAnswer({ wordId: question.wordId, questionType: question.kind, topic: question.topic, correct })
+    const subject = question.kind === "note_blank" ? { noteId: question.noteId } : { wordId: question.wordId };
+    void recordAnswer({ ...subject, questionType: question.kind, topic: question.topic, correct })
       .then((outcome) => !outcome.ok && setUnsavedCount((count) => count + 1))
       .catch(() => setUnsavedCount((count) => count + 1));
   }

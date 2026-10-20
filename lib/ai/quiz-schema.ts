@@ -22,3 +22,18 @@ export const quizQuestionSchema = z.object({
 export const quizBatchSchema = z.object({ questions: z.array(quizQuestionSchema) });
 
 export type QuizBatch = z.infer<typeof quizBatchSchema>;
+
+/**
+ * What Claude writes for one example sentence of a note (PRD 8.8). Also sent to Claude as the JSON schema.
+ * The checks (the answer is a word of the sentence, three wrong options) are in code, not here.
+ */
+export const noteQuestionSchema = z.object({
+  /** The `id` of the sentence in the request. */
+  id: z.number().int(),
+  /** The word (or words) of the German sentence to leave blank, spelled exactly as in the sentence. */
+  answer: z.string(),
+  wrongOptions: z.array(z.string()),
+  explanation: z.string(),
+});
+
+export const noteQuizBatchSchema = z.object({ questions: z.array(noteQuestionSchema) });

@@ -13,7 +13,7 @@ const LABEL_CLASS = "text-label uppercase text-ink-2";
 
 /** The right answer, written out the way the learner should remember it. */
 function CorrectAnswer({ question }: { question: QuizQuestion }) {
-  if (question.kind === "blank") {
+  if (question.kind === "blank" || question.kind === "note_blank") {
     const [before, after] = question.sentence.split(BLANK_MARK);
     return (
       <p lang="de" className="font-german text-german">

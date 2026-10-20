@@ -2,6 +2,11 @@ import type { SavedWord } from "@/lib/words/snapshot";
 
 const time = (iso: string) => Date.parse(iso);
 
+/** How many words are due for review now (a word never reviewed is due from the day it was saved). */
+export function countDueWords(words: SavedWord[], now: number = Date.now()): number {
+  return words.filter((word) => time(word.review?.due ?? word.createdAt) <= now).length;
+}
+
 /**
  * Picks the words for a quiz (PRD 8.8), plain code with no AI:
  * 1. words due in FSRS, the longest overdue first (a word never reviewed is due from the day it was saved),

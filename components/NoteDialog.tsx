@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { Trash2, X } from "lucide-react";
 import { NoteBody } from "@/components/NoteBody";
 import { NoteModal, NoteModalTitle } from "@/components/NoteModal";
@@ -7,6 +8,7 @@ import { NoteTypeTag } from "@/components/NoteTypeTag";
 import { TappableText } from "@/components/TappableText";
 import { Button } from "@/components/ui/button";
 import { formatNoteDate, readMinutes, topicLabel } from "@/lib/notes/browse";
+import { isNoteQuizzable } from "@/lib/quiz/note-questions";
 import type { Note } from "@/lib/notes/types";
 
 /**
@@ -27,6 +29,14 @@ export function NoteDialog({
 }) {
   const date = formatNoteDate(note.addedAt);
   const minutes = `${readMinutes(note)} min read`;
+  // Only a note with example sentences or a conjugation table can be quizzed.
+  const quizLink = isNoteQuizzable(note) ? (
+    <Button asChild variant="outline">
+      <Link href={`/practice?note=${note.id}`}>
+        Quiz me<span className="sr-only"> on {note.title}</span>
+      </Link>
+    </Button>
+  ) : null;
 
   const header = (
     <header className="flex shrink-0 items-center gap-3 border-b border-line px-5 py-3">
@@ -49,9 +59,12 @@ export function NoteDialog({
   const footer = note.isSystem ? (
     <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-line px-5 py-3">
       <p className="text-sm text-ink-2">Curated notes are read-only.</p>
-      <Button type="button" variant="outline" onClick={onClose} className="max-md:hidden">
-        Close
-      </Button>
+      <div className="flex gap-2">
+        {quizLink}
+        <Button type="button" variant="outline" onClick={onClose} className="max-md:hidden">
+          Close
+        </Button>
+      </div>
     </footer>
   ) : (
     <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-line px-5 py-3">
@@ -59,6 +72,7 @@ export function NoteDialog({
         <Trash2 aria-hidden /> Delete<span className="sr-only"> {note.title}</span>
       </Button>
       <div className="flex gap-2">
+        {quizLink}
         <Button type="button" variant="outline" onClick={() => onEdit(note)}>
           Edit<span className="sr-only"> {note.title}</span>
         </Button>

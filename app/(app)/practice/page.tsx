@@ -1,15 +1,45 @@
-import { QuizView } from "@/components/QuizView";
+import { QuizView, type LinkedTarget } from "@/components/QuizView";
+import { logger } from "@/lib/logger";
+import { getAllNotes } from "@/lib/notes/notes";
+import { weakTopicInsight } from "@/lib/progress/insight";
+import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
+import { isNoteQuizzable } from "@/lib/quiz/note-questions";
+import { countDueWords } from "@/lib/quiz/select-words";
+import { isPractiseTopic, topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
+import { getSavedWords } from "@/lib/words/saved-words";
 
 export const metadata = { title: "Practice" };
 
-export default async function Page() {
+export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
+  const params = await searchParams;
   const supabase = await createClient();
-  // RLS limits both counts to the signed-in learner. A word is due when its FSRS card says so.
-  const [{ count: wordCount }, { count: dueCount }] = await Promise.all([
-    supabase.from("words").select("id", { count: "exact", head: true }),
-    supabase.from("reviews").select("word_id", { count: "exact", head: true }).lte("due", new Date().toISOString()),
+  const [words, notes, weak] = await Promise.all([
+    getSavedWords(supabase),
+    getAllNotes(supabase),
+    // Without the ranking the page just has no Focus next card.
+    loadWeakTopics(supabase).catch((error) => {
+      logger.error("weak topics failed", { type: String(error) });
+      return [];
+    }),
   ]);
 
-  return <QuizView wordCount={wordCount ?? 0} dueCount={dueCount ?? 0} />;
+  // A topic or note named in the link is offered first, never started on its own.
+  let linked: LinkedTarget | null = null;
+  if (isPractiseTopic(params.topic)) {
+    linked = { target: { kind: "topic", topic: params.topic }, title: params.topic };
+  } else if (params.note) {
+    const note = notes.find((candidate) => candidate.id === params.note);
+    if (note && isNoteQuizzable(note)) linked = { target: { kind: "note", noteId: note.id }, title: note.title };
+  }
+
+  return (
+    <QuizView
+      wordCount={words.length}
+      dueCount={countDueWords(words)}
+      linked={linked}
+      weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
+      availability={topicAvailability(words, notes)}
+    />
+  );
 }

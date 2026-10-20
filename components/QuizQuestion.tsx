@@ -5,7 +5,7 @@ import { Check, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ArticlePill } from "@/components/ArticlePill";
-import { BLANK_MARK, type QuizQuestion as Question } from "@/lib/quiz/types";
+import { BLANK_MARK, type QuizQuestion as Question, type WordQuestion } from "@/lib/quiz/types";
 import { cn } from "@/lib/utils";
 
 const LABEL_CLASS = "text-label uppercase text-ink-2";
@@ -15,11 +15,26 @@ const KIND_LABEL: Record<Question["kind"], string> = {
   meaning: "Meaning",
   article: "Article",
   blank: "Fill in the blank",
+  note_blank: "Fill in the blank",
   plural: "Plural",
 };
 
+/** A German sentence with a visible gap where the answer goes. */
+function BlankSentence({ sentence }: { sentence: string }) {
+  const [before, after] = sentence.split(BLANK_MARK);
+  return (
+    <span lang="de" className="font-german">
+      {before}
+      <span role="img" aria-label="blank" className="mx-1 inline-block min-w-14 border-b-2 border-ink align-baseline">
+        &nbsp;
+      </span>
+      {after}
+    </span>
+  );
+}
+
 /** The German word as it is asked about: the article pill (when it would not give the answer away) and the word. */
-function GermanWord({ question, showArticle }: { question: Question; showArticle: boolean }) {
+function GermanWord({ question, showArticle }: { question: WordQuestion; showArticle: boolean }) {
   return (
     <span className="inline-flex items-baseline gap-2">
       {showArticle && question.article && <ArticlePill article={question.article} />}
@@ -50,22 +65,9 @@ function Prompt({ question }: { question: Question }) {
           What is the plural of <GermanWord question={question} showArticle />?
         </>
       );
-    case "blank": {
-      const [before, after] = question.sentence.split(BLANK_MARK);
-      return (
-        <span lang="de" className="font-german">
-          {before}
-          <span
-            role="img"
-            aria-label="blank"
-            className="mx-1 inline-block min-w-14 border-b-2 border-ink align-baseline"
-          >
-            &nbsp;
-          </span>
-          {after}
-        </span>
-      );
-    }
+    case "blank":
+    case "note_blank":
+      return <BlankSentence sentence={question.sentence} />;
   }
 }
 
@@ -73,6 +75,7 @@ function Prompt({ question }: { question: Question }) {
 function hintFor(question: Question): string | null {
   if (question.kind === "article" || question.kind === "plural") return question.english;
   if (question.kind === "blank") return `The missing word is a form of ${question.lemma} (${question.english}).`;
+  if (question.kind === "note_blank") return question.hint;
   return null;
 }
 
@@ -207,6 +210,7 @@ export function QuizQuestion({
           <Prompt question={question} />
         </h2>
         {hint && <p className="text-ink-2">{hint}</p>}
+        {question.kind === "note_blank" && <p className="text-sm text-ink-2">From the note: {question.noteTitle}</p>}
       </div>
       {question.kind === "plural" ? (
         // Remounted for every question, so the typed text never carries over.

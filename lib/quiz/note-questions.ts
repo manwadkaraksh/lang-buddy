@@ -1,0 +1,178 @@
+import { cleanWrongOptions, explanationOr, shuffle, type Random } from "@/lib/quiz/build-questions";
+import { BLANK_MARK, type NoteBlankQuestion } from "@/lib/quiz/types";
+import { MAX_TABLE_QUESTIONS_PER_NOTE, WRONG_OPTIONS } from "@/lib/quiz/config";
+import type { Note } from "@/lib/notes/types";
+
+// Questions taken from notes (PRD 8.8). The right answer is always text from the note itself:
+// a cell of its conjugation table, or a word of one of its example sentences.
+
+const PRONOUNS = ["ich", "du", "er/sie/es", "wir", "ihr", "sie/sie"];
+
+export type ConjugationTable = {
+  tenses: string[];
+  rows: { pronoun: string; cells: string[] }[];
+};
+
+const stripMarks = (cell: string) => cell.replace(/[*_`]/g, "").trim();
+
+function splitRow(line: string): string[] {
+  return line
+    .trim()
+    .replace(/^\|/, "")
+    .replace(/\|$/, "")
+    .split("|")
+    .map(stripMarks);
+}
+
+const isDivider = (line: string) => /^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/.test(line);
+
+/**
+ * Finds the tutor's conjugation table in a note body: a header row (an empty first cell, then tenses such as Present
+ * or Perfect) and rows that start with ich, du, er/sie/es, wir, ihr, sie/Sie. Returns null for any other body,
+ * including other kinds of table.
+ */
+export function parseConjugationTable(body: string): ConjugationTable | null {
+  const lines = body.replace(/\r\n/g, "\n").split("\n");
+  for (let i = 0; i + 2 < lines.length; i++) {
+    if (!lines[i].includes("|") || !isDivider(lines[i + 1])) continue;
+    const header = splitRow(lines[i]);
+    const tenses = header.slice(1);
+    if (header[0] !== "" || tenses.length === 0 || tenses.some((tense) => tense === "")) continue;
+
+    const rows: ConjugationTable["rows"] = [];
+    for (let j = i + 2; j < lines.length && lines[j].includes("|"); j++) {
+      const cells = splitRow(lines[j]);
+      if (!PRONOUNS.includes(cells[0].toLowerCase())) continue;
+      rows.push({ pronoun: cells[0], cells: tenses.map((_, k) => cells[k + 1] ?? "") });
+    }
+    if (rows.length >= 3) return { tenses, rows };
+  }
+  return null;
+}
+
+/** The verb a conjugation note is about, from its title ("Conjugation of gehen"), or the whole title. */
+export function verbOfNote(note: Note): string {
+  return note.title.replace(/^conjugation of\s+/i, "").trim() || note.title;
+}
+
+/** Can this note be quizzed? It needs an example sentence, or a conjugation table. */
+export function isNoteQuizzable(note: Pick<Note, "examples" | "body">): boolean {
+  return note.examples.length > 0 || parseConjugationTable(note.body) !== null;
+}
+
+/**
+ * Up to `count` questions from a note's conjugation table, for example "du ___" with the hint "Present of gehen".
+ * The answer is a cell of the table; the wrong options are other cells of the same table (other persons or tenses of
+ * the same verb), never the same text as the answer. Returns none for a note without a table.
+ */
+export function tableQuestions(note: Note, count: number, random: Random = Math.random): NoteBlankQuestion[] {
+  const table = parseConjugationTable(note.body);
+  if (!table) return [];
+  const verb = verbOfNote(note);
+
+  const cells = table.rows.flatMap((row, r) =>
+    table.tenses.map((tense, t) => ({ row, tense, answer: row.cells[t], r, t })).filter((cell) => cell.answer !== ""),
+  );
+  const questions: NoteBlankQuestion[] = [];
+  for (const cell of shuffle(cells, random)) {
+    if (questions.length >= Math.min(count, MAX_TABLE_QUESTIONS_PER_NOTE)) break;
+    // The same person in other tenses, and the same tense for other persons: the mix-ups learners really make.
+    const near = cells.filter((other) => other !== cell && (other.r === cell.r || other.t === cell.t));
+    const far = cells.filter((other) => other !== cell && other.r !== cell.r && other.t !== cell.t);
+    const wrong = cleanWrongOptions(
+      [...shuffle(near, random), ...shuffle(far, random)].map((other) => other.answer),
+      cell.answer,
+    ).slice(0, WRONG_OPTIONS);
+    if (wrong.length < WRONG_OPTIONS) continue;
+
+    questions.push({
+      kind: "note_blank",
+      id: "",
+      topic: note.topic,
+      noteId: note.id,
+      noteTitle: note.title,
+      sentence: `${cell.row.pronoun} ${BLANK_MARK}`,
+      hint: `${cell.tense} of ${verb}`,
+      options: shuffle([cell.answer, ...wrong], random),
+      answer: cell.answer,
+      explanation: `${cell.row.pronoun} ${cell.answer}: ${cell.tense.toLowerCase()} of ${verb}.`,
+    });
+  }
+  return questions;
+}
+
+/** One example sentence of a note that Claude is asked to make a question from. `id` is its position in the request. */
+export type SentenceCandidate = { id: number; note: Note; german: string; english: string };
+
+/** What Claude writes for one example sentence. */
+export type ClaudeNoteQuestion = { id: number; answer: string; wrongOptions: string[]; explanation: string };
+
+/**
+ * Picks up to `count` example sentences, taking turns across the notes so one note does not fill the quiz, in a
+ * shuffled order. Examples with no German text are skipped.
+ */
+export function pickSentences(notes: Note[], count: number, random: Random = Math.random): SentenceCandidate[] {
+  const queues = shuffle(
+    notes.map((note) => shuffle(note.examples.filter((example) => example.german.trim() !== ""), random).map((example) => ({ note, example }))),
+    random,
+  ).filter((queue) => queue.length > 0);
+
+  const picked: SentenceCandidate[] = [];
+  for (let round = 0; picked.length < count && queues.some((queue) => queue.length > round); round++) {
+    for (const queue of queues) {
+      if (picked.length >= count) break;
+      const item = queue[round];
+      if (item) picked.push({ id: picked.length, note: item.note, german: item.example.german.trim(), english: item.example.english.trim() });
+    }
+  }
+  return picked;
+}
+
+const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/**
+ * The example sentence with `answer` replaced by the gap, or null unless the answer is a whole word (or words) that
+ * occurs exactly once in it. So the right answer is provably text from the note, whatever Claude says.
+ */
+export function blankOut(german: string, answer: string): string | null {
+  const word = answer.trim();
+  if (!word) return null;
+  const pattern = new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(word)}(?![\\p{L}\\p{N}])`, "gu");
+  const matches = german.match(pattern);
+  if (!matches || matches.length !== 1) return null;
+  return german.replace(pattern, BLANK_MARK);
+}
+
+/**
+ * Turns Claude's answers into questions. A question is dropped when its answer is not a word of the sentence, or it
+ * has fewer than two usable wrong options. Wrong options are trimmed, de-duplicated and never the answer.
+ */
+export function buildSentenceQuestions(
+  candidates: SentenceCandidate[],
+  claude: ClaudeNoteQuestion[],
+  random: Random = Math.random,
+): NoteBlankQuestion[] {
+  const byId = new Map(claude.map((question) => [question.id, question]));
+  return candidates.flatMap((candidate) => {
+    const written = byId.get(candidate.id);
+    if (!written) return [];
+    const answer = written.answer.trim();
+    const sentence = blankOut(candidate.german, answer);
+    const wrong = cleanWrongOptions(written.wrongOptions, answer);
+    if (!sentence || wrong.length < 2) return [];
+    return [
+      {
+        kind: "note_blank" as const,
+        id: "",
+        topic: candidate.note.topic,
+        noteId: candidate.note.id,
+        noteTitle: candidate.note.title,
+        sentence,
+        hint: candidate.english,
+        options: shuffle([answer, ...wrong.slice(0, WRONG_OPTIONS)], random),
+        answer,
+        explanation: explanationOr(written.explanation, `${candidate.german}`),
+      },
+    ];
+  });
+}

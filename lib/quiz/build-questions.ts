@@ -1,5 +1,5 @@
 import { NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
-import { MAX_EXPLANATION_CHARS, WRONG_OPTIONS, type QuestionType } from "@/lib/quiz/config";
+import { MAX_EXPLANATION_CHARS, WRONG_OPTIONS, type WordQuestionType } from "@/lib/quiz/config";
 import { BLANK_MARK, type QuizQuestion } from "@/lib/quiz/types";
 import { normalizeForSearch } from "@/lib/words/list";
 import type { SavedWord } from "@/lib/words/snapshot";
@@ -7,7 +7,7 @@ import type { SavedWord } from "@/lib/words/snapshot";
 /** A random number in [0, 1). A parameter everywhere, so tests can make the result predictable. */
 export type Random = () => number;
 
-export type PlannedQuestion = { word: SavedWord; kind: QuestionType };
+export type PlannedQuestion = { word: SavedWord; kind: WordQuestionType };
 
 /** What Claude writes for one meaning or blank question. `id` is the position in the plan. */
 export type ClaudeQuestion = {
@@ -24,14 +24,14 @@ export type ClaudeQuestion = {
 const hasPlural = (word: SavedWord) => Boolean(word.plural && word.plural.trim() && word.plural.trim() !== "-");
 
 /** The kinds of question a word can have. Meaning and blank fit every word; article and plural need a noun. */
-export function eligibleKinds(word: SavedWord): QuestionType[] {
-  const kinds: QuestionType[] = ["meaning", "blank"];
+export function eligibleKinds(word: SavedWord): WordQuestionType[] {
+  const kinds: WordQuestionType[] = ["meaning", "blank"];
   if (word.article) kinds.push("article");
   if (word.article && hasPlural(word)) kinds.push("plural");
   return kinds;
 }
 
-function shuffle<T>(items: T[], random: Random): T[] {
+export function shuffle<T>(items: T[], random: Random): T[] {
   const copy = [...items];
   for (let i = copy.length - 1; i > 0; i--) {
     const j = Math.floor(random() * (i + 1));
@@ -45,7 +45,7 @@ function shuffle<T>(items: T[], random: Random): T[] {
  * as far as the words allow. The order of the questions is shuffled.
  */
 export function planQuestions(words: SavedWord[], random: Random = Math.random): PlannedQuestion[] {
-  const used: Record<QuestionType, number> = { meaning: 0, article: 0, blank: 0, plural: 0 };
+  const used: Record<WordQuestionType, number> = { meaning: 0, article: 0, blank: 0, plural: 0 };
   const plan = words.map((word) => {
     const kinds = shuffle(eligibleKinds(word), random).sort((a, b) => used[a] - used[b]);
     used[kinds[0]] += 1;
@@ -72,7 +72,7 @@ function otherMeanings(word: SavedWord, pool: SavedWord[], taken: string[]): str
 }
 
 /** Wrong options from Claude: trimmed, no empty ones, no duplicates, and none equal to the right answer. */
-function cleanWrongOptions(options: string[], answer: string): string[] {
+export function cleanWrongOptions(options: string[], answer: string): string[] {
   const seen = new Set([normalizeForSearch(answer)]);
   const result: string[] = [];
   for (const option of options) {
@@ -85,7 +85,7 @@ function cleanWrongOptions(options: string[], answer: string): string[] {
   return result;
 }
 
-function explanationOr(text: string | undefined, fallback: string): string {
+export function explanationOr(text: string | undefined, fallback: string): string {
   const clean = (text ?? "").trim();
   return clean && clean.length <= MAX_EXPLANATION_CHARS ? clean : fallback;
 }

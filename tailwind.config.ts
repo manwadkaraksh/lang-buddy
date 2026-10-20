@@ -53,6 +53,7 @@ export default {
         },
         der: { DEFAULT: "hsl(var(--der))", wash: "hsl(var(--der-wash))" },
         die: { DEFAULT: "hsl(var(--die))", wash: "hsl(var(--die-wash))" },
+        wrong: { DEFAULT: "hsl(var(--wrong))", wash: "hsl(var(--wrong-wash))" },
         das: { DEFAULT: "hsl(var(--das))", wash: "hsl(var(--das-wash))" },
         sticky: {
           bg: "hsl(var(--sticky-bg))",

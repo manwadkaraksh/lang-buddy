@@ -53,6 +53,10 @@
     --der-wash: 217 73% 94%;
     --die-wash: 6 74% 95%;
     --das-wash: 144 37% 92%;
+    /* A wrong quiz answer: a red border, an X and the word "Falsch". Same hues as die, but a separate meaning, so
+       article colours stay only in the article pill. */
+    --wrong: 3 60% 49%;
+    --wrong-wash: 6 74% 95%;
     /* Personal notes are pale yellow sticky notes; curated notes use the normal card colours. */
     --sticky-bg: 47 100% 91%;
     --sticky-border: 45 62% 76%;
@@ -93,6 +97,8 @@
     --der-wash: 220 37% 16%;
     --die-wash: 6 38% 17%;
     --das-wash: 141 37% 14%;
+    --wrong: 4 100% 73%;
+    --wrong-wash: 6 38% 17%;
     --sticky-bg: 44 30% 15%;
     --sticky-border: 44 32% 29%;
     --sticky-tag-bg: 44 38% 24%;

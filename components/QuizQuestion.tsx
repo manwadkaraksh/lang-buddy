@@ -106,14 +106,16 @@ function OptionButtons({
               "flex min-h-11 w-full items-center justify-between gap-3 rounded-md border px-4 py-3 text-left text-base font-semibold transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none",
               !isDone && "border-line bg-surface hover:bg-secondary/50",
               isDone && "cursor-default border-line bg-surface text-ink-2",
-              isRight && "border-brand bg-brand-wash text-brand-ink",
-              isWrongPick && "border-ink bg-secondary text-ink",
+              // The right option is green with a check, a wrong pick is red with an X; the label stays in the normal
+              // text colour (red on its wash is too faint for body text) and the icon carries the meaning too.
+              isRight && "border-brand bg-brand-wash text-brand-ink shadow-[inset_0_0_0_1px_hsl(var(--brand))]",
+              isWrongPick && "border-wrong bg-wrong-wash text-ink shadow-[inset_0_0_0_1px_hsl(var(--wrong))]",
               question.kind === "article" && "justify-center",
             )}
           >
             <span>{option}</span>
             {isRight && <Check size={18} aria-hidden />}
-            {isWrongPick && <X size={18} aria-hidden />}
+            {isWrongPick && <X size={18} aria-hidden className="text-wrong" />}
           </button>
         );
       })}
@@ -123,9 +125,12 @@ function OptionButtons({
 
 function PluralForm({
   given,
+  isCorrect,
   onAnswer,
 }: {
   given: string | null;
+  /** Whether the typed answer was right; null until answered. */
+  isCorrect: boolean | null;
   onAnswer: (given: string) => void;
 }) {
   const [typed, setTyped] = useState("");
@@ -158,6 +163,10 @@ function PluralForm({
         value={isDone ? given : typed}
         onChange={(event) => setTyped(event.target.value)}
         disabled={isDone}
+        className={cn(
+          isCorrect === true && "border-brand bg-brand-wash disabled:opacity-100",
+          isCorrect === false && "border-wrong bg-wrong-wash disabled:opacity-100",
+        )}
         autoComplete="off"
         autoCapitalize="off"
         spellCheck={false}
@@ -193,11 +202,14 @@ function PluralForm({
 export function QuizQuestion({
   question,
   given,
+  isCorrect,
   onAnswer,
   headingRef,
 }: {
   question: Question;
   given: string | null;
+  /** Whether the answer was right; null until answered. */
+  isCorrect: boolean | null;
   onAnswer: (given: string) => void;
   headingRef: React.RefObject<HTMLHeadingElement | null>;
 }) {
@@ -214,7 +226,7 @@ export function QuizQuestion({
       </div>
       {question.kind === "plural" ? (
         // Remounted for every question, so the typed text never carries over.
-        <PluralForm key={question.id} given={given} onAnswer={onAnswer} />
+        <PluralForm key={question.id} given={given} isCorrect={isCorrect} onAnswer={onAnswer} />
       ) : (
         <OptionButtons question={question} given={given} onAnswer={onAnswer} />
       )}

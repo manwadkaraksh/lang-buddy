@@ -29,7 +29,6 @@ export function QuizSession({
   const [results, setResults] = useState<QuizResult[]>([]);
   const [unsavedCount, setUnsavedCount] = useState(0);
   const headingRef = useRef<HTMLHeadingElement>(null);
-  const cardRef = useRef<HTMLDivElement>(null);
 
   const question = questions[index];
   const isLast = index === questions.length - 1;
@@ -77,17 +76,22 @@ export function QuizSession({
           style={{ width: `${((index + (given === null ? 0 : 1)) / questions.length) * 100}%` }}
         />
       </div>
-      <div ref={cardRef} className="rounded-lg border border-line bg-surface p-5 md:p-6">
-        <QuizQuestion question={question} given={given} onAnswer={answer} headingRef={headingRef} />
+      <div className="rounded-lg border border-line bg-surface p-5 md:p-6">
+        <QuizQuestion
+          question={question}
+          given={given}
+          isCorrect={given === null ? null : isCorrect}
+          onAnswer={answer}
+          headingRef={headingRef}
+        />
+        <QuizFeedback
+          question={given === null ? null : question}
+          given={given ?? ""}
+          isCorrect={isCorrect}
+          isLast={isLast}
+          onContinue={next}
+        />
       </div>
-      <QuizFeedback
-        question={given === null ? null : question}
-        given={given ?? ""}
-        isCorrect={isCorrect}
-        isLast={isLast}
-        onContinue={next}
-        anchorRef={cardRef}
-      />
     </section>
   );
 }

@@ -1,4 +1,5 @@
 import Anthropic from "@anthropic-ai/sdk";
+import { after } from "next/server";
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
 import { MAX_MESSAGE_CHARS } from "@/lib/ai/chat-config";
@@ -7,6 +8,7 @@ import { selectHistory, type StoredMessage } from "@/lib/ai/history";
 import { createOffTopicGate } from "@/lib/ai/off-topic-gate";
 import { OFF_TOPIC_REPLY } from "@/lib/ai/prompts";
 import { countMessagesLastHour, isOverHourlyLimit } from "@/lib/ai/rate-limit";
+import { tagChatTopic } from "@/lib/ai/tag-chat-topic";
 import { streamTutorReply } from "@/lib/ai/tutor";
 import { findNoteMatches, loadSuggestionHistory } from "@/lib/notes/notes";
 import { isNewSuggestion, parseSuggestion } from "@/lib/notes/suggestion";
@@ -76,6 +78,25 @@ export async function POST(request: Request) {
   if (history.length === 0 || history[history.length - 1].content !== message) {
     history.push({ role: "user", content: message });
   }
+
+  // Tagging the question's topic (PRD 6.2) starts only once the reply is finished and sent, so it can never delay
+  // or break the chat. The stream decides whether to tag; `after` runs it once the response has gone out.
+  let decideTagging: (shouldTag: boolean) => void = () => undefined;
+  const taggingDecision = new Promise<boolean>((resolve) => {
+    decideTagging = resolve;
+  });
+  after(async () => {
+    if (!(await taggingDecision)) return;
+    try {
+      const topic = await tagChatTopic({ message, level });
+      if (!topic) return;
+      const { error } = await supabase.from("chat_topic_events").insert({ user_id: user.id, topic });
+      if (error) logger.error("chat topic save failed", { code: error.code });
+    } catch (error) {
+      // Only the error is logged, never the learner's message.
+      logger.error("chat topic tagging failed", { type: String(error) });
+    }
+  });
 
   const encoder = new TextEncoder();
   const body = new ReadableStream<Uint8Array>({
@@ -155,6 +176,7 @@ export async function POST(request: Request) {
           // Without a stored reply there is nothing for Save to point at, so no card is offered.
           ...(stored && suggestion ? { messageId: stored.id as string, suggestion } : {}),
         });
+        decideTagging(true);
       } catch (error) {
         // API error messages describe the request problem, never the learner's text, so they are safe to log.
         logger.error(
@@ -165,6 +187,8 @@ export async function POST(request: Request) {
         );
         await fail("busy");
       } finally {
+        // Declined, refused and failed turns are not tagged (a no-op once a turn has asked for it).
+        decideTagging(false);
         controller.close();
       }
     },

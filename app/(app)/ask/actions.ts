@@ -8,7 +8,7 @@ import { fitNoteBody } from "@/lib/notes/reply-body";
 import { noteSuggestionSchema } from "@/lib/notes/suggestion";
 import { createClient } from "@/lib/supabase/server";
 
-/** Deletes the signed-in learner's whole tutor chat history. */
+/** Deletes the signed-in learner's whole tutor chat history, and the topic tags that came from it (PRD 6.2). */
 export async function clearChatHistory() {
   const supabase = await createClient();
   const {
@@ -18,6 +18,8 @@ export async function clearChatHistory() {
 
   const { error } = await supabase.from("chat_messages").delete().eq("user_id", user.id);
   if (error) return { ok: false as const };
+  const { error: tagsError } = await supabase.from("chat_topic_events").delete().eq("user_id", user.id);
+  if (tagsError) return { ok: false as const };
 
   revalidatePath("/ask");
   return { ok: true as const };

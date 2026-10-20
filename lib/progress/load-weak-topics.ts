@@ -2,46 +2,46 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { logger } from "@/lib/logger";
 import type { NoteTopic } from "@/lib/notes/config";
 import { CHAT_WINDOW_DAYS, QUIZ_WINDOW_DAYS } from "@/lib/progress/config";
-import { rankWeakTopics, type WeakTopic } from "@/lib/progress/weak-topics";
+import { rankFromStats, type ChatTopicDayCount, type QuizTopicStat, type WeakTopic } from "@/lib/progress/weak-topics";
 
 const DAY = 24 * 60 * 60 * 1000;
 
+type QuizStatRow = { topic: NoteTopic; attempts: number; mistakes: number; last_mistake: string | null };
+type ChatDayRow = { topic: NoteTopic; day: string };
+
 /**
- * Loads the signed-in learner's recent quiz answers and chat topic tags (row level security limits both to their
- * own rows) and ranks them. The quiz answers are required: if that query fails it throws an Error that names the
- * problem. The chat tags only add weight, so if that query fails it is logged and the ranking uses quiz answers alone.
+ * Loads the signed-in learner's weak topics. The quiz answers and chat tags are counted in the database (the
+ * `quiz_topic_stats` and `chat_topic_days` functions, which run as the learner so row level security applies), so a
+ * busy learner's history is never cut off by the API's row limit. The quiz answers are required: if that call fails it
+ * throws an Error that names the problem. The chat tags only add weight, so if that call fails it is logged and the
+ * ranking uses quiz answers alone.
  */
 export async function loadWeakTopics(supabase: SupabaseClient, now: number = Date.now()): Promise<WeakTopic[]> {
-  const [attempts, chatEvents] = await Promise.all([
-    supabase
-      .from("quiz_attempts")
-      .select("topic, correct, answered_at")
-      .gte("answered_at", new Date(now - QUIZ_WINDOW_DAYS * DAY).toISOString())
-      .limit(5000),
-    supabase
-      .from("chat_topic_events")
-      .select("topic, created_at")
-      .gte("created_at", new Date(now - CHAT_WINDOW_DAYS * DAY).toISOString())
-      .limit(5000),
+  const [quiz, chat] = await Promise.all([
+    supabase.rpc("quiz_topic_stats", { since: new Date(now - QUIZ_WINDOW_DAYS * DAY).toISOString() }),
+    supabase.rpc("chat_topic_days", { since: new Date(now - CHAT_WINDOW_DAYS * DAY).toISOString() }),
   ]);
-  if (attempts.error) throw new Error(`quiz attempts query failed: ${attempts.error.code} ${attempts.error.message}`);
-  if (chatEvents.error) {
-    logger.warn("chat topic events query failed, ranking from quiz answers only", {
-      code: chatEvents.error.code,
-      message: chatEvents.error.message,
+  if (quiz.error) throw new Error(`quiz topic stats failed: ${quiz.error.code} ${quiz.error.message}`);
+  if (chat.error) {
+    logger.warn("chat topic days failed, ranking from quiz answers only", {
+      code: chat.error.code,
+      message: chat.error.message,
     });
   }
 
-  return rankWeakTopics({
-    now,
-    attempts: (attempts.data ?? []).map((row) => ({
-      topic: row.topic as NoteTopic,
-      correct: row.correct as boolean,
-      answeredAt: row.answered_at as string,
-    })),
-    chatEvents: (chatEvents.error ? [] : (chatEvents.data ?? [])).map((row) => ({
-      topic: row.topic as NoteTopic,
-      createdAt: row.created_at as string,
-    })),
-  });
+  const quizStats: QuizTopicStat[] = ((quiz.data ?? []) as QuizStatRow[]).map((row) => ({
+    topic: row.topic,
+    attempts: row.attempts,
+    mistakes: row.mistakes,
+    lastMistake: row.last_mistake ? Date.parse(row.last_mistake) : 0,
+  }));
+
+  // One row per topic and day: count the days of each topic.
+  const daysPerTopic = new Map<NoteTopic, number>();
+  for (const row of chat.error ? [] : ((chat.data ?? []) as ChatDayRow[])) {
+    daysPerTopic.set(row.topic, (daysPerTopic.get(row.topic) ?? 0) + 1);
+  }
+  const chatDays: ChatTopicDayCount[] = [...daysPerTopic].map(([topic, days]) => ({ topic, days }));
+
+  return rankFromStats(quizStats, chatDays);
 }

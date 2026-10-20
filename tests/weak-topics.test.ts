@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { buildTutorSystemPrompt, buildWeakTopicsSection } from "@/lib/ai/prompts";
 import type { NoteTopic } from "@/lib/notes/config";
-import { rankWeakTopics, type ChatEventRow, type QuizAttemptRow } from "@/lib/progress/weak-topics";
+import { rankFromStats, rankWeakTopics, type ChatEventRow, type QuizAttemptRow } from "@/lib/progress/weak-topics";
 
 const NOW = Date.parse("2026-10-20T12:00:00Z");
 const DAY = 24 * 60 * 60 * 1000;
@@ -123,5 +123,33 @@ describe("the tutor's weak topics line", () => {
   it("is left out when there is no quiz or chat data", () => {
     expect(buildWeakTopicsSection([])).toBe("");
     expect(buildTutorSystemPrompt("A1")).not.toContain("Weak topics");
+  });
+});
+
+describe("rankFromStats", () => {
+  it("ranks counted totals the same way as raw rows", () => {
+    const attempts = [...answers("Verbs", 3, 1), ...answers("Articles", 2, 0)];
+    const chatEvents = asked("Verbs", 1, 2, 3);
+    const fromRows = rankWeakTopics({ attempts, chatEvents, now: NOW });
+    const fromStats = rankFromStats(
+      [
+        { topic: "Verbs", attempts: 4, mistakes: 3, lastMistake: NOW - DAY },
+        { topic: "Articles", attempts: 2, mistakes: 2, lastMistake: NOW - DAY },
+      ],
+      [{ topic: "Verbs", days: 3 }],
+    );
+    expect(fromStats).toEqual(fromRows);
+  });
+
+  it("works from totals alone, with no raw rows, and never ranks Other", () => {
+    expect(rankFromStats([{ topic: "Other", attempts: 10, mistakes: 9, lastMistake: NOW }], [{ topic: "Other", days: 9 }])).toEqual([]);
+    expect(rankFromStats([], [{ topic: "Cases", days: 3 }]).map((weak) => weak.topic)).toEqual(["Cases"]);
+    expect(rankFromStats([], [])).toEqual([]);
+  });
+
+  it("is not limited by how many answers there are", () => {
+    // 5,000 answers is far past the API's 1000-row limit; counted totals have no such limit.
+    const [weak] = rankFromStats([{ topic: "Cases", attempts: 5000, mistakes: 2500, lastMistake: NOW }], []);
+    expect(weak).toMatchObject({ topic: "Cases", mistakes: 2500, attempts: 5000 });
   });
 });

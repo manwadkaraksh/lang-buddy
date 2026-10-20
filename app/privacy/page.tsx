@@ -2,14 +2,113 @@ import Link from "next/link";
 
 export const metadata = { title: "Privacy Policy" };
 
+// Plain-language description of what the app stores and sends today. Keep it in step with the PRD (sections 6, 7, 8).
+
+const LINK =
+  "text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring";
+
 export default function Page() {
   return (
-    <main className="mx-auto max-w-2xl space-y-4 p-6">
-      <h1 className="font-german text-title-lg">Privacy Policy</h1>
-      <p className="text-ink-2">Placeholder: the full text must be written before real users arrive.</p>
-      <Link href="/login" className="text-brand-ink underline underline-offset-4">
-        Back to sign in
-      </Link>
+    <main className="mx-auto max-w-2xl space-y-8 p-6">
+      <header className="space-y-2">
+        <h1 className="font-german text-title-lg">Privacy Policy</h1>
+        <p className="text-ink-2">
+          This page says in plain words what Lang Buddy keeps about you, what it sends to other services to work, and
+          how you can remove it.
+        </p>
+      </header>
+
+      <section aria-labelledby="keeps" className="space-y-3">
+        <h2 id="keeps" className="text-title">
+          What we keep
+        </h2>
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong>Your account:</strong> your email address (you sign in with a link we email you, so there is no
+            password) and the name you gave when you started.
+          </li>
+          <li>
+            <strong>Your learning:</strong> the words you save, your personal notes, every quiz answer (which question
+            type and topic, whether it was right, and when). Your streak and weekly goal are worked out from these and
+            from the days you saved words or asked the tutor a question.
+          </li>
+          <li>
+            <strong>Tutor chat:</strong> your messages and the tutor&apos;s replies are deleted automatically after 30
+            days. For each question you ask we also keep only its topic (for example &ldquo;Cases&rdquo;) and the time,
+            with none of your words, for 60 days. We use this to suggest what to practise.
+          </li>
+          <li>
+            <strong>Counters:</strong> to keep costs under control we count how many translations and quizzes you
+            start each hour. These counters hold no text and are deleted after a day.
+          </li>
+          <li>
+            <strong>Shared dictionary:</strong> when you look up a new word, its dictionary entry is saved for everyone.
+            The entry contains only that word&apos;s dictionary details, never your sentence, and we note which account asked for it so we can
+            limit how many new words one person looks up per hour.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sends" className="space-y-3">
+        <h2 id="sends" className="text-title">
+          What we send to other services
+        </h2>
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong>Anthropic (Claude)</strong> writes the tutor&apos;s replies, dictionary entries, translations, quiz
+            questions and topic labels. To do that we send it what you type in the tutor and translator, the word you
+            tapped with its sentence, and the words and note examples a quiz is made from. We do not send your email
+            address.
+          </li>
+          <li>
+            <strong>Supabase</strong> stores your account and data and handles signing you in.
+          </li>
+          <li>
+            <strong>Vercel</strong> hosts the website.
+          </li>
+        </ul>
+        <p className="text-ink-2">
+          We do not use advertising or analytics tools, and we do not sell your data.
+        </p>
+      </section>
+
+      <section aria-labelledby="cookies" className="space-y-3">
+        <h2 id="cookies" className="text-title">
+          Cookies and local storage
+        </h2>
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong>Sign-in cookies</strong> keep you signed in. The app cannot work without them.
+          </li>
+          <li>
+            <strong>A time zone cookie</strong> (<code>tz</code>, one year) holds the name of your time zone, such as
+            Asia/Kolkata, so that a day and a week start at midnight where you are. It holds nothing else.
+          </li>
+          <li>
+            <strong>Your light or dark choice</strong> is saved in your browser&apos;s local storage and never leaves
+            your device.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="control" className="space-y-3">
+        <h2 id="control" className="text-title">
+          Removing your data
+        </h2>
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong>Clear history</strong> in the Ask tab deletes your tutor messages and your topic labels straight
+            away.
+          </li>
+          <li>You can delete any saved word (its review card goes with it) or personal note yourself.</li>
+        </ul>
+      </section>
+
+      <p>
+        <Link href="/login" className={LINK}>
+          Back to sign in
+        </Link>
+      </p>
     </main>
   );
 }

@@ -5,6 +5,7 @@ import { getSavedMarks } from "@/lib/words/saved-forms";
 import { AppShell } from "@/components/AppShell";
 import { AppToaster } from "@/components/AppToaster";
 import { SavedWordsProvider } from "@/components/SavedWordsProvider";
+import { TimezoneSync } from "@/components/TimezoneSync";
 import { WordCardHost } from "@/components/WordCardHost";
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
@@ -19,6 +20,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         <AppShell name={profile.display_name}>{children}</AppShell>
       </WordCardHost>
       <AppToaster />
+      <TimezoneSync />
     </SavedWordsProvider>
   );
 }

@@ -1,0 +1,44 @@
+import { isPractiseTopic, type PractiseTopic, type TopicAvailability } from "@/lib/quiz/targets";
+
+export type WeakTopicRow = { topic: string; insight: string };
+
+// Joined as a plain string: twMerge (inside cn) would drop the custom text-label size when a colour follows it.
+const LABEL = "text-label uppercase text-ink-2";
+
+/**
+ * "Focus next": the learner's weak topics, each with a kind sentence and a way to practise it. Shared by Practice
+ * (a button that starts the quiz) and Progress (a link to the start card), so both sound and look the same.
+ * A topic with no practice yet says so instead of offering a button.
+ */
+export function FocusNext({
+  weakTopics,
+  availability,
+  action,
+}: {
+  weakTopics: WeakTopicRow[];
+  availability: Record<PractiseTopic, TopicAvailability>;
+  action: (topic: PractiseTopic) => React.ReactNode;
+}) {
+  if (weakTopics.length === 0) return null;
+  return (
+    <section aria-labelledby="focus-next" className="rounded-lg border border-line bg-surface p-5 md:p-6">
+      <h2 id="focus-next" className={LABEL}>
+        Focus next
+      </h2>
+      <ul className="mt-3 divide-y divide-line">
+        {weakTopics.map(({ topic, insight }) => {
+          const canPractise = isPractiseTopic(topic) && availability[topic].available;
+          return (
+            <li key={topic} className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3 first:pt-0 last:pb-0">
+              <div className="min-w-0 flex-1 basis-60">
+                <p className="font-semibold">{topic}</p>
+                <p className="text-ink-2">{canPractise ? insight : `${insight} There is no practice for this one yet.`}</p>
+              </div>
+              {canPractise && action(topic as PractiseTopic)}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}

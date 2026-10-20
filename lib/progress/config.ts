@@ -14,3 +14,10 @@ export const MIN_CHAT_DAYS = 3;
 export const MAX_WEAK_TOPICS = 3;
 /** How many go into the tutor's system prompt. */
 export const TUTOR_WEAK_TOPICS = 2;
+
+/** Days a week the learner aims to practise (Monday to Sunday). Fixed for now; the profile only has a daily minutes goal. */
+export const WEEKLY_GOAL_DAYS = 5;
+/** Days of activity loaded for the streak. */
+export const ACTIVITY_LOOKBACK_DAYS = 120;
+/** Weeks shown in the calendar. */
+export const CALENDAR_WEEKS = 5;

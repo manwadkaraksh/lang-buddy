@@ -331,7 +331,7 @@ Calm, friendly, modern, mobile first, light and dark mode. shadcn/ui components 
 | `--brand-ink` | `#1F6B49` | `#6FCB9C` | Links, active tab label, small accent text |
 | `--brand-wash` | `#E3F1E9` | `#17281F` | Active tab and selected states, notes and callouts |
 | `--der` / `--der-wash` | `#2463C7` / `#E6EEFB` | `#7AA7FF` / `#1A2438` | Masculine article |
-| `--die` / `--die-wash` | `#C93A32` / `#FBE9E7` | `#FF8177` / `#3A1D1A` | Feminine and plural article |
+| `--die` / `--die-wash` | `#BC2F28` / `#FBE9E7` | `#FF8177` / `#3A1D1A` | Feminine and plural article |
 | `--das` / `--das-wash` | `#1F7A4A` / `#E3F2E9` | `#5BC98A` / `#16301F` | Neuter article |
 | `--sticky-bg`, `--sticky-border`, `--sticky-tag-bg`, `--sticky-tag-text` | pale yellow, darker yellow edge, tag fill, dark amber text | dark brown-yellow equivalents | Personal notes only (sticky notes) |
 

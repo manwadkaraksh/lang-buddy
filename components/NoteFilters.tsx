@@ -98,14 +98,9 @@ export function NoteFilters({
               <Select
                 id={sortId}
                 value={browse.sort}
-                onChange={(e) => onChange({ ...browse, sort: e.target.value as NoteSort })}
-              >
-                {NOTE_SORT_OPTIONS.map(({ value, label }) => (
-                  <option key={value} value={value}>
-                    {label}
-                  </option>
-                ))}
-              </Select>
+                options={NOTE_SORT_OPTIONS}
+                onValueChange={(value) => onChange({ ...browse, sort: value as NoteSort })}
+              />
             </div>
           )}
 

@@ -158,13 +158,13 @@ export function WordsView({ initialWords, switcher }: { initialWords: SavedWord[
               <Label htmlFor="word-sort" className="sr-only">
                 Sort by
               </Label>
-              <Select id="word-sort" value={sort} onChange={(e) => setSort(e.target.value as SortMode)} className="w-44">
-                {SORT_OPTIONS.map(({ value, label }) => (
-                  <option key={value} value={value}>
-                    {label}
-                  </option>
-                ))}
-              </Select>
+              <Select
+                id="word-sort"
+                value={sort}
+                options={SORT_OPTIONS}
+                onValueChange={(value) => setSort(value as SortMode)}
+                className="w-44"
+              />
             </div>
           </div>
 

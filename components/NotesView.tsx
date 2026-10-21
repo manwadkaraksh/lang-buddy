@@ -185,15 +185,10 @@ export function NotesView({
           <Select
             id="note-sort"
             value={browse.sort}
-            onChange={(e) => setBrowse((prev) => ({ ...prev, sort: e.target.value as NoteSort }))}
+            options={NOTE_SORT_OPTIONS}
+            onValueChange={(value) => setBrowse((prev) => ({ ...prev, sort: value as NoteSort }))}
             className="w-44"
-          >
-            {NOTE_SORT_OPTIONS.map(({ value, label }) => (
-              <option key={value} value={value}>
-                {label}
-              </option>
-            ))}
-          </Select>
+          />
         </div>
         <Button type="button" onClick={newNote} className="hidden h-12 md:inline-flex">
           <Plus aria-hidden /> New note

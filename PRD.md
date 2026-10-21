@@ -338,6 +338,7 @@ Calm, friendly, modern, mobile first, light and dark mode. shadcn/ui components 
 - Green is the brand. The pale yellow sticky colours are used only for personal notes. Blue and red belong to der/die, and the das green appears only in the article pill, so it cannot be mistaken for the brand fill. The one other use of red is a wrong quiz answer (the `--wrong` token, the same hue as die but a separate token), always with an X icon and the word "Falsch".
 - Article colour appears only as a small pill with the article text printed inside it (for example a red pill reading *die* before *Zeitung*). Colour never carries meaning alone, which also covers red-green colour blindness.
 - Form errors are not red: an icon, words and a dark edge. Quiz right/wrong feedback is a panel inside the quiz card with an icon and a word ("Richtig!" in green, "Falsch" in red), and the chosen and right options carry a green or red border with a check or X, never an article-style pill, and colour is never the only signal.
+- Dropdowns (sort, note topic) use one custom select, not the browser's own list, which cannot be styled: a pill button like a text field and a rounded floating list with 44px rows, a green wash on the highlighted row and a check on the chosen one. It keeps keyboard use (arrows, type-ahead, Escape) and its label.
 
 **Typography**
 

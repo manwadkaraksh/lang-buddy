@@ -96,13 +96,12 @@ export function WordFilters({
               <label htmlFor={sortId} className={`${sectionLabel} block`}>
                 Sort by
               </label>
-              <Select id={sortId} value={sort} onChange={(e) => onSortChange(e.target.value as SortMode)}>
-                {SORT_OPTIONS.map(({ value, label }) => (
-                  <option key={value} value={value}>
-                    {label}
-                  </option>
-                ))}
-              </Select>
+              <Select
+                id={sortId}
+                value={sort}
+                options={SORT_OPTIONS}
+                onValueChange={(value) => onSortChange(value as SortMode)}
+              />
             </div>
           )}
 

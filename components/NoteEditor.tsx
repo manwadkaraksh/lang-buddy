@@ -188,15 +188,10 @@ export function NoteEditor({
           <Select
             id="note-topic"
             value={topic}
-            onChange={(e) => setTopic(e.target.value as NoteTopic)}
+            options={NOTE_TOPICS.map((value) => ({ value, label: topicLabel(value) }))}
+            onValueChange={(value) => setTopic(value as NoteTopic)}
             className="h-11 w-auto border-sticky-border"
-          >
-            {NOTE_TOPICS.map((value) => (
-              <option key={value} value={value}>
-                {topicLabel(value)}
-              </option>
-            ))}
-          </Select>
+          />
         </div>
 
         <div className="flex min-h-[16rem] flex-1 flex-col md:rounded-md md:border md:border-sticky-border md:bg-surface">

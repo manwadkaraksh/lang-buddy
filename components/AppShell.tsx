@@ -36,7 +36,7 @@ export function AppShell({ name, children }: { name: string; children: React.Rea
         {/* main comes first in the DOM so Tab reaches the page before the bottom bar;
             the sidebar is moved back to the left on desktop with md:order-first. */}
         {/* relative: absolutely positioned content (screen-reader-only labels) must scroll inside main, not stretch the window. */}
-        <main id="main" tabIndex={-1} className="relative flex min-h-0 flex-1 flex-col overflow-y-auto outline-none">
+        <main id="main" tabIndex={-1} className="relative flex min-h-0 flex-1 flex-col overflow-y-auto overflow-x-hidden outline-none">
           {children}
         </main>
         <AppNav />

@@ -92,7 +92,7 @@ function OptionButtons({
   const isGerman = question.kind !== "meaning";
   return (
     <div className={cn("grid gap-3", question.kind === "article" ? "grid-cols-3" : "grid-cols-1 sm:grid-cols-2")}>
-      {question.options.map((option) => {
+      {question.options.map((option, index) => {
         const isRight = isDone && option === question.answer;
         const isWrongPick = isDone && option === given && option !== question.answer;
         return (
@@ -101,6 +101,7 @@ function OptionButtons({
             type="button"
             disabled={isDone}
             onClick={() => onAnswer(option)}
+            aria-keyshortcuts={String(index + 1)}
             lang={isGerman ? "de" : undefined}
             className={cn(
               "flex min-h-11 w-full items-center justify-between gap-3 rounded-md border px-4 py-3 text-left text-base font-semibold transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none",
@@ -110,10 +111,15 @@ function OptionButtons({
               // text colour (red on its wash is too faint for body text) and the icon carries the meaning too.
               isRight && "border-brand bg-brand-wash text-brand-ink shadow-[inset_0_0_0_1px_hsl(var(--brand))]",
               isWrongPick && "border-wrong bg-wrong-wash text-ink shadow-[inset_0_0_0_1px_hsl(var(--wrong))]",
-              question.kind === "article" && "justify-center",
             )}
           >
-            <span>{option}</span>
+            <span className="flex items-center gap-3">
+              {/* The number is the keyboard shortcut; phones have no keyboard, so it is only drawn from md. */}
+              <span aria-hidden className="hidden size-6 place-items-center rounded-full border border-line text-xs font-semibold text-ink-2 md:grid">
+                {index + 1}
+              </span>
+              {option}
+            </span>
             {isRight && <Check size={18} aria-hidden />}
             {isWrongPick && <X size={18} aria-hidden className="text-wrong" />}
           </button>

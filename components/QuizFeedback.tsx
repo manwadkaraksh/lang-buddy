@@ -50,9 +50,10 @@ function CorrectAnswer({ question }: { question: QuizQuestion }) {
 
 /**
  * Feedback right under the answered question, inside the quiz card (no pop-up, so nothing covers the question and
- * nothing extra opens on a phone). A right answer has a green border, a check and "Richtig!"; a wrong one has a red
- * border, an X and "Falsch", so colour is never the only signal. It then shows the answer and the explanation, and a
- * Continue button that takes focus (and scrolls into view) so the next step is one keypress or tap away.
+ * nothing extra opens on a phone). A right answer has a check and "Richtig!"; a wrong one has an X and "Falsch", and
+ * the options above carry the green and red, so colour is never the only signal. It then shows the answer (for typed
+ * and fill-in questions) and the explanation, and a Continue button that takes focus (and scrolls into view) so the
+ * next step is one keypress or tap away.
  * The wrapper is always on the page and announces politely, so a screen reader reads the result as it appears.
  */
 export function QuizFeedback({
@@ -79,33 +80,39 @@ export function QuizFeedback({
     continueRef.current?.focus({ preventScroll: true });
   }, [question]);
 
+  // A multiple-choice answer already shows in the options (green check), so only typed and fill-in answers repeat it.
+  const showsAnswer = question !== null && question.kind !== "meaning" && question.kind !== "article";
+
   return (
     <div aria-live="polite">
       {question && (
         <div
           ref={panelRef}
-          className={cn(
-            "mt-5 space-y-4 rounded-md border-2 p-4 motion-safe:animate-in motion-safe:fade-in-0 motion-safe:duration-200",
-            isCorrect ? "border-brand" : "border-wrong",
-          )}
+          className="mt-5 space-y-4 rounded-md border border-line p-4 motion-safe:animate-in motion-safe:fade-in-0 motion-safe:duration-200"
         >
           <p className={cn("flex items-center gap-2 text-title", isCorrect ? "text-brand-ink" : "text-wrong")}>
             {isCorrect ? <CircleCheck size={22} aria-hidden /> : <CircleX size={22} aria-hidden />}
             <span lang="de">{isCorrect ? "Richtig!" : "Falsch"}</span>
           </p>
-          <div className="space-y-2">
-            <p className={LABEL}>{isCorrect ? "Answer" : "The answer is"}</p>
-            <CorrectAnswer question={question} />
-            {!isCorrect && given && (
-              <p className="text-ink-2">
-                You {question.kind === "plural" ? "wrote" : "chose"}{" "}
-                <span lang={question.kind === "meaning" ? undefined : "de"} className="font-semibold">
-                  {given}
-                </span>
-                .
-              </p>
-            )}
-          </div>
+          {(showsAnswer || (!isCorrect && given)) && (
+            <div className="space-y-2">
+              {showsAnswer && (
+                <>
+                  <p className={LABEL}>{isCorrect ? "Answer" : "The answer is"}</p>
+                  <CorrectAnswer question={question} />
+                </>
+              )}
+              {!isCorrect && given && (
+                <p className="text-ink-2">
+                  You {question.kind === "plural" ? "wrote" : "chose"}{" "}
+                  <span lang={question.kind === "meaning" ? undefined : "de"} className="font-semibold">
+                    &ldquo;{given}&rdquo;
+                  </span>
+                  .
+                </p>
+              )}
+            </div>
+          )}
           <p>{question.explanation}</p>
           <Button ref={continueRef} type="button" className="w-full" onClick={onContinue}>
             {isLast ? "See results" : "Continue"}

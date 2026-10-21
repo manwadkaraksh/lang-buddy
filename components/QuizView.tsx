@@ -4,15 +4,15 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { startQuiz, type StartQuizResult } from "@/app/(app)/practice/actions";
+import { FocusNext, type WeakTopicRow } from "@/components/FocusNext";
 import { FormError } from "@/components/form-error";
 import { PageContainer } from "@/components/PageContainer";
-import type { WeakTopicRow } from "@/components/FocusNext";
 import { PracticeTopics } from "@/components/PracticeTopics";
 import { QuizSession, type QuizResult } from "@/components/QuizSession";
 import { QuizSummary } from "@/components/QuizSummary";
 import { Button } from "@/components/ui/button";
 import { MIN_QUIZ_WORDS, QUIZ_LENGTH } from "@/lib/quiz/config";
-import { MIXED_TARGET, type PractiseTopic, type QuizTarget, type TopicAvailability } from "@/lib/quiz/targets";
+import { isPractiseTopic, MIXED_TARGET, type PractiseTopic, type QuizTarget, type TopicAvailability } from "@/lib/quiz/targets";
 import type { QuizQuestion } from "@/lib/quiz/types";
 
 type Failure = Extract<StartQuizResult, { ok: false }>["reason"];
@@ -34,6 +34,12 @@ type Stage =
 /** A topic or note the learner arrived with (a link from a note, Today or Progress): shown first, never started on its own. */
 export type LinkedTarget = { target: Exclude<QuizTarget, { kind: "mixed" }>; title: string };
 
+// Joined as a plain string: twMerge (inside cn) would drop the custom text-label size when a colour follows it.
+const LABEL = "text-label uppercase text-ink-2";
+const CARD = "space-y-4 rounded-lg border border-line bg-surface p-5 md:p-6";
+const LINK =
+  "inline-flex min-h-11 items-center -my-2 font-semibold text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring";
+
 function plural(count: number, one: string, many: string) {
   return `${count} ${count === 1 ? one : many}`;
 }
@@ -41,6 +47,8 @@ function plural(count: number, one: string, many: string) {
 /**
  * The Practice tab: "Quiz me", practice by topic, and the quiz itself. Starting takes a few seconds (a Claude call
  * for most quizzes), so the loading state shows the shape of the first question instead of a bare spinner.
+ * The start screen has two columns from lg: the cards on the left and Focus next on the right. On a phone Focus
+ * next comes right after Quiz me, because it is the most personal suggestion on the page.
  */
 export function QuizView({
   wordCount,
@@ -78,37 +86,44 @@ export function QuizView({
   const linkedTopic = linked?.target.kind === "topic" ? linked.target.topic : null;
   const linkedBlocked = linkedTopic ? !availability[linkedTopic].available : false;
   const hasFilledLinked = offerLinked && linked !== null;
+  const hasFocus = weakTopics.some(({ topic }) => isPractiseTopic(topic));
 
   return (
-    <PageContainer className="space-y-6">
+    // The start screen is wide (two columns); the quiz, its loading state and the results are one narrow centred column,
+    // title included, so everything lines up.
+    <PageContainer className={`space-y-6 ${stage.name === "idle" ? "max-w-6xl" : "max-w-2xl"}`}>
       <header className="space-y-2">
         <h1 className="font-german text-title-lg">Practice</h1>
         <p className="text-ink-2">Short quizzes from your words and notes.</p>
       </header>
 
       {stage.name === "running" && (
-        <QuizSession
-          questions={stage.questions}
-          onFinish={(results, unsavedCount) => {
-            setStage({ name: "summary", results, unsavedCount });
-            // The due count on the start screen has changed.
-            router.refresh();
-          }}
-          onExit={backToStart}
-        />
+        <div>
+          <QuizSession
+            questions={stage.questions}
+            onFinish={(results, unsavedCount) => {
+              setStage({ name: "summary", results, unsavedCount });
+              // The due count on the start screen has changed.
+              router.refresh();
+            }}
+            onExit={backToStart}
+          />
+        </div>
       )}
 
       {stage.name === "summary" && (
         <QuizSummary
           results={stage.results}
           unsavedCount={stage.unsavedCount}
+          availability={availability}
+          onPractise={(topic) => start({ kind: "topic", topic })}
           onAgain={() => start(lastTarget)}
           onBack={backToStart}
         />
       )}
 
       {stage.name === "loading" && (
-        <section aria-label="Building your quiz" className="space-y-4 rounded-lg border border-line bg-surface p-5 md:p-6">
+        <section aria-label="Building your quiz" className={CARD}>
           <p role="status" className="font-semibold">
             Writing your questions…
           </p>
@@ -128,60 +143,101 @@ export function QuizView({
         <>
           <FormError>{stage.error}</FormError>
 
-          {hasFilledLinked && linked && (
-            <section className="space-y-4 rounded-lg border border-line bg-surface p-5 md:p-6">
-              <h2 className="text-title">
-                {linked.target.kind === "note" ? (
-                  <>
-                    A quiz on <span lang="de">{linked.title}</span>
-                  </>
-                ) : (
-                  `Practise ${linked.title}`
-                )}
-              </h2>
-              <p className="text-ink-2">
-                {linked.target.kind === "note"
-                  ? "Fill in the blanks from this note's examples."
-                  : availability[linked.target.topic].reason ??
-                    "Short questions on just this topic. Your answers still count towards your progress."}
-              </p>
-              <Button type="button" disabled={linkedBlocked} onClick={() => start(linked.target)}>
-                {linked.target.kind === "note" ? "Quiz me on this note" : `Quiz me on ${linked.title}`}
-              </Button>
-            </section>
-          )}
-
-          <section className="space-y-4 rounded-lg border border-line bg-surface p-5 md:p-6">
-            {wordCount < MIN_QUIZ_WORDS ? (
-              <>
-                <h2 className="text-title">Save a few words first</h2>
-                <p className="text-ink-2">
-                  A quiz needs at least {MIN_QUIZ_WORDS} saved words. Tap any German word in a tutor reply, or look one
-                  up in the Dictionary, then tap Save. You have {plural(wordCount, "word", "words")} so far.
-                </p>
-                <Button asChild variant="outline">
-                  <Link href="/ask">Ask the tutor</Link>
-                </Button>
-              </>
-            ) : (
-              <>
+          {/* DOM order is the phone order. The aside is pinned to the right column from lg and spans the rows beside it. */}
+          <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
+            {hasFilledLinked && linked && (
+              <section className={`${CARD} lg:col-start-1`}>
                 <h2 className="text-title">
-                  {dueCount > 0
-                    ? `${plural(dueCount, "word is", "words are")} ready for review.`
-                    : "Nothing is due right now, but you can still practise."}
+                  {linked.target.kind === "note" ? (
+                    <>
+                      A quiz on <span lang="de">{linked.title}</span>
+                    </>
+                  ) : (
+                    `Practise ${linked.title}`
+                  )}
                 </h2>
                 <p className="text-ink-2">
-                  {Math.min(QUIZ_LENGTH, wordCount)} questions from your {plural(wordCount, "saved word", "saved words")}.
-                  Words that are due come first, then the ones you missed before.
+                  {linked.target.kind === "note"
+                    ? "Fill in the blanks from this note's examples."
+                    : availability[linked.target.topic].reason ??
+                      "Short questions on just this topic. Your answers still count towards your progress."}
                 </p>
-                <Button type="button" variant={hasFilledLinked ? "outline" : "default"} onClick={() => start(MIXED_TARGET)}>
-                  Quiz me
+                <Button type="button" disabled={linkedBlocked} onClick={() => start(linked.target)}>
+                  {linked.target.kind === "note" ? "Quiz me on this note" : `Quiz me on ${linked.title}`}
                 </Button>
-              </>
+              </section>
             )}
-          </section>
 
-          <PracticeTopics weakTopics={weakTopics} availability={availability} onPractise={(topic) => start({ kind: "topic", topic })} />
+            <section aria-labelledby="review-words" className={`${CARD} lg:col-start-1`}>
+              <h2 id="review-words" className={LABEL}>
+                Review your words
+              </h2>
+              {wordCount < MIN_QUIZ_WORDS ? (
+                <>
+                  <p className="text-title">Save a few words first.</p>
+                  <p className="text-ink-2">
+                    A quiz needs at least {MIN_QUIZ_WORDS} saved words. Tap any German word in a tutor reply, or look
+                    one up in the Dictionary, then tap Save. You have {plural(wordCount, "word", "words")} so far.
+                  </p>
+                  <Button asChild variant="outline">
+                    <Link href="/ask">Ask the tutor</Link>
+                  </Button>
+                </>
+              ) : (
+                <>
+                  <p className="text-title">
+                    {dueCount > 0
+                      ? `${plural(dueCount, "word is", "words are")} due for review.`
+                      : "Nothing is due right now, but you can still practise."}
+                  </p>
+                  <p className="text-ink-2">
+                    This quiz covers {Math.min(QUIZ_LENGTH, wordCount)} of your {plural(wordCount, "saved word", "saved words")}.
+                    Words that are due come first, then the ones you missed before.
+                  </p>
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+                    <Button type="button" variant={hasFilledLinked ? "outline" : "default"} onClick={() => start(MIXED_TARGET)}>
+                      Quiz me
+                    </Button>
+                    <span className="text-sm text-ink-2">About 3 minutes</span>
+                  </div>
+                </>
+              )}
+            </section>
+
+            <aside
+              aria-label="Suggestions"
+              className={`lg:col-start-2 lg:row-start-1 ${hasFilledLinked ? "lg:row-span-3" : "lg:row-span-2"}`}
+            >
+              {hasFocus ? (
+                <FocusNext
+                  weakTopics={weakTopics}
+                  availability={availability}
+                  action={(topic) => (
+                    <Button type="button" variant="outline" size="sm" onClick={() => start({ kind: "topic", topic })}>
+                      Practise<span className="sr-only"> {topic}</span>
+                    </Button>
+                  )}
+                  footer={<Link href="/progress" className={LINK}>See your progress</Link>}
+                />
+              ) : (
+                <section aria-labelledby="focus-hint" className={CARD}>
+                  <h2 id="focus-hint" className={LABEL}>
+                    Focus next
+                  </h2>
+                  <p className="text-ink-2">Topics that need more practice show up here as you take quizzes.</p>
+                  <div className="border-t border-line pt-3">
+                    <Link href="/progress" className={LINK}>
+                      See your progress
+                    </Link>
+                  </div>
+                </section>
+              )}
+            </aside>
+
+            <div className="lg:col-start-1">
+              <PracticeTopics availability={availability} onPractise={(topic) => start({ kind: "topic", topic })} />
+            </div>
+          </div>
         </>
       )}
     </PageContainer>

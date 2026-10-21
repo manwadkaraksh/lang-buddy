@@ -15,6 +15,9 @@ export const MAX_WEAK_TOPICS = 3;
 /** How many go into the tutor's system prompt. */
 export const TUTOR_WEAK_TOPICS = 2;
 
+/** A topic's accuracy is shown as a percentage only from this many answers; before that it shows counts. */
+export const MIN_ANSWERS_FOR_PERCENT = 5;
+
 /** Days a week the learner aims to practise (Monday to Sunday). Fixed for now; the profile only has a daily minutes goal. */
 export const WEEKLY_GOAL_DAYS = 5;
 /** Days of activity loaded for the streak. */

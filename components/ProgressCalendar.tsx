@@ -34,7 +34,7 @@ export function ProgressCalendar({ weeks }: { weeks: CalendarDay[][] }) {
           </span>
         ))}
       </div>
-      <ol className="mt-2 grid grid-cols-7 gap-y-2">
+      <ol className="mt-2 grid grid-cols-7 gap-y-1.5 md:gap-y-2">
         {weeks.flat().map((day) => (
           <li key={day.date} className="flex justify-center">
             <span className="sr-only">
@@ -44,7 +44,7 @@ export function ProgressCalendar({ weeks }: { weeks: CalendarDay[][] }) {
             <span
               aria-hidden
               className={cn(
-                "grid size-9 place-items-center rounded-full text-sm md:size-10",
+                "grid size-8 place-items-center rounded-full text-sm md:size-10",
                 day.isActive ? "bg-brand text-brand-foreground" : "bg-secondary text-ink-2",
                 day.isFuture && "bg-transparent",
                 day.isToday && "border-2 border-ink",

@@ -27,7 +27,7 @@ const CARD = "rounded-lg border border-line bg-surface p-5 md:p-6";
 
 /**
  * Progress (PRD 8.12), reached from the card on Today. Insight first, number second, chart last:
- * this week in one sentence, the streak and weekly goal, what to focus on next, the calendar, then the details.
+ * this week in one sentence, the streak and weekly goal, what to focus on next, the calendar, then accuracy and words.
  */
 export default async function Page() {
   const supabase = await createClient();
@@ -57,7 +57,7 @@ export default async function Page() {
   ]);
 
   return (
-    <PageContainer className="space-y-6">
+    <PageContainer className="max-w-6xl space-y-6">
       <Link
         href="/today"
         className="-ml-2 inline-flex min-h-11 items-center gap-2 rounded-md px-2 text-sm font-semibold text-brand-ink hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
@@ -77,42 +77,48 @@ export default async function Page() {
         </p>
       </header>
 
-      <ProgressSummaryCard streak={progress.streak} daysThisWeek={progress.daysThisWeek} hasHistory={progress.hasHistory} />
+      {/* DOM order is the phone order: week and focus, the calendar and accuracy, then words. From lg the week and
+          focus sit in the right column with the words card under them, and the calendar column spans beside them. */}
+      <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:grid-rows-[auto_auto_1fr]">
+        <div className="space-y-6 lg:col-start-2 lg:row-start-1">
+          <ProgressSummaryCard streak={progress.streak} daysThisWeek={progress.daysThisWeek} hasHistory={progress.hasHistory} />
 
-      <FocusNext
-        weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
-        availability={topicAvailability(words, notes)}
-        action={(topic) => (
-          <Button asChild variant="outline" size="sm">
-            <Link href={`/practice?topic=${encodeURIComponent(topic)}`}>
-              Practise<span className="sr-only"> {topic}</span>
-            </Link>
-          </Button>
-        )}
-      />
+          <FocusNext
+            weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
+            availability={topicAvailability(words, notes)}
+            action={(topic) => (
+              <Button asChild variant="outline" size="sm">
+                <Link href={`/practice?topic=${encodeURIComponent(topic)}`}>
+                  Practise<span className="sr-only"> {topic}</span>
+                </Link>
+              </Button>
+            )}
+          />
+        </div>
 
-      <ProgressCalendar weeks={buildCalendar(progress.activeDays, progress.today, CALENDAR_WEEKS)} />
+        <div className="space-y-6 lg:col-start-1 lg:row-span-3 lg:row-start-1">
+          <ProgressCalendar weeks={buildCalendar(progress.activeDays, progress.today, CALENDAR_WEEKS)} />
+          <AccuracyByTopic accuracy={progress.accuracy} />
+        </div>
 
-      <section aria-labelledby="details" className={`${CARD} space-y-6`}>
-        <h2 id="details" className={LABEL}>
-          Details
-        </h2>
-        <p>
-          <strong className="text-title">{progress.wordsTotal}</strong>{" "}
-          <span className="text-ink-2">
-            {progress.wordsTotal === 1 ? "word" : "words"} saved, {progress.wordsThisWeek} this week
-          </span>
-        </p>
-        <AccuracyByTopic accuracy={progress.accuracy} />
-        {progress.accuracy.length === 0 && (
-          <p className="text-ink-2">
-            Your quiz accuracy by topic will appear here after your first quiz.{" "}
-            <Link href="/practice" className="font-semibold text-brand-ink underline underline-offset-4">
-              Go to Practice
-            </Link>
+        <section aria-labelledby="words" className={`${CARD} space-y-3 lg:col-start-2 lg:row-start-2`}>
+          <h2 id="words" className={LABEL}>
+            Words
+          </h2>
+          <p>
+            <strong className="text-title">{progress.wordsTotal}</strong>{" "}
+            <span className="text-ink-2">
+              {progress.wordsTotal === 1 ? "word" : "words"} saved, {progress.wordsThisWeek} this week.
+            </span>
           </p>
-        )}
-      </section>
+          <Link
+            href="/collection"
+            className="inline-flex min-h-11 items-center font-semibold text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+          >
+            Open your Collection
+          </Link>
+        </section>
+      </div>
     </PageContainer>
   );
 }

@@ -50,6 +50,20 @@ export function QuizSession({
       .catch(() => setUnsavedCount((count) => count + 1));
   }
 
+  // Keys 1 to 4 choose an option (multiple choice only; the typed plural keeps the keyboard to itself).
+  useEffect(() => {
+    if (given !== null || !("options" in question)) return;
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.ctrlKey || event.metaKey || event.altKey) return;
+      const target = event.target;
+      if (target instanceof HTMLElement && target.closest("input, textarea, select, [contenteditable]")) return;
+      const choice = question.kind !== "plural" && "options" in question ? question.options[Number(event.key) - 1] : undefined;
+      if (choice !== undefined) answer(choice);
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  });
+
   function next() {
     if (given === null) return;
     if (isLast) {
@@ -92,6 +106,12 @@ export function QuizSession({
           onContinue={next}
         />
       </div>
+      {"options" in question && (
+        <p className="hidden text-center text-sm text-ink-2 md:block">
+          Keys: <strong className="font-semibold text-ink">1–{question.options.length}</strong> to choose,{" "}
+          <strong className="font-semibold text-ink">Enter</strong> to continue.
+        </p>
+      )}
     </section>
   );
 }

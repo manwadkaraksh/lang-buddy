@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import "@/components/learn/learn.css";
 import { Avatar } from "@/components/learn/Avatar";
-import { AVATAR_WHO, MOODS } from "@/components/learn/avatar/avatar-types";
+import { AVATAR_WHO, EXTRA_LOOK_COUNT, MOODS } from "@/components/learn/avatar/avatar-types";
 import { Backdrop, type TimeName } from "@/components/learn/Backdrop";
 import { BUILT_SCENES } from "@/components/learn/scenes/scene-registry";
 import { PageContainer } from "@/components/PageContainer";
@@ -50,6 +50,18 @@ export default function Page() {
                       {MOODS.map((mood) => (
                         <td key={mood} className="py-1">
                           <Avatar who={who} mood={mood} size={64} />
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                  {Array.from({ length: EXTRA_LOOK_COUNT }, (_, look) => (
+                    <tr key={`extra-${look}`}>
+                      <th scope="row" className="pr-2 text-sm font-semibold">
+                        extra {look}
+                      </th>
+                      {MOODS.map((mood) => (
+                        <td key={mood} className="py-1">
+                          <Avatar who="extra" look={look} name={`Extra ${look}`} mood={mood} size={64} />
                         </td>
                       ))}
                     </tr>

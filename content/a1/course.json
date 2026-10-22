@@ -9,7 +9,16 @@
       "subtitle": "Greet, introduce yourself, count and spell",
       "description": "Meet people at a language café, give your phone number and spell your name at reception. By the end you can greet, introduce yourself, count to 100 and spell your name.",
       "task": "Introduce yourself to a German speaker.",
-      "lessonIds": ["a1-01"]
+      "lessonIds": [
+        "a1-01",
+        "a1-02",
+        "a1-03",
+        "a1-04",
+        "a1-05",
+        "a1-06",
+        "a1-07",
+        "a1-08"
+      ]
     },
     {
       "id": "a1-m2",

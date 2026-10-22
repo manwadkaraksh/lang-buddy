@@ -1,0 +1,265 @@
+{
+  "id": "a1-06",
+  "number": "6",
+  "module": "a1-m1",
+  "title": "Who you are",
+  "goal": "Introduce yourself in five sentences.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya spelled \"Brooks\" three times.",
+    "teaser": "At the café, there are two ways to say you."
+  },
+  "words": [
+    { "id": "w.hallo-zusammen", "de": "Hallo zusammen!", "en": "Hi everyone!", "pos": "phrase" },
+    { "id": "w.ich-heisse", "de": "Ich heiße ...", "en": "My name is ...", "pos": "phrase" },
+    { "id": "w.ich-bin", "de": "Ich bin ...", "en": "I am ... (name or job)", "pos": "phrase" },
+    { "id": "w.mein-name-ist", "de": "Mein Name ist ...", "en": "My name is ... (formal)", "pos": "phrase" },
+    { "id": "w.ich-komme-aus", "de": "Ich komme aus ...", "en": "I'm from ...", "pos": "phrase" },
+    { "id": "w.ich-wohne-in", "de": "Ich wohne in ...", "en": "I live in ...", "pos": "phrase" },
+    { "id": "w.ich-arbeite-als", "de": "Ich arbeite als ...", "en": "I work as ...", "pos": "phrase" },
+    { "id": "w.ich-spreche", "de": "Ich spreche ...", "en": "I speak ...", "pos": "phrase" },
+    { "id": "w.willkommen", "de": "Willkommen!", "en": "Welcome!", "pos": "phrase" },
+    { "id": "w.ein-bisschen", "de": "ein bisschen", "en": "a little", "pos": "adv" },
+    { "id": "w.englisch", "de": "Englisch", "en": "English", "pos": "other" },
+    { "id": "w.deutsch", "de": "Deutsch", "en": "German", "pos": "other" },
+    { "id": "w.designerin", "de": "Designerin", "en": "designer (woman)", "pos": "noun", "article": "die", "plural": "Designerinnen" },
+    { "id": "w.lehrer", "de": "Lehrer", "en": "teacher (man)", "pos": "noun", "article": "der", "plural": "Lehrer" },
+    { "id": "w.lehrerin", "de": "Lehrerin", "en": "teacher (woman)", "pos": "noun", "article": "die", "plural": "Lehrerinnen" },
+    { "id": "w.student", "de": "Student", "en": "student (man)", "pos": "noun", "article": "der", "plural": "Studenten" },
+    { "id": "w.studentin", "de": "Studentin", "en": "student (woman)", "pos": "noun", "article": "die", "plural": "Studentinnen" },
+    { "id": "w.ingenieur", "de": "Ingenieur", "en": "engineer (man)", "pos": "noun", "article": "der", "plural": "Ingenieure" },
+    { "id": "w.ingenieurin", "de": "Ingenieurin", "en": "engineer (woman)", "pos": "noun", "article": "die", "plural": "Ingenieurinnen" },
+    { "id": "w.arzt", "de": "Arzt", "en": "doctor (man)", "pos": "noun", "article": "der", "plural": "Ärzte" },
+    { "id": "w.aerztin", "de": "Ärztin", "en": "doctor (woman)", "pos": "noun", "article": "die", "plural": "Ärztinnen" },
+    { "id": "w.koch", "de": "Koch", "en": "cook (man)", "pos": "noun", "article": "der", "plural": "Köche" },
+    { "id": "w.koechin", "de": "Köchin", "en": "cook (woman)", "pos": "noun", "article": "die", "plural": "Köchinnen" }
+  ],
+  "steps": [
+    {
+      "id": "a1-06.s.scene",
+      "type": "dialogue",
+      "title": "Maya's first language café",
+      "caption": "Five sentences, and Maya is part of the group. You can do the same with your own details.",
+      "moments": [
+        {
+          "id": "a1-06.scene.m1",
+          "scene": "cafe",
+          "time": "evening",
+          "place": "The café · 19:00",
+          "lines": [
+            { "id": "a1-06.scene.m1.1", "who": "extra", "name": "Host", "look": 2, "mood": "happy", "de": "Hallo zusammen! Stell dich bitte vor.", "en": "Hi everyone! Please introduce yourself." },
+            { "id": "a1-06.scene.m1.2", "who": "maya", "mood": "neutral", "de": "Hallo! Ich heiße Maya.", "en": "Hi! My name is Maya." },
+            { "id": "a1-06.scene.m1.3", "who": "maya", "mood": "neutral", "de": "Ich komme aus England, aus Leeds.", "en": "I'm from England, from Leeds." }
+          ],
+          "collects": ["w.hallo-zusammen", "w.ich-heisse", "w.ich-komme-aus"]
+        },
+        {
+          "id": "a1-06.scene.m2",
+          "scene": "cafe",
+          "time": "evening",
+          "place": "Introductions · 19:02",
+          "lines": [
+            { "id": "a1-06.scene.m2.1", "who": "maya", "mood": "happy", "de": "Ich wohne jetzt in Berlin, in Prenzlauer Berg.", "en": "I live in Berlin now, in Prenzlauer Berg." },
+            { "id": "a1-06.scene.m2.2", "who": "maya", "mood": "happy", "de": "Ich bin Designerin.", "en": "I'm a designer." },
+            { "id": "a1-06.scene.m2.3", "who": "maya", "mood": "happy", "de": "Ich spreche Englisch und ein bisschen Deutsch.", "en": "I speak English and a little German." },
+            { "id": "a1-06.scene.m2.4", "who": "extra", "name": "Host", "look": 2, "mood": "happy", "de": "Super, Maya! Willkommen!", "en": "Great, Maya! Welcome!" }
+          ],
+          "collects": ["w.ich-wohne-in", "w.ich-bin", "w.ich-spreche", "w.willkommen"]
+        }
+      ]
+    },
+    {
+      "id": "a1-06.s.blocks",
+      "type": "explore",
+      "title": "Five building blocks",
+      "intro": "Swap in your own details and you have an introduction.",
+      "body": {
+        "widget": "table",
+        "columns": ["You want to say", "German", "Swap in your own"],
+        "rows": [
+          ["Your name", "Ich heiße ... / Ich bin ... / Mein Name ist ...", "Ich heiße Sam."],
+          ["Where you're from", "Ich komme aus ...", "aus Indien, aus Kanada, aus Australien"],
+          ["Where you live", "Ich wohne in ...", "in München, in Köln"],
+          ["Your job", "Ich bin ... / Ich arbeite als ...", "Ich bin Lehrer. Ich arbeite als Krankenpfleger."],
+          ["Languages", "Ich spreche ...", "Hindi, Spanisch, Arabisch, Englisch"]
+        ],
+        "deColumns": [1]
+      },
+      "fact": "Ich bin aus England is fine in speech, but Ich komme aus England is the standard you'll see everywhere."
+    },
+    {
+      "id": "a1-06.s.moods",
+      "type": "explore",
+      "title": "Names and countries",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-06.mood.casual", "label": "Casual", "de": "Ich bin Maya.", "detail": "The relaxed way to give your name." },
+          { "id": "a1-06.mood.neutral", "label": "Neutral", "de": "Ich heiße Maya.", "detail": "Works almost everywhere." },
+          { "id": "a1-06.mood.formal", "label": "Formal", "de": "Mein Name ist Maya Brooks.", "detail": "For the phone and offices." },
+          { "id": "a1-06.mood.countries", "label": "A few countries need der or die", "de": "aus den USA · aus der Türkei · aus der Schweiz", "detail": "Learn them as fixed phrases for now. Most countries need nothing: aus Indien, aus Spanien, aus Brasilien." }
+        ]
+      }
+    },
+    {
+      "id": "a1-06.s.jobs",
+      "type": "explore",
+      "title": "Jobs change for women",
+      "intro": "Add -in for a woman.",
+      "body": {
+        "widget": "table",
+        "columns": ["Man", "Woman", "English"],
+        "rows": [
+          ["Lehrer", "Lehrerin", "teacher"],
+          ["Student", "Studentin", "student"],
+          ["Ingenieur", "Ingenieurin", "engineer"],
+          ["Arzt", "Ärztin", "doctor"],
+          ["Koch", "Köchin", "cook"]
+        ],
+        "deColumns": [0, 1]
+      },
+      "fact": "Jobs have no \"a\": English says \"I'm a designer\", German says Ich bin Designer with no article."
+    },
+    {
+      "id": "a1-06.s.cards",
+      "type": "flipCards",
+      "title": "Your five sentences",
+      "prompt": "Say how you would finish each sentence, then tap the card to check.",
+      "cards": [
+        { "id": "a1-06.card.heisse", "de": "Ich heiße ...", "back": "Your name. Neutral.", "wordId": "w.ich-heisse" },
+        { "id": "a1-06.card.bin-maya", "de": "Ich bin Maya.", "back": "Your name. Casual." },
+        { "id": "a1-06.card.mein-name", "de": "Mein Name ist ...", "back": "Your name. Formal: phone and offices.", "wordId": "w.mein-name-ist" },
+        { "id": "a1-06.card.komme", "de": "Ich komme aus ...", "back": "Where you're from.", "wordId": "w.ich-komme-aus" },
+        { "id": "a1-06.card.wohne", "de": "Ich wohne in ...", "back": "Where you live.", "wordId": "w.ich-wohne-in" },
+        { "id": "a1-06.card.bin", "de": "Ich bin ...", "back": "Your job. No \"a\": Ich bin Designer.", "wordId": "w.ich-bin" },
+        { "id": "a1-06.card.arbeite", "de": "Ich arbeite als ...", "back": "Your job, another way.", "wordId": "w.ich-arbeite-als" },
+        { "id": "a1-06.card.spreche", "de": "Ich spreche ...", "back": "Languages. They start with a capital letter: Englisch, Deutsch.", "wordId": "w.ich-spreche" }
+      ]
+    },
+    {
+      "id": "a1-06.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-06.mistake.1",
+          "when": "Saying your job",
+          "setup": "Maya tells the host what she does.",
+          "said": { "id": "a1-06.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich bin eine Designerin.", "en": "I am a designer." },
+          "reply": { "id": "a1-06.mistake.1.reply", "who": "extra", "name": "Host", "look": 2, "mood": "happy", "de": "Designerin? Super!", "en": "A designer? Great!" },
+          "fix": "Don't add ein or eine before jobs: Ich bin Designerin, not Ich bin eine Designerin."
+        },
+        {
+          "id": "a1-06.mistake.2",
+          "when": "Writing your languages",
+          "setup": "Maya types her introduction in the café's group chat.",
+          "said": { "id": "a1-06.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich spreche englisch und deutsch.", "en": "I speak English and German." },
+          "reply": { "id": "a1-06.mistake.2.reply", "who": "extra", "name": "Host", "look": 2, "mood": "happy", "de": "Englisch und Deutsch? Super!", "en": "English and German? Great!" },
+          "fix": "Languages are capitalised in German: Englisch, Deutsch."
+        }
+      ]
+    },
+    {
+      "id": "a1-06.s.fact",
+      "type": "fact",
+      "title": "The second question",
+      "text": "Germans tend to give their job early in an introduction. Don't be surprised if Was machst du beruflich? (What do you do for work?) is the second question you get."
+    },
+    {
+      "id": "a1-06.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-06.q1",
+          "q": "Say \"My name is ...\" in the formal way.",
+          "options": ["Mein Name ist ...", "Ich heiße ...", "Ich bin ...", "Ich komme aus ..."],
+          "answer": 0,
+          "why": "Mein Name ist ..."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-06.q2",
+          "q": "Ich ___ aus Kanada.",
+          "options": ["komme", "wohne", "heiße", "spreche"],
+          "answer": 0,
+          "why": "komme"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-06.q3",
+          "q": "Correct the mistake: Ich bin ein Student.",
+          "options": ["Ich bin Student.", "Ich bin eine Student.", "Ich bin der Student.", "Ich ist Student."],
+          "answer": 0,
+          "why": "Ich bin Student (or Studentin). No article with jobs."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-06.q4",
+          "q": "A woman who is a teacher says: Ich bin ___.",
+          "options": ["Lehrerin", "Lehrer", "Lehren", "Lehrin"],
+          "answer": 0,
+          "why": "Lehrerin"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-06.q5",
+          "q": "Ich ___ in Berlin. (live)",
+          "options": ["wohne", "komme", "heiße", "arbeite"],
+          "answer": 0,
+          "why": "wohne"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-06.q6",
+          "q": "How do you say \"I'm from the USA\"?",
+          "accept": ["Ich komme aus den USA"],
+          "why": "Ich komme aus den USA."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-06.q7",
+          "q": "Translate: \"I speak English and a little German.\"",
+          "accept": ["Ich spreche Englisch und ein bisschen Deutsch"],
+          "why": "Ich spreche Englisch und ein bisschen Deutsch."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-06.q8",
+          "q": "Which introduction is correct?",
+          "options": [
+            "Ich heiße Sam. Ich komme aus Kanada. Ich wohne in Köln.",
+            "Ich heißen Sam. Ich komme aus Kanada.",
+            "Ich bin ein Sam. Ich komme aus Kanada.",
+            "Ich komme Sam. Ich wohne aus Köln."
+          ],
+          "answer": 0,
+          "why": "Any version with Ich heiße / Ich komme aus / Ich wohne in is correct. Check: verb right after ich? Capitalised nouns and languages?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise just two lines: Ich heiße ... and Ich komme aus ..., then add one line per day.",
+      "revisit": "a1-06.s.blocks"
+    },
+    {
+      "min": 4,
+      "text": "Mistakes on 3 or 4 mean the jobs rules need a second look. On 6, review the countries note.",
+      "revisit": "a1-06.s.jobs"
+    },
+    {
+      "min": 7,
+      "text": "Write your intro on a card and say it to a mirror until it flows."
+    }
+  ],
+  "task": {
+    "text": "Record a 20-second voice note introducing yourself in German.",
+    "checklist": ["Record your 20-second voice note", "Listen back once"]
+  }
+}

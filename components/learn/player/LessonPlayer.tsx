@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { FOCUS_RING } from "@/components/learn/styles";
 import type { Cast } from "@/lib/content/course-schema";
 import { canContinue, initialPlayerState, playerReducer, stepFraction, type PlayerAction, type PlayerState } from "@/lib/content/player-reducer";
-import type { Lesson, Step } from "@/lib/content/schema";
+import type { Lesson, Line, Step } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
 import { continueLabel, stepHint } from "./player-copy";
 import type { PlayerContext } from "./player-types";
@@ -28,8 +28,9 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0 }
   const mainRef = useRef<HTMLElement>(null);
 
   const announce = useCallback((text: string) => setAnnouncement((previous) => ({ text, n: previous.n + 1 })), []);
-  const speakerName = useCallback(
-    (who: string) => (who === "narrator" ? "Narrator" : (cast.characters.find((c) => c.id === who)?.name ?? who)),
+  const speakerLabel = useCallback(
+    (line: Line) =>
+      line.who === "extra" ? (line.name ?? "Someone") : line.who === "narrator" ? "Narrator" : (cast.characters.find((c) => c.id === line.who)?.name ?? line.who),
     [cast],
   );
 
@@ -54,7 +55,7 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0 }
 
   const step = lesson.steps[state.stepIndex];
   const isDone = !step;
-  const ctx: PlayerContext = { lesson, cast, state, dispatch, headingRef, announce, speakerName };
+  const ctx: PlayerContext = { lesson, cast, state, dispatch, headingRef, announce, speakerLabel };
   const Component = step ? (STEP_COMPONENTS[step.type] as ComponentType<{ step: Step; ctx: PlayerContext }>) : null;
 
   const subStepBack =

@@ -1,0 +1,261 @@
+{
+  "id": "a1-04",
+  "number": "4",
+  "module": "a1-m1",
+  "title": "How much is it?",
+  "goal": "Understand and say prices up to 100 euros.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya shared her number with the flat chat.",
+    "teaser": "The doctor's receptionist needs her name spelled."
+  },
+  "words": [
+    { "id": "w.zwanzig", "de": "zwanzig", "en": "twenty", "pos": "number" },
+    { "id": "w.einundzwanzig", "de": "einundzwanzig", "en": "twenty-one", "pos": "number" },
+    { "id": "w.achtzehn", "de": "achtzehn", "en": "eighteen", "pos": "number" },
+    { "id": "w.dreiundzwanzig", "de": "dreiundzwanzig", "en": "twenty-three", "pos": "number" },
+    { "id": "w.fuenfundzwanzig", "de": "fünfundzwanzig", "en": "twenty-five", "pos": "number" },
+    { "id": "w.dreissig", "de": "dreißig", "en": "thirty", "pos": "number" },
+    { "id": "w.vierzig", "de": "vierzig", "en": "forty", "pos": "number" },
+    { "id": "w.fuenfzig", "de": "fünfzig", "en": "fifty", "pos": "number" },
+    { "id": "w.sechzig", "de": "sechzig", "en": "sixty", "pos": "number" },
+    { "id": "w.siebzig", "de": "siebzig", "en": "seventy", "pos": "number" },
+    { "id": "w.achtzig", "de": "achtzig", "en": "eighty", "pos": "number" },
+    { "id": "w.neunzig", "de": "neunzig", "en": "ninety", "pos": "number" },
+    { "id": "w.hundert", "de": "hundert", "en": "one hundred", "pos": "number" },
+    { "id": "w.euro", "de": "Euro", "en": "euro", "pos": "noun", "article": "der", "plural": "Euro" },
+    { "id": "w.cent", "de": "Cent", "en": "cent", "pos": "noun", "article": "der", "plural": "Cent" },
+    { "id": "w.was-kostet", "de": "Was kostet ...?", "en": "How much is ...?", "pos": "phrase" },
+    { "id": "w.letztes-angebot", "de": "Letztes Angebot!", "en": "Final offer!", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-04.s.scene",
+      "type": "dialogue",
+      "title": "Sunday at Mauerpark",
+      "caption": "Maya haggled in German and saved two euros. Prices are the numbers you will use the most.",
+      "moments": [
+        {
+          "id": "a1-04.scene.m1",
+          "scene": "park",
+          "time": "day",
+          "place": "The lamp stall · 11:00",
+          "lines": [
+            { "id": "a1-04.scene.m1.1", "who": "maya", "mood": "happy", "de": "Was kostet die Lampe?", "en": "How much is the lamp?" },
+            { "id": "a1-04.scene.m1.2", "who": "extra", "name": "Seller", "look": 0, "mood": "neutral", "de": "Fünfundzwanzig Euro.", "en": "Twenty-five euros." },
+            { "id": "a1-04.scene.m1.3", "who": "maya", "mood": "confused", "de": "Hmm. Zwanzig?", "en": "Hmm. Twenty?" },
+            { "id": "a1-04.scene.m1.4", "who": "extra", "name": "Seller", "look": 0, "mood": "happy", "de": "Dreiundzwanzig. Letztes Angebot!", "en": "Twenty-three. Final offer!" }
+          ],
+          "collects": ["w.was-kostet", "w.fuenfundzwanzig"]
+        },
+        {
+          "id": "a1-04.scene.m2",
+          "scene": "park",
+          "time": "day",
+          "place": "The vase · 11:05",
+          "lines": [
+            { "id": "a1-04.scene.m2.1", "who": "maya", "mood": "happy", "de": "Okay, dreiundzwanzig.", "en": "OK, twenty-three." },
+            { "id": "a1-04.scene.m2.2", "who": "extra", "name": "Seller", "look": 0, "mood": "happy", "de": "Super. Und die Vase? Nur achtzehn Euro!", "en": "Great. And the vase? Only 18 euros!" },
+            { "id": "a1-04.scene.m2.3", "who": "maya", "mood": "neutral", "de": "Nein, danke!", "en": "No, thanks!" }
+          ],
+          "collects": ["w.dreiundzwanzig", "w.achtzehn"]
+        }
+      ]
+    },
+    {
+      "id": "a1-04.s.backwards",
+      "type": "explore",
+      "title": "One-and-twenty",
+      "intro": "German says big numbers backwards: the one comes first, then and, then the tens.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-04.back.21", "label": "21", "de": "einundzwanzig", "detail": "ein-und-zwanzig: one-and-twenty." },
+          { "id": "a1-04.back.35", "label": "35", "de": "fünfunddreißig", "detail": "fünf-und-dreißig: five-and-thirty." },
+          { "id": "a1-04.back.99", "label": "99", "de": "neunundneunzig", "detail": "neun-und-neunzig: nine-and-ninety." }
+        ]
+      },
+      "fact": "English used to do this too: \"four-and-twenty blackbirds\" in the old nursery rhyme."
+    },
+    {
+      "id": "a1-04.s.tens",
+      "type": "explore",
+      "title": "The tens",
+      "body": {
+        "widget": "table",
+        "columns": ["Number", "German"],
+        "rows": [
+          ["20", "zwanzig"],
+          ["30", "dreißig"],
+          ["40", "vierzig"],
+          ["50", "fünfzig"],
+          ["60", "sechzig"],
+          ["70", "siebzig"],
+          ["80", "achtzig"],
+          ["90", "neunzig"],
+          ["100", "hundert"]
+        ],
+        "deColumns": [1]
+      },
+      "fact": "Look closely: 30 is dreißig with ß, not dreizig. 60 and 70 lose letters: sechzig, siebzig. 21, 31, 41 use ein, not eins: einundzwanzig. It's all one word: siebenundvierzig, no spaces."
+    },
+    {
+      "id": "a1-04.s.prices",
+      "type": "explore",
+      "title": "Prices",
+      "intro": "Germany writes a comma, not a point: 3,50 €. You say drei Euro fünfzig (the cents come after, no \"and\"). For 0,99 € you say neunundneunzig Cent.",
+      "body": {
+        "widget": "table",
+        "columns": ["Written", "Said"],
+        "rows": [
+          ["2,40 €", "zwei Euro vierzig"],
+          ["12,99 €", "zwölf Euro neunundneunzig"],
+          ["45,00 €", "fünfundvierzig Euro"],
+          ["0,80 €", "achtzig Cent"]
+        ],
+        "deColumns": [1]
+      },
+      "fact": "Listening trick: when someone says achtundsechzig, write the 8 first, leave a space, then put the 6 in front of it. You hear the digits in reverse."
+    },
+    {
+      "id": "a1-04.s.cards",
+      "type": "flipCards",
+      "title": "Say the number",
+      "prompt": "Say the number, then tap the card to check.",
+      "cards": [
+        { "id": "a1-04.card.dreissig", "de": "dreißig", "back": "30. With ß, not dreizig.", "wordId": "w.dreissig" },
+        { "id": "a1-04.card.sechzig", "de": "sechzig", "back": "60. It loses letters: not sechszig.", "wordId": "w.sechzig" },
+        { "id": "a1-04.card.siebzig", "de": "siebzig", "back": "70. It loses letters: not siebenzig.", "wordId": "w.siebzig" },
+        { "id": "a1-04.card.einundzwanzig", "de": "einundzwanzig", "back": "21. ein, not eins, and the one comes first.", "wordId": "w.einundzwanzig" },
+        { "id": "a1-04.card.siebenundvierzig", "de": "siebenundvierzig", "back": "47. All one word, no spaces." },
+        { "id": "a1-04.card.drei-fuenfzig", "de": "drei Euro fünfzig", "back": "3,50 €. The cents come after, no \"and\"." },
+        { "id": "a1-04.card.achtzig-cent", "de": "achtzig Cent", "back": "0,80 €.", "wordId": "w.cent" },
+        { "id": "a1-04.card.hundert", "de": "hundert", "back": "100.", "wordId": "w.hundert" }
+      ]
+    },
+    {
+      "id": "a1-04.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-04.mistake.1",
+          "when": "21 euros",
+          "setup": "The seller asks Maya for twenty-one euros.",
+          "said": { "id": "a1-04.mistake.1.said", "who": "maya", "mood": "confused", "de": "Zwanzigeins Euro?", "en": "Twenty-one euros?" },
+          "reply": { "id": "a1-04.mistake.1.reply", "who": "extra", "name": "Seller", "look": 0, "mood": "neutral", "de": "Einundzwanzig Euro.", "en": "Twenty-one euros." },
+          "fix": "Don't say zwanzigeins for 21. The small number always comes first: einundzwanzig."
+        },
+        {
+          "id": "a1-04.mistake.2",
+          "when": "30 euros",
+          "setup": "Maya offers thirty euros for a coat rack.",
+          "said": { "id": "a1-04.mistake.2.said", "who": "maya", "mood": "happy", "de": "Dreizig Euro!", "en": "Thirty euros!" },
+          "reply": { "id": "a1-04.mistake.2.reply", "who": "extra", "name": "Seller", "look": 0, "mood": "surprised", "de": "Dreißig Euro, ja.", "en": "Thirty euros, yes." },
+          "fix": "Dreizig is a classic mistake. It's dreißig, with ß."
+        },
+        {
+          "id": "a1-04.mistake.3",
+          "when": "3,50 €",
+          "setup": "Maya asks how much a cup is.",
+          "said": { "id": "a1-04.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Drei Euro und fünfzig.", "en": "Three euros and fifty." },
+          "reply": { "id": "a1-04.mistake.3.reply", "who": "extra", "name": "Seller", "look": 0, "mood": "happy", "de": "Drei Euro fünfzig. Genau!", "en": "Three euros fifty. Exactly!" },
+          "fix": "In prices the cents come after the euros with no \"and\": drei Euro fünfzig."
+        }
+      ]
+    },
+    {
+      "id": "a1-04.s.fact",
+      "type": "fact",
+      "title": "Phone numbers, again",
+      "text": "Even Germans mix up phone numbers because of the reversed order, which is one reason many read them digit by digit."
+    },
+    {
+      "id": "a1-04.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-04.q1",
+          "q": "Write 47 in German.",
+          "accept": ["siebenundvierzig"],
+          "why": "siebenundvierzig"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-04.q2",
+          "q": "What number is zweiundachtzig?",
+          "options": ["28", "82", "72", "92"],
+          "answer": 1,
+          "why": "82"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-04.q3",
+          "q": "Spot the mistake: dreizig",
+          "options": ["It should be dreißig.", "It should be dreisig.", "It should be dreizich.", "There is no mistake."],
+          "answer": 0,
+          "why": "It should be dreißig."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-04.q4",
+          "q": "Say 5,90 € in German.",
+          "accept": ["fünf Euro neunzig"],
+          "why": "fünf Euro neunzig"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-04.q5",
+          "q": "Is 31 einsunddreißig or einunddreißig?",
+          "options": ["einsunddreißig", "einunddreißig"],
+          "answer": 1,
+          "why": "einunddreißig. In compound numbers 1 is ein."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-04.q6",
+          "q": "Ask \"How much is the vase?\"",
+          "accept": ["Was kostet die Vase?"],
+          "why": "Was kostet die Vase?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-04.q7",
+          "q": "What is 70 in German?",
+          "accept": ["siebzig"],
+          "why": "siebzig"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-04.q8",
+          "q": "You hear neunundfünfzig. Write the number.",
+          "accept": ["59"],
+          "why": "59"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Go back to the tens table, learn it first, then build numbers on top.",
+      "revisit": "a1-04.s.tens"
+    },
+    {
+      "min": 4,
+      "text": "Missed 2 or 8? Practise the listening trick with five random numbers. Missed 3, 5 or 7? Reread \"Look closely\".",
+      "revisit": "a1-04.s.tens"
+    },
+    {
+      "min": 7,
+      "text": "You can survive a market. Try reading prices aloud next time you shop."
+    }
+  ],
+  "task": {
+    "text": "Read every price on your next receipt aloud in German.",
+    "checklist": ["Read every price on one receipt aloud"]
+  }
+}

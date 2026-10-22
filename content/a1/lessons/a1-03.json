@@ -1,0 +1,273 @@
+{
+  "id": "a1-03",
+  "number": "3",
+  "module": "a1-m1",
+  "title": "Your phone number",
+  "goal": "Count to 20 and give your phone number without panic.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya learned to ask Öztürk to slow down.",
+    "teaser": "Sunday means a flea market and prices."
+  },
+  "words": [
+    { "id": "w.null", "de": "null", "en": "zero", "pos": "number" },
+    { "id": "w.eins", "de": "eins", "en": "one", "pos": "number" },
+    { "id": "w.zwei", "de": "zwei", "en": "two", "pos": "number" },
+    { "id": "w.zwo", "de": "zwo", "en": "two (on the phone)", "pos": "number" },
+    { "id": "w.drei", "de": "drei", "en": "three", "pos": "number" },
+    { "id": "w.vier", "de": "vier", "en": "four", "pos": "number" },
+    { "id": "w.fuenf", "de": "fünf", "en": "five", "pos": "number" },
+    { "id": "w.sechs", "de": "sechs", "en": "six", "pos": "number" },
+    { "id": "w.sieben", "de": "sieben", "en": "seven", "pos": "number" },
+    { "id": "w.acht", "de": "acht", "en": "eight", "pos": "number" },
+    { "id": "w.neun", "de": "neun", "en": "nine", "pos": "number" },
+    { "id": "w.zehn", "de": "zehn", "en": "ten", "pos": "number" },
+    { "id": "w.elf", "de": "elf", "en": "eleven", "pos": "number" },
+    { "id": "w.zwoelf", "de": "zwölf", "en": "twelve", "pos": "number" },
+    { "id": "w.dreizehn", "de": "dreizehn", "en": "thirteen", "pos": "number" },
+    { "id": "w.vierzehn", "de": "vierzehn", "en": "fourteen", "pos": "number" },
+    { "id": "w.fuenfzehn", "de": "fünfzehn", "en": "fifteen", "pos": "number" },
+    { "id": "w.sechzehn", "de": "sechzehn", "en": "sixteen", "pos": "number" },
+    { "id": "w.siebzehn", "de": "siebzehn", "en": "seventeen", "pos": "number" },
+    { "id": "w.achtzehn", "de": "achtzehn", "en": "eighteen", "pos": "number" },
+    { "id": "w.neunzehn", "de": "neunzehn", "en": "nineteen", "pos": "number" },
+    { "id": "w.zwanzig", "de": "zwanzig", "en": "twenty", "pos": "number" },
+    { "id": "w.handynummer", "de": "Handynummer", "en": "mobile number", "pos": "noun", "article": "die", "plural": "Handynummern" }
+  ],
+  "steps": [
+    {
+      "id": "a1-03.s.scene",
+      "type": "dialogue",
+      "title": "Joining the flat chat",
+      "caption": "Maya got through eleven digits and one mix-up. Numbers get easier with every phone number you say aloud.",
+      "moments": [
+        {
+          "id": "a1-03.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The kitchen · 19:00",
+          "lines": [
+            { "id": "a1-03.scene.m1.1", "who": "jonas", "mood": "neutral", "de": "Was ist deine Handynummer?", "en": "What's your mobile number?" },
+            { "id": "a1-03.scene.m1.2", "who": "maya", "mood": "neutral", "de": "Null, eins, sieben, sechs ...", "en": "Zero, one, seven, six ..." },
+            { "id": "a1-03.scene.m1.3", "who": "jonas", "mood": "happy", "de": "Langsam! Null, eins, sieben, sechs ...", "en": "Slowly! Zero, one, seven, six ..." }
+          ],
+          "collects": ["w.null", "w.eins", "w.sieben", "w.sechs"]
+        },
+        {
+          "id": "a1-03.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The group chat · 19:03",
+          "lines": [
+            { "id": "a1-03.scene.m2.1", "who": "maya", "mood": "neutral", "de": "... fünf, zwo, acht, neun, drei, elf.", "en": "... five, two, eight, nine, three, eleven." },
+            { "id": "a1-03.scene.m2.2", "who": "jonas", "mood": "confused", "de": "Elf? Eins, eins?", "en": "Eleven? One, one?" },
+            { "id": "a1-03.scene.m2.3", "who": "maya", "mood": "surprised", "de": "Ja, eins, eins. Sorry!", "en": "Yes, one, one. Sorry!" },
+            { "id": "a1-03.scene.m2.4", "who": "jonas", "mood": "happy", "de": "Kein Problem. Du bist jetzt in der Gruppe!", "en": "No problem. You're in the group now!" }
+          ],
+          "collects": ["w.fuenf", "w.zwo", "w.acht", "w.neun", "w.drei", "w.elf"]
+        }
+      ]
+    },
+    {
+      "id": "a1-03.s.numbers",
+      "type": "explore",
+      "title": "0 to 20",
+      "intro": "Learn 0 to 10 first. The teens follow a pattern.",
+      "body": {
+        "widget": "table",
+        "columns": ["Number", "German", "Number", "German"],
+        "rows": [
+          ["0", "null", "11", "elf"],
+          ["1", "eins", "12", "zwölf"],
+          ["2", "zwei (zwo on the phone)", "13", "dreizehn"],
+          ["3", "drei", "14", "vierzehn"],
+          ["4", "vier", "15", "fünfzehn"],
+          ["5", "fünf", "16", "sechzehn"],
+          ["6", "sechs", "17", "siebzehn"],
+          ["7", "sieben", "18", "achtzehn"],
+          ["8", "acht", "19", "neunzehn"],
+          ["9", "neun", "20", "zwanzig"],
+          ["10", "zehn", "", ""]
+        ],
+        "deColumns": [1, 3]
+      }
+    },
+    {
+      "id": "a1-03.s.patterns",
+      "type": "explore",
+      "title": "Patterns that make it easy",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-03.pattern.teens", "label": "13 to 19", "de": "dreizehn, vierzehn ...", "detail": "They are \"three-ten\", \"four-ten\": drei + zehn. Just like English \"thir-teen\"." },
+          { "id": "a1-03.pattern.spellings", "label": "Two sneaky spellings", "de": "sechzehn · siebzehn", "detail": "sechzehn drops the s (not sechszehn), and siebzehn drops the en (not siebenzehn)." },
+          { "id": "a1-03.pattern.own", "label": "Their own words", "de": "elf · zwölf", "detail": "Elf and zwölf are their own words, like eleven and twelve." },
+          { "id": "a1-03.pattern.zwo", "label": "Why zwo?", "de": "zwo", "detail": "On the phone, zwei and drei sound alike. Germans say zwo for 2 to avoid mistakes. You'll hear it in train announcements and phone numbers." },
+          { "id": "a1-03.pattern.ein", "label": "eins or ein?", "de": "eins → ein", "detail": "You count eins, zwei, drei. Before a noun it becomes ein: ein Kaffee (one coffee). More on that in Module 3." }
+        ]
+      }
+    },
+    {
+      "id": "a1-03.s.sound",
+      "type": "explore",
+      "title": "Say it like a German",
+      "body": {
+        "widget": "table",
+        "columns": ["Number", "Sounds roughly like", "Trap"],
+        "rows": [
+          ["zwei", "\"tsvy\"", "z is always \"ts\""],
+          ["drei", "\"dry\"", ""],
+          ["vier", "\"fear\"", "v sounds like \"f\""],
+          ["fünf", "\"fuenf\"", "Round your lips for ü"],
+          ["sechs", "\"zex\"", ""],
+          ["neun", "\"noyn\"", "eu is \"oy\""]
+        ],
+        "deColumns": [0]
+      },
+      "fact": "In use: Ich nehme den Bus elf. (I'm taking bus 11.) Ich wohne in Nummer zwölf. (I live at number 12.) Mein Bruder ist siebzehn. (My brother is 17.)"
+    },
+    {
+      "id": "a1-03.s.cards",
+      "type": "flipCards",
+      "title": "The tricky ones",
+      "prompt": "Say the number, then tap the card to check.",
+      "cards": [
+        { "id": "a1-03.card.zwo", "de": "zwo", "back": "2 on the phone, so it can't be mistaken for drei.", "wordId": "w.zwo" },
+        { "id": "a1-03.card.elf", "de": "elf", "back": "11. Its own word, like eleven.", "wordId": "w.elf" },
+        { "id": "a1-03.card.zwoelf", "de": "zwölf", "back": "12. Its own word, like twelve.", "wordId": "w.zwoelf" },
+        { "id": "a1-03.card.vierzehn", "de": "vierzehn", "back": "14. vier + zehn.", "wordId": "w.vierzehn" },
+        { "id": "a1-03.card.sechzehn", "de": "sechzehn", "back": "16. No extra s: not sechszehn.", "wordId": "w.sechzehn" },
+        { "id": "a1-03.card.siebzehn", "de": "siebzehn", "back": "17. No extra en: not siebenzehn.", "wordId": "w.siebzehn" },
+        { "id": "a1-03.card.neunzehn", "de": "neunzehn", "back": "19. neun + zehn.", "wordId": "w.neunzehn" },
+        { "id": "a1-03.card.zwanzig", "de": "zwanzig", "back": "20. The first of the tens.", "wordId": "w.zwanzig" }
+      ]
+    },
+    {
+      "id": "a1-03.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-03.mistake.1",
+          "when": "A phone number in pairs",
+          "setup": "Jonas reads a number to Maya the way many Germans do.",
+          "said": { "id": "a1-03.mistake.1.said", "who": "jonas", "mood": "neutral", "stage": "(reads the number in pairs)", "de": "Null-eins, siebenundsechzig ...", "en": "Zero-one, sixty-seven ..." },
+          "reply": { "id": "a1-03.mistake.1.reply", "who": "maya", "mood": "confused", "de": "Wie bitte? Langsamer, bitte.", "en": "Sorry? Slower, please." },
+          "fix": "Say a phone number digit by digit. Germans often group digits in pairs (null-eins, siebenundsechzig), but digit by digit is always understood."
+        },
+        {
+          "id": "a1-03.mistake.2",
+          "when": "Bus number 16",
+          "setup": "Maya tells Jonas which bus she takes.",
+          "said": { "id": "a1-03.mistake.2.said", "who": "maya", "mood": "happy", "de": "Ich nehme den Bus sechszehn.", "en": "I take bus sixteen." },
+          "reply": { "id": "a1-03.mistake.2.reply", "who": "jonas", "mood": "happy", "stage": "(grins)", "de": "Sechzehn.", "en": "Sixteen." },
+          "fix": "Sechzehn and siebzehn: no extra letters. Sechzehn drops the s, siebzehn drops the en."
+        },
+        {
+          "id": "a1-03.mistake.3",
+          "when": "On the phone",
+          "setup": "Maya reads out her number on a call.",
+          "said": { "id": "a1-03.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Null, eins, sieben, zwei ...", "en": "Zero, one, seven, two ..." },
+          "reply": { "id": "a1-03.mistake.3.reply", "who": "jonas", "mood": "confused", "de": "Drei?", "en": "Three?" },
+          "fix": "On the phone, zwei and drei sound alike. Say zwo for 2."
+        }
+      ]
+    },
+    {
+      "id": "a1-03.s.fact",
+      "type": "fact",
+      "title": "Which number is that?",
+      "text": "German mobile numbers start with 015, 016 or 017. If a number starts with 030, it's a Berlin landline."
+    },
+    {
+      "id": "a1-03.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-03.q1",
+          "q": "Write 14 in German.",
+          "accept": ["vierzehn"],
+          "why": "vierzehn"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-03.q2",
+          "q": "Which is correct?",
+          "options": ["sechszehn", "sechzehn"],
+          "answer": 1,
+          "why": "sechzehn. 16 drops the s."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-03.q3",
+          "q": "On the phone, how might a German say 2?",
+          "options": ["zwo", "drei", "eins", "zwölf"],
+          "answer": 0,
+          "why": "zwo. It can't be mistaken for drei."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-03.q4",
+          "q": "Say this number digit by digit: 01763",
+          "accept": ["null, eins, sieben, sechs, drei", "null eins sieben sechs drei", "null,eins,sieben,sechs,drei"],
+          "why": "null, eins, sieben, sechs, drei"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-03.q5",
+          "q": "What is neunzehn in numbers?",
+          "options": ["9", "19", "90", "29"],
+          "answer": 1,
+          "why": "19"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-03.q6",
+          "q": "Ich habe ___ Bruder. (one)",
+          "options": ["eins", "ein"],
+          "answer": 1,
+          "why": "ein. Before a noun, eins becomes ein."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-03.q7",
+          "q": "What is 12 in German?",
+          "accept": ["zwölf", "zwoelf"],
+          "why": "zwölf"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-03.q8",
+          "q": "Which number sounds like \"fear\"?",
+          "options": ["vier", "fünf", "drei", "neun"],
+          "answer": 0,
+          "why": "vier (4)"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Focus on 0 to 10 first, then add 11 to 20 tomorrow.",
+      "revisit": "a1-03.s.numbers"
+    },
+    {
+      "min": 4,
+      "text": "If you missed 2 or 6, reread \"Patterns\" and \"eins or ein\". If you missed 1, 5 or 7, recite 0 to 20 aloud twice a day for three days.",
+      "revisit": "a1-03.s.patterns"
+    },
+    {
+      "min": 7,
+      "text": "Count everything you see today in German: stairs, buses, coffees."
+    }
+  ],
+  "task": {
+    "text": "Say your own phone number in German three times, then to a German speaker.",
+    "checklist": ["Say your number aloud three times", "Say it to a German speaker"]
+  }
+}

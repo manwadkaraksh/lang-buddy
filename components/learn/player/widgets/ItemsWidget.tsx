@@ -10,7 +10,7 @@ import type { WidgetProps } from "../explore-widgets";
 
 /** The generic tap-to-reveal list: each item opens to show its detail and, optionally, a line someone says. */
 export function ItemsWidget({ body, stepId, ctx }: WidgetProps<"items">) {
-  const { dispatch, state, speakerName } = ctx;
+  const { dispatch, state, speakerLabel } = ctx;
   const [openId, setOpenId] = useState<string | null>(null);
 
   return (
@@ -40,7 +40,7 @@ export function ItemsWidget({ body, stepId, ctx }: WidgetProps<"items">) {
                 <p>{item.detail}</p>
                 {item.line && (
                   <ul>
-                    <Bubble line={item.line} speaker={speakerName(item.line.who)} side="left" showEnglish={state.showEnglish} showAvatar />
+                    <Bubble line={item.line} speaker={speakerLabel(item.line)} side="left" showEnglish={state.showEnglish} showAvatar />
                   </ul>
                 )}
               </div>

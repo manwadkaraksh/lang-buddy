@@ -142,15 +142,18 @@ for (const { file, lesson } of lessons.values()) {
     if (b > 0 && band.min <= lesson.scoreBands[b - 1].min) fail(file, `scoreBands[${b}].min`, "score bands must be in ascending order");
   });
 
-  const checkSpeaker = (who: string, path: string) => {
-    if (who !== "narrator" && !castIds.has(who as never)) fail(file, path, `speaker "${who}" is not in cast.json`);
+  // A speaker is a cast member, the narrator, or a walk-on ("extra"), which must be named on the line.
+  const checkSpeaker = (who: string, path: string, line?: { name?: string }) => {
+    if (who === "extra") {
+      if (!line?.name) fail(file, path.replace(/.who$/, ".name"), "a walk-on (who: \"extra\") needs a name, such as \"Seller\"");
+    } else if (who !== "narrator" && !castIds.has(who as never)) fail(file, path, `speaker "${who}" is not in cast.json`);
   };
 
   lesson.steps.forEach((step, s) => {
     const at = `steps[${s}]`;
     if (step.type === "dialogue") {
       step.moments.forEach((moment, m) => {
-        moment.lines.forEach((line, l) => checkSpeaker(line.who, `${at}.moments[${m}].lines[${l}].who`));
+        moment.lines.forEach((line, l) => checkSpeaker(line.who, `${at}.moments[${m}].lines[${l}].who`, line));
         moment.collects.forEach((wordId, c) => {
           if (!wordIds.has(wordId)) fail(file, `${at}.moments[${m}].collects[${c}]`, `"${wordId}" is not in this lesson's words`);
         });
@@ -159,11 +162,11 @@ for (const { file, lesson } of lessons.values()) {
       if (step.body.widget === "items") {
         step.body.items.forEach((item, i) => {
           if (item.who) checkSpeaker(item.who, `${at}.body.items[${i}].who`);
-          if (item.line) checkSpeaker(item.line.who, `${at}.body.items[${i}].line.who`);
+          if (item.line) checkSpeaker(item.line.who, `${at}.body.items[${i}].line.who`, item.line);
         });
       } else if (step.body.widget === "map") {
         step.body.pins.forEach((pin, i) => {
-          if (pin.line) checkSpeaker(pin.line.who, `${at}.body.pins[${i}].line.who`);
+          if (pin.line) checkSpeaker(pin.line.who, `${at}.body.pins[${i}].line.who`, pin.line);
         });
       }
     } else if (step.type === "flipCards") {
@@ -172,8 +175,8 @@ for (const { file, lesson } of lessons.values()) {
       });
     } else if (step.type === "mistakes") {
       step.items.forEach((item, i) => {
-        checkSpeaker(item.said.who, `${at}.items[${i}].said.who`);
-        checkSpeaker(item.reply.who, `${at}.items[${i}].reply.who`);
+        checkSpeaker(item.said.who, `${at}.items[${i}].said.who`, item.said);
+        checkSpeaker(item.reply.who, `${at}.items[${i}].reply.who`, item.reply);
       });
     } else if (step.type === "quiz") {
       step.questions.forEach((question, q) => {

@@ -40,7 +40,7 @@ describe("isCorrect", () => {
 
   it("writes out the answer only for typed and order questions", () => {
     expect(correctAnswerText(choice)).toBeNull();
-    expect(correctAnswerText(order)).toBe("ich lerne Deutsch");
+    expect(correctAnswerText(order)).toBe("Ich lerne Deutsch");
     expect(correctAnswerText(typed)).toBe("Schönen Tag noch!");
     expect(normalizeTyped("Bis morgen!")).toBe("bis morgen");
   });

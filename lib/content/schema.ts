@@ -2,7 +2,7 @@ import { z } from 'zod';
 
 // Stable ids: never renamed once live. Progress, audio and saved words depend on them.
 const Id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
-export const CharId = z.enum(['maya', 'jonas', 'schulz', 'ozturk', 'lena', 'sophie', 'narrator']);
+export const CharId = z.enum(['maya', 'jonas', 'schulz', 'ozturk', 'lena', 'sophie', 'extra', 'narrator']);
 export const Mood = z.enum(['neutral', 'happy', 'confused', 'surprised']);
 export const Scene = z.enum(['kitchen', 'stairwell', 'spaeti', 'office', 'street', 'ubahn', 'bakery', 'cafe', 'waiting-room', 'park']);
 export const TimeOfDay = z.enum(['morning', 'day', 'evening', 'night']);
@@ -15,6 +15,8 @@ export const Line = z.object({
   en: z.string().min(1),
   stage: z.string().optional(),            // "(holds up a plastic bag)"
   voice: z.string().optional(),            // one-off override, e.g. de-CH for "Grüezi mitenand!"
+  name: z.string().optional(),             // walk-ons (who: "extra") are named per line: "Seller", "Herr Becker"
+  look: z.number().int().min(0).max(3).optional(), // which of the 4 generic avatars a walk-on uses; a recurring one keeps its number
 });
 
 export const Word = z.object({

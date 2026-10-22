@@ -33,6 +33,10 @@ export function isCorrect(question: Question, given: Given): boolean {
 /** The right answer written out, for questions whose options don't already show it (typed and order). */
 export function correctAnswerText(question: Question): string | null {
   if (question.kind === "typed") return question.accept[0];
-  if (question.kind === "order") return question.answer.map((index) => question.tokens[index]).join(" ");
+  if (question.kind === "order") {
+    // The tokens are lower case so the first word is not given away; the written-out answer starts with a capital.
+    const sentence = question.answer.map((index) => question.tokens[index]).join(" ");
+    return sentence.charAt(0).toLocaleUpperCase("de") + sentence.slice(1);
+  }
   return null;
 }

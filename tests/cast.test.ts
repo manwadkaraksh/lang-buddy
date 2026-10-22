@@ -16,9 +16,9 @@ describe("cast.json", () => {
     expect(cast.characters.map((c) => c.id)).toEqual(["maya", "jonas", "schulz", "ozturk", "lena", "sophie"]);
   });
 
-  it("introduces the first five in Lesson 1 and Sophie in lesson 11", () => {
+  it("introduces the first five in Lesson 1 and Sophie in lesson 14", () => {
     expect(cast.characters.filter((c) => c.introducedIn === "a1-01")).toHaveLength(5);
-    expect(cast.characters.find((c) => c.id === "sophie")?.introducedIn).toBe("a1-11");
+    expect(cast.characters.find((c) => c.id === "sophie")?.introducedIn).toBe("a1-14");
   });
 
   it("requires introducedIn for every character", () => {
@@ -41,7 +41,7 @@ describe("Meet the cast step", () => {
   });
 
   it("introduces Sophie on her own in the lesson she first appears", () => {
-    const sophieLesson = { ...lesson, id: "a1-11" };
+    const sophieLesson = { ...lesson, id: "a1-14" };
     const html = renderToStaticMarkup(createElement(LessonPlayer, { lesson: sophieLesson, cast, initialStep: 0 }));
     expect(html).toContain("Sophie");
     expect(html).toContain("Maya&#x27;s sister");

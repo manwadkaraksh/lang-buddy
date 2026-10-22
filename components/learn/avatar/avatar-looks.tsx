@@ -23,6 +23,30 @@ export type AvatarLook = {
 const SHOULDERS = "M15 85.7 C16 74 30 69 50 69 C70 69 84 74 85 85.7 A50 50 0 0 1 15 85.7 Z";
 const Neck = ({ skin }: { skin: string }) => <rect x="44.5" y="58" width="11" height="14" rx="3" style={fill(skin)} />;
 
+/**
+ * Four generic faces for walk-ons (the `extra` speaker): a seller, a receptionist, a waiter and so on. A recurring
+ * walk-on keeps the same number in the lesson JSON, so Herr Becker always looks like Herr Becker.
+ */
+export const EXTRA_LOOKS: AvatarLook[] = [0, 1, 2, 3].map((n) => ({
+  name: "Someone",
+  background: `av-bg-x${n}`,
+  head: { rx: 17, ry: 18.5, skin: `av-skin-x${n}` },
+  hairBack:
+    n === 1 ? <path d="M30 44 Q28 22 50 21 Q72 22 70 44 L73 72 Q62 76 58 64 L42 64 Q38 76 27 72 Z" style={fill("av-hair-x1")} /> : n === 3 ? <circle cx="50" cy="21" r="8" style={fill("av-hair-x3")} /> : undefined,
+  body: (
+    <>
+      <path d={SHOULDERS} style={fill(`av-top-x${n}`)} />
+      <Neck skin={`av-skin-x${n}`} />
+    </>
+  ),
+  hairFront:
+    n === 1 ? (
+      <path d="M32 43 Q33 24 52 23 Q69 24 68 41 Q58 28 44 34 Q36 37 32 43 Z" style={fill("av-hair-x1")} />
+    ) : (
+      <path d="M32 41 Q33 24 50 24 Q67 24 68 41 Q62 34 50 35 Q38 34 32 41 Z" style={fill(`av-hair-x${n}`)} />
+    ),
+}));
+
 export const AVATAR_LOOKS: Record<AvatarWho, AvatarLook> = {
   maya: {
     name: "Maya",

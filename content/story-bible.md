@@ -4,19 +4,19 @@ One continuity file for all 70 lessons. Every conversion run reads it, so Jonas 
 
 ## Cast
 
-**Maya Brooks.** 27, from Leeds *(proposed)*, marketing coordinator at a Berlin software firm *(proposed)*. The learner's stand-in: keen, curious, slightly confused. Du with people her age, Sie with Frau Schulz and officials. Catchphrases: "Ähm … Hallo?", "Moment, was heißt …?". Never uses slang she hasn't heard that week. Makes the mistakes a learner makes, one per scene. Runs: almost late everywhere, and Bürgeramt appointments. *Joke:* she translates word for word and says something odd.
+**Maya Brooks.** 27 *(proposed)*, from Leeds, a designer at a Berlin software firm, living in Prenzlauer Berg. The learner's stand-in: keen, curious, slightly confused. Du with people her age, Sie with Frau Schulz and officials. Catchphrases: "Ähm … Hallo?", "Moment, was heißt …?". Never uses slang she hasn't heard that week. Makes the mistakes a learner makes, one per scene. Runs: almost late everywhere, and Bürgeramt appointments. *Joke:* she translates word for word and says something odd.
 
 **Jonas.** 29, from Hamburg, flatmate, concert sound technician *(proposed)*, often home at 4 am. Du with everyone, never Sie. Catchphrases: "Moin", "Na?", "Alles klar", "Läuft". Never says *Guten Tag* or *Moin moin*. With Maya: older-brother teasing, quietly kind. *Joke:* one *Moin* is plenty, so Hamburg pride about saving words.
 
-**Frau Schulz.** 72, retired teacher, downstairs *(proposed)*. Always Sie, even to Jonas; calls Maya "Frau Brooks". Catchphrases: "Guten Morgen", "Wie geht es Ihnen?". Never says *Hallo*, *Hi* or *Tschüss*. Corrects Maya kindly, bakes, watches the stairs. *Joke:* she always knows what Maya did yesterday.
+**Frau Schulz.** 78, retired teacher *(proposed)*, downstairs. Always Sie, even to Jonas; calls Maya "Frau Brooks". Catchphrases: "Guten Morgen", "Wie geht es Ihnen?". Never says *Hallo*, *Hi* or *Tschüss*. Corrects Maya kindly, bakes, watches the stairs. *Joke:* she always knows what Maya did yesterday.
 
 **Herr Öztürk.** 54, born in Kreuzberg *(proposed)*, runs the Späti on the corner. Warm, fast, chatty; calls everyone *Chef* or *Chefin*; du with regulars. Catchphrases: "Na, Chefin?", "Wie immer?", "Kommt morgen rein". Never says Sie to a regular. *Joke:* the Späti is always just sold out of what Maya wants.
 
 **Lena.** 31, from Munich, Maya's team colleague, senior designer *(proposed)*. Du with colleagues, Sie with clients. Catchphrases: "Servus", "Also, die Regel ist …", "aber es gibt Ausnahmen". Never says *Moin*. Loves explaining rules and mountains. *Joke:* every rule comes with exceptions.
 
-**Sophie Brooks.** 24, Maya's younger sister, a student in Leeds *(proposed)*. Mostly seen on video calls and voice notes until she visits in Module 8. Speaks English with a few German words she is proud of. Catchphrases: "Say it slower!", "Wait, what did you just say?". Teases Maya, adores her. *Joke:* she keeps a list of Maya's funniest mistakes. *New sixth cast member; introduced in lesson 11.*
+**Sophie Brooks.** 24, Maya's younger sister, a student in Leeds *(proposed)*. Known through voice notes and phone calls until she visits in Module 8; first named in lesson 14 and first speaks in lesson 46. Speaks English with a few German words she is proud of. Catchphrases: "Say it slower!", "Wait, what did you just say?". Teases Maya, adores her. *Joke:* she keeps a list of Maya's funniest mistakes. *Sixth cast member; introduced in lesson 14.*
 
-Minor, offstage or narrated only: Maya's mum, Jonas's mum (lesson 32), Maya's boss (lesson 43).
+Walk-ons (the `extra` speaker, named per line, never in *Meet the cast*): Seller, Receptionist, Host, Ali, Maya's mum (lesson 11), Jonas's mum (32), Herr Becker the boss (43), Dr. Wagner and the rest.
 
 ## Places and backdrops
 
@@ -38,7 +38,7 @@ New recurring characters or backdrops are proposed to the owner and approved bef
 ## Maya's timeline
 
 - **Module 1, week 1 (lessons 1–8).** She arrives, her first day, joins the flat chat, bargains at Mauerpark, registers at a doctor's, goes to her first language café, learns du and Sie.
-- **Module 2, weeks 2–3 (9–15).** Weekend plans, lunch with Lena, a video call home (Sophie's first appearance), a bad Monday, a door, a voice note to Sophie, dinner at the Döner shop.
+- **Module 2, weeks 2–3 (9–15).** Weekend plans, lunch with Lena, a video call home to Mum, a bad Monday, a door, a voice note to Sophie, dinner at the Döner shop.
 - **Module 3, weeks 3–4 (16–21).** Flat ads, a café review, Friday drinks, sticky notes, furnishing her room, the Späti sold out.
 - **Module 4, weeks 5–6 (22–28).** She races to the Bürgeramt for her Anmeldung and can only get an appointment in five months. Late again, a flat mix-up, coffee with Frau Schulz, bakery, keys, ice cream.
 - **Module 5, weeks 7–10 (29–36).** Her first week on a new team project, the Gasthaus, a lamp, Jonas's mum visits, her birthday plans, a cold office.
@@ -71,9 +71,9 @@ Previously and teaser are each one line; a lesson's teaser matches the next less
 | 7 | Ask the other person | Maya introduced herself at the café. | Öztürk really wants to know how she is. |
 | 8 | Na, alles gut? | Maya met du and Sie. | Jonas plans the weekend, and the verb moves. |
 | 9 | The verb comes second | Maya answered how she is. | Lena interviews Maya at lunch. |
-| 10 | Yes/no and W-questions | Jonas planned the weekend in tidy sentences. | Maya video-calls home; Sophie wants everything. |
+| 10 | Yes/no and W-questions | Jonas planned the weekend in tidy sentences. | Maya video-calls home to Mum. |
 | 11 | I, you, we | Lena quizzed Maya at lunch. | Monday morning, and Maya is not okay. |
-| 12 | Be and have | Maya told Sophie about Berlin. | Maya fights a door and loses. |
+| 12 | Be and have | Maya told her family about Berlin. | Maya fights a door and loses. |
 | 13 | Verb stem and ending | Maya said how she felt. | Maya records her week for Sophie. |
 | 14 | Everyday actions | Maya learned verb endings the hard way. | Dinner at the Döner shop gets complicated. |
 | 15 | Verbs that change | Maya sent Sophie her week. | Maya and Jonas scroll flat ads. |

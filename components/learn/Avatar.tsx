@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 import { AvatarFace } from "./avatar/AvatarFace";
-import { AVATAR_LOOKS } from "./avatar/avatar-looks";
-import type { AvatarWho, Mood } from "./avatar/avatar-types";
+import { AVATAR_LOOKS, EXTRA_LOOKS } from "./avatar/avatar-looks";
+import { EXTRA_LOOK_COUNT, type AvatarWho, type Mood } from "./avatar/avatar-types";
 
 export const MIN_AVATAR_SIZE = 24;
 export const MAX_AVATAR_SIZE = 400;
@@ -14,9 +14,12 @@ const PHASE: Record<AvatarWho, number> = { maya: 0, jonas: 0.9, schulz: 1.7, ozt
  * same eyes, mouths and eyebrows, which change with `mood`. With `motion` on, it bobs and blinks, and plays a short
  * reaction when the mood changes (happy hops, surprised pops, confused tilts); `reactionDelay` (seconds) times that
  * reaction to when the character speaks. `decorative` hides it from screen readers where the name is printed beside it.
+ * A walk-on is `who="extra"`: `look` (0 to 3) picks one of four generic faces and `name` is what a screen reader hears.
  */
 export function Avatar({
   who,
+  look: extraLook = 0,
+  name,
   mood = "neutral",
   size = 64,
   motion = true,
@@ -24,7 +27,9 @@ export function Avatar({
   reactionDelay = 0,
   className,
 }: {
-  who: AvatarWho;
+  who: AvatarWho | "extra";
+  look?: number;
+  name?: string;
   mood?: Mood;
   size?: number;
   motion?: boolean;
@@ -32,8 +37,9 @@ export function Avatar({
   reactionDelay?: number;
   className?: string;
 }) {
-  const look = AVATAR_LOOKS[who];
+  const look = who === "extra" ? { ...EXTRA_LOOKS[Math.abs(Math.trunc(extraLook)) % EXTRA_LOOK_COUNT], name: name ?? "Someone" } : AVATAR_LOOKS[who];
   const px = Math.min(MAX_AVATAR_SIZE, Math.max(MIN_AVATAR_SIZE, size));
+  const phase = who === "extra" ? 1.3 + (extraLook % EXTRA_LOOK_COUNT) * 0.7 : PHASE[who];
   const reacts = motion && mood !== "neutral";
   return (
     <svg
@@ -44,7 +50,7 @@ export function Avatar({
       aria-label={decorative ? undefined : `${look.name}, ${mood}`}
       aria-hidden={decorative ? true : undefined}
       className={cn("shrink-0", motion && "lb-avatar", className)}
-      style={{ "--bob-delay": `${PHASE[who] * -1}s`, "--blink-delay": `${PHASE[who]}s` } as React.CSSProperties}
+      style={{ "--bob-delay": `${phase * -1}s`, "--blink-delay": `${phase}s` } as React.CSSProperties}
     >
       <circle cx="50" cy="50" r="50" style={{ fill: `var(--${look.background})` }} />
       {/* key={mood} restarts the reaction each time the mood changes */}

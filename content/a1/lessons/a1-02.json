@@ -1,0 +1,252 @@
+{
+  "id": "a1-02",
+  "number": "2",
+  "module": "a1-m1",
+  "title": "Survival phrases",
+  "goal": "Keep a conversation alive even when you understand almost nothing.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya heard four hellos in one day.",
+    "teaser": "Maya must give her number to the flat chat."
+  },
+  "words": [
+    { "id": "w.wie-bitte", "de": "Wie bitte?", "en": "Sorry? / Pardon? (the polite \"what?\")", "pos": "phrase" },
+    { "id": "w.noch-einmal-bitte", "de": "Noch einmal, bitte.", "en": "Once more, please.", "pos": "phrase" },
+    { "id": "w.langsamer-bitte", "de": "Langsamer, bitte.", "en": "Slower, please.", "pos": "phrase" },
+    { "id": "w.ich-verstehe-das-nicht", "de": "Ich verstehe das nicht.", "en": "I don't understand (that).", "pos": "phrase" },
+    { "id": "w.was-heisst", "de": "Was heißt ...?", "en": "What does ... mean?", "pos": "phrase" },
+    { "id": "w.wie-sagt-man", "de": "Wie sagt man ... auf Deutsch?", "en": "How do you say ... in German?", "pos": "phrase" },
+    { "id": "w.sprechen-sie-englisch", "de": "Sprechen Sie Englisch?", "en": "Do you speak English?", "pos": "phrase" },
+    { "id": "w.ich-lerne-deutsch", "de": "Ich lerne Deutsch.", "en": "I'm learning German.", "pos": "phrase" },
+    { "id": "w.bitte", "de": "Bitte", "en": "Please / You're welcome / Here you go", "pos": "phrase" },
+    { "id": "w.danke", "de": "Danke", "en": "Thanks", "pos": "phrase" },
+    { "id": "w.danke-schoen", "de": "Danke schön", "en": "Thank you very much", "pos": "phrase" },
+    { "id": "w.bitte-schoen", "de": "Bitte schön", "en": "You're welcome / Here you go", "pos": "phrase" },
+    { "id": "w.gern-geschehen", "de": "Gern geschehen", "en": "You're welcome", "pos": "phrase" },
+    { "id": "w.entschuldigung", "de": "Entschuldigung", "en": "Excuse me / Sorry", "pos": "phrase" },
+    { "id": "w.tut-mir-leid", "de": "Tut mir leid", "en": "I'm sorry (a real apology)", "pos": "phrase" },
+    { "id": "w.ja", "de": "Ja", "en": "Yes", "pos": "other" },
+    { "id": "w.nein", "de": "Nein", "en": "No", "pos": "other" },
+    { "id": "w.vielleicht", "de": "Vielleicht", "en": "Maybe", "pos": "adv" },
+    { "id": "w.kein-problem", "de": "Kein Problem", "en": "No problem", "pos": "phrase" },
+    { "id": "w.gesundheit", "de": "Gesundheit!", "en": "Bless you! (literally: health)", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-02.s.scene",
+      "type": "dialogue",
+      "title": "Herr Öztürk talks fast",
+      "caption": "Maya understood one word out of ten and still got through it. That's the whole point of this lesson.",
+      "moments": [
+        {
+          "id": "a1-02.scene.m1",
+          "scene": "spaeti",
+          "time": "day",
+          "place": "At the Späti · 10:30",
+          "lines": [
+            { "id": "a1-02.scene.m1.1", "who": "ozturk", "mood": "happy", "de": "Na Chefin, brauchst du 'ne Tüte oder passt das so?", "en": "So boss, do you need a bag or is that fine?" },
+            { "id": "a1-02.scene.m1.2", "who": "maya", "mood": "confused", "de": "Wie bitte? Langsamer, bitte.", "en": "Sorry? Slower, please." },
+            { "id": "a1-02.scene.m1.3", "who": "ozturk", "mood": "neutral", "de": "Eine Tüte?", "en": "A bag?" }
+          ],
+          "collects": ["w.wie-bitte", "w.langsamer-bitte"]
+        },
+        {
+          "id": "a1-02.scene.m2",
+          "scene": "spaeti",
+          "time": "day",
+          "place": "At the counter · 10:31",
+          "lines": [
+            { "id": "a1-02.scene.m2.1", "who": "maya", "mood": "confused", "de": "Was heißt \"Tüte\"?", "en": "What does \"Tüte\" mean?" },
+            { "id": "a1-02.scene.m2.2", "who": "ozturk", "mood": "happy", "stage": "(holds up a plastic bag)", "de": "Das hier!", "en": "This here!" },
+            { "id": "a1-02.scene.m2.3", "who": "maya", "mood": "happy", "de": "Ah! Nein, danke.", "en": "Ah! No, thanks." },
+            { "id": "a1-02.scene.m2.4", "who": "ozturk", "mood": "happy", "de": "Super. Schönen Tag!", "en": "Great. Have a nice day!" }
+          ],
+          "collects": ["w.was-heisst", "w.danke"]
+        }
+      ]
+    },
+    {
+      "id": "a1-02.s.kit",
+      "type": "explore",
+      "title": "Your emergency kit",
+      "intro": "When you don't understand, these eight lines keep you in the conversation.",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English", "Tip"],
+        "rows": [
+          ["Wie bitte?", "Sorry? / Pardon?", "The polite \"what?\". Plain Was? sounds rude to strangers"],
+          ["Noch einmal, bitte.", "Once more, please.", "Casual: Nochmal, bitte."],
+          ["Langsamer, bitte.", "Slower, please.", "Works every time"],
+          ["Ich verstehe das nicht.", "I don't understand (that).", ""],
+          ["Was heißt ...?", "What does ... mean?", "Point at the thing if you can"],
+          ["Wie sagt man ... auf Deutsch?", "How do you say ... in German?", ""],
+          ["Sprechen Sie Englisch?", "Do you speak English?", "Ask in German first; people appreciate it"],
+          ["Ich lerne Deutsch.", "I'm learning German.", "Magic sentence: people slow down"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-02.s.polite",
+      "type": "explore",
+      "title": "Politeness basics",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English", "Note"],
+        "rows": [
+          ["Bitte", "Please / You're welcome / Here you go", "One word, three jobs"],
+          ["Danke / Danke schön", "Thanks / Thank you very much", ""],
+          ["Bitte schön / Gern geschehen", "You're welcome", "Casual: Gerne!"],
+          ["Entschuldigung", "Excuse me / Sorry", "To get attention or apologise"],
+          ["Tut mir leid", "I'm sorry", "For real apologies"],
+          ["Ja / Nein / Vielleicht", "Yes / No / Maybe", ""],
+          ["Kein Problem", "No problem", ""]
+        ],
+        "deColumns": [0]
+      },
+      "fact": "Why bitte is everywhere: it means please (Ein Wasser, bitte), you're welcome (Danke! Bitte!), and here you go (handing something over: Bitte schön). If in doubt, say bitte."
+    },
+    {
+      "id": "a1-02.s.cards",
+      "type": "flipCards",
+      "title": "Phrases in action",
+      "prompt": "Read each phrase, think of when you would use it, then tap the card to check.",
+      "cards": [
+        { "id": "a1-02.card.wie-bitte", "de": "Wie bitte?", "back": "You didn't catch it. The polite \"what?\".", "wordId": "w.wie-bitte" },
+        { "id": "a1-02.card.langsamer", "de": "Langsamer, bitte.", "back": "Someone speaks too fast. Works every time.", "wordId": "w.langsamer-bitte" },
+        { "id": "a1-02.card.entschuldigung", "de": "Entschuldigung!", "back": "Someone blocks the door on the U-Bahn, or you want attention.", "wordId": "w.entschuldigung" },
+        { "id": "a1-02.card.tut-mir-leid", "de": "Oh, tut mir leid!", "back": "You bump into someone: a real apology.", "wordId": "w.tut-mir-leid" },
+        { "id": "a1-02.card.ich-lerne", "de": "Ich lerne Deutsch.", "back": "The magic sentence: people slow down.", "wordId": "w.ich-lerne-deutsch" },
+        { "id": "a1-02.card.bitte-schoen", "de": "Bitte schön.", "back": "You hand something over: here you go.", "wordId": "w.bitte-schoen" },
+        { "id": "a1-02.card.waiter", "de": "Entschuldigung, langsamer, bitte. Ich lerne Deutsch.", "back": "A waiter says something long." },
+        { "id": "a1-02.card.gesundheit", "de": "Gesundheit!", "back": "Someone sneezes. The polite answer is Danke!", "wordId": "w.gesundheit" }
+      ]
+    },
+    {
+      "id": "a1-02.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-02.mistake.1",
+          "when": "On the stairs",
+          "setup": "Frau Schulz says something Maya doesn't catch.",
+          "said": { "id": "a1-02.mistake.1.said", "who": "maya", "mood": "confused", "de": "Was?", "en": "What?" },
+          "reply": { "id": "a1-02.mistake.1.reply", "who": "schulz", "mood": "surprised", "stage": "(raises an eyebrow)", "de": "Wie bitte?", "en": "Pardon?" },
+          "fix": "Was? alone sounds blunt. Use Wie bitte? with anyone you don't know."
+        },
+        {
+          "id": "a1-02.mistake.2",
+          "when": "On the U-Bahn",
+          "setup": "Maya squeezes past a passenger and says sorry in English.",
+          "said": { "id": "a1-02.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Sorry!", "en": "Sorry!" },
+          "reply": { "id": "a1-02.mistake.2.reply", "who": "extra", "name": "Passenger", "look": 3, "mood": "neutral", "de": "Entschuldigung!", "en": "Excuse me!" },
+          "fix": "Entschuldigung is long but worth it; say it in chunks: Ent-schul-di-gung."
+        },
+        {
+          "id": "a1-02.mistake.3",
+          "when": "At a café",
+          "setup": "The waiter hears Maya's accent and switches to English.",
+          "said": { "id": "a1-02.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ein Wasser, bitte.", "en": "A water, please." },
+          "reply": { "id": "a1-02.mistake.3.reply", "who": "extra", "name": "Waiter", "look": 2, "mood": "happy", "de": "Ein Wasser? Sure!", "en": "A water? Sure!" },
+          "fix": "Germans may switch to English when they hear an accent. Smile and say Ich möchte Deutsch üben (I'd like to practise German)."
+        }
+      ]
+    },
+    {
+      "id": "a1-02.s.fact",
+      "type": "fact",
+      "title": "Gesundheit!",
+      "text": "Germans say Gesundheit! (health!) when you sneeze, and the polite answer is simply Danke!"
+    },
+    {
+      "id": "a1-02.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-02.q1",
+          "q": "Someone speaks too fast. Ask them to slow down.",
+          "options": ["Langsamer, bitte.", "Noch einmal, bitte.", "Was heißt ...?", "Kein Problem."],
+          "answer": 0,
+          "why": "Langsamer, bitte."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-02.q2",
+          "q": "You didn't hear what the cashier said. What's the polite \"what?\"?",
+          "options": ["Wie bitte?", "Was?", "Bitte schön.", "Tut mir leid."],
+          "answer": 0,
+          "why": "Wie bitte? Plain Was? sounds blunt."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-02.q3",
+          "q": "Ask what Pfand means.",
+          "accept": ["Was heißt \"Pfand\"?", "Was heißt Pfand?", "Was heißt \"Pfand\"", "Was heißt Pfand"],
+          "why": "Was heißt \"Pfand\"?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-02.q4",
+          "q": "Someone says Danke! to you. Reply.",
+          "accept": ["Bitte", "Bitte schön", "Gern geschehen", "Gerne"],
+          "why": "Bitte! or Gern geschehen! or Gerne! All three work."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-02.q5",
+          "q": "You step on someone's foot. What do you say?",
+          "options": ["Tut mir leid!", "Gern geschehen!", "Kein Problem!", "Wie bitte?"],
+          "answer": 0,
+          "why": "Tut mir leid! or Entschuldigung! Both are right."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-02.q6",
+          "q": "True or false: bitte can mean \"here you go\".",
+          "options": ["True", "False"],
+          "answer": 0,
+          "why": "True. Handing something over: Bitte schön."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-02.q7",
+          "q": "Ask \"How do you say receipt in German?\"",
+          "accept": ["Wie sagt man \"receipt\" auf Deutsch?", "Wie sagt man receipt auf Deutsch?", "Wie sagt man \"receipt\" auf Deutsch", "Wie sagt man receipt auf Deutsch"],
+          "why": "Wie sagt man \"receipt\" auf Deutsch? (It's der Kassenbon.)"
+        },
+        {
+          "kind": "order",
+          "id": "a1-02.q8",
+          "q": "Put the words in order to say \"I'm learning German.\"",
+          "tokens": ["Deutsch", "lerne", "ich"],
+          "answer": [2, 1, 0],
+          "why": "Ich lerne Deutsch."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Make a flashcard for each line of the first table and practise five a day.",
+      "revisit": "a1-02.s.kit"
+    },
+    {
+      "min": 4,
+      "text": "Missed 4 or 6? Reread \"Why bitte is everywhere\". Missed 1, 2, 3 or 7? Say the first table aloud three times.",
+      "revisit": "a1-02.s.polite"
+    },
+    {
+      "min": 7,
+      "text": "Your emergency kit is packed."
+    }
+  ],
+  "task": {
+    "text": "Use Wie bitte? or Langsamer, bitte in a real conversation this week, even if you understood.",
+    "checklist": ["Say Wie bitte? to someone", "Say Langsamer, bitte once"]
+  }
+}

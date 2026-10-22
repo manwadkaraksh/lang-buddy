@@ -13,7 +13,8 @@ export type PlayerContext = {
   headingRef: RefObject<HTMLHeadingElement | null>;
   /** Says something through the one polite live region (quiz feedback and similar). */
   announce: (message: string) => void;
-  speakerName: (who: Line["who"]) => string;
+  /** Who is speaking: a cast member's name, the narrator, or a walk-on's name from the line. */
+  speakerLabel: (line: Line) => string;
 };
 
 export type StepProps<K extends Step["type"]> = { step: Extract<Step, { type: K }>; ctx: PlayerContext };

@@ -10,7 +10,7 @@ import type { StepProps } from "../player-types";
 
 /** Common slips: tap a scene to see what Maya said, the reply, then (a moment later) the fix. */
 export function MistakesStep({ step, ctx }: StepProps<"mistakes">) {
-  const { dispatch, state, speakerName } = ctx;
+  const { dispatch, state, speakerLabel } = ctx;
   const [openIds, setOpenIds] = useState<string[]>([]);
 
   return (
@@ -43,8 +43,8 @@ export function MistakesStep({ step, ctx }: StepProps<"mistakes">) {
               {isOpen && (
                 <div id={`${item.id}-detail`} className="space-y-4 px-5 pb-5">
                   <ul className="space-y-3">
-                    <Bubble line={item.said} speaker={speakerName(item.said.who)} side="right" showEnglish={state.showEnglish} showAvatar />
-                    <Bubble line={item.reply} speaker={speakerName(item.reply.who)} side="left" showEnglish={state.showEnglish} showAvatar className="lb-reply" />
+                    <Bubble line={item.said} speaker={speakerLabel(item.said)} side="right" showEnglish={state.showEnglish} showAvatar />
+                    <Bubble line={item.reply} speaker={speakerLabel(item.reply)} side="left" showEnglish={state.showEnglish} showAvatar className="lb-reply" />
                   </ul>
                   <div className="lb-fix space-y-1 rounded-md bg-brand-wash p-4">
                     <p className={LABEL}>The fix</p>

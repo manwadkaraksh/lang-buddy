@@ -1,0 +1,261 @@
+{
+  "id": "a1-05",
+  "number": "5",
+  "module": "a1-m1",
+  "title": "Spell your name",
+  "goal": "Spell your name on the phone or at a desk so it gets written down right the first time.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya bargained at Mauerpark.",
+    "teaser": "Her first language café, time to introduce herself."
+  },
+  "words": [
+    { "id": "w.wie-ist-ihr-name", "de": "Wie ist Ihr Name, bitte?", "en": "What's your name, please?", "pos": "phrase" },
+    { "id": "w.wie-schreibt-man-das", "de": "Wie schreibt man das?", "en": "How do you spell that?", "pos": "phrase" },
+    { "id": "w.b-wie-berta", "de": "B wie Berta", "en": "B as in Berta", "pos": "phrase" },
+    { "id": "w.doppel", "de": "Doppel-", "en": "double (double letters: Doppel-L)", "pos": "other" },
+    { "id": "w.gross", "de": "groß", "en": "capital (big)", "pos": "adj" },
+    { "id": "w.klein", "de": "klein", "en": "lower case (small)", "pos": "adj" },
+    { "id": "w.bindestrich", "de": "Bindestrich", "en": "hyphen", "pos": "noun", "article": "der", "plural": "Bindestriche" },
+    { "id": "w.punkt", "de": "Punkt", "en": "dot", "pos": "noun", "article": "der", "plural": "Punkte" },
+    { "id": "w.aet", "de": "ät", "en": "@ (at)", "pos": "other" },
+    { "id": "w.unterstrich", "de": "Unterstrich", "en": "underscore", "pos": "noun", "article": "der", "plural": "Unterstriche" }
+  ],
+  "steps": [
+    {
+      "id": "a1-05.s.scene",
+      "type": "dialogue",
+      "title": "The doctor's reception",
+      "caption": "One question, one spelling, and Maya is in the system. B wie Berta is how Germans make sure.",
+      "moments": [
+        {
+          "id": "a1-05.scene.m1",
+          "scene": "waiting-room",
+          "time": "day",
+          "place": "At the desk · 10:00",
+          "lines": [
+            { "id": "a1-05.scene.m1.1", "who": "extra", "name": "Receptionist", "look": 1, "mood": "neutral", "de": "Wie ist Ihr Name, bitte?", "en": "What's your name, please?" },
+            { "id": "a1-05.scene.m1.2", "who": "maya", "mood": "neutral", "de": "Maya Brooks.", "en": "Maya Brooks." },
+            { "id": "a1-05.scene.m1.3", "who": "extra", "name": "Receptionist", "look": 1, "mood": "neutral", "de": "Wie schreibt man das?", "en": "How do you spell that?" }
+          ],
+          "collects": ["w.wie-ist-ihr-name", "w.wie-schreibt-man-das"]
+        },
+        {
+          "id": "a1-05.scene.m2",
+          "scene": "waiting-room",
+          "time": "day",
+          "place": "Spelling it · 10:01",
+          "lines": [
+            { "id": "a1-05.scene.m2.1", "who": "maya", "mood": "neutral", "de": "B, R, Doppel-O, K, S.", "en": "B, R, double O, K, S." },
+            { "id": "a1-05.scene.m2.2", "who": "extra", "name": "Receptionist", "look": 1, "mood": "neutral", "de": "B wie Berta?", "en": "B as in Berta?" },
+            { "id": "a1-05.scene.m2.3", "who": "maya", "mood": "happy", "de": "Ja, genau!", "en": "Yes, exactly!" },
+            { "id": "a1-05.scene.m2.4", "who": "extra", "name": "Receptionist", "look": 1, "mood": "happy", "de": "Danke, Frau Brooks. Nehmen Sie bitte Platz.", "en": "Thanks, Ms Brooks. Please take a seat." }
+          ],
+          "collects": ["w.doppel", "w.b-wie-berta"]
+        }
+      ]
+    },
+    {
+      "id": "a1-05.s.alphabet",
+      "type": "explore",
+      "title": "26 letters plus 4 extras",
+      "intro": "Say each letter the German way. Your own name is the best place to start.",
+      "body": {
+        "widget": "table",
+        "columns": ["Letter", "Say it like", "Letter", "Say it like"],
+        "rows": [
+          ["A", "\"ah\"", "N", "\"enn\""],
+          ["B", "\"bay\"", "O", "\"oh\""],
+          ["C", "\"tsay\"", "P", "\"pay\""],
+          ["D", "\"day\"", "Q", "\"koo\""],
+          ["E", "\"ay\"", "R", "\"air\" (throaty)"],
+          ["F", "\"eff\"", "S", "\"ess\""],
+          ["G", "\"gay\"", "T", "\"tay\""],
+          ["H", "\"hah\"", "U", "\"oo\""],
+          ["I", "\"ee\"", "V", "\"fow\" (rhymes with cow)"],
+          ["J", "\"yot\"", "W", "\"vay\""],
+          ["K", "\"kah\"", "X", "\"iks\""],
+          ["L", "\"ell\"", "Y", "\"üpsilon\""],
+          ["M", "\"emm\"", "Z", "\"tset\""]
+        ],
+        "deColumns": []
+      },
+      "fact": "The extras: Ä (\"eh\"), Ö (say \"ay\" with rounded lips), Ü (say \"ee\" with rounded lips), ß (\"ess-tset\", a sharp s). No keyboard? Write ae, oe, ue and ss: Müller becomes Mueller."
+    },
+    {
+      "id": "a1-05.s.traps",
+      "type": "explore",
+      "title": "The English speaker's big five traps",
+      "body": {
+        "widget": "table",
+        "columns": ["Letter", "You want to say", "Germans say"],
+        "rows": [
+          ["E", "\"ee\"", "\"ay\""],
+          ["I", "\"eye\"", "\"ee\""],
+          ["J", "\"jay\"", "\"yot\""],
+          ["V", "\"vee\"", "\"fow\""],
+          ["W", "\"double-u\"", "\"vay\""]
+        ],
+        "deColumns": []
+      },
+      "fact": "So \"IJ\" is \"ee-yot\", and your email jw@... is \"yot-vay\"."
+    },
+    {
+      "id": "a1-05.s.words",
+      "type": "explore",
+      "title": "Useful spelling words",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-05.word.doppel", "label": "Double letters", "de": "Doppel-L, Doppel-O", "detail": "Doppel- is for double letters." },
+          { "id": "a1-05.word.case", "label": "Capital and lower case", "de": "groß · klein", "detail": "groß is capital, klein is lower case." },
+          { "id": "a1-05.word.symbols", "label": "For emails", "de": "Bindestrich · Punkt · ät · Unterstrich", "detail": "Bindestrich is the hyphen, Punkt the dot, ät the @ and Unterstrich the underscore." },
+          { "id": "a1-05.word.berta", "label": "Spelling alphabet", "de": "B wie Berta", "detail": "B as in Berta. Germany's spelling alphabet traditionally uses first names (Anton, Berta, Cäsar, Dora, Emil ...). A newer official version uses city names (Aachen, Berlin, Köln, München ...). You'll hear both." },
+          { "id": "a1-05.word.use", "label": "In use", "de": "maya.brooks ät gmail Punkt com", "detail": "An email address. A street works the same way: Kastanienallee: K, A, S, T, A, N, I, E, N ..." }
+        ]
+      }
+    },
+    {
+      "id": "a1-05.s.cards",
+      "type": "flipCards",
+      "title": "Say the letter",
+      "prompt": "Say the letter or word the German way, then tap the card to check.",
+      "cards": [
+        { "id": "a1-05.card.j", "de": "J", "back": "Say \"yot\", not \"jay\"." },
+        { "id": "a1-05.card.w", "de": "W", "back": "Say \"vay\", not \"double-u\"." },
+        { "id": "a1-05.card.v", "de": "V", "back": "Say \"fow\", not \"vee\"." },
+        { "id": "a1-05.card.e", "de": "E", "back": "Say \"ay\", not \"ee\"." },
+        { "id": "a1-05.card.i", "de": "I", "back": "Say \"ee\", not \"eye\"." },
+        { "id": "a1-05.card.eszett", "de": "ß", "back": "\"ess-tset\", a sharp s." },
+        { "id": "a1-05.card.doppel-l", "de": "Doppel-L", "back": "A double L.", "wordId": "w.doppel" },
+        { "id": "a1-05.card.aet", "de": "ät", "back": "The @ in an email address.", "wordId": "w.aet" }
+      ]
+    },
+    {
+      "id": "a1-05.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-05.mistake.1",
+          "when": "Spelling Jonas",
+          "setup": "Maya spells Jonas's name for a form and says the J the English way.",
+          "said": { "id": "a1-05.mistake.1.said", "who": "maya", "mood": "neutral", "stage": "(says J like English \"jay\")", "de": "Jay, O, N, A, S.", "en": "J, O, N, A, S." },
+          "reply": { "id": "a1-05.mistake.1.reply", "who": "extra", "name": "Receptionist", "look": 1, "mood": "confused", "de": "Wie bitte? Noch einmal, bitte.", "en": "Pardon? Once more, please." },
+          "fix": "Practise E and I until they're automatic. Mixing them up turns Smith into a different name. J is \"yot\", W is \"vay\"."
+        },
+        {
+          "id": "a1-05.mistake.2",
+          "when": "Spelling Brooks",
+          "setup": "Maya spells her surname letter by letter.",
+          "said": { "id": "a1-05.mistake.2.said", "who": "maya", "mood": "neutral", "de": "B, R, O, O, K, S.", "en": "B, R, O, O, K, S." },
+          "reply": { "id": "a1-05.mistake.2.reply", "who": "extra", "name": "Receptionist", "look": 1, "mood": "neutral", "de": "Mit Doppel-O?", "en": "With a double O?" },
+          "fix": "Germans may ask Mit Doppel-O? Answer Ja, mit Doppel-O."
+        },
+        {
+          "id": "a1-05.mistake.3",
+          "when": "No ü on the keyboard",
+          "setup": "Maya types a colleague's name without an umlaut.",
+          "said": { "id": "a1-05.mistake.3.said", "who": "maya", "mood": "confused", "de": "Müller: M, U, E, L, L, E, R.", "en": "Müller: M, U, E, L, L, E, R." },
+          "reply": { "id": "a1-05.mistake.3.reply", "who": "extra", "name": "Receptionist", "look": 1, "mood": "happy", "de": "Ah, Mueller. Danke!", "en": "Ah, Mueller. Thanks!" },
+          "fix": "No keyboard? Write ae, oe, ue and ss: Müller becomes Mueller."
+        }
+      ]
+    },
+    {
+      "id": "a1-05.s.fact",
+      "type": "fact",
+      "title": "A letter with no capital",
+      "text": "ß has no capital letter in normal use, which is why STRASSE is written with SS in capitals. A capital ẞ was officially allowed in 2017, but you'll rarely see it."
+    },
+    {
+      "id": "a1-05.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-05.q1",
+          "q": "How do Germans say the letter J?",
+          "options": ["yot", "jay", "jee", "hah"],
+          "answer": 0,
+          "why": "\"yot\""
+        },
+        {
+          "kind": "choice",
+          "id": "a1-05.q2",
+          "q": "And W?",
+          "options": ["vay", "double-u", "fow", "vee"],
+          "answer": 0,
+          "why": "\"vay\""
+        },
+        {
+          "kind": "typed",
+          "id": "a1-05.q3",
+          "q": "Spell ZOE aloud, using how Germans say the letters.",
+          "accept": ["tset, oh, ay", "tset oh ay", "tset,oh,ay"],
+          "why": "\"tset, oh, ay\""
+        },
+        {
+          "kind": "typed",
+          "id": "a1-05.q4",
+          "q": "How do you say \"double L\"?",
+          "accept": ["Doppel-L", "Doppel L"],
+          "why": "Doppel-L"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-05.q5",
+          "q": "What do you say for @ in an email address?",
+          "accept": ["ät"],
+          "why": "ät"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-05.q6",
+          "q": "Müller without umlauts is ...?",
+          "accept": ["Mueller"],
+          "why": "Mueller"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-05.q7",
+          "q": "The receptionist asks Wie schreibt man das? What does she want?",
+          "options": ["She wants you to spell it.", "She wants your phone number.", "She wants you to write it down yourself.", "She wants your signature."],
+          "answer": 0,
+          "why": "She wants you to spell it."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-05.q8",
+          "q": "Which letter sounds like \"ay\": E or I?",
+          "options": ["E", "I"],
+          "answer": 0,
+          "why": "E"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Don't try the whole alphabet. Learn only the letters in your own name first.",
+      "revisit": "a1-05.s.alphabet"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 2 or 8 went wrong, the traps table is your homework. If 4 or 5, reread \"Useful spelling words\".",
+      "revisit": "a1-05.s.traps"
+    },
+    {
+      "min": 7,
+      "text": "Spell your full name and email aloud once a day this week to lock it in."
+    }
+  ],
+  "task": {
+    "text": "Spell your name and email for a German speaker, or record yourself and listen back.",
+    "checklist": ["Spell your name aloud", "Spell your email aloud"]
+  }
+}

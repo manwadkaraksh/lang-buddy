@@ -13,7 +13,7 @@ import type { StepProps } from "../player-types";
 
 /** The story scene: moment tabs, chat bubbles that pop in one after another, and the phrases collected so far. */
 export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
-  const { lesson, state, dispatch, speakerName } = ctx;
+  const { lesson, state, dispatch, speakerLabel } = ctx;
   const index = Math.min(state.momentIndex[step.id] ?? 0, step.moments.length - 1);
   const moment = step.moments[index];
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -30,6 +30,9 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
   const speakers: StageSpeaker[] = [];
   moment.lines.forEach((line, i) => {
     if (isAvatarWho(line.who) && !speakers.some((s) => s.who === line.who)) speakers.push({ who: line.who, mood: line.mood, delay: i * 0.6 });
+    else if (line.who === "extra" && !speakers.some((s) => s.who === "extra" && s.name === line.name)) {
+      speakers.push({ who: "extra", name: line.name, look: line.look, mood: line.mood, delay: i * 0.6 });
+    }
   });
   const isLast = index === step.moments.length - 1;
 
@@ -97,7 +100,7 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
             <Bubble
               key={line.id}
               line={line}
-              speaker={speakerName(line.who)}
+              speaker={speakerLabel(line)}
               side={line.who === "maya" ? "right" : "left"}
               showEnglish={state.showEnglish}
               className="lb-bubble"

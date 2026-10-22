@@ -1,0 +1,248 @@
+{
+  "id": "a1-07",
+  "number": "7",
+  "module": "a1-m1",
+  "title": "Ask the other person",
+  "goal": "Ask someone about themselves, and choose correctly between du and Sie.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya introduced herself at the café.",
+    "teaser": "Öztürk really wants to know how she is."
+  },
+  "words": [
+    { "id": "w.du", "de": "du", "en": "you (informal)", "pos": "other" },
+    { "id": "w.sie-formal", "de": "Sie", "en": "you (formal)", "pos": "other" },
+    { "id": "w.duzen", "de": "duzen", "en": "to say du to someone", "pos": "verb", "thirdPerson": "duzt" },
+    { "id": "w.siezen", "de": "siezen", "en": "to say Sie to someone", "pos": "verb", "thirdPerson": "siezt" },
+    { "id": "w.mieterin", "de": "Mieterin", "en": "tenant (woman)", "pos": "noun", "article": "die", "plural": "Mieterinnen" },
+    { "id": "w.wie-heisst-du", "de": "Wie heißt du?", "en": "What's your name? (informal)", "pos": "phrase" },
+    { "id": "w.wie-heissen-sie", "de": "Wie heißen Sie?", "en": "What's your name? (formal)", "pos": "phrase" },
+    { "id": "w.woher-kommst-du", "de": "Woher kommst du?", "en": "Where are you from? (informal)", "pos": "phrase" },
+    { "id": "w.woher-kommen-sie", "de": "Woher kommen Sie?", "en": "Where are you from? (formal)", "pos": "phrase" },
+    { "id": "w.wo-wohnst-du", "de": "Wo wohnst du?", "en": "Where do you live? (informal)", "pos": "phrase" },
+    { "id": "w.wo-wohnen-sie", "de": "Wo wohnen Sie?", "en": "Where do you live? (formal)", "pos": "phrase" },
+    { "id": "w.was-machst-du-beruflich", "de": "Was machst du beruflich?", "en": "What do you do for work? (informal)", "pos": "phrase" },
+    { "id": "w.was-machen-sie-beruflich", "de": "Was machen Sie beruflich?", "en": "What do you do for work? (formal)", "pos": "phrase" },
+    { "id": "w.sprichst-du-englisch", "de": "Sprichst du Englisch?", "en": "Do you speak English? (informal)", "pos": "phrase" },
+    { "id": "w.sprechen-sie-englisch", "de": "Sprechen Sie Englisch?", "en": "Do you speak English?", "pos": "phrase" },
+    { "id": "w.und-du", "de": "Und du?", "en": "And you? (informal)", "pos": "phrase" },
+    { "id": "w.und-sie", "de": "Und Sie?", "en": "And you? (formal)", "pos": "phrase" },
+    { "id": "w.wollen-wir-uns-duzen", "de": "Wollen wir uns duzen?", "en": "Shall we switch to du?", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-07.s.scene",
+      "type": "dialogue",
+      "title": "Two conversations, two worlds",
+      "caption": "Same questions, different words. That difference is du versus Sie.",
+      "moments": [
+        {
+          "id": "a1-07.scene.m1",
+          "scene": "stairwell",
+          "time": "morning",
+          "place": "On the stairs · 9:00",
+          "lines": [
+            { "id": "a1-07.scene.m1.1", "who": "schulz", "mood": "neutral", "de": "Sie sind die neue Mieterin, oder? Wie heißen Sie?", "en": "You're the new tenant, right? What's your name?" },
+            { "id": "a1-07.scene.m1.2", "who": "maya", "mood": "neutral", "de": "Maya Brooks. Und Sie?", "en": "Maya Brooks. And you?" },
+            { "id": "a1-07.scene.m1.3", "who": "schulz", "mood": "neutral", "de": "Schulz. Woher kommen Sie, Frau Brooks?", "en": "Schulz. Where are you from, Ms Brooks?" },
+            { "id": "a1-07.scene.m1.4", "who": "maya", "mood": "neutral", "de": "Aus England.", "en": "From England." }
+          ],
+          "collects": ["w.wie-heissen-sie", "w.und-sie", "w.woher-kommen-sie"]
+        },
+        {
+          "id": "a1-07.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "At the party · 21:00",
+          "lines": [
+            { "id": "a1-07.scene.m2.1", "who": "extra", "name": "Ali", "look": 3, "mood": "happy", "de": "Hey, ich bin Ali. Wie heißt du?", "en": "Hey, I'm Ali. What's your name?" },
+            { "id": "a1-07.scene.m2.2", "who": "maya", "mood": "happy", "de": "Maya. Woher kommst du?", "en": "Maya. Where are you from?" },
+            { "id": "a1-07.scene.m2.3", "who": "extra", "name": "Ali", "look": 3, "mood": "happy", "de": "Aus Köln. Und was machst du so?", "en": "From Cologne. And what do you do?" },
+            { "id": "a1-07.scene.m2.4", "who": "maya", "mood": "happy", "de": "Ich bin Designerin. Und du?", "en": "I'm a designer. And you?" }
+          ],
+          "collects": ["w.wie-heisst-du", "w.woher-kommst-du", "w.und-du"]
+        }
+      ]
+    },
+    {
+      "id": "a1-07.s.du-sie",
+      "type": "explore",
+      "title": "du or Sie?",
+      "intro": "English has one \"you\". German has two.",
+      "body": {
+        "widget": "table",
+        "columns": ["", "du (informal)", "Sie (formal)"],
+        "rows": [
+          ["Use with", "Friends, family, children, classmates, people your age at a party, most colleagues in start-ups", "Strangers over about 25, officials, doctors, landlords, older neighbours, your boss (until they offer du)"],
+          ["Verb ending", "-st: du kommst, du wohnst", "-en: Sie kommen, Sie wohnen"],
+          ["\"And you?\"", "Und du?", "Und Sie?"],
+          ["Spelling", "small d", "always a capital S"]
+        ],
+        "deColumns": []
+      }
+    },
+    {
+      "id": "a1-07.s.questions",
+      "type": "explore",
+      "title": "The same five questions, both ways",
+      "body": {
+        "widget": "table",
+        "columns": ["English", "du", "Sie"],
+        "rows": [
+          ["What's your name?", "Wie heißt du?", "Wie heißen Sie?"],
+          ["Where are you from?", "Woher kommst du?", "Woher kommen Sie?"],
+          ["Where do you live?", "Wo wohnst du?", "Wo wohnen Sie?"],
+          ["What do you do (for work)?", "Was machst du beruflich?", "Was machen Sie beruflich?"],
+          ["Do you speak English?", "Sprichst du Englisch?", "Sprechen Sie Englisch?"]
+        ],
+        "deColumns": [1, 2]
+      }
+    },
+    {
+      "id": "a1-07.s.rules",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-07.rule.golden", "label": "Golden rule", "de": "Wollen wir uns duzen?", "detail": "When unsure, start with Sie. If the other person says Du kannst gern du sagen or Wollen wir uns duzen?, switch happily. The older or more senior person usually offers du, not the other way round." },
+          { "id": "a1-07.rule.verbs", "label": "Useful verbs", "de": "duzen · siezen", "detail": "duzen is to say du to someone, siezen is to say Sie. Wir duzen uns means we're on du terms." },
+          { "id": "a1-07.rule.capital", "label": "Sie or sie?", "de": "Sie / sie", "detail": "Sie (capital) means formal you. sie (small) means she or they. In speech, the verb and context tell you which." }
+        ]
+      }
+    },
+    {
+      "id": "a1-07.s.cards",
+      "type": "flipCards",
+      "title": "Make it formal",
+      "prompt": "Each card is the du question. Say the Sie version, then tap the card to check.",
+      "cards": [
+        { "id": "a1-07.card.heisst", "de": "Wie heißt du?", "back": "Formal: Wie heißen Sie?", "wordId": "w.wie-heisst-du" },
+        { "id": "a1-07.card.kommst", "de": "Woher kommst du?", "back": "Formal: Woher kommen Sie?", "wordId": "w.woher-kommst-du" },
+        { "id": "a1-07.card.wohnst", "de": "Wo wohnst du?", "back": "Formal: Wo wohnen Sie?", "wordId": "w.wo-wohnst-du" },
+        { "id": "a1-07.card.machst", "de": "Was machst du beruflich?", "back": "Formal: Was machen Sie beruflich?", "wordId": "w.was-machst-du-beruflich" },
+        { "id": "a1-07.card.sprichst", "de": "Sprichst du Englisch?", "back": "Formal: Sprechen Sie Englisch?", "wordId": "w.sprichst-du-englisch" },
+        { "id": "a1-07.card.und-du", "de": "Und du?", "back": "Formal: Und Sie?", "wordId": "w.und-du" },
+        { "id": "a1-07.card.duzen", "de": "Wollen wir uns duzen?", "back": "Shall we switch to du? The older or more senior person usually offers it.", "wordId": "w.wollen-wir-uns-duzen" }
+      ]
+    },
+    {
+      "id": "a1-07.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-07.mistake.1",
+          "when": "Mixing du and Sie",
+          "setup": "Maya asks Frau Schulz her name and mixes the two.",
+          "said": { "id": "a1-07.mistake.1.said", "who": "maya", "mood": "confused", "de": "Wie heißt Sie?", "en": "What's your name?" },
+          "reply": { "id": "a1-07.mistake.1.reply", "who": "schulz", "mood": "neutral", "stage": "(smiles patiently)", "de": "Wie heißen Sie?", "en": "What's your name? (formal)" },
+          "fix": "Don't mix: the verb must match. du heißt, but Sie heißen."
+        },
+        {
+          "id": "a1-07.mistake.2",
+          "when": "du to a neighbour",
+          "setup": "Maya uses du with her older neighbour.",
+          "said": { "id": "a1-07.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Woher kommst du, Frau Schulz?", "en": "Where are you from, Frau Schulz?" },
+          "reply": { "id": "a1-07.mistake.2.reply", "who": "schulz", "mood": "surprised", "de": "Wie bitte?", "en": "Pardon?" },
+          "fix": "With older neighbours, use Sie: Woher kommen Sie? When unsure, start with Sie."
+        }
+      ]
+    },
+    {
+      "id": "a1-07.s.fact",
+      "type": "fact",
+      "title": "Du at the office",
+      "text": "In many German offices, using du with the boss is now normal, and IKEA famously uses du with every customer."
+    },
+    {
+      "id": "a1-07.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-07.q1",
+          "q": "Your new landlord is about 60. du or Sie?",
+          "options": ["Sie", "du"],
+          "answer": 0,
+          "why": "Sie"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-07.q2",
+          "q": "A 22-year-old at a party. du or Sie?",
+          "options": ["du", "Sie"],
+          "answer": 0,
+          "why": "du"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-07.q3",
+          "q": "Make it formal: Woher kommst du?",
+          "accept": ["Woher kommen Sie?"],
+          "why": "Woher kommen Sie?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-07.q4",
+          "q": "Make it informal: Wo wohnen Sie?",
+          "accept": ["Wo wohnst du?"],
+          "why": "Wo wohnst du?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-07.q5",
+          "q": "Correct the mistake: Wie heißt Sie?",
+          "accept": ["Wie heißen Sie?"],
+          "why": "Wie heißen Sie? Formal Sie takes the -en ending."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-07.q6",
+          "q": "Someone asks Wollen wir uns duzen? What are they suggesting?",
+          "options": ["Switching to du.", "Switching to Sie.", "Going for a walk.", "Introducing themselves."],
+          "answer": 0,
+          "why": "Switching to du."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-07.q7",
+          "q": "Was ___ du beruflich?",
+          "accept": ["machst"],
+          "why": "machst"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-07.q8",
+          "q": "In Sprechen sie Englisch? with a small s, who is being asked?",
+          "options": ["They (or she)", "You, formally", "You, casually", "I"],
+          "answer": 0,
+          "why": "\"They\" (or \"she\" with a different verb). Formal you needs a capital S."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Focus on one thing only: du ends in -st, Sie ends in -en.",
+      "revisit": "a1-07.s.du-sie"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1, 2 or 6? Reread the \"Use with\" row and the golden rule. Wrong on 3, 4, 5 or 7? Practise the five-questions table aloud, both columns.",
+      "revisit": "a1-07.s.questions"
+    },
+    {
+      "min": 7,
+      "text": "You can navigate German politeness, which many learners find the hardest social rule."
+    }
+  ],
+  "task": {
+    "text": "Notice who uses du and who uses Sie with you this week, and write down one example of each.",
+    "checklist": ["Write down one du example", "Write down one Sie example"]
+  }
+}

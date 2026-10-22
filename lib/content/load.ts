@@ -2,6 +2,13 @@ import "server-only";
 import castJson from "@/content/a1/cast.json";
 import courseJson from "@/content/a1/course.json";
 import a101 from "@/content/a1/lessons/a1-01.json";
+import a102 from "@/content/a1/lessons/a1-02.json";
+import a103 from "@/content/a1/lessons/a1-03.json";
+import a104 from "@/content/a1/lessons/a1-04.json";
+import a105 from "@/content/a1/lessons/a1-05.json";
+import a106 from "@/content/a1/lessons/a1-06.json";
+import a107 from "@/content/a1/lessons/a1-07.json";
+import a108 from "@/content/a1/lessons/a1-08.json";
 import { Cast, Course } from "./course-schema";
 import { Lesson } from "./schema";
 
@@ -9,6 +16,13 @@ import { Lesson } from "./schema";
 // scripts/validate-content.ts fails if a file in content/a1/lessons/ is missing from this map.
 const LESSON_FILES: Record<string, unknown> = {
   "a1-01": a101,
+  "a1-02": a102,
+  "a1-03": a103,
+  "a1-04": a104,
+  "a1-05": a105,
+  "a1-06": a106,
+  "a1-07": a107,
+  "a1-08": a108,
 };
 
 const course = Course.parse(courseJson);

@@ -1,7 +1,9 @@
 import type { Lesson, Line } from "./schema";
 
-/** Everyone who speaks in a lesson, in order of first appearance. The narrator has no avatar, so is left out. */
-export function lessonSpeakers(lesson: Lesson): Exclude<Line["who"], "narrator">[] {
+type CastSpeaker = Exclude<Line["who"], "narrator" | "extra">;
+
+/** The cast members who speak in a lesson, in order of first appearance. The narrator and walk-ons are left out. */
+export function lessonSpeakers(lesson: Lesson): CastSpeaker[] {
   const order: Line["who"][] = [];
   const add = (who: Line["who"] | undefined) => {
     if (who && !order.includes(who)) order.push(who);
@@ -23,5 +25,5 @@ export function lessonSpeakers(lesson: Lesson): Exclude<Line["who"], "narrator">
       step.body.pins.forEach((pin) => add(pin.line?.who));
     }
   }
-  return order.filter((who): who is Exclude<Line["who"], "narrator"> => who !== "narrator");
+  return order.filter((who): who is CastSpeaker => who !== "narrator" && who !== "extra");
 }

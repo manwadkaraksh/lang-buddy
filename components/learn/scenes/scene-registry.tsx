@@ -1,10 +1,14 @@
 import type { ComponentType } from "react";
 import type { Scene } from "@/lib/content/schema";
 import type { z } from "zod";
+import { CafeScene } from "./CafeScene";
 import { GenericScene } from "./GenericScene";
 import { KitchenScene } from "./KitchenScene";
 import { OfficeScene } from "./OfficeScene";
+import { ParkScene } from "./ParkScene";
+import { SpaetiScene } from "./SpaetiScene";
 import { StairwellScene } from "./StairwellScene";
+import { WaitingRoomScene } from "./WaitingRoomScene";
 
 export type SceneName = z.infer<typeof Scene>;
 
@@ -14,14 +18,14 @@ export const SCENE_COMPONENTS: Record<SceneName, ComponentType> = {
   kitchen: KitchenScene,
   stairwell: StairwellScene,
   office: OfficeScene,
-  spaeti: GenericScene,
+  spaeti: SpaetiScene,
   street: GenericScene,
   ubahn: GenericScene,
   bakery: GenericScene,
-  cafe: GenericScene,
-  "waiting-room": GenericScene,
-  park: GenericScene,
+  cafe: CafeScene,
+  "waiting-room": WaitingRoomScene,
+  park: ParkScene,
 };
 
 /** The scenes that have their own artwork, for /dev/visuals. */
-export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office"];
+export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe"];

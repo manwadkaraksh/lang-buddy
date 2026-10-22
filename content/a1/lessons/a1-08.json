@@ -1,0 +1,254 @@
+{
+  "id": "a1-08",
+  "number": "8",
+  "module": "a1-m1",
+  "title": "Na, alles gut?",
+  "goal": "Ask how someone is, and answer like a German (honestly).",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya met du and Sie.",
+    "teaser": "Jonas plans the weekend, and the verb moves."
+  },
+  "words": [
+    { "id": "w.wie-gehts", "de": "Wie geht's?", "en": "How's it going?", "pos": "phrase" },
+    { "id": "w.wie-gehts-dir", "de": "Wie geht's dir?", "en": "How are you? (informal)", "pos": "phrase" },
+    { "id": "w.wie-geht-es-ihnen", "de": "Wie geht es Ihnen?", "en": "How are you? (formal)", "pos": "phrase" },
+    { "id": "w.na", "de": "Na?", "en": "Well? How's things? (very casual)", "pos": "phrase" },
+    { "id": "w.alles-klar", "de": "Alles klar?", "en": "All good?", "pos": "phrase" },
+    { "id": "w.und-dir", "de": "Und dir?", "en": "And you? (informal)", "pos": "phrase" },
+    { "id": "w.und-ihnen", "de": "Und Ihnen?", "en": "And you? (formal)", "pos": "phrase" },
+    { "id": "w.sehr-gut", "de": "Sehr gut!", "en": "Very good!", "pos": "phrase" },
+    { "id": "w.gut-danke", "de": "Gut, danke.", "en": "Good, thanks.", "pos": "phrase" },
+    { "id": "w.ganz-gut", "de": "Ganz gut.", "en": "Pretty good.", "pos": "phrase" },
+    { "id": "w.es-geht", "de": "Es geht.", "en": "So-so.", "pos": "phrase" },
+    { "id": "w.geht-so", "de": "Geht so.", "en": "So-so.", "pos": "phrase" },
+    { "id": "w.nicht-so-gut", "de": "Nicht so gut.", "en": "Not so good.", "pos": "phrase" },
+    { "id": "w.schlecht", "de": "Schlecht.", "en": "Bad.", "pos": "phrase" },
+    { "id": "w.ich-bin-muede", "de": "Ich bin müde.", "en": "I'm tired.", "pos": "phrase" },
+    { "id": "w.ich-bin-krank", "de": "Ich bin krank.", "en": "I'm ill.", "pos": "phrase" },
+    { "id": "w.was-ist-los", "de": "Was ist los?", "en": "What's up?", "pos": "phrase" },
+    { "id": "w.muss-ja", "de": "Muss ja.", "en": "It has to be (life goes on).", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-08.s.scene",
+      "type": "dialogue",
+      "title": "Herr Öztürk actually wants to know",
+      "caption": "In English, \"How are you?\" is a greeting. In German it is a real question, and you may get a real answer.",
+      "moments": [
+        {
+          "id": "a1-08.scene.m1",
+          "scene": "spaeti",
+          "time": "morning",
+          "place": "At the Späti · 8:15",
+          "lines": [
+            { "id": "a1-08.scene.m1.1", "who": "ozturk", "mood": "happy", "de": "Na Chefin, wie geht's?", "en": "Hey boss, how's it going?" },
+            { "id": "a1-08.scene.m1.2", "who": "maya", "mood": "happy", "de": "Gut, danke! Und dir?", "en": "Good, thanks! And you?" },
+            { "id": "a1-08.scene.m1.3", "who": "ozturk", "mood": "neutral", "de": "Ach, geht so. Mein Rücken ... und die Miete ... und das Wetter ...", "en": "Oh, so-so. My back ... and the rent ... and the weather ..." }
+          ],
+          "collects": ["w.wie-gehts", "w.gut-danke", "w.und-dir", "w.geht-so"]
+        },
+        {
+          "id": "a1-08.scene.m2",
+          "scene": "spaeti",
+          "time": "morning",
+          "place": "At the counter · 8:17",
+          "lines": [
+            { "id": "a1-08.scene.m2.1", "who": "maya", "mood": "surprised", "de": "Oh. Das tut mir leid!", "en": "Oh. I'm sorry!" },
+            { "id": "a1-08.scene.m2.2", "who": "ozturk", "mood": "happy", "de": "Ach, muss ja. Einen Kaffee?", "en": "Oh well, life goes on. A coffee?" }
+          ],
+          "collects": ["w.muss-ja"]
+        }
+      ]
+    },
+    {
+      "id": "a1-08.s.asking",
+      "type": "explore",
+      "title": "Asking",
+      "body": {
+        "widget": "table",
+        "columns": ["Mood", "German", "Reply with \"and you?\""],
+        "rows": [
+          ["Casual", "Wie geht's? / Wie geht's dir?", "Und dir?"],
+          ["Formal", "Wie geht es Ihnen?", "Und Ihnen?"],
+          ["Very casual", "Na? / Na, alles gut? / Alles klar?", "Ja, alles gut. Und bei dir?"]
+        ],
+        "deColumns": [1, 2]
+      }
+    },
+    {
+      "id": "a1-08.s.answering",
+      "type": "explore",
+      "title": "Answering, from great to awful",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Sehr gut! / Super! / Bestens!", "Very good! / Great!"],
+          ["Gut, danke.", "Good, thanks."],
+          ["Ganz gut.", "Pretty good."],
+          ["Es geht. / Geht so.", "So-so."],
+          ["Nicht so gut.", "Not so good."],
+          ["Schlecht.", "Bad."],
+          ["Ich bin müde. / Ich bin krank.", "I'm tired. / I'm ill."]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-08.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-08.know.dir", "label": "Why dir and Ihnen?", "de": "dir · Ihnen", "detail": "Wie geht es dir? literally means \"How does it go for you?\". dir is the du version, Ihnen the Sie version. You'll learn why in Module 5 (dative); for now, learn them as fixed phrases." },
+          { "id": "a1-08.know.na", "label": "The Na? greeting", "de": "Na?", "detail": "Na? on its own is a complete greeting between friends, roughly \"Well? How's things?\". Answer Na? back, or Gut, und dir?" },
+          { "id": "a1-08.know.use", "label": "In use", "de": "Na, wie war dein Wochenende?", "detail": "A colleague on Monday: \"So, how was your weekend?\". A friend texting: Alles klar bei dir? Ja, alles gut! Your doctor: Wie geht es Ihnen heute? Nicht so gut, ich habe Kopfschmerzen." }
+        ]
+      }
+    },
+    {
+      "id": "a1-08.s.cards",
+      "type": "flipCards",
+      "title": "From great to awful",
+      "prompt": "Read each answer, think how someone feels, then tap the card to check.",
+      "cards": [
+        { "id": "a1-08.card.sehr-gut", "de": "Sehr gut!", "back": "Very good! Also: Super! Bestens!", "wordId": "w.sehr-gut" },
+        { "id": "a1-08.card.gut-danke", "de": "Gut, danke.", "back": "Good, thanks.", "wordId": "w.gut-danke" },
+        { "id": "a1-08.card.ganz-gut", "de": "Ganz gut.", "back": "Pretty good.", "wordId": "w.ganz-gut" },
+        { "id": "a1-08.card.es-geht", "de": "Es geht.", "back": "So-so. Same as Geht so.", "wordId": "w.es-geht" },
+        { "id": "a1-08.card.nicht-so-gut", "de": "Nicht so gut.", "back": "Not so good. A kind reply is Was ist los?", "wordId": "w.nicht-so-gut" },
+        { "id": "a1-08.card.schlecht", "de": "Schlecht.", "back": "Bad.", "wordId": "w.schlecht" },
+        { "id": "a1-08.card.muede", "de": "Ich bin müde.", "back": "I'm tired.", "wordId": "w.ich-bin-muede" },
+        { "id": "a1-08.card.muss-ja", "de": "Muss ja.", "back": "Not great, not terrible, life goes on. A classic in the north.", "wordId": "w.muss-ja" }
+      ]
+    },
+    {
+      "id": "a1-08.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-08.mistake.1",
+          "when": "At the bakery",
+          "setup": "Maya greets a cashier she has never met.",
+          "said": { "id": "a1-08.mistake.1.said", "who": "maya", "mood": "happy", "de": "Hallo! Wie geht's?", "en": "Hello! How are you?" },
+          "reply": { "id": "a1-08.mistake.1.reply", "who": "extra", "name": "Cashier", "look": 1, "mood": "confused", "de": "Äh ... Guten Tag?", "en": "Er ... Good day?" },
+          "fix": "Don't ask Wie geht's? to the bakery cashier as a hello. It's for people you know at least a little."
+        },
+        {
+          "id": "a1-08.mistake.2",
+          "when": "After \"Geht so\"",
+          "setup": "Jonas answers Wie geht's? with Geht so.",
+          "said": { "id": "a1-08.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Okay. Tschüss!", "en": "Okay. Bye!" },
+          "reply": { "id": "a1-08.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Ach, na gut ...", "en": "Oh, well ..." },
+          "fix": "If someone answers Geht so, it's polite to ask Was ist los? (What's up?)."
+        },
+        {
+          "id": "a1-08.mistake.3",
+          "when": "Formal and casual",
+          "setup": "Frau Schulz answers Maya's formal question with a formal \"and you?\".",
+          "said": { "id": "a1-08.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Gut, und dir?", "en": "Good, and you?" },
+          "reply": { "id": "a1-08.mistake.3.reply", "who": "schulz", "mood": "neutral", "stage": "(raises an eyebrow)", "de": "Und Ihnen, bitte.", "en": "And you, please." },
+          "fix": "Formal and casual must match: Wie geht es Ihnen? ... Und Ihnen?, never Und dir? to a Sie person."
+        }
+      ]
+    },
+    {
+      "id": "a1-08.s.fact",
+      "type": "fact",
+      "title": "Muss ja",
+      "text": "In the north, Muss ja (\"It has to\") is a classic answer to Wie geht's?. It means: not great, not terrible, life goes on."
+    },
+    {
+      "id": "a1-08.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-08.q1",
+          "q": "Ask your friend how they are.",
+          "accept": ["Wie geht's?", "Wie geht's dir?", "Wie geht’s?", "Wie geht’s dir?"],
+          "why": "Wie geht's? or Wie geht's dir?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-08.q2",
+          "q": "Ask your doctor how they are.",
+          "accept": ["Wie geht es Ihnen?"],
+          "why": "Wie geht es Ihnen?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-08.q3",
+          "q": "Someone says Wie geht es Ihnen? Reply \"Good, thanks. And you?\"",
+          "accept": ["Gut, danke. Und Ihnen?", "Gut danke. Und Ihnen?", "Gut, danke und Ihnen?"],
+          "why": "Gut, danke. Und Ihnen?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-08.q4",
+          "q": "What does Geht so mean?",
+          "options": ["So-so.", "Very good.", "Go away.", "Bad."],
+          "answer": 0,
+          "why": "So-so."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-08.q5",
+          "q": "A friend texts Na? What's a good reply?",
+          "options": ["Na? or Gut, und dir?", "Auf Wiedersehen.", "Wie geht es Ihnen?", "Guten Tag."],
+          "answer": 0,
+          "why": "Na? or Gut, und dir? or Alles gut, und bei dir?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-08.q6",
+          "q": "Spot the mismatch: Wie geht es Ihnen? Gut, und dir?",
+          "options": ["The reply should be Und Ihnen?", "The question should be Wie geht's?", "Gut is wrong.", "There is no mismatch."],
+          "answer": 0,
+          "why": "Formal question, casual reply. It should be Und Ihnen?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-08.q7",
+          "q": "Is Wie geht's? a good greeting for a cashier you've never met?",
+          "options": ["No, it's for people you know.", "Yes, it's the standard greeting.", "Yes, but only in the north.", "Only on the phone."],
+          "answer": 0,
+          "why": "No, it's for people you know."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-08.q8",
+          "q": "Your friend says Nicht so gut. What do you ask next?",
+          "accept": ["Was ist los?"],
+          "why": "Was ist los?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn one pair today: Wie geht's? Gut, und dir? Add the formal pair tomorrow.",
+      "revisit": "a1-08.s.asking"
+    },
+    {
+      "min": 4,
+      "text": "Errors on 2, 3 or 6 mean the dir / Ihnen pairing needs practice. Errors on 7 or 8 are about culture: reread the scene and \"Watch out\".",
+      "revisit": "a1-08.s.mistakes"
+    },
+    {
+      "min": 7,
+      "text": "Module 1 done! You can meet, greet, count and chat."
+    }
+  ],
+  "task": {
+    "text": "Ask a German speaker Wie geht's? and, whatever they answer, ask one follow-up question.",
+    "checklist": ["Ask Wie geht's?", "Ask one follow-up question"]
+  }
+}

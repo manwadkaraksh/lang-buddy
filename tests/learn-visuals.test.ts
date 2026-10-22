@@ -56,8 +56,8 @@ describe("Backdrop", () => {
     expect(Object.keys(SCENE_COMPONENTS).sort()).toEqual([...Scene.options].sort());
   });
 
-  it("has artwork for kitchen, stairwell and office", () => {
-    expect(BUILT_SCENES).toEqual(["kitchen", "stairwell", "office"]);
+  it("has artwork for kitchen, stairwell, office, spaeti, park, waiting-room and cafe", () => {
+    expect(BUILT_SCENES).toEqual(["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe"]);
   });
 
   it.each(Scene.options.flatMap((scene) => TimeOfDay.options.map((time) => [scene, time] as const)))("renders %s at %s", (scene, time) => {

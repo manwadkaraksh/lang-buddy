@@ -7,7 +7,7 @@ import { SpeakButton } from "./SpeakButton";
 
 /**
  * One spoken line as a chat bubble: speaker, German, a listen button and (optionally) the English underneath.
- * `showAvatar` adds the speaker's avatar with the line's mood; the narrator has none. The scene already shows the
+ * `showAvatar` adds the speaker's avatar with the line's mood (a walk-on gets a generic face); the narrator has none. The scene already shows the
  * speakers, so the dialogue leaves it off.
  */
 export function Bubble({
@@ -30,6 +30,7 @@ export function Bubble({
   return (
     <li style={style} className={cn("flex items-end gap-2", side === "right" && "flex-row-reverse", className)}>
       {showAvatar && isAvatarWho(line.who) && <Avatar who={line.who} mood={line.mood} size={40} decorative />}
+      {showAvatar && line.who === "extra" && <Avatar who="extra" look={line.look} mood={line.mood} size={40} decorative />}
       <div className={cn("flex min-w-0 flex-col gap-1", side === "right" ? "items-end" : "items-start")}>
         <span className="text-sm font-semibold text-ink-2">{speaker}</span>
         <div

@@ -10,7 +10,7 @@ import type { WidgetProps } from "../explore-widgets";
 
 /** A stylised map with tappable pins; each pin shows the local hello, a detail and who says it. Not to scale. */
 export function MapWidget({ body, stepId, ctx }: WidgetProps<"map">) {
-  const { dispatch, state, speakerName } = ctx;
+  const { dispatch, state, speakerLabel } = ctx;
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const selected = body.pins.find((pin) => pin.id === selectedId);
   const seen = state.explored[stepId] ?? [];
@@ -64,7 +64,7 @@ export function MapWidget({ body, stepId, ctx }: WidgetProps<"map">) {
             <p>{selected.detail}</p>
             {selected.line && (
               <ul>
-                <Bubble line={selected.line} speaker={speakerName(selected.line.who)} side="left" showEnglish={state.showEnglish} showAvatar />
+                <Bubble line={selected.line} speaker={speakerLabel(selected.line)} side="left" showEnglish={state.showEnglish} showAvatar />
               </ul>
             )}
           </div>

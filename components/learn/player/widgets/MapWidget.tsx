@@ -64,7 +64,7 @@ export function MapWidget({ body, stepId, ctx }: WidgetProps<"map">) {
             <p>{selected.detail}</p>
             {selected.line && (
               <ul>
-                <Bubble line={selected.line} speaker={speakerName(selected.line.who)} side="left" showEnglish={state.showEnglish} />
+                <Bubble line={selected.line} speaker={speakerName(selected.line.who)} side="left" showEnglish={state.showEnglish} showAvatar />
               </ul>
             )}
           </div>

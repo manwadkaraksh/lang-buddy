@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Check } from "lucide-react";
-import { AvatarPlaceholder } from "@/components/learn/AvatarPlaceholder";
+import { Avatar } from "@/components/learn/Avatar";
 import { German } from "@/components/learn/German";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
 import { cn } from "@/lib/utils";
@@ -49,7 +49,7 @@ export function CastStep({ step, ctx }: StepProps<"cast">) {
                     <Check size={12} aria-hidden /> Met
                   </span>
                 )}
-                <AvatarPlaceholder name={character.name} size={64} />
+                <Avatar who={character.id} mood={isMet ? "happy" : "neutral"} size={64} decorative />
                 <span className="font-extrabold">{character.name}</span>
                 <span className="text-sm text-ink-2">{character.role}</span>
               </button>
@@ -61,7 +61,7 @@ export function CastStep({ step, ctx }: StepProps<"cast">) {
       <section aria-label="About this character" className="rounded-lg border border-line bg-surface p-5">
         {selected ? (
           <div key={selected.id} className="flex flex-col gap-5 sm:flex-row sm:items-start">
-            <AvatarPlaceholder name={selected.name} size={96} />
+            <Avatar who={selected.id} mood={selected.sample.mood} size={96} />
             <div className="min-w-0 flex-1 space-y-4">
               <div className="lb-reply inline-block max-w-full rounded-md bg-brand-wash px-4 py-3">
                 <German className="text-german">{selected.sample.de}</German>

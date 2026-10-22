@@ -36,3 +36,88 @@
 /* Without motion, confetti would sit frozen on the screen: hide it. */
 .lb-player[data-motion="off"] .lb-confetti { display: none; }
 @media (prefers-reduced-motion: reduce) { .lb-player .lb-confetti { display: none; } }
+
+/* ------------------------------------------------------------------------------------------------
+   Illustration colours for avatars and backdrops. These are artwork colours, not UI colours: red, blue and article
+   green keep their one job in the interface, and none of these is ever used for text, buttons or feedback.
+   ------------------------------------------------------------------------------------------------ */
+:root {
+  --av-ink: #3b2a22;
+  --av-qmark: #5a4a42; /* the question mark floats over the circle, so it needs its own light and dark values */
+  --av-blush: #ec8f84;
+  --av-skin-maya: #f2c6a5;
+  --av-skin-jonas: #f0c2a0;
+  --av-skin-schulz: #efcfb8;
+  --av-skin-ozturk: #c98f62;
+  --av-skin-lena: #f5cdb0;
+  --av-hair-maya: #4a2f27;
+  --av-hair-schulz: #cdc7c0;
+  --av-hair-ozturk: #2b1d17;
+  --av-hair-lena: #efc65a;
+  --av-top-maya: #e8b530;
+  --av-top-jonas: #55616f;
+  --av-top-jonas-2: #46505c;
+  --av-beanie: #e8734a;
+  --av-beanie-2: #cf5f38;
+  --av-top-schulz: #a98ae0;
+  --av-top-schulz-2: #efe8fb;
+  --av-top-ozturk: #b87a4b;
+  --av-apron: #f7f3ea;
+  --av-top-lena: #e88bb4;
+  --av-scrunchie: #d9548f;
+  --av-bg-maya: #fbebc8;
+  --av-bg-jonas: #fbe0d4;
+  --av-bg-schulz: #e8e3f7;
+  --av-bg-ozturk: #f0ddcb;
+  --av-bg-lena: #fbdde8;
+
+  --bd-wood: #c9ae86;
+  --bd-wood-2: #b4976c;
+  --bd-metal: #8d949b;
+  --bd-paper: #fbf8f1;
+  --bd-plant: #5f9a6b;
+  --bd-lamp-colour: #ffd98a;
+  --bd-dim: 0;
+}
+.dark {
+  --av-qmark: #f0e6d8;
+  --av-bg-maya: #4a3f22;
+  --av-bg-jonas: #4a2f28;
+  --av-bg-schulz: #38324d;
+  --av-bg-ozturk: #4a382b;
+  --av-bg-lena: #4d2f3b;
+  --bd-wood: #8a7452;
+  --bd-wood-2: #6f5b3f;
+  --bd-metal: #6c737a;
+  --bd-paper: #d9d4c8;
+  --bd-plant: #4a7a54;
+  --bd-dim: 0.3; /* the whole scene is dimmed a little in dark mode */
+}
+
+/* Scene walls and floors. Time of day below only changes the sky, the sun or moon, the tint and the lamp glow. */
+.lb-scene { --bd-wall: #eeebe4; --bd-floor: #d9d3c6; }
+.lb-scene[data-scene="kitchen"]   { --bd-wall: #fdf1d6; --bd-floor: #e8d5ae; }
+.lb-scene[data-scene="stairwell"] { --bd-wall: #ece6da; --bd-floor: #d3c9b8; }
+.lb-scene[data-scene="office"]    { --bd-wall: #e4ebee; --bd-floor: #cdc6ba; }
+.dark .lb-scene[data-scene="kitchen"]   { --bd-wall: #cdbf9c; --bd-floor: #a89774; }
+.dark .lb-scene[data-scene="stairwell"] { --bd-wall: #bfb8aa; --bd-floor: #968d7e; }
+.dark .lb-scene[data-scene="office"]    { --bd-wall: #b3bcc1; --bd-floor: #968f84; }
+
+.lb-scene[data-time="morning"] { --bd-sky: #cde5f2; --bd-sun: #f5b93a; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: -16px; --bd-sun-y: 12px; --bd-tint: #ffe2b0; --bd-tint-o: 0.12; --bd-lamp-o: 0; }
+.lb-scene[data-time="day"]     { --bd-sky: #bfe0f5; --bd-sun: #f7c948; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: 0px;   --bd-sun-y: -10px; --bd-tint: #ffffff; --bd-tint-o: 0; --bd-lamp-o: 0; }
+.lb-scene[data-time="evening"] { --bd-sky: #f3c6a0; --bd-sun: #ee8a3c; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: 16px;  --bd-sun-y: 14px; --bd-tint: #ff9a5c; --bd-tint-o: 0.16; --bd-lamp-o: 0.35; }
+.lb-scene[data-time="night"]   { --bd-sky: #1f2a44; --bd-sun: #f7c948; --bd-sun-o: 0; --bd-moon-o: 1; --bd-sun-x: 0px;   --bd-sun-y: 0px;   --bd-tint: #1d2f7a; --bd-tint-o: 0.42; --bd-lamp-o: 0.8; }
+
+/* Avatars: idle bob, blink and a short reaction when the mood changes (happy hops, surprised pops, confused tilts). */
+@keyframes lb-bob          { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
+@keyframes lb-blink        { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+@keyframes lb-hop          { 0%, 100% { transform: translateY(0); } 35% { transform: translateY(-6px); } 60% { transform: translateY(0); } 78% { transform: translateY(-2px); } }
+@keyframes lb-avatar-pop   { 0% { transform: scale(1); } 40% { transform: scale(1.1); } 100% { transform: scale(1); } }
+@keyframes lb-tilt         { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-6deg); } 65% { transform: rotate(5deg); } }
+
+.lb-avatar { animation: lb-bob 3s ease-in-out infinite; animation-delay: var(--bob-delay, 0s); }
+.lb-eyes   { transform-origin: center; transform-box: fill-box; animation: lb-blink 4.5s infinite; animation-delay: var(--blink-delay, 0s); }
+.lb-react  { transform-origin: 50% 100%; transform-box: fill-box; animation-delay: var(--react-delay, 0s); animation-fill-mode: both; }
+.lb-react-happy     { animation: lb-hop .6s ease-out both; animation-delay: var(--react-delay, 0s); }
+.lb-react-surprised { animation: lb-avatar-pop .45s ease-out both; animation-delay: var(--react-delay, 0s); }
+.lb-react-confused  { animation: lb-tilt .7s ease-in-out both; animation-delay: var(--react-delay, 0s); }

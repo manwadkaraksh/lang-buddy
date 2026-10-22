@@ -2,8 +2,9 @@
 
 import { useEffect, useRef } from "react";
 import { Check } from "lucide-react";
-import { AvatarPlaceholder } from "@/components/learn/AvatarPlaceholder";
+import { isAvatarWho } from "@/components/learn/avatar/avatar-types";
 import { Bubble } from "@/components/learn/Bubble";
+import { SceneStage, type StageSpeaker } from "@/components/learn/SceneStage";
 import { German } from "@/components/learn/German";
 import { FOCUS_RING } from "@/components/learn/styles";
 import { cn } from "@/lib/utils";
@@ -25,7 +26,11 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
   const seen = state.explored[step.id] ?? [];
   const collected = new Set(step.moments.filter((m) => seen.includes(m.id)).flatMap((m) => m.collects));
   const chipIds = [...new Set(step.moments.flatMap((m) => m.collects))];
-  const speakers = [...new Set(moment.lines.map((line) => line.who))].filter((who) => who !== "narrator");
+  // Each speaker shows the mood of their first line and reacts when that bubble pops in (the bubbles are 0.6s apart).
+  const speakers: StageSpeaker[] = [];
+  moment.lines.forEach((line, i) => {
+    if (isAvatarWho(line.who) && !speakers.some((s) => s.who === line.who)) speakers.push({ who: line.who, mood: line.mood, delay: i * 0.6 });
+  });
   const isLast = index === step.moments.length - 1;
 
   function selectMoment(next: number) {
@@ -85,18 +90,7 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
         aria-labelledby={`${step.id}-tab-${index}`}
         className="grid grid-cols-1 gap-6 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]"
       >
-        {/* Backdrop slot: the SVG scene for moment.scene and moment.time replaces this panel in the visuals session. */}
-        <div data-scene={moment.scene} data-time={moment.time} className="space-y-4 rounded-lg border border-line bg-secondary/50 p-4">
-          <p className="w-fit rounded-full border border-line bg-surface px-3 py-1 text-sm font-semibold">{moment.place}</p>
-          <ul className="flex flex-wrap justify-center gap-4 py-2">
-            {speakers.map((who) => (
-              <li key={who} className="flex flex-col items-center gap-1">
-                <AvatarPlaceholder name={speakerName(who)} size={56} />
-                <span className="text-sm font-semibold">{speakerName(who)}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
+        <SceneStage scene={moment.scene} time={moment.time} place={moment.place} speakers={speakers} />
 
         <ol className="space-y-4">
           {moment.lines.map((line, i) => (

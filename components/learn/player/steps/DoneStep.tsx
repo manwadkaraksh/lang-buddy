@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { AvatarPlaceholder } from "@/components/learn/AvatarPlaceholder";
+import { Avatar } from "@/components/learn/Avatar";
 import { German } from "@/components/learn/German";
 import { LABEL } from "@/components/learn/styles";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -50,7 +50,7 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
         <ul className="flex justify-center gap-2 pt-2" aria-label="The cast">
           {cast.characters.map((character, i) => (
             <li key={character.id} className="lb-rise" style={{ "--i": i } as React.CSSProperties}>
-              <AvatarPlaceholder name={character.name} size={44} />
+              <Avatar who={character.id} mood="happy" size={48} />
             </li>
           ))}
         </ul>

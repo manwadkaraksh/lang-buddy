@@ -40,7 +40,7 @@ export function ItemsWidget({ body, stepId, ctx }: WidgetProps<"items">) {
                 <p>{item.detail}</p>
                 {item.line && (
                   <ul>
-                    <Bubble line={item.line} speaker={speakerName(item.line.who)} side="left" showEnglish={state.showEnglish} />
+                    <Bubble line={item.line} speaker={speakerName(item.line.who)} side="left" showEnglish={state.showEnglish} showAvatar />
                   </ul>
                 )}
               </div>

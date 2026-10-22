@@ -1,0 +1,291 @@
+{
+  "id": "a1-01",
+  "number": "1",
+  "module": "a1-m1",
+  "title": "Hello, Moin, Servus",
+  "goal": "Greet anyone in Germany at any time of day, and say goodbye without sounding like a robot.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "teaser": "Next time, Herr Öztürk talks fast and Maya needs her survival phrases."
+  },
+  "words": [
+    { "id": "w.moin", "de": "Moin", "en": "hello (north German, any time of day)", "pos": "phrase" },
+    { "id": "w.guten-morgen", "de": "Guten Morgen", "en": "good morning", "pos": "phrase" },
+    { "id": "w.guten-tag", "de": "Guten Tag", "en": "good day, hello", "pos": "phrase" },
+    { "id": "w.guten-abend", "de": "Guten Abend", "en": "good evening", "pos": "phrase" },
+    { "id": "w.gute-nacht", "de": "Gute Nacht", "en": "good night (a goodbye)", "pos": "phrase" },
+    { "id": "w.hallo", "de": "Hallo", "en": "hello", "pos": "phrase" },
+    { "id": "w.servus", "de": "Servus", "en": "hello and bye (south Germany, Austria)", "pos": "phrase" },
+    { "id": "w.gruess-gott", "de": "Grüß Gott", "en": "hello (south Germany, Austria)", "pos": "phrase" },
+    { "id": "w.grueezi", "de": "Grüezi", "en": "hello (Switzerland)", "pos": "phrase" },
+    { "id": "w.auf-wiedersehen", "de": "Auf Wiedersehen", "en": "goodbye", "pos": "phrase" },
+    { "id": "w.auf-wiederhoeren", "de": "Auf Wiederhören", "en": "goodbye (on the phone)", "pos": "phrase" },
+    { "id": "w.tschuess", "de": "Tschüss", "en": "bye", "pos": "phrase" },
+    { "id": "w.ciao", "de": "Ciao", "en": "bye (friends)", "pos": "phrase" },
+    { "id": "w.bis-spaeter", "de": "Bis später", "en": "see you later", "pos": "phrase" },
+    { "id": "w.bis-morgen", "de": "Bis morgen", "en": "see you tomorrow", "pos": "phrase" },
+    { "id": "w.bis-bald", "de": "Bis bald", "en": "see you soon", "pos": "phrase" },
+    { "id": "w.schoenen-tag-noch", "de": "Schönen Tag noch", "en": "have a nice day", "pos": "phrase" },
+    { "id": "w.schoenen-abend-noch", "de": "Schönen Abend noch", "en": "have a nice evening", "pos": "phrase" }
+  ],
+  "steps": [
+    { "id": "a1-01.s.cast", "type": "cast", "title": "Meet the cast" },
+    {
+      "id": "a1-01.s.scene",
+      "type": "dialogue",
+      "title": "Maya's first day",
+      "caption": "Maya just heard four different hellos in one day. Welcome to German.",
+      "moments": [
+        {
+          "id": "a1-01.scene.m1",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "Kitchen · 7:30",
+          "lines": [
+            { "id": "a1-01.scene.m1.1", "who": "jonas", "mood": "happy", "de": "Moin! Gut geschlafen?", "en": "Morning! Sleep well?" },
+            { "id": "a1-01.scene.m1.2", "who": "maya", "mood": "happy", "de": "Moin! Ja, danke.", "en": "Morning! Yes, thanks." }
+          ],
+          "collects": ["w.moin"]
+        },
+        {
+          "id": "a1-01.scene.m2",
+          "scene": "stairwell",
+          "time": "morning",
+          "place": "On the stairs · 8:15",
+          "lines": [
+            { "id": "a1-01.scene.m2.1", "who": "schulz", "mood": "neutral", "de": "Guten Morgen!", "en": "Good morning!" },
+            { "id": "a1-01.scene.m2.2", "who": "maya", "mood": "neutral", "de": "Guten Morgen!", "en": "Good morning!" }
+          ],
+          "collects": ["w.guten-morgen"]
+        },
+        {
+          "id": "a1-01.scene.m3",
+          "scene": "office",
+          "time": "day",
+          "place": "At work · 14:00",
+          "lines": [
+            { "id": "a1-01.scene.m3.1", "who": "lena", "mood": "happy", "de": "Servus, Maya!", "en": "Hi, Maya!" },
+            { "id": "a1-01.scene.m3.2", "who": "maya", "mood": "happy", "de": "Hallo, Lena!", "en": "Hello, Lena!" }
+          ],
+          "collects": ["w.servus", "w.hallo"]
+        },
+        {
+          "id": "a1-01.scene.m4",
+          "scene": "office",
+          "time": "evening",
+          "place": "Leaving work · 18:00",
+          "lines": [
+            { "id": "a1-01.scene.m4.1", "who": "lena", "mood": "happy", "de": "Tschüss, bis morgen!", "en": "Bye, see you tomorrow!" },
+            { "id": "a1-01.scene.m4.2", "who": "maya", "mood": "happy", "de": "Tschüss! Schönen Abend noch!", "en": "Bye! Have a nice evening!" }
+          ],
+          "collects": []
+        }
+      ]
+    },
+    {
+      "id": "a1-01.s.clock",
+      "type": "explore",
+      "title": "Hello and the clock",
+      "intro": "Drag the slider to see which greeting fits the time of day.",
+      "body": {
+        "widget": "timeSlider",
+        "from": 5,
+        "to": 23,
+        "bands": [
+          { "until": 11, "de": "Guten Morgen", "when": "Until about 11 am", "note": "Often shortened to Morgen!" },
+          { "until": 18, "de": "Guten Tag", "when": "About 11 am to 6 pm", "note": "Formal; shops, offices, phone calls" },
+          { "until": 23, "de": "Guten Abend", "when": "From about 6 pm", "note": "Arriving at a restaurant or party" }
+        ]
+      },
+      "fact": "Gute Nacht is only for when someone is going to bed. It's a goodbye, never a hello."
+    },
+    {
+      "id": "a1-01.s.map",
+      "type": "explore",
+      "title": "Hello and the map",
+      "intro": "Tap each pin to hear how people say hello around the German-speaking world.",
+      "body": {
+        "widget": "map",
+        "pins": [
+          {
+            "id": "a1-01.map.north",
+            "label": "North",
+            "places": "Hamburg, Bremen, Kiel",
+            "hello": "Moin",
+            "detail": "Works at midnight too; Moin moin counts as chatty.",
+            "x": 50,
+            "y": 14,
+            "line": { "id": "a1-01.map.north.line", "who": "jonas", "mood": "happy", "de": "Moin! Na, alles klar?", "en": "Morning! Hey, all good?" }
+          },
+          {
+            "id": "a1-01.map.berlin",
+            "label": "Berlin",
+            "places": "Berlin",
+            "hello": "Hallo / Guten Tag",
+            "detail": "Hallo is safe everywhere. Guten Tag fits shops and offices.",
+            "x": 70,
+            "y": 36,
+            "line": { "id": "a1-01.map.berlin.line", "who": "ozturk", "mood": "happy", "de": "Hallo, Chefin! Wie immer?", "en": "Hello, boss! The usual?" }
+          },
+          {
+            "id": "a1-01.map.south",
+            "label": "South and Austria",
+            "places": "Bavaria, Austria",
+            "hello": "Servus / Grüß Gott",
+            "detail": "Servus means both hello and bye.",
+            "x": 58,
+            "y": 72,
+            "line": { "id": "a1-01.map.south.line", "who": "lena", "mood": "happy", "de": "Servus, Maya!", "en": "Hi, Maya!" }
+          },
+          {
+            "id": "a1-01.map.switzerland",
+            "label": "Switzerland",
+            "places": "Zürich, Bern",
+            "hello": "Grüezi",
+            "detail": "Formal; Hoi or Sali with friends.",
+            "x": 28,
+            "y": 84,
+            "line": { "id": "a1-01.map.switzerland.line", "who": "narrator", "mood": "neutral", "de": "Grüezi mitenand!", "en": "Hello everyone!", "voice": "de-CH" }
+          }
+        ]
+      },
+      "fact": "A North German who says Moin moin is already being talkative. Hamburg legend says a true local saves words: one Moin is plenty."
+    },
+    {
+      "id": "a1-01.s.goodbye",
+      "type": "flipCards",
+      "title": "Saying goodbye",
+      "prompt": "Guess who each goodbye is for, then tap the card to check.",
+      "cards": [
+        { "id": "a1-01.card.auf-wiedersehen", "de": "Auf Wiedersehen", "back": "Strangers, shops, offices", "wordId": "w.auf-wiedersehen" },
+        { "id": "a1-01.card.auf-wiederhoeren", "de": "Auf Wiederhören", "back": "The phone (you hear again, not see again)", "wordId": "w.auf-wiederhoeren" },
+        { "id": "a1-01.card.tschuess", "de": "Tschüss", "back": "Almost everyone, the everyday goodbye", "wordId": "w.tschuess" },
+        { "id": "a1-01.card.ciao", "de": "Ciao", "back": "Friends", "wordId": "w.ciao" },
+        { "id": "a1-01.card.bis", "de": "Bis später / Bis morgen / Bis bald", "back": "See you later / tomorrow / soon" },
+        { "id": "a1-01.card.schoenen-tag-noch", "de": "Schönen Tag noch!", "back": "Leaving a shop: \"Have a nice day!\"", "wordId": "w.schoenen-tag-noch" },
+        { "id": "a1-01.card.gute-nacht", "de": "Gute Nacht", "back": "Only when someone is going to bed. A goodbye, never a hello.", "wordId": "w.gute-nacht" }
+      ]
+    },
+    {
+      "id": "a1-01.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-01.mistake.1",
+          "when": "7 pm, a dinner party",
+          "setup": "Maya arrives at a dinner party at 7 pm and wants to say good evening.",
+          "said": { "id": "a1-01.mistake.1.said", "who": "maya", "mood": "happy", "de": "Gute Nacht!", "en": "Good night!" },
+          "reply": { "id": "a1-01.mistake.1.reply", "who": "lena", "mood": "surprised", "de": "Gute Nacht? Schon?", "en": "Good night? Already?" },
+          "fix": "Say Guten Abend when you arrive. Gute Nacht is only for going to bed."
+        },
+        {
+          "id": "a1-01.mistake.2",
+          "when": "4 pm, the stairwell",
+          "setup": "Maya meets Frau Schulz on the stairs at 4 pm.",
+          "said": { "id": "a1-01.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Guten Morgen!", "en": "Good morning!" },
+          "reply": { "id": "a1-01.mistake.2.reply", "who": "schulz", "mood": "confused", "de": "Guten Morgen? Jetzt?", "en": "Good morning? Now?" },
+          "fix": "Guten Morgen at 4 pm sounds odd. Switch to Hallo or Guten Tag if unsure."
+        },
+        {
+          "id": "a1-01.mistake.3",
+          "when": "The Späti",
+          "setup": "Maya walks into the Späti and says nothing.",
+          "said": { "id": "a1-01.mistake.3.said", "who": "maya", "mood": "confused", "de": "…", "en": "(silence)", "stage": "(walks in, says nothing)" },
+          "reply": { "id": "a1-01.mistake.3.reply", "who": "ozturk", "mood": "surprised", "de": "Guten Tag, Chefin!", "en": "Good day, boss!" },
+          "fix": "In a small shop or a waiting room, Germans often greet the whole room. A quiet Hallo or Guten Tag is normal, not weird."
+        }
+      ]
+    },
+    {
+      "id": "a1-01.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-01.q1",
+          "q": "It's 9 am. You walk into a bakery. What do you say?",
+          "options": ["Guten Morgen!", "Guten Abend!", "Gute Nacht!", "Servus!"],
+          "answer": 0,
+          "why": "Guten Morgen! (or just Morgen!). Before 11 am, the morning greeting wins."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-01.q2",
+          "q": "It's 8 pm and you arrive at a dinner party. Guten Abend or Gute Nacht?",
+          "options": ["Guten Abend", "Gute Nacht"],
+          "answer": 0,
+          "why": "Guten Abend. Gute Nacht is only for going to bed."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-01.q3",
+          "q": "You end a phone call with a landlord. Which goodbye fits best?",
+          "options": ["Auf Wiedersehen", "Auf Wiederhören", "Ciao", "Gute Nacht"],
+          "answer": 1,
+          "why": "Auf Wiederhören. On the phone you hear, not see."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-01.q4",
+          "q": "Your colleague from Munich says Servus as she leaves. Is she saying hello or goodbye?",
+          "options": ["Hello", "Goodbye"],
+          "answer": 1,
+          "why": "Goodbye. Servus works both ways; context tells you which."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-01.q5",
+          "q": "Fill the gap: Bis ___! (see you tomorrow)",
+          "accept": ["morgen", "Bis morgen"],
+          "why": "Bis morgen!"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-01.q6",
+          "q": "You're in Hamburg at 11 pm and a stranger says Moin. Is that strange?",
+          "options": ["Yes, Moin is only a morning greeting", "No, Moin is used at any hour in the north"],
+          "answer": 1,
+          "why": "Not strange. Moin is used at any hour in the north."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-01.q7",
+          "q": "Which is the safest all-purpose casual greeting?",
+          "options": ["Grüezi", "Hallo", "Gute Nacht"],
+          "answer": 1,
+          "why": "Hallo. Grüezi is Swiss and formal; Gute Nacht is for bedtime."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-01.q8",
+          "q": "You leave a shop. Say \"Have a nice day!\" in German.",
+          "accept": ["Schönen Tag noch!", "Schönen Tag noch", "Schönen Tag!", "Schönen Tag"],
+          "why": "Schönen Tag noch!"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Go back to the scene, read it aloud twice, then retake the quiz. Greetings stick through repetition, not rules.",
+      "revisit": "a1-01.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "Check which questions you missed. Mistakes on 2 or 3 mean the goodbye cards need another look; mistakes on 4 or 6 mean the map does.",
+      "revisit": "a1-01.s.goodbye"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for real greetings. Try them on someone today."
+    }
+  ],
+  "task": {
+    "text": "Greet three different people today in German, using a different greeting each time.",
+    "checklist": ["Say a morning greeting", "Greet someone in a shop", "Greet a friend casually"]
+  }
+}

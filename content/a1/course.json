@@ -1,0 +1,79 @@
+{
+  "id": "a1",
+  "level": "A1",
+  "title": "Your A1 course",
+  "modules": [
+    {
+      "id": "a1-m1",
+      "title": "Foundations, Greetings and Numbers",
+      "subtitle": "Greet, introduce yourself, count and spell",
+      "description": "Meet people at a language café, give your phone number and spell your name at reception. By the end you can greet, introduce yourself, count to 100 and spell your name.",
+      "task": "Introduce yourself to a German speaker.",
+      "lessonIds": ["a1-01"]
+    },
+    {
+      "id": "a1-m2",
+      "title": "Sentence Structure and Core Verbs",
+      "subtitle": "Build simple sentences and questions",
+      "description": "Talk about where you live, where you work and what you do on a weekday. By the end you can build simple statements and questions and conjugate common verbs.",
+      "task": "Write five sentences about your week.",
+      "lessonIds": []
+    },
+    {
+      "id": "a1-m3",
+      "title": "Vocabulary, Descriptions and Articles",
+      "subtitle": "der, die, das, ein, kein and describing things",
+      "description": "Talk about prices and rent, describe your flat and the people in it, and introduce a colleague. By the end you can use der / die / das, ein / eine and kein, and describe things.",
+      "task": "Label 10 things in your home with their article.",
+      "lessonIds": []
+    },
+    {
+      "id": "a1-m4",
+      "title": "Time, Family and the Accusative",
+      "subtitle": "Tell the time, talk family, order food",
+      "description": "Read train times and opening hours, talk about family photos and order at a bakery. By the end you can tell the time both ways, talk about your family and order food.",
+      "task": "Order at a bakery in German.",
+      "lessonIds": []
+    },
+    {
+      "id": "a1-m5",
+      "title": "Questions, Dining and the Dative",
+      "subtitle": "Ask questions, eat out, give presents",
+      "description": "Eat out, book a table, give a birthday present and set dates and appointments. By the end you can ask W-questions, order in a restaurant and use the dative.",
+      "task": "Book a table by phone or online.",
+      "lessonIds": []
+    },
+    {
+      "id": "a1-m6",
+      "title": "Routines, Commands and Directions",
+      "subtitle": "Your day, the way and the U-Bahn",
+      "description": "Follow a normal weekday, ask the way, ride the U-Bahn and call in sick. By the end you can describe your day, give and follow directions and use transport.",
+      "task": "Plan a trip across town in German.",
+      "lessonIds": []
+    },
+    {
+      "id": "a1-m7",
+      "title": "Perfekt and Daily Life",
+      "subtitle": "Talk about the past and make plans",
+      "description": "Share weekend and holiday stories, shop at the supermarket, talk about the weather and plans, and chat with neighbours. By the end you can talk about the past, shop for food and make small talk and plans.",
+      "task": "Tell someone what you did at the weekend.",
+      "lessonIds": []
+    },
+    {
+      "id": "a1-m8",
+      "title": "Communication and Shopping",
+      "subtitle": "Write messages, compare, buy clothes",
+      "description": "Write an invitation, say what you like, buy clothes and take a taxi. By the end you can write a short message, compare and choose, and shop for clothes.",
+      "task": "Write a birthday invitation.",
+      "lessonIds": []
+    },
+    {
+      "id": "a1-m9",
+      "title": "Practical Services and Exam Preparation",
+      "subtitle": "Offices, services and Start Deutsch 1",
+      "description": "Handle phone calls, the doctor, the pharmacy, forms, the Anmeldung, the post, the bank, flat hunting, train tickets and house rules. By the end you can deal with everyday offices and services and pass the Start Deutsch 1 writing tasks.",
+      "task": "Fill in a real-looking form and write a formal email.",
+      "lessonIds": []
+    }
+  ]
+}

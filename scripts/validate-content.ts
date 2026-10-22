@@ -1,0 +1,197 @@
+/**
+ * Validates the Learn course content: parses every JSON file with its zod schema, then checks the
+ * rules zod can't express (unique ids, references, answers, speakers, shared word spelling).
+ * Prints "file › json.path: message" for each problem and exits 1 if there is any.
+ *
+ * Run: npm run content:validate
+ */
+import { readdirSync, readFileSync } from "node:fs";
+import { join, relative } from "node:path";
+import type { ZodType } from "zod";
+import { Cast, Course } from "../lib/content/course-schema";
+import { Lesson } from "../lib/content/schema";
+
+const root = process.cwd();
+const courseDir = join(root, "content", "a1");
+const lessonsDir = join(courseDir, "lessons");
+const loaderFile = join(root, "lib", "content", "load.ts");
+
+const errors: string[] = [];
+
+function fail(file: string, path: string, message: string) {
+  errors.push(`${relative(root, file).replaceAll("\\", "/")} › ${path || "(root)"}: ${message}`);
+}
+
+function formatPath(path: ReadonlyArray<PropertyKey>): string {
+  return path.reduce<string>((out, part) => (typeof part === "number" ? `${out}[${part}]` : out ? `${out}.${String(part)}` : String(part)), "");
+}
+
+function readJson(file: string): unknown {
+  try {
+    return JSON.parse(readFileSync(file, "utf-8"));
+  } catch (error) {
+    fail(file, "", `cannot read JSON (${error instanceof Error ? error.message : String(error)})`);
+    return undefined;
+  }
+}
+
+function parseWith<T>(schema: ZodType<T>, file: string): T | undefined {
+  const raw = readJson(file);
+  if (raw === undefined) return undefined;
+  const result = schema.safeParse(raw);
+  if (result.success) return result.data;
+  for (const issue of result.error.issues) fail(file, formatPath(issue.path), issue.message);
+  return undefined;
+}
+
+/** Calls visit for every object that has a string "id", with its JSON path. */
+function walkIds(node: unknown, path: string, visit: (id: string, path: string) => void) {
+  if (Array.isArray(node)) {
+    node.forEach((item, index) => walkIds(item, `${path}[${index}]`, visit));
+  } else if (node && typeof node === "object") {
+    const record = node as Record<string, unknown>;
+    if (typeof record.id === "string") visit(record.id, path);
+    for (const [key, value] of Object.entries(record)) walkIds(value, path ? `${path}.${key}` : key, visit);
+  }
+}
+
+// ---- cast and course ----
+const castFile = join(courseDir, "cast.json");
+const courseFile = join(courseDir, "course.json");
+const cast = parseWith(Cast, castFile);
+const course = parseWith(Course, courseFile);
+const castIds = new Set(cast?.characters.map((c) => c.id));
+
+// ---- lessons ----
+const lessonFiles = readdirSync(lessonsDir)
+  .filter((name) => name.endsWith(".json"))
+  .sort();
+const lessons = new Map<string, { file: string; lesson: Lesson }>();
+for (const name of lessonFiles) {
+  const file = join(lessonsDir, name);
+  const lesson = parseWith(Lesson, file);
+  if (!lesson) continue;
+  if (`${lesson.id}.json` !== name) fail(file, "id", `"${lesson.id}" must match the file name ${name}`);
+  lessons.set(lesson.id, { file, lesson });
+}
+
+// every lesson in course.json has a file, and every file is in course.json
+const listedIds = new Map<string, string>(); // lesson id -> module id
+course?.modules.forEach((module, m) => {
+  module.lessonIds.forEach((lessonId, l) => {
+    const where = `modules[${m}].lessonIds[${l}]`;
+    if (listedIds.has(lessonId)) fail(courseFile, where, `"${lessonId}" is listed twice`);
+    listedIds.set(lessonId, module.id);
+    if (!lessonFiles.includes(`${lessonId}.json`)) fail(courseFile, where, `no file content/a1/lessons/${lessonId}.json`);
+  });
+});
+if (course) {
+  for (const { file, lesson } of lessons.values()) {
+    if (!listedIds.has(lesson.id)) fail(file, "id", `"${lesson.id}" is not listed in course.json`);
+    else if (listedIds.get(lesson.id) !== lesson.module) fail(file, "module", `course.json lists it under ${listedIds.get(lesson.id)}, not ${lesson.module}`);
+  }
+}
+
+// the loader imports every lesson file
+const loaderSource = readFileSync(loaderFile, "utf-8");
+for (const name of lessonFiles) {
+  if (!loaderSource.includes(`lessons/${name}`)) fail(loaderFile, "LESSON_FILES", `${name} is not imported in lib/content/load.ts`);
+}
+
+// ids unique across the whole course (word ids are shared between lessons, so only checked per lesson)
+const seenIds = new Map<string, string>(); // id -> "file › path"
+function claimId(file: string, id: string, path: string) {
+  const here = `${relative(root, file).replaceAll("\\", "/")} › ${path}`;
+  const first = seenIds.get(id);
+  if (first) fail(file, path, `id "${id}" is already used at ${first}`);
+  else seenIds.set(id, here);
+}
+if (cast) walkIds(cast, "", (id, path) => claimId(castFile, id, path));
+if (course) walkIds(course, "", (id, path) => claimId(courseFile, id, path));
+
+const wordSpelling = new Map<string, { de: string; where: string }>();
+
+for (const { file, lesson } of lessons.values()) {
+  const raw = readJson(file) as Record<string, unknown>;
+  const { words, ...rest } = raw;
+  walkIds(rest, "", (id, path) => claimId(file, id, path));
+
+  const wordIds = new Set<string>();
+  lesson.words.forEach((word, w) => {
+    if (wordIds.has(word.id)) fail(file, `words[${w}].id`, `word id "${word.id}" is used twice in this lesson`);
+    wordIds.add(word.id);
+    const known = wordSpelling.get(word.id);
+    if (known && known.de !== word.de) fail(file, `words[${w}].de`, `"${word.id}" is "${word.de}" here but "${known.de}" in ${known.where}`);
+    else if (!known) wordSpelling.set(word.id, { de: word.de, where: relative(root, file).replaceAll("\\", "/") });
+  });
+  void words;
+
+  const stepIds = new Set(lesson.steps.map((step) => step.id));
+
+  // dependsOn and scoreBands.revisit point at real ids
+  lesson.dependsOn.forEach((dep, d) => {
+    if (!listedIds.has(dep) && !lessons.has(dep)) fail(file, `dependsOn[${d}]`, `"${dep}" is not a lesson in the course`);
+  });
+  lesson.scoreBands.forEach((band, b) => {
+    if (band.revisit && !stepIds.has(band.revisit)) fail(file, `scoreBands[${b}].revisit`, `"${band.revisit}" is not a step id in this lesson`);
+  });
+
+  // score bands start at 0 and rise
+  if (lesson.scoreBands[0].min !== 0) fail(file, "scoreBands[0].min", "the first score band must start at 0");
+  lesson.scoreBands.forEach((band, b) => {
+    if (b > 0 && band.min <= lesson.scoreBands[b - 1].min) fail(file, `scoreBands[${b}].min`, "score bands must be in ascending order");
+  });
+
+  const checkSpeaker = (who: string, path: string) => {
+    if (who !== "narrator" && !castIds.has(who as never)) fail(file, path, `speaker "${who}" is not in cast.json`);
+  };
+
+  lesson.steps.forEach((step, s) => {
+    const at = `steps[${s}]`;
+    if (step.type === "dialogue") {
+      step.moments.forEach((moment, m) => {
+        moment.lines.forEach((line, l) => checkSpeaker(line.who, `${at}.moments[${m}].lines[${l}].who`));
+        moment.collects.forEach((wordId, c) => {
+          if (!wordIds.has(wordId)) fail(file, `${at}.moments[${m}].collects[${c}]`, `"${wordId}" is not in this lesson's words`);
+        });
+      });
+    } else if (step.type === "explore") {
+      if (step.body.widget === "items") {
+        step.body.items.forEach((item, i) => {
+          if (item.who) checkSpeaker(item.who, `${at}.body.items[${i}].who`);
+          if (item.line) checkSpeaker(item.line.who, `${at}.body.items[${i}].line.who`);
+        });
+      } else if (step.body.widget === "map") {
+        step.body.pins.forEach((pin, i) => {
+          if (pin.line) checkSpeaker(pin.line.who, `${at}.body.pins[${i}].line.who`);
+        });
+      }
+    } else if (step.type === "flipCards") {
+      step.cards.forEach((card, c) => {
+        if (card.wordId && !wordIds.has(card.wordId)) fail(file, `${at}.cards[${c}].wordId`, `"${card.wordId}" is not in this lesson's words`);
+      });
+    } else if (step.type === "mistakes") {
+      step.items.forEach((item, i) => {
+        checkSpeaker(item.said.who, `${at}.items[${i}].said.who`);
+        checkSpeaker(item.reply.who, `${at}.items[${i}].reply.who`);
+      });
+    } else if (step.type === "quiz") {
+      step.questions.forEach((question, q) => {
+        const qAt = `${at}.questions[${q}]`;
+        if (question.kind === "choice") {
+          if (question.answer >= question.options.length) fail(file, `${qAt}.answer`, `answer ${question.answer} is outside the ${question.options.length} options`);
+        } else if (question.kind === "order") {
+          const n = question.tokens.length;
+          const sorted = [...question.answer].sort((a, b) => a - b);
+          if (sorted.length !== n || sorted.some((value, i) => value !== i)) fail(file, `${qAt}.answer`, `answer must use each token index 0 to ${n - 1} exactly once`);
+        }
+      });
+    }
+  });
+}
+
+if (errors.length > 0) {
+  process.stderr.write(`${errors.join("\n")}\n\n${errors.length} content error${errors.length === 1 ? "" : "s"}.\n`);
+  process.exit(1);
+}
+process.stdout.write(`Content OK: ${lessons.size} lesson${lessons.size === 1 ? "" : "s"}, ${course?.modules.length ?? 0} modules, ${cast?.characters.length ?? 0} characters.\n`);

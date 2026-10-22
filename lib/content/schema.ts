@@ -1,0 +1,85 @@
+import { z } from 'zod';
+
+// Stable ids: never renamed once live. Progress, audio and saved words depend on them.
+const Id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
+export const CharId = z.enum(['maya', 'jonas', 'schulz', 'ozturk', 'lena', 'narrator']);
+export const Mood = z.enum(['neutral', 'happy', 'confused', 'surprised']);
+export const Scene = z.enum(['kitchen', 'stairwell', 'spaeti', 'office', 'street', 'ubahn', 'bakery', 'cafe', 'waiting-room', 'park']);
+export const TimeOfDay = z.enum(['morning', 'day', 'evening', 'night']);
+
+export const Line = z.object({
+  id: Id,
+  who: CharId,
+  mood: Mood.default('neutral'),
+  de: z.string().min(1),
+  en: z.string().min(1),
+  stage: z.string().optional(),            // "(holds up a plastic bag)"
+  voice: z.string().optional(),            // one-off override, e.g. de-CH for "Grüezi mitenand!"
+});
+
+export const Word = z.object({
+  id: Id,                                  // "w.guten-morgen", shared across lessons
+  de: z.string(),
+  en: z.string(),
+  pos: z.enum(['noun', 'verb', 'adj', 'adv', 'phrase', 'number', 'other']),
+  article: z.enum(['der', 'die', 'das']).optional(),
+  plural: z.string().optional(),
+  thirdPerson: z.string().optional(),      // er/sie/es form: "fährt"
+}).refine((w) => w.pos !== 'noun' || !!w.article, { message: 'Every noun needs der, die or das' });
+
+export const Question = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('choice'), id: Id, q: z.string(), options: z.array(z.string()).min(2).max(4),
+             answer: z.number().int().min(0), why: z.string() }),
+  z.object({ kind: z.literal('order'), id: Id, q: z.string(), tokens: z.array(z.string()).min(2),
+             answer: z.array(z.number().int()), why: z.string() }),          // "Deutsch / lerne / ich"
+  z.object({ kind: z.literal('typed'), id: Id, q: z.string(), accept: z.array(z.string()).min(1), why: z.string() }),
+]);
+
+// Explore: "items" is the generic tap-to-reveal; the rest are special widgets in a small registry.
+export const ExploreBody = z.discriminatedUnion('widget', [
+  z.object({ widget: z.literal('items'), items: z.array(z.object({ id: Id, label: z.string(), de: z.string(),
+             detail: z.string(), who: CharId.optional(), line: Line.optional() })) }),
+  z.object({ widget: z.literal('table'), columns: z.array(z.string()), rows: z.array(z.array(z.string())),
+             deColumns: z.array(z.number().int()).default([0]) }),
+  z.object({ widget: z.literal('timeSlider'), from: z.number(), to: z.number(),
+             bands: z.array(z.object({ until: z.number(), de: z.string(), when: z.string(), note: z.string() })) }),
+  z.object({ widget: z.literal('map'), pins: z.array(z.object({ id: Id, label: z.string(), places: z.string(),
+             hello: z.string(), detail: z.string(), x: z.number(), y: z.number(), line: Line.optional() })) }),
+]);
+
+const base = { id: Id, title: z.string() };
+export const Step = z.discriminatedUnion('type', [
+  z.object({ ...base, type: z.literal('cast') }),
+  z.object({ ...base, type: z.literal('dialogue'), caption: z.string().optional(),
+             moments: z.array(z.object({ id: Id, scene: Scene, time: TimeOfDay, place: z.string(),
+                                         lines: z.array(Line).min(1), collects: z.array(z.string()).default([]) })).min(1) }),
+  z.object({ ...base, type: z.literal('explore'), intro: z.string().optional(), body: ExploreBody,
+             fact: z.string().optional() }),
+  z.object({ ...base, type: z.literal('flipCards'), prompt: z.string(),
+             cards: z.array(z.object({ id: Id, de: z.string(), back: z.string(), wordId: Id.optional() })) }),
+  z.object({ ...base, type: z.literal('mistakes'),
+             items: z.array(z.object({ id: Id, when: z.string(), setup: z.string(), said: Line, reply: Line, fix: z.string() })) }),
+  z.object({ ...base, type: z.literal('fact'), text: z.string() }),
+  z.object({ ...base, type: z.literal('quiz'), questions: z.array(Question).min(4).max(10) }),
+]);
+
+export const Lesson = z.object({
+  $schema: z.string().optional(),
+  id: Id,                                  // "a1-01", "a1-e1"
+  number: z.string(),                      // "1", "E1": matches the playlist
+  module: Id,                              // "a1-m1"
+  title: z.string(),
+  goal: z.string(),
+  minutes: z.number().int().min(5).max(20),
+  videoUrl: z.string().url().optional(),
+  dependsOn: z.array(Id).default([]),
+  story: z.object({ previously: z.string().optional(), teaser: z.string().optional() }),
+  words: z.array(Word),
+  steps: z.array(Step).min(3),
+  scoreBands: z.array(z.object({ min: z.number().int(), text: z.string(), revisit: Id.optional() })).min(1),
+  task: z.object({ text: z.string(), checklist: z.array(z.string()).min(1) }),   // shown on the Done screen
+});
+
+export type Lesson = z.infer<typeof Lesson>;
+export type Step = z.infer<typeof Step>;
+export type Line = z.infer<typeof Line>;

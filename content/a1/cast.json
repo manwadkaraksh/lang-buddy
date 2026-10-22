@@ -1,0 +1,44 @@
+{
+  "characters": [
+    {
+      "id": "maya",
+      "name": "Maya",
+      "role": "You, basically",
+      "bio": "New in Berlin for a new job. Keen, slightly confused.",
+      "howTheyTalk": "Learning. Makes the mistakes you'd make.",
+      "sample": { "id": "cast.maya.sample", "who": "maya", "mood": "confused", "de": "Ähm … Hallo?", "en": "Um … hello?" }
+    },
+    {
+      "id": "jonas",
+      "name": "Jonas",
+      "role": "Her flatmate",
+      "bio": "Maya's flatmate, who grew up in Hamburg.",
+      "howTheyTalk": "Very casual: Moin, Na?, Alles klar.",
+      "sample": { "id": "cast.jonas.sample", "who": "jonas", "mood": "happy", "de": "Moin! Na, alles klar?", "en": "Morning! Hey, all good?" }
+    },
+    {
+      "id": "schulz",
+      "name": "Frau Schulz",
+      "role": "The neighbour downstairs",
+      "bio": "The retired neighbour downstairs.",
+      "howTheyTalk": "Polite and formal, always Sie.",
+      "sample": { "id": "cast.schulz.sample", "who": "schulz", "mood": "neutral", "de": "Guten Tag! Wie geht es Ihnen?", "en": "Good day! How are you?" }
+    },
+    {
+      "id": "ozturk",
+      "name": "Herr Öztürk",
+      "role": "Runs the Späti",
+      "bio": "Runs the Späti (corner shop) on the street.",
+      "howTheyTalk": "Warm, chatty, calls everyone Chef or Chefin.",
+      "sample": { "id": "cast.ozturk.sample", "who": "ozturk", "mood": "happy", "de": "Hallo, Chefin! Wie immer?", "en": "Hello, boss! The usual?" }
+    },
+    {
+      "id": "lena",
+      "name": "Lena",
+      "role": "Maya's colleague",
+      "bio": "Maya's colleague, from Munich.",
+      "howTheyTalk": "Says Servus and loves explaining German rules.",
+      "sample": { "id": "cast.lena.sample", "who": "lena", "mood": "happy", "de": "Servus! Also, die Regel ist …", "en": "Hi! So, the rule is …" }
+    }
+  ]
+}

@@ -80,9 +80,10 @@ describe("the dialogue", () => {
     expect(html).toContain("Maya, happy");
   });
 
-  it("shows the cast as avatars on the first step", () => {
+  it("shows the five people Lesson 1 introduces as avatars on the first step, and not Sophie", () => {
     const html = renderToStaticMarkup(createElement(LessonPlayer, { lesson, cast, initialStep: 0 }));
-    for (const character of cast.characters) expect(html).toContain(character.name);
+    for (const character of cast.characters.filter((c) => c.introducedIn === "a1-01")) expect(html).toContain(character.name);
+    expect(html).not.toContain("Sophie");
     expect(html).toContain("lb-avatar");
   });
 });

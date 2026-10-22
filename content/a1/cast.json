@@ -6,7 +6,14 @@
       "role": "You, basically",
       "bio": "New in Berlin for a new job. Keen, slightly confused.",
       "howTheyTalk": "Learning. Makes the mistakes you'd make.",
-      "sample": { "id": "cast.maya.sample", "who": "maya", "mood": "confused", "de": "Ähm … Hallo?", "en": "Um … hello?" }
+      "sample": {
+        "id": "cast.maya.sample",
+        "who": "maya",
+        "mood": "confused",
+        "de": "Ähm … Hallo?",
+        "en": "Um … hello?"
+      },
+      "introducedIn": "a1-01"
     },
     {
       "id": "jonas",
@@ -14,7 +21,14 @@
       "role": "Her flatmate",
       "bio": "Maya's flatmate, who grew up in Hamburg.",
       "howTheyTalk": "Very casual: Moin, Na?, Alles klar.",
-      "sample": { "id": "cast.jonas.sample", "who": "jonas", "mood": "happy", "de": "Moin! Na, alles klar?", "en": "Morning! Hey, all good?" }
+      "sample": {
+        "id": "cast.jonas.sample",
+        "who": "jonas",
+        "mood": "happy",
+        "de": "Moin! Na, alles klar?",
+        "en": "Morning! Hey, all good?"
+      },
+      "introducedIn": "a1-01"
     },
     {
       "id": "schulz",
@@ -22,7 +36,14 @@
       "role": "The neighbour downstairs",
       "bio": "The retired neighbour downstairs.",
       "howTheyTalk": "Polite and formal, always Sie.",
-      "sample": { "id": "cast.schulz.sample", "who": "schulz", "mood": "neutral", "de": "Guten Tag! Wie geht es Ihnen?", "en": "Good day! How are you?" }
+      "sample": {
+        "id": "cast.schulz.sample",
+        "who": "schulz",
+        "mood": "neutral",
+        "de": "Guten Tag! Wie geht es Ihnen?",
+        "en": "Good day! How are you?"
+      },
+      "introducedIn": "a1-01"
     },
     {
       "id": "ozturk",
@@ -30,7 +51,14 @@
       "role": "Runs the Späti",
       "bio": "Runs the Späti (corner shop) on the street.",
       "howTheyTalk": "Warm, chatty, calls everyone Chef or Chefin.",
-      "sample": { "id": "cast.ozturk.sample", "who": "ozturk", "mood": "happy", "de": "Hallo, Chefin! Wie immer?", "en": "Hello, boss! The usual?" }
+      "sample": {
+        "id": "cast.ozturk.sample",
+        "who": "ozturk",
+        "mood": "happy",
+        "de": "Hallo, Chefin! Wie immer?",
+        "en": "Hello, boss! The usual?"
+      },
+      "introducedIn": "a1-01"
     },
     {
       "id": "lena",
@@ -38,7 +66,29 @@
       "role": "Maya's colleague",
       "bio": "Maya's colleague, from Munich.",
       "howTheyTalk": "Says Servus and loves explaining German rules.",
-      "sample": { "id": "cast.lena.sample", "who": "lena", "mood": "happy", "de": "Servus! Also, die Regel ist …", "en": "Hi! So, the rule is …" }
+      "sample": {
+        "id": "cast.lena.sample",
+        "who": "lena",
+        "mood": "happy",
+        "de": "Servus! Also, die Regel ist …",
+        "en": "Hi! So, the rule is …"
+      },
+      "introducedIn": "a1-01"
+    },
+    {
+      "id": "sophie",
+      "name": "Sophie",
+      "role": "Maya's sister",
+      "bio": "Maya's younger sister, a student in Leeds. Mostly on video calls and voice notes until she visits.",
+      "howTheyTalk": "Mostly English with a few German words she is proud of. Teases Maya.",
+      "sample": {
+        "id": "cast.sophie.sample",
+        "who": "sophie",
+        "mood": "happy",
+        "de": "Wie bitte? Langsamer, Maya!",
+        "en": "Pardon? Slower, Maya!"
+      },
+      "introducedIn": "a1-11"
     }
   ]
 }

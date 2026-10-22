@@ -4,7 +4,7 @@ import { Line } from "./schema";
 // Companion to schema.ts: the shapes of cast.json and course.json (lessons live in schema.ts).
 const Id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
 
-export const CastCharId = z.enum(["maya", "jonas", "schulz", "ozturk", "lena"]);
+export const CastCharId = z.enum(["maya", "jonas", "schulz", "ozturk", "lena", "sophie"]);
 
 export const Character = z.object({
   id: CastCharId,
@@ -13,6 +13,7 @@ export const Character = z.object({
   bio: z.string(), // who they are
   howTheyTalk: z.string(),
   sample: Line, // sample line in German and English
+  introducedIn: Id, // the lesson whose "Meet the cast" step introduces them, e.g. "a1-01"
 });
 
 export const Cast = z.object({

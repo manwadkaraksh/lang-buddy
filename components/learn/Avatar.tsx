@@ -7,7 +7,7 @@ export const MIN_AVATAR_SIZE = 24;
 export const MAX_AVATAR_SIZE = 400;
 
 // Spreads the idle bob and blink, so a group of avatars never moves in step.
-const PHASE: Record<AvatarWho, number> = { maya: 0, jonas: 0.9, schulz: 1.7, ozturk: 2.4, lena: 3.1 };
+const PHASE: Record<AvatarWho, number> = { maya: 0, jonas: 0.9, schulz: 1.7, ozturk: 2.4, lena: 3.1, sophie: 3.8 };
 
 /**
  * One of the five characters as a round SVG avatar. Each has their own head, hair, skin and clothes; all share the

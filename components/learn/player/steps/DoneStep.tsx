@@ -5,6 +5,7 @@ import { Avatar } from "@/components/learn/Avatar";
 import { German } from "@/components/learn/German";
 import { LABEL } from "@/components/learn/styles";
 import { Button, buttonVariants } from "@/components/ui/button";
+import { lessonSpeakers } from "@/lib/content/lesson-speakers";
 import { allQuestions } from "@/lib/content/player-reducer";
 import { isCorrect } from "@/lib/content/check-answer";
 import { scoreMessage } from "@/lib/content/score-tone";
@@ -29,6 +30,7 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
   const band = [...lesson.scoreBands].sort((a, b) => b.min - a.min).find((b) => score >= b.min) ?? lesson.scoreBands[0];
   const revisit = band.revisit ? lesson.steps.findIndex((s) => s.id === band.revisit) : -1;
   const tone = scoreMessage(score, questions.length);
+  const todaysCast = lessonSpeakers(lesson).flatMap((who) => cast.characters.find((c) => c.id === who) ?? []);
 
   return (
     <div className="relative space-y-8">
@@ -47,8 +49,8 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
         <h1 ref={headingRef} tabIndex={-1} className="text-title-lg outline-none">
           <German>{tone.heading}</German>
         </h1>
-        <ul className="flex justify-center gap-2 pt-2" aria-label="The cast">
-          {cast.characters.map((character, i) => (
+        <ul className="flex justify-center gap-2 pt-2" aria-label="In this lesson">
+          {todaysCast.map((character, i) => (
             <li key={character.id} className="lb-rise" style={{ "--i": i } as React.CSSProperties}>
               <Avatar who={character.id} mood="happy" size={48} />
             </li>

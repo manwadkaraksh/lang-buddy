@@ -9,24 +9,28 @@ import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
 import type { StepProps } from "../player-types";
 
-/** Meet the five characters: tap each one for who they are, how they talk and a sample line. Never gated. */
+/** Meet the people this lesson introduces (the five in Lesson 1): tap each one for who they are, how they talk and a sample line. Never gated. */
 export function CastStep({ step, ctx }: StepProps<"cast">) {
-  const { cast, state, dispatch } = ctx;
+  const { lesson, state, dispatch } = ctx;
+  // "Meet the cast" shows only the people this lesson introduces: five in Lesson 1, Sophie alone in the lesson she first appears.
+  const characters = ctx.cast.characters.filter((c) => c.introducedIn === lesson.id);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const met = state.explored[step.id] ?? [];
-  const selected = cast.characters.find((c) => c.id === selectedId);
+  const selected = characters.find((c) => c.id === selectedId);
+  const isFirstMeeting = characters.some((c) => c.id === "maya");
 
   return (
     <div className="space-y-6">
       <StepHeader eyebrow="Before we start" title={step.title} headingRef={ctx.headingRef}>
         <p className="text-ink-2">
-          Every lesson follows Maya, who has just moved to Berlin for a new job. You&rsquo;ll meet these people again and again. Tap
-          someone to say hello.
+          {isFirstMeeting
+            ? "Every lesson follows Maya, who has just moved to Berlin for a new job. You'll meet these people again and again. Tap someone to say hello."
+            : "Someone new joins the story. Tap to say hello."}
         </p>
       </StepHeader>
 
-      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-        {cast.characters.map((character) => {
+      <ul className={cn("grid grid-cols-2 gap-3 sm:grid-cols-3", characters.length === 5 && "lg:grid-cols-5")}>
+        {characters.map((character) => {
           const isSelected = character.id === selectedId;
           const isMet = met.includes(character.id);
           return (
@@ -85,7 +89,7 @@ export function CastStep({ step, ctx }: StepProps<"cast">) {
       </section>
 
       <p className="text-sm text-ink-2">
-        You&rsquo;ve met {met.length} of {cast.characters.length}. You can always meet the rest later.
+        You&rsquo;ve met {met.length} of {characters.length}. You can always meet the rest later.
       </p>
     </div>
   );

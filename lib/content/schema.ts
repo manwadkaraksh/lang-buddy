@@ -2,7 +2,7 @@ import { z } from 'zod';
 
 // Stable ids: never renamed once live. Progress, audio and saved words depend on them.
 const Id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
-export const CharId = z.enum(['maya', 'jonas', 'schulz', 'ozturk', 'lena', 'narrator']);
+export const CharId = z.enum(['maya', 'jonas', 'schulz', 'ozturk', 'lena', 'sophie', 'narrator']);
 export const Mood = z.enum(['neutral', 'happy', 'confused', 'surprised']);
 export const Scene = z.enum(['kitchen', 'stairwell', 'spaeti', 'office', 'street', 'ubahn', 'bakery', 'cafe', 'waiting-room', 'park']);
 export const TimeOfDay = z.enum(['morning', 'day', 'evening', 'night']);

@@ -6,7 +6,7 @@ export type Mood = z.infer<typeof MoodSchema>;
 export type AvatarWho = z.infer<typeof CastCharId>;
 
 export const MOODS: Mood[] = ["neutral", "happy", "confused", "surprised"];
-export const AVATAR_WHO: AvatarWho[] = ["maya", "jonas", "schulz", "ozturk", "lena"];
+export const AVATAR_WHO: AvatarWho[] = ["maya", "jonas", "schulz", "ozturk", "lena", "sophie"];
 
 /** True for the five cast members; the narrator has no avatar. */
 export function isAvatarWho(who: string): who is AvatarWho {

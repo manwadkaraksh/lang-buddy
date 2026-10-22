@@ -114,4 +114,20 @@ export const AVATAR_LOOKS: Record<AvatarWho, AvatarLook> = {
       </>
     ),
   },
+  sophie: {
+    name: "Sophie",
+    background: "av-bg-sophie",
+    head: { rx: 16.5, ry: 18.5, skin: "av-skin-sophie" },
+    // Long chestnut hair worn down, side-parted: Maya's younger sister, but nothing like Maya's bob.
+    hairBack: <path d="M30 44 Q28 22 50 21 Q72 22 70 44 L73 72 Q62 76 58 64 L42 64 Q38 76 27 72 Z" style={fill("av-hair-sophie")} />,
+    body: (
+      <>
+        <path d={SHOULDERS} style={fill("av-top-sophie")} />
+        <Neck skin="av-skin-sophie" />
+        <path d="M40 69 Q50 79 60 69" style={line("av-top-sophie-2", 2)} />
+        <path d="M45 76 L45 88 M55 76 L55 88" style={line("av-top-sophie-2", 1.4)} />
+      </>
+    ),
+    hairFront: <path d="M32 43 Q33 24 52 23 Q69 24 68 41 Q58 28 44 34 Q36 37 32 43 Z" style={fill("av-hair-sophie")} />,
+  },
 };

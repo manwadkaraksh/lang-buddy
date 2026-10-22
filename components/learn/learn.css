@@ -50,10 +50,12 @@
   --av-skin-schulz: #efcfb8;
   --av-skin-ozturk: #c98f62;
   --av-skin-lena: #f5cdb0;
+  --av-skin-sophie: #f1c4a3;
   --av-hair-maya: #4a2f27;
   --av-hair-schulz: #cdc7c0;
   --av-hair-ozturk: #2b1d17;
   --av-hair-lena: #efc65a;
+  --av-hair-sophie: #8a4b38;
   --av-top-maya: #e8b530;
   --av-top-jonas: #55616f;
   --av-top-jonas-2: #46505c;
@@ -64,12 +66,15 @@
   --av-top-ozturk: #b87a4b;
   --av-apron: #f7f3ea;
   --av-top-lena: #e88bb4;
+  --av-top-sophie: #4ba3a8;
+  --av-top-sophie-2: #3a8a8f;
   --av-scrunchie: #d9548f;
   --av-bg-maya: #fbebc8;
   --av-bg-jonas: #fbe0d4;
   --av-bg-schulz: #e8e3f7;
   --av-bg-ozturk: #f0ddcb;
   --av-bg-lena: #fbdde8;
+  --av-bg-sophie: #d9eeee;
 
   --bd-wood: #c9ae86;
   --bd-wood-2: #b4976c;
@@ -86,6 +91,7 @@
   --av-bg-schulz: #38324d;
   --av-bg-ozturk: #4a382b;
   --av-bg-lena: #4d2f3b;
+  --av-bg-sophie: #25413f;
   --bd-wood: #8a7452;
   --bd-wood-2: #6f5b3f;
   --bd-metal: #6c737a;

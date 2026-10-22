@@ -13,7 +13,7 @@ Product requirements for the first version of a German learning web app. This fi
 - Commit to git after each working step with a clear message.
 - Keep this PRD and the code in sync: any decision or behaviour change updates the PRD in the same step.
 - Prefer simple, readable code over clever code. Keep files small.
-- Write tests for the logic that matters most: the quiz selection logic, the lesson converter and the lesson schema validation. Add Playwright smoke tests for sign-in, a lesson and a quiz.
+- Write tests for the logic that matters most: the quiz selection logic, the lesson content validator and the lesson player's answer checking and state. Add Playwright smoke tests for sign-in, a lesson and a quiz.
 - Treat this as portfolio-quality work: GitHub Actions CI (lint, type-check, tests) on every push, accessible components, good Lighthouse scores, and a clear README.
 
 ## 1. Product summary
@@ -84,7 +84,6 @@ Put all Claude calls in one module, `lib/ai/`, with one function per job, so mod
 | Quiz question writing (wrong options, explanations and fill-in-the-blank sentences) | `claude-haiku-5-5` | Structured output (JSON schema), one call per quiz |
 | Translator | `claude-haiku-5-5` | Structured output: status, the translation, up to 6 words worth learning, and one grammar hint |
 | Note condenser (shortens a long reply saved as a note) | `claude-haiku-5-5` | Plain text, same language and format as the reply |
-| Lesson converter (quiz parsing, build-time only) | `claude-haiku-5-5` | Structured output |
 | Chat topic tagging (6.2) | `claude-haiku-5-5` | Structured output: one topic or none |
 
 Rules:
@@ -123,15 +122,12 @@ What a learner keeps asking the tutor about is evidence of what they find hard, 
 
 ## 7. Data model
 
-All user-owned tables have `user_id` referencing `auth.users`, Row Level Security enabled, and policies so users can only read and write their own rows. Content tables (`modules`, `lessons`, `lesson_items`, system rows in `notes`, `dictionary_entries`) are readable by any signed-in user and writable only with the secret key.
+All user-owned tables have `user_id` referencing `auth.users`, Row Level Security enabled, and policies so users can only read and write their own rows. Content tables (system rows in `notes`, `dictionary_entries`; the course itself is JSON in the repo, see 8.9) are readable by any signed-in user and writable only with the secret key.
 
 | Table | Purpose | Key columns |
 | --- | --- | --- |
 | `profiles` | One per learner | `id` (= auth user id), `display_name`, `native_language` ('en'), `target_language` ('de'), `level` ('A1'), `daily_goal_minutes`, `created_at` |
-| `modules` | Course modules | `id`, `language`, `level`, `number`, `title`, `summary` |
-| `lessons` | Lessons | `id` (e.g. `a1-m01-l01`), `module_id`, `number`, `title`, `goal`, `blocks` (jsonb), `updated_at` |
-| `lesson_items` | Vocabulary and key sentences per lesson | `id`, `lesson_id`, `german`, `article`, `plural`, `english`, `example`, `audio_path` |
-| `lesson_progress` | Progress per learner per lesson | `user_id`, `lesson_id`, `current_block`, `quiz_score`, `completed_at` |
+| `lesson_progress` | Progress per learner per lesson (not built yet; lessons themselves are JSON files, not tables) | `user_id`, `lesson_id` (e.g. `a1-01`), `status` (started, completed), `last_step_id` (a step id, so a content fix never sends a learner to the wrong step), `score`, `best_score`, `answers` (jsonb by question id), `tasks_done`, `started_at`, `completed_at` |
 | `words` | The learner's Wortschatz | `id`, `user_id`, `entry_id` (the dictionary entry it was copied from), `german` (the spelling tapped), `lemma`, `article`, `plural`, `part_of_speech`, `english`, `example`, `source` ('chat', 'lesson', 'dictionary', 'translator'), `created_at`; one row per learner, lemma and part of speech |
 | `reviews` | FSRS schedule per saved word | `word_id`, `user_id`, FSRS card fields (`due`, `stability`, `difficulty`, `elapsed_days`, `scheduled_days`, `learning_steps`, `reps`, `lapses`, `state`, `last_review`) |
 | `notes` | System and personal notes | `id`, `owner_id` (null = system note), `title`, `rule`, `body` (markdown), `examples` (jsonb), `exceptions`, `topic`, `level`, `tags` (text[]), `source` ('system', 'chat', 'lesson', 'manual'), `lesson_id`, `seed_key` (stable key of a system note, used by the seed script), `search` (tsvector, generated), `created_at`, `updated_at` |
@@ -250,16 +246,18 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - **Done when:** a learner with at least 4 saved words can finish a quiz, and words answered wrong come back sooner.
 
 ### 8.9 A1 course (lessons)
-- Source content: the German A1 Course Path doc, 9 modules and 70 lessons, exported as one Markdown file per module into `content/source/de-a1/module-01.md` to `module-09.md`.
-- Each lesson in the source has: a heading "Lesson N: Title", a line with the playlist position and a Goal, a Scene (dialogue table), a language explanation section (text, tables and bold rule paragraphs), More examples, Watch out, Fun fact, Quiz (8 questions), Answers and explanations, How did you do?, and a Real-world task.
-- **Converter script** (`scripts/convert-lessons.ts`): splits each module file by lesson and section headings, turns each section into a block, and uses Claude (structured output) only to turn each quiz and its answers into question objects. Output: one JSON file per lesson in `content/lessons/de-a1/`.
-- **Lesson schema** (zod) with block types: `header`, `scene` (lines with speaker, German, English), `explanation` (markdown), `table` (title, columns, rows), `examples` (German, English), `watch_out` (items, each optionally linked to a note id), `fun_fact`, `quiz` (questions with kind, prompt, options, answer, explanation), `result` (score bands and messages), `task`. The converter fails with a clear message if a lesson doesn't match.
-- **Seed script** (`scripts/seed.ts`): upserts modules, lessons, lesson items and system notes into Supabase using the secret key. Safe to run again.
-- **Course map screen:** modules as chapters, lessons as a path with a progress ring each, and "Continue where you left off".
-- **Lesson player screen:** one block per step with Back and Continue, a progress bar, and a drawer listing all lessons so learners can jump anywhere. One React component per block type, chosen by a `LessonPlayer` component.
-- Scene lines and examples have play buttons. Every German word is tappable (8.3).
-- The quiz block is interactive: one question at a time, instant feedback with the explanation, score saved in `lesson_progress`.
-- **Done when:** all 70 lessons convert and validate, and a learner can complete Lesson 1 of Module 1 end to end with progress saved.
+- **Source content:** the German A1 course plan (9 modules, 70 lessons) as Markdown in `content/source/de-a1/`. It is the source to convert from, not something the app reads.
+- **Lessons are JSON files in the repo, not database rows.** `content/a1/cast.json` (the five characters), `content/a1/course.json` (9 modules, with title, subtitle, description, real-world task and the lesson ids in order) and one `content/a1/lessons/a1-XX.json` per lesson (extras are `a1-e1` to `a1-e5`). They are imported at build time and parsed with zod (`lib/content/schema.ts` for lessons, `lib/content/course-schema.ts` for cast and course; `lib/content/load.ts` is server-only and offers `getCourse`, `getCast`, `getLesson`, `getAllLessonIds`). Supabase holds only learner progress. Lessons are converted from the source with Claude in VS Code, one module at a time, with Lesson 1 as the reference; there is no converter script or content seed.
+- **Stable ids** on every lesson, step, moment, line, word, card and question (for example `a1-01.scene.m1.1`, `a1-01.q3`). They are never renamed once live, because progress, saved words and audio depend on them.
+- **One shape for every lesson:** a lesson has a goal, minutes, `story.previously` and `story.teaser`, `words`, `steps`, `scoreBands` and a real-world `task`. Step types: `cast`, `dialogue` (moments with scene, time of day and lines with a speaker and mood), `explore` (items, table, timeSlider or map widgets), `flipCards`, `mistakes`, `fact`, `quiz` (choice, order or typed questions). If a lesson needs something the types cannot express, rewrite the content first; build a new widget only when several lessons need it.
+- **Validation:** `npm run content:validate` parses every file and checks that ids are unique across the course, every lesson in `course.json` has a file and the other way round (and is imported in `load.ts`), `dependsOn` and `scoreBands.revisit` point at real ids, choice answers are within the options, order answers use every token once, score bands start at 0, every speaker is in the cast (or the narrator), and a word id always has the same German. Each error prints the file and JSON path; the exit code is 1 on failure.
+- **Lesson player** (`/learn/[lessonId]`, built): full screen with no app navigation. A top bar with a close button back to `/learn`, "Lesson N · title", "Step n of N · step name", an animations on/off switch and a segmented progress bar. One step at a time, sliding in from the right. The footer has a quiet Back and the one filled Continue, whose label changes ("Start the story", "Next moment", "Start the quiz", "Next question", "See my results"), and a short hint. Continue is disabled only while a quiz question is unanswered; exploring never blocks. A typed registry maps each step type and each explore widget to a component, so a missing one is a type error. All state (step, opened items, quiz answers, English on or off, motion) is one reducer (`lib/content/player-reducer.ts`); nothing is saved yet.
+- **Steps:** *Meet the cast* (tap each character; "You've met 2 of 5"). *Scene* (moment tabs, bubbles that pop in one by one, a Show English checkbox, the phrases collected so far). *Explore* (a time slider that highlights the greeting that fits, a map with tappable pins, tables, or tap-to-reveal items, plus an optional "Good to know" note). *Flip cards* (3D flip, German on the front, "Use it with" on the back). *Watch out* (tap a scene: what was said, the reply, then the fix a moment later). *Quiz* (one question at a time, answers lock). *Done* (the score, a tone message, the lesson's own score-band advice with a "Revisit" button, the real-world task as a checklist, the next lesson's teaser; Back to course, Retake the quiz, Replay the scene). **The tone follows the share of questions right** (`lib/content/score-tone.ts`): under 50% is *motivating* ("Weiter so!", "Every learner starts here… You'll get there."), 50% to under 85% is *encouraging* ("Gut gemacht!", "Good progress… a quick look at the ones you missed will lock them in."), 85% and up is *praising* ("Super gemacht!", "Excellent work!…"). For an 8-question quiz that is 0 to 3, 4 to 6 and 7 to 8. The tone is the same for every lesson; the score bands stay lesson-specific advice (which step to revisit).
+- **The lesson quiz looks and sounds like the Practice quiz (8.8):** feedback sits inside the card under the question with no pop-up; "Richtig!" with a check or "Falsch" with an X; the right option green with a check, a wrong pick red with an X and a gentle shake; the explanation always shown; the answer written out for typed and order questions. Typed answers ignore capitals, extra spaces and a closing `!`, `.` or `?`, but umlauts and ß must be right. After an answer, focus moves to Continue. A row of dots shows which questions were right or wrong.
+- **Accessibility:** focus moves to the step heading when the step changes; one polite live region announces quiz feedback; German text has `lang="de"`; targets are at least 44px; map pins and flip cards are real buttons with names; every animation is CSS-only and is switched off by `prefers-reduced-motion` and by the player's own switch.
+- **Not built yet:** avatars with moods and scene backdrops (the scene shows initials and a place label), audio (listen buttons are visible but disabled until Milestone 5), the course map at `/learn` (still "Coming soon"), saving progress and words, and tappable German words inside lessons. `/dev/lessons` and `/dev/lessons/[id]` (a step picker) exist for checking converted lessons and return 404 in production.
+- Scene lines and examples will have play buttons (8.10). Every German word will be tappable (8.3) once lessons save words.
+- **Done when:** all 70 lessons validate, and a learner can complete Lesson 1 of Module 1 end to end with progress saved.
 
 ### 8.10 Audio: listening
 - A play button on words, example sentences, scene lines and note examples.
@@ -370,7 +368,7 @@ Calm, friendly, modern, mobile first, light and dark mode. shadcn/ui components 
 1. **Foundations:** create the Next.js project (starting from Supabase's official template, `npx create-next-app -e with-supabase`, is fine), Tailwind, shadcn/ui, Supabase client setup, auth screens, profile, layout and navigation, first Supabase migration, deploy to Vercel.
 2. **Ask (chat), Word Collector, Collection (Words and Notes), dictionary, translator:** sections 8.2 to 8.7 (personal notes and chat suggestions; more curated notes come in milestone 4).
 3. **Quizzes and progress:** sections 8.8 and 8.12, plus chat topic tagging and the shared weak-topic ranking (6.2), and feeding the top two weak topics into the tutor's system prompt (section 6).
-4. **Course and curated notes:** section 8.9 (converter, schema, seed, course map, lesson player; start with Module 1, then the rest) and the system notes in 8.7.
+4. **Course and curated notes:** section 8.9 (content schema and validator, lesson player, course map; start with Module 1, then the rest) and the system notes in 8.7.
 5. **Audio:** sections 8.10 and 8.11.
 
 Stop for review after each milestone.

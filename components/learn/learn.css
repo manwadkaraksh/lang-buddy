@@ -1,0 +1,38 @@
+/* Lesson player motion. CSS keyframes only. Lessons carry no animation code: components pick a class from the data. */
+
+@keyframes lb-slide-in { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+@keyframes lb-pop      { 0% { opacity: 0; transform: scale(.85); } 70% { transform: scale(1.04); } 100% { opacity: 1; transform: none; } }
+@keyframes lb-shake    { 0%, 100% { transform: none; } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@keyframes lb-fade-up  { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes lb-rise     { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: none; } }
+@keyframes lb-confetti {
+  0%   { opacity: 1; transform: translate3d(0, -12vh, 0) rotate(0deg); }
+  100% { opacity: 0; transform: translate3d(var(--drift, 0px), 70vh, 0) rotate(var(--turn, 360deg)); }
+}
+
+.lb-step   { animation: lb-slide-in .38s ease-out both; }
+.lb-bubble { animation: lb-pop .35s ease-out both; animation-delay: calc(var(--i, 0) * .6s); }
+.lb-fix    { animation: lb-fade-up .35s ease-out both; animation-delay: .6s; }
+.lb-reply  { animation: lb-pop .35s ease-out both; }
+.lb-wrong  { animation: lb-shake .35s ease-in-out; }
+.lb-rise   { animation: lb-rise 1.2s ease-out both; animation-delay: calc(var(--i, 0) * .12s); }
+.lb-confetti { animation: lb-confetti 2.8s ease-in forwards; animation-delay: var(--delay, 0s); }
+
+/* Flip card: both faces share one grid cell, so the card is as tall as the taller face. */
+.lb-flip       { perspective: 900px; }
+.lb-flip-inner { display: grid; transform-style: preserve-3d; transition: transform .5s ease-in-out; }
+.lb-flip-inner > * { grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.lb-flip-back  { transform: rotateY(180deg); }
+.lb-flip[data-flipped="true"] .lb-flip-inner { transform: rotateY(180deg); }
+
+/* One switch for everything: the OS setting or the player's own toggle. */
+@media (prefers-reduced-motion: reduce) {
+  .lb-player *, .lb-player *::before, .lb-player *::after { animation: none !important; transition: none !important; }
+}
+.lb-player[data-motion="off"] *, .lb-player[data-motion="off"] *::before, .lb-player[data-motion="off"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+/* Without motion, confetti would sit frozen on the screen: hide it. */
+.lb-player[data-motion="off"] .lb-confetti { display: none; }
+@media (prefers-reduced-motion: reduce) { .lb-player .lb-confetti { display: none; } }

@@ -1,0 +1,629 @@
+{
+  "id": "a1-33",
+  "number": "33",
+  "module": "a1-m5",
+  "title": "Dates and floors",
+  "goal": "Say dates, birthdays and which floor you live on.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya met Jonas's mum.",
+    "teaser": "Öztürk is curious about Maya."
+  },
+  "words": [
+    {
+      "id": "w.erste",
+      "de": "erste",
+      "en": "first",
+      "pos": "adj"
+    },
+    {
+      "id": "w.zweite",
+      "de": "zweite",
+      "en": "second",
+      "pos": "adj"
+    },
+    {
+      "id": "w.dritte",
+      "de": "dritte",
+      "en": "third",
+      "pos": "adj"
+    },
+    {
+      "id": "w.vierte",
+      "de": "vierte",
+      "en": "fourth",
+      "pos": "adj"
+    },
+    {
+      "id": "w.fuenfte",
+      "de": "fünfte",
+      "en": "fifth",
+      "pos": "adj"
+    },
+    {
+      "id": "w.siebte",
+      "de": "siebte",
+      "en": "seventh",
+      "pos": "adj"
+    },
+    {
+      "id": "w.achte",
+      "de": "achte",
+      "en": "eighth",
+      "pos": "adj"
+    },
+    {
+      "id": "w.zwanzigste",
+      "de": "zwanzigste",
+      "en": "twentieth",
+      "pos": "adj"
+    },
+    {
+      "id": "w.geburtstag",
+      "de": "Geburtstag",
+      "en": "birthday",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Geburtstage"
+    },
+    {
+      "id": "w.stock",
+      "de": "Stock",
+      "en": "floor (storey)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Stockwerke"
+    },
+    {
+      "id": "w.erdgeschoss",
+      "de": "Erdgeschoss",
+      "en": "ground floor",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Erdgeschosse"
+    },
+    {
+      "id": "w.keller",
+      "de": "Keller",
+      "en": "basement",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Keller"
+    },
+    {
+      "id": "w.dachgeschoss",
+      "de": "Dachgeschoss",
+      "en": "attic floor",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Dachgeschosse"
+    },
+    {
+      "id": "w.aufzug",
+      "de": "Aufzug",
+      "en": "lift",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Aufzüge"
+    },
+    {
+      "id": "w.oktober",
+      "de": "Oktober",
+      "en": "October",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.november",
+      "de": "November",
+      "en": "November",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.wann-hast-du-geburtstag",
+      "de": "Wann hast du Geburtstag?",
+      "en": "When's your birthday?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.der-wievielte-ist-heute",
+      "de": "Der Wievielte ist heute?",
+      "en": "What's the date today?",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-33.s.scene",
+      "type": "dialogue",
+      "title": "Lena plans Maya's birthday",
+      "caption": "Listen for am dritten November, der zwanzigste Oktober and im vierten Stock.",
+      "moments": [
+        {
+          "id": "a1-33.scene.m1",
+          "scene": "cafe",
+          "time": "day",
+          "place": "Birthday plans · 12:30",
+          "lines": [
+            {
+              "id": "a1-33.scene.m1.1",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Wann hast du Geburtstag?",
+              "en": "When's your birthday?"
+            },
+            {
+              "id": "a1-33.scene.m1.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Am dritten November.",
+              "en": "On the third of November."
+            },
+            {
+              "id": "a1-33.scene.m1.3",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Und der Wievielte ist heute?",
+              "en": "And what's the date today?"
+            },
+            {
+              "id": "a1-33.scene.m1.4",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Heute ist der zwanzigste Oktober.",
+              "en": "Today is the twentieth of October."
+            }
+          ],
+          "collects": [
+            "w.wann-hast-du-geburtstag",
+            "w.der-wievielte-ist-heute",
+            "w.dritte",
+            "w.zwanzigste"
+          ]
+        },
+        {
+          "id": "a1-33.scene.m2",
+          "scene": "cafe",
+          "time": "day",
+          "place": "The fourth floor · 12:33",
+          "lines": [
+            {
+              "id": "a1-33.scene.m2.1",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Perfekt, zwei Wochen! Party bei dir?",
+              "en": "Perfect, two weeks! Party at yours?"
+            },
+            {
+              "id": "a1-33.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Klar. Ich wohne im vierten Stock, ohne Aufzug.",
+              "en": "Sure. I live on the fourth floor, no lift."
+            },
+            {
+              "id": "a1-33.scene.m2.3",
+              "who": "lena",
+              "mood": "surprised",
+              "de": "Dann bringe ich keine schweren Getränke.",
+              "en": "Then I won't bring heavy drinks."
+            }
+          ],
+          "collects": [
+            "w.vierte",
+            "w.stock",
+            "w.aufzug"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-33.s.ordinals",
+      "type": "explore",
+      "title": "First, second, third",
+      "intro": "Rule: 1 to 19 add -te, from 20 add -ste. Four rebels break the pattern: erste, dritte, siebte and achte (only one t).",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Number",
+          "Ordinal",
+          "Number",
+          "Ordinal"
+        ],
+        "rows": [
+          [
+            "1.",
+            "erste",
+            "11.",
+            "elfte"
+          ],
+          [
+            "2.",
+            "zweite",
+            "12.",
+            "zwölfte"
+          ],
+          [
+            "3.",
+            "dritte",
+            "19.",
+            "neunzehnte"
+          ],
+          [
+            "4.",
+            "vierte",
+            "20.",
+            "zwanzigste"
+          ],
+          [
+            "5.",
+            "fünfte",
+            "21.",
+            "einundzwanzigste"
+          ],
+          [
+            "6.",
+            "sechste",
+            "30.",
+            "dreißigste"
+          ],
+          [
+            "7.",
+            "siebte",
+            "31.",
+            "einunddreißigste"
+          ],
+          [
+            "8.",
+            "achte",
+            "100.",
+            "hundertste"
+          ]
+        ],
+        "deColumns": [
+          1,
+          3
+        ]
+      },
+      "fact": "Written with a dot: der 3. November is said der dritte November. The dot after a number means it's an ordinal."
+    },
+    {
+      "id": "a1-33.s.dates",
+      "type": "explore",
+      "title": "Saying dates",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Question",
+          "Answer pattern",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Der Wievielte ist heute? / Welches Datum ist heute?",
+            "Heute ist der ...te",
+            "Heute ist der vierzehnte Oktober."
+          ],
+          [
+            "Wann ...? (on which date?)",
+            "am ...ten",
+            "Am ersten Mai. Am dritten Oktober."
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ]
+      },
+      "fact": "Notice the ending: der dritte (it is the third), but am dritten (on the third). That -n comes from the dative after am (= an dem). Just learn the two patterns."
+    },
+    {
+      "id": "a1-33.s.floors",
+      "type": "explore",
+      "title": "Floors, German style",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "British",
+          "American"
+        ],
+        "rows": [
+          [
+            "das Erdgeschoss (EG)",
+            "ground floor",
+            "first floor"
+          ],
+          [
+            "der erste Stock",
+            "first floor",
+            "second floor"
+          ],
+          [
+            "der zweite Stock",
+            "second floor",
+            "third floor"
+          ],
+          [
+            "der Keller",
+            "basement",
+            "basement"
+          ],
+          [
+            "das Dachgeschoss (DG)",
+            "attic floor",
+            "top floor"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      },
+      "fact": "Ich wohne im dritten Stock means I live on the third floor, counting from the ground floor, British style."
+    },
+    {
+      "id": "a1-33.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-33.know.written",
+            "label": "Written dates",
+            "de": "14.10.2026",
+            "detail": "Dates are written day.month.year: 14.10.2026. Read it as der vierzehnte Zehnte zweitausendsechsundzwanzig or, more commonly, der vierzehnte Oktober."
+          },
+          {
+            "id": "a1-33.know.more",
+            "label": "More ordinals in life",
+            "de": "Nehmen Sie die zweite Straße links.",
+            "detail": "Nehmen Sie die zweite Straße links. (Take the second street on the left.) Das ist mein erstes Mal in Berlin. (This is my first time in Berlin.) Am Wochenende ist der erste Advent. (This weekend is the first Sunday of Advent.)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-33.s.cards",
+      "type": "flipCards",
+      "title": "Say the date",
+      "prompt": "Say it aloud, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-33.card.1",
+          "de": "7.",
+          "back": "siebte. A rebel: it drops the -en of sieben.",
+          "wordId": "w.siebte"
+        },
+        {
+          "id": "a1-33.card.2",
+          "de": "8.",
+          "back": "achte. A rebel: only one t.",
+          "wordId": "w.achte"
+        },
+        {
+          "id": "a1-33.card.3",
+          "de": "21.",
+          "back": "einundzwanzigste. From 20, add -ste."
+        },
+        {
+          "id": "a1-33.card.4",
+          "de": "der 1. Mai",
+          "back": "der erste Mai."
+        },
+        {
+          "id": "a1-33.card.5",
+          "de": "on the 3rd of November",
+          "back": "am dritten November."
+        },
+        {
+          "id": "a1-33.card.6",
+          "de": "Heute ist ...",
+          "back": "Heute ist der zwanzigste Oktober.",
+          "wordId": "w.zwanzigste"
+        },
+        {
+          "id": "a1-33.card.7",
+          "de": "das EG",
+          "back": "Ground floor (Erdgeschoss).",
+          "wordId": "w.erdgeschoss"
+        },
+        {
+          "id": "a1-33.card.8",
+          "de": "im vierten Stock",
+          "back": "On the fourth floor, counting from the ground floor.",
+          "wordId": "w.stock"
+        }
+      ]
+    },
+    {
+      "id": "a1-33.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-33.mistake.1",
+          "when": "-te up to 19",
+          "setup": "Maya applies the -ste ending too early.",
+          "said": {
+            "id": "a1-33.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Heute ist der sechzehnste Oktober.",
+            "en": "Today is the sixteenth of October."
+          },
+          "reply": {
+            "id": "a1-33.mistake.1.reply",
+            "who": "lena",
+            "mood": "confused",
+            "de": "Sechzehnste? Bis neunzehn nur -te: der sechzehnte.",
+            "en": "Sechzehnste? Up to nineteen only -te: der sechzehnte."
+          },
+          "fix": "From 1 to 19 add -te (der sechzehnte); from 20 add -ste (der zwanzigste). And learn the four rebels by heart: erste, dritte, siebte, achte."
+        },
+        {
+          "id": "a1-33.mistake.2",
+          "when": "Ground floor and first floor",
+          "setup": "Maya tells Lena where she lives, mixing up the floors.",
+          "said": {
+            "id": "a1-33.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich wohne im Erdgeschoss, im ersten Stock.",
+            "en": "I live on the ground floor, on the first floor."
+          },
+          "reply": {
+            "id": "a1-33.mistake.2.reply",
+            "who": "lena",
+            "mood": "confused",
+            "de": "Erdgeschoss und erster Stock sind zwei verschiedene Etagen!",
+            "en": "The ground floor and the first floor are two different floors!"
+          },
+          "fix": "Americans especially: erster Stock is NOT the ground floor. The ground floor is das Erdgeschoss; one up is the erste Stock."
+        },
+        {
+          "id": "a1-33.mistake.3",
+          "when": "der dritte or am dritten",
+          "setup": "Maya answers Wann? with the pattern for Which date is it?",
+          "said": {
+            "id": "a1-33.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich habe der dritte November Geburtstag.",
+            "en": "I have my birthday on the third of November."
+          },
+          "reply": {
+            "id": "a1-33.mistake.3.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Am dritten November! Mit am und -n.",
+            "en": "Am dritten November! With am and -n."
+          },
+          "fix": "der dritte means \"it is the third\", but am dritten means \"on the third\". Answer Wann? with am ...ten."
+        }
+      ]
+    },
+    {
+      "id": "a1-33.s.fact",
+      "type": "fact",
+      "title": "The 3rd of October",
+      "text": "The 3. Oktober is Germany's national day (Tag der Deutschen Einheit, German Unity Day), celebrating reunification in 1990. Shops are closed, so stock up on the 2nd."
+    },
+    {
+      "id": "a1-33.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-33.q1",
+          "q": "Write \"the seventh\" in German.",
+          "accept": [
+            "der siebte",
+            "siebte"
+          ],
+          "why": "der siebte."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-33.q2",
+          "q": "Write \"the twenty-first\" in German.",
+          "accept": [
+            "der einundzwanzigste",
+            "einundzwanzigste"
+          ],
+          "why": "der einundzwanzigste."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-33.q3",
+          "q": "Today is 14 October. How do you say it?",
+          "options": [
+            "Heute ist der vierzehnte Oktober.",
+            "Heute ist am vierzehnten Oktober.",
+            "Heute ist vierzehnte Oktober.",
+            "Heute ist der vierzehn Oktober."
+          ],
+          "answer": 0,
+          "why": "Heute ist der vierzehnte Oktober. Heute ist der ...te + month."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-33.q4",
+          "q": "Your birthday is on 5 July. Answer: Wann hast du Geburtstag?",
+          "accept": [
+            "Am fünften Juli."
+          ],
+          "why": "Am fünften Juli. am ...ten + month."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-33.q5",
+          "q": "What does der 1. Mai say aloud?",
+          "accept": [
+            "der erste Mai"
+          ],
+          "why": "der erste Mai."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-33.q6",
+          "q": "You live one floor above the ground floor. Ich wohne im ___ Stock.",
+          "accept": [
+            "ersten"
+          ],
+          "why": "ersten. im = in dem, so the dative -n."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-33.q7",
+          "q": "What is das EG?",
+          "options": [
+            "Ground floor",
+            "Basement",
+            "Attic floor",
+            "First floor"
+          ],
+          "answer": 0,
+          "why": "Ground floor (Erdgeschoss)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-33.q8",
+          "q": "Fill in: Das ist mein ___ Mal in München. (first)",
+          "accept": [
+            "erstes"
+          ],
+          "why": "erstes."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Just learn your own birthday and today's date perfectly, then expand.",
+      "revisit": "a1-33.s.dates"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1 or 2? Revisit the four rebels and the -ste from 20 rule. Wrong on 3 or 4? Practise der ...te versus am ...ten.",
+      "revisit": "a1-33.s.ordinals"
+    },
+    {
+      "min": 7,
+      "text": "You can now handle dates, appointments and addresses."
+    }
+  ],
+  "task": {
+    "text": "Write the birthdays of three friends in German.",
+    "checklist": [
+      "Lisa hat am ... Geburtstag.",
+      "Write three birthdays"
+    ]
+  }
+}

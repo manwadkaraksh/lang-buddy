@@ -35,7 +35,7 @@
       "moments": [
         {
           "id": "a1-20.scene.m1",
-          "scene": "park",
+          "scene": "flea-market",
           "time": "day",
           "place": "At the flea market · 11:00",
           "lines": [
@@ -47,7 +47,7 @@
         },
         {
           "id": "a1-20.scene.m2",
-          "scene": "park",
+          "scene": "flea-market",
           "time": "day",
           "place": "More finds · 11:10",
           "lines": [

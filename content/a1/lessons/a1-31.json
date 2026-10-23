@@ -1,0 +1,284 @@
+{
+  "id": "a1-31",
+  "number": "31",
+  "module": "a1-m5",
+  "title": "I'll take it",
+  "goal": "Replace objects with \"him, her, it, me, you\", so you stop repeating nouns.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya ordered in the Gasthaus.",
+    "teaser": "Jonas's mum is coming to visit."
+  },
+  "words": [
+    { "id": "w.mich", "de": "mich", "en": "me", "pos": "other" },
+    { "id": "w.dich", "de": "dich", "en": "you (informal, object)", "pos": "other" },
+    { "id": "w.ihn", "de": "ihn", "en": "him / it (der words)", "pos": "other" },
+    { "id": "w.sie-acc", "de": "sie", "en": "her / it (die words) / them", "pos": "other" },
+    { "id": "w.es-acc", "de": "es", "en": "it (das words)", "pos": "other" },
+    { "id": "w.uns", "de": "uns", "en": "us", "pos": "other" },
+    { "id": "w.euch", "de": "euch", "en": "you all (object)", "pos": "other" },
+    { "id": "w.sessel", "de": "Sessel", "en": "armchair", "pos": "noun", "article": "der", "plural": "Sessel" },
+    { "id": "w.lampe", "de": "Lampe", "en": "lamp", "pos": "noun", "article": "die", "plural": "Lampen" },
+    { "id": "w.wie-finden-sie", "de": "Wie finden Sie ...?", "en": "What do you think of ...?", "pos": "phrase" },
+    { "id": "w.ich-nehme-sie", "de": "Ich nehme sie!", "en": "I'll take it! (a die word)", "pos": "phrase" },
+    { "id": "w.ich-liebe-dich", "de": "Ich liebe dich.", "en": "I love you.", "pos": "phrase" },
+    { "id": "w.ich-vermisse-dich", "de": "Ich vermisse dich.", "en": "I miss you.", "pos": "phrase" },
+    { "id": "w.ich-rufe-dich-an", "de": "Ich rufe dich an.", "en": "I'll call you.", "pos": "phrase" },
+    { "id": "w.kennst-du-ihn", "de": "Kennst du ihn?", "en": "Do you know him?", "pos": "phrase" },
+    { "id": "w.ich-verstehe-sie-nicht", "de": "Ich verstehe Sie nicht.", "en": "I don't understand you. (formal)", "pos": "phrase" },
+    { "id": "w.besucht-uns-mal", "de": "Besucht uns mal!", "en": "Come and visit us sometime!", "pos": "phrase" },
+    { "id": "w.wie-findest-du-es", "de": "Wie findest du es?", "en": "What do you think of it?", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-31.s.scene",
+      "type": "dialogue",
+      "title": "Maya buys a lamp, and gets a call",
+      "caption": "Listen for ihn, sie and dich: they stand for a noun or a person Maya has just mentioned.",
+      "moments": [
+        {
+          "id": "a1-31.scene.m1",
+          "scene": "flea-market",
+          "time": "day",
+          "place": "The armchair · 11:00",
+          "lines": [
+            { "id": "a1-31.scene.m1.1", "who": "extra", "name": "Seller", "look": 0, "mood": "happy", "de": "Wie finden Sie den Sessel?", "en": "What do you think of the armchair?" },
+            { "id": "a1-31.scene.m1.2", "who": "maya", "mood": "neutral", "de": "Ich finde ihn schön, aber zu groß. Und die Lampe?", "en": "I think it's nice, but too big. And the lamp?" }
+          ],
+          "collects": ["w.sessel", "w.wie-finden-sie", "w.ihn"]
+        },
+        {
+          "id": "a1-31.scene.m2",
+          "scene": "flea-market",
+          "time": "day",
+          "place": "The lamp · 11:03",
+          "lines": [
+            { "id": "a1-31.scene.m2.1", "who": "extra", "name": "Seller", "look": 0, "mood": "happy", "de": "Die Lampe ist neu. 25 Euro.", "en": "The lamp is new. 25 euros." },
+            { "id": "a1-31.scene.m2.2", "who": "maya", "mood": "happy", "de": "Ich nehme sie!", "en": "I'll take it!" }
+          ],
+          "collects": ["w.lampe", "w.ich-nehme-sie", "w.sie-acc"]
+        },
+        {
+          "id": "a1-31.scene.m3",
+          "scene": "flea-market",
+          "time": "day",
+          "place": "The phone call · 11:06",
+          "lines": [
+            { "id": "a1-31.scene.m3.1", "who": "jonas", "mood": "surprised", "stage": "(phone)", "de": "Maya, wo bist du? Ich brauche dich!", "en": "Maya, where are you? I need you!" },
+            { "id": "a1-31.scene.m3.2", "who": "maya", "mood": "confused", "de": "Warum?", "en": "Why?" },
+            { "id": "a1-31.scene.m3.3", "who": "jonas", "mood": "happy", "stage": "(phone)", "de": "Frau Schulz sucht uns. Sie hat Kuchen!", "en": "Frau Schulz is looking for us. She has cake!" },
+            { "id": "a1-31.scene.m3.4", "who": "maya", "mood": "happy", "de": "Ich komme! Ich rufe dich gleich an.", "en": "I'm coming! I'll call you right back." }
+          ],
+          "collects": ["w.dich", "w.uns", "w.ich-rufe-dich-an"]
+        }
+      ]
+    },
+    {
+      "id": "a1-31.s.pronouns",
+      "type": "explore",
+      "title": "Pronouns as objects",
+      "intro": "Same pattern as the articles: feminine, neuter and plural don't change. Masculine er becomes ihn, matching der → den.",
+      "body": {
+        "widget": "table",
+        "columns": ["Subject", "Object", "English"],
+        "rows": [
+          ["ich", "mich", "me"],
+          ["du", "dich", "you"],
+          ["er", "ihn", "him / it (der words)"],
+          ["sie", "sie", "her / it (die words)"],
+          ["es", "es", "it (das words)"],
+          ["wir", "uns", "us"],
+          ["ihr", "euch", "you (all)"],
+          ["sie", "sie", "them"],
+          ["Sie", "Sie", "you (formal)"]
+        ],
+        "deColumns": [0, 1]
+      },
+      "fact": "Look: de-n / ih-n. The accusative ihn has an n, like den."
+    },
+    {
+      "id": "a1-31.s.it",
+      "type": "explore",
+      "title": "\"It\" depends on gender (again)",
+      "body": {
+        "widget": "table",
+        "columns": ["Noun", "Pronoun", "Example"],
+        "rows": [
+          ["der Sessel", "ihn", "Ich finde ihn schön."],
+          ["die Lampe", "sie", "Ich nehme sie."],
+          ["das Buch", "es", "Ich lese es."]
+        ],
+        "deColumns": [0, 1, 2]
+      },
+      "fact": "Shop tip: when you hold up an item and say \"I'll take it\", match the gender: Ich nehme ihn / sie / es."
+    },
+    {
+      "id": "a1-31.s.phrases",
+      "type": "explore",
+      "title": "Phrases people really say",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Ich liebe dich.", "I love you."],
+          ["Ich vermisse dich.", "I miss you."],
+          ["Ich rufe dich an.", "I'll call you."],
+          ["Kennst du ihn?", "Do you know him?"],
+          ["Ich verstehe Sie nicht.", "I don't understand you."],
+          ["Besucht uns mal!", "Come and visit us sometime!"],
+          ["Wie findest du es?", "What do you think of it?"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-31.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-31.know.order", "label": "Word order", "de": "Ich finde ihn gut. · Ich sehe dich morgen.", "detail": "The pronoun usually comes early, right after the verb and subject: Ich finde ihn gut, Ich sehe dich morgen." }
+        ]
+      }
+    },
+    {
+      "id": "a1-31.s.cards",
+      "type": "flipCards",
+      "title": "Who or what?",
+      "prompt": "Pick the pronoun, then tap the card to check.",
+      "cards": [
+        { "id": "a1-31.card.1", "de": "Ich sehe ___. (you, du)", "back": "dich.", "wordId": "w.dich" },
+        { "id": "a1-31.card.2", "de": "Kennst du ___? (him)", "back": "ihn.", "wordId": "w.ihn" },
+        { "id": "a1-31.card.3", "de": "Der Kaffee? Ich trinke ___ schwarz.", "back": "ihn. der Kaffee is masculine." },
+        { "id": "a1-31.card.4", "de": "Die Tasche? Ich kaufe ___.", "back": "sie. die Tasche is feminine." },
+        { "id": "a1-31.card.5", "de": "Das Auto? Wir verkaufen ___.", "back": "es. das Auto is neuter." },
+        { "id": "a1-31.card.6", "de": "Er besucht ___. (us)", "back": "uns.", "wordId": "w.uns" },
+        { "id": "a1-31.card.7", "de": "Ich verstehe ___ nicht. (formal)", "back": "Sie. Capital S for formal you." },
+        { "id": "a1-31.card.8", "de": "I'll call you.", "back": "Ich rufe dich an.", "wordId": "w.ich-rufe-dich-an" }
+      ]
+    },
+    {
+      "id": "a1-31.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-31.mistake.1",
+          "when": "es for everything",
+          "setup": "Maya wants the lamp and uses the pronoun she learnt first.",
+          "said": { "id": "a1-31.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Die Lampe? Ich nehme es!", "en": "The lamp? I'll take it!" },
+          "reply": { "id": "a1-31.mistake.1.reply", "who": "extra", "name": "Seller", "look": 0, "mood": "confused", "de": "Es? Das ist doch eine Lampe: sie!", "en": "Es? That's a lamp: sie!" },
+          "fix": "Don't say es for every object. die Lampe takes sie: Ich nehme sie."
+        },
+        {
+          "id": "a1-31.mistake.2",
+          "when": "ihn or ihm",
+          "setup": "Maya asks Jonas about Ali, and the last letter slips.",
+          "said": { "id": "a1-31.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Kennst du ihm?", "en": "Do you know him?" },
+          "reply": { "id": "a1-31.mistake.2.reply", "who": "jonas", "mood": "neutral", "de": "Ihm? Ihn! Mit n, wie bei den.", "en": "Ihm? Ihn! With an n, like in den." },
+          "fix": "ihn (him) and ihm (to him, coming in Lesson 36) differ by one letter. Accusative is ihn with an n, like den."
+        },
+        {
+          "id": "a1-31.mistake.3",
+          "when": "Formal Sie",
+          "setup": "Maya talks to Frau Schulz and uses the casual pronoun.",
+          "said": { "id": "a1-31.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich verstehe dich nicht, Frau Schulz.", "en": "I don't understand you, Frau Schulz." },
+          "reply": { "id": "a1-31.mistake.3.reply", "who": "schulz", "mood": "neutral", "stage": "(raises an eyebrow)", "de": "Dich? Bitte: Sie, Frau Brooks.", "en": "Dich? Please: Sie, Ms Brooks." },
+          "fix": "To Frau Schulz, use the formal pronoun: Ich verstehe Sie nicht."
+        }
+      ]
+    },
+    {
+      "id": "a1-31.s.fact",
+      "type": "fact",
+      "title": "How serious is Ich liebe dich?",
+      "text": "Ich liebe dich is a big statement in German, saved for serious relationships. For friends and family, Germans say Ich hab dich lieb (roughly \"I have you dear\")."
+    },
+    {
+      "id": "a1-31.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-31.q1",
+          "q": "Ich sehe ___. (you, du)",
+          "accept": ["dich"],
+          "why": "dich."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-31.q2",
+          "q": "Kennst du ___? (him)",
+          "accept": ["ihn"],
+          "why": "ihn."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-31.q3",
+          "q": "Der Kaffee? Ich trinke ___ schwarz.",
+          "accept": ["ihn"],
+          "why": "ihn. der Kaffee is masculine."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-31.q4",
+          "q": "Die Tasche? Ich kaufe ___.",
+          "accept": ["sie"],
+          "why": "sie. die Tasche is feminine."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-31.q5",
+          "q": "Das Auto? Wir verkaufen ___.",
+          "accept": ["es"],
+          "why": "es. das Auto is neuter."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-31.q6",
+          "q": "Er besucht ___. (us)",
+          "accept": ["uns"],
+          "why": "uns."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-31.q7",
+          "q": "Ich verstehe ___ nicht. (you, formal)",
+          "accept": ["Sie"],
+          "why": "Sie."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-31.q8",
+          "q": "Translate: \"I'll call you.\" (du)",
+          "accept": ["Ich rufe dich an."],
+          "why": "Ich rufe dich an."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Focus on mich and dich today (the ones you use most), then ihn.",
+      "revisit": "a1-31.s.pronouns"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 3 to 5? \"It\" follows gender: der → ihn, die → sie, das → es. Wrong on 1, 2 or 6? Learn the mich, dich, ihn, uns, euch line by heart.",
+      "revisit": "a1-31.s.it"
+    },
+    {
+      "min": 7,
+      "text": "You can now talk naturally without repeating nouns."
+    }
+  ],
+  "task": {
+    "text": "Text a friend in German using dich at least twice.",
+    "checklist": ["Write a short text", "Use dich at least twice"]
+  }
+}

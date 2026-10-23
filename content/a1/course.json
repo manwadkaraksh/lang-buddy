@@ -72,8 +72,17 @@
       "title": "Questions, Dining and the Dative",
       "subtitle": "Ask questions, eat out, give presents",
       "description": "Eat out, book a table, give a birthday present and set dates and appointments. By the end you can ask W-questions, order in a restaurant and use the dative.",
-      "task": "Book a table by phone or online.",
-      "lessonIds": []
+      "task": "Book a table at a restaurant (online or by phone), then order and pay in German.",
+      "lessonIds": [
+        "a1-29",
+        "a1-30",
+        "a1-31",
+        "a1-32",
+        "a1-33",
+        "a1-34",
+        "a1-35",
+        "a1-36"
+      ]
     },
     {
       "id": "a1-m6",

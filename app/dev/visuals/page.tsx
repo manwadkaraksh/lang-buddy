@@ -3,7 +3,7 @@ import "@/components/learn/learn.css";
 import { Avatar } from "@/components/learn/Avatar";
 import { AVATAR_WHO, EXTRA_LOOK_COUNT, MOODS } from "@/components/learn/avatar/avatar-types";
 import { Backdrop, type TimeName } from "@/components/learn/Backdrop";
-import { BUILT_SCENES } from "@/components/learn/scenes/scene-registry";
+import { BUILT_SCENES, SCENE_LABELS } from "@/components/learn/scenes/scene-registry";
 import { PageContainer } from "@/components/PageContainer";
 import { cn } from "@/lib/utils";
 
@@ -74,7 +74,7 @@ export default function Page() {
               <h3 className="text-label uppercase text-ink-2">Scenes × times of day</h3>
               {BUILT_SCENES.map((scene) => (
                 <div key={scene} className="space-y-2">
-                  <p className="text-sm font-semibold">{scene}</p>
+                  <p className="text-sm font-semibold">{SCENE_LABELS[scene]}</p>
                   <ul className="grid grid-cols-2 gap-2">
                     {TIMES.map((time) => (
                       <li key={time} className="space-y-1">

@@ -1,0 +1,269 @@
+{
+  "id": "a1-34",
+  "number": "34",
+  "module": "a1-m5",
+  "title": "When and how long?",
+  "goal": "Ask and answer when, how long, since when, until when, and \"ago\".",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya's birthday party was set.",
+    "teaser": "Monday catch-up with Lena."
+  },
+  "words": [
+    { "id": "w.seit-wann", "de": "Seit wann?", "en": "Since when?", "pos": "phrase" },
+    { "id": "w.bis-wann", "de": "Bis wann?", "en": "Until when?", "pos": "phrase" },
+    { "id": "w.ab-wann", "de": "Ab wann?", "en": "From when?", "pos": "phrase" },
+    { "id": "w.wie-lange", "de": "Wie lange?", "en": "How long?", "pos": "adv" },
+    { "id": "w.um-wie-viel-uhr", "de": "Um wie viel Uhr?", "en": "At what time?", "pos": "phrase" },
+    { "id": "w.seit", "de": "seit", "en": "since, for (time)", "pos": "other" },
+    { "id": "w.vor", "de": "vor", "en": "ago", "pos": "other" },
+    { "id": "w.bis", "de": "bis", "en": "until", "pos": "other" },
+    { "id": "w.mitternacht", "de": "Mitternacht", "en": "midnight", "pos": "noun", "article": "die" },
+    { "id": "w.gestern", "de": "gestern", "en": "yesterday", "pos": "adv" },
+    { "id": "w.uebermorgen", "de": "übermorgen", "en": "the day after tomorrow", "pos": "adv" },
+    { "id": "w.vorgestern", "de": "vorgestern", "en": "the day before yesterday", "pos": "adv" },
+    { "id": "w.nachste-woche", "de": "nächste Woche", "en": "next week", "pos": "phrase" },
+    { "id": "w.gleich", "de": "gleich", "en": "in a moment", "pos": "adv" },
+    { "id": "w.spaeter", "de": "später", "en": "later", "pos": "adv" },
+    { "id": "w.bald", "de": "bald", "en": "soon", "pos": "adv" }
+  ],
+  "steps": [
+    {
+      "id": "a1-34.s.scene",
+      "type": "dialogue",
+      "title": "Herr Öztürk is curious",
+      "caption": "Listen for seit, vor and bis: each one answers a different kind of time question.",
+      "moments": [
+        {
+          "id": "a1-34.scene.m1",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "Since when? · 17:00",
+          "lines": [
+            { "id": "a1-34.scene.m1.1", "who": "ozturk", "mood": "happy", "de": "Seit wann wohnst du hier, Chefin?", "en": "Since when have you lived here, boss?" },
+            { "id": "a1-34.scene.m1.2", "who": "maya", "mood": "neutral", "de": "Seit drei Monaten.", "en": "For three months." },
+            { "id": "a1-34.scene.m1.3", "who": "ozturk", "mood": "neutral", "de": "Und wie lange bleibst du?", "en": "And how long are you staying?" },
+            { "id": "a1-34.scene.m1.4", "who": "maya", "mood": "neutral", "de": "Zwei Jahre, vielleicht länger.", "en": "Two years, maybe longer." }
+          ],
+          "collects": ["w.seit-wann", "w.seit", "w.wie-lange"]
+        },
+        {
+          "id": "a1-34.scene.m2",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "Twenty years ago · 17:03",
+          "lines": [
+            { "id": "a1-34.scene.m2.1", "who": "ozturk", "mood": "happy", "de": "Ich bin vor zwanzig Jahren nach Berlin gekommen.", "en": "I came to Berlin twenty years ago." },
+            { "id": "a1-34.scene.m2.2", "who": "maya", "mood": "surprised", "de": "Wow! Bis wann ist der Laden heute offen?", "en": "Wow! Until when is the shop open today?" },
+            { "id": "a1-34.scene.m2.3", "who": "ozturk", "mood": "happy", "de": "Bis Mitternacht. Wie immer.", "en": "Until midnight. As always." }
+          ],
+          "collects": ["w.vor", "w.bis-wann", "w.mitternacht"]
+        }
+      ]
+    },
+    {
+      "id": "a1-34.s.questions",
+      "type": "explore",
+      "title": "Time questions and their answers",
+      "body": {
+        "widget": "table",
+        "columns": ["Question", "English", "Example answer"],
+        "rows": [
+          ["Wann?", "When? (um / am / im)", "Um 8. Am Montag. Im Juli."],
+          ["Um wie viel Uhr?", "At what time? (um)", "Um halb neun."],
+          ["Wie lange?", "How long? (just the time)", "Zwei Stunden. Drei Tage."],
+          ["Seit wann?", "Since when? (seit + dative)", "Seit Montag. Seit einem Jahr."],
+          ["Ab wann?", "From when? (ab)", "Ab nächster Woche."],
+          ["Bis wann?", "Until when? (bis)", "Bis Freitag. Bis 18 Uhr."],
+          ["Wie oft?", "How often? (frequency)", "Jeden Tag. Zweimal pro Woche."]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-34.s.seit",
+      "type": "explore",
+      "title": "The big seit trick",
+      "intro": "English says \"I have lived here for three months\". German uses the present with seit: Ich wohne seit drei Monaten hier. If it's still happening, it's present tense.",
+      "body": {
+        "widget": "table",
+        "columns": ["English", "German"],
+        "rows": [
+          ["I've been learning German for a year.", "Ich lerne seit einem Jahr Deutsch."],
+          ["I've been waiting for 20 minutes!", "Ich warte seit 20 Minuten!"],
+          ["How long have you been here?", "Seit wann bist du hier?"]
+        ],
+        "deColumns": [1]
+      }
+    },
+    {
+      "id": "a1-34.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-34.know.seit-dative", "label": "seit takes the dative", "de": "seit einem Monat · seit einer Woche", "detail": "seit einem Monat (der Monat), seit einer Woche (die Woche), seit einem Jahr (das Jahr), seit zwei Jahren (plural + n)." },
+          { "id": "a1-34.know.ago", "label": "\"Ago\" is vor + dative", "de": "vor zwei Tagen", "detail": "It comes BEFORE the time: vor zwei Tagen (two days ago), vor einer Stunde (an hour ago), vor einem Jahr (a year ago)." },
+          { "id": "a1-34.know.in", "label": "\"In\" for the future", "de": "in einer Stunde", "detail": "in einer Stunde (in an hour), in zwei Wochen (in two weeks)." }
+        ]
+      }
+    },
+    {
+      "id": "a1-34.s.time-words",
+      "type": "explore",
+      "title": "Time words to know",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["heute / morgen / gestern", "today / tomorrow / yesterday"],
+          ["übermorgen / vorgestern", "the day after tomorrow / the day before yesterday"],
+          ["diese Woche / nächste Woche / letzte Woche", "this / next / last week"],
+          ["jetzt / gleich / später", "now / in a moment / later"],
+          ["früher / bald", "earlier / soon"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-34.s.cards",
+      "type": "flipCards",
+      "title": "Which time word?",
+      "prompt": "Think of the German, then tap the card to check.",
+      "cards": [
+        { "id": "a1-34.card.1", "de": "I've lived here for three months.", "back": "Ich wohne seit drei Monaten hier. Present tense with seit.", "wordId": "w.seit" },
+        { "id": "a1-34.card.2", "de": "three days ago", "back": "vor drei Tagen. vor comes first.", "wordId": "w.vor" },
+        { "id": "a1-34.card.3", "de": "in an hour", "back": "in einer Stunde." },
+        { "id": "a1-34.card.4", "de": "Until when?", "back": "Bis wann? Bis Freitag. Bis 18 Uhr.", "wordId": "w.bis-wann" },
+        { "id": "a1-34.card.5", "de": "How long (will it last)?", "back": "Wie lange? Zwei Stunden. Drei Tage.", "wordId": "w.wie-lange" },
+        { "id": "a1-34.card.6", "de": "the day after tomorrow", "back": "übermorgen. One word.", "wordId": "w.uebermorgen" },
+        { "id": "a1-34.card.7", "de": "the day before yesterday", "back": "vorgestern. One word.", "wordId": "w.vorgestern" },
+        { "id": "a1-34.card.8", "de": "Since when?", "back": "Seit wann? Seit Montag. Seit einem Jahr.", "wordId": "w.seit-wann" }
+      ]
+    },
+    {
+      "id": "a1-34.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-34.mistake.1",
+          "when": "Still happening",
+          "setup": "Maya tells Herr Öztürk how long she has lived here, in a past tense.",
+          "said": { "id": "a1-34.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich habe hier seit drei Monaten gewohnt.", "en": "I have lived here for three months." },
+          "reply": { "id": "a1-34.mistake.1.reply", "who": "ozturk", "mood": "confused", "de": "Gewohnt? Wohnst du nicht mehr hier?", "en": "Gewohnt? Don't you live here any more?" },
+          "fix": "That is wrong for something still true. Use the present: Ich wohne seit drei Monaten hier."
+        },
+        {
+          "id": "a1-34.mistake.2",
+          "when": "Ago",
+          "setup": "Maya says when she arrived and puts \"ago\" last, like in English.",
+          "said": { "id": "a1-34.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Zwei Tage vor.", "en": "Two days ago." },
+          "reply": { "id": "a1-34.mistake.2.reply", "who": "ozturk", "mood": "confused", "de": "Zwei Tage vor ... was?", "en": "Two days before ... what?" },
+          "fix": "\"Ago\" goes first in German: vor zwei Tagen, not zwei Tage vor."
+        },
+        {
+          "id": "a1-34.mistake.3",
+          "when": "seit, not für",
+          "setup": "Maya waits for the bus and uses the English \"for\".",
+          "said": { "id": "a1-34.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich warte für zwanzig Minuten!", "en": "I've been waiting for twenty minutes!" },
+          "reply": { "id": "a1-34.mistake.3.reply", "who": "ozturk", "mood": "neutral", "de": "Für? Das heißt seit: Ich warte seit zwanzig Minuten.", "en": "Für? That's seit: Ich warte seit zwanzig Minuten." },
+          "fix": "For something that is still going on, use seit + dative and the present tense: Ich warte seit 20 Minuten."
+        }
+      ]
+    },
+    {
+      "id": "a1-34.s.fact",
+      "type": "fact",
+      "title": "One word for the day after tomorrow",
+      "text": "German has a single word for the day after tomorrow, übermorgen, and for the day before yesterday, vorgestern. English needs four words for each."
+    },
+    {
+      "id": "a1-34.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-34.q1",
+          "q": "Ask \"Since when do you live in Berlin?\"",
+          "accept": ["Seit wann wohnst du in Berlin?"],
+          "why": "Seit wann wohnst du in Berlin?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-34.q2",
+          "q": "Translate: \"I've been learning German for two months.\"",
+          "accept": ["Ich lerne seit zwei Monaten Deutsch."],
+          "why": "Ich lerne seit zwei Monaten Deutsch. Present tense with seit, and the dative plural -n."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-34.q3",
+          "q": "Translate: \"three days ago\"",
+          "accept": ["vor drei Tagen"],
+          "why": "vor drei Tagen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-34.q4",
+          "q": "Translate: \"in an hour\"",
+          "accept": ["in einer Stunde"],
+          "why": "in einer Stunde."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-34.q5",
+          "q": "Fill in: Der Kurs geht ___ 18 Uhr. (until)",
+          "accept": ["bis"],
+          "why": "bis."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-34.q6",
+          "q": "Ask \"How often do you do sport?\" (Sport machen)",
+          "accept": ["Wie oft machst du Sport?"],
+          "why": "Wie oft machst du Sport?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-34.q7",
+          "q": "What does übermorgen mean?",
+          "options": ["The day after tomorrow", "The day before yesterday", "Tomorrow morning", "Next week"],
+          "answer": 0,
+          "why": "The day after tomorrow."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-34.q8",
+          "q": "Correct it (it's still happening): Ich warte für 20 Minuten.",
+          "accept": ["Ich warte seit 20 Minuten.", "Ich warte seit zwanzig Minuten."],
+          "why": "Ich warte seit 20 Minuten."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn just one sentence perfectly today: Ich lerne seit ... Deutsch.",
+      "revisit": "a1-34.s.seit"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 2 or 8? This is the seit + present trick. Read the table aloud three times. Wrong on 3 or 4? Remember vor = ago, in = in the future.",
+      "revisit": "a1-34.s.good-to-know"
+    },
+    {
+      "min": 7,
+      "text": "You can discuss any timeline. Great for doctors, landlords and small talk."
+    }
+  ],
+  "task": {
+    "text": "Tell someone how long you've lived where you live and how long you've been learning German.",
+    "checklist": ["Say how long you've lived where you live", "Say how long you've been learning German"]
+  }
+}

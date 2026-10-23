@@ -1,0 +1,265 @@
+{
+  "id": "a1-36",
+  "number": "36",
+  "module": "a1-m5",
+  "title": "It suits me",
+  "goal": "Use mir, dir, ihm, ihr, and unlock dozens of everyday expressions that depend on them.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya told Lena about the weekend.",
+    "teaser": "Saturday, 7 am, Jonas is too awake."
+  },
+  "words": [
+    { "id": "w.mir", "de": "mir", "en": "(to) me", "pos": "other" },
+    { "id": "w.dir", "de": "dir", "en": "(to) you (informal)", "pos": "other" },
+    { "id": "w.ihm", "de": "ihm", "en": "(to) him / it", "pos": "other" },
+    { "id": "w.ihr-dat", "de": "ihr", "en": "(to) her", "pos": "other" },
+    { "id": "w.ihnen", "de": "ihnen", "en": "(to) them", "pos": "other" },
+    { "id": "w.ihnen-formal", "de": "Ihnen", "en": "(to) you (formal)", "pos": "other" },
+    { "id": "w.pullover", "de": "Pullover", "en": "jumper", "pos": "noun", "article": "der", "plural": "Pullover" },
+    { "id": "w.mir-ist-kalt", "de": "Mir ist kalt.", "en": "I'm cold.", "pos": "phrase" },
+    { "id": "w.mir-ist-warm", "de": "Mir ist warm.", "en": "I'm warm.", "pos": "phrase" },
+    { "id": "w.mir-ist-schlecht", "de": "Mir ist schlecht.", "en": "I feel sick.", "pos": "phrase" },
+    { "id": "w.mir-ist-langweilig", "de": "Mir ist langweilig.", "en": "I'm bored.", "pos": "phrase" },
+    { "id": "w.das-ist-mir-egal", "de": "Das ist mir egal.", "en": "I don't care.", "pos": "phrase" },
+    { "id": "w.wie-geht-es-dir", "de": "Wie geht es dir?", "en": "How are you?", "pos": "phrase" },
+    { "id": "w.das-gefaellt-mir", "de": "Das gefällt mir.", "en": "I like that.", "pos": "phrase" },
+    { "id": "w.das-schmeckt-mir", "de": "Das schmeckt mir.", "en": "I like the taste.", "pos": "phrase" },
+    { "id": "w.das-gehoert-mir", "de": "Das gehört mir.", "en": "That's mine.", "pos": "phrase" },
+    { "id": "w.das-steht-dir", "de": "Das steht dir.", "en": "That suits you.", "pos": "phrase" },
+    { "id": "w.das-tut-mir-leid", "de": "Das tut mir leid.", "en": "I'm sorry.", "pos": "phrase" },
+    { "id": "w.kann-ich-ihnen-helfen", "de": "Kann ich Ihnen helfen?", "en": "Can I help you? (formal)", "pos": "phrase" },
+    { "id": "w.das-ist-mir-wurst", "de": "Das ist mir Wurst.", "en": "I don't care. (playful)", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-36.s.scene",
+      "type": "dialogue",
+      "title": "A cold day at the office",
+      "caption": "Listen for mir, dir and ihm. German says \"to me it is cold\".",
+      "moments": [
+        {
+          "id": "a1-36.scene.m1",
+          "scene": "office",
+          "time": "morning",
+          "place": "A cold office · 10:00",
+          "lines": [
+            { "id": "a1-36.scene.m1.1", "who": "maya", "mood": "confused", "de": "Brrr. Mir ist kalt.", "en": "Brrr. I'm cold." },
+            { "id": "a1-36.scene.m1.2", "who": "lena", "mood": "neutral", "de": "Echt? Mir ist warm.", "en": "Really? I'm warm." },
+            { "id": "a1-36.scene.m1.3", "who": "maya", "mood": "happy", "de": "Kannst du mir deinen Pullover geben?", "en": "Can you give me your jumper?" },
+            { "id": "a1-36.scene.m1.4", "who": "lena", "mood": "happy", "de": "Klar. Steht dir gut!", "en": "Sure. It suits you!" }
+          ],
+          "collects": ["w.mir-ist-kalt", "w.mir-ist-warm", "w.pullover", "w.das-steht-dir"]
+        },
+        {
+          "id": "a1-36.scene.m2",
+          "scene": "office",
+          "time": "morning",
+          "place": "The boss · 10:05",
+          "lines": [
+            { "id": "a1-36.scene.m2.1", "who": "maya", "mood": "happy", "de": "Danke! Und wie geht es dir heute?", "en": "Thanks! And how are you today?" },
+            { "id": "a1-36.scene.m2.2", "who": "lena", "mood": "neutral", "de": "Gut. Aber der Chef ... ich glaube, ihm ist alles egal.", "en": "Good. But the boss ... I think he doesn't care about anything." },
+            { "id": "a1-36.scene.m2.3", "who": "maya", "mood": "happy", "de": "Und mir ist gerade nur der Pullover wichtig.", "en": "And right now only the jumper matters to me." }
+          ],
+          "collects": ["w.wie-geht-es-dir", "w.ihm", "w.mir"]
+        }
+      ]
+    },
+    {
+      "id": "a1-36.s.pronouns",
+      "type": "explore",
+      "title": "Dative pronouns",
+      "intro": "Memory hooks: mir and dir end in -r like der (feminine dative). ihm ends in -m like dem. To keep ihn and ihm apart, match them to the articles: de-n = ih-n (accusative), de-m = ih-m (dative).",
+      "body": {
+        "widget": "table",
+        "columns": ["Subject", "Object", "Dative", "English"],
+        "rows": [
+          ["ich", "mich", "mir", "(to) me"],
+          ["du", "dich", "dir", "(to) you"],
+          ["er", "ihn", "ihm", "(to) him"],
+          ["sie", "sie", "ihr", "(to) her"],
+          ["es", "es", "ihm", "(to) it"],
+          ["wir", "uns", "uns", "(to) us"],
+          ["ihr", "euch", "euch", "(to) you all"],
+          ["sie", "sie", "ihnen", "(to) them"],
+          ["Sie", "Sie", "Ihnen", "(to) you (formal)"]
+        ],
+        "deColumns": [0, 1, 2]
+      }
+    },
+    {
+      "id": "a1-36.s.expressions",
+      "type": "explore",
+      "title": "The expressions: German says \"to me it is cold\"",
+      "intro": "Learn these as fixed phrases. Finally, Lesson 8's Wie geht es dir? and Lesson 12's Mir ist kalt make sense.",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "Literally", "English"],
+        "rows": [
+          ["Mir ist kalt / warm.", "To me is cold.", "I'm cold / warm."],
+          ["Mir ist schlecht.", "To me is bad.", "I feel sick."],
+          ["Mir ist langweilig.", "To me is boring.", "I'm bored."],
+          ["Das ist mir egal.", "That is to me equal.", "I don't care."],
+          ["Wie geht es dir / Ihnen?", "How goes it to you?", "How are you?"],
+          ["Das gefällt mir.", "That pleases me.", "I like that."],
+          ["Das schmeckt mir.", "That tastes to me.", "I like the taste."],
+          ["Das gehört mir.", "That belongs to me.", "That's mine."],
+          ["Das steht dir.", "That stands to you.", "That suits you."],
+          ["Das tut mir leid.", "That does to me sorrow.", "I'm sorry."],
+          ["Kann ich Ihnen helfen?", "Can I help to you?", "Can I help you?"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-36.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-36.know.bored", "label": "The \"I'm bored\" trap", "de": "Mir ist langweilig.", "detail": "Ich bin langweilig means \"I am boring\". Mir ist langweilig means \"I'm bored\". Choose wisely." },
+          { "id": "a1-36.know.two", "label": "With two objects: person first", "de": "Ich gebe dir den Schlüssel.", "detail": "With two objects, the person (dative) comes before the thing (accusative noun): Ich gebe dir den Schlüssel. Kannst du mir das Salz geben?" }
+        ]
+      }
+    },
+    {
+      "id": "a1-36.s.cards",
+      "type": "flipCards",
+      "title": "Say it with mir and dir",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        { "id": "a1-36.card.1", "de": "I'm cold.", "back": "Mir ist kalt.", "wordId": "w.mir-ist-kalt" },
+        { "id": "a1-36.card.2", "de": "I'm bored.", "back": "Mir ist langweilig. (Ich bin langweilig = I'm boring!)", "wordId": "w.mir-ist-langweilig" },
+        { "id": "a1-36.card.3", "de": "I don't care.", "back": "Das ist mir egal. Or the playful Das ist mir Wurst.", "wordId": "w.das-ist-mir-egal" },
+        { "id": "a1-36.card.4", "de": "I like that.", "back": "Das gefällt mir.", "wordId": "w.das-gefaellt-mir" },
+        { "id": "a1-36.card.5", "de": "That suits you.", "back": "Das steht dir.", "wordId": "w.das-steht-dir" },
+        { "id": "a1-36.card.6", "de": "I'm sorry.", "back": "Das tut mir leid.", "wordId": "w.das-tut-mir-leid" },
+        { "id": "a1-36.card.7", "de": "Can I help you? (formal)", "back": "Kann ich Ihnen helfen?", "wordId": "w.kann-ich-ihnen-helfen" },
+        { "id": "a1-36.card.8", "de": "That's mine.", "back": "Das gehört mir.", "wordId": "w.das-gehoert-mir" }
+      ]
+    },
+    {
+      "id": "a1-36.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-36.mistake.1",
+          "when": "helfen takes the dative",
+          "setup": "Lena asks Maya for a hand, and Maya answers.",
+          "said": { "id": "a1-36.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Klar, ich helfe dich.", "en": "Sure, I'll help you." },
+          "reply": { "id": "a1-36.mistake.1.reply", "who": "lena", "mood": "confused", "de": "Helfen mag den Dativ: Ich helfe dir.", "en": "Helfen likes the dative: Ich helfe dir." },
+          "fix": "helfen, danken, gefallen, gehören and schmecken take the dative: Ich helfe dir, never dich."
+        },
+        {
+          "id": "a1-36.mistake.2",
+          "when": "I'm bored",
+          "setup": "Maya wants to say she is bored at the office.",
+          "said": { "id": "a1-36.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich bin langweilig.", "en": "I'm bored." },
+          "reply": { "id": "a1-36.mistake.2.reply", "who": "lena", "mood": "surprised", "de": "Du bist langweilig? Na danke!", "en": "You're boring? Well, thanks!" },
+          "fix": "Ich bin langweilig means \"I am boring\". Say Mir ist langweilig."
+        },
+        {
+          "id": "a1-36.mistake.3",
+          "when": "ihn or ihm",
+          "setup": "Maya talks about the boss and uses the accusative.",
+          "said": { "id": "a1-36.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich glaube, ihn ist alles egal.", "en": "I think he doesn't care about anything." },
+          "reply": { "id": "a1-36.mistake.3.reply", "who": "lena", "mood": "confused", "de": "Ihn? Dem Chef ist alles egal: ihm!", "en": "Ihn? To the boss everything is the same: ihm!" },
+          "fix": "de-n = ih-n (accusative), de-m = ih-m (dative). Das ist ihm egal."
+        }
+      ]
+    },
+    {
+      "id": "a1-36.s.fact",
+      "type": "fact",
+      "title": "Sausage",
+      "text": "Das ist mir Wurst (\"that's sausage to me\") is a playful way of saying \"I don't care\". It means exactly the same as Das ist mir egal."
+    },
+    {
+      "id": "a1-36.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-36.q1",
+          "q": "Say \"I'm cold.\"",
+          "accept": ["Mir ist kalt."],
+          "why": "Mir ist kalt."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-36.q2",
+          "q": "Say \"I'm bored.\" (careful!)",
+          "accept": ["Mir ist langweilig."],
+          "why": "Mir ist langweilig. (Ich bin langweilig = I'm boring!)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-36.q3",
+          "q": "Kann ich ___ helfen? (you, formal)",
+          "accept": ["Ihnen"],
+          "why": "Ihnen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-36.q4",
+          "q": "Das Buch gehört ___. (him)",
+          "accept": ["ihm"],
+          "why": "ihm."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-36.q5",
+          "q": "Wie geht es ___? (her)",
+          "accept": ["ihr"],
+          "why": "ihr."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-36.q6",
+          "q": "Die Jacke steht ___ gut! (you, du)",
+          "accept": ["dir"],
+          "why": "dir."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-36.q7",
+          "q": "Translate: \"I don't care.\"",
+          "accept": ["Das ist mir egal.", "Das ist mir Wurst."],
+          "why": "Das ist mir egal. (or Das ist mir Wurst.)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-36.q8",
+          "q": "Correct it: Ich helfe dich.",
+          "accept": ["Ich helfe dir."],
+          "why": "Ich helfe dir. helfen takes the dative."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn just mir and dir in five expressions. You'll use them daily.",
+      "revisit": "a1-36.s.expressions"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1, 2 or 7? Learn the expressions table as fixed phrases. Wrong on 3 to 6 or 8? Write out the dative pronoun column five times.",
+      "revisit": "a1-36.s.pronouns"
+    },
+    {
+      "min": 7,
+      "text": "Module 5 complete. You can use all three A1 cases. That's the core of German grammar."
+    }
+  ],
+  "task": {
+    "text": "Use Mir ist ..., Das gefällt mir and Das schmeckt mir in real life this week.",
+    "checklist": ["Mir ist ...", "Das gefällt mir", "Das schmeckt mir"]
+  }
+}

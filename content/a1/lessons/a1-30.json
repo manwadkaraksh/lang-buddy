@@ -1,0 +1,316 @@
+{
+  "id": "a1-30",
+  "number": "30",
+  "module": "a1-m5",
+  "title": "Eating out",
+  "goal": "Handle a whole restaurant visit, from booking to tipping.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya asked questions all week.",
+    "teaser": "Maya buys a lamp, and her phone rings."
+  },
+  "words": [
+    { "id": "w.speisekarte", "de": "Speisekarte", "en": "menu", "pos": "noun", "article": "die", "plural": "Speisekarten" },
+    { "id": "w.vorspeise", "de": "Vorspeise", "en": "starter", "pos": "noun", "article": "die", "plural": "Vorspeisen" },
+    { "id": "w.hauptgericht", "de": "Hauptgericht", "en": "main course", "pos": "noun", "article": "das", "plural": "Hauptgerichte" },
+    { "id": "w.nachspeise", "de": "Nachspeise", "en": "dessert", "pos": "noun", "article": "die", "plural": "Nachspeisen" },
+    { "id": "w.nachtisch", "de": "Nachtisch", "en": "dessert", "pos": "noun", "article": "der", "plural": "Nachtische" },
+    { "id": "w.beilage", "de": "Beilage", "en": "side dish", "pos": "noun", "article": "die", "plural": "Beilagen" },
+    { "id": "w.tagesgericht", "de": "Tagesgericht", "en": "dish of the day", "pos": "noun", "article": "das", "plural": "Tagesgerichte" },
+    { "id": "w.rechnung", "de": "Rechnung", "en": "bill", "pos": "noun", "article": "die", "plural": "Rechnungen" },
+    { "id": "w.schnitzel", "de": "Schnitzel", "en": "schnitzel", "pos": "noun", "article": "das", "plural": "Schnitzel" },
+    { "id": "w.radler", "de": "Radler", "en": "shandy (beer and lemonade)", "pos": "noun", "article": "das", "plural": "Radler" },
+    { "id": "w.leitungswasser", "de": "Leitungswasser", "en": "tap water", "pos": "noun", "article": "das" },
+    { "id": "w.haben-sie-reserviert", "de": "Haben Sie reserviert?", "en": "Do you have a reservation?", "pos": "phrase" },
+    { "id": "w.ich-nehme", "de": "Ich nehme ...", "en": "I'll have ...", "pos": "phrase" },
+    { "id": "w.fuer-mich", "de": "Für mich ...", "en": "For me ...", "pos": "phrase" },
+    { "id": "w.was-empfehlen-sie", "de": "Was empfehlen Sie?", "en": "What do you recommend?", "pos": "phrase" },
+    { "id": "w.ist-hier-noch-frei", "de": "Ist hier noch frei?", "en": "Is this seat free?", "pos": "phrase" },
+    { "id": "w.guten-appetit", "de": "Guten Appetit!", "en": "Enjoy your meal!", "pos": "phrase" },
+    { "id": "w.die-rechnung-bitte", "de": "Die Rechnung, bitte.", "en": "The bill, please.", "pos": "phrase" },
+    { "id": "w.zusammen-oder-getrennt", "de": "Zusammen oder getrennt?", "en": "Together or separately?", "pos": "phrase" },
+    { "id": "w.machen-sie-20", "de": "Machen Sie 20.", "en": "Make it 20. (keep the change)", "pos": "phrase" },
+    { "id": "w.stimmt-so", "de": "Stimmt so.", "en": "Keep the change.", "pos": "phrase" },
+    { "id": "w.ich-bekomme", "de": "Ich bekomme ...", "en": "I'll have ... (literally: I get)", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-30.s.scene",
+      "type": "dialogue",
+      "title": "Maya and Lena at a traditional Gasthaus",
+      "caption": "Three moments: arriving, ordering, paying. Notice how Maya tips.",
+      "moments": [
+        {
+          "id": "a1-30.scene.m1",
+          "scene": "gasthaus",
+          "time": "evening",
+          "place": "Arriving · 19:00",
+          "lines": [
+            { "id": "a1-30.scene.m1.1", "who": "extra", "name": "Waiter", "look": 2, "mood": "happy", "de": "Guten Abend! Haben Sie reserviert?", "en": "Good evening! Do you have a reservation?" },
+            { "id": "a1-30.scene.m1.2", "who": "lena", "mood": "happy", "de": "Ja, auf den Namen Huber, für zwei Personen.", "en": "Yes, under the name Huber, for two." },
+            { "id": "a1-30.scene.m1.3", "who": "extra", "name": "Waiter", "look": 2, "mood": "neutral", "de": "Bitte schön. Was möchten Sie trinken?", "en": "Here you are. What would you like to drink?" },
+            { "id": "a1-30.scene.m1.4", "who": "maya", "mood": "neutral", "de": "Ein Wasser, bitte. Still.", "en": "A water, please. Still." },
+            { "id": "a1-30.scene.m1.5", "who": "lena", "mood": "happy", "de": "Und für mich ein Radler.", "en": "And for me a shandy." }
+          ],
+          "collects": ["w.haben-sie-reserviert", "w.radler"]
+        },
+        {
+          "id": "a1-30.scene.m2",
+          "scene": "gasthaus",
+          "time": "evening",
+          "place": "Ordering · 19:40",
+          "lines": [
+            { "id": "a1-30.scene.m2.1", "who": "extra", "name": "Waiter", "look": 2, "mood": "neutral", "stage": "(later)", "de": "Haben Sie gewählt?", "en": "Have you decided?" },
+            { "id": "a1-30.scene.m2.2", "who": "maya", "mood": "happy", "de": "Ja, ich nehme das Schnitzel mit Pommes.", "en": "Yes, I'll have the schnitzel with fries." },
+            { "id": "a1-30.scene.m2.3", "who": "lena", "mood": "happy", "de": "Für mich die Käsespätzle, bitte.", "en": "For me the cheese spätzle, please." }
+          ],
+          "collects": ["w.ich-nehme", "w.fuer-mich", "w.schnitzel"]
+        },
+        {
+          "id": "a1-30.scene.m3",
+          "scene": "gasthaus",
+          "time": "night",
+          "place": "The bill · 21:00",
+          "lines": [
+            { "id": "a1-30.scene.m3.1", "who": "maya", "mood": "neutral", "stage": "(after dinner)", "de": "Wir möchten bitte zahlen.", "en": "We'd like to pay, please." },
+            { "id": "a1-30.scene.m3.2", "who": "extra", "name": "Waiter", "look": 2, "mood": "neutral", "de": "Zusammen oder getrennt?", "en": "Together or separately?" },
+            { "id": "a1-30.scene.m3.3", "who": "maya", "mood": "neutral", "de": "Getrennt. Das Schnitzel und das Wasser.", "en": "Separately. The schnitzel and the water." },
+            { "id": "a1-30.scene.m3.4", "who": "extra", "name": "Waiter", "look": 2, "mood": "neutral", "de": "18,40 Euro.", "en": "18.40 euros." },
+            { "id": "a1-30.scene.m3.5", "who": "maya", "mood": "happy", "de": "Machen Sie 20.", "en": "Make it 20." }
+          ],
+          "collects": ["w.zusammen-oder-getrennt", "w.machen-sie-20"]
+        }
+      ]
+    },
+    {
+      "id": "a1-30.s.booking",
+      "type": "explore",
+      "title": "1. Booking and arriving",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Ich möchte einen Tisch für zwei Personen reservieren.", "I'd like to book a table for two."],
+          ["Heute Abend um 19 Uhr.", "Tonight at 7."],
+          ["Ist hier noch frei?", "Is this seat free?"],
+          ["Wir haben reserviert, auf den Namen ...", "We have a booking under the name ..."]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-30.s.menu",
+      "type": "explore",
+      "title": "2. The menu (die Speisekarte)",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["die Vorspeise", "starter"],
+          ["das Hauptgericht", "main course"],
+          ["die Nachspeise / der Nachtisch", "dessert"],
+          ["die Beilage", "side dish"],
+          ["vegetarisch / vegan", "vegetarian / vegan"],
+          ["das Tagesgericht", "dish of the day"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-30.s.ordering",
+      "type": "explore",
+      "title": "3. Ordering",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Ich nehme ... / Für mich ...", "I'll have ... / For me ..."],
+          ["Ich hätte gern ...", "I'd like ..."],
+          ["Was empfehlen Sie?", "What do you recommend?"],
+          ["Ohne Zwiebeln, bitte.", "Without onions, please."],
+          ["Ein Wasser mit / ohne Kohlensäure.", "A sparkling / still water."],
+          ["Ein Leitungswasser, bitte.", "A tap water, please. (Not always offered!)"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-30.s.during",
+      "type": "explore",
+      "title": "4. During the meal",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Guten Appetit!", "Enjoy your meal!"],
+          ["Es schmeckt sehr gut!", "It's delicious!"],
+          ["Entschuldigung, das ist kalt.", "Excuse me, this is cold."],
+          ["Noch ein Bier, bitte.", "Another beer, please."]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-30.s.paying",
+      "type": "explore",
+      "title": "5. Paying",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Die Rechnung, bitte. / Wir möchten zahlen.", "The bill, please. / We'd like to pay."],
+          ["Zusammen oder getrennt?", "Together or separately?"],
+          ["Kann ich mit Karte zahlen?", "Can I pay by card?"],
+          ["Stimmt so. / Machen Sie 20.", "Keep the change. / Make it 20."]
+        ],
+        "deColumns": [0]
+      },
+      "fact": "How tipping works: you don't leave money on the table. You tell the waiter the total you want to pay, including the tip, as you pay. Bill 18,40 € → \"Machen Sie 20\". About 5 to 10% is normal."
+    },
+    {
+      "id": "a1-30.s.cards",
+      "type": "flipCards",
+      "title": "Survival lines",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        { "id": "a1-30.card.1", "de": "I'll have the schnitzel.", "back": "Ich nehme das Schnitzel. Or: Ich bekomme ein Schnitzel.", "wordId": "w.ich-nehme" },
+        { "id": "a1-30.card.2", "de": "For me ...", "back": "Für mich ... Handy for ordering in a group.", "wordId": "w.fuer-mich" },
+        { "id": "a1-30.card.3", "de": "What do you recommend?", "back": "Was empfehlen Sie?", "wordId": "w.was-empfehlen-sie" },
+        { "id": "a1-30.card.4", "de": "Is this seat free?", "back": "Ist hier noch frei?", "wordId": "w.ist-hier-noch-frei" },
+        { "id": "a1-30.card.5", "de": "The bill, please.", "back": "Die Rechnung, bitte. Or: Wir möchten zahlen.", "wordId": "w.die-rechnung-bitte" },
+        { "id": "a1-30.card.6", "de": "Together or separately?", "back": "Zusammen oder getrennt? Separate bills are completely normal.", "wordId": "w.zusammen-oder-getrennt" },
+        { "id": "a1-30.card.7", "de": "Keep the change.", "back": "Stimmt so. Or tell the total: Machen Sie 20.", "wordId": "w.stimmt-so" },
+        { "id": "a1-30.card.8", "de": "Enjoy your meal!", "back": "Guten Appetit!", "wordId": "w.guten-appetit" }
+      ]
+    },
+    {
+      "id": "a1-30.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-30.mistake.1",
+          "when": "Waiting for the bill",
+          "setup": "Maya has finished and waits. The waiter does not come.",
+          "said": { "id": "a1-30.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Der Kellner ist so langsam. Wir warten seit einer Stunde!", "en": "The waiter is so slow. We've been waiting for an hour!" },
+          "reply": { "id": "a1-30.mistake.1.reply", "who": "lena", "mood": "happy", "de": "Er lässt uns in Ruhe. Du musst sagen: Die Rechnung, bitte.", "en": "He's leaving us in peace. You have to say: The bill, please." },
+          "fix": "Waiters won't bring the bill until you ask. Lingering is normal; it's not slow service."
+        },
+        {
+          "id": "a1-30.mistake.2",
+          "when": "bekommen is not \"become\"",
+          "setup": "Maya hears Ich bekomme ein Schnitzel and then tries bekommen herself.",
+          "said": { "id": "a1-30.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich bekomme müde.", "en": "I'm getting tired." },
+          "reply": { "id": "a1-30.mistake.2.reply", "who": "lena", "mood": "confused", "de": "Bekommen? Du bekommst ein Schnitzel, aber du bist müde!", "en": "Bekommen? You get a schnitzel, but you are tired!" },
+          "fix": "bekommen means \"get\", not \"become\". Ich bekomme ein Schnitzel (I'll have a schnitzel) is very common for ordering."
+        },
+        {
+          "id": "a1-30.mistake.3",
+          "when": "Tap water",
+          "setup": "Maya asks for the English default.",
+          "said": { "id": "a1-30.mistake.3.said", "who": "maya", "mood": "happy", "de": "Ein Leitungswasser, bitte.", "en": "A tap water, please." },
+          "reply": { "id": "a1-30.mistake.3.reply", "who": "extra", "name": "Waiter", "look": 2, "mood": "surprised", "de": "Leitungswasser? Das gibt es nicht überall ...", "en": "Tap water? That isn't available everywhere ..." },
+          "fix": "Ein Leitungswasser, bitte is correct, but it's not always offered. Many places only serve bottled water."
+        }
+      ]
+    },
+    {
+      "id": "a1-30.s.fact",
+      "type": "fact",
+      "title": "Separate bills",
+      "text": "Getrennt (separate bills) is completely normal in Germany, even on dates. Waiters will happily split a table of ten into ten bills."
+    },
+    {
+      "id": "a1-30.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-30.q1",
+          "q": "Book a table for four at 8 pm. Which sentence is right?",
+          "options": [
+            "Ich möchte einen Tisch für vier Personen um 20 Uhr reservieren.",
+            "Ich möchte reservieren einen Tisch für vier Personen um 20 Uhr.",
+            "Ich möchte ein Tisch für vier Personen um 20 Uhr reservieren.",
+            "Ich reservieren möchte einen Tisch für vier Personen um 20 Uhr."
+          ],
+          "answer": 0,
+          "why": "Ich möchte einen Tisch für vier Personen um 20 Uhr reservieren. The second verb goes to the end, and einen Tisch is accusative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-30.q2",
+          "q": "Ask if a seat is free.",
+          "accept": ["Ist hier noch frei?"],
+          "why": "Ist hier noch frei?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-30.q3",
+          "q": "Order a still water.",
+          "accept": ["Ein stilles Wasser, bitte.", "Ein Wasser ohne Kohlensäure, bitte."],
+          "why": "Ein stilles Wasser, bitte. or Ein Wasser ohne Kohlensäure, bitte."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-30.q4",
+          "q": "What is das Hauptgericht?",
+          "options": ["Main course", "Starter", "Dessert", "Side dish"],
+          "answer": 0,
+          "why": "Main course."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-30.q5",
+          "q": "Ask what the waiter recommends.",
+          "accept": ["Was empfehlen Sie?"],
+          "why": "Was empfehlen Sie?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-30.q6",
+          "q": "Ask for the bill.",
+          "accept": ["Die Rechnung, bitte.", "Wir möchten zahlen.", "Wir möchten bitte zahlen."],
+          "why": "Die Rechnung, bitte."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-30.q7",
+          "q": "Your bill is 27,50 €. Tip by telling the waiter the total.",
+          "accept": ["Machen Sie 30.", "Machen Sie 29."],
+          "why": "Machen Sie 30. (or 29)"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-30.q8",
+          "q": "Does Ich bekomme einen Salat mean \"I'm becoming a salad\"?",
+          "options": ["No, it means I'll have a salad.", "Yes, bekommen means become.", "Only in Bavaria.", "Only for vegetarians."],
+          "answer": 0,
+          "why": "No! bekommen means \"to get\". \"I'll have a salad.\""
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three survival lines first: Ich nehme ..., Die Rechnung, bitte, Stimmt so.",
+      "revisit": "a1-30.s.ordering"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1 or 5? Review steps 1 and 3. Wrong on 7? Reread how tipping works.",
+      "revisit": "a1-30.s.paying"
+    },
+    {
+      "min": 7,
+      "text": "Book a real table and use it."
+    }
+  ],
+  "task": {
+    "text": "Eat out and speak only German from greeting to tip.",
+    "checklist": ["Greet and ask for a table", "Order food and drink", "Ask for the bill and tip"]
+  }
+}

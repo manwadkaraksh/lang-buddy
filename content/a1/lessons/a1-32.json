@@ -1,0 +1,707 @@
+{
+  "id": "a1-32",
+  "number": "32",
+  "module": "a1-m5",
+  "title": "Giving a present",
+  "goal": "Understand the dative, the \"to whom\" case, and the prepositions that always trigger it.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya bought a lamp.",
+    "teaser": "Lena plans Maya's birthday."
+  },
+  "words": [
+    {
+      "id": "w.mutter",
+      "de": "Mutter",
+      "en": "mother",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mütter"
+    },
+    {
+      "id": "w.vater",
+      "de": "Vater",
+      "en": "father",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Väter"
+    },
+    {
+      "id": "w.nachbar",
+      "de": "Nachbar",
+      "en": "neighbour (m)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Nachbarn"
+    },
+    {
+      "id": "w.blume",
+      "de": "Blume",
+      "en": "flower",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Blumen"
+    },
+    {
+      "id": "w.gast",
+      "de": "Gast",
+      "en": "guest",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Gäste"
+    },
+    {
+      "id": "w.schokolade",
+      "de": "Schokolade",
+      "en": "chocolate",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Schokoladen"
+    },
+    {
+      "id": "w.geschenk",
+      "de": "Geschenk",
+      "en": "present",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Geschenke"
+    },
+    {
+      "id": "w.umzug",
+      "de": "Umzug",
+      "en": "move (to a new home)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Umzüge"
+    },
+    {
+      "id": "w.bahnhof",
+      "de": "Bahnhof",
+      "en": "station",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Bahnhöfe"
+    },
+    {
+      "id": "w.schenken",
+      "de": "schenken",
+      "en": "to give as a present",
+      "pos": "verb",
+      "thirdPerson": "schenkt"
+    },
+    {
+      "id": "w.geben",
+      "de": "geben",
+      "en": "to give",
+      "pos": "verb",
+      "thirdPerson": "gibt"
+    },
+    {
+      "id": "w.helfen",
+      "de": "helfen",
+      "en": "to help",
+      "pos": "verb",
+      "thirdPerson": "hilft"
+    },
+    {
+      "id": "w.zeigen",
+      "de": "zeigen",
+      "en": "to show",
+      "pos": "verb",
+      "thirdPerson": "zeigt"
+    },
+    {
+      "id": "w.danken",
+      "de": "danken",
+      "en": "to thank",
+      "pos": "verb",
+      "thirdPerson": "dankt"
+    },
+    {
+      "id": "w.gehoeren",
+      "de": "gehören",
+      "en": "to belong to",
+      "pos": "verb",
+      "thirdPerson": "gehört"
+    },
+    {
+      "id": "w.aus",
+      "de": "aus",
+      "en": "from, out of",
+      "pos": "other"
+    },
+    {
+      "id": "w.bei",
+      "de": "bei",
+      "en": "at (someone's place / work)",
+      "pos": "other"
+    },
+    {
+      "id": "w.mit",
+      "de": "mit",
+      "en": "with, by (transport)",
+      "pos": "other"
+    },
+    {
+      "id": "w.nach",
+      "de": "nach",
+      "en": "after; to (cities, countries)",
+      "pos": "other"
+    },
+    {
+      "id": "w.seit",
+      "de": "seit",
+      "en": "since, for (time)",
+      "pos": "other"
+    },
+    {
+      "id": "w.von",
+      "de": "von",
+      "en": "from, of",
+      "pos": "other"
+    },
+    {
+      "id": "w.zu",
+      "de": "zu",
+      "en": "to (people, places)",
+      "pos": "other"
+    },
+    {
+      "id": "w.zum",
+      "de": "zum",
+      "en": "to the (zu dem)",
+      "pos": "other"
+    },
+    {
+      "id": "w.zur",
+      "de": "zur",
+      "en": "to the (zu der)",
+      "pos": "other"
+    },
+    {
+      "id": "w.beim",
+      "de": "beim",
+      "en": "at the (bei dem)",
+      "pos": "other"
+    },
+    {
+      "id": "w.vom",
+      "de": "vom",
+      "en": "from the (von dem)",
+      "pos": "other"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-32.s.scene",
+      "type": "dialogue",
+      "title": "Jonas's mum is coming to visit",
+      "caption": "Listen for dem, der and einem: the article changes when someone receives something.",
+      "moments": [
+        {
+          "id": "a1-32.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Planning the visit · 18:00",
+          "lines": [
+            {
+              "id": "a1-32.scene.m1.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Meine Mutter kommt am Samstag. Ich schenke der Mutter Blumen.",
+              "en": "My mum is coming on Saturday. I'm giving (my) mother flowers."
+            },
+            {
+              "id": "a1-32.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Und was schenkst du dem Vater?",
+              "en": "And what are you giving (your) father?"
+            },
+            {
+              "id": "a1-32.scene.m1.3",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Er kommt nicht. Er hilft dem Nachbarn beim Umzug.",
+              "en": "He's not coming. He's helping the neighbour move."
+            }
+          ],
+          "collects": [
+            "w.mutter",
+            "w.schenken",
+            "w.helfen",
+            "w.umzug"
+          ]
+        },
+        {
+          "id": "a1-32.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Chocolate and the bus · 18:03",
+          "lines": [
+            {
+              "id": "a1-32.scene.m2.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ich bringe einem Gast immer Schokolade mit.",
+              "en": "I always bring a guest chocolate."
+            },
+            {
+              "id": "a1-32.scene.m2.2",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Perfekt. Wir fahren dann mit dem Bus zum Bahnhof und holen sie ab.",
+              "en": "Perfect. Then we'll take the bus to the station and pick her up."
+            }
+          ],
+          "collects": [
+            "w.gast",
+            "w.schokolade",
+            "w.mit",
+            "w.bahnhof",
+            "w.zum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-32.s.dative",
+      "type": "explore",
+      "title": "The dative: who receives it?",
+      "intro": "The dative marks the person who receives something, the indirect object. Ask \"to whom?\" or \"for whom?\". Ich schenke der Mutter (to whom? dative) die Blumen (what? accusative).",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Nominative",
+          "Accusative",
+          "Dative"
+        ],
+        "rows": [
+          [
+            "masc.",
+            "der / ein",
+            "den / einen",
+            "dem / einem"
+          ],
+          [
+            "fem.",
+            "die / eine",
+            "die / eine",
+            "der / einer"
+          ],
+          [
+            "neut.",
+            "das / ein",
+            "das / ein",
+            "dem / einem"
+          ],
+          [
+            "plural",
+            "die / –",
+            "die / –",
+            "den / –"
+          ]
+        ],
+        "deColumns": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "a1-32.s.hooks",
+      "type": "explore",
+      "title": "Memory hooks",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-32.hook.dem",
+            "label": "Masculine and neuter: dem",
+            "de": "dem · einem",
+            "detail": "Masculine and neuter both become dem (m for \"to hi-m\")."
+          },
+          {
+            "id": "a1-32.hook.der",
+            "label": "Feminine: der",
+            "de": "der · einer",
+            "detail": "Feminine flips to der (yes, the same word as masculine nominative; context tells you)."
+          },
+          {
+            "id": "a1-32.hook.plural",
+            "label": "Plural: den + an extra -n",
+            "de": "den Kindern · mit den Freunden",
+            "detail": "Plural: den, plus an extra -n on the noun: den Kindern, mit den Freunden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-32.s.verbs",
+      "type": "explore",
+      "title": "Verbs that like the dative",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Verb",
+          "Example"
+        ],
+        "rows": [
+          [
+            "geben (give)",
+            "Ich gebe dem Kellner das Geld."
+          ],
+          [
+            "schenken (give as a present)",
+            "Wir schenken der Oma ein Buch."
+          ],
+          [
+            "zeigen (show)",
+            "Zeig dem Kind das Foto!"
+          ],
+          [
+            "helfen (help)",
+            "Ich helfe dem Nachbarn. (dative only!)"
+          ],
+          [
+            "danken (thank)",
+            "Ich danke dem Team."
+          ],
+          [
+            "gehören (belong to)",
+            "Das Fahrrad gehört dem Mann."
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-32.s.prepositions",
+      "type": "explore",
+      "title": "Dative prepositions: always, no exceptions",
+      "intro": "aus, bei, mit, nach, seit, von, zu. Chant it as a rhythm: aus-bei-mit, nach-seit-von-zu ...",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Preposition",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "aus",
+            "from, out of",
+            "aus dem Haus"
+          ],
+          [
+            "bei",
+            "at (someone's place / work)",
+            "bei der Arbeit, bei meinen Eltern"
+          ],
+          [
+            "mit",
+            "with, by (transport)",
+            "mit dem Bus, mit der Bahn"
+          ],
+          [
+            "nach",
+            "after; to (cities, countries)",
+            "nach dem Essen"
+          ],
+          [
+            "seit",
+            "since, for (time)",
+            "seit einem Jahr"
+          ],
+          [
+            "von",
+            "from, of",
+            "von der Arbeit"
+          ],
+          [
+            "zu",
+            "to (people, places)",
+            "zu dem Arzt → zum Arzt"
+          ]
+        ],
+        "deColumns": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-32.s.contractions",
+      "type": "explore",
+      "title": "Contractions you'll hear constantly",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Long",
+          "Short"
+        ],
+        "rows": [
+          [
+            "zu dem",
+            "zum (zum Bahnhof)"
+          ],
+          [
+            "zu der",
+            "zur (zur Arbeit)"
+          ],
+          [
+            "bei dem",
+            "beim (beim Arzt)"
+          ],
+          [
+            "von dem",
+            "vom (vom Supermarkt)"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-32.s.cards",
+      "type": "flipCards",
+      "title": "Which article?",
+      "prompt": "Pick the dative, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-32.card.1",
+          "de": "mit ___ Bus (der)",
+          "back": "mit dem Bus. mit takes the dative.",
+          "wordId": "w.mit"
+        },
+        {
+          "id": "a1-32.card.2",
+          "de": "mit ___ U-Bahn (die)",
+          "back": "mit der U-Bahn. Feminine dative is der."
+        },
+        {
+          "id": "a1-32.card.3",
+          "de": "Ich gebe ___ Kind einen Apfel. (das)",
+          "back": "dem Kind.",
+          "wordId": "w.geben"
+        },
+        {
+          "id": "a1-32.card.4",
+          "de": "Wir helfen ___ Nachbarin. (die)",
+          "back": "der Nachbarin. helfen takes the dative.",
+          "wordId": "w.helfen"
+        },
+        {
+          "id": "a1-32.card.5",
+          "de": "zu + dem Arzt",
+          "back": "zum Arzt.",
+          "wordId": "w.zum"
+        },
+        {
+          "id": "a1-32.card.6",
+          "de": "von + der Arbeit",
+          "back": "von der Arbeit. (vom is von + dem.)",
+          "wordId": "w.von"
+        },
+        {
+          "id": "a1-32.card.7",
+          "de": "mit den Kinder___",
+          "back": "mit den Kindern. Plural dative adds -n."
+        },
+        {
+          "id": "a1-32.card.8",
+          "de": "aus, bei, mit, nach, seit, von, zu",
+          "back": "Always the dative, no exceptions. Chant it."
+        }
+      ]
+    },
+    {
+      "id": "a1-32.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-32.mistake.1",
+          "when": "helfen",
+          "setup": "Maya offers to help Jonas, thinking of English \"help you\".",
+          "said": {
+            "id": "a1-32.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich helfe dich.",
+            "en": "I'll help you."
+          },
+          "reply": {
+            "id": "a1-32.mistake.1.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Helfen mag den Dativ, Maya: Ich helfe dir.",
+            "en": "Helfen likes the dative, Maya: Ich helfe dir."
+          },
+          "fix": "helfen takes the dative even though English \"help\" feels like a direct object: Ich helfe dir, not Ich helfe dich."
+        },
+        {
+          "id": "a1-32.mistake.2",
+          "when": "The plural -n",
+          "setup": "Maya talks about her trip and forgets the extra -n.",
+          "said": {
+            "id": "a1-32.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich fahre mit den Freunde nach Prag.",
+            "en": "I'm going to Prague with my friends."
+          },
+          "reply": {
+            "id": "a1-32.mistake.2.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Mit den Freunde? Im Dativ Plural braucht das Nomen ein -n: Freunden.",
+            "en": "Mit den Freunde? In the dative plural the noun needs an -n: Freunden."
+          },
+          "fix": "Don't forget the plural -n: mit den Freunden."
+        },
+        {
+          "id": "a1-32.mistake.3",
+          "when": "Feminine dative",
+          "setup": "Maya says how she gets to work, and uses die after mit.",
+          "said": {
+            "id": "a1-32.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich fahre mit die U-Bahn.",
+            "en": "I go by U-Bahn."
+          },
+          "reply": {
+            "id": "a1-32.mistake.3.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Mit die? Nach mit kommt der Dativ: mit der U-Bahn.",
+            "en": "Mit die? After mit comes the dative: mit der U-Bahn."
+          },
+          "fix": "mit always takes the dative, and feminine dative is der: mit der U-Bahn."
+        }
+      ]
+    },
+    {
+      "id": "a1-32.s.fact",
+      "type": "fact",
+      "title": "The dative song",
+      "text": "Learners of German often memorise the dative prepositions as a song or rhyme. One version goes: \"aus, bei, mit, nach, seit, von, zu – fahren immer mit dem Dativ, du!\""
+    },
+    {
+      "id": "a1-32.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-32.q1",
+          "q": "Ich fahre mit ___ Bus. (der)",
+          "accept": [
+            "dem"
+          ],
+          "why": "dem."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-32.q2",
+          "q": "Ich fahre mit ___ U-Bahn. (die)",
+          "accept": [
+            "der"
+          ],
+          "why": "der. Feminine dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-32.q3",
+          "q": "Ich gebe ___ Kind einen Apfel. (das)",
+          "accept": [
+            "dem"
+          ],
+          "why": "dem."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-32.q4",
+          "q": "Wir helfen ___ Nachbarin. (die)",
+          "accept": [
+            "der"
+          ],
+          "why": "der."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-32.q5",
+          "q": "Ich gehe ___ Arzt. (zu + dem)",
+          "accept": [
+            "zum"
+          ],
+          "why": "zum."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-32.q6",
+          "q": "Sie kommt ___ Arbeit. (von + der)",
+          "accept": [
+            "von der"
+          ],
+          "why": "von der. (von + der does not contract.)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-32.q7",
+          "q": "Ich spiele mit ___ Kinder___. (die, plural) Write both parts.",
+          "accept": [
+            "den Kindern"
+          ],
+          "why": "den Kindern. Plural dative: den + -n."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-32.q8",
+          "q": "In Ich schenke dem Vater ein Buch, what is dative and what is accusative?",
+          "options": [
+            "dem Vater is dative (to whom), ein Buch is accusative (what)",
+            "ein Buch is dative, dem Vater is accusative",
+            "Both are dative",
+            "Both are accusative"
+          ],
+          "answer": 0,
+          "why": "dem Vater = dative (to whom), ein Buch = accusative (what)."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "For now, memorise just mit dem / mit der with five transport words. The rest builds on that.",
+      "revisit": "a1-32.s.hooks"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 2 or 4? Feminine dative is der, the surprising one. Wrong on 5 or 6? Learn the four contractions. Wrong on 7? Remember the plural -n.",
+      "revisit": "a1-32.s.contractions"
+    },
+    {
+      "min": 7,
+      "text": "You now know all three A1 cases. Huge."
+    }
+  ],
+  "task": {
+    "text": "Say how you get to work, school or the shop.",
+    "checklist": [
+      "Ich fahre mit dem ...",
+      "Ich fahre mit der ..."
+    ]
+  }
+}

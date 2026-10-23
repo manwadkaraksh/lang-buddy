@@ -40,7 +40,7 @@ describe("walk-on speakers", () => {
     const lesson = lessons.find((l) => l.id === "a1-04")!;
     const html = render(lesson, lesson.steps.findIndex((s) => s.type === "dialogue"));
     expect(html).toContain("Seller, neutral");
-    expect(html).toContain('data-scene="park"');
+    expect(html).toContain('data-scene="flea-market"');
   });
 
   it("labels a walk-on's bubble with the name from the line", () => {

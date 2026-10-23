@@ -29,9 +29,11 @@ Walk-ons (the `extra` speaker, named per line, never in *Meet the cast*): Seller
 | street | Streets, directions, taxis, the airport pick-up |
 | ubahn | U-Bahn, trams, trains, ticket inspection |
 | bakery | Bakery, ice cream shop, supermarket, department store |
-| cafe | Language café, cafés, Gasthaus, restaurants, drinks |
+| cafe | Language café, cafés, ice cream shop, drinks |
 | waiting-room | Bürgeramt, doctor, pharmacy, bank, post office, gym desk |
-| park | Mauerpark and its flea market, yoga, walks |
+| park | Mauerpark, yoga, walks |
+| flea-market | The flea market stalls (Mauerpark): bargains, furniture, lamps |
+| gasthaus | The traditional Gasthaus: restaurant meals, booking, paying |
 
 New recurring characters or backdrops are proposed to the owner and approved before they are built.
 

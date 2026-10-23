@@ -38,7 +38,7 @@
       "moments": [
         {
           "id": "a1-04.scene.m1",
-          "scene": "park",
+          "scene": "flea-market",
           "time": "day",
           "place": "The lamp stall · 11:00",
           "lines": [
@@ -51,7 +51,7 @@
         },
         {
           "id": "a1-04.scene.m2",
-          "scene": "park",
+          "scene": "flea-market",
           "time": "day",
           "place": "The vase · 11:05",
           "lines": [

@@ -4,7 +4,7 @@ import { z } from 'zod';
 const Id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
 export const CharId = z.enum(['maya', 'jonas', 'schulz', 'ozturk', 'lena', 'sophie', 'extra', 'narrator']);
 export const Mood = z.enum(['neutral', 'happy', 'confused', 'surprised']);
-export const Scene = z.enum(['kitchen', 'stairwell', 'spaeti', 'office', 'street', 'ubahn', 'bakery', 'cafe', 'waiting-room', 'park']);
+export const Scene = z.enum(['kitchen', 'stairwell', 'spaeti', 'office', 'street', 'ubahn', 'bakery', 'cafe', 'waiting-room', 'park', 'gasthaus', 'flea-market']);
 export const TimeOfDay = z.enum(['morning', 'day', 'evening', 'night']);
 
 export const Line = z.object({

@@ -1,0 +1,240 @@
+{
+  "id": "a1-29",
+  "number": "29",
+  "module": "a1-m5",
+  "title": "Ask anything",
+  "goal": "Master the full set of question words, including the combos that trip people up.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya chose her ice cream.",
+    "teaser": "Lena takes Maya to a Gasthaus."
+  },
+  "words": [
+    { "id": "w.wer", "de": "Wer?", "en": "Who?", "pos": "adv" },
+    { "id": "w.was", "de": "Was?", "en": "What?", "pos": "adv" },
+    { "id": "w.wo", "de": "Wo?", "en": "Where (at)?", "pos": "adv" },
+    { "id": "w.wie", "de": "Wie?", "en": "How?", "pos": "adv" },
+    { "id": "w.warum", "de": "Warum?", "en": "Why?", "pos": "adv" },
+    { "id": "w.wie-viel", "de": "Wie viel?", "en": "How much?", "pos": "adv" },
+    { "id": "w.wie-viele", "de": "Wie viele?", "en": "How many?", "pos": "adv" },
+    { "id": "w.wie-alt", "de": "Wie alt?", "en": "How old?", "pos": "adv" },
+    { "id": "w.wie-lange", "de": "Wie lange?", "en": "How long?", "pos": "adv" },
+    { "id": "w.wie-oft", "de": "Wie oft?", "en": "How often?", "pos": "adv" },
+    { "id": "w.wie-gross", "de": "Wie groß?", "en": "How big / tall?", "pos": "adv" },
+    { "id": "w.welch", "de": "welch-", "en": "which (welcher, welche, welches)", "pos": "other" },
+    { "id": "w.wen", "de": "Wen?", "en": "Whom? (who, as the object)", "pos": "adv" },
+    { "id": "w.wie-heisst-das-auf-deutsch", "de": "Wie heißt das auf Deutsch?", "en": "What's that called in German?", "pos": "phrase" },
+    { "id": "w.kueche", "de": "Küche", "en": "kitchen", "pos": "noun", "article": "die", "plural": "Küchen" },
+    { "id": "w.knopf", "de": "Knopf", "en": "button", "pos": "noun", "article": "der", "plural": "Knöpfe" },
+    { "id": "w.darum", "de": "Darum!", "en": "Because!", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-29.s.scene",
+      "type": "dialogue",
+      "title": "Maya's first week at work, she has questions",
+      "caption": "Every question starts with a question word, and the verb is next: chair 1, chair 2.",
+      "moments": [
+        {
+          "id": "a1-29.scene.m1",
+          "scene": "office",
+          "time": "morning",
+          "place": "The office kitchen · 9:30",
+          "lines": [
+            { "id": "a1-29.scene.m1.1", "who": "maya", "mood": "confused", "de": "Wo ist die Küche?", "en": "Where's the kitchen?" },
+            { "id": "a1-29.scene.m1.2", "who": "lena", "mood": "happy", "de": "Da hinten. Was suchst du?", "en": "Back there. What are you looking for?" },
+            { "id": "a1-29.scene.m1.3", "who": "maya", "mood": "neutral", "de": "Kaffee! Wie funktioniert die Maschine?", "en": "Coffee! How does the machine work?" },
+            { "id": "a1-29.scene.m1.4", "who": "lena", "mood": "happy", "de": "Knopf links. Wie viele Tassen trinkst du am Tag?", "en": "Left button. How many cups do you drink a day?" }
+          ],
+          "collects": ["w.kueche", "w.knopf", "w.wie-viele"]
+        },
+        {
+          "id": "a1-29.scene.m2",
+          "scene": "office",
+          "time": "morning",
+          "place": "Which milk? · 9:33",
+          "lines": [
+            { "id": "a1-29.scene.m2.1", "who": "maya", "mood": "neutral", "de": "Vier. Warum?", "en": "Four. Why?" },
+            { "id": "a1-29.scene.m2.2", "who": "lena", "mood": "happy", "de": "Nur so. Und welche Milch? Wir haben Hafer und Kuh.", "en": "Just asking. And which milk? We have oat and cow." },
+            { "id": "a1-29.scene.m2.3", "who": "maya", "mood": "neutral", "de": "Hafer. Wer kauft die Milch?", "en": "Oat. Who buys the milk?" },
+            { "id": "a1-29.scene.m2.4", "who": "lena", "mood": "happy", "de": "Diese Woche ... du!", "en": "This week ... you!" }
+          ],
+          "collects": ["w.welch", "w.wer"]
+        }
+      ]
+    },
+    {
+      "id": "a1-29.s.wie-combos",
+      "type": "explore",
+      "title": "The power combos with wie",
+      "intro": "The basics are from Lesson 10: wer, was, wo, woher, wohin, wann, wie, warum. Now add the wie family.",
+      "body": {
+        "widget": "table",
+        "columns": ["Question", "English", "Example"],
+        "rows": [
+          ["Wie viel?", "How much? (uncountable)", "Wie viel kostet das? Wie viel Zeit hast du?"],
+          ["Wie viele?", "How many? (countable)", "Wie viele Kinder hast du?"],
+          ["Wie alt?", "How old?", "Wie alt bist du?"],
+          ["Wie lange?", "How long?", "Wie lange wohnst du schon hier?"],
+          ["Wie oft?", "How often?", "Wie oft gehst du ins Fitnessstudio?"],
+          ["Wie spät?", "What time?", "Wie spät ist es?"],
+          ["Wie groß?", "How big / tall?", "Wie groß ist die Wohnung?"]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-29.s.choosing",
+      "type": "explore",
+      "title": "Which? Whom? What?",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-29.q.welch", "label": "Choosing: welch-", "de": "welcher Bus, welche Milch, welches Gleis", "detail": "Welch- means \"which\", and changes like der / die / das: welcher Bus, welche Milch, welches Gleis. (Full lesson: 53.)" },
+          { "id": "a1-29.q.wen", "label": "Asking about people: wer and wen", "de": "Wer ist das? · Wen besuchst du?", "detail": "wer (who, the subject) changes to wen (whom, accusative): Wer ist das? (Who is that?) Wen besuchst du? (Whom are you visiting? Who are you visiting?)" },
+          { "id": "a1-29.q.was", "label": "Asking about things with was", "de": "Was kostet das?", "detail": "Was ist das? Was machst du? Was kostet das? (Was kostet ... = How much is ...?)" },
+          { "id": "a1-29.q.order", "label": "The order never changes", "de": "Wie oft fährt die U-Bahn?", "detail": "Question word (chair 1), verb (chair 2), subject, rest." },
+          { "id": "a1-29.q.more", "label": "More examples", "de": "Wie viele Zimmer hat die Wohnung?", "detail": "Wie viele Zimmer hat die Wohnung? (How many rooms does the flat have?) Wie oft fährt die U-Bahn? (How often does the U-Bahn run?) Wen rufst du an? (Who are you calling?) Welcher Tag ist heute? (What day is it today?)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-29.s.cards",
+      "type": "flipCards",
+      "title": "Pick the question word",
+      "prompt": "Think of the question word, then tap the card to check.",
+      "cards": [
+        { "id": "a1-29.card.1", "de": "How many?", "back": "Wie viele? For things you can count.", "wordId": "w.wie-viele" },
+        { "id": "a1-29.card.2", "de": "How much?", "back": "Wie viel? For things you can't count.", "wordId": "w.wie-viel" },
+        { "id": "a1-29.card.3", "de": "How long?", "back": "Wie lange? Wie lange wohnst du schon hier?", "wordId": "w.wie-lange" },
+        { "id": "a1-29.card.4", "de": "How often?", "back": "Wie oft? Wie oft gehst du ins Fitnessstudio?", "wordId": "w.wie-oft" },
+        { "id": "a1-29.card.5", "de": "How old?", "back": "Wie alt? Wie alt bist du?", "wordId": "w.wie-alt" },
+        { "id": "a1-29.card.6", "de": "Whom? (object)", "back": "Wen? Wen besuchst du?", "wordId": "w.wen" },
+        { "id": "a1-29.card.7", "de": "Which? (der-word)", "back": "welcher. Welcher Bus fährt zum Bahnhof?", "wordId": "w.welch" },
+        { "id": "a1-29.card.8", "de": "What's that called in German?", "back": "Wie heißt das auf Deutsch?", "wordId": "w.wie-heisst-das-auf-deutsch" }
+      ]
+    },
+    {
+      "id": "a1-29.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-29.mistake.1",
+          "when": "What's your name?",
+          "setup": "Maya asks Lena's name word for word.",
+          "said": { "id": "a1-29.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Was ist dein Name?", "en": "What is your name?" },
+          "reply": { "id": "a1-29.mistake.1.reply", "who": "lena", "mood": "confused", "de": "Mein Name? Ich verstehe dich, aber ... du meinst: Wie heißt du?", "en": "My name? I understand you, but ... you mean: Wie heißt du?" },
+          "fix": "Was ist dein Name? is understood but odd. Say Wie heißt du? And \"What's it called?\" is Wie heißt das auf Deutsch?"
+        },
+        {
+          "id": "a1-29.mistake.2",
+          "when": "viel or viele",
+          "setup": "Maya asks how many children Lena has, with the wrong one.",
+          "said": { "id": "a1-29.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Wie viel Kinder hast du?", "en": "How many children do you have?" },
+          "reply": { "id": "a1-29.mistake.2.reply", "who": "lena", "mood": "confused", "de": "Wie viele! Kinder kann man zählen.", "en": "Wie viele! You can count children." },
+          "fix": "wie viel goes with something singular or uncountable (Wie viel Geld?); wie viele goes with plural, countable things (Wie viele Euro?)."
+        },
+        {
+          "id": "a1-29.mistake.3",
+          "when": "What time?",
+          "setup": "Maya asks when the bus leaves, and translates \"what time\" word for word.",
+          "said": { "id": "a1-29.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Was Zeit fährt der Bus?", "en": "What time does the bus leave?" },
+          "reply": { "id": "a1-29.mistake.3.reply", "who": "lena", "mood": "confused", "de": "Was Zeit? Sag: Wann fährt der Bus?", "en": "Was Zeit? Say: Wann fährt der Bus?" },
+          "fix": "For \"what time\" say Wann? or Um wie viel Uhr? There is no Was Zeit."
+        }
+      ]
+    },
+    {
+      "id": "a1-29.s.fact",
+      "type": "fact",
+      "title": "The Warum phase",
+      "text": "German children go through a Warum-Phase (why phase) just like English-speaking kids, and parents' favourite exhausted answer is Darum! (\"Because!\")."
+    },
+    {
+      "id": "a1-29.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-29.q1",
+          "q": "___ Geschwister hast du? (How many)",
+          "accept": ["Wie viele"],
+          "why": "Wie viele. Geschwister is plural."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-29.q2",
+          "q": "___ kostet die Jacke? (How much)",
+          "accept": ["Wie viel", "Was"],
+          "why": "Wie viel. (Was kostet ...? also works.)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-29.q3",
+          "q": "___ wohnst du schon in Berlin? (How long)",
+          "accept": ["Wie lange"],
+          "why": "Wie lange."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-29.q4",
+          "q": "___ gehst du ins Kino? (How often)",
+          "accept": ["Wie oft"],
+          "why": "Wie oft."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-29.q5",
+          "q": "___ besuchst du am Wochenende? (Whom)",
+          "accept": ["Wen"],
+          "why": "Wen. You visit someone, so it's the accusative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-29.q6",
+          "q": "___ Bus fährt zum Bahnhof? (Which)",
+          "accept": ["Welcher"],
+          "why": "Welcher. der Bus."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-29.q7",
+          "q": "Ask \"Who is that?\"",
+          "accept": ["Wer ist das?"],
+          "why": "Wer ist das?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-29.q8",
+          "q": "Ask \"What's this called in German?\"",
+          "accept": ["Wie heißt das auf Deutsch?"],
+          "why": "Wie heißt das auf Deutsch?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Pick three question words a day and ask yourself one question with each.",
+      "revisit": "a1-29.s.wie-combos"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1 to 4? Learn the wie combo table as one family. Wrong on 5 or 6? wen and welch- follow the article patterns you know: review Lesson 26.",
+      "revisit": "a1-29.s.choosing"
+    },
+    {
+      "min": 7,
+      "text": "You can interview anyone. Try it."
+    }
+  ],
+  "task": {
+    "text": "Ask a German speaker three questions you've never asked before.",
+    "checklist": ["A question with wie oft", "A question with wie lange", "A question with welch-"]
+  }
+}

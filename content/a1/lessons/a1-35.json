@@ -1,0 +1,583 @@
+{
+  "id": "a1-35",
+  "number": "35",
+  "module": "a1-m5",
+  "title": "With my friend",
+  "goal": "Say who you spend time with, where you stay, and who you give things to.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya answered Öztürk's questions.",
+    "teaser": "A cold day at the office."
+  },
+  "words": [
+    {
+      "id": "w.meinem",
+      "de": "meinem",
+      "en": "my (dative, der / das words)",
+      "pos": "other"
+    },
+    {
+      "id": "w.meiner",
+      "de": "meiner",
+      "en": "my (dative, die words)",
+      "pos": "other"
+    },
+    {
+      "id": "w.meinen",
+      "de": "meinen",
+      "en": "my (dative plural)",
+      "pos": "other"
+    },
+    {
+      "id": "w.nachbarin",
+      "de": "Nachbarin",
+      "en": "neighbour (f)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Nachbarinnen"
+    },
+    {
+      "id": "w.freundin",
+      "de": "Freundin",
+      "en": "friend (f), girlfriend",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Freundinnen"
+    },
+    {
+      "id": "w.museum",
+      "de": "Museum",
+      "en": "museum",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Museen"
+    },
+    {
+      "id": "w.wochenende",
+      "de": "Wochenende",
+      "en": "weekend",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Wochenenden"
+    },
+    {
+      "id": "w.paket",
+      "de": "Paket",
+      "en": "parcel",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Pakete"
+    },
+    {
+      "id": "w.nachricht",
+      "de": "Nachricht",
+      "en": "message",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Nachrichten"
+    },
+    {
+      "id": "w.wie-war-dein-wochenende",
+      "de": "Wie war dein Wochenende?",
+      "en": "How was your weekend?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.bei-mir",
+      "de": "bei mir",
+      "en": "at my place",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.bei-uns",
+      "de": "bei uns",
+      "en": "at our place; where we live",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.mit-meiner-freundin",
+      "de": "mit meiner Freundin",
+      "en": "with my friend (f)",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-35.s.scene",
+      "type": "dialogue",
+      "title": "Monday morning catch-up with Lena",
+      "caption": "Maya makes a mistake in her Sunday line. Can you spot it? We fix it in the next step.",
+      "moments": [
+        {
+          "id": "a1-35.scene.m1",
+          "scene": "office",
+          "time": "morning",
+          "place": "Monday morning · 9:00",
+          "lines": [
+            {
+              "id": "a1-35.scene.m1.1",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Na, wie war dein Wochenende?",
+              "en": "So, how was your weekend?"
+            },
+            {
+              "id": "a1-35.scene.m1.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Super! Samstag war ich mit meiner Freundin im Museum.",
+              "en": "Great! On Saturday I was at the museum with my friend."
+            },
+            {
+              "id": "a1-35.scene.m1.3",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Und Sonntag?",
+              "en": "And Sunday?"
+            }
+          ],
+          "collects": [
+            "w.wie-war-dein-wochenende",
+            "w.mit-meiner-freundin",
+            "w.museum"
+          ]
+        },
+        {
+          "id": "a1-35.scene.m2",
+          "scene": "office",
+          "time": "morning",
+          "place": "Sunday · 9:03",
+          "lines": [
+            {
+              "id": "a1-35.scene.m2.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Da war ich bei meinem Nachbarn. Sie hat Kuchen gebacken.",
+              "en": "Then I was at my neighbour's. She baked cake."
+            },
+            {
+              "id": "a1-35.scene.m2.2",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Frau Schulz, oder?",
+              "en": "Frau Schulz, right?"
+            },
+            {
+              "id": "a1-35.scene.m2.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Genau. Und du?",
+              "en": "Exactly. And you?"
+            },
+            {
+              "id": "a1-35.scene.m2.4",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Ich war bei meinen Eltern in München. Ich habe meiner Mutter beim Umzug geholfen.",
+              "en": "I was at my parents' in Munich. I helped my mum move."
+            }
+          ],
+          "collects": [
+            "w.meinen",
+            "w.meiner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-35.s.fixing",
+      "type": "explore",
+      "title": "Fixing Maya",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-35.fix.slip",
+            "label": "The slip",
+            "de": "bei meinem Nachbarn",
+            "detail": "Maya said bei meinem Nachbarn, but she means Frau Schulz, who is a woman. Nachbar is the male neighbour."
+          },
+          {
+            "id": "a1-35.fix.fix",
+            "label": "The fix",
+            "de": "bei meiner Nachbarin",
+            "detail": "Frau Schulz is die Nachbarin, so the dative is bei meiner Nachbarin. A male neighbour is der Nachbar, so bei meinem Nachbarn (Nachbar adds -n in the dative too, a small irregularity)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-35.s.table",
+      "type": "explore",
+      "title": "Possessives in the dative",
+      "intro": "Possessives take the same endings as ein in the dative: einem, einer, einem, -en. You already know the nominative and the accusative (Lessons 24 and 27).",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Nominative",
+          "Dative"
+        ],
+        "rows": [
+          [
+            "masculine",
+            "mein Bruder",
+            "meinem Bruder"
+          ],
+          [
+            "feminine",
+            "meine Mutter",
+            "meiner Mutter"
+          ],
+          [
+            "neuter",
+            "mein Kind",
+            "meinem Kind"
+          ],
+          [
+            "plural",
+            "meine Freunde",
+            "meinen Freunden"
+          ]
+        ],
+        "deColumns": [
+          1,
+          2
+        ]
+      },
+      "fact": "Plural dative nouns need -n, unless they already end in -n or -s: mit meinen Freunden, mit meinen Eltern, mit meinen Kids."
+    },
+    {
+      "id": "a1-35.s.every",
+      "type": "explore",
+      "title": "Every possessive, same endings",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "masc. / neut.",
+          "fem.",
+          "plural"
+        ],
+        "rows": [
+          [
+            "my",
+            "meinem",
+            "meiner",
+            "meinen"
+          ],
+          [
+            "your",
+            "deinem",
+            "deiner",
+            "deinen"
+          ],
+          [
+            "his",
+            "seinem",
+            "seiner",
+            "seinen"
+          ],
+          [
+            "her",
+            "ihrem",
+            "ihrer",
+            "ihren"
+          ],
+          [
+            "our",
+            "unserem",
+            "unserer",
+            "unseren"
+          ],
+          [
+            "your (pl.)",
+            "eurem",
+            "eurer",
+            "euren"
+          ],
+          [
+            "your (formal)",
+            "Ihrem",
+            "Ihrer",
+            "Ihren"
+          ]
+        ],
+        "deColumns": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "a1-35.s.when",
+      "type": "explore",
+      "title": "When you need it",
+      "intro": "After the dative prepositions (aus, bei, mit, nach, seit, von, zu) and with \"to whom\" verbs (geben, schenken, helfen).",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Situation",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Who with",
+            "Ich gehe mit meinem Freund ins Kino."
+          ],
+          [
+            "At whose place",
+            "Ich wohne bei meiner Tante."
+          ],
+          [
+            "From whom",
+            "Das Paket ist von meinen Eltern."
+          ],
+          [
+            "To whom",
+            "Ich schreibe meiner Schwester eine Nachricht."
+          ],
+          [
+            "Helping",
+            "Er hilft seinem Vater."
+          ]
+        ],
+        "deColumns": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-35.s.cards",
+      "type": "flipCards",
+      "title": "meinem, meiner or meinen?",
+      "prompt": "Check the gender first, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-35.card.1",
+          "de": "mit ___ Bruder (my)",
+          "back": "mit meinem Bruder. der Bruder: -em.",
+          "wordId": "w.meinem"
+        },
+        {
+          "id": "a1-35.card.2",
+          "de": "bei ___ Tante (my)",
+          "back": "bei meiner Tante. die Tante: -er.",
+          "wordId": "w.meiner"
+        },
+        {
+          "id": "a1-35.card.3",
+          "de": "mit ___ Kind (her)",
+          "back": "mit ihrem Kind. das Kind: -em."
+        },
+        {
+          "id": "a1-35.card.4",
+          "de": "mit ___ Freunden (our)",
+          "back": "mit unseren Freunden. Plural: -en, and -n on the noun."
+        },
+        {
+          "id": "a1-35.card.5",
+          "de": "bei ___ Nachbarin (my)",
+          "back": "bei meiner Nachbarin. Frau Schulz is die Nachbarin.",
+          "wordId": "w.nachbarin"
+        },
+        {
+          "id": "a1-35.card.6",
+          "de": "at my place",
+          "back": "bei mir.",
+          "wordId": "w.bei-mir"
+        },
+        {
+          "id": "a1-35.card.7",
+          "de": "at our place / where we live",
+          "back": "bei uns. Bei uns in England trinkt man viel Tee.",
+          "wordId": "w.bei-uns"
+        },
+        {
+          "id": "a1-35.card.8",
+          "de": "bei meiner Oma",
+          "back": "At my grandma's. bei + a person means at their place."
+        }
+      ]
+    },
+    {
+      "id": "a1-35.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-35.mistake.1",
+          "when": "Dative or accusative?",
+          "setup": "Maya tells Lena who she saw a film with, and uses the accusative after mit.",
+          "said": {
+            "id": "a1-35.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich gehe mit meinen Freund ins Kino.",
+            "en": "I'm going to the cinema with my friend."
+          },
+          "reply": {
+            "id": "a1-35.mistake.1.reply",
+            "who": "lena",
+            "mood": "confused",
+            "de": "Meinen Freund? Nach mit kommt der Dativ: mit meinem Freund.",
+            "en": "Meinen Freund? After mit comes the dative: mit meinem Freund."
+          },
+          "fix": "mit always takes the dative: mit meinem Freund, mit meiner Freundin."
+        },
+        {
+          "id": "a1-35.mistake.2",
+          "when": "The plural -n",
+          "setup": "Maya has the right ending on mein but forgets the noun.",
+          "said": {
+            "id": "a1-35.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich spreche mit meinen Freunde.",
+            "en": "I'm talking to my friends."
+          },
+          "reply": {
+            "id": "a1-35.mistake.2.reply",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Freunde? Im Dativ Plural: mit meinen Freunden.",
+            "en": "Freunde? In the dative plural: mit meinen Freunden."
+          },
+          "fix": "Plural dative nouns need -n unless they already end in -n or -s."
+        },
+        {
+          "id": "a1-35.mistake.3",
+          "when": "bei or zu",
+          "setup": "Maya says she was at her grandma's, using the word for going there.",
+          "said": {
+            "id": "a1-35.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich war zu meiner Oma.",
+            "en": "I was at my grandma's."
+          },
+          "reply": {
+            "id": "a1-35.mistake.3.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Zu? Du warst schon dort: Ich war bei meiner Oma.",
+            "en": "Zu? You were already there: Ich war bei meiner Oma."
+          },
+          "fix": "bei + a person means at their place (no word for \"house\" needed): bei meiner Oma. zu means going to someone: Ich fahre zu meiner Oma."
+        }
+      ]
+    },
+    {
+      "id": "a1-35.s.fact",
+      "type": "fact",
+      "title": "bei mir, bei uns",
+      "text": "In spoken German, bei is so useful that bei mir means \"at my place\" and bei uns means \"where we live / in our country\": Bei uns in England trinkt man viel Tee."
+    },
+    {
+      "id": "a1-35.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-35.q1",
+          "q": "Ich gehe mit ___ Bruder ins Kino. (my)",
+          "accept": [
+            "meinem"
+          ],
+          "why": "meinem. der Bruder, dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-35.q2",
+          "q": "Ich wohne bei ___ Tante. (my)",
+          "accept": [
+            "meiner"
+          ],
+          "why": "meiner. die Tante, dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-35.q3",
+          "q": "Sie spricht mit ___ Kind. (her)",
+          "accept": [
+            "ihrem"
+          ],
+          "why": "ihrem. das Kind, dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-35.q4",
+          "q": "Wir fahren mit ___ Freunde___ nach Prag. (our, plural) Write both parts.",
+          "accept": [
+            "unseren Freunden"
+          ],
+          "why": "unseren Freunden. Plural dative: -en and an extra -n on the noun."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-35.q5",
+          "q": "Er hilft ___ Mutter. (his)",
+          "accept": [
+            "seiner"
+          ],
+          "why": "seiner. die Mutter, dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-35.q6",
+          "q": "Das Geschenk ist von ___ Eltern. (your, du)",
+          "accept": [
+            "deinen"
+          ],
+          "why": "deinen. Plural, dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-35.q7",
+          "q": "Correct Maya: Ich war bei meinem Nachbarin.",
+          "accept": [
+            "Ich war bei meiner Nachbarin."
+          ],
+          "why": "Ich war bei meiner Nachbarin. Frau Schulz is die Nachbarin."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-35.q8",
+          "q": "Translate: \"at my place\"",
+          "accept": [
+            "bei mir"
+          ],
+          "why": "bei mir."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Practise only mit meinem / mit meiner with family members today.",
+      "revisit": "a1-35.s.table"
+    },
+    {
+      "min": 4,
+      "text": "Mixing up meinem and meiner? Check the noun's gender first. Forgetting the plural -n (question 4)? Add it to your mental checklist.",
+      "revisit": "a1-35.s.every"
+    },
+    {
+      "min": 7,
+      "text": "The dative is in your pocket."
+    }
+  ],
+  "task": {
+    "text": "Write three sentences about who you spend your weekends with.",
+    "checklist": [
+      "Use mit meinem or mit meiner",
+      "Use mit meinen",
+      "Write three sentences"
+    ]
+  }
+}

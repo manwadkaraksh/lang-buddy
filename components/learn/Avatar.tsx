@@ -1,7 +1,10 @@
 import { cn } from "@/lib/utils";
 import { AvatarFace } from "./avatar/AvatarFace";
+import { Head } from "./avatar/Head";
 import { AVATAR_LOOKS, EXTRA_LOOKS } from "./avatar/avatar-looks";
 import { EXTRA_LOOK_COUNT, type AvatarWho, type Mood } from "./avatar/avatar-types";
+
+const HEAD_SCALE = "translate(50 64) scale(1) translate(-50 -64)";
 
 export const MIN_AVATAR_SIZE = 24;
 export const MAX_AVATAR_SIZE = 400;
@@ -55,12 +58,15 @@ export function Avatar({
       <circle cx="50" cy="50" r="50" style={{ fill: `var(--${look.background})` }} />
       {/* key={mood} restarts the reaction each time the mood changes */}
       <g key={mood} className={cn(reacts && "lb-react", reacts && `lb-react-${mood}`)} style={{ "--react-delay": `${reactionDelay}s` } as React.CSSProperties}>
-        {look.hairBack}
+        {/* The head group is drawn as one unit (a hook for scaling the head against the body). */}
+        <g transform={HEAD_SCALE}>{look.hairBack}</g>
         {look.body}
-        <ellipse cx="50" cy="46" rx={look.head.rx} ry={look.head.ry} style={{ fill: `var(--${look.head.skin})` }} />
-        <AvatarFace mood={mood} />
-        {look.accessories}
-        {look.hairFront}
+        <g transform={HEAD_SCALE}>
+          <Head skin={look.head.skin} sx={look.head.sx} sy={look.head.sy} />
+          <AvatarFace mood={mood} iris={look.iris} brow={look.brow} lashes={look.lashes} adult={look.adult} />
+          {look.accessories}
+          {look.hairFront}
+        </g>
         {/* A small question mark beside the head, so "confused" reads even at 24 px. */}
         {mood === "confused" && (
           <>

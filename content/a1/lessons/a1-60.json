@@ -1,0 +1,672 @@
+{
+  "id": "a1-60",
+  "number": "60",
+  "module": "a1-m9",
+  "title": "Booking a hotel (formal letter)",
+  "goal": "Write a formal email to book a room or ask for information, exactly as the A1 exam expects.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya got advice she didn't ask for.",
+    "teaser": "Maya joins a gym."
+  },
+  "words": [
+    {
+      "id": "w.sehr-geehrte-damen-und-herren",
+      "de": "Sehr geehrte Damen und Herren,",
+      "en": "Dear Sir or Madam,",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-moechte-reservieren",
+      "de": "Ich möchte ... reservieren.",
+      "en": "I'd like to reserve ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.koennen-sie-mir-bitte-schicken",
+      "de": "Können Sie mir bitte ... schicken?",
+      "en": "Could you send me ..., please?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-freue-mich-auf-ihre-antwort",
+      "de": "Ich freue mich auf Ihre Antwort.",
+      "en": "I look forward to your reply.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.haben-sie-noch-ein-zimmer-frei",
+      "de": "Haben Sie noch ein Zimmer frei?",
+      "en": "Do you have a room free?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ist-das-fruehstueck-inbegriffen",
+      "de": "Ist das Frühstück inbegriffen?",
+      "en": "Is breakfast included?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.zimmerreservierung",
+      "de": "Zimmerreservierung",
+      "en": "room reservation",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Zimmerreservierungen"
+    },
+    {
+      "id": "w.betreff",
+      "de": "Betreff",
+      "en": "subject (of an email)",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.doppelzimmer",
+      "de": "Doppelzimmer",
+      "en": "double room",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Doppelzimmer"
+    },
+    {
+      "id": "w.einzelzimmer",
+      "de": "Einzelzimmer",
+      "en": "single room",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Einzelzimmer"
+    },
+    {
+      "id": "w.fruehstueck",
+      "de": "Frühstück",
+      "en": "breakfast",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Frühstücke"
+    },
+    {
+      "id": "w.parkplatz",
+      "de": "Parkplatz",
+      "en": "parking space",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Parkplätze"
+    },
+    {
+      "id": "w.uebernachtung",
+      "de": "Übernachtung",
+      "en": "overnight stay",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Übernachtungen"
+    },
+    {
+      "id": "w.anreise",
+      "de": "Anreise",
+      "en": "arrival (trip)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.abreise",
+      "de": "Abreise",
+      "en": "departure (trip)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.reservieren",
+      "de": "reservieren",
+      "en": "to reserve",
+      "pos": "verb",
+      "thirdPerson": "reserviert"
+    },
+    {
+      "id": "w.stornieren",
+      "de": "stornieren",
+      "en": "to cancel",
+      "pos": "verb",
+      "thirdPerson": "storniert"
+    },
+    {
+      "id": "w.absagen",
+      "de": "absagen",
+      "en": "to cancel (an appointment)",
+      "pos": "verb",
+      "thirdPerson": "sagt ab"
+    },
+    {
+      "id": "w.schicken",
+      "de": "schicken",
+      "en": "to send",
+      "pos": "verb",
+      "thirdPerson": "schickt"
+    },
+    {
+      "id": "w.antworten",
+      "de": "antworten",
+      "en": "to answer",
+      "pos": "verb",
+      "thirdPerson": "antwortet"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-60.s.scene",
+      "type": "dialogue",
+      "title": "Maya books a hotel in Munich",
+      "caption": "Maya and Sophie want to visit Lena in Munich. Maya writes to a hotel, and the letter follows the exam recipe.",
+      "moments": [
+        {
+          "id": "a1-60.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The email",
+          "lines": [
+            {
+              "id": "a1-60.scene.m1.1",
+              "who": "narrator",
+              "mood": "neutral",
+              "de": "Maya und Sophie möchten Lena in München besuchen. Maya schreibt an ein Hotel.",
+              "en": "Maya and Sophie want to visit Lena in Munich. Maya writes to a hotel."
+            },
+            {
+              "id": "a1-60.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(writing)",
+              "de": "Betreff: Zimmerreservierung vom 11. bis 13. Juli. Sehr geehrte Damen und Herren, ich möchte vom 11. bis zum 13. Juli ein Doppelzimmer reservieren. Wir sind zwei Personen.",
+              "en": "Subject: Room reservation from 11 to 13 July. Dear Sir or Madam, I'd like to reserve a double room from 11 to 13 July. There are two of us."
+            },
+            {
+              "id": "a1-60.scene.m1.3",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(writing)",
+              "de": "Haben Sie noch ein Zimmer frei? Was kostet das Zimmer pro Nacht mit Frühstück? Und gibt es einen Parkplatz?",
+              "en": "Do you have a room free? What does the room cost per night with breakfast? And is there a parking space?"
+            },
+            {
+              "id": "a1-60.scene.m1.4",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(writing)",
+              "de": "Bitte antworten Sie mir bis Freitag. Mit freundlichen Grüßen, Maya Brooks",
+              "en": "Please reply to me by Friday. Kind regards, Maya Brooks"
+            }
+          ],
+          "collects": [
+            "w.zimmerreservierung",
+            "w.betreff",
+            "w.sehr-geehrte-damen-und-herren",
+            "w.ich-moechte-reservieren",
+            "w.doppelzimmer",
+            "w.haben-sie-noch-ein-zimmer-frei",
+            "w.fruehstueck",
+            "w.parkplatz",
+            "w.antworten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-60.s.exam",
+      "type": "explore",
+      "title": "The A1 exam task: Schreiben Teil 2",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-60.exam.task",
+            "label": "Three content points, about 30 words",
+            "de": "Sehr geehrte Damen und Herren, ...",
+            "detail": "You get a situation and three content points. You write about 30 words, covering all three points. The structure is always the same."
+          },
+          {
+            "id": "a1-60.exam.subject",
+            "label": "1. Subject (Betreff)",
+            "de": "Zimmerreservierung / Anfrage / Terminänderung",
+            "detail": "The subject line of the email."
+          },
+          {
+            "id": "a1-60.exam.greeting",
+            "label": "2. Greeting",
+            "de": "Sehr geehrte Damen und Herren,",
+            "detail": "Or Sehr geehrte Frau ..., / Sehr geehrter Herr ..., ."
+          },
+          {
+            "id": "a1-60.exam.reason",
+            "label": "3. Reason",
+            "de": "Ich möchte ... / Ich schreibe Ihnen, weil ...",
+            "detail": "Why you are writing."
+          },
+          {
+            "id": "a1-60.exam.questions",
+            "label": "4. Questions and requests",
+            "de": "Können Sie mir bitte ...? Haben Sie ...? Was kostet ...?",
+            "detail": "One short sentence per content point."
+          },
+          {
+            "id": "a1-60.exam.reply",
+            "label": "5. Request for a reply",
+            "de": "Bitte antworten Sie mir bald. / Ich freue mich auf Ihre Antwort.",
+            "detail": "Ask for an answer."
+          },
+          {
+            "id": "a1-60.exam.closing",
+            "label": "6. Closing",
+            "de": "Mit freundlichen Grüßen",
+            "detail": "Then your full name."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-60.s.polite",
+      "type": "explore",
+      "title": "Polite requests",
+      "intro": "Formal German softens requests with können and möchten. For questions use W-questions or yes/no questions (Lesson 29): Was kostet ...? Haben Sie ...? Gibt es ...?",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Too blunt",
+          "Polite"
+        ],
+        "rows": [
+          [
+            "Schicken Sie mir Informationen.",
+            "Können Sie mir bitte Informationen schicken?"
+          ],
+          [
+            "Ich will ein Zimmer.",
+            "Ich möchte ein Zimmer reservieren."
+          ],
+          [
+            "Antworten Sie!",
+            "Bitte antworten Sie mir bis Freitag."
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-60.s.dates",
+      "type": "explore",
+      "title": "Dates in letters",
+      "intro": "Tap to read.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-60.dates.vom",
+            "label": "vom ... bis zum ...",
+            "de": "vom 11. bis zum 13. Juli",
+            "detail": "From the 11th to the 13th of July. vom and zum are dative contractions (von dem, zu dem), and the ordinal gets an -en ending after them: vom elften bis zum dreizehnten Juli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-60.s.hotel",
+      "type": "explore",
+      "title": "Hotel vocabulary",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "das Einzelzimmer / Doppelzimmer",
+            "single / double room"
+          ],
+          [
+            "mit Dusche / mit Bad",
+            "with shower / with bath"
+          ],
+          [
+            "mit Frühstück / Halbpension",
+            "with breakfast / half board"
+          ],
+          [
+            "die Übernachtung",
+            "overnight stay"
+          ],
+          [
+            "pro Nacht / pro Person",
+            "per night / per person"
+          ],
+          [
+            "die Anreise / die Abreise",
+            "arrival / departure"
+          ],
+          [
+            "stornieren",
+            "to cancel"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-60.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-60.more.cancel",
+            "label": "Cancelling",
+            "de": "Ich möchte meinen Termin absagen.",
+            "detail": "I'd like to cancel my appointment."
+          },
+          {
+            "id": "a1-60.more.brochure",
+            "label": "A brochure",
+            "de": "Können Sie mir bitte einen Prospekt schicken?",
+            "detail": "Could you send me a brochure, please?"
+          },
+          {
+            "id": "a1-60.more.included",
+            "label": "Included in the price",
+            "de": "Ist das Frühstück im Preis inbegriffen?",
+            "detail": "Is breakfast included in the price?"
+          },
+          {
+            "id": "a1-60.more.reply",
+            "label": "Looking forward",
+            "de": "Ich freue mich auf Ihre Antwort.",
+            "detail": "I look forward to your reply."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-60.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-60.good.caps",
+            "label": "Sie, Ihnen, Ihr are always capitalised",
+            "de": "Ihre Antwort",
+            "detail": "In formal letters. sie with a small letter means she or they."
+          },
+          {
+            "id": "a1-60.good.small",
+            "label": "Small letter after the greeting comma",
+            "de": "Sehr geehrte Damen und Herren, ich möchte ...",
+            "detail": "Like in Lesson 51."
+          },
+          {
+            "id": "a1-60.good.short",
+            "label": "Don't write a novel",
+            "de": "Drei kurze Sätze",
+            "detail": "Three short sentences, one per content point, plus greeting and closing earn full marks. Points are lost for missing content, not for being short."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-60.s.cards",
+      "type": "flipCards",
+      "title": "A formal email",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-60.card.1",
+          "de": "Dear Sir or Madam,",
+          "back": "Sehr geehrte Damen und Herren,",
+          "wordId": "w.sehr-geehrte-damen-und-herren"
+        },
+        {
+          "id": "a1-60.card.2",
+          "de": "I'd like to reserve a single room.",
+          "back": "Ich möchte ein Einzelzimmer reservieren.",
+          "wordId": "w.ich-moechte-reservieren"
+        },
+        {
+          "id": "a1-60.card.3",
+          "de": "Do you have a room free?",
+          "back": "Haben Sie noch ein Zimmer frei?",
+          "wordId": "w.haben-sie-noch-ein-zimmer-frei"
+        },
+        {
+          "id": "a1-60.card.4",
+          "de": "Is breakfast included?",
+          "back": "Ist das Frühstück inbegriffen?",
+          "wordId": "w.ist-das-fruehstueck-inbegriffen"
+        },
+        {
+          "id": "a1-60.card.5",
+          "de": "Could you send me information, please?",
+          "back": "Können Sie mir bitte Informationen schicken?",
+          "wordId": "w.koennen-sie-mir-bitte-schicken"
+        },
+        {
+          "id": "a1-60.card.6",
+          "de": "Please reply by Friday.",
+          "back": "Bitte antworten Sie mir bis Freitag.",
+          "wordId": "w.antworten"
+        },
+        {
+          "id": "a1-60.card.7",
+          "de": "I look forward to your reply.",
+          "back": "Ich freue mich auf Ihre Antwort.",
+          "wordId": "w.ich-freue-mich-auf-ihre-antwort"
+        },
+        {
+          "id": "a1-60.card.8",
+          "de": "I'd like to cancel the room.",
+          "back": "Ich möchte das Zimmer stornieren.",
+          "wordId": "w.stornieren"
+        }
+      ]
+    },
+    {
+      "id": "a1-60.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-60.mistake.1",
+          "when": "Small letter after the greeting comma",
+          "setup": "Maya starts the next line with a capital.",
+          "said": {
+            "id": "a1-60.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(reading her draft)",
+            "de": "Sehr geehrte Damen und Herren, Ich möchte ein Zimmer.",
+            "en": "Dear Sir or Madam, I'd like a room."
+          },
+          "reply": {
+            "id": "a1-60.mistake.1.reply",
+            "who": "sophie",
+            "mood": "neutral",
+            "stage": "(over her shoulder)",
+            "de": "Nach dem Komma schreibt man klein: ich möchte.",
+            "en": "After the comma you write a small letter: ich möchte."
+          },
+          "fix": "Sehr geehrte Damen und Herren, ich möchte ... A small letter after the greeting comma."
+        },
+        {
+          "id": "a1-60.mistake.2",
+          "when": "Ich will is too blunt",
+          "setup": "Maya writes the way she speaks to Jonas.",
+          "said": {
+            "id": "a1-60.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(reading her draft)",
+            "de": "Ich will ein Zimmer.",
+            "en": "I want a room."
+          },
+          "reply": {
+            "id": "a1-60.mistake.2.reply",
+            "who": "lena",
+            "mood": "confused",
+            "stage": "(on the phone)",
+            "de": "Ich will? Das klingt unhöflich. Schreib: Ich möchte ein Zimmer reservieren.",
+            "en": "Ich will? That sounds rude. Write: Ich möchte ein Zimmer reservieren."
+          },
+          "fix": "Ich möchte ein Zimmer reservieren. Formal German softens requests with möchten and können."
+        },
+        {
+          "id": "a1-60.mistake.3",
+          "when": "vom and zum for dates",
+          "setup": "Maya leaves out the contractions.",
+          "said": {
+            "id": "a1-60.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(reading her draft)",
+            "de": "Von 11. bis 13. Juli.",
+            "en": "From the 11th to the 13th of July."
+          },
+          "reply": {
+            "id": "a1-60.mistake.3.reply",
+            "who": "sophie",
+            "mood": "neutral",
+            "stage": "(over her shoulder)",
+            "de": "Vom 11. bis zum 13. Juli: von dem, zu dem.",
+            "en": "Vom 11. bis zum 13. Juli: von dem, zu dem."
+          },
+          "fix": "vom 11. bis zum 13. Juli. vom and zum are dative contractions."
+        }
+      ]
+    },
+    {
+      "id": "a1-60.s.fact",
+      "type": "fact",
+      "title": "In writing, please",
+      "text": "German offices still love formal letters, and some letters are only valid in writing (schriftlich): cancelling a contract, a flat, or a gym membership. A short, correctly formatted German letter is one of the most useful skills you'll ever learn here."
+    },
+    {
+      "id": "a1-60.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-60.q1",
+          "q": "Formal greeting when you don't know the name?",
+          "accept": [
+            "Sehr geehrte Damen und Herren,",
+            "Sehr geehrte Damen und Herren"
+          ],
+          "why": "Sehr geehrte Damen und Herren,"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-60.q2",
+          "q": "Make polite: Schicken Sie mir die Preise.",
+          "accept": [
+            "Können Sie mir bitte die Preise schicken?"
+          ],
+          "why": "Können Sie mir bitte die Preise schicken?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-60.q3",
+          "q": "Translate: \"I'd like to reserve a single room.\"",
+          "accept": [
+            "Ich möchte ein Einzelzimmer reservieren."
+          ],
+          "why": "Ich möchte ein Einzelzimmer reservieren."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-60.q4",
+          "q": "Translate: \"from the 3rd to the 5th of May\" (in a letter)",
+          "accept": [
+            "vom 3. bis zum 5. Mai",
+            "vom 3. bis 5. Mai"
+          ],
+          "why": "vom 3. bis zum 5. Mai (read: vom dritten bis zum fünften Mai)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-60.q5",
+          "q": "Fill in: Ich freue mich auf ___ Antwort. (your, formal)",
+          "accept": [
+            "Ihre"
+          ],
+          "why": "Ihre. Formal \"your\", capitalised."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-60.q6",
+          "q": "Translate: \"Is breakfast included?\"",
+          "accept": [
+            "Ist das Frühstück inbegriffen?",
+            "Ist das Frühstück im Preis inbegriffen?"
+          ],
+          "why": "Ist das Frühstück inbegriffen? (or ... im Preis inbegriffen?)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-60.q7",
+          "q": "Correct: Sehr geehrte Damen und Herren, Ich möchte ein Zimmer.",
+          "accept": [
+            "Sehr geehrte Damen und Herren, ich möchte ein Zimmer."
+          ],
+          "why": "Sehr geehrte Damen und Herren, ich möchte ein Zimmer. A small letter after the comma."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-60.q8",
+          "q": "How many content points must you cover in Schreiben Teil 2?",
+          "options": [
+            "One",
+            "Two",
+            "All three",
+            "As many as possible"
+          ],
+          "answer": 2,
+          "why": "All three."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Copy Maya's email exactly, then write a new one changing just the dates and room type.",
+      "revisit": "a1-60.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "If 2 or 3 went wrong, review the polite request table. If 5 or 7, reread Good to know.",
+      "revisit": "a1-60.s.polite"
+    },
+    {
+      "min": 7,
+      "text": "You're exam-ready for formal writing."
+    }
+  ],
+  "task": {
+    "text": "Write a real (or practice) email in German to a hotel or holiday flat asking about price, breakfast and parking.",
+    "checklist": [
+      "Betreff",
+      "Greeting",
+      "Price, breakfast and parking",
+      "Request for a reply",
+      "Closing"
+    ]
+  }
+}

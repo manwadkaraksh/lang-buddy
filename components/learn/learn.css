@@ -146,6 +146,10 @@
 .lb-scene[data-scene="supermarket"]  { --bd-wall: #eaf0e6; --bd-floor: #d4d2c8; }
 .lb-scene[data-scene="department-store"] { --bd-wall: #f0e9ee; --bd-floor: #cdbfb0; }
 .lb-scene[data-scene="taxi"]         { --bd-wall: #d9d2bf; --bd-floor: #8a8478; }
+.lb-scene[data-scene="pharmacy"]     { --bd-wall: #e9f1ea; --bd-floor: #d6d8d0; }
+.lb-scene[data-scene="gym"]          { --bd-wall: #e4e8ee; --bd-floor: #8f9298; }
+.lb-scene[data-scene="post-office"]  { --bd-wall: #f1ecdc; --bd-floor: #cfc7b3; }
+.lb-scene[data-scene="station"]      { --bd-wall: #dfe3e6; --bd-floor: #b9babb; }
 .dark .lb-scene[data-scene="kitchen"]   { --bd-wall: #cdbf9c; --bd-floor: #a89774; }
 .dark .lb-scene[data-scene="stairwell"] { --bd-wall: #bfb8aa; --bd-floor: #968d7e; }
 .dark .lb-scene[data-scene="office"]    { --bd-wall: #b3bcc1; --bd-floor: #968f84; }
@@ -161,6 +165,10 @@
 .dark .lb-scene[data-scene="supermarket"]  { --bd-wall: #b8c2b3; --bd-floor: #96958c; }
 .dark .lb-scene[data-scene="department-store"] { --bd-wall: #c4bbc2; --bd-floor: #9c9084; }
 .dark .lb-scene[data-scene="taxi"]         { --bd-wall: #aaa28c; --bd-floor: #6f6a5f; }
+.dark .lb-scene[data-scene="pharmacy"]     { --bd-wall: #b4c0b6; --bd-floor: #96988f; }
+.dark .lb-scene[data-scene="gym"]          { --bd-wall: #b0b6c0; --bd-floor: #62656b; }
+.dark .lb-scene[data-scene="post-office"]  { --bd-wall: #c1b99f; --bd-floor: #968e7a; }
+.dark .lb-scene[data-scene="station"]      { --bd-wall: #b0b5b9; --bd-floor: #85868a; }
 
 .lb-scene[data-time="morning"] { --bd-sky: #cde5f2; --bd-sun: #f5b93a; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: -16px; --bd-sun-y: 12px; --bd-tint: #ffe2b0; --bd-tint-o: 0.12; --bd-lamp-o: 0; }
 .lb-scene[data-time="day"]     { --bd-sky: #bfe0f5; --bd-sun: #f7c948; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: 0px;   --bd-sun-y: -10px; --bd-tint: #ffffff; --bd-tint-o: 0; --bd-lamp-o: 0; }

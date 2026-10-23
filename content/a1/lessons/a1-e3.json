@@ -1,0 +1,725 @@
+{
+  "id": "a1-e3",
+  "number": "E3",
+  "module": "a1-m9",
+  "title": "At the pharmacy",
+  "goal": "Get medicine at an Apotheke, with or without a prescription, and understand the advice you're given.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "The doctor sent Maya for tablets.",
+    "teaser": "Maya books a hotel in Munich."
+  },
+  "words": [
+    {
+      "id": "w.was-darf-es-sein",
+      "de": "Was darf es sein?",
+      "en": "What can I get you?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-brauche-etwas-gegen",
+      "de": "Ich brauche etwas gegen ...",
+      "en": "I need something for ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.gibt-es-nebenwirkungen",
+      "de": "Gibt es Nebenwirkungen?",
+      "en": "Are there any side effects?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ist-das-rezeptpflichtig",
+      "de": "Ist das rezeptpflichtig?",
+      "en": "Do I need a prescription for it?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wie-oft-muss-ich-das-nehmen",
+      "de": "Wie oft muss ich das nehmen?",
+      "en": "How often do I have to take it?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.apotheke",
+      "de": "Apotheke",
+      "en": "pharmacy",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Apotheken"
+    },
+    {
+      "id": "w.rezept",
+      "de": "Rezept",
+      "en": "prescription, recipe",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Rezepte"
+    },
+    {
+      "id": "w.zuzahlung",
+      "de": "Zuzahlung",
+      "en": "co-payment",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Zuzahlungen"
+    },
+    {
+      "id": "w.lutschtabletten",
+      "de": "Lutschtabletten",
+      "en": "lozenges (plural)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.nebenwirkungen",
+      "de": "Nebenwirkungen",
+      "en": "side effects (plural)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.packungsbeilage",
+      "de": "Packungsbeilage",
+      "en": "leaflet",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Packungsbeilagen"
+    },
+    {
+      "id": "w.tee",
+      "de": "Tee",
+      "en": "tea",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Tees"
+    },
+    {
+      "id": "w.honig",
+      "de": "Honig",
+      "en": "honey",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.mittel",
+      "de": "Mittel",
+      "en": "remedy",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Mittel"
+    },
+    {
+      "id": "w.pflaster",
+      "de": "Pflaster",
+      "en": "plaster",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Pflaster"
+    },
+    {
+      "id": "w.notdienst",
+      "de": "Notdienst",
+      "en": "emergency duty",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Notdienste"
+    },
+    {
+      "id": "w.rezeptpflichtig",
+      "de": "rezeptpflichtig",
+      "en": "prescription-only",
+      "pos": "adj"
+    },
+    {
+      "id": "w.pflanzlich",
+      "de": "pflanzlich",
+      "en": "herbal",
+      "pos": "adj"
+    },
+    {
+      "id": "w.gegen",
+      "de": "gegen",
+      "en": "around",
+      "pos": "other"
+    },
+    {
+      "id": "w.fuer",
+      "de": "für",
+      "en": "for",
+      "pos": "other"
+    },
+    {
+      "id": "w.um",
+      "de": "um",
+      "en": "at (a clock time)",
+      "pos": "other"
+    },
+    {
+      "id": "w.durch",
+      "de": "durch",
+      "en": "through",
+      "pos": "other"
+    },
+    {
+      "id": "w.ohne",
+      "de": "ohne",
+      "en": "without",
+      "pos": "other"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-e3.s.scene",
+      "type": "dialogue",
+      "title": "Maya picks up her tablets",
+      "caption": "She gets her prescription and some advice she didn't ask for.",
+      "moments": [
+        {
+          "id": "a1-e3.scene.m1",
+          "scene": "pharmacy",
+          "time": "day",
+          "place": "At the counter",
+          "lines": [
+            {
+              "id": "a1-e3.scene.m1.1",
+              "who": "extra",
+              "name": "Pharmacist",
+              "look": 0,
+              "mood": "happy",
+              "de": "Guten Tag, was darf es sein?",
+              "en": "Hello, what can I get you?"
+            },
+            {
+              "id": "a1-e3.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ich habe ein Rezept von Dr. Wagner.",
+              "en": "I've got a prescription from Dr Wagner."
+            },
+            {
+              "id": "a1-e3.scene.m1.3",
+              "who": "extra",
+              "name": "Pharmacist",
+              "look": 0,
+              "mood": "neutral",
+              "de": "Danke. Das macht fünf Euro Zuzahlung.",
+              "en": "Thanks. That's a five-euro co-payment."
+            },
+            {
+              "id": "a1-e3.scene.m1.4",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Und haben Sie auch etwas gegen Halsschmerzen? Jonas ist jetzt auch krank.",
+              "en": "And do you have something for a sore throat too? Jonas is ill now too."
+            }
+          ],
+          "collects": [
+            "w.was-darf-es-sein",
+            "w.apotheke",
+            "w.rezept",
+            "w.zuzahlung",
+            "w.ich-brauche-etwas-gegen",
+            "w.gegen"
+          ]
+        },
+        {
+          "id": "a1-e3.scene.m2",
+          "scene": "pharmacy",
+          "time": "day",
+          "place": "The advice",
+          "lines": [
+            {
+              "id": "a1-e3.scene.m2.1",
+              "who": "extra",
+              "name": "Pharmacist",
+              "look": 0,
+              "mood": "neutral",
+              "de": "Ja, diese Lutschtabletten hier. Nehmen Sie alle drei Stunden eine.",
+              "en": "Yes, these lozenges here. Take one every three hours."
+            },
+            {
+              "id": "a1-e3.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Gibt es Nebenwirkungen?",
+              "en": "Are there side effects?"
+            },
+            {
+              "id": "a1-e3.scene.m2.3",
+              "who": "extra",
+              "name": "Pharmacist",
+              "look": 0,
+              "mood": "happy",
+              "de": "Nein, die sind pflanzlich. Und trinken Sie viel Tee mit Honig.",
+              "en": "No, they're herbal. And drink lots of tea with honey."
+            },
+            {
+              "id": "a1-e3.scene.m2.4",
+              "who": "maya",
+              "mood": "confused",
+              "stage": "(thinking)",
+              "de": "Frau Schulz sagt das auch immer.",
+              "en": "Frau Schulz always says that too."
+            }
+          ],
+          "collects": [
+            "w.lutschtabletten",
+            "w.gibt-es-nebenwirkungen",
+            "w.nebenwirkungen",
+            "w.pflanzlich",
+            "w.tee",
+            "w.honig"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-e3.s.asking",
+      "type": "explore",
+      "title": "Asking for things",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Ich brauche etwas gegen ...",
+            "I need something for ..."
+          ],
+          [
+            "... Kopfschmerzen / Husten / Schnupfen / Fieber",
+            "... a headache / cough / cold / fever"
+          ],
+          [
+            "Haben Sie ein Mittel gegen ...?",
+            "Do you have a remedy for ...?"
+          ],
+          [
+            "Ist das rezeptpflichtig?",
+            "Do I need a prescription for it?"
+          ],
+          [
+            "Wie oft muss ich das nehmen?",
+            "How often do I have to take it?"
+          ],
+          [
+            "Gibt es Nebenwirkungen?",
+            "Are there any side effects?"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-e3.s.gegen",
+      "type": "explore",
+      "title": "gegen + accusative",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e3.gegen.meaning",
+            "label": "gegen means against, and in medicine \"for\"",
+            "de": "etwas gegen Kopfschmerzen",
+            "detail": "Something for a headache. gegen always takes the accusative."
+          },
+          {
+            "id": "a1-e3.gegen.der",
+            "label": "der Husten",
+            "de": "gegen den Husten",
+            "detail": "Masculine: den."
+          },
+          {
+            "id": "a1-e3.gegen.die",
+            "label": "die Erkältung",
+            "de": "gegen die Erkältung",
+            "detail": "Feminine: die."
+          },
+          {
+            "id": "a1-e3.gegen.das",
+            "label": "das Fieber",
+            "de": "gegen das Fieber",
+            "detail": "Neuter: das. A plural needs no article: gegen Kopfschmerzen."
+          },
+          {
+            "id": "a1-e3.gegen.fudgo",
+            "label": "The five accusative prepositions: FUDGO",
+            "de": "Für Um Durch Gegen Ohne",
+            "detail": "für, um, durch, gegen, ohne always take the accusative. Memory hook: FUDGO."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e3.s.leaflet",
+      "type": "explore",
+      "title": "Reading the leaflet (die Packungsbeilage)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Dosierung",
+            "dosage"
+          ],
+          [
+            "täglich",
+            "daily"
+          ],
+          [
+            "unzerkaut schlucken",
+            "swallow whole"
+          ],
+          [
+            "auf nüchternen Magen",
+            "on an empty stomach"
+          ],
+          [
+            "für Kinder unzugänglich aufbewahren",
+            "keep out of reach of children"
+          ],
+          [
+            "Nebenwirkungen",
+            "side effects"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-e3.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e3.more.ibuprofen",
+            "label": "A packet of ibuprofen",
+            "de": "Ich hätte gern eine Packung Ibuprofen.",
+            "detail": "I'd like a packet of ibuprofen."
+          },
+          {
+            "id": "a1-e3.more.plasters",
+            "label": "Plasters",
+            "de": "Haben Sie Pflaster?",
+            "detail": "Do you have plasters?"
+          },
+          {
+            "id": "a1-e3.more.without",
+            "label": "Without a prescription",
+            "de": "Ist das ohne Rezept erhältlich?",
+            "detail": "Is it available without a prescription?"
+          },
+          {
+            "id": "a1-e3.more.flatmate",
+            "label": "For someone else",
+            "de": "Das ist für meinen Mitbewohner.",
+            "detail": "It's for my flatmate."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e3.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e3.good.apotheke",
+            "label": "Medicine is only at the Apotheke",
+            "de": "Apotheke, nicht Drogerie",
+            "detail": "Unlike in the UK or US, you can't buy paracetamol or ibuprofen at the supermarket. A Drogerie (dm, Rossmann) sells cosmetics and vitamins, not medicine."
+          },
+          {
+            "id": "a1-e3.good.notdienst",
+            "label": "Notdienst",
+            "de": "Notdienst-Apotheke",
+            "detail": "On Sundays and at night, one pharmacy in each area is open for emergencies. Every pharmacy door shows which one."
+          },
+          {
+            "id": "a1-e3.good.zuzahlung",
+            "label": "Zuzahlung",
+            "de": "fünf Euro Zuzahlung",
+            "detail": "With public insurance you pay a small co-payment per prescription item, usually 5 to 10 euros."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e3.s.cards",
+      "type": "flipCards",
+      "title": "At the pharmacy",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-e3.card.1",
+          "de": "I've got a prescription.",
+          "back": "Ich habe ein Rezept.",
+          "wordId": "w.rezept"
+        },
+        {
+          "id": "a1-e3.card.2",
+          "de": "I need something for a cough.",
+          "back": "Ich brauche etwas gegen Husten.",
+          "wordId": "w.ich-brauche-etwas-gegen"
+        },
+        {
+          "id": "a1-e3.card.3",
+          "de": "Are there side effects?",
+          "back": "Gibt es Nebenwirkungen?",
+          "wordId": "w.gibt-es-nebenwirkungen"
+        },
+        {
+          "id": "a1-e3.card.4",
+          "de": "Do I need a prescription for it?",
+          "back": "Ist das rezeptpflichtig?",
+          "wordId": "w.ist-das-rezeptpflichtig"
+        },
+        {
+          "id": "a1-e3.card.5",
+          "de": "How often do I have to take it?",
+          "back": "Wie oft muss ich das nehmen?",
+          "wordId": "w.wie-oft-muss-ich-das-nehmen"
+        },
+        {
+          "id": "a1-e3.card.6",
+          "de": "against the cough (der)",
+          "back": "gegen den Husten",
+          "wordId": "w.gegen"
+        },
+        {
+          "id": "a1-e3.card.7",
+          "de": "Do you have plasters?",
+          "back": "Haben Sie Pflaster?",
+          "wordId": "w.pflaster"
+        },
+        {
+          "id": "a1-e3.card.8",
+          "de": "It's for my flatmate.",
+          "back": "Das ist für meinen Mitbewohner.",
+          "wordId": "w.fuer"
+        }
+      ]
+    },
+    {
+      "id": "a1-e3.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-e3.mistake.1",
+          "when": "gegen takes the accusative",
+          "setup": "Maya puts the dative after gegen.",
+          "said": {
+            "id": "a1-e3.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich brauche etwas gegen dem Husten.",
+            "en": "I need something for the cough."
+          },
+          "reply": {
+            "id": "a1-e3.mistake.1.reply",
+            "who": "extra",
+            "name": "Pharmacist",
+            "look": 0,
+            "mood": "neutral",
+            "de": "Gegen den Husten, Frau Brooks. Gegen mag den Akkusativ.",
+            "en": "Gegen den Husten, Ms Brooks. Gegen likes the accusative."
+          },
+          "fix": "gegen den Husten. gegen always takes the accusative."
+        },
+        {
+          "id": "a1-e3.mistake.2",
+          "when": "Nebenwirkungen is plural",
+          "setup": "Maya asks about a single side effect.",
+          "said": {
+            "id": "a1-e3.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Gibt es Nebenwirkung?",
+            "en": "Are there side effects?"
+          },
+          "reply": {
+            "id": "a1-e3.mistake.2.reply",
+            "who": "extra",
+            "name": "Pharmacist",
+            "look": 0,
+            "mood": "neutral",
+            "de": "Nebenwirkungen, immer Plural. Aber nein, keine.",
+            "en": "Nebenwirkungen, always plural. But no, none."
+          },
+          "fix": "Gibt es Nebenwirkungen? The word is plural."
+        },
+        {
+          "id": "a1-e3.mistake.3",
+          "when": "für takes the accusative too",
+          "setup": "Maya puts the nominative after für.",
+          "said": {
+            "id": "a1-e3.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Das ist für mein Mitbewohner.",
+            "en": "That's for my flatmate."
+          },
+          "reply": {
+            "id": "a1-e3.mistake.3.reply",
+            "who": "extra",
+            "name": "Pharmacist",
+            "look": 0,
+            "mood": "neutral",
+            "de": "Für meinen Mitbewohner. Für, um, durch, gegen, ohne: immer Akkusativ.",
+            "en": "Für meinen Mitbewohner. Für, um, durch, gegen, ohne: always the accusative."
+          },
+          "fix": "Das ist für meinen Mitbewohner. für + accusative, masculine: meinen."
+        }
+      ]
+    },
+    {
+      "id": "a1-e3.s.fact",
+      "type": "fact",
+      "title": "Free extras",
+      "text": "German pharmacists often hand out free little extras with your medicine: tissues, sweets, or the Apotheken Umschau, a free health magazine that's one of the most-read magazines in Germany, beloved by every grandparent, Frau Schulz included."
+    },
+    {
+      "id": "a1-e3.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-e3.q1",
+          "q": "Translate: \"I need something for a cough.\"",
+          "accept": [
+            "Ich brauche etwas gegen Husten.",
+            "Ich brauche etwas gegen den Husten."
+          ],
+          "why": "Ich brauche etwas gegen Husten."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e3.q2",
+          "q": "Fill in the article: gegen ___ Husten (der).",
+          "accept": [
+            "den"
+          ],
+          "why": "den. gegen + accusative, masculine."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e3.q3",
+          "q": "Can you buy ibuprofen at a German supermarket?",
+          "options": [
+            "Yes",
+            "No, only at the Apotheke"
+          ],
+          "answer": 1,
+          "why": "No. Only at the Apotheke."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e3.q4",
+          "q": "Translate: \"Are there side effects?\"",
+          "accept": [
+            "Gibt es Nebenwirkungen?"
+          ],
+          "why": "Gibt es Nebenwirkungen?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e3.q5",
+          "q": "What does rezeptpflichtig mean?",
+          "options": [
+            "Prescription-only",
+            "Free of charge",
+            "Sold in supermarkets",
+            "Herbal"
+          ],
+          "answer": 0,
+          "why": "Prescription-only."
+        },
+        {
+          "kind": "order",
+          "id": "a1-e3.q6",
+          "q": "Put the five accusative prepositions in FUDGO order.",
+          "tokens": [
+            "gegen",
+            "für",
+            "ohne",
+            "um",
+            "durch"
+          ],
+          "answer": [
+            1,
+            3,
+            4,
+            0,
+            2
+          ],
+          "why": "für, um, durch, gegen, ohne."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e3.q7",
+          "q": "Translate: \"How often do I have to take it?\"",
+          "accept": [
+            "Wie oft muss ich das nehmen?"
+          ],
+          "why": "Wie oft muss ich das nehmen? müssen + infinitive at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e3.q8",
+          "q": "Where do you go for medicine on a Sunday?",
+          "options": [
+            "The Notdienst pharmacy",
+            "A drugstore (Drogerie)",
+            "The supermarket",
+            "A bakery"
+          ],
+          "answer": 0,
+          "why": "To the Notdienst-Apotheke (the on-duty pharmacy)."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn one sentence: Ich brauche etwas gegen ... and fill in any symptom from Lesson 43.",
+      "revisit": "a1-e3.s.asking"
+    },
+    {
+      "min": 4,
+      "text": "If 2 or 6 went wrong, review the gegen box and FUDGO. If 3, 5 or 8, reread Good to know.",
+      "revisit": "a1-e3.s.gegen"
+    },
+    {
+      "min": 7,
+      "text": "You can handle a pharmacy in Germany with confidence."
+    }
+  ],
+  "task": {
+    "text": "Find the Notdienst pharmacy near you today (search \"Apotheke Notdienst\" + your town) and note its address.",
+    "checklist": [
+      "The Notdienst pharmacy found",
+      "Its address noted"
+    ]
+  }
+}

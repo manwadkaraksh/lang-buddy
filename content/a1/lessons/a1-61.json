@@ -1,0 +1,858 @@
+{
+  "id": "a1-61",
+  "number": "61",
+  "module": "a1-m9",
+  "title": "Filling in a form",
+  "goal": "Understand and fill in German forms, from gym sign-ups to the A1 exam's Schreiben Teil 1.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya booked a Munich hotel.",
+    "teaser": "Her Bürgeramt slot finally arrives."
+  },
+  "words": [
+    {
+      "id": "w.fuellen-sie-das-formular-aus",
+      "de": "Füllen Sie bitte das Formular aus.",
+      "en": "Please fill in the form.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wo-muss-ich-unterschreiben",
+      "de": "Wo muss ich unterschreiben?",
+      "en": "Where do I have to sign?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.formular",
+      "de": "Formular",
+      "en": "form",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Formulare"
+    },
+    {
+      "id": "w.fitnessstudio",
+      "de": "Fitnessstudio",
+      "en": "gym",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fitnessstudios"
+    },
+    {
+      "id": "w.nachname",
+      "de": "Nachname",
+      "en": "surname",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Nachnamen"
+    },
+    {
+      "id": "w.vorname",
+      "de": "Vorname",
+      "en": "first name",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Vornamen"
+    },
+    {
+      "id": "w.geburtsdatum",
+      "de": "Geburtsdatum",
+      "en": "date of birth",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Geburtsdaten"
+    },
+    {
+      "id": "w.geburtsort",
+      "de": "Geburtsort",
+      "en": "place of birth",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Geburtsorte"
+    },
+    {
+      "id": "w.staatsangehoerigkeit",
+      "de": "Staatsangehörigkeit",
+      "en": "nationality",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Staatsangehörigkeiten"
+    },
+    {
+      "id": "w.postleitzahl",
+      "de": "Postleitzahl",
+      "en": "postcode",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Postleitzahlen"
+    },
+    {
+      "id": "w.wohnort",
+      "de": "Wohnort",
+      "en": "town of residence",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Wohnorte"
+    },
+    {
+      "id": "w.hausnummer",
+      "de": "Hausnummer",
+      "en": "house number",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Hausnummern"
+    },
+    {
+      "id": "w.familienstand",
+      "de": "Familienstand",
+      "en": "marital status",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.beruf",
+      "de": "Beruf",
+      "en": "job",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Berufe"
+    },
+    {
+      "id": "w.unterschrift",
+      "de": "Unterschrift",
+      "en": "signature",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Unterschriften"
+    },
+    {
+      "id": "w.datum",
+      "de": "Datum",
+      "en": "date",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Daten"
+    },
+    {
+      "id": "w.ledig",
+      "de": "ledig",
+      "en": "single",
+      "pos": "adj"
+    },
+    {
+      "id": "w.verheiratet",
+      "de": "verheiratet",
+      "en": "married",
+      "pos": "adj"
+    },
+    {
+      "id": "w.geschieden",
+      "de": "geschieden",
+      "en": "divorced",
+      "pos": "adj"
+    },
+    {
+      "id": "w.verwitwet",
+      "de": "verwitwet",
+      "en": "widowed",
+      "pos": "adj"
+    },
+    {
+      "id": "w.ausfuellen",
+      "de": "ausfüllen",
+      "en": "to fill in",
+      "pos": "verb",
+      "thirdPerson": "füllt aus"
+    },
+    {
+      "id": "w.unterschreiben",
+      "de": "unterschreiben",
+      "en": "to sign",
+      "pos": "verb",
+      "thirdPerson": "unterschreibt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-61.s.scene",
+      "type": "dialogue",
+      "title": "Maya joins a gym",
+      "caption": "To fix her back. The clipboard has a form, and Maya fills it in field by field.",
+      "moments": [
+        {
+          "id": "a1-61.scene.m1",
+          "scene": "gym",
+          "time": "day",
+          "place": "The reception",
+          "lines": [
+            {
+              "id": "a1-61.scene.m1.1",
+              "who": "extra",
+              "name": "Receptionist",
+              "look": 1,
+              "mood": "happy",
+              "de": "Willkommen im Fitnessstudio! Füllen Sie bitte das Formular aus.",
+              "en": "Welcome to the gym! Please fill in the form."
+            },
+            {
+              "id": "a1-61.scene.m1.2",
+              "who": "narrator",
+              "mood": "neutral",
+              "de": "Maya starrt auf das Formular. Dann erinnert sie sich an diese Lektion.",
+              "en": "Maya stares at the form. Then she remembers this lesson."
+            }
+          ],
+          "collects": [
+            "w.fitnessstudio",
+            "w.formular",
+            "w.fuellen-sie-das-formular-aus",
+            "w.ausfuellen"
+          ]
+        },
+        {
+          "id": "a1-61.scene.m2",
+          "scene": "gym",
+          "time": "day",
+          "place": "Filling it in",
+          "lines": [
+            {
+              "id": "a1-61.scene.m2.1",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(writing)",
+              "de": "Nachname: Brooks. Vorname: Maya. Geburtsdatum: 03.11.1998. Geburtsort: Leeds. Staatsangehörigkeit: britisch.",
+              "en": "Surname: Brooks. First name: Maya. Date of birth: 03.11.1998. Place of birth: Leeds. Nationality: British."
+            },
+            {
+              "id": "a1-61.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(writing)",
+              "de": "Straße, Hausnummer: Kastanienallee 12. PLZ, Wohnort: 10435 Berlin. Telefon: 0151 23456789. E-Mail: maya.b@email.de.",
+              "en": "Street, house number: Kastanienallee 12. Postcode, town: 10435 Berlin. Phone: 0151 23456789. Email: maya.b@email.de."
+            },
+            {
+              "id": "a1-61.scene.m2.3",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(writing)",
+              "de": "Familienstand: ledig. Beruf: Designerin. Unterschrift ... und Datum: 03.10. Fertig!",
+              "en": "Marital status: single. Job: designer. Signature ... and date: 03.10. Done!"
+            }
+          ],
+          "collects": [
+            "w.nachname",
+            "w.vorname",
+            "w.geburtsdatum",
+            "w.geburtsort",
+            "w.staatsangehoerigkeit",
+            "w.hausnummer",
+            "w.postleitzahl",
+            "w.wohnort",
+            "w.familienstand",
+            "w.ledig",
+            "w.beruf",
+            "w.unterschrift",
+            "w.datum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-61.s.who",
+      "type": "explore",
+      "title": "The form: who you are",
+      "intro": "Name usually means surname on forms. Your first name goes under Vorname.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Field",
+          "Means",
+          "Maya writes"
+        ],
+        "rows": [
+          [
+            "Nachname",
+            "surname",
+            "Brooks"
+          ],
+          [
+            "Vorname",
+            "first name",
+            "Maya"
+          ],
+          [
+            "Geburtsdatum",
+            "date of birth",
+            "03.11.1998"
+          ],
+          [
+            "Geburtsort",
+            "place of birth",
+            "Leeds"
+          ],
+          [
+            "Staatsangehörigkeit",
+            "nationality",
+            "britisch"
+          ]
+        ],
+        "deColumns": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.where",
+      "type": "explore",
+      "title": "The form: where to find you",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Field",
+          "Means",
+          "Maya writes"
+        ],
+        "rows": [
+          [
+            "Straße, Hausnummer",
+            "street, number",
+            "Kastanienallee 12"
+          ],
+          [
+            "PLZ, Wohnort",
+            "postcode, town",
+            "10435 Berlin"
+          ],
+          [
+            "Telefonnummer",
+            "phone",
+            "0151 23456789"
+          ],
+          [
+            "E-Mail-Adresse",
+            "email",
+            "maya.b@email.de"
+          ]
+        ],
+        "deColumns": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.other",
+      "type": "explore",
+      "title": "The form: the rest",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Field",
+          "Means",
+          "Maya writes"
+        ],
+        "rows": [
+          [
+            "Familienstand",
+            "marital status",
+            "ledig"
+          ],
+          [
+            "Beruf",
+            "job",
+            "Designerin"
+          ],
+          [
+            "Unterschrift",
+            "signature",
+            "Maya Brooks"
+          ],
+          [
+            "Datum",
+            "date",
+            "03.10."
+          ]
+        ],
+        "deColumns": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.compound",
+      "type": "explore",
+      "title": "Read compound nouns from the end",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-61.compound.idea",
+            "label": "The last word is the real thing",
+            "de": "Geburtsdatum",
+            "detail": "Forms use nouns, not sentences: Geburtsdatum instead of Wann sind Sie geboren? The last word is the real thing; the front tells you which kind."
+          },
+          {
+            "id": "a1-61.compound.datum",
+            "label": "Geburts + datum",
+            "de": "Geburtsdatum = Geburt + Datum",
+            "detail": "birth + date, so date of birth."
+          },
+          {
+            "id": "a1-61.compound.ort",
+            "label": "Geburts + ort",
+            "de": "Geburtsort = Geburt + Ort",
+            "detail": "birth + place, so place of birth."
+          },
+          {
+            "id": "a1-61.compound.plz",
+            "label": "Post + leit + zahl",
+            "de": "Postleitzahl",
+            "detail": "post + guide + number, so postcode."
+          },
+          {
+            "id": "a1-61.compound.stand",
+            "label": "Familien + stand",
+            "de": "Familienstand",
+            "detail": "family + status, so marital status."
+          },
+          {
+            "id": "a1-61.compound.gender",
+            "label": "The gender comes from the last word",
+            "de": "das Datum → das Geburtsdatum",
+            "detail": "der Ort → der Geburtsort."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.status",
+      "type": "explore",
+      "title": "Familienstand options",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "ledig",
+            "single (never married)"
+          ],
+          [
+            "verheiratet",
+            "married"
+          ],
+          [
+            "geschieden",
+            "divorced"
+          ],
+          [
+            "verwitwet",
+            "widowed"
+          ],
+          [
+            "in einer Partnerschaft",
+            "in a civil partnership"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.date",
+      "type": "explore",
+      "title": "The German date",
+      "intro": "Tap to read.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-61.date.format",
+            "label": "Day, month, year, with dots",
+            "de": "14.03.1996",
+            "detail": "Never month first! 03.04. is the 3rd of April."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.instructions",
+      "type": "explore",
+      "title": "Form instructions you'll see",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Bitte in Druckbuchstaben ausfüllen.",
+            "Please fill in in capital letters."
+          ],
+          [
+            "Zutreffendes ankreuzen.",
+            "Tick (cross) where applicable."
+          ],
+          [
+            "Pflichtfeld (*)",
+            "required field"
+          ],
+          [
+            "nur für den Behördengebrauch",
+            "for official use only"
+          ],
+          [
+            "Ort, Datum, Unterschrift",
+            "place, date, signature"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.exam",
+      "type": "explore",
+      "title": "The A1 exam task: Schreiben Teil 1",
+      "intro": "Tap to read.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-61.exam.task",
+            "label": "Five missing fields",
+            "de": "Sie ist seit 2019 mit Peter verheiratet.",
+            "detail": "You read a short text about a person and fill in five missing fields on a form for them. The answers are always in the text, often hidden in a sentence like this one: Familienstand: verheiratet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-61.more.fill",
+            "label": "Please fill in",
+            "de": "Füllen Sie bitte das Formular aus.",
+            "detail": "Please fill in the form. ausfüllen is separable."
+          },
+          {
+            "id": "a1-61.more.sign",
+            "label": "Where to sign",
+            "de": "Wo muss ich unterschreiben?",
+            "detail": "Where do I have to sign?"
+          },
+          {
+            "id": "a1-61.more.question",
+            "label": "A question about the form",
+            "de": "Ich habe eine Frage zum Formular.",
+            "detail": "I have a question about the form."
+          },
+          {
+            "id": "a1-61.more.mean",
+            "label": "What does it mean?",
+            "de": "Was bedeutet \"Staatsangehörigkeit\"?",
+            "detail": "What does ... mean?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-61.good.nationality",
+            "label": "Nationality is an adjective",
+            "de": "britisch, deutsch, indisch, amerikanisch",
+            "detail": "Lower case on forms. The country is Großbritannien."
+          },
+          {
+            "id": "a1-61.good.jobs",
+            "label": "Women's job titles add -in",
+            "de": "Designer → Designerin",
+            "detail": "Lehrer → Lehrerin. Some forms write Lehrer/-in."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-61.s.cards",
+      "type": "flipCards",
+      "title": "Fill in a form",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-61.card.1",
+          "de": "first name",
+          "back": "Vorname",
+          "wordId": "w.vorname"
+        },
+        {
+          "id": "a1-61.card.2",
+          "de": "surname",
+          "back": "Nachname",
+          "wordId": "w.nachname"
+        },
+        {
+          "id": "a1-61.card.3",
+          "de": "date of birth",
+          "back": "Geburtsdatum",
+          "wordId": "w.geburtsdatum"
+        },
+        {
+          "id": "a1-61.card.4",
+          "de": "nationality",
+          "back": "Staatsangehörigkeit",
+          "wordId": "w.staatsangehoerigkeit"
+        },
+        {
+          "id": "a1-61.card.5",
+          "de": "marital status",
+          "back": "Familienstand",
+          "wordId": "w.familienstand"
+        },
+        {
+          "id": "a1-61.card.6",
+          "de": "signature",
+          "back": "Unterschrift",
+          "wordId": "w.unterschrift"
+        },
+        {
+          "id": "a1-61.card.7",
+          "de": "Where do I have to sign?",
+          "back": "Wo muss ich unterschreiben?",
+          "wordId": "w.wo-muss-ich-unterschreiben"
+        },
+        {
+          "id": "a1-61.card.8",
+          "de": "Please fill in the form.",
+          "back": "Füllen Sie bitte das Formular aus.",
+          "wordId": "w.fuellen-sie-das-formular-aus"
+        }
+      ]
+    },
+    {
+      "id": "a1-61.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-61.mistake.1",
+          "when": "Day first, then month",
+          "setup": "Maya writes her date of birth the English way round.",
+          "said": {
+            "id": "a1-61.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Mein Geburtsdatum ist 1998.11.03.",
+            "en": "My date of birth is 1998.11.03."
+          },
+          "reply": {
+            "id": "a1-61.mistake.1.reply",
+            "who": "extra",
+            "name": "Receptionist",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Bei uns zuerst der Tag: 03.11.1998.",
+            "en": "With us the day comes first: 03.11.1998."
+          },
+          "fix": "03.11.1998. German dates go day, month, year, with dots."
+        },
+        {
+          "id": "a1-61.mistake.2",
+          "when": "Name means surname",
+          "setup": "Maya writes her first name under Name.",
+          "said": {
+            "id": "a1-61.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(writing)",
+            "de": "Name: Maya.",
+            "en": "Name: Maya."
+          },
+          "reply": {
+            "id": "a1-61.mistake.2.reply",
+            "who": "extra",
+            "name": "Receptionist",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Name ist der Nachname: Brooks. Maya ist der Vorname.",
+            "en": "Name is the surname: Brooks. Maya is the first name."
+          },
+          "fix": "Name means surname on forms. Your first name goes under Vorname."
+        },
+        {
+          "id": "a1-61.mistake.3",
+          "when": "The gender comes from the last word",
+          "setup": "Maya gives Geburtsdatum the wrong article.",
+          "said": {
+            "id": "a1-61.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Der Geburtsdatum ist 03.11.1998.",
+            "en": "The date of birth is 03.11.1998."
+          },
+          "reply": {
+            "id": "a1-61.mistake.3.reply",
+            "who": "extra",
+            "name": "Receptionist",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Das Geburtsdatum, wie das Datum.",
+            "en": "Das Geburtsdatum, like das Datum."
+          },
+          "fix": "das Geburtsdatum. The last word decides: das Datum."
+        }
+      ]
+    },
+    {
+      "id": "a1-61.s.fact",
+      "type": "fact",
+      "title": "Paper war",
+      "text": "Germany is famous for paperwork. There's even a word for the jungle of forms and offices: Papierkrieg (paper war). The good news: once you can read compound nouns from the end, most of it is far less scary than it looks."
+    },
+    {
+      "id": "a1-61.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-61.q1",
+          "q": "What does Vorname mean?",
+          "options": [
+            "First name",
+            "Surname",
+            "Nickname",
+            "Title"
+          ],
+          "answer": 0,
+          "why": "First name."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-61.q2",
+          "q": "Write the date 5 August 1990 the German way.",
+          "accept": [
+            "05.08.1990",
+            "5.8.1990",
+            "5.08.1990"
+          ],
+          "why": "05.08.1990. Day first."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-61.q3",
+          "q": "Read from the end: what is a Geburtsort?",
+          "options": [
+            "Place of birth",
+            "Date of birth",
+            "Birth certificate",
+            "Hometown pub"
+          ],
+          "answer": 0,
+          "why": "Place of birth. The last part (Ort) is the main word."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-61.q4",
+          "q": "Familienstand: you've never been married. What do you write?",
+          "accept": [
+            "ledig"
+          ],
+          "why": "ledig."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-61.q5",
+          "q": "Translate: \"Where do I have to sign?\"",
+          "accept": [
+            "Wo muss ich unterschreiben?"
+          ],
+          "why": "Wo muss ich unterschreiben?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-61.q6",
+          "q": "What is PLZ?",
+          "options": [
+            "The postcode (Postleitzahl)",
+            "The phone number",
+            "The house number",
+            "The date of birth"
+          ],
+          "answer": 0,
+          "why": "Postleitzahl, the postcode."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-61.q7",
+          "q": "Text: \"Anna Weber ist Krankenschwester und kommt aus Österreich.\" Fill in: Beruf: ___, Nationalität: ___",
+          "accept": [
+            "Krankenschwester, österreichisch",
+            "Krankenschwester österreichisch",
+            "Beruf: Krankenschwester, Nationalität: österreichisch"
+          ],
+          "why": "Beruf: Krankenschwester; Nationalität: österreichisch. Exam-style: info hidden in a sentence."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-61.q8",
+          "q": "What gender is Geburtsdatum?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 2,
+          "why": "das. The last word decides: das Datum."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Fill in Maya's form table with your own details, out loud and on paper.",
+      "revisit": "a1-61.s.who"
+    },
+    {
+      "min": 4,
+      "text": "If 3 or 8 went wrong, practise reading compound nouns from the end. If 2, review the date format.",
+      "revisit": "a1-61.s.compound"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for Schreiben Teil 1 and the next German office."
+    }
+  ],
+  "task": {
+    "text": "Find a German form online (a gym, a library card, a bank account) and fill in your details on paper, without a translator.",
+    "checklist": [
+      "A real German form",
+      "Name, address and date of birth",
+      "The date in German format",
+      "Signed"
+    ]
+  }
+}

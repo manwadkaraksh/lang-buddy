@@ -1,0 +1,716 @@
+{
+  "id": "a1-e5",
+  "number": "E5",
+  "module": "a1-m9",
+  "title": "House rules (Hausordnung)",
+  "goal": "Understand the unwritten and written rules of living in a German building: quiet hours, recycling and the stairwell.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya and Sophie viewed flats.",
+    "teaser": "Maya and Sophie take the train to Munich."
+  },
+  "words": [
+    {
+      "id": "w.man-muss-den-muell-trennen",
+      "de": "Man muss den Müll trennen.",
+      "en": "You have to separate the rubbish.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.man-darf-nicht-bohren",
+      "de": "Man darf sonntags nicht bohren.",
+      "en": "You mustn't drill on Sundays.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.koennen-sie-bitte-leiser-sein",
+      "de": "Können Sie bitte leiser sein?",
+      "en": "Could you be quieter, please?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-habe-es-verstanden",
+      "de": "Ich habe es verstanden.",
+      "en": "I've understood.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.hausordnung",
+      "de": "Hausordnung",
+      "en": "house rules",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Hausordnungen"
+    },
+    {
+      "id": "w.tonne",
+      "de": "Tonne",
+      "en": "bin",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Tonnen"
+    },
+    {
+      "id": "w.glascontainer",
+      "de": "Glascontainer",
+      "en": "bottle bank",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Glascontainer"
+    },
+    {
+      "id": "w.bioabfall",
+      "de": "Bioabfall",
+      "en": "organic waste",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.verpackung",
+      "de": "Verpackung",
+      "en": "packaging",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Verpackungen"
+    },
+    {
+      "id": "w.plastik",
+      "de": "Plastik",
+      "en": "plastic",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.papier",
+      "de": "Papier",
+      "en": "paper",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.restmuell",
+      "de": "Restmüll",
+      "en": "general waste",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.ruhezeit",
+      "de": "Ruhezeit",
+      "en": "quiet time",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Ruhezeiten"
+    },
+    {
+      "id": "w.treppenhaus",
+      "de": "Treppenhaus",
+      "en": "stairwell",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Treppenhäuser"
+    },
+    {
+      "id": "w.hausverwaltung",
+      "de": "Hausverwaltung",
+      "en": "property management",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Hausverwaltungen"
+    },
+    {
+      "id": "w.muell",
+      "de": "Müll",
+      "en": "rubbish",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.trennen",
+      "de": "trennen",
+      "en": "to separate, to sort",
+      "pos": "verb",
+      "thirdPerson": "trennt"
+    },
+    {
+      "id": "w.bohren",
+      "de": "bohren",
+      "en": "to drill",
+      "pos": "verb",
+      "thirdPerson": "bohrt"
+    },
+    {
+      "id": "w.werfen",
+      "de": "werfen",
+      "en": "to throw",
+      "pos": "verb",
+      "thirdPerson": "wirft"
+    },
+    {
+      "id": "w.rauchen",
+      "de": "rauchen",
+      "en": "to smoke",
+      "pos": "verb",
+      "thirdPerson": "raucht"
+    },
+    {
+      "id": "w.man",
+      "de": "man",
+      "en": "one, you (people in general)",
+      "pos": "other"
+    },
+    {
+      "id": "w.muessen",
+      "de": "müssen",
+      "en": "must, have to",
+      "pos": "verb",
+      "thirdPerson": "muss"
+    },
+    {
+      "id": "w.duerfen",
+      "de": "dürfen",
+      "en": "may, to be allowed to",
+      "pos": "verb",
+      "thirdPerson": "darf"
+    },
+    {
+      "id": "w.sollen",
+      "de": "sollen",
+      "en": "should",
+      "pos": "verb",
+      "thirdPerson": "soll"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-e5.s.scene",
+      "type": "dialogue",
+      "title": "A note appears in the stairwell",
+      "caption": "Written rules, spoken rules, and Frau Schulz, the unofficial Müllsheriff.",
+      "moments": [
+        {
+          "id": "a1-e5.scene.m1",
+          "scene": "stairwell",
+          "time": "evening",
+          "place": "The note",
+          "lines": [
+            {
+              "id": "a1-e5.scene.m1.1",
+              "who": "narrator",
+              "mood": "neutral",
+              "stage": "(the note)",
+              "de": "Liebe Nachbarn, bitte beachten Sie die Ruhezeiten: Mo–Sa 22–6 Uhr und sonntags den ganzen Tag. Bitte trennen Sie den Müll richtig! Glas gehört NICHT in die gelbe Tonne. Vielen Dank! Die Hausverwaltung",
+              "en": "Dear neighbours, please observe the quiet hours: Mon–Sat 10 pm–6 am and all day on Sundays. Please sort the rubbish correctly! Glass does NOT go in the yellow bin. Thank you! The property management"
+            }
+          ],
+          "collects": [
+            "w.hausverwaltung",
+            "w.ruhezeit",
+            "w.trennen",
+            "w.muell",
+            "w.tonne"
+          ]
+        },
+        {
+          "id": "a1-e5.scene.m2",
+          "scene": "stairwell",
+          "time": "evening",
+          "place": "The bins",
+          "lines": [
+            {
+              "id": "a1-e5.scene.m2.1",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Maya, hast du die Flaschen in die gelbe Tonne geworfen?",
+              "en": "Maya, did you throw the bottles in the yellow bin?"
+            },
+            {
+              "id": "a1-e5.scene.m2.2",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Vielleicht ... Gelb ist doch für alles, oder?",
+              "en": "Maybe ... Yellow is for everything, isn't it?"
+            },
+            {
+              "id": "a1-e5.scene.m2.3",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Nein! Glas kommt in den Glascontainer. Und Papier in die blaue Tonne.",
+              "en": "No! Glass goes in the bottle bank. And paper in the blue bin."
+            },
+            {
+              "id": "a1-e5.scene.m2.4",
+              "who": "schulz",
+              "mood": "neutral",
+              "stage": "(appearing)",
+              "de": "Und Bioabfall in die braune Tonne, Kind!",
+              "en": "And organic waste in the brown bin, dear!"
+            }
+          ],
+          "collects": [
+            "w.werfen",
+            "w.glascontainer",
+            "w.papier",
+            "w.bioabfall"
+          ]
+        },
+        {
+          "id": "a1-e5.scene.m3",
+          "scene": "stairwell",
+          "time": "evening",
+          "place": "The rules",
+          "lines": [
+            {
+              "id": "a1-e5.scene.m3.1",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Und was kommt in die gelbe Tonne?",
+              "en": "And what goes in the yellow bin?"
+            },
+            {
+              "id": "a1-e5.scene.m3.2",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Verpackungen: Plastik, Dosen, Joghurtbecher. Und sonntags bitte keine Musik und nicht bohren!",
+              "en": "Packaging: plastic, cans, yoghurt pots. And on Sundays, please no music and no drilling!"
+            },
+            {
+              "id": "a1-e5.scene.m3.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ich habe es verstanden, Frau Schulz. Versprochen.",
+              "en": "I've understood, Frau Schulz. Promise."
+            }
+          ],
+          "collects": [
+            "w.verpackung",
+            "w.plastik",
+            "w.bohren",
+            "w.ich-habe-es-verstanden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-e5.s.bins",
+      "type": "explore",
+      "title": "The bins (die Mülltonnen)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Bin",
+          "What goes in"
+        ],
+        "rows": [
+          [
+            "die gelbe Tonne / der gelbe Sack",
+            "packaging: plastic, cans, cartons"
+          ],
+          [
+            "die blaue Tonne",
+            "paper and cardboard"
+          ],
+          [
+            "die braune Tonne (Biotonne)",
+            "food scraps, garden waste"
+          ],
+          [
+            "die schwarze / graue Tonne (Restmüll)",
+            "everything else"
+          ],
+          [
+            "der Glascontainer",
+            "glass (weiß, grün, braun separately!)"
+          ],
+          [
+            "Pfand",
+            "deposit bottles back to the shop (Lesson 48)"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-e5.s.man",
+      "type": "explore",
+      "title": "Rules with man + modal",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Man muss den Müll trennen.",
+            "You have to separate the rubbish."
+          ],
+          [
+            "Man darf sonntags nicht bohren.",
+            "You mustn't drill on Sundays."
+          ],
+          [
+            "Man soll leise sein.",
+            "You're supposed to be quiet."
+          ],
+          [
+            "Hier darf man nicht rauchen.",
+            "You can't smoke here."
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-e5.s.grammar",
+      "type": "explore",
+      "title": "How the rules work",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e5.grammar.man",
+            "label": "man takes the er/sie/es form",
+            "de": "man muss, man darf, man trennt",
+            "detail": "Man with one n is the pronoun (one, you); der Mann with two is a man."
+          },
+          {
+            "id": "a1-e5.grammar.infinitive",
+            "label": "Written rules use the infinitive as a command",
+            "de": "Bitte nicht rauchen! Tür schließen! Rasen nicht betreten!",
+            "detail": "Keep off the grass!"
+          },
+          {
+            "id": "a1-e5.grammar.wohin",
+            "label": "Wohin? The accusative",
+            "de": "in die gelbe Tonne, in den Glascontainer",
+            "detail": "Things go into the bin, so it's accusative (movement). Once it is there it is dative: in der Tonne."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e5.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e5.more.quiet",
+            "label": "Quiet time",
+            "de": "Die Ruhezeit beginnt um 22 Uhr.",
+            "detail": "Quiet time starts at 10 pm."
+          },
+          {
+            "id": "a1-e5.more.stairs",
+            "label": "Stairwell duty",
+            "de": "Wer hat Treppenhausdienst?",
+            "detail": "Whose turn is it to clean the stairwell?"
+          },
+          {
+            "id": "a1-e5.more.pram",
+            "label": "The pram",
+            "de": "Der Kinderwagen darf nicht im Treppenhaus stehen.",
+            "detail": "The pram mustn't stand in the stairwell."
+          },
+          {
+            "id": "a1-e5.more.quieter",
+            "label": "Asking politely",
+            "de": "Können Sie bitte leiser sein?",
+            "detail": "Could you be quieter, please?"
+          },
+          {
+            "id": "a1-e5.more.party",
+            "label": "A party",
+            "de": "Ich mache am Samstag eine Party. Ich hoffe, es ist nicht zu laut.",
+            "detail": "I'm having a party on Saturday. I hope it's not too loud."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e5.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e5.good.quiet",
+            "label": "Ruhezeiten are taken seriously",
+            "de": "22:00 bis 6:00 oder 7:00",
+            "detail": "Typically 22:00 to 6:00 or 7:00, all day Sunday and public holidays, and in some buildings a lunchtime quiet hour (Mittagsruhe, 13:00 to 15:00). Check your Hausordnung."
+          },
+          {
+            "id": "a1-e5.good.glass",
+            "label": "Glass bottle banks have hours too",
+            "de": "Einwurfzeiten",
+            "detail": "No throwing glass at night or on Sundays (it's loud!). The times are on the container."
+          },
+          {
+            "id": "a1-e5.good.note",
+            "label": "A note before a party",
+            "de": "Liebe Nachbarn ...",
+            "detail": "Like Maya's in Lesson 51, it is good manners and keeps neighbours friendly."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e5.s.cards",
+      "type": "flipCards",
+      "title": "House rules",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-e5.card.1",
+          "de": "You have to separate the rubbish.",
+          "back": "Man muss den Müll trennen.",
+          "wordId": "w.man-muss-den-muell-trennen"
+        },
+        {
+          "id": "a1-e5.card.2",
+          "de": "You mustn't drill on Sundays.",
+          "back": "Man darf sonntags nicht bohren.",
+          "wordId": "w.man-darf-nicht-bohren"
+        },
+        {
+          "id": "a1-e5.card.3",
+          "de": "Glass goes in the bottle bank. (den)",
+          "back": "Glas kommt in den Glascontainer.",
+          "wordId": "w.glascontainer"
+        },
+        {
+          "id": "a1-e5.card.4",
+          "de": "Paper goes in the blue bin.",
+          "back": "Papier kommt in die blaue Tonne.",
+          "wordId": "w.papier"
+        },
+        {
+          "id": "a1-e5.card.5",
+          "de": "Organic waste goes in the brown bin.",
+          "back": "Bioabfall kommt in die braune Tonne.",
+          "wordId": "w.bioabfall"
+        },
+        {
+          "id": "a1-e5.card.6",
+          "de": "quiet hours",
+          "back": "Ruhezeiten",
+          "wordId": "w.ruhezeit"
+        },
+        {
+          "id": "a1-e5.card.7",
+          "de": "Could you be quieter, please?",
+          "back": "Können Sie bitte leiser sein?",
+          "wordId": "w.koennen-sie-bitte-leiser-sein"
+        },
+        {
+          "id": "a1-e5.card.8",
+          "de": "I've understood.",
+          "back": "Ich habe es verstanden.",
+          "wordId": "w.ich-habe-es-verstanden"
+        }
+      ]
+    },
+    {
+      "id": "a1-e5.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-e5.mistake.1",
+          "when": "man takes the er/sie/es form",
+          "setup": "Maya conjugates man like wir.",
+          "said": {
+            "id": "a1-e5.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Man müssen den Müll trennen.",
+            "en": "You have to separate the rubbish."
+          },
+          "reply": {
+            "id": "a1-e5.mistake.1.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Man muss, Kind. Man ist immer er, sie, es.",
+            "en": "Man muss, dear. Man is always er, sie, es."
+          },
+          "fix": "Man muss den Müll trennen. man + the er/sie/es form."
+        },
+        {
+          "id": "a1-e5.mistake.2",
+          "when": "Into the bin takes the accusative",
+          "setup": "Maya uses the dative for movement.",
+          "said": {
+            "id": "a1-e5.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Glas kommt in dem Glascontainer.",
+            "en": "Glass goes in the bottle bank."
+          },
+          "reply": {
+            "id": "a1-e5.mistake.2.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Es kommt hinein, also Bewegung: in den Glascontainer.",
+            "en": "It goes in, so movement: in den Glascontainer."
+          },
+          "fix": "Glas kommt in den Glascontainer. in + accusative for movement into."
+        },
+        {
+          "id": "a1-e5.mistake.3",
+          "when": "nicht comes before the infinitive",
+          "setup": "Maya puts nicht after the verb at the end.",
+          "said": {
+            "id": "a1-e5.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Man darf sonntags bohren nicht.",
+            "en": "You mustn't drill on Sundays."
+          },
+          "reply": {
+            "id": "a1-e5.mistake.3.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Nicht steht vor bohren: Man darf sonntags nicht bohren.",
+            "en": "Nicht stands before bohren: Man darf sonntags nicht bohren."
+          },
+          "fix": "Man darf sonntags nicht bohren. nicht comes before the infinitive at the end."
+        }
+      ]
+    },
+    {
+      "id": "a1-e5.s.fact",
+      "type": "fact",
+      "title": "The Müllsheriff",
+      "text": "Germans sort rubbish so thoroughly that there are TikTok accounts dedicated to it, and some buildings have a Müllsheriff, a neighbour who checks the bins. Frau Schulz is unofficially the Müllsheriff of Kastanienallee 12."
+    },
+    {
+      "id": "a1-e5.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-e5.q1",
+          "q": "Where do yoghurt pots go?",
+          "options": [
+            "The yellow bin (packaging)",
+            "The blue bin (paper)",
+            "The brown bin (organic)",
+            "The bottle bank"
+          ],
+          "answer": 0,
+          "why": "The yellow bin (packaging)."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e5.q2",
+          "q": "Where does newspaper go?",
+          "options": [
+            "The yellow bin",
+            "The blue bin",
+            "The brown bin",
+            "The bottle bank"
+          ],
+          "answer": 1,
+          "why": "The blue bin (paper)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e5.q3",
+          "q": "Translate: \"You have to separate the rubbish.\" (man)",
+          "accept": [
+            "Man muss den Müll trennen."
+          ],
+          "why": "Man muss den Müll trennen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e5.q4",
+          "q": "Translate: \"You mustn't drill on Sundays.\" (man)",
+          "accept": [
+            "Man darf sonntags nicht bohren.",
+            "Sonntags darf man nicht bohren."
+          ],
+          "why": "Man darf sonntags nicht bohren. nicht dürfen = forbidden (Lesson 59)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e5.q5",
+          "q": "Fill in the article: Glas kommt in ___ Glascontainer.",
+          "accept": [
+            "den"
+          ],
+          "why": "den. in + accusative (movement into), masculine."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e5.q6",
+          "q": "What are Ruhezeiten?",
+          "options": [
+            "Quiet hours",
+            "Rubbish days",
+            "Lunch breaks",
+            "Rent days"
+          ],
+          "answer": 0,
+          "why": "Quiet hours."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e5.q7",
+          "q": "Which verb form follows man?",
+          "options": [
+            "man müssen",
+            "man muss"
+          ],
+          "answer": 1,
+          "why": "man muss. The er/sie/es form."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e5.q8",
+          "q": "Translate: \"Could you be quieter, please?\"",
+          "accept": [
+            "Können Sie bitte leiser sein?"
+          ],
+          "why": "Können Sie bitte leiser sein?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Put the bin table on your kitchen wall. You'll learn it by using it.",
+      "revisit": "a1-e5.s.bins"
+    },
+    {
+      "min": 4,
+      "text": "If 1 or 2 went wrong, learn the bin table. If 3, 4 or 7, review man + modal.",
+      "revisit": "a1-e5.s.man"
+    },
+    {
+      "min": 7,
+      "text": "Frau Schulz approves. That's the highest honour in the building."
+    }
+  ],
+  "task": {
+    "text": "Find your building's Hausordnung (often in the stairwell or your rental contract) and translate the quiet hours and one other rule.",
+    "checklist": [
+      "The Hausordnung found",
+      "The quiet hours translated",
+      "One other rule translated"
+    ]
+  }
+}

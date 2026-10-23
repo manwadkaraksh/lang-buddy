@@ -13,6 +13,10 @@ import { ParkScene } from "./ParkScene";
 import { SpaetiScene } from "./SpaetiScene";
 import { StreetScene } from "./StreetScene";
 import { UbahnScene } from "./UbahnScene";
+import { GymScene } from "./GymScene";
+import { PharmacyScene } from "./PharmacyScene";
+import { PostOfficeScene } from "./PostOfficeScene";
+import { StationScene } from "./StationScene";
 import { TaxiScene } from "./TaxiScene";
 import { SupermarketScene } from "./SupermarketScene";
 import { StairwellScene } from "./StairwellScene";
@@ -39,6 +43,10 @@ export const SCENE_COMPONENTS: Record<SceneName, ComponentType> = {
   supermarket: SupermarketScene,
   "department-store": DepartmentStoreScene,
   taxi: TaxiScene,
+  pharmacy: PharmacyScene,
+  gym: GymScene,
+  "post-office": PostOfficeScene,
+  station: StationScene,
 };
 
 /** How each scene is written for people (German places keep their real spelling; the ids stay ASCII). Used on /dev/visuals. */
@@ -59,7 +67,11 @@ export const SCENE_LABELS: Record<SceneName, string> = {
   supermarket: "Supermarket",
   "department-store": "Department store",
   taxi: "Taxi",
+  pharmacy: "Pharmacy",
+  gym: "Gym",
+  "post-office": "Post office",
+  station: "Station",
 };
 
 /** The scenes that have their own artwork, for /dev/visuals. */
-export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market", "ubahn", "bedroom", "supermarket", "department-store", "taxi"];
+export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market", "ubahn", "bedroom", "supermarket", "department-store", "taxi", "pharmacy", "gym", "post-office", "station"];

@@ -1,0 +1,756 @@
+{
+  "id": "a1-62",
+  "number": "62",
+  "module": "a1-m9",
+  "title": "At the post office",
+  "goal": "Send letters and parcels, buy stamps, and collect a parcel you missed.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya was finally registered.",
+    "teaser": "Maya opens a bank account."
+  },
+  "words": [
+    {
+      "id": "w.ich-moechte-ein-paket-abholen",
+      "de": "Ich möchte ein Paket abholen.",
+      "en": "I'd like to collect a parcel.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.normal-oder-per-einschreiben",
+      "de": "Normal oder per Einschreiben?",
+      "en": "Standard or registered?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.zehn-briefmarken-bitte",
+      "de": "Zehn Briefmarken, bitte.",
+      "en": "Ten stamps, please.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.was-kostet-das-nach-england",
+      "de": "Was kostet das nach England?",
+      "en": "How much does it cost to England?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.paket",
+      "de": "Paket",
+      "en": "parcel",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Pakete"
+    },
+    {
+      "id": "w.paeckchen",
+      "de": "Päckchen",
+      "en": "small parcel",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Päckchen"
+    },
+    {
+      "id": "w.brief",
+      "de": "Brief",
+      "en": "letter",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Briefe"
+    },
+    {
+      "id": "w.postkarte",
+      "de": "Postkarte",
+      "en": "postcard",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Postkarten"
+    },
+    {
+      "id": "w.briefmarke",
+      "de": "Briefmarke",
+      "en": "stamp",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Briefmarken"
+    },
+    {
+      "id": "w.briefumschlag",
+      "de": "Briefumschlag",
+      "en": "envelope",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Briefumschläge"
+    },
+    {
+      "id": "w.absender",
+      "de": "Absender",
+      "en": "sender",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Absender"
+    },
+    {
+      "id": "w.empfaenger",
+      "de": "Empfänger",
+      "en": "recipient",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Empfänger"
+    },
+    {
+      "id": "w.einschreiben",
+      "de": "Einschreiben",
+      "en": "registered mail",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Einschreiben"
+    },
+    {
+      "id": "w.briefkasten",
+      "de": "Briefkasten",
+      "en": "postbox, letterbox",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Briefkästen"
+    },
+    {
+      "id": "w.packstation",
+      "de": "Packstation",
+      "en": "parcel locker",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Packstationen"
+    },
+    {
+      "id": "w.ausweis",
+      "de": "Ausweis",
+      "en": "ID card",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Ausweise"
+    },
+    {
+      "id": "w.abholen",
+      "de": "abholen",
+      "en": "to pick up",
+      "pos": "verb",
+      "thirdPerson": "holt ab"
+    },
+    {
+      "id": "w.schicken",
+      "de": "schicken",
+      "en": "to send",
+      "pos": "verb",
+      "thirdPerson": "schickt"
+    },
+    {
+      "id": "w.verschicken",
+      "de": "verschicken",
+      "en": "to send off",
+      "pos": "verb",
+      "thirdPerson": "verschickt"
+    },
+    {
+      "id": "w.geben",
+      "de": "geben",
+      "en": "to give",
+      "pos": "verb",
+      "thirdPerson": "gibt"
+    },
+    {
+      "id": "w.bringen",
+      "de": "bringen",
+      "en": "to bring",
+      "pos": "verb",
+      "thirdPerson": "bringt"
+    },
+    {
+      "id": "w.zeigen",
+      "de": "zeigen",
+      "en": "to show",
+      "pos": "verb",
+      "thirdPerson": "zeigt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-62.s.scene",
+      "type": "dialogue",
+      "title": "The mysterious yellow note",
+      "caption": "A card in the letterbox sends Maya to the post office. Listen to who gets what.",
+      "moments": [
+        {
+          "id": "a1-62.scene.m1",
+          "scene": "stairwell",
+          "time": "day",
+          "place": "The yellow card",
+          "lines": [
+            {
+              "id": "a1-62.scene.m1.1",
+              "who": "narrator",
+              "mood": "neutral",
+              "de": "Maya findet eine gelbe Karte im Briefkasten: „Benachrichtigungskarte. Wir haben Sie leider nicht angetroffen.“ Sie geht zur Post.",
+              "en": "Maya finds a yellow card in her letterbox: \"Notification card. Unfortunately we did not find you in.\" She goes to the post office."
+            }
+          ],
+          "collects": [
+            "w.briefkasten"
+          ]
+        },
+        {
+          "id": "a1-62.scene.m2",
+          "scene": "post-office",
+          "time": "day",
+          "place": "The parcel",
+          "lines": [
+            {
+              "id": "a1-62.scene.m2.1",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Guten Tag. Ich möchte ein Paket abholen. Hier ist die Karte.",
+              "en": "Hello. I'd like to collect a parcel. Here's the card."
+            },
+            {
+              "id": "a1-62.scene.m2.2",
+              "who": "extra",
+              "name": "Clerk",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Ihren Ausweis, bitte.",
+              "en": "Your ID, please."
+            },
+            {
+              "id": "a1-62.scene.m2.3",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Bitte schön.",
+              "en": "Here you go."
+            },
+            {
+              "id": "a1-62.scene.m2.4",
+              "who": "extra",
+              "name": "Clerk",
+              "look": 3,
+              "mood": "happy",
+              "stage": "(returns with a box)",
+              "de": "Von Brooks, Leeds.",
+              "en": "From Brooks, Leeds."
+            },
+            {
+              "id": "a1-62.scene.m2.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Von meiner Mutter! Und ich möchte auch diesen Brief nach England schicken.",
+              "en": "From my mum! And I'd also like to send this letter to England."
+            }
+          ],
+          "collects": [
+            "w.ich-moechte-ein-paket-abholen",
+            "w.paket",
+            "w.abholen",
+            "w.ausweis",
+            "w.brief",
+            "w.schicken"
+          ]
+        },
+        {
+          "id": "a1-62.scene.m3",
+          "scene": "post-office",
+          "time": "day",
+          "place": "The letter",
+          "lines": [
+            {
+              "id": "a1-62.scene.m3.1",
+              "who": "extra",
+              "name": "Clerk",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Normal oder per Einschreiben?",
+              "en": "Standard or registered?"
+            },
+            {
+              "id": "a1-62.scene.m3.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Normal. Was kostet das?",
+              "en": "Standard. How much is it?"
+            },
+            {
+              "id": "a1-62.scene.m3.3",
+              "who": "extra",
+              "name": "Clerk",
+              "look": 3,
+              "mood": "neutral",
+              "de": "1,25 Euro. Brauchen Sie noch Briefmarken?",
+              "en": "1.25 euros. Do you need any stamps?"
+            },
+            {
+              "id": "a1-62.scene.m3.4",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ja, zehn Briefmarken für Deutschland, bitte.",
+              "en": "Yes, ten stamps for Germany, please."
+            }
+          ],
+          "collects": [
+            "w.normal-oder-per-einschreiben",
+            "w.einschreiben",
+            "w.briefmarke",
+            "w.zehn-briefmarken-bitte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-62.s.things",
+      "type": "explore",
+      "title": "Things to send",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "der Brief",
+            "letter"
+          ],
+          [
+            "die Postkarte",
+            "postcard"
+          ],
+          [
+            "das Päckchen",
+            "small parcel"
+          ],
+          [
+            "das Paket",
+            "parcel"
+          ],
+          [
+            "die Briefmarke",
+            "stamp"
+          ],
+          [
+            "der Briefumschlag",
+            "envelope"
+          ],
+          [
+            "der Absender / der Empfänger",
+            "sender / recipient"
+          ],
+          [
+            "per Einschreiben",
+            "registered mail"
+          ],
+          [
+            "per Express / Luftpost",
+            "express / airmail"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-62.s.two",
+      "type": "explore",
+      "title": "Verbs with two objects",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-62.two.idea",
+            "label": "A person (dative) and a thing (accusative)",
+            "de": "Ich schicke meiner Mutter einen Brief.",
+            "detail": "schicken, geben, bringen and zeigen can have two objects: meiner Mutter answers to whom? (dative) and einen Brief answers what? (accusative)."
+          },
+          {
+            "id": "a1-62.two.first",
+            "label": "The person comes before the thing",
+            "de": "Ich schicke meiner Schwester ein Paket.",
+            "detail": "When both are nouns, the person (dative) comes first. You think of who before what."
+          },
+          {
+            "id": "a1-62.two.pronoun",
+            "label": "A pronoun jumps forward",
+            "de": "Ich schicke es meiner Schwester.",
+            "detail": "But when the thing is a pronoun, it comes first."
+          },
+          {
+            "id": "a1-62.two.examples",
+            "label": "More pairs",
+            "de": "Ich schicke dir ein Foto. Maya gibt dem Beamten ihren Ausweis. Kannst du mir das Paket bringen?",
+            "detail": "dir ... ein Foto, dem Beamten ... ihren Ausweis, mir ... das Paket."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-62.s.address",
+      "type": "explore",
+      "title": "Writing a German address",
+      "intro": "Name first, then street and number (the number comes after the street), then postcode and town.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Line",
+          "Example"
+        ],
+        "rows": [
+          [
+            "1. Title",
+            "Frau"
+          ],
+          [
+            "2. Name",
+            "Sophie Brooks"
+          ],
+          [
+            "3. Street + number",
+            "Kastanienallee 12"
+          ],
+          [
+            "4. Postcode + town",
+            "10435 Berlin"
+          ]
+        ],
+        "deColumns": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-62.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-62.more.long",
+            "label": "How long?",
+            "de": "Wie lange dauert ein Brief nach England?",
+            "detail": "How long does a letter to England take?"
+          },
+          {
+            "id": "a1-62.more.parcel",
+            "label": "Sending a parcel",
+            "de": "Ich möchte dieses Paket verschicken.",
+            "detail": "I'd like to send this parcel."
+          },
+          {
+            "id": "a1-62.more.box",
+            "label": "The postbox",
+            "de": "Wo ist der nächste Briefkasten?",
+            "detail": "Where's the nearest postbox?"
+          },
+          {
+            "id": "a1-62.more.weigh",
+            "label": "At the counter",
+            "de": "Bitte wiegen Sie das Paket.",
+            "detail": "Please weigh the parcel."
+          },
+          {
+            "id": "a1-62.more.address",
+            "label": "Asking for an address",
+            "de": "Kannst du mir die Adresse schicken?",
+            "detail": "Can you send me the address?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-62.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-62.good.packstation",
+            "label": "Packstation",
+            "de": "beim Nachbarn",
+            "detail": "Many parcels go to an automatic locker (Packstation) or a neighbour when you're out. Check the card carefully."
+          },
+          {
+            "id": "a1-62.good.yellow",
+            "label": "The postbox is yellow",
+            "de": "der gelbe Briefkasten",
+            "detail": "In Germany, not red."
+          },
+          {
+            "id": "a1-62.good.id",
+            "label": "Bring ID",
+            "de": "Karte und Ausweis",
+            "detail": "Without the card and ID, you go home empty-handed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-62.s.cards",
+      "type": "flipCards",
+      "title": "At the post office",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-62.card.1",
+          "de": "I'd like to collect a parcel.",
+          "back": "Ich möchte ein Paket abholen.",
+          "wordId": "w.ich-moechte-ein-paket-abholen"
+        },
+        {
+          "id": "a1-62.card.2",
+          "de": "Ten stamps, please.",
+          "back": "Zehn Briefmarken, bitte.",
+          "wordId": "w.zehn-briefmarken-bitte"
+        },
+        {
+          "id": "a1-62.card.3",
+          "de": "Standard or registered?",
+          "back": "Normal oder per Einschreiben?",
+          "wordId": "w.normal-oder-per-einschreiben"
+        },
+        {
+          "id": "a1-62.card.4",
+          "de": "How much does it cost to England?",
+          "back": "Was kostet das nach England?",
+          "wordId": "w.was-kostet-das-nach-england"
+        },
+        {
+          "id": "a1-62.card.5",
+          "de": "I'm sending my mother a card.",
+          "back": "Ich schicke meiner Mutter eine Karte.",
+          "wordId": "w.schicken"
+        },
+        {
+          "id": "a1-62.card.6",
+          "de": "I'm sending you a photo.",
+          "back": "Ich schicke dir ein Foto.",
+          "wordId": "w.geben"
+        },
+        {
+          "id": "a1-62.card.7",
+          "de": "I'm sending it to my sister.",
+          "back": "Ich schicke es meiner Schwester.",
+          "wordId": "w.verschicken"
+        },
+        {
+          "id": "a1-62.card.8",
+          "de": "the sender",
+          "back": "der Absender",
+          "wordId": "w.absender"
+        }
+      ]
+    },
+    {
+      "id": "a1-62.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-62.mistake.1",
+          "when": "The person comes before the thing",
+          "setup": "Maya puts the thing first when both are nouns.",
+          "said": {
+            "id": "a1-62.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich schicke ein Foto dir.",
+            "en": "I'm sending you a photo."
+          },
+          "reply": {
+            "id": "a1-62.mistake.1.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Erst die Person: Ich schicke dir ein Foto.",
+            "en": "The person first: Ich schicke dir ein Foto."
+          },
+          "fix": "Ich schicke dir ein Foto. The person (dative) comes before the thing (accusative)."
+        },
+        {
+          "id": "a1-62.mistake.2",
+          "when": "The person takes the dative",
+          "setup": "Maya puts the accusative on the person.",
+          "said": {
+            "id": "a1-62.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich schicke meine Mutter einen Brief.",
+            "en": "I'm sending my mother a letter."
+          },
+          "reply": {
+            "id": "a1-62.mistake.2.reply",
+            "who": "extra",
+            "name": "Clerk",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Meiner Mutter, Frau Brooks: Wem schicken Sie? Dativ.",
+            "en": "Meiner Mutter, Ms Brooks: To whom are you sending? Dative."
+          },
+          "fix": "Ich schicke meiner Mutter einen Brief. Feminine dative: meiner."
+        },
+        {
+          "id": "a1-62.mistake.3",
+          "when": "The house number comes after the street",
+          "setup": "Maya puts the number first, like in English.",
+          "said": {
+            "id": "a1-62.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich wohne in 12 Kastanienallee.",
+            "en": "I live at 12 Kastanienallee."
+          },
+          "reply": {
+            "id": "a1-62.mistake.3.reply",
+            "who": "extra",
+            "name": "Clerk",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Kastanienallee 12: Die Nummer kommt nach der Straße.",
+            "en": "Kastanienallee 12: The number comes after the street."
+          },
+          "fix": "Kastanienallee 12. In a German address the number comes after the street."
+        }
+      ]
+    },
+    {
+      "id": "a1-62.s.fact",
+      "type": "fact",
+      "title": "Your neighbours get your parcels",
+      "text": "When you're not home, German delivery drivers often leave your parcel with a neighbour. This means you'll meet your neighbours much faster than in other countries, and Frau Schulz knows exactly what Maya orders online."
+    },
+    {
+      "id": "a1-62.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-62.q1",
+          "q": "Translate: \"I'd like to collect a parcel.\"",
+          "accept": [
+            "Ich möchte ein Paket abholen."
+          ],
+          "why": "Ich möchte ein Paket abholen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-62.q2",
+          "q": "Translate: \"ten stamps, please\"",
+          "accept": [
+            "Zehn Briefmarken, bitte.",
+            "Zehn Briefmarken bitte."
+          ],
+          "why": "Zehn Briefmarken, bitte."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-62.q3",
+          "q": "Fill in the dative: Ich schicke ___ (my mother) eine Karte.",
+          "accept": [
+            "meiner Mutter"
+          ],
+          "why": "meiner Mutter. Dative feminine: -er."
+        },
+        {
+          "kind": "order",
+          "id": "a1-62.q4",
+          "q": "Put in order: ein Foto / dir / schicke / ich.",
+          "tokens": [
+            "ein Foto",
+            "dir",
+            "schicke",
+            "ich"
+          ],
+          "answer": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "why": "Ich schicke dir ein Foto. Person (dative) before thing (accusative)."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-62.q5",
+          "q": "What does per Einschreiben mean?",
+          "options": [
+            "Registered mail",
+            "Airmail",
+            "Express delivery",
+            "A postcard"
+          ],
+          "answer": 0,
+          "why": "Registered mail."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-62.q6",
+          "q": "In a German address, does the house number go before or after the street?",
+          "options": [
+            "Before the street",
+            "After the street"
+          ],
+          "answer": 1,
+          "why": "After. Kastanienallee 12."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-62.q7",
+          "q": "What colour are German postboxes?",
+          "options": [
+            "Yellow",
+            "Red",
+            "Blue",
+            "Green"
+          ],
+          "answer": 0,
+          "why": "Yellow."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-62.q8",
+          "q": "Translate: \"How much does it cost to England?\"",
+          "accept": [
+            "Was kostet das nach England?",
+            "Was kostet es nach England?"
+          ],
+          "why": "Was kostet das nach England?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Write your own address in German format and one sentence: Ich schicke meiner ... einen Brief.",
+      "revisit": "a1-62.s.address"
+    },
+    {
+      "min": 4,
+      "text": "If 3 or 4 went wrong, review the two-object box. If 5 or 6, learn the vocabulary and the address format.",
+      "revisit": "a1-62.s.two"
+    },
+    {
+      "min": 7,
+      "text": "Your post office trip will be quick. Your neighbours may be disappointed."
+    }
+  ],
+  "task": {
+    "text": "Send a real postcard in German to someone, with a correctly formatted address.",
+    "checklist": [
+      "A message in German",
+      "The address in German format",
+      "A stamp"
+    ]
+  }
+}

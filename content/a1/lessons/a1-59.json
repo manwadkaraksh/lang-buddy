@@ -1,0 +1,801 @@
+{
+  "id": "a1-59",
+  "number": "59",
+  "module": "a1-m9",
+  "title": "At the doctor's",
+  "goal": "Make an appointment, describe symptoms, and understand the doctor's instructions.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya sorted out her internet.",
+    "teaser": "Maya collects her tablets."
+  },
+  "words": [
+    {
+      "id": "w.ich-moechte-einen-termin",
+      "de": "Ich möchte einen Termin, bitte.",
+      "en": "I'd like an appointment, please.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.was-fehlt-ihnen",
+      "de": "Was fehlt Ihnen?",
+      "en": "What's wrong? (formal)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.seit-wann-schmerzen",
+      "de": "Seit wann haben Sie die Schmerzen?",
+      "en": "How long have you had the pain?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.mir-ist-schwindelig",
+      "de": "Mir ist schwindelig.",
+      "en": "I feel dizzy.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.mir-ist-schlecht",
+      "de": "Mir ist schlecht.",
+      "en": "I feel sick.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.dreimal-taeglich",
+      "de": "dreimal täglich",
+      "en": "three times a day",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.gute-besserung",
+      "de": "Gute Besserung!",
+      "en": "Get well soon!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.praxis",
+      "de": "Praxis",
+      "en": "doctor's practice",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Praxen"
+    },
+    {
+      "id": "w.rezept",
+      "de": "Rezept",
+      "en": "prescription, recipe",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Rezepte"
+    },
+    {
+      "id": "w.krankschreibung",
+      "de": "Krankschreibung",
+      "en": "sick note",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Krankschreibungen"
+    },
+    {
+      "id": "w.versichertenkarte",
+      "de": "Versichertenkarte",
+      "en": "health insurance card",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Versichertenkarten"
+    },
+    {
+      "id": "w.tablette",
+      "de": "Tablette",
+      "en": "tablet",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Tabletten"
+    },
+    {
+      "id": "w.verspannung",
+      "de": "Verspannung",
+      "en": "muscle tension",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Verspannungen"
+    },
+    {
+      "id": "w.rueckenschmerzen",
+      "de": "Rückenschmerzen",
+      "en": "back pain (plural)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.termin",
+      "de": "Termin",
+      "en": "appointment",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Termine"
+    },
+    {
+      "id": "w.sollen",
+      "de": "sollen",
+      "en": "should",
+      "pos": "verb",
+      "thirdPerson": "soll"
+    },
+    {
+      "id": "w.duerfen",
+      "de": "dürfen",
+      "en": "may, to be allowed to",
+      "pos": "verb",
+      "thirdPerson": "darf"
+    },
+    {
+      "id": "w.muessen",
+      "de": "müssen",
+      "en": "must, have to",
+      "pos": "verb",
+      "thirdPerson": "muss"
+    },
+    {
+      "id": "w.koennen",
+      "de": "können",
+      "en": "can, to be able to",
+      "pos": "verb",
+      "thirdPerson": "kann"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-59.s.scene",
+      "type": "dialogue",
+      "title": "Maya's back hurts after the flea market haul",
+      "caption": "Book by phone, then see the doctor. Listen for sollen and dürfen in the doctor's instructions.",
+      "moments": [
+        {
+          "id": "a1-59.scene.m1",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "The appointment",
+          "lines": [
+            {
+              "id": "a1-59.scene.m1.1",
+              "who": "extra",
+              "name": "Receptionist",
+              "look": 1,
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Praxis Dr. Wagner, guten Morgen.",
+              "en": "Dr Wagner's practice, good morning."
+            },
+            {
+              "id": "a1-59.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Guten Morgen. Ich möchte einen Termin, bitte. Ich habe Rückenschmerzen.",
+              "en": "Good morning. I'd like an appointment, please. I've got back pain."
+            },
+            {
+              "id": "a1-59.scene.m1.3",
+              "who": "extra",
+              "name": "Receptionist",
+              "look": 1,
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Sind Sie gesetzlich versichert?",
+              "en": "Do you have public health insurance?"
+            },
+            {
+              "id": "a1-59.scene.m1.4",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Ja, bei der TK.",
+              "en": "Yes, with TK."
+            },
+            {
+              "id": "a1-59.scene.m1.5",
+              "who": "extra",
+              "name": "Receptionist",
+              "look": 1,
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Heute um 11:30? Bringen Sie bitte Ihre Versichertenkarte mit.",
+              "en": "Today at 11:30? Please bring your insurance card."
+            }
+          ],
+          "collects": [
+            "w.praxis",
+            "w.ich-moechte-einen-termin",
+            "w.rueckenschmerzen",
+            "w.versichertenkarte"
+          ]
+        },
+        {
+          "id": "a1-59.scene.m2",
+          "scene": "waiting-room",
+          "time": "day",
+          "place": "At the practice · What's wrong?",
+          "lines": [
+            {
+              "id": "a1-59.scene.m2.1",
+              "who": "extra",
+              "name": "Dr. Wagner",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Was fehlt Ihnen?",
+              "en": "What's the matter?"
+            },
+            {
+              "id": "a1-59.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Mein Rücken tut weh. Seit zwei Tagen. Ich habe einen Spiegel getragen.",
+              "en": "My back hurts. For two days. I carried a mirror."
+            },
+            {
+              "id": "a1-59.scene.m2.3",
+              "who": "extra",
+              "name": "Dr. Wagner",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Wo genau? Hier?",
+              "en": "Where exactly? Here?"
+            },
+            {
+              "id": "a1-59.scene.m2.4",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Au! Ja, da!",
+              "en": "Ow! Yes, there!"
+            }
+          ],
+          "collects": [
+            "w.was-fehlt-ihnen"
+          ]
+        },
+        {
+          "id": "a1-59.scene.m3",
+          "scene": "waiting-room",
+          "time": "day",
+          "place": "The prescription",
+          "lines": [
+            {
+              "id": "a1-59.scene.m3.1",
+              "who": "extra",
+              "name": "Dr. Wagner",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Das ist nur eine Verspannung. Nehmen Sie diese Tabletten dreimal täglich nach dem Essen. Sie sollen sich ausruhen und dürfen drei Tage nichts Schweres tragen.",
+              "en": "It's just muscle tension. Take these tablets three times a day after meals. You should rest and mustn't carry anything heavy for three days."
+            },
+            {
+              "id": "a1-59.scene.m3.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Danke. Brauche ich ein Rezept?",
+              "en": "Thanks. Do I need a prescription?"
+            },
+            {
+              "id": "a1-59.scene.m3.3",
+              "who": "extra",
+              "name": "Dr. Wagner",
+              "look": 3,
+              "mood": "happy",
+              "de": "Hier ist es. Und eine Krankschreibung für drei Tage. Gute Besserung!",
+              "en": "Here it is. And a sick note for three days. Get well soon!"
+            }
+          ],
+          "collects": [
+            "w.verspannung",
+            "w.tablette",
+            "w.dreimal-taeglich",
+            "w.sollen",
+            "w.duerfen",
+            "w.rezept",
+            "w.krankschreibung",
+            "w.gute-besserung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-59.s.appointment",
+      "type": "explore",
+      "title": "Making the appointment",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Ich möchte einen Termin (vereinbaren).",
+            "I'd like (to make) an appointment."
+          ],
+          [
+            "Haben Sie heute noch einen Termin frei?",
+            "Do you have an appointment free today?"
+          ],
+          [
+            "Es ist dringend.",
+            "It's urgent."
+          ],
+          [
+            "die Sprechstunde",
+            "surgery hours"
+          ],
+          [
+            "die Versichertenkarte",
+            "health insurance card"
+          ],
+          [
+            "das Wartezimmer",
+            "waiting room"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-59.s.symptoms",
+      "type": "explore",
+      "title": "Symptoms (more than in Lesson 43)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Mir ist schwindelig.",
+            "I feel dizzy."
+          ],
+          [
+            "Mir ist schlecht.",
+            "I feel sick (nauseous)."
+          ],
+          [
+            "Ich habe Durchfall.",
+            "I have diarrhoea."
+          ],
+          [
+            "Ich kann nicht schlafen.",
+            "I can't sleep."
+          ],
+          [
+            "Ich bin allergisch gegen ...",
+            "I'm allergic to ..."
+          ],
+          [
+            "Ich bin schwanger.",
+            "I'm pregnant."
+          ],
+          [
+            "Ich nehme ... (Medikamente).",
+            "I'm taking ... (medication)."
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-59.s.modals",
+      "type": "explore",
+      "title": "The doctor's modal verbs",
+      "intro": "Same rules as können (Lesson 43): the modal is in position 2, the infinitive is at the end, and ich and er have no ending: ich / er soll, darf, muss.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Modal",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "sollen",
+            "should (someone else's advice)",
+            "Sie sollen viel trinken."
+          ],
+          [
+            "dürfen",
+            "may, be allowed to",
+            "Sie dürfen keinen Sport machen."
+          ],
+          [
+            "müssen",
+            "must, have to",
+            "Sie müssen im Bett bleiben."
+          ]
+        ],
+        "deColumns": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-59.s.trap",
+      "type": "explore",
+      "title": "The big trap: nicht dürfen or nicht müssen?",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-59.trap.forbidden",
+            "label": "nicht dürfen means forbidden",
+            "de": "Sie dürfen nicht rauchen.",
+            "detail": "You mustn't smoke."
+          },
+          {
+            "id": "a1-59.trap.optional",
+            "label": "nicht müssen means optional",
+            "de": "Sie müssen nicht kommen.",
+            "detail": "You don't have to come."
+          },
+          {
+            "id": "a1-59.trap.english",
+            "label": "English \"mustn't\" is German nicht dürfen",
+            "de": "Sie dürfen nicht kommen.",
+            "detail": "Mix them up and you could take the wrong lesson from your doctor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-59.s.medicine",
+      "type": "explore",
+      "title": "Medicine instructions",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-59.medicine.times",
+            "label": "How often",
+            "de": "dreimal täglich",
+            "detail": "three times a day. Also morgens und abends: morning and evening."
+          },
+          {
+            "id": "a1-59.medicine.meals",
+            "label": "Before or after meals",
+            "de": "vor / nach dem Essen",
+            "detail": "before / after meals."
+          },
+          {
+            "id": "a1-59.medicine.forms",
+            "label": "What you take",
+            "de": "eine Tablette, Tropfen, Salbe",
+            "detail": "one tablet, drops, ointment."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-59.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-59.more.since",
+            "label": "How long?",
+            "de": "Seit wann haben Sie die Schmerzen?",
+            "detail": "How long have you had the pain? seit + present tense, Lesson 34."
+          },
+          {
+            "id": "a1-59.more.mouth",
+            "label": "At the examination",
+            "de": "Machen Sie bitte den Mund auf.",
+            "detail": "Open your mouth, please."
+          },
+          {
+            "id": "a1-59.more.breathe",
+            "label": "Breathing",
+            "de": "Atmen Sie tief ein.",
+            "detail": "Breathe in deeply."
+          },
+          {
+            "id": "a1-59.more.must",
+            "label": "Having to",
+            "de": "Ich muss zum Arzt.",
+            "detail": "I have to go to the doctor."
+          },
+          {
+            "id": "a1-59.more.alcohol",
+            "label": "Asking permission",
+            "de": "Darf ich Alkohol trinken?",
+            "detail": "Am I allowed to drink alcohol?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-59.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-59.good.hausarzt",
+            "label": "Hausarzt first",
+            "de": "Hausarzt / Hausärztin",
+            "detail": "In Germany you normally see a general practitioner first, who refers you to a specialist (Überweisung)."
+          },
+          {
+            "id": "a1-59.good.numbers",
+            "label": "Out-of-hours numbers",
+            "de": "116 117 und 112",
+            "detail": "116 117 is the non-emergency doctor on call. 112 is the emergency ambulance."
+          },
+          {
+            "id": "a1-59.good.rezept",
+            "label": "Rezept means prescription",
+            "de": "ein Rezept",
+            "detail": "A recipe is also ein Rezept, which makes for fun confusion in the kitchen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-59.s.cards",
+      "type": "flipCards",
+      "title": "At the doctor's",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-59.card.1",
+          "de": "I'd like an appointment, please.",
+          "back": "Ich möchte einen Termin, bitte.",
+          "wordId": "w.ich-moechte-einen-termin"
+        },
+        {
+          "id": "a1-59.card.2",
+          "de": "What's the matter? (doctor)",
+          "back": "Was fehlt Ihnen?",
+          "wordId": "w.was-fehlt-ihnen"
+        },
+        {
+          "id": "a1-59.card.3",
+          "de": "I feel dizzy.",
+          "back": "Mir ist schwindelig.",
+          "wordId": "w.mir-ist-schwindelig"
+        },
+        {
+          "id": "a1-59.card.4",
+          "de": "You should drink a lot.",
+          "back": "Sie sollen viel trinken.",
+          "wordId": "w.sollen"
+        },
+        {
+          "id": "a1-59.card.5",
+          "de": "You mustn't smoke.",
+          "back": "Sie dürfen nicht rauchen.",
+          "wordId": "w.duerfen"
+        },
+        {
+          "id": "a1-59.card.6",
+          "de": "You don't have to come.",
+          "back": "Sie müssen nicht kommen.",
+          "wordId": "w.muessen"
+        },
+        {
+          "id": "a1-59.card.7",
+          "de": "How long have you had the pain?",
+          "back": "Seit wann haben Sie die Schmerzen?",
+          "wordId": "w.seit-wann-schmerzen"
+        },
+        {
+          "id": "a1-59.card.8",
+          "de": "Three times a day after meals",
+          "back": "dreimal täglich nach dem Essen",
+          "wordId": "w.dreimal-taeglich"
+        }
+      ]
+    },
+    {
+      "id": "a1-59.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-59.mistake.1",
+          "when": "nicht müssen is not \"mustn't\"",
+          "setup": "Maya wants to say she mustn't smoke, but uses müssen.",
+          "said": {
+            "id": "a1-59.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich muss nicht rauchen.",
+            "en": "I mustn't smoke."
+          },
+          "reply": {
+            "id": "a1-59.mistake.1.reply",
+            "who": "extra",
+            "name": "Dr. Wagner",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Nicht müssen heißt: nicht nötig. Verboten ist: Ich darf nicht rauchen.",
+            "en": "Nicht müssen means: not necessary. Forbidden is: Ich darf nicht rauchen."
+          },
+          "fix": "Ich darf nicht rauchen = I mustn't smoke. Ich muss nicht rauchen = I don't have to smoke."
+        },
+        {
+          "id": "a1-59.mistake.2",
+          "when": "The infinitive stays at the end",
+          "setup": "Maya conjugates the second verb.",
+          "said": {
+            "id": "a1-59.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich muss zum Arzt geht.",
+            "en": "I have to go to the doctor."
+          },
+          "reply": {
+            "id": "a1-59.mistake.2.reply",
+            "who": "extra",
+            "name": "Dr. Wagner",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Der Infinitiv bleibt am Ende: Ich muss zum Arzt gehen.",
+            "en": "The infinitive stays at the end: Ich muss zum Arzt gehen."
+          },
+          "fix": "Ich muss zum Arzt gehen. The modal is conjugated, the main verb is an infinitive at the end."
+        },
+        {
+          "id": "a1-59.mistake.3",
+          "when": "Mir ist schwindelig",
+          "setup": "Maya says she has dizziness with haben.",
+          "said": {
+            "id": "a1-59.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich habe schwindelig.",
+            "en": "I feel dizzy."
+          },
+          "reply": {
+            "id": "a1-59.mistake.3.reply",
+            "who": "extra",
+            "name": "Dr. Wagner",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Schwindelig ist ein Adjektiv: Mir ist schwindelig.",
+            "en": "Schwindelig is an adjective: Mir ist schwindelig."
+          },
+          "fix": "Mir ist schwindelig. Feelings use the dative with ist, as in Mir ist schlecht."
+        }
+      ]
+    },
+    {
+      "id": "a1-59.s.fact",
+      "type": "fact",
+      "title": "The Kur",
+      "text": "Germany has a medical tradition of the Kur: a doctor-prescribed stay at a spa town to recover, sometimes paid by health insurance. Towns with Bad in the name (Bad Ems, Baden-Baden) are historic spa resorts. Maya's back would probably love one."
+    },
+    {
+      "id": "a1-59.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-59.q1",
+          "q": "Translate: \"I'd like an appointment.\"",
+          "accept": [
+            "Ich möchte einen Termin, bitte.",
+            "Ich möchte einen Termin.",
+            "Ich möchte einen Termin bitte."
+          ],
+          "why": "Ich möchte einen Termin, bitte."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-59.q2",
+          "q": "Translate: \"What's the matter?\" (doctor to patient)",
+          "accept": [
+            "Was fehlt Ihnen?"
+          ],
+          "why": "Was fehlt Ihnen?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-59.q3",
+          "q": "Fill in with sollen: Sie ___ viel Wasser trinken.",
+          "accept": [
+            "sollen"
+          ],
+          "why": "sollen. Sie-form."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-59.q4",
+          "q": "Sie dürfen nicht rauchen means:",
+          "options": [
+            "You don't have to smoke",
+            "You mustn't smoke"
+          ],
+          "answer": 1,
+          "why": "You mustn't smoke. nicht dürfen = forbidden."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-59.q5",
+          "q": "Sie müssen nicht kommen means:",
+          "options": [
+            "You mustn't come",
+            "You don't have to come"
+          ],
+          "answer": 1,
+          "why": "You don't have to come. nicht müssen = optional."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-59.q6",
+          "q": "Translate: \"three times a day after meals\"",
+          "accept": [
+            "dreimal täglich nach dem Essen"
+          ],
+          "why": "dreimal täglich nach dem Essen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-59.q7",
+          "q": "Translate: \"How long have you had the pain?\" (Seit wann ...)",
+          "accept": [
+            "Seit wann haben Sie die Schmerzen?"
+          ],
+          "why": "Seit wann haben Sie die Schmerzen? seit + present."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-59.q8",
+          "q": "What number do you call in a medical emergency in Germany?",
+          "options": [
+            "112",
+            "116 117",
+            "110",
+            "911"
+          ],
+          "answer": 0,
+          "why": "112. (116 117 is the non-emergency doctor on call.)"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Write out your own health card in German: your allergies, your medications, your insurance. Keep it in your wallet.",
+      "revisit": "a1-59.s.symptoms"
+    },
+    {
+      "min": 4,
+      "text": "If 3, 4 or 5 went wrong, reread the modal verbs table and the big trap. If 1 or 2, learn the appointment phrases.",
+      "revisit": "a1-59.s.trap"
+    },
+    {
+      "min": 7,
+      "text": "You can handle a German doctor's visit. Hopefully you won't need to."
+    }
+  ],
+  "task": {
+    "text": "Find a Hausarzt near you on a map, check their Sprechzeiten, and write the exact sentence you'd say on the phone to book an appointment.",
+    "checklist": [
+      "A Hausarzt found",
+      "The Sprechzeiten",
+      "Your booking sentence in German"
+    ]
+  }
+}

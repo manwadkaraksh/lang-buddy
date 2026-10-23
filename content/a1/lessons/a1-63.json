@@ -1,0 +1,734 @@
+{
+  "id": "a1-63",
+  "number": "63",
+  "module": "a1-m9",
+  "title": "Opening a bank account",
+  "goal": "Open an account, understand banking words, and do everyday money tasks.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya collected her parcel.",
+    "teaser": "Sophie wants to move to Berlin."
+  },
+  "words": [
+    {
+      "id": "w.ich-moechte-ein-konto-eroeffnen",
+      "de": "Ich möchte ein Konto eröffnen.",
+      "en": "I'd like to open an account.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-moechte-geld-abheben",
+      "de": "Ich möchte Geld abheben.",
+      "en": "I'd like to withdraw money.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.kann-ich-hier-mit-karte-zahlen",
+      "de": "Kann ich hier mit Karte zahlen?",
+      "en": "Can I pay by card here?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wie-ueberweise-ich",
+      "de": "Wie überweise ich ...?",
+      "en": "How do I transfer ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wo-ist-der-naechste-geldautomat",
+      "de": "Wo ist der nächste Geldautomat?",
+      "en": "Where's the nearest cash machine?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.konto",
+      "de": "Konto",
+      "en": "account",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Konten"
+    },
+    {
+      "id": "w.girokonto",
+      "de": "Girokonto",
+      "en": "current account",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Girokonten"
+    },
+    {
+      "id": "w.ueberweisung",
+      "de": "Überweisung",
+      "en": "bank transfer",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Überweisungen"
+    },
+    {
+      "id": "w.dauerauftrag",
+      "de": "Dauerauftrag",
+      "en": "standing order",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Daueraufträge"
+    },
+    {
+      "id": "w.lastschrift",
+      "de": "Lastschrift",
+      "en": "direct debit",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Lastschriften"
+    },
+    {
+      "id": "w.geldautomat",
+      "de": "Geldautomat",
+      "en": "cash machine",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Geldautomaten"
+    },
+    {
+      "id": "w.kontoauszug",
+      "de": "Kontoauszug",
+      "en": "bank statement",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kontoauszüge"
+    },
+    {
+      "id": "w.gebuehr",
+      "de": "Gebühr",
+      "en": "fee",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Gebühren"
+    },
+    {
+      "id": "w.bargeld",
+      "de": "Bargeld",
+      "en": "cash",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.iban",
+      "de": "IBAN",
+      "en": "IBAN",
+      "pos": "noun",
+      "article": "die",
+      "plural": "IBANs"
+    },
+    {
+      "id": "w.pin",
+      "de": "PIN",
+      "en": "PIN",
+      "pos": "noun",
+      "article": "die",
+      "plural": "PINs"
+    },
+    {
+      "id": "w.bankkarte",
+      "de": "Bankkarte",
+      "en": "bank card",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Bankkarten"
+    },
+    {
+      "id": "w.arbeitgeber",
+      "de": "Arbeitgeber",
+      "en": "employer",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Arbeitgeber"
+    },
+    {
+      "id": "w.eroeffnen",
+      "de": "eröffnen",
+      "en": "to open",
+      "pos": "verb",
+      "thirdPerson": "eröffnet"
+    },
+    {
+      "id": "w.ueberweisen",
+      "de": "überweisen",
+      "en": "to transfer (money)",
+      "pos": "verb",
+      "thirdPerson": "überweist"
+    },
+    {
+      "id": "w.abheben",
+      "de": "abheben",
+      "en": "to withdraw",
+      "pos": "verb",
+      "thirdPerson": "hebt ab"
+    },
+    {
+      "id": "w.einzahlen",
+      "de": "einzahlen",
+      "en": "to pay in, to deposit",
+      "pos": "verb",
+      "thirdPerson": "zahlt ein"
+    },
+    {
+      "id": "w.kuendigen",
+      "de": "kündigen",
+      "en": "to cancel, to terminate",
+      "pos": "verb",
+      "thirdPerson": "kündigt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-63.s.scene",
+      "type": "dialogue",
+      "title": "Maya opens a German bank account",
+      "caption": "She needs an IBAN for her employer. Listen to the money words.",
+      "moments": [
+        {
+          "id": "a1-63.scene.m1",
+          "scene": "waiting-room",
+          "time": "day",
+          "place": "Opening the account",
+          "lines": [
+            {
+              "id": "a1-63.scene.m1.1",
+              "who": "extra",
+              "name": "Advisor",
+              "look": 0,
+              "mood": "happy",
+              "de": "Guten Tag, Frau Brooks. Sie möchten ein Konto eröffnen?",
+              "en": "Hello, Ms Brooks. You'd like to open an account?"
+            },
+            {
+              "id": "a1-63.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ja, ein Girokonto, bitte. Mein Arbeitgeber braucht meine IBAN.",
+              "en": "Yes, a current account, please. My employer needs my IBAN."
+            },
+            {
+              "id": "a1-63.scene.m1.3",
+              "who": "extra",
+              "name": "Advisor",
+              "look": 0,
+              "mood": "neutral",
+              "de": "Kein Problem. Ich brauche Ihren Pass und Ihre Meldebescheinigung.",
+              "en": "No problem. I need your passport and your registration certificate."
+            },
+            {
+              "id": "a1-63.scene.m1.4",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(proudly)",
+              "de": "Hier. Die habe ich seit letzter Woche!",
+              "en": "Here. I've had it since last week!"
+            }
+          ],
+          "collects": [
+            "w.konto",
+            "w.ich-moechte-ein-konto-eroeffnen",
+            "w.girokonto",
+            "w.arbeitgeber",
+            "w.iban"
+          ]
+        },
+        {
+          "id": "a1-63.scene.m2",
+          "scene": "waiting-room",
+          "time": "day",
+          "place": "How it works",
+          "lines": [
+            {
+              "id": "a1-63.scene.m2.1",
+              "who": "extra",
+              "name": "Advisor",
+              "look": 0,
+              "mood": "neutral",
+              "de": "Sehr gut. Das Konto kostet fünf Euro im Monat. Sie bekommen eine Bankkarte und Online-Banking.",
+              "en": "Very good. The account costs five euros a month. You get a bank card and online banking."
+            },
+            {
+              "id": "a1-63.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Und wie überweise ich die Miete?",
+              "en": "And how do I transfer the rent?"
+            },
+            {
+              "id": "a1-63.scene.m2.3",
+              "who": "extra",
+              "name": "Advisor",
+              "look": 0,
+              "mood": "neutral",
+              "de": "Am besten mit einem Dauerauftrag. Dann geht das automatisch jeden Monat.",
+              "en": "Best with a standing order. Then it goes automatically every month."
+            },
+            {
+              "id": "a1-63.scene.m2.4",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Perfekt! Und wo ist der nächste Geldautomat?",
+              "en": "Perfect! And where's the nearest cash machine?"
+            },
+            {
+              "id": "a1-63.scene.m2.5",
+              "who": "extra",
+              "name": "Advisor",
+              "look": 0,
+              "mood": "neutral",
+              "de": "Direkt draußen. Ihre PIN kommt in ein paar Tagen per Post.",
+              "en": "Right outside. Your PIN comes by post in a few days."
+            }
+          ],
+          "collects": [
+            "w.bankkarte",
+            "w.wie-ueberweise-ich",
+            "w.ueberweisen",
+            "w.dauerauftrag",
+            "w.wo-ist-der-naechste-geldautomat",
+            "w.geldautomat",
+            "w.pin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-63.s.vocab",
+      "type": "explore",
+      "title": "Banking vocabulary",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "das Konto / Girokonto",
+            "account / current account"
+          ],
+          [
+            "ein Konto eröffnen / kündigen",
+            "open / close an account"
+          ],
+          [
+            "die Überweisung / überweisen",
+            "bank transfer / to transfer"
+          ],
+          [
+            "der Dauerauftrag",
+            "standing order"
+          ],
+          [
+            "die Lastschrift",
+            "direct debit"
+          ],
+          [
+            "Geld abheben / einzahlen",
+            "withdraw / deposit money"
+          ],
+          [
+            "der Geldautomat",
+            "cash machine"
+          ],
+          [
+            "der Kontoauszug",
+            "bank statement"
+          ],
+          [
+            "die Gebühr",
+            "fee"
+          ],
+          [
+            "das Bargeld",
+            "cash"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-63.s.prepositions",
+      "type": "explore",
+      "title": "To and from with money",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-63.prepositions.an",
+            "label": "an + accusative: the recipient",
+            "de": "Ich überweise an meinen Vermieter.",
+            "detail": "I transfer to my landlord."
+          },
+          {
+            "id": "a1-63.prepositions.auf",
+            "label": "auf + accusative: the destination",
+            "de": "Ich überweise das Geld auf mein Konto.",
+            "detail": "I transfer the money to my account."
+          },
+          {
+            "id": "a1-63.prepositions.von",
+            "label": "von + dative, and abheben is separable",
+            "de": "Ich hebe Geld von meinem Konto ab.",
+            "detail": "I withdraw money from my account."
+          },
+          {
+            "id": "a1-63.prepositions.pay",
+            "label": "mit and in",
+            "de": "Ich zahle mit Karte / in bar.",
+            "detail": "I pay by card / in cash."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-63.s.numbers",
+      "type": "explore",
+      "title": "Numbers with money",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-63.numbers.comma",
+            "label": "A comma for decimals, a dot for thousands",
+            "de": "12,50 € = zwölf Euro fünfzig",
+            "detail": "1.250,00 € is one thousand two hundred and fifty euros. That's the opposite of English!"
+          },
+          {
+            "id": "a1-63.numbers.iban",
+            "label": "The IBAN",
+            "de": "DE",
+            "detail": "German IBANs start with DE and have 22 characters. You'll be asked for it everywhere: employer, landlord, gym, phone contract."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-63.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-63.more.withdraw",
+            "label": "Withdrawing",
+            "de": "Ich möchte Geld abheben.",
+            "detail": "I'd like to withdraw money."
+          },
+          {
+            "id": "a1-63.more.card",
+            "label": "Paying",
+            "de": "Kann ich hier mit Karte zahlen?",
+            "detail": "Can I pay by card here? Still not always yes!"
+          },
+          {
+            "id": "a1-63.more.transfer",
+            "label": "A transfer",
+            "de": "Die Überweisung dauert einen Tag.",
+            "detail": "The transfer takes one day."
+          },
+          {
+            "id": "a1-63.more.blocked",
+            "label": "A blocked card",
+            "de": "Meine Karte ist gesperrt.",
+            "detail": "My card is blocked."
+          },
+          {
+            "id": "a1-63.more.pin",
+            "label": "A forgotten PIN",
+            "de": "Ich habe meine PIN vergessen.",
+            "detail": "I've forgotten my PIN."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-63.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-63.good.cash",
+            "label": "Bargeld is still king",
+            "de": "Nur Bares ist Wahres",
+            "detail": "Many small cafés, bakeries and Spätis prefer cash or have a minimum for cards. Always carry some."
+          },
+          {
+            "id": "a1-63.good.giro",
+            "label": "Girokonto, not \"current account\"",
+            "de": "Girokonto / Sparkonto",
+            "detail": "Talk to German banks about a Girokonto. A Sparkonto is a savings account."
+          },
+          {
+            "id": "a1-63.good.block",
+            "label": "Card lost or stolen?",
+            "de": "116 116",
+            "detail": "Call the Sperr-Notruf 116 116 to block it, any time."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-63.s.cards",
+      "type": "flipCards",
+      "title": "At the bank",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-63.card.1",
+          "de": "I'd like to open an account.",
+          "back": "Ich möchte ein Konto eröffnen.",
+          "wordId": "w.ich-moechte-ein-konto-eroeffnen"
+        },
+        {
+          "id": "a1-63.card.2",
+          "de": "I'd like to withdraw money.",
+          "back": "Ich möchte Geld abheben.",
+          "wordId": "w.ich-moechte-geld-abheben"
+        },
+        {
+          "id": "a1-63.card.3",
+          "de": "Can I pay by card here?",
+          "back": "Kann ich hier mit Karte zahlen?",
+          "wordId": "w.kann-ich-hier-mit-karte-zahlen"
+        },
+        {
+          "id": "a1-63.card.4",
+          "de": "How do I transfer the rent?",
+          "back": "Wie überweise ich die Miete?",
+          "wordId": "w.wie-ueberweise-ich"
+        },
+        {
+          "id": "a1-63.card.5",
+          "de": "Where's the nearest cash machine?",
+          "back": "Wo ist der nächste Geldautomat?",
+          "wordId": "w.wo-ist-der-naechste-geldautomat"
+        },
+        {
+          "id": "a1-63.card.6",
+          "de": "a standing order",
+          "back": "ein Dauerauftrag",
+          "wordId": "w.dauerauftrag"
+        },
+        {
+          "id": "a1-63.card.7",
+          "de": "12,50 €",
+          "back": "zwölf Euro fünfzig",
+          "wordId": "w.gebuehr"
+        },
+        {
+          "id": "a1-63.card.8",
+          "de": "I've forgotten my PIN.",
+          "back": "Ich habe meine PIN vergessen.",
+          "wordId": "w.pin"
+        }
+      ]
+    },
+    {
+      "id": "a1-63.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-63.mistake.1",
+          "when": "Money goes auf the account",
+          "setup": "Maya uses in for the destination account.",
+          "said": {
+            "id": "a1-63.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich überweise das Geld in mein Konto.",
+            "en": "I transfer the money to my account."
+          },
+          "reply": {
+            "id": "a1-63.mistake.1.reply",
+            "who": "extra",
+            "name": "Advisor",
+            "look": 0,
+            "mood": "neutral",
+            "de": "Auf mein Konto, Frau Brooks. Das Ziel ist auf.",
+            "en": "Auf mein Konto, Ms Brooks. The destination is auf."
+          },
+          "fix": "Ich überweise das Geld auf mein Konto. auf + accusative for the destination."
+        },
+        {
+          "id": "a1-63.mistake.2",
+          "when": "Withdrawing is von",
+          "setup": "Maya uses an for taking money out.",
+          "said": {
+            "id": "a1-63.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich hebe Geld an meinem Konto ab.",
+            "en": "I withdraw money from my account."
+          },
+          "reply": {
+            "id": "a1-63.mistake.2.reply",
+            "who": "extra",
+            "name": "Advisor",
+            "look": 0,
+            "mood": "neutral",
+            "de": "Von meinem Konto. Abheben heißt: von etwas abheben.",
+            "en": "Von meinem Konto. Abheben means: withdraw from something."
+          },
+          "fix": "Ich hebe Geld von meinem Konto ab. von + dative."
+        },
+        {
+          "id": "a1-63.mistake.3",
+          "when": "Read prices the German way",
+          "setup": "Maya says the cents as one digit.",
+          "said": {
+            "id": "a1-63.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Das kostet zwölf Euro fünf.",
+            "en": "That costs twelve euros five."
+          },
+          "reply": {
+            "id": "a1-63.mistake.3.reply",
+            "who": "extra",
+            "name": "Advisor",
+            "look": 0,
+            "mood": "neutral",
+            "de": "Zwölf Euro fünfzig, meinen Sie. Zwölf Euro fünf wären nur fünf Cent.",
+            "en": "Twelve euros fifty, you mean. Twelve euros five would be only five cents."
+          },
+          "fix": "12,50 € = zwölf Euro fünfzig. The comma separates euros and cents."
+        }
+      ]
+    },
+    {
+      "id": "a1-63.s.fact",
+      "type": "fact",
+      "title": "Only cash is true",
+      "text": "Germans' love of cash is legendary: Nur Bares ist Wahres (\"only cash is true\") is a popular saying. Card payments have grown fast in recent years, but plenty of places still have a sign saying Kartenzahlung erst ab 10 Euro (cards only from 10 euros). Herr Öztürk's Späti has one."
+    },
+    {
+      "id": "a1-63.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-63.q1",
+          "q": "Translate: \"I'd like to open an account.\"",
+          "accept": [
+            "Ich möchte ein Konto eröffnen."
+          ],
+          "why": "Ich möchte ein Konto eröffnen."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-63.q2",
+          "q": "What is a Dauerauftrag?",
+          "options": [
+            "A standing order (an automatic monthly transfer)",
+            "A bank statement",
+            "A cash machine",
+            "A bank fee"
+          ],
+          "answer": 0,
+          "why": "A standing order (an automatic monthly transfer)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-63.q3",
+          "q": "Translate: \"I'd like to withdraw money.\"",
+          "accept": [
+            "Ich möchte Geld abheben."
+          ],
+          "why": "Ich möchte Geld abheben."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-63.q4",
+          "q": "Read aloud in German: 12,50 €.",
+          "accept": [
+            "zwölf Euro fünfzig",
+            "zwölf Euro und fünfzig Cent"
+          ],
+          "why": "zwölf Euro fünfzig."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-63.q5",
+          "q": "What does 1.000,00 € mean in English format?",
+          "options": [
+            "€1,000.00",
+            "€1.00",
+            "€100.00",
+            "€10.00"
+          ],
+          "answer": 0,
+          "why": "€1,000.00. Dot and comma swap."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-63.q6",
+          "q": "Fill in: Ich überweise das Geld ___ mein Konto.",
+          "accept": [
+            "auf"
+          ],
+          "why": "auf. Destination account, accusative."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-63.q7",
+          "q": "What number do you call if your card is stolen?",
+          "options": [
+            "116 116",
+            "112",
+            "110",
+            "116 117"
+          ],
+          "answer": 0,
+          "why": "116 116."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-63.q8",
+          "q": "Translate: \"Can I pay by card here?\"",
+          "accept": [
+            "Kann ich hier mit Karte zahlen?"
+          ],
+          "why": "Kann ich hier mit Karte zahlen?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three sentences: Ich möchte ein Konto eröffnen. Ich möchte Geld abheben. Kann ich mit Karte zahlen?",
+      "revisit": "a1-63.s.vocab"
+    },
+    {
+      "min": 4,
+      "text": "If 4 or 5 went wrong, review the numbers box. If 6, look at the prepositions step.",
+      "revisit": "a1-63.s.numbers"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for German banking, and its love of cash."
+    }
+  ],
+  "task": {
+    "text": "Switch your banking app to German for one week and note down five words you learn.",
+    "checklist": [
+      "Banking app in German",
+      "Five new words noted"
+    ]
+  }
+}

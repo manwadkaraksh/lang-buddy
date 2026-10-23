@@ -1,0 +1,773 @@
+{
+  "id": "a1-e4",
+  "number": "E4",
+  "module": "a1-m9",
+  "title": "Registering your address (Anmeldung)",
+  "goal": "Book and attend your Anmeldung at the Bürgeramt, the first official step of life in Germany.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya joined the gym.",
+    "teaser": "A yellow note appears at the door."
+  },
+  "words": [
+    {
+      "id": "w.ich-moechte-mich-anmelden",
+      "de": "Ich möchte mich anmelden.",
+      "en": "I'd like to register my address.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.was-kann-ich-fuer-sie-tun",
+      "de": "Was kann ich für Sie tun?",
+      "en": "What can I do for you?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.seit-wann-wohnen-sie",
+      "de": "Seit wann wohnen Sie hier?",
+      "en": "Since when have you lived here?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.anmeldung",
+      "de": "Anmeldung",
+      "en": "address registration",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Anmeldungen"
+    },
+    {
+      "id": "w.buergeramt",
+      "de": "Bürgeramt",
+      "en": "citizens' office",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Bürgerämter"
+    },
+    {
+      "id": "w.wohnungsgeberbestaetigung",
+      "de": "Wohnungsgeberbestätigung",
+      "en": "landlord's confirmation of move-in",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Wohnungsgeberbestätigungen"
+    },
+    {
+      "id": "w.anmeldeformular",
+      "de": "Anmeldeformular",
+      "en": "registration form",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Anmeldeformulare"
+    },
+    {
+      "id": "w.meldebescheinigung",
+      "de": "Meldebescheinigung",
+      "en": "registration certificate",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Meldebescheinigungen"
+    },
+    {
+      "id": "w.steuer-id",
+      "de": "Steuer-ID",
+      "en": "tax ID",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.kirche",
+      "de": "Kirche",
+      "en": "church",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kirchen"
+    },
+    {
+      "id": "w.termin",
+      "de": "Termin",
+      "en": "appointment",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Termine"
+    },
+    {
+      "id": "w.pass",
+      "de": "Pass",
+      "en": "passport",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Pässe"
+    },
+    {
+      "id": "w.anmelden",
+      "de": "sich anmelden",
+      "en": "to register",
+      "pos": "verb",
+      "thirdPerson": "meldet sich an"
+    },
+    {
+      "id": "w.abmelden",
+      "de": "sich abmelden",
+      "en": "to deregister",
+      "pos": "verb",
+      "thirdPerson": "meldet sich ab"
+    },
+    {
+      "id": "w.ummelden",
+      "de": "sich ummelden",
+      "en": "to change one's registered address",
+      "pos": "verb",
+      "thirdPerson": "meldet sich um"
+    },
+    {
+      "id": "w.umziehen",
+      "de": "umziehen",
+      "en": "to move (house)",
+      "pos": "verb",
+      "thirdPerson": "zieht um"
+    },
+    {
+      "id": "w.mich",
+      "de": "mich",
+      "en": "me",
+      "pos": "other"
+    },
+    {
+      "id": "w.dich",
+      "de": "dich",
+      "en": "you (informal, object)",
+      "pos": "other"
+    },
+    {
+      "id": "w.sich",
+      "de": "sich",
+      "en": "himself, herself, themselves, yourself (formal)",
+      "pos": "other"
+    },
+    {
+      "id": "w.uns",
+      "de": "uns",
+      "en": "us",
+      "pos": "other"
+    },
+    {
+      "id": "w.euch",
+      "de": "euch",
+      "en": "you all (object)",
+      "pos": "other"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-e4.s.scene",
+      "type": "dialogue",
+      "title": "Maya's 8:07 am appointment at the Bürgeramt",
+      "caption": "The first official step of life in Germany. Listen for mich and sich.",
+      "moments": [
+        {
+          "id": "a1-e4.scene.m1",
+          "scene": "waiting-room",
+          "time": "morning",
+          "place": "Ticket A217",
+          "lines": [
+            {
+              "id": "a1-e4.scene.m1.1",
+              "who": "narrator",
+              "mood": "neutral",
+              "stage": "(on the display)",
+              "de": "Wartenummer A217 – Platz 6",
+              "en": "Ticket A217 – Desk 6"
+            },
+            {
+              "id": "a1-e4.scene.m1.2",
+              "who": "extra",
+              "name": "Officer",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Guten Morgen. Was kann ich für Sie tun?",
+              "en": "Good morning. What can I do for you?"
+            },
+            {
+              "id": "a1-e4.scene.m1.3",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Guten Morgen. Ich möchte mich anmelden.",
+              "en": "Good morning. I'd like to register my address."
+            },
+            {
+              "id": "a1-e4.scene.m1.4",
+              "who": "extra",
+              "name": "Officer",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Haben Sie Ihren Pass und die Wohnungsgeberbestätigung?",
+              "en": "Do you have your passport and the landlord's confirmation?"
+            },
+            {
+              "id": "a1-e4.scene.m1.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ja, hier. Und das Anmeldeformular habe ich schon ausgefüllt.",
+              "en": "Yes, here. And I've already filled in the registration form."
+            }
+          ],
+          "collects": [
+            "w.buergeramt",
+            "w.was-kann-ich-fuer-sie-tun",
+            "w.ich-moechte-mich-anmelden",
+            "w.anmelden",
+            "w.wohnungsgeberbestaetigung",
+            "w.anmeldeformular"
+          ]
+        },
+        {
+          "id": "a1-e4.scene.m2",
+          "scene": "waiting-room",
+          "time": "morning",
+          "place": "The questions",
+          "lines": [
+            {
+              "id": "a1-e4.scene.m2.1",
+              "who": "extra",
+              "name": "Officer",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Sehr gut. Seit wann wohnen Sie in der Kastanienallee?",
+              "en": "Very good. Since when have you lived in Kastanienallee?"
+            },
+            {
+              "id": "a1-e4.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Seit dem ersten September.",
+              "en": "Since the first of September."
+            },
+            {
+              "id": "a1-e4.scene.m2.3",
+              "who": "extra",
+              "name": "Officer",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Sind Sie Mitglied einer Kirche?",
+              "en": "Are you a member of a church?"
+            },
+            {
+              "id": "a1-e4.scene.m2.4",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Nein.",
+              "en": "No."
+            }
+          ],
+          "collects": [
+            "w.seit-wann-wohnen-sie",
+            "w.kirche"
+          ]
+        },
+        {
+          "id": "a1-e4.scene.m3",
+          "scene": "waiting-room",
+          "time": "morning",
+          "place": "The certificate",
+          "lines": [
+            {
+              "id": "a1-e4.scene.m3.1",
+              "who": "extra",
+              "name": "Officer",
+              "look": 2,
+              "mood": "happy",
+              "de": "So, unterschreiben Sie bitte hier. Hier ist Ihre Meldebescheinigung.",
+              "en": "Right, please sign here. Here's your registration certificate."
+            },
+            {
+              "id": "a1-e4.scene.m3.2",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Das war's? Nur zehn Minuten?",
+              "en": "That's it? Only ten minutes?"
+            },
+            {
+              "id": "a1-e4.scene.m3.3",
+              "who": "extra",
+              "name": "Officer",
+              "look": 2,
+              "mood": "happy",
+              "de": "Ja. Willkommen in Berlin!",
+              "en": "Yes. Welcome to Berlin!"
+            }
+          ],
+          "collects": [
+            "w.meldebescheinigung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-e4.s.keywords",
+      "type": "explore",
+      "title": "Key words",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "die Anmeldung",
+            "address registration"
+          ],
+          [
+            "sich anmelden / abmelden / ummelden",
+            "to register / deregister / change address"
+          ],
+          [
+            "das Bürgeramt / Bürgerbüro",
+            "citizens' office"
+          ],
+          [
+            "der Termin",
+            "appointment"
+          ],
+          [
+            "die Wohnungsgeberbestätigung",
+            "landlord's confirmation of move-in"
+          ],
+          [
+            "der Reisepass / Personalausweis",
+            "passport / ID card"
+          ],
+          [
+            "die Meldebescheinigung",
+            "registration certificate"
+          ],
+          [
+            "die Steuer-ID",
+            "tax ID (arrives by post afterwards)"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-e4.s.reflexive",
+      "type": "explore",
+      "title": "Reflexive pronouns (sich)",
+      "intro": "Some German verbs need a reflexive pronoun, because you do the action to yourself: sich anmelden means to register oneself. It looks like the accusative pronouns, except that the 3rd person and Sie all use sich.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Person",
+          "Reflexive",
+          "Example"
+        ],
+        "rows": [
+          [
+            "ich",
+            "mich",
+            "Ich melde mich an."
+          ],
+          [
+            "du",
+            "dich",
+            "Meldest du dich an?"
+          ],
+          [
+            "er / sie / es",
+            "sich",
+            "Sie meldet sich an."
+          ],
+          [
+            "wir",
+            "uns",
+            "Wir melden uns an."
+          ],
+          [
+            "ihr",
+            "euch",
+            "Meldet ihr euch an?"
+          ],
+          [
+            "sie / Sie",
+            "sich",
+            "Sie müssen sich anmelden."
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-e4.s.reflexive-more",
+      "type": "explore",
+      "title": "More reflexive verbs, and the Perfekt",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e4.reflexive-more.verbs",
+            "label": "Other common reflexive verbs",
+            "de": "sich freuen, sich setzen, sich ausruhen, sich vorstellen",
+            "detail": "Be glad, sit down, rest, introduce oneself."
+          },
+          {
+            "id": "a1-e4.reflexive-more.perfekt",
+            "label": "The Perfekt",
+            "de": "Ich habe mich angemeldet.",
+            "detail": "The pronoun stays near the helper."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e4.s.booking",
+      "type": "explore",
+      "title": "Booking the Termin",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e4.booking.online",
+            "label": "Book online",
+            "de": "Bürgeramt Termin + your city",
+            "detail": "Appointments are booked online on your city's website."
+          },
+          {
+            "id": "a1-e4.booking.days",
+            "label": "Within 14 days",
+            "de": "innerhalb von 14 Tagen",
+            "detail": "You must register within 14 days of moving in."
+          },
+          {
+            "id": "a1-e4.booking.bring",
+            "label": "What to bring",
+            "de": "Pass, Wohnungsgeberbestätigung, Anmeldeformular",
+            "detail": "Your passport or ID, the Wohnungsgeberbestätigung signed by your landlord, the filled-in Anmeldeformular, and for families, marriage and birth certificates."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e4.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e4.more.time",
+            "label": "A very precise time",
+            "de": "Ich habe einen Termin um 8:07 Uhr.",
+            "detail": "Yes, appointment times are that precise."
+          },
+          {
+            "id": "a1-e4.more.moved",
+            "label": "Changing your address",
+            "de": "Ich muss mich ummelden. Ich bin umgezogen.",
+            "detail": "I need to change my address. I've moved."
+          },
+          {
+            "id": "a1-e4.more.translation",
+            "label": "A translation",
+            "de": "Brauche ich eine Übersetzung?",
+            "detail": "Do I need a translation?"
+          },
+          {
+            "id": "a1-e4.more.tax",
+            "label": "The tax ID",
+            "de": "Wann bekomme ich meine Steuer-ID?",
+            "detail": "When do I get my tax ID?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e4.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e4.good.first",
+            "label": "No Anmeldung, no life admin",
+            "de": "die Meldebescheinigung",
+            "detail": "You need it to open many bank accounts, get your tax ID, and sign phone contracts. Do it first."
+          },
+          {
+            "id": "a1-e4.good.church",
+            "label": "The church question matters",
+            "de": "Sind Sie Mitglied einer Kirche?",
+            "detail": "If you say you're a member of the Catholic or Protestant church, you'll pay church tax (Kirchensteuer) on your salary."
+          },
+          {
+            "id": "a1-e4.good.slots",
+            "label": "Termine are rare in big cities",
+            "de": "früh morgens neue Termine",
+            "detail": "Check the website early in the morning, when new slots are released, or try smaller Bürgerämter on the edge of town."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e4.s.cards",
+      "type": "flipCards",
+      "title": "At the Bürgeramt",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-e4.card.1",
+          "de": "I'd like to register my address.",
+          "back": "Ich möchte mich anmelden.",
+          "wordId": "w.ich-moechte-mich-anmelden"
+        },
+        {
+          "id": "a1-e4.card.2",
+          "de": "We are registering.",
+          "back": "Wir melden uns an.",
+          "wordId": "w.uns"
+        },
+        {
+          "id": "a1-e4.card.3",
+          "de": "He is registering.",
+          "back": "Er meldet sich an.",
+          "wordId": "w.sich"
+        },
+        {
+          "id": "a1-e4.card.4",
+          "de": "Do you register? (du)",
+          "back": "Meldest du dich an?",
+          "wordId": "w.dich"
+        },
+        {
+          "id": "a1-e4.card.5",
+          "de": "What can I do for you?",
+          "back": "Was kann ich für Sie tun?",
+          "wordId": "w.was-kann-ich-fuer-sie-tun"
+        },
+        {
+          "id": "a1-e4.card.6",
+          "de": "Since when do you live here?",
+          "back": "Seit wann wohnen Sie hier?",
+          "wordId": "w.seit-wann-wohnen-sie"
+        },
+        {
+          "id": "a1-e4.card.7",
+          "de": "the registration certificate",
+          "back": "die Meldebescheinigung",
+          "wordId": "w.meldebescheinigung"
+        },
+        {
+          "id": "a1-e4.card.8",
+          "de": "I've moved.",
+          "back": "Ich bin umgezogen.",
+          "wordId": "w.umziehen"
+        }
+      ]
+    },
+    {
+      "id": "a1-e4.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-e4.mistake.1",
+          "when": "The reflexive pronoun is needed",
+          "setup": "Maya leaves out mich.",
+          "said": {
+            "id": "a1-e4.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich möchte anmelden.",
+            "en": "I'd like to register."
+          },
+          "reply": {
+            "id": "a1-e4.mistake.1.reply",
+            "who": "extra",
+            "name": "Officer",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Sich anmelden: Ich möchte mich anmelden.",
+            "en": "Sich anmelden: Ich möchte mich anmelden."
+          },
+          "fix": "Ich möchte mich anmelden. sich anmelden is reflexive."
+        },
+        {
+          "id": "a1-e4.mistake.2",
+          "when": "Wir takes uns",
+          "setup": "Maya uses sich for wir.",
+          "said": {
+            "id": "a1-e4.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Wir melden sich an.",
+            "en": "We are registering."
+          },
+          "reply": {
+            "id": "a1-e4.mistake.2.reply",
+            "who": "extra",
+            "name": "Officer",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Wir melden uns an. Sich ist nur für er, sie, es und Sie.",
+            "en": "Wir melden uns an. Sich is only for er, sie, es and Sie."
+          },
+          "fix": "Wir melden uns an. Only 3rd person and Sie use sich."
+        },
+        {
+          "id": "a1-e4.mistake.3",
+          "when": "Reflexive verbs take haben",
+          "setup": "Maya uses sein in the Perfekt.",
+          "said": {
+            "id": "a1-e4.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich bin mich angemeldet.",
+            "en": "I have registered."
+          },
+          "reply": {
+            "id": "a1-e4.mistake.3.reply",
+            "who": "extra",
+            "name": "Officer",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Haben, nicht sein: Ich habe mich angemeldet.",
+            "en": "Haben, not sein: Ich habe mich angemeldet."
+          },
+          "fix": "Ich habe mich angemeldet. an-ge-meldet, with haben."
+        }
+      ]
+    },
+    {
+      "id": "a1-e4.s.fact",
+      "type": "fact",
+      "title": "Not really living there",
+      "text": "Germany has had compulsory address registration for centuries, and the Meldebescheinigung is so important that Germans joke you don't really live somewhere until you're angemeldet. Getting a Berlin Bürgeramt appointment has become such a sport that people swap tips about it like concert tickets."
+    },
+    {
+      "id": "a1-e4.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-e4.q1",
+          "q": "Translate: \"I'd like to register (my address).\"",
+          "accept": [
+            "Ich möchte mich anmelden."
+          ],
+          "why": "Ich möchte mich anmelden."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e4.q2",
+          "q": "Fill in: Wir melden ___ an.",
+          "accept": [
+            "uns"
+          ],
+          "why": "uns."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e4.q3",
+          "q": "Fill in: Er meldet ___ an.",
+          "accept": [
+            "sich"
+          ],
+          "why": "sich. 3rd person reflexive."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e4.q4",
+          "q": "Within how many days must you register?",
+          "options": [
+            "7",
+            "14",
+            "30",
+            "90"
+          ],
+          "answer": 1,
+          "why": "14 days."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e4.q5",
+          "q": "What document does your landlord give you?",
+          "options": [
+            "The Wohnungsgeberbestätigung",
+            "The Meldebescheinigung",
+            "The Steuer-ID",
+            "The Anmeldeformular"
+          ],
+          "answer": 0,
+          "why": "The Wohnungsgeberbestätigung."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e4.q6",
+          "q": "Perfekt: Ich melde mich an. → Ich habe ...",
+          "accept": [
+            "Ich habe mich angemeldet."
+          ],
+          "why": "Ich habe mich angemeldet. Separable: an-ge-meldet."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e4.q7",
+          "q": "Translate: \"I've moved. I need to change my address.\"",
+          "accept": [
+            "Ich bin umgezogen. Ich muss mich ummelden."
+          ],
+          "why": "Ich bin umgezogen. Ich muss mich ummelden. umziehen = movement, so sein."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e4.q8",
+          "q": "What is the Meldebescheinigung?",
+          "options": [
+            "Your proof of registered address",
+            "Your tax ID",
+            "Your passport",
+            "A rental contract"
+          ],
+          "answer": 0,
+          "why": "Your proof of registered address."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise one sentence: Ich möchte mich anmelden. Everything else is paperwork.",
+      "revisit": "a1-e4.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "If 2, 3 or 6 went wrong, learn the reflexive pronoun table. If 4, 5 or 8, review the key words and Good to know.",
+      "revisit": "a1-e4.s.reflexive"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for the Bürgeramt. Bring a book for the waiting room."
+    }
+  ],
+  "task": {
+    "text": "Look up your local Bürgeramt website, find the Anmeldung page, and list in German the documents you'd need to bring.",
+    "checklist": [
+      "The Anmeldung page found",
+      "The documents listed in German"
+    ]
+  }
+}

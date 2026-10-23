@@ -1,0 +1,842 @@
+{
+  "id": "a1-58",
+  "number": "58",
+  "module": "a1-m9",
+  "title": "On the phone",
+  "goal": "Survive phone calls in German: answer, ask for someone, leave a message and spell your name.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya and Jonas made a chore rota.",
+    "teaser": "Maya's back hurts."
+  },
+  "words": [
+    {
+      "id": "w.hier-spricht",
+      "de": "Hier spricht ...",
+      "en": "This is ... speaking",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-buchstabiere",
+      "de": "Ich buchstabiere:",
+      "en": "I'll spell it:",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.bleiben-sie-dran",
+      "de": "Bleiben Sie dran.",
+      "en": "Stay on the line.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.koennen-sie-das-wiederholen",
+      "de": "Können Sie das bitte wiederholen?",
+      "en": "Could you repeat that, please?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wie-ist-ihr-name",
+      "de": "Wie ist Ihr Name, bitte?",
+      "en": "What's your name, please?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-rufe-an-wegen",
+      "de": "Ich rufe an wegen ...",
+      "en": "I'm calling about ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.nachricht-hinterlassen",
+      "de": "Kann ich eine Nachricht hinterlassen?",
+      "en": "Can I leave a message?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.auf-wiederhoeren",
+      "de": "Auf Wiederhören",
+      "en": "goodbye (on the phone)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.einen-moment-bitte",
+      "de": "Einen Moment, bitte.",
+      "en": "One moment, please.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.internet",
+      "de": "Internet",
+      "en": "internet",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.techniker",
+      "de": "Techniker",
+      "en": "technician",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Techniker"
+    },
+    {
+      "id": "w.apparat",
+      "de": "Apparat",
+      "en": "telephone, apparatus",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Apparate"
+    },
+    {
+      "id": "w.nachricht",
+      "de": "Nachricht",
+      "en": "message",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Nachrichten"
+    },
+    {
+      "id": "w.verbindung",
+      "de": "Verbindung",
+      "en": "connection, line",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Verbindungen"
+    },
+    {
+      "id": "w.anrufen",
+      "de": "anrufen",
+      "en": "to call (phone)",
+      "pos": "verb",
+      "thirdPerson": "ruft an"
+    },
+    {
+      "id": "w.zurueckrufen",
+      "de": "zurückrufen",
+      "en": "to call back",
+      "pos": "verb",
+      "thirdPerson": "ruft zurück"
+    },
+    {
+      "id": "w.buchstabieren",
+      "de": "buchstabieren",
+      "en": "to spell",
+      "pos": "verb",
+      "thirdPerson": "buchstabiert"
+    },
+    {
+      "id": "w.hinterlassen",
+      "de": "hinterlassen",
+      "en": "to leave (behind)",
+      "pos": "verb",
+      "thirdPerson": "hinterlässt"
+    },
+    {
+      "id": "w.funktionieren",
+      "de": "funktionieren",
+      "en": "to work, to function",
+      "pos": "verb",
+      "thirdPerson": "funktioniert"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-58.s.scene",
+      "type": "dialogue",
+      "title": "Maya calls the internet company",
+      "caption": "A phone call, step by step: who is speaking, the spelling, and a time to write down.",
+      "moments": [
+        {
+          "id": "a1-58.scene.m1",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "The call",
+          "lines": [
+            {
+              "id": "a1-58.scene.m1.1",
+              "who": "extra",
+              "name": "Agent",
+              "look": 2,
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Netzwerk Berlin, Müller am Apparat. Was kann ich für Sie tun?",
+              "en": "Netzwerk Berlin, Müller speaking. What can I do for you?"
+            },
+            {
+              "id": "a1-58.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Guten Tag, hier spricht Maya Brooks. Mein Internet funktioniert nicht.",
+              "en": "Hello, this is Maya Brooks. My internet isn't working."
+            },
+            {
+              "id": "a1-58.scene.m1.3",
+              "who": "extra",
+              "name": "Agent",
+              "look": 2,
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Das tut mir leid. Wie ist Ihr Name, bitte?",
+              "en": "I'm sorry. What's your name, please?"
+            },
+            {
+              "id": "a1-58.scene.m1.4",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Brooks. Ich buchstabiere: B wie Berta, R wie Richard, O wie Otto, O wie Otto, K wie Kaufmann, S wie Samuel.",
+              "en": "Brooks. I'll spell it: B for Berta, R for Richard, O for Otto, O for Otto, K for Kaufmann, S for Samuel."
+            }
+          ],
+          "collects": [
+            "w.hier-spricht",
+            "w.internet",
+            "w.funktionieren",
+            "w.wie-ist-ihr-name",
+            "w.ich-buchstabiere",
+            "w.buchstabieren"
+          ]
+        },
+        {
+          "id": "a1-58.scene.m2",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "The appointment",
+          "lines": [
+            {
+              "id": "a1-58.scene.m2.1",
+              "who": "extra",
+              "name": "Agent",
+              "look": 2,
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Danke. Einen Moment, bitte ... Bleiben Sie dran.",
+              "en": "Thanks. One moment, please ... Stay on the line."
+            },
+            {
+              "id": "a1-58.scene.m2.2",
+              "who": "extra",
+              "name": "Agent",
+              "look": 2,
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Frau Brooks? Ein Techniker kommt am Donnerstag zwischen 8 und 12 Uhr.",
+              "en": "Ms Brooks? A technician is coming on Thursday between 8 and 12."
+            },
+            {
+              "id": "a1-58.scene.m2.3",
+              "who": "maya",
+              "mood": "confused",
+              "stage": "(phone)",
+              "de": "Können Sie das bitte wiederholen? Etwas langsamer?",
+              "en": "Could you repeat that, please? A bit slower?"
+            },
+            {
+              "id": "a1-58.scene.m2.4",
+              "who": "extra",
+              "name": "Agent",
+              "look": 2,
+              "mood": "neutral",
+              "stage": "(phone)",
+              "de": "Donnerstag. Zwischen acht und zwölf.",
+              "en": "Thursday. Between eight and twelve."
+            },
+            {
+              "id": "a1-58.scene.m2.5",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(phone)",
+              "de": "Perfekt, vielen Dank! Auf Wiederhören!",
+              "en": "Perfect, thanks a lot! Goodbye!"
+            }
+          ],
+          "collects": [
+            "w.einen-moment-bitte",
+            "w.bleiben-sie-dran",
+            "w.techniker",
+            "w.koennen-sie-das-wiederholen",
+            "w.auf-wiederhoeren"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-58.s.start",
+      "type": "explore",
+      "title": "Answering and starting",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Schulz. / Hier ist ... / ... am Apparat",
+            "... speaking"
+          ],
+          [
+            "Hier spricht Maya Brooks.",
+            "This is Maya Brooks speaking."
+          ],
+          [
+            "Ich rufe an wegen ...",
+            "I'm calling about ..."
+          ],
+          [
+            "Kann ich bitte mit Frau ... sprechen?",
+            "Can I speak to Ms ..., please?"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-58.s.wrong",
+      "type": "explore",
+      "title": "When things go wrong",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Wie bitte?",
+            "Sorry?"
+          ],
+          [
+            "Können Sie das bitte wiederholen?",
+            "Could you repeat that, please?"
+          ],
+          [
+            "Können Sie bitte langsamer sprechen?",
+            "Could you speak more slowly?"
+          ],
+          [
+            "Die Verbindung ist schlecht.",
+            "The line is bad."
+          ],
+          [
+            "Ich habe mich verwählt.",
+            "I've dialled the wrong number."
+          ],
+          [
+            "Sie ist gerade nicht da.",
+            "She's not here right now."
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-58.s.messages",
+      "type": "explore",
+      "title": "Messages",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Kann ich eine Nachricht hinterlassen?",
+            "Can I leave a message?"
+          ],
+          [
+            "Kann sie mich zurückrufen?",
+            "Can she call me back?"
+          ],
+          [
+            "Meine Nummer ist ...",
+            "My number is ..."
+          ],
+          [
+            "Ich rufe später noch mal an.",
+            "I'll call back later."
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-58.s.anrufen",
+      "type": "explore",
+      "title": "anrufen takes the accusative",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-58.anrufen.acc",
+            "label": "A direct object, no preposition",
+            "de": "Ich rufe dich morgen an. Ruf mich an!",
+            "detail": "anrufen is separable and takes the accusative: I'll call you tomorrow. Call me!"
+          },
+          {
+            "id": "a1-58.anrufen.perfekt",
+            "label": "The Perfekt has ge- in the middle",
+            "de": "Ich habe Herrn Becker angerufen.",
+            "detail": "an-ge-rufen, as in Lesson 46."
+          },
+          {
+            "id": "a1-58.anrufen.not",
+            "label": "Not zu or dative",
+            "de": "Ich rufe dich an.",
+            "detail": "Not Ich rufe zu dir an or Ich rufe dir an."
+          },
+          {
+            "id": "a1-58.anrufen.back",
+            "label": "zurückrufen works the same",
+            "de": "Kann sie mich zurückrufen?",
+            "detail": "Can she call me back?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-58.s.numbers",
+      "type": "explore",
+      "title": "Phone numbers",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-58.numbers.pairs",
+            "label": "Pairs or digit by digit",
+            "de": "030 / 12 34 56",
+            "detail": "null drei null, zwölf vierunddreißig sechsundfünfzig. Digit by digit is always acceptable."
+          },
+          {
+            "id": "a1-58.numbers.zwo",
+            "label": "zwo instead of zwei",
+            "de": "zwo, drei",
+            "detail": "On the phone zwo avoids confusion with drei."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-58.s.alphabet",
+      "type": "explore",
+      "title": "The spelling alphabet",
+      "intro": "Germans spell names with first names: A wie Anton, B wie Berta. A newer official version uses city names (A wie Aachen, B wie Berlin ...). Both are understood.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Letter",
+          "Name",
+          "Letter",
+          "Name"
+        ],
+        "rows": [
+          [
+            "A",
+            "Anton",
+            "N",
+            "Nordpol"
+          ],
+          [
+            "B",
+            "Berta",
+            "O",
+            "Otto"
+          ],
+          [
+            "C",
+            "Cäsar",
+            "P",
+            "Paula"
+          ],
+          [
+            "D",
+            "Dora",
+            "Q",
+            "Quelle"
+          ],
+          [
+            "E",
+            "Emil",
+            "R",
+            "Richard"
+          ],
+          [
+            "F",
+            "Friedrich",
+            "S",
+            "Samuel"
+          ],
+          [
+            "G",
+            "Gustav",
+            "T",
+            "Theodor"
+          ],
+          [
+            "H",
+            "Heinrich",
+            "U",
+            "Ulrich"
+          ],
+          [
+            "I",
+            "Ida",
+            "V",
+            "Viktor"
+          ],
+          [
+            "J",
+            "Julius",
+            "W",
+            "Wilhelm"
+          ],
+          [
+            "K",
+            "Kaufmann",
+            "X",
+            "Xanthippe"
+          ],
+          [
+            "L",
+            "Ludwig",
+            "Y",
+            "Ypsilon"
+          ],
+          [
+            "M",
+            "Martha",
+            "Z",
+            "Zacharias"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "a1-58.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-58.more.who",
+            "label": "Who is speaking?",
+            "de": "Wer spricht da, bitte?",
+            "detail": "Who's speaking, please?"
+          },
+          {
+            "id": "a1-58.more.bill",
+            "label": "Calling about a bill",
+            "de": "Ich rufe wegen meiner Rechnung an.",
+            "detail": "I'm calling about my bill."
+          },
+          {
+            "id": "a1-58.more.through",
+            "label": "Being put through",
+            "de": "Einen Moment, ich verbinde Sie.",
+            "detail": "One moment, I'll put you through."
+          },
+          {
+            "id": "a1-58.more.dialled",
+            "label": "The recorded message",
+            "de": "Sie haben die Nummer gewählt ...",
+            "detail": "You have dialled the number ..."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-58.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-58.good.hoeren",
+            "label": "Auf Wiederhören, not Auf Wiedersehen",
+            "de": "Auf Wiederhören!",
+            "detail": "On the phone you hear again, you don't see again."
+          },
+          {
+            "id": "a1-58.good.surname",
+            "label": "Germans answer with their surname",
+            "de": "Schulz.",
+            "detail": "That's not rude, just efficient. Reply with yours."
+          },
+          {
+            "id": "a1-58.good.pen",
+            "label": "Have a pen ready",
+            "de": "Moment, ich schreibe mit.",
+            "detail": "Hang on, I'm writing it down. It buys you time for appointments, numbers and names."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-58.s.cards",
+      "type": "flipCards",
+      "title": "On the phone",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-58.card.1",
+          "de": "This is Maya speaking.",
+          "back": "Hier spricht Maya.",
+          "wordId": "w.hier-spricht"
+        },
+        {
+          "id": "a1-58.card.2",
+          "de": "Could you repeat that, please?",
+          "back": "Können Sie das bitte wiederholen?",
+          "wordId": "w.koennen-sie-das-wiederholen"
+        },
+        {
+          "id": "a1-58.card.3",
+          "de": "I'll spell it.",
+          "back": "Ich buchstabiere:",
+          "wordId": "w.ich-buchstabiere"
+        },
+        {
+          "id": "a1-58.card.4",
+          "de": "Stay on the line.",
+          "back": "Bleiben Sie dran.",
+          "wordId": "w.bleiben-sie-dran"
+        },
+        {
+          "id": "a1-58.card.5",
+          "de": "Can I leave a message?",
+          "back": "Kann ich eine Nachricht hinterlassen?",
+          "wordId": "w.nachricht-hinterlassen"
+        },
+        {
+          "id": "a1-58.card.6",
+          "de": "I'm calling about my bill.",
+          "back": "Ich rufe wegen meiner Rechnung an.",
+          "wordId": "w.ich-rufe-an-wegen"
+        },
+        {
+          "id": "a1-58.card.7",
+          "de": "Goodbye! (on the phone)",
+          "back": "Auf Wiederhören!",
+          "wordId": "w.auf-wiederhoeren"
+        },
+        {
+          "id": "a1-58.card.8",
+          "de": "I'll call you tomorrow.",
+          "back": "Ich rufe dich morgen an.",
+          "wordId": "w.anrufen"
+        }
+      ]
+    },
+    {
+      "id": "a1-58.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-58.mistake.1",
+          "when": "Auf Wiederhören on the phone",
+          "setup": "Maya ends the call with the usual goodbye.",
+          "said": {
+            "id": "a1-58.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(phone)",
+            "de": "Danke! Auf Wiedersehen!",
+            "en": "Thanks! Goodbye!"
+          },
+          "reply": {
+            "id": "a1-58.mistake.1.reply",
+            "who": "extra",
+            "name": "Agent",
+            "look": 2,
+            "mood": "happy",
+            "stage": "(phone)",
+            "de": "Auf Wiederhören, Frau Brooks. Wir sehen uns ja nicht.",
+            "en": "Auf Wiederhören, Ms Brooks. We can't see each other, after all."
+          },
+          "fix": "Auf Wiederhören! You hear again, you don't see again."
+        },
+        {
+          "id": "a1-58.mistake.2",
+          "when": "anrufen takes the accusative",
+          "setup": "Maya uses the dative with anrufen.",
+          "said": {
+            "id": "a1-58.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(phone)",
+            "de": "Ich rufe dir morgen an.",
+            "en": "I'll call you tomorrow."
+          },
+          "reply": {
+            "id": "a1-58.mistake.2.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "stage": "(phone)",
+            "de": "Dich, nicht dir. Anrufen will den Akkusativ.",
+            "en": "Dich, not dir. Anrufen takes the accusative."
+          },
+          "fix": "Ich rufe dich an. Accusative, not dative."
+        },
+        {
+          "id": "a1-58.mistake.3",
+          "when": "The participle of anrufen",
+          "setup": "Maya forms the participle like a regular verb.",
+          "said": {
+            "id": "a1-58.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(phone)",
+            "de": "Ich habe Herrn Becker angeruft.",
+            "en": "I called Mr Becker."
+          },
+          "reply": {
+            "id": "a1-58.mistake.3.reply",
+            "who": "lena",
+            "mood": "neutral",
+            "stage": "(phone)",
+            "de": "Angerufen, mit -en: rufen ist stark.",
+            "en": "Angerufen, with -en: rufen is strong."
+          },
+          "fix": "Ich habe Herrn Becker angerufen. an + ge + rufen, a strong verb ending in -en."
+        }
+      ]
+    },
+    {
+      "id": "a1-58.s.fact",
+      "type": "fact",
+      "title": "Just a surname",
+      "text": "Germans still answer the phone with their surname far more than most countries do. Call Frau Schulz and you'll just hear a crisp \"Schulz.\" Maya thought she was being told off the first time."
+    },
+    {
+      "id": "a1-58.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-58.q1",
+          "q": "Translate: \"This is Maya speaking.\"",
+          "accept": [
+            "Hier spricht Maya.",
+            "Hier ist Maya."
+          ],
+          "why": "Hier spricht Maya. (or Hier ist Maya.)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-58.q2",
+          "q": "Translate: \"Could you repeat that, please?\"",
+          "accept": [
+            "Können Sie das bitte wiederholen?"
+          ],
+          "why": "Können Sie das bitte wiederholen?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-58.q3",
+          "q": "Fill in: Ich rufe ___ morgen an. (you, du)",
+          "accept": [
+            "dich"
+          ],
+          "why": "dich. anrufen takes the accusative."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-58.q4",
+          "q": "How do you end a phone call politely?",
+          "options": [
+            "Auf Wiederhören!",
+            "Auf Wiedersehen!",
+            "Tschüss!",
+            "Gute Nacht!"
+          ],
+          "answer": 0,
+          "why": "Auf Wiederhören!"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-58.q5",
+          "q": "Spell \"Otto\" using the spelling alphabet.",
+          "accept": [
+            "O wie Otto, T wie Theodor, T wie Theodor, O wie Otto",
+            "O wie Otto T wie Theodor T wie Theodor O wie Otto"
+          ],
+          "why": "O wie Otto, T wie Theodor, T wie Theodor, O wie Otto."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-58.q6",
+          "q": "Translate: \"Can I leave a message?\"",
+          "accept": [
+            "Kann ich eine Nachricht hinterlassen?"
+          ],
+          "why": "Kann ich eine Nachricht hinterlassen?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-58.q7",
+          "q": "Correct the mistake: Ich rufe dir an.",
+          "accept": [
+            "Ich rufe dich an."
+          ],
+          "why": "Ich rufe dich an. Accusative, not dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-58.q8",
+          "q": "Perfekt: Ich rufe Herrn Becker an. → Ich habe ...",
+          "accept": [
+            "Ich habe Herrn Becker angerufen."
+          ],
+          "why": "Ich habe Herrn Becker angerufen. Separable: ge- in the middle."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Practise spelling your own name with the spelling alphabet until it's automatic. That alone solves half of all phone problems.",
+      "revisit": "a1-58.s.alphabet"
+    },
+    {
+      "min": 4,
+      "text": "If 3, 7 or 8 went wrong, review the anrufen box. If 2, 4 or 6, learn the phrase tables.",
+      "revisit": "a1-58.s.anrufen"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for calls with offices, landlords and doctors."
+    }
+  ],
+  "task": {
+    "text": "Call a German business (a cinema, a restaurant) and ask one simple question, such as their opening hours: Wie lange haben Sie heute geöffnet?",
+    "checklist": [
+      "Who you are",
+      "Your question",
+      "Auf Wiederhören"
+    ]
+  }
+}

@@ -1,0 +1,783 @@
+{
+  "id": "a1-64",
+  "number": "64",
+  "module": "a1-m9",
+  "title": "Flat hunting",
+  "goal": "Read flat adverts, ask the right questions at a viewing, and describe your home.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya opened her account.",
+    "teaser": "A note appears in the stairwell."
+  },
+  "words": [
+    {
+      "id": "w.ab-wann-ist-die-wohnung-frei",
+      "de": "Ab wann ist die Wohnung frei?",
+      "en": "From when is the flat available?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wie-hoch-ist-die-miete",
+      "de": "Wie hoch ist die Miete?",
+      "en": "How high is the rent?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.darf-ich-ein-haustier-haben",
+      "de": "Darf ich ein Haustier haben?",
+      "en": "May I have a pet?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wohnung",
+      "de": "Wohnung",
+      "en": "flat",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Wohnungen"
+    },
+    {
+      "id": "w.zimmer",
+      "de": "Zimmer",
+      "en": "room",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Zimmer"
+    },
+    {
+      "id": "w.quadratmeter",
+      "de": "Quadratmeter",
+      "en": "square metre",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Quadratmeter"
+    },
+    {
+      "id": "w.altbau",
+      "de": "Altbau",
+      "en": "old building",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Altbauten"
+    },
+    {
+      "id": "w.balkon",
+      "de": "Balkon",
+      "en": "balcony",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Balkone"
+    },
+    {
+      "id": "w.einbaukueche",
+      "de": "Einbauküche",
+      "en": "fitted kitchen",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Einbauküchen"
+    },
+    {
+      "id": "w.kaltmiete",
+      "de": "Kaltmiete",
+      "en": "rent without bills",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kaltmieten"
+    },
+    {
+      "id": "w.warmmiete",
+      "de": "Warmmiete",
+      "en": "rent with heating and service costs",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Warmmieten"
+    },
+    {
+      "id": "w.nebenkosten",
+      "de": "Nebenkosten",
+      "en": "service charges (plural)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.kaution",
+      "de": "Kaution",
+      "en": "deposit",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kautionen"
+    },
+    {
+      "id": "w.wohnzimmer",
+      "de": "Wohnzimmer",
+      "en": "living room",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Wohnzimmer"
+    },
+    {
+      "id": "w.schlafzimmer",
+      "de": "Schlafzimmer",
+      "en": "bedroom",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Schlafzimmer"
+    },
+    {
+      "id": "w.bad",
+      "de": "Bad",
+      "en": "bathroom",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Bäder"
+    },
+    {
+      "id": "w.flur",
+      "de": "Flur",
+      "en": "hall",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Flure"
+    },
+    {
+      "id": "w.keller",
+      "de": "Keller",
+      "en": "basement",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Keller"
+    },
+    {
+      "id": "w.haustier",
+      "de": "Haustier",
+      "en": "pet",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Haustiere"
+    },
+    {
+      "id": "w.wg",
+      "de": "Wohngemeinschaft",
+      "en": "flatshare",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Wohngemeinschaften"
+    },
+    {
+      "id": "w.hell",
+      "de": "hell",
+      "en": "bright",
+      "pos": "adj"
+    },
+    {
+      "id": "w.dunkel",
+      "de": "dunkel",
+      "en": "dark",
+      "pos": "adj"
+    },
+    {
+      "id": "w.ruhig",
+      "de": "ruhig",
+      "en": "calm, quiet",
+      "pos": "adj"
+    },
+    {
+      "id": "w.laut",
+      "de": "laut",
+      "en": "loud",
+      "pos": "adj"
+    },
+    {
+      "id": "w.teuer",
+      "de": "teuer",
+      "en": "expensive",
+      "pos": "adj"
+    },
+    {
+      "id": "w.guenstig",
+      "de": "günstig",
+      "en": "affordable, good value",
+      "pos": "adj"
+    },
+    {
+      "id": "w.als",
+      "de": "als",
+      "en": "than",
+      "pos": "other"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-64.s.scene",
+      "type": "dialogue",
+      "title": "Sophie wants to move to Berlin too",
+      "caption": "Sophie has found an advert, and Maya decodes it. Then they go to a viewing.",
+      "moments": [
+        {
+          "id": "a1-64.scene.m1",
+          "scene": "kitchen",
+          "time": "day",
+          "place": "Decoding the ad",
+          "lines": [
+            {
+              "id": "a1-64.scene.m1.1",
+              "who": "narrator",
+              "mood": "neutral",
+              "stage": "(the advert)",
+              "de": "2-Zi.-Whg., 55 m², Altbau, 3. OG, Balkon, EBK, Kaltmiete 780 € + NK 180 €, Kaution 3 KM, ab 1.11. frei. Nur an NR, keine Haustiere.",
+              "en": "2-room flat, 55 m², old building, 3rd floor, balcony, fitted kitchen, rent excluding charges 780 € + service charges 180 €, deposit 3 months' rent, available from 1 Nov. Non-smokers only, no pets."
+            },
+            {
+              "id": "a1-64.scene.m1.2",
+              "who": "sophie",
+              "mood": "surprised",
+              "de": "Maya, das ist kein Deutsch, das ist ein Code!",
+              "en": "Maya, that's not German, it's a code!"
+            },
+            {
+              "id": "a1-64.scene.m1.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ha! Zwei Zimmer, 55 Quadratmeter, ein Altbau im dritten Stock, mit Balkon und Einbauküche.",
+              "en": "Ha! Two rooms, 55 square metres, an old building on the third floor, with a balcony and fitted kitchen."
+            },
+            {
+              "id": "a1-64.scene.m1.4",
+              "who": "sophie",
+              "mood": "confused",
+              "de": "Und \"Kaltmiete\"?",
+              "en": "And \"Kaltmiete\"?"
+            },
+            {
+              "id": "a1-64.scene.m1.5",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Die Miete ohne Heizung und Nebenkosten. Warm kostet sie 960 Euro.",
+              "en": "The rent without heating and service charges. With them it costs 960 euros."
+            }
+          ],
+          "collects": [
+            "w.wohnung",
+            "w.zimmer",
+            "w.quadratmeter",
+            "w.altbau",
+            "w.balkon",
+            "w.einbaukueche",
+            "w.kaltmiete",
+            "w.nebenkosten",
+            "w.warmmiete"
+          ]
+        },
+        {
+          "id": "a1-64.scene.m2",
+          "scene": "bedroom",
+          "time": "day",
+          "place": "At the viewing",
+          "lines": [
+            {
+              "id": "a1-64.scene.m2.1",
+              "who": "extra",
+              "name": "Landlord",
+              "look": 1,
+              "mood": "happy",
+              "de": "Herzlich willkommen. Hier ist das Wohnzimmer, dort das Schlafzimmer.",
+              "en": "Welcome. Here's the living room, there's the bedroom."
+            },
+            {
+              "id": "a1-64.scene.m2.2",
+              "who": "sophie",
+              "mood": "happy",
+              "de": "Die Wohnung ist sehr hell! Wie hoch sind die Nebenkosten genau?",
+              "en": "The flat is very bright! How high are the service charges exactly?"
+            },
+            {
+              "id": "a1-64.scene.m2.3",
+              "who": "extra",
+              "name": "Landlord",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Etwa 180 Euro, mit Heizung.",
+              "en": "About 180 euros, with heating."
+            },
+            {
+              "id": "a1-64.scene.m2.4",
+              "who": "sophie",
+              "mood": "neutral",
+              "de": "Ab wann ist die Wohnung frei?",
+              "en": "From when is the flat available?"
+            },
+            {
+              "id": "a1-64.scene.m2.5",
+              "who": "extra",
+              "name": "Landlord",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Ab dem ersten November.",
+              "en": "From the first of November."
+            },
+            {
+              "id": "a1-64.scene.m2.6",
+              "who": "sophie",
+              "mood": "neutral",
+              "de": "Darf ich eine Katze haben?",
+              "en": "May I have a cat?"
+            },
+            {
+              "id": "a1-64.scene.m2.7",
+              "who": "extra",
+              "name": "Landlord",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Nein, leider nicht.",
+              "en": "No, unfortunately not."
+            },
+            {
+              "id": "a1-64.scene.m2.8",
+              "who": "sophie",
+              "mood": "confused",
+              "stage": "(whispering to Maya)",
+              "de": "Ich habe keine Katze. Aber vielleicht später ...",
+              "en": "I don't have a cat. But maybe later ..."
+            }
+          ],
+          "collects": [
+            "w.wohnzimmer",
+            "w.schlafzimmer",
+            "w.hell",
+            "w.ab-wann-ist-die-wohnung-frei",
+            "w.darf-ich-ein-haustier-haben",
+            "w.haustier"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-64.s.abbreviations",
+      "type": "explore",
+      "title": "Decoding the ad",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Short",
+          "Full word",
+          "English"
+        ],
+        "rows": [
+          [
+            "Zi. / Whg.",
+            "Zimmer / Wohnung",
+            "room / flat"
+          ],
+          [
+            "m² / qm",
+            "Quadratmeter",
+            "square metres"
+          ],
+          [
+            "OG / EG / DG",
+            "Ober- / Erd- / Dachgeschoss",
+            "upper / ground / attic floor"
+          ],
+          [
+            "EBK",
+            "Einbauküche",
+            "fitted kitchen"
+          ],
+          [
+            "KM / WM",
+            "Kaltmiete / Warmmiete",
+            "rent without / with charges"
+          ],
+          [
+            "NK",
+            "Nebenkosten",
+            "service charges"
+          ],
+          [
+            "Kaution",
+            "(security) deposit",
+            "up to 3 × KM"
+          ],
+          [
+            "NR",
+            "Nichtraucher",
+            "non-smoker"
+          ],
+          [
+            "WG",
+            "Wohngemeinschaft",
+            "flatshare"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-64.s.rooms",
+      "type": "explore",
+      "title": "Rooms",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-64.rooms.list",
+            "label": "The rooms",
+            "de": "das Wohnzimmer, das Schlafzimmer, die Küche, das Bad, der Flur, der Balkon, der Keller",
+            "detail": "Living room, bedroom, kitchen, bathroom, hall (der Flur), balcony, cellar."
+          },
+          {
+            "id": "a1-64.rooms.count",
+            "label": "German room counts don't include the kitchen or bathroom",
+            "de": "2-Zimmer-Wohnung",
+            "detail": "A 2-Zimmer-Wohnung has a living room and a bedroom, plus kitchen and bathroom."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-64.s.adjectives",
+      "type": "explore",
+      "title": "Describing a flat",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-64.adjectives.sein",
+            "label": "After sein, adjectives have no ending",
+            "de": "Die Wohnung ist hell. Das Zimmer ist klein.",
+            "detail": "Useful pairs: hell / dunkel, groß / klein, ruhig / laut, teuer / günstig, modern / alt, zentral / weit draußen."
+          },
+          {
+            "id": "a1-64.adjectives.compare",
+            "label": "Comparisons, a preview of A2",
+            "de": "Die Wohnung ist größer als meine.",
+            "detail": "Add -er and als. Berlin ist teurer als Leipzig. Short adjectives often add an umlaut: groß → größer, alt → älter, warm → wärmer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-64.s.viewing",
+      "type": "explore",
+      "title": "Viewing questions",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-64.viewing.rent",
+            "label": "The rent and the deposit",
+            "de": "Wie hoch ist die Miete / die Kaution?",
+            "detail": "How high is the rent / the deposit?"
+          },
+          {
+            "id": "a1-64.viewing.charges",
+            "label": "The service charges",
+            "de": "Sind die Nebenkosten inklusive?",
+            "detail": "Are the service charges included?"
+          },
+          {
+            "id": "a1-64.viewing.from",
+            "label": "When",
+            "de": "Ab wann ist die Wohnung frei?",
+            "detail": "From when is it available?"
+          },
+          {
+            "id": "a1-64.viewing.lift",
+            "label": "Facilities",
+            "de": "Gibt es einen Aufzug / Keller / Waschmaschinenanschluss?",
+            "detail": "Is there a lift / cellar / washing machine connection?"
+          },
+          {
+            "id": "a1-64.viewing.pet",
+            "label": "Pets",
+            "de": "Darf ich ein Haustier haben?",
+            "detail": "May I have a pet?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-64.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-64.good.kitchen",
+            "label": "A fitted kitchen is not guaranteed",
+            "de": "EBK",
+            "detail": "Many unfurnished flats come with no kitchen at all. Tenants often buy one and take it when they move. That's what EBK is telling you."
+          },
+          {
+            "id": "a1-64.good.schufa",
+            "label": "The Schufa",
+            "de": "Schufa-Auskunft",
+            "detail": "Landlords usually ask for a Schufa-Auskunft (credit report) and proof of income (Gehaltsnachweise). Prepare a folder in advance."
+          },
+          {
+            "id": "a1-64.good.floors",
+            "label": "Floors are counted UK-style",
+            "de": "3. OG",
+            "detail": "Erdgeschoss is the ground floor, 1. OG is the first floor (UK style), so the 3. OG is three flights up (the 4th floor in US counting)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-64.s.cards",
+      "type": "flipCards",
+      "title": "Flat hunting",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-64.card.1",
+          "de": "The flat is very bright.",
+          "back": "Die Wohnung ist sehr hell.",
+          "wordId": "w.hell"
+        },
+        {
+          "id": "a1-64.card.2",
+          "de": "How high is the rent?",
+          "back": "Wie hoch ist die Miete?",
+          "wordId": "w.wie-hoch-ist-die-miete"
+        },
+        {
+          "id": "a1-64.card.3",
+          "de": "From when is the flat available?",
+          "back": "Ab wann ist die Wohnung frei?",
+          "wordId": "w.ab-wann-ist-die-wohnung-frei"
+        },
+        {
+          "id": "a1-64.card.4",
+          "de": "May I have a pet?",
+          "back": "Darf ich ein Haustier haben?",
+          "wordId": "w.darf-ich-ein-haustier-haben"
+        },
+        {
+          "id": "a1-64.card.5",
+          "de": "rent without heating",
+          "back": "die Kaltmiete",
+          "wordId": "w.kaltmiete"
+        },
+        {
+          "id": "a1-64.card.6",
+          "de": "service charges",
+          "back": "die Nebenkosten",
+          "wordId": "w.nebenkosten"
+        },
+        {
+          "id": "a1-64.card.7",
+          "de": "a fitted kitchen",
+          "back": "eine Einbauküche",
+          "wordId": "w.einbaukueche"
+        },
+        {
+          "id": "a1-64.card.8",
+          "de": "bigger than mine",
+          "back": "größer als meine",
+          "wordId": "w.als"
+        }
+      ]
+    },
+    {
+      "id": "a1-64.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-64.mistake.1",
+          "when": "No ending after sein",
+          "setup": "Sophie adds an ending to hell.",
+          "said": {
+            "id": "a1-64.mistake.1.said",
+            "who": "sophie",
+            "mood": "neutral",
+            "de": "Die Wohnung ist sehr helle.",
+            "en": "The flat is very bright."
+          },
+          "reply": {
+            "id": "a1-64.mistake.1.reply",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Nach sein bekommt das Adjektiv keine Endung: Die Wohnung ist sehr hell.",
+            "en": "After sein the adjective gets no ending: Die Wohnung ist sehr hell."
+          },
+          "fix": "Die Wohnung ist sehr hell. No ending after sein."
+        },
+        {
+          "id": "a1-64.mistake.2",
+          "when": "Comparisons use als",
+          "setup": "Sophie uses wie after a comparative.",
+          "said": {
+            "id": "a1-64.mistake.2.said",
+            "who": "sophie",
+            "mood": "neutral",
+            "de": "Die Wohnung ist größer wie meine.",
+            "en": "The flat is bigger than mine."
+          },
+          "reply": {
+            "id": "a1-64.mistake.2.reply",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Nach größer kommt als, nicht wie: größer als meine.",
+            "en": "After größer comes als, not wie: größer als meine."
+          },
+          "fix": "größer als meine. -er + als."
+        },
+        {
+          "id": "a1-64.mistake.3",
+          "when": "The modal and the infinitive",
+          "setup": "Sophie puts haben in the wrong place.",
+          "said": {
+            "id": "a1-64.mistake.3.said",
+            "who": "sophie",
+            "mood": "neutral",
+            "de": "Kann ich haben ein Haustier?",
+            "en": "Can I have a pet?"
+          },
+          "reply": {
+            "id": "a1-64.mistake.3.reply",
+            "who": "extra",
+            "name": "Landlord",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Haben kommt ans Ende, und fragen Sie mit darf: Darf ich ein Haustier haben?",
+            "en": "Haben goes at the end, and ask with darf: Darf ich ein Haustier haben?"
+          },
+          "fix": "Darf ich ein Haustier haben? The infinitive goes at the end."
+        }
+      ]
+    },
+    {
+      "id": "a1-64.s.fact",
+      "type": "fact",
+      "title": "The Berliner Zimmer",
+      "text": "Altbau flats (built before about 1918) are Berlin's most loved homes: ceilings up to four metres high, wooden floors and stucco. They also often have a Berliner Zimmer, a big dark corner room joining the front and back wings, famous for being impossible to furnish."
+    },
+    {
+      "id": "a1-64.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-64.q1",
+          "q": "What does 3-Zi.-Whg. mean?",
+          "options": [
+            "A three-room flat",
+            "A three-floor house",
+            "A flat for three people",
+            "A flat on the third floor"
+          ],
+          "answer": 0,
+          "why": "A three-room flat."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-64.q2",
+          "q": "What's the difference between Kaltmiete and Warmmiete?",
+          "options": [
+            "Kaltmiete excludes heating and service charges; Warmmiete includes them",
+            "Kaltmiete is for winter; Warmmiete is for summer",
+            "Kaltmiete is a deposit; Warmmiete is the rent",
+            "There is no difference"
+          ],
+          "answer": 0,
+          "why": "Kaltmiete excludes heating and service charges; Warmmiete includes them."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-64.q3",
+          "q": "Translate: \"The flat is very bright.\"",
+          "accept": [
+            "Die Wohnung ist sehr hell."
+          ],
+          "why": "Die Wohnung ist sehr hell. No ending after sein."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-64.q4",
+          "q": "Translate: \"From when is the flat available?\"",
+          "accept": [
+            "Ab wann ist die Wohnung frei?"
+          ],
+          "why": "Ab wann ist die Wohnung frei?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-64.q5",
+          "q": "Does a German 2-Zimmer-Wohnung have two bedrooms?",
+          "options": [
+            "Yes, two bedrooms",
+            "No, usually a living room and a bedroom"
+          ],
+          "answer": 1,
+          "why": "No. Usually one living room and one bedroom."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-64.q6",
+          "q": "Make a comparison: Die Wohnung ist (groß) ___ meine.",
+          "accept": [
+            "größer als"
+          ],
+          "why": "größer als. -er + umlaut + als."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-64.q7",
+          "q": "What does EBK stand for?",
+          "options": [
+            "Einbauküche, a fitted kitchen",
+            "Einzelbett, a single bed",
+            "Eingangsbereich, an entrance hall",
+            "Erdgeschoss, the ground floor"
+          ],
+          "answer": 0,
+          "why": "Einbauküche, a fitted kitchen. Many German flats come without a kitchen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-64.q8",
+          "q": "Translate: \"Are pets allowed?\" (Darf ich ...)",
+          "accept": [
+            "Darf ich ein Haustier haben?"
+          ],
+          "why": "Darf ich ein Haustier haben?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Describe your own home in five sentences using the room list and adjective pairs.",
+      "revisit": "a1-64.s.rooms"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 2 or 7 went wrong, learn the abbreviation table. If 3 or 6, review the adjectives step.",
+      "revisit": "a1-64.s.abbreviations"
+    },
+    {
+      "min": 7,
+      "text": "You can decode any German flat ad. Good luck with the competition!"
+    }
+  ],
+  "task": {
+    "text": "Open a German flat website (e.g. ImmobilienScout24 or WG-Gesucht), pick one ad, and translate every abbreviation in it.",
+    "checklist": [
+      "One real ad",
+      "Every abbreviation translated"
+    ]
+  }
+}

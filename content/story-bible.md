@@ -33,8 +33,12 @@ Walk-ons (the `extra` speaker, named per line, never in *Meet the cast*): Seller
 | supermarket | The supermarket: shopping list, aisles, Pfand, checkout |
 | department-store | The Kaufhaus clothes floor: coats, sizes, the changing room |
 | taxi | Inside a taxi: the airport ride, paying and tipping |
+| pharmacy | The Apotheke: prescriptions, advice |
+| gym | The gym: reception, joining form |
+| post-office | The post office: parcels, stamps, the yellow card |
+| station | The train station: tickets, platform, delays |
 | cafe | Language café, cafés, ice cream shop, drinks |
-| waiting-room | Bürgeramt, doctor, pharmacy, bank, post office, gym desk |
+| waiting-room | Bürgeramt, doctor, bank |
 | park | Mauerpark, yoga, walks |
 | flea-market | The flea market stalls (Mauerpark): bargains, furniture, lamps |
 | gasthaus | The traditional Gasthaus: restaurant meals, booking, paying |

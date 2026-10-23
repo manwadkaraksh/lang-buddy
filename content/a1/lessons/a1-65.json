@@ -1,0 +1,819 @@
+{
+  "id": "a1-65",
+  "number": "65",
+  "module": "a1-m9",
+  "title": "A ticket to anywhere",
+  "goal": "Buy train tickets, read the departure board, and handle delays: your passport to exploring Germany.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya read the house rules.",
+    "teaser": "Maya's story continues at A2."
+  },
+  "words": [
+    {
+      "id": "w.zweimal-nach-muenchen-bitte",
+      "de": "Zweimal nach München, bitte.",
+      "en": "Two to Munich, please.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.einfach-oder-hin-und-zurueck",
+      "de": "Einfach oder hin und zurück?",
+      "en": "Single or return?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.muss-ich-umsteigen",
+      "de": "Muss ich umsteigen?",
+      "en": "Do I have to change?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.von-welchem-gleis",
+      "de": "Von welchem Gleis fährt der Zug ab?",
+      "en": "Which platform does the train leave from?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ist-dieser-platz-frei",
+      "de": "Ist dieser Platz frei?",
+      "en": "Is this seat free?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-habe-meinen-anschluss-verpasst",
+      "de": "Ich habe meinen Anschluss verpasst.",
+      "en": "I've missed my connection.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.der-zug-faellt-aus",
+      "de": "Der Zug fällt aus.",
+      "en": "The train is cancelled.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.fahrkarte",
+      "de": "Fahrkarte",
+      "en": "ticket",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Fahrkarten"
+    },
+    {
+      "id": "w.klasse",
+      "de": "Klasse",
+      "en": "class",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Klassen"
+    },
+    {
+      "id": "w.sitzplatzreservierung",
+      "de": "Sitzplatzreservierung",
+      "en": "seat reservation",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Sitzplatzreservierungen"
+    },
+    {
+      "id": "w.gleis",
+      "de": "Gleis",
+      "en": "platform, track",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Gleise"
+    },
+    {
+      "id": "w.anschluss",
+      "de": "Anschluss",
+      "en": "connection (train)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Anschlüsse"
+    },
+    {
+      "id": "w.fahrplan",
+      "de": "Fahrplan",
+      "en": "timetable",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Fahrpläne"
+    },
+    {
+      "id": "w.wagen",
+      "de": "Wagen",
+      "en": "carriage",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Wagen"
+    },
+    {
+      "id": "w.platz",
+      "de": "Platz",
+      "en": "seat, place",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Plätze"
+    },
+    {
+      "id": "w.bahncard",
+      "de": "BahnCard",
+      "en": "railcard",
+      "pos": "noun",
+      "article": "die",
+      "plural": "BahnCards"
+    },
+    {
+      "id": "w.verspaetung",
+      "de": "Verspätung",
+      "en": "delay",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Verspätungen"
+    },
+    {
+      "id": "w.abfahren",
+      "de": "abfahren",
+      "en": "to depart",
+      "pos": "verb",
+      "thirdPerson": "fährt ab"
+    },
+    {
+      "id": "w.ankommen",
+      "de": "ankommen",
+      "en": "to arrive",
+      "pos": "verb",
+      "thirdPerson": "kommt an"
+    },
+    {
+      "id": "w.umsteigen",
+      "de": "umsteigen",
+      "en": "to change (trains)",
+      "pos": "verb",
+      "thirdPerson": "steigt um"
+    },
+    {
+      "id": "w.einsteigen",
+      "de": "einsteigen",
+      "en": "to get on",
+      "pos": "verb",
+      "thirdPerson": "steigt ein"
+    },
+    {
+      "id": "w.aussteigen",
+      "de": "aussteigen",
+      "en": "to get off",
+      "pos": "verb",
+      "thirdPerson": "steigt aus"
+    },
+    {
+      "id": "w.verpassen",
+      "de": "verpassen",
+      "en": "to miss",
+      "pos": "verb",
+      "thirdPerson": "verpasst"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-65.s.scene",
+      "type": "dialogue",
+      "title": "Maya and Sophie go to Munich to visit Lena",
+      "caption": "Buy the tickets, then meet the famous German delay.",
+      "moments": [
+        {
+          "id": "a1-65.scene.m1",
+          "scene": "station",
+          "time": "morning",
+          "place": "The ticket counter",
+          "lines": [
+            {
+              "id": "a1-65.scene.m1.1",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Guten Tag. Zweimal nach München, bitte.",
+              "en": "Hello. Two to Munich, please."
+            },
+            {
+              "id": "a1-65.scene.m1.2",
+              "who": "extra",
+              "name": "Clerk",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Einfach oder hin und zurück?",
+              "en": "Single or return?"
+            },
+            {
+              "id": "a1-65.scene.m1.3",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Hin und zurück. Hin am Freitag, zurück am Sonntag.",
+              "en": "Return. Out on Friday, back on Sunday."
+            },
+            {
+              "id": "a1-65.scene.m1.4",
+              "who": "extra",
+              "name": "Clerk",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Wann möchten Sie fahren?",
+              "en": "When would you like to travel?"
+            },
+            {
+              "id": "a1-65.scene.m1.5",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Am Vormittag, so gegen neun Uhr.",
+              "en": "In the morning, around nine."
+            },
+            {
+              "id": "a1-65.scene.m1.6",
+              "who": "extra",
+              "name": "Clerk",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Der ICE fährt um 9:04 Uhr. Sie müssen nicht umsteigen. Er kommt um 13:02 Uhr an.",
+              "en": "The ICE leaves at 9:04. You don't have to change. It arrives at 13:02."
+            }
+          ],
+          "collects": [
+            "w.zweimal-nach-muenchen-bitte",
+            "w.einfach-oder-hin-und-zurueck",
+            "w.abfahren",
+            "w.umsteigen",
+            "w.ankommen"
+          ]
+        },
+        {
+          "id": "a1-65.scene.m2",
+          "scene": "station",
+          "time": "morning",
+          "place": "Class and seat",
+          "lines": [
+            {
+              "id": "a1-65.scene.m2.1",
+              "who": "sophie",
+              "mood": "neutral",
+              "de": "Erste oder zweite Klasse?",
+              "en": "First or second class?"
+            },
+            {
+              "id": "a1-65.scene.m2.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Zweite, natürlich. Wir sind keine Millionärinnen.",
+              "en": "Second, of course. We're not millionaires."
+            },
+            {
+              "id": "a1-65.scene.m2.3",
+              "who": "extra",
+              "name": "Clerk",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Möchten Sie eine Sitzplatzreservierung?",
+              "en": "Would you like a seat reservation?"
+            },
+            {
+              "id": "a1-65.scene.m2.4",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ja, bitte. Am Fenster.",
+              "en": "Yes, please. By the window."
+            }
+          ],
+          "collects": [
+            "w.klasse",
+            "w.sitzplatzreservierung",
+            "w.fahrkarte"
+          ]
+        },
+        {
+          "id": "a1-65.scene.m3",
+          "scene": "station",
+          "time": "morning",
+          "place": "Friday, 9:00 · The platform",
+          "lines": [
+            {
+              "id": "a1-65.scene.m3.1",
+              "who": "narrator",
+              "mood": "neutral",
+              "stage": "(announcement)",
+              "de": "Der ICE 503 nach München hat heute circa zwanzig Minuten Verspätung. Wir bitten um Entschuldigung.",
+              "en": "The ICE 503 to Munich is running about twenty minutes late today. We apologise."
+            },
+            {
+              "id": "a1-65.scene.m3.2",
+              "who": "sophie",
+              "mood": "surprised",
+              "de": "Verspätung? In Deutschland?",
+              "en": "A delay? In Germany?"
+            },
+            {
+              "id": "a1-65.scene.m3.3",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(laughing)",
+              "de": "Willkommen in Deutschland, Sophie!",
+              "en": "Welcome to Germany, Sophie!"
+            }
+          ],
+          "collects": [
+            "w.verspaetung",
+            "w.gleis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-65.s.counter",
+      "type": "explore",
+      "title": "At the ticket counter or machine",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "eine Fahrkarte / ein Ticket nach ...",
+            "a ticket to ..."
+          ],
+          [
+            "einfach / hin und zurück",
+            "single / return"
+          ],
+          [
+            "erste / zweite Klasse",
+            "first / second class"
+          ],
+          [
+            "die Sitzplatzreservierung",
+            "seat reservation"
+          ],
+          [
+            "am Fenster / am Gang",
+            "by the window / on the aisle"
+          ],
+          [
+            "umsteigen",
+            "to change (trains)"
+          ],
+          [
+            "die Verbindung",
+            "connection"
+          ],
+          [
+            "die BahnCard",
+            "railcard (discount card)"
+          ],
+          [
+            "das Deutschlandticket",
+            "monthly ticket for local and regional transport"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-65.s.station",
+      "type": "explore",
+      "title": "At the station",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "der Bahnhof / Hauptbahnhof (Hbf)",
+            "station / main station"
+          ],
+          [
+            "das Gleis",
+            "platform (track)"
+          ],
+          [
+            "die Abfahrt / die Ankunft",
+            "departure / arrival"
+          ],
+          [
+            "die Verspätung",
+            "delay"
+          ],
+          [
+            "fällt aus",
+            "is cancelled"
+          ],
+          [
+            "Gleiswechsel",
+            "platform change"
+          ],
+          [
+            "der Wagen",
+            "carriage"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-65.s.verbs",
+      "type": "explore",
+      "title": "Separable travel verbs, all together",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-65.verbs.abfahren",
+            "label": "abfahren (depart)",
+            "de": "Der Zug fährt um 9 Uhr ab.",
+            "detail": "Perfekt: Der Zug ist schon abgefahren."
+          },
+          {
+            "id": "a1-65.verbs.ankommen",
+            "label": "ankommen (arrive)",
+            "de": "Wir kommen um 13 Uhr an.",
+            "detail": "Perfekt: Wir sind pünktlich angekommen."
+          },
+          {
+            "id": "a1-65.verbs.umsteigen",
+            "label": "umsteigen (change)",
+            "de": "Sie steigen in Kassel um.",
+            "detail": "Perfekt: Ich bin in Kassel umgestiegen. Instruction: Steigen Sie in Kassel um."
+          },
+          {
+            "id": "a1-65.verbs.einsteigen",
+            "label": "einsteigen (get on)",
+            "de": "Wir steigen in Wagen 7 ein.",
+            "detail": "Perfekt: Wir sind eingestiegen. Announcement: Bitte einsteigen!"
+          },
+          {
+            "id": "a1-65.verbs.aussteigen",
+            "label": "aussteigen (get off)",
+            "de": "Ich steige in München aus.",
+            "detail": "Perfekt: Ich bin ausgestiegen. Announcement: Bitte aussteigen!"
+          },
+          {
+            "id": "a1-65.verbs.rule",
+            "label": "sein, and the infinitive as a command",
+            "de": "Bitte einsteigen!",
+            "detail": "All five are movement verbs, so they use sein in the Perfekt (Lesson 45). Announcements use the infinitive as a command, just like house rules in Lesson E5."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-65.s.prepositions",
+      "type": "explore",
+      "title": "um, ab and von ... nach",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-65.prepositions.um",
+            "label": "um: at",
+            "de": "Der Zug fährt um 9:04 ab.",
+            "detail": "At 9:04."
+          },
+          {
+            "id": "a1-65.prepositions.von",
+            "label": "von ... nach: from and to",
+            "de": "Der Zug fährt von Gleis 12 / von Berlin nach München.",
+            "detail": "From platform 12 / from Berlin to Munich."
+          },
+          {
+            "id": "a1-65.prepositions.ab",
+            "label": "ab: from on",
+            "de": "Ab Montag gibt es einen neuen Fahrplan.",
+            "detail": "From Monday on there is a new timetable."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-65.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-65.more.platform",
+            "label": "Which platform?",
+            "de": "Von welchem Gleis fährt der Zug nach Hamburg?",
+            "detail": "Which platform does the train to Hamburg leave from?"
+          },
+          {
+            "id": "a1-65.more.change",
+            "label": "Changing",
+            "de": "Muss ich umsteigen?",
+            "detail": "Do I have to change?"
+          },
+          {
+            "id": "a1-65.more.seat",
+            "label": "A seat",
+            "de": "Ist dieser Platz frei?",
+            "detail": "Is this seat free?"
+          },
+          {
+            "id": "a1-65.more.missed",
+            "label": "A missed connection",
+            "de": "Ich habe meinen Anschluss verpasst.",
+            "detail": "I've missed my connection."
+          },
+          {
+            "id": "a1-65.more.conductor",
+            "label": "The conductor",
+            "de": "Die Fahrkarten, bitte!",
+            "detail": "Tickets, please!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-65.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-65.good.machines",
+            "label": "Ticket machines and the DB Navigator app",
+            "de": "Sparpreis",
+            "detail": "Cheaper and faster than the counter. Early booking gives Sparpreise (saver fares)."
+          },
+          {
+            "id": "a1-65.good.validate",
+            "label": "Validate if needed",
+            "de": "entwerten",
+            "detail": "Most long-distance tickets are valid as bought, but some local paper tickets need stamping (entwerten) before you board."
+          },
+          {
+            "id": "a1-65.good.rights",
+            "label": "Delays can mean compensation",
+            "de": "Fahrgastrechte",
+            "detail": "From 60 minutes late you can claim part of your fare back."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-65.s.cards",
+      "type": "flipCards",
+      "title": "At the station",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-65.card.1",
+          "de": "Two to Munich, please.",
+          "back": "Zweimal nach München, bitte.",
+          "wordId": "w.zweimal-nach-muenchen-bitte"
+        },
+        {
+          "id": "a1-65.card.2",
+          "de": "Single or return?",
+          "back": "Einfach oder hin und zurück?",
+          "wordId": "w.einfach-oder-hin-und-zurueck"
+        },
+        {
+          "id": "a1-65.card.3",
+          "de": "Do I have to change?",
+          "back": "Muss ich umsteigen?",
+          "wordId": "w.muss-ich-umsteigen"
+        },
+        {
+          "id": "a1-65.card.4",
+          "de": "Which platform does the train leave from?",
+          "back": "Von welchem Gleis fährt der Zug ab?",
+          "wordId": "w.von-welchem-gleis"
+        },
+        {
+          "id": "a1-65.card.5",
+          "de": "Is this seat free?",
+          "back": "Ist dieser Platz frei?",
+          "wordId": "w.ist-dieser-platz-frei"
+        },
+        {
+          "id": "a1-65.card.6",
+          "de": "The train is cancelled.",
+          "back": "Der Zug fällt aus.",
+          "wordId": "w.der-zug-faellt-aus"
+        },
+        {
+          "id": "a1-65.card.7",
+          "de": "I've missed my connection.",
+          "back": "Ich habe meinen Anschluss verpasst.",
+          "wordId": "w.ich-habe-meinen-anschluss-verpasst"
+        },
+        {
+          "id": "a1-65.card.8",
+          "de": "seat reservation",
+          "back": "die Sitzplatzreservierung",
+          "wordId": "w.sitzplatzreservierung"
+        }
+      ]
+    },
+    {
+      "id": "a1-65.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-65.mistake.1",
+          "when": "Movement verbs take sein",
+          "setup": "Maya uses haben for the train leaving.",
+          "said": {
+            "id": "a1-65.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Der Zug hat abgefahren.",
+            "en": "The train has left."
+          },
+          "reply": {
+            "id": "a1-65.mistake.1.reply",
+            "who": "extra",
+            "name": "Clerk",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Der Zug ist abgefahren. Abfahren ist Bewegung: sein.",
+            "en": "Der Zug ist abgefahren. Abfahren is movement: sein."
+          },
+          "fix": "Der Zug ist abgefahren. Movement verbs use sein."
+        },
+        {
+          "id": "a1-65.mistake.2",
+          "when": "The prefix goes to the end",
+          "setup": "Maya keeps the separable verb together.",
+          "said": {
+            "id": "a1-65.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Wir ankommen um 13 Uhr.",
+            "en": "We arrive at 13:00."
+          },
+          "reply": {
+            "id": "a1-65.mistake.2.reply",
+            "who": "extra",
+            "name": "Clerk",
+            "look": 2,
+            "mood": "neutral",
+            "de": "An kommt ans Ende: Wir kommen um 13 Uhr an.",
+            "en": "An goes to the end: Wir kommen um 13 Uhr an."
+          },
+          "fix": "Wir kommen um 13 Uhr an. A separable prefix goes to the end."
+        },
+        {
+          "id": "a1-65.mistake.3",
+          "when": "welch- needs the right ending",
+          "setup": "Sophie uses was instead of welch-.",
+          "said": {
+            "id": "a1-65.mistake.3.said",
+            "who": "sophie",
+            "mood": "neutral",
+            "de": "Von was Gleis fährt der Zug?",
+            "en": "Which platform does the train leave from?"
+          },
+          "reply": {
+            "id": "a1-65.mistake.3.reply",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Von welchem Gleis, Sophie. Von + Dativ: welchem.",
+            "en": "Von welchem Gleis, Sophie. Von + dative: welchem."
+          },
+          "fix": "Von welchem Gleis fährt der Zug ab? von + dative → welchem (Lesson 53)."
+        }
+      ]
+    },
+    {
+      "id": "a1-65.s.fact",
+      "type": "fact",
+      "title": "Poetic announcements",
+      "text": "Germany's railway announcements have their own poetic genre. The most famous is \"Wegen einer Verspätung aus vorheriger Fahrt ...\" (due to a delay on a previous journey ...). Germans complain about Deutsche Bahn endlessly, but they also love it: the Deutschlandticket lets you ride every local and regional train in the country for one monthly price."
+    },
+    {
+      "id": "a1-65.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-65.q1",
+          "q": "Translate: \"A return ticket to Hamburg, please.\"",
+          "accept": [
+            "Eine Fahrkarte nach Hamburg, hin und zurück, bitte.",
+            "Eine Fahrkarte nach Hamburg hin und zurück, bitte.",
+            "Hin und zurück nach Hamburg, bitte."
+          ],
+          "why": "Eine Fahrkarte nach Hamburg, hin und zurück, bitte."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-65.q2",
+          "q": "What does Der Zug fällt aus mean?",
+          "options": [
+            "The train is cancelled",
+            "The train is late",
+            "The train is full",
+            "The train is leaving"
+          ],
+          "answer": 0,
+          "why": "The train is cancelled."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-65.q3",
+          "q": "Fill in: Der Zug ___ um 10 Uhr ___. (abfahren)",
+          "accept": [
+            "fährt ab"
+          ],
+          "why": "fährt ... ab. Separable verb: prefix to the end; fährt has the vowel change."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-65.q4",
+          "q": "Perfekt: Ich steige in Kassel um. → Ich ...",
+          "accept": [
+            "Ich bin in Kassel umgestiegen."
+          ],
+          "why": "Ich bin in Kassel umgestiegen. sein + ge- in the middle."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-65.q5",
+          "q": "Translate: \"Which platform does the train leave from?\"",
+          "accept": [
+            "Von welchem Gleis fährt der Zug ab?",
+            "Von welchem Gleis fährt der Zug?"
+          ],
+          "why": "Von welchem Gleis fährt der Zug (ab)? von + dative → welchem."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-65.q6",
+          "q": "Translate: \"Is this seat free?\"",
+          "accept": [
+            "Ist dieser Platz frei?"
+          ],
+          "why": "Ist dieser Platz frei?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-65.q7",
+          "q": "Which helper verb does ankommen use in the Perfekt?",
+          "options": [
+            "sein, because it's movement (A to B)",
+            "haben, because it's a regular verb"
+          ],
+          "answer": 0,
+          "why": "sein, because it's movement (A → B)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-65.q8",
+          "q": "Translate: \"I've missed my connection.\"",
+          "accept": [
+            "Ich habe meinen Anschluss verpasst."
+          ],
+          "why": "Ich habe meinen Anschluss verpasst. verpassen is inseparable, no ge-."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn the four lines you need most: Eine Fahrkarte nach ..., bitte. / Einfach oder hin und zurück? / Muss ich umsteigen? / Von welchem Gleis?",
+      "revisit": "a1-65.s.counter"
+    },
+    {
+      "min": 4,
+      "text": "If 3 or 4 went wrong, review the separable verbs step. If 5, revisit welch- (Lesson 53). If 7 or 8, the Perfekt lessons (44 to 46).",
+      "revisit": "a1-65.s.verbs"
+    },
+    {
+      "min": 7,
+      "text": "You've finished A1 and can travel anywhere in Germany. Herzlichen Glückwunsch!"
+    }
+  ],
+  "task": {
+    "text": "Plan a real train trip in Germany in the DB Navigator app (set to German): find the departure time, platform and whether you need to change.",
+    "checklist": [
+      "The departure time",
+      "The platform",
+      "Whether you change"
+    ]
+  }
+}

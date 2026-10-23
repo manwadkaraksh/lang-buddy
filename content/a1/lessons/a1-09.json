@@ -1,0 +1,244 @@
+{
+  "id": "a1-09",
+  "number": "9",
+  "module": "a1-m2",
+  "title": "The verb comes second",
+  "goal": "Build correct German statements using the single most important word-order rule.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya answered how she is.",
+    "teaser": "Lena interviews Maya at lunch."
+  },
+  "words": [
+    { "id": "w.heute-koche-ich", "de": "Heute koche ich Pasta.", "en": "Today I'm cooking pasta.", "pos": "phrase" },
+    { "id": "w.morgen-gehe-ich", "de": "Morgen gehe ich ins Museum.", "en": "Tomorrow I'm going to the museum.", "pos": "phrase" },
+    { "id": "w.kommst-du-mit", "de": "Kommst du mit?", "en": "Are you coming along?", "pos": "phrase" },
+    { "id": "w.vielleicht", "de": "vielleicht", "en": "maybe", "pos": "adv" },
+    { "id": "w.am-sonntag", "de": "am Sonntag", "en": "on Sunday", "pos": "other" },
+    { "id": "w.morgen-habe-ich-zeit", "de": "Morgen habe ich Zeit.", "en": "Tomorrow I have time.", "pos": "phrase" },
+    { "id": "w.und", "de": "und", "en": "and", "pos": "other" },
+    { "id": "w.aber", "de": "aber", "en": "but", "pos": "other" },
+    { "id": "w.oder", "de": "oder", "en": "or", "pos": "other" },
+    { "id": "w.denn", "de": "denn", "en": "because (for)", "pos": "other" },
+    { "id": "w.sondern", "de": "sondern", "en": "but rather", "pos": "other" }
+  ],
+  "steps": [
+    {
+      "id": "a1-09.s.scene",
+      "type": "dialogue",
+      "title": "Jonas plans the weekend",
+      "caption": "Look at where koche, gehe, spielen and schlafe sit. Always the second slot.",
+      "moments": [
+        {
+          "id": "a1-09.scene.m1",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "Saturday morning · 11:00",
+          "lines": [
+            { "id": "a1-09.scene.m1.1", "who": "jonas", "mood": "happy", "de": "Heute koche ich Pasta.", "en": "Today I'm cooking pasta." },
+            { "id": "a1-09.scene.m1.2", "who": "maya", "mood": "happy", "de": "Super! Morgen gehe ich ins Museum.", "en": "Great! Tomorrow I'm going to the museum." }
+          ],
+          "collects": ["w.heute-koche-ich", "w.morgen-gehe-ich"]
+        },
+        {
+          "id": "a1-09.scene.m2",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "Still in the kitchen · 11:02",
+          "lines": [
+            { "id": "a1-09.scene.m2.1", "who": "jonas", "mood": "happy", "de": "Am Sonntag spielen wir Fußball im Park. Kommst du mit?", "en": "On Sunday we're playing football in the park. Are you coming?" },
+            { "id": "a1-09.scene.m2.2", "who": "maya", "mood": "neutral", "de": "Vielleicht. Am Sonntag schlafe ich lange!", "en": "Maybe. On Sunday I'm sleeping in!" }
+          ],
+          "collects": ["w.kommst-du-mit", "w.vielleicht", "w.am-sonntag"]
+        }
+      ]
+    },
+    {
+      "id": "a1-09.s.chairs",
+      "type": "explore",
+      "title": "The verb is the king of slot 2",
+      "intro": "Think of a German sentence as a row of chairs. The verb always sits in chair number 2. Whatever goes in chair 1, the verb does not move.",
+      "body": {
+        "widget": "table",
+        "columns": ["Chair 1", "Chair 2 (verb)", "The rest"],
+        "rows": [
+          ["Ich", "gehe", "heute ins Kino."],
+          ["Heute", "gehe", "ich ins Kino."],
+          ["Ins Kino", "gehe", "ich heute."]
+        ],
+        "deColumns": [0, 1, 2]
+      },
+      "fact": "All three mean \"I'm going to the cinema today\". Only the emphasis changes. When something else takes chair 1, the subject (ich) simply moves behind the verb."
+    },
+    {
+      "id": "a1-09.s.chair-one",
+      "type": "explore",
+      "title": "What can go in chair 1?",
+      "body": {
+        "widget": "table",
+        "columns": ["Type", "Example"],
+        "rows": [
+          ["The subject", "Maya wohnt in Berlin."],
+          ["A time", "Am Montag arbeite ich."],
+          ["A place", "In Berlin gibt es viele Spätis."],
+          ["An object", "Pizza esse ich gern."]
+        ],
+        "deColumns": [1]
+      }
+    },
+    {
+      "id": "a1-09.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-09.know.time-first", "label": "Germans love time first", "de": "Morgen habe ich Zeit.", "detail": "Morgen habe ich Zeit sounds more natural than Ich habe morgen Zeit in many conversations." },
+          { "id": "a1-09.know.one-idea", "label": "Chair 1 is one idea, not one word", "de": "Am Sonntagmorgen um zehn Uhr gehe ich laufen.", "detail": "Am Sonntagmorgen um zehn Uhr is all chair 1. The verb still comes right after it." },
+          { "id": "a1-09.know.free", "label": "Free words: und, aber, oder, denn, sondern", "de": "Ich bin müde, aber ich gehe zur Party.", "detail": "These connectors sit in \"chair zero\". They don't count, so the next word is still chair 1. Ich koche, und Jonas kauft ein. Ich bin müde, aber ich gehe zur Party." },
+          { "id": "a1-09.know.more", "label": "More examples", "de": "Jetzt habe ich Hunger.", "detail": "Jetzt habe ich Hunger: now I'm hungry. Im Sommer fahren wir nach Italien: in summer we're going to Italy. Kaffee trinke ich nur morgens: coffee I only drink in the morning." }
+        ]
+      }
+    },
+    {
+      "id": "a1-09.s.cards",
+      "type": "flipCards",
+      "title": "Find the chairs",
+      "prompt": "Read the sentence, find the verb, then tap the card to check.",
+      "cards": [
+        { "id": "a1-09.card.1", "de": "Heute gehe ich ins Kino.", "back": "Chair 1: Heute. Chair 2: gehe. Today I'm going to the cinema." },
+        { "id": "a1-09.card.2", "de": "Morgen habe ich Zeit.", "back": "Chair 1: Morgen. Chair 2: habe. Tomorrow I have time.", "wordId": "w.morgen-habe-ich-zeit" },
+        { "id": "a1-09.card.3", "de": "Am Montag arbeite ich.", "back": "Chair 1: Am Montag. Chair 2: arbeite. On Monday I work." },
+        { "id": "a1-09.card.4", "de": "Pizza esse ich gern.", "back": "Chair 1: Pizza (the object). Chair 2: esse. Pizza I eat gladly." },
+        { "id": "a1-09.card.5", "de": "Ich koche, und Jonas kauft ein.", "back": "und is chair zero. Then: Jonas (chair 1), kauft (chair 2).", "wordId": "w.und" },
+        { "id": "a1-09.card.6", "de": "Im Sommer fahren wir nach Italien.", "back": "Chair 1: Im Sommer. Chair 2: fahren. In summer we're going to Italy." }
+      ]
+    },
+    {
+      "id": "a1-09.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-09.mistake.1",
+          "when": "After a time word",
+          "setup": "Maya plans an evening out. In English, \"Today I go\" is fine.",
+          "said": { "id": "a1-09.mistake.1.said", "who": "maya", "mood": "happy", "de": "Heute ich gehe ins Kino.", "en": "Today I go to the cinema." },
+          "reply": { "id": "a1-09.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Heute ich gehe ...? Kommt da noch was?", "en": "Today I go ...? Is something else coming?" },
+          "fix": "After a time word the verb must come next: Heute gehe ich ins Kino. The subject moves behind the verb."
+        },
+        {
+          "id": "a1-09.mistake.2",
+          "when": "Object first",
+          "setup": "Maya starts with the pizza and forgets the verb moves up.",
+          "said": { "id": "a1-09.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Pizza ich esse gern.", "en": "Pizza I eat gladly." },
+          "reply": { "id": "a1-09.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Pizza ich esse ... Yoda, bist du das?", "en": "Pizza I eat ... Yoda, is that you?" },
+          "fix": "Whatever is in chair 1, the verb is chair 2: Pizza esse ich gern."
+        },
+        {
+          "id": "a1-09.mistake.3",
+          "when": "After aber",
+          "setup": "Maya counts aber as chair 1 and swaps the verb forward.",
+          "said": { "id": "a1-09.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich bin müde, aber gehe ich zur Party.", "en": "I'm tired, but I'm going to the party." },
+          "reply": { "id": "a1-09.mistake.3.reply", "who": "lena", "mood": "confused", "de": "Aber gehe ich? Du meinst: aber ich gehe.", "en": "But go I? You mean: but I go." },
+          "fix": "aber, und, oder, denn and sondern sit in chair zero and don't count: aber ich gehe zur Party."
+        }
+      ]
+    },
+    {
+      "id": "a1-09.s.fact",
+      "type": "fact",
+      "title": "Yoda would feel at home",
+      "text": "Yoda's English has nothing on German. Pizza esse ich gern (Pizza eat I gladly) is perfectly normal German."
+    },
+    {
+      "id": "a1-09.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-09.q1",
+          "q": "Start with Morgen: Ich arbeite morgen.",
+          "accept": ["Morgen arbeite ich."],
+          "why": "Morgen arbeite ich. The time is chair 1, the verb stays in chair 2."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-09.q2",
+          "q": "Correct it: Am Freitag wir gehen tanzen.",
+          "accept": ["Am Freitag gehen wir tanzen."],
+          "why": "Am Freitag gehen wir tanzen. The verb comes right after the time."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-09.q3",
+          "q": "Which word is in chair 2? Im Winter ist es kalt.",
+          "options": ["Im Winter", "ist", "es", "kalt"],
+          "answer": 1,
+          "why": "ist. Im Winter is all of chair 1."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-09.q4",
+          "q": "Start with Im Park: Wir spielen im Park Fußball.",
+          "accept": ["Im Park spielen wir Fußball."],
+          "why": "Im Park spielen wir Fußball."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-09.q5",
+          "q": "Does aber count as chair 1? Ich bin müde, aber ich gehe zur Party.",
+          "options": ["No, it's a free word.", "Yes, so the verb must follow it.", "Only before a time word.", "Only in questions."],
+          "answer": 0,
+          "why": "No. aber is a free word: Ich bin müde, aber ich gehe zur Party."
+        },
+        {
+          "kind": "order",
+          "id": "a1-09.q6",
+          "q": "Put in order, starting with Abends.",
+          "tokens": ["trinke", "Tee", "ich", "Abends"],
+          "answer": [3, 0, 2, 1],
+          "why": "Abends trinke ich Tee."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-09.q7",
+          "q": "Correct it: Heute Jonas kocht.",
+          "accept": ["Heute kocht Jonas."],
+          "why": "Heute kocht Jonas."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-09.q8",
+          "q": "Which sentence starts with Am Wochenende and is correct?",
+          "options": ["Am Wochenende ich schlafe lange.", "Ich am Wochenende schlafe lange.", "Am Wochenende schlafe ich lange.", "Am Wochenende lange ich schlafe."],
+          "answer": 2,
+          "why": "Am Wochenende schlafe ich lange. The verb comes straight after Am Wochenende."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Write five sentences starting with ich, then rewrite each starting with a time word. Check the verb stays in chair 2.",
+      "revisit": "a1-09.s.chairs"
+    },
+    {
+      "min": 4,
+      "text": "If 2 and 7 went wrong, you're still putting the subject before the verb after a time word. Say the chair table aloud with five different times. If 5 went wrong, review the free words.",
+      "revisit": "a1-09.s.good-to-know"
+    },
+    {
+      "min": 7,
+      "text": "You've cracked the rule that trips up most learners for months."
+    }
+  ],
+  "task": {
+    "text": "Write three sentences about tomorrow, each starting with a time.",
+    "checklist": ["Morgen ...", "Um 8 Uhr ...", "Am Abend ..."]
+  }
+}

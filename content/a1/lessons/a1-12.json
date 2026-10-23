@@ -1,0 +1,247 @@
+{
+  "id": "a1-12",
+  "number": "12",
+  "module": "a1-m2",
+  "title": "Be and have",
+  "goal": "Master the two most-used verbs in German, and the surprising places where German uses \"have\" instead of \"be\".",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya told her family about Berlin.",
+    "teaser": "Maya fights a door and loses."
+  },
+  "words": [
+    { "id": "w.sein", "de": "sein", "en": "to be", "pos": "verb", "thirdPerson": "ist" },
+    { "id": "w.haben", "de": "haben", "en": "to have", "pos": "verb", "thirdPerson": "hat" },
+    { "id": "w.ich-bin-muede", "de": "Ich bin müde.", "en": "I'm tired.", "pos": "phrase" },
+    { "id": "w.ich-habe-hunger", "de": "Ich habe Hunger.", "en": "I'm hungry.", "pos": "phrase" },
+    { "id": "w.ich-habe-durst", "de": "Ich habe Durst.", "en": "I'm thirsty.", "pos": "phrase" },
+    { "id": "w.ich-habe-angst", "de": "Ich habe Angst.", "en": "I'm scared.", "pos": "phrase" },
+    { "id": "w.ich-habe-es-eilig", "de": "Ich habe es eilig.", "en": "I'm in a hurry.", "pos": "phrase" },
+    { "id": "w.ich-habe-recht", "de": "Ich habe recht.", "en": "I'm right.", "pos": "phrase" },
+    { "id": "w.ich-habe-geburtstag", "de": "Ich habe Geburtstag.", "en": "It's my birthday.", "pos": "phrase" },
+    { "id": "w.du-bist-ein-engel", "de": "Du bist ein Engel.", "en": "You're an angel.", "pos": "phrase" },
+    { "id": "w.hast-du-zeit", "de": "Hast du Zeit?", "en": "Do you have time?", "pos": "phrase" },
+    { "id": "w.mir-ist-kalt", "de": "Mir ist kalt.", "en": "I'm cold.", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-12.s.scene",
+      "type": "dialogue",
+      "title": "Monday morning, Maya is not okay",
+      "caption": "Listen for bist, bin, habe, haben and hast. Two verbs, six forms each.",
+      "moments": [
+        {
+          "id": "a1-12.scene.m1",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "Monday morning · 7:50",
+          "lines": [
+            { "id": "a1-12.scene.m1.1", "who": "jonas", "mood": "neutral", "de": "Na? Du bist so still.", "en": "Hey? You're so quiet." },
+            { "id": "a1-12.scene.m1.2", "who": "maya", "mood": "confused", "de": "Ich bin müde. Und ich habe Hunger.", "en": "I'm tired. And I'm hungry." },
+            { "id": "a1-12.scene.m1.3", "who": "jonas", "mood": "neutral", "de": "Wir haben keine Brötchen ... aber ich habe Kaffee!", "en": "We have no rolls ... but I have coffee!" }
+          ],
+          "collects": ["w.ich-bin-muede", "w.ich-habe-hunger"]
+        },
+        {
+          "id": "a1-12.scene.m2",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "Coffee arrives · 7:52",
+          "lines": [
+            { "id": "a1-12.scene.m2.1", "who": "maya", "mood": "happy", "de": "Du bist ein Engel.", "en": "You're an angel." },
+            { "id": "a1-12.scene.m2.2", "who": "jonas", "mood": "happy", "de": "Ich weiß. Hast du heute Abend Zeit?", "en": "I know. Do you have time this evening?" },
+            { "id": "a1-12.scene.m2.3", "who": "maya", "mood": "happy", "de": "Ja, ich habe Zeit.", "en": "Yes, I have time." }
+          ],
+          "collects": ["w.du-bist-ein-engel", "w.hast-du-zeit"]
+        }
+      ]
+    },
+    {
+      "id": "a1-12.s.superstars",
+      "type": "explore",
+      "title": "Two irregular superstars",
+      "body": {
+        "widget": "table",
+        "columns": ["", "sein (to be)", "haben (to have)"],
+        "rows": [
+          ["ich", "bin", "habe"],
+          ["du", "bist", "hast"],
+          ["er / sie / es", "ist", "hat"],
+          ["wir", "sind", "haben"],
+          ["ihr", "seid", "habt"],
+          ["sie / Sie", "sind", "haben"]
+        ],
+        "deColumns": [0, 1, 2]
+      }
+    },
+    {
+      "id": "a1-12.s.has-vs-is",
+      "type": "explore",
+      "title": "Where German HAS and English IS",
+      "body": {
+        "widget": "table",
+        "columns": ["English says", "German says", "Literally"],
+        "rows": [
+          ["I'm hungry", "Ich habe Hunger", "I have hunger"],
+          ["I'm thirsty", "Ich habe Durst", "I have thirst"],
+          ["I'm scared", "Ich habe Angst", "I have fear"],
+          ["I'm in a hurry", "Ich habe es eilig", "I have it urgent"],
+          ["I'm right", "Ich habe recht", "I have right"],
+          ["It's my birthday", "Ich habe Geburtstag", "I have birthday"]
+        ],
+        "deColumns": [1]
+      }
+    },
+    {
+      "id": "a1-12.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-12.know.tricks", "label": "Memory tricks", "de": "bin, bist, ist", "detail": "bin, bist, ist rhyme with English \"been\"; sind for the plurals. haben only drops the b for du hast and er hat; everything else keeps it. ihr seid (you all are) is not seit (since): same sound, different spelling." },
+          { "id": "a1-12.know.sein", "label": "Where both languages use sein", "de": "Ich bin 28.", "detail": "Age: Ich bin 28 (Jahre alt), never Ich habe 28 Jahre. Feelings and states: Ich bin müde / glücklich / krank / nervös. Job and origin: Ich bin Designerin. Ich bin aus England." },
+          { "id": "a1-12.know.more", "label": "More examples", "de": "Habt ihr Kinder?", "detail": "Hast du ein Fahrrad? (Do you have a bike?) Wir sind spät! (We're late!) Habt ihr Kinder? (Do you guys have kids?) Das ist mein Freund. Er hat einen Hund. (That's my friend. He has a dog.)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-12.s.cards",
+      "type": "flipCards",
+      "title": "Has or is?",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        { "id": "a1-12.card.1", "de": "I'm hungry", "back": "Ich habe Hunger. German HAS hunger.", "wordId": "w.ich-habe-hunger" },
+        { "id": "a1-12.card.2", "de": "I'm thirsty", "back": "Ich habe Durst.", "wordId": "w.ich-habe-durst" },
+        { "id": "a1-12.card.3", "de": "I'm scared", "back": "Ich habe Angst.", "wordId": "w.ich-habe-angst" },
+        { "id": "a1-12.card.4", "de": "I'm in a hurry", "back": "Ich habe es eilig.", "wordId": "w.ich-habe-es-eilig" },
+        { "id": "a1-12.card.5", "de": "I'm right", "back": "Ich habe recht.", "wordId": "w.ich-habe-recht" },
+        { "id": "a1-12.card.6", "de": "It's my birthday", "back": "Ich habe Geburtstag.", "wordId": "w.ich-habe-geburtstag" },
+        { "id": "a1-12.card.7", "de": "I'm tired", "back": "Ich bin müde. Feelings use sein.", "wordId": "w.ich-bin-muede" },
+        { "id": "a1-12.card.8", "de": "I'm cold", "back": "Mir ist kalt. You'll learn why in Module 5.", "wordId": "w.mir-ist-kalt" }
+      ]
+    },
+    {
+      "id": "a1-12.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-12.mistake.1",
+          "when": "Age",
+          "setup": "Maya tells a stranger how old she is, thinking in Spanish or French.",
+          "said": { "id": "a1-12.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich habe 28 Jahre.", "en": "I have 28 years." },
+          "reply": { "id": "a1-12.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "28 Jahre? Du hast keine Jahre, du bist 28!", "en": "28 years? You don't have years, you are 28!" },
+          "fix": "Age uses sein: Ich bin 28 (Jahre alt)."
+        },
+        {
+          "id": "a1-12.mistake.2",
+          "when": "Being cold",
+          "setup": "Maya is freezing in the kitchen.",
+          "said": { "id": "a1-12.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich bin kalt.", "en": "I am cold." },
+          "reply": { "id": "a1-12.mistake.2.reply", "who": "jonas", "mood": "surprised", "de": "Du bist kalt? Wie unfreundlich!", "en": "You are cold? How unfriendly!" },
+          "fix": "Ich bin kalt means you are a cold person. Say Mir ist kalt."
+        },
+        {
+          "id": "a1-12.mistake.3",
+          "when": "Being hungry",
+          "setup": "Maya is hungry and uses sein.",
+          "said": { "id": "a1-12.mistake.3.said", "who": "maya", "mood": "confused", "de": "Ich bin Hunger.", "en": "I am hunger." },
+          "reply": { "id": "a1-12.mistake.3.reply", "who": "jonas", "mood": "confused", "de": "Du bist Hunger? Dann bin ich Kaffee.", "en": "You are hunger? Then I am coffee." },
+          "fix": "German HAS hunger: Ich habe Hunger."
+        }
+      ]
+    },
+    {
+      "id": "a1-12.s.fact",
+      "type": "fact",
+      "title": "To be, or not to be",
+      "text": "The German word for \"to be\" changes shape constantly (sein, bin, bist, ist, sind, seid, plus past forms). English \"be\" is almost as messy: be, am, are, is. Both come from the same ancient root."
+    },
+    {
+      "id": "a1-12.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-12.q1",
+          "q": "Conjugate sein for wir.",
+          "accept": ["wir sind", "sind"],
+          "why": "wir sind."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-12.q2",
+          "q": "Conjugate haben for du.",
+          "accept": ["du hast", "hast"],
+          "why": "du hast. The b drops out for du and er."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-12.q3",
+          "q": "Translate: \"I'm hungry.\"",
+          "accept": ["Ich habe Hunger."],
+          "why": "Ich habe Hunger. German has hunger."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-12.q4",
+          "q": "Correct it: Ich habe 30 Jahre alt.",
+          "accept": ["Ich bin 30 Jahre alt.", "Ich bin 30."],
+          "why": "Ich bin 30 Jahre alt. Age uses sein."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-12.q5",
+          "q": "Fill in: Ihr ___ super! (sein)",
+          "accept": ["seid"],
+          "why": "seid. Not seit, which means since."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-12.q6",
+          "q": "Fill in: Er ___ ein Auto. (haben)",
+          "accept": ["hat"],
+          "why": "hat."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-12.q7",
+          "q": "Translate: \"Do you have time?\" (du)",
+          "accept": ["Hast du Zeit?"],
+          "why": "Hast du Zeit?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-12.q8",
+          "q": "How do you say \"I'm cold\"?",
+          "accept": ["Mir ist kalt."],
+          "why": "Mir ist kalt."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Focus only on ich bin and ich habe today. Make five sentences about yourself with each.",
+      "revisit": "a1-12.s.superstars"
+    },
+    {
+      "min": 4,
+      "text": "Misses on 1, 2, 5 or 6 point to the conjugation table: write it out by hand twice. Misses on 3, 4 or 8 point to the \"HAS vs IS\" table: make flashcards of it.",
+      "revisit": "a1-12.s.has-vs-is"
+    },
+    {
+      "min": 7,
+      "text": "You've got the two verbs you'll use in nearly every sentence."
+    }
+  ],
+  "task": {
+    "text": "Tell someone (or your notebook) what you are and what you have today.",
+    "checklist": ["Three things you are", "Three things you have"]
+  }
+}

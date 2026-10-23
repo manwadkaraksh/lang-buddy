@@ -1,0 +1,257 @@
+{
+  "id": "a1-10",
+  "number": "10",
+  "module": "a1-m2",
+  "title": "Yes/no and W-questions",
+  "goal": "Ask both kinds of questions confidently.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Jonas planned the weekend in tidy sentences.",
+    "teaser": "Maya video-calls home to Mum."
+  },
+  "words": [
+    { "id": "w.wohnst-du-allein", "de": "Wohnst du allein?", "en": "Do you live alone?", "pos": "phrase" },
+    { "id": "w.mitbewohner", "de": "Mitbewohner", "en": "flatmate", "pos": "noun", "article": "der", "plural": "Mitbewohner" },
+    { "id": "w.woher-kommst-du", "de": "Woher kommst du?", "en": "Where are you from? (informal)", "pos": "phrase" },
+    { "id": "w.wo-wohnst-du", "de": "Wo wohnst du?", "en": "Where do you live? (informal)", "pos": "phrase" },
+    { "id": "w.sprichst-du-deutsch", "de": "Sprichst du Deutsch?", "en": "Do you speak German?", "pos": "phrase" },
+    { "id": "w.kennst-du", "de": "Kennst du ...?", "en": "Do you know ...? (a person or place)", "pos": "phrase" },
+    { "id": "w.wer", "de": "Wer?", "en": "Who?", "pos": "adv" },
+    { "id": "w.was", "de": "Was?", "en": "What?", "pos": "adv" },
+    { "id": "w.wo", "de": "Wo?", "en": "Where (at)?", "pos": "adv" },
+    { "id": "w.woher", "de": "Woher?", "en": "Where from?", "pos": "adv" },
+    { "id": "w.wohin", "de": "Wohin?", "en": "Where to?", "pos": "adv" },
+    { "id": "w.wann", "de": "Wann?", "en": "When?", "pos": "adv" },
+    { "id": "w.wie", "de": "Wie?", "en": "How?", "pos": "adv" },
+    { "id": "w.warum", "de": "Warum?", "en": "Why?", "pos": "adv" },
+    { "id": "w.wie-viel", "de": "Wie viel?", "en": "How much?", "pos": "adv" },
+    { "id": "w.oder-frage", "de": ", oder?", "en": "..., right? (tag question)", "pos": "other" }
+  ],
+  "steps": [
+    {
+      "id": "a1-10.s.scene",
+      "type": "dialogue",
+      "title": "Lena interviews Maya at lunch",
+      "caption": "Every line Lena says is a question. Spot where the verb sits.",
+      "moments": [
+        {
+          "id": "a1-10.scene.m1",
+          "scene": "cafe",
+          "time": "day",
+          "place": "Lunch break · 12:30",
+          "lines": [
+            { "id": "a1-10.scene.m1.1", "who": "lena", "mood": "happy", "de": "Wohnst du allein?", "en": "Do you live alone?" },
+            { "id": "a1-10.scene.m1.2", "who": "maya", "mood": "neutral", "de": "Nein, mit Jonas. Er ist mein Mitbewohner.", "en": "No, with Jonas. He's my flatmate." },
+            { "id": "a1-10.scene.m1.3", "who": "lena", "mood": "happy", "de": "Ah, und woher kommt Jonas?", "en": "Ah, and where's Jonas from?" },
+            { "id": "a1-10.scene.m1.4", "who": "maya", "mood": "neutral", "de": "Aus Hamburg.", "en": "From Hamburg." }
+          ],
+          "collects": ["w.wohnst-du-allein", "w.mitbewohner"]
+        },
+        {
+          "id": "a1-10.scene.m2",
+          "scene": "cafe",
+          "time": "day",
+          "place": "Still at lunch · 12:35",
+          "lines": [
+            { "id": "a1-10.scene.m2.1", "who": "lena", "mood": "neutral", "de": "Sprichst du mit ihm Deutsch?", "en": "Do you speak German with him?" },
+            { "id": "a1-10.scene.m2.2", "who": "maya", "mood": "happy", "de": "Ja, jeden Tag! Und wo wohnst du?", "en": "Yes, every day! And where do you live?" },
+            { "id": "a1-10.scene.m2.3", "who": "lena", "mood": "happy", "de": "In Kreuzberg. Kennst du Kreuzberg?", "en": "In Kreuzberg. Do you know Kreuzberg?" }
+          ],
+          "collects": ["w.sprichst-du-deutsch", "w.wo-wohnst-du", "w.kennst-du"]
+        }
+      ]
+    },
+    {
+      "id": "a1-10.s.yes-no",
+      "type": "explore",
+      "title": "Shape 1: yes/no questions",
+      "intro": "A yes/no question puts the verb first. No \"do\" or \"does\" needed: German just flips the verb to the front.",
+      "body": {
+        "widget": "table",
+        "columns": ["Statement", "Question"],
+        "rows": [
+          ["Du wohnst allein.", "Wohnst du allein?"],
+          ["Sie sprechen Englisch.", "Sprechen Sie Englisch?"],
+          ["Jonas kocht heute.", "Kocht Jonas heute?"]
+        ],
+        "deColumns": [0, 1]
+      },
+      "fact": "English used to do this too: \"Know you the way?\""
+    },
+    {
+      "id": "a1-10.s.w-questions",
+      "type": "explore",
+      "title": "Shape 2: W-questions",
+      "intro": "A W-question puts the W-word first and the verb second. It is just the rule from Lesson 9 again: the W-word takes chair 1, the verb takes chair 2.",
+      "body": {
+        "widget": "table",
+        "columns": ["W-word", "English", "Example"],
+        "rows": [
+          ["Wer?", "Who?", "Wer ist das?"],
+          ["Was?", "What?", "Was machst du?"],
+          ["Wo?", "Where (at)?", "Wo wohnst du?"],
+          ["Woher?", "Where from?", "Woher kommst du?"],
+          ["Wohin?", "Where to?", "Wohin gehst du?"],
+          ["Wann?", "When?", "Wann kommst du?"],
+          ["Wie?", "How?", "Wie heißt du?"],
+          ["Warum?", "Why?", "Warum lernst du Deutsch?"],
+          ["Wie viel?", "How much?", "Wie viel kostet das?"]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-10.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-10.know.arrow", "label": "Wo, woher, wohin", "de": "wo · woher · wohin", "detail": "German splits English \"where\" into three. Think of an arrow: wo is the dot where you are, woher is the arrow coming from, wohin is the arrow going to." },
+          { "id": "a1-10.know.intonation", "label": "Intonation", "de": "Hast du Zeit? ↗", "detail": "Yes/no questions go up at the end. W-questions usually go down." },
+          { "id": "a1-10.know.oder", "label": "Add oder? to a statement", "de": "Du kommst aus England, oder?", "detail": "Germans often add oder? to a statement to make it a question, like English \"right?\". Du kommst aus England, oder? means \"You're from England, right?\"." },
+          { "id": "a1-10.know.more", "label": "More examples", "de": "Wann fährt der Bus?", "detail": "Hast du Zeit? (Do you have time?) Ist das dein Fahrrad? (Is that your bike?) Wann fährt der Bus? (When does the bus leave?) Warum ist es so laut? (Why is it so loud?)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-10.s.cards",
+      "type": "flipCards",
+      "title": "Flip it into a question",
+      "prompt": "Turn each statement into a question in your head, then tap the card to check.",
+      "cards": [
+        { "id": "a1-10.card.1", "de": "Du wohnst allein.", "back": "Wohnst du allein? The verb jumps to the front.", "wordId": "w.wohnst-du-allein" },
+        { "id": "a1-10.card.2", "de": "Sie sprechen Englisch.", "back": "Sprechen Sie Englisch?" },
+        { "id": "a1-10.card.3", "de": "Jonas kocht heute.", "back": "Kocht Jonas heute?" },
+        { "id": "a1-10.card.4", "de": "Wo?", "back": "Where (at)? The dot. Wo wohnst du?", "wordId": "w.wo" },
+        { "id": "a1-10.card.5", "de": "Woher?", "back": "Where from? The arrow coming from. Woher kommst du?", "wordId": "w.woher" },
+        { "id": "a1-10.card.6", "de": "Wohin?", "back": "Where to? The arrow going to. Wohin gehst du?", "wordId": "w.wohin" },
+        { "id": "a1-10.card.7", "de": "Wer?", "back": "Who? Not \"where\". Wer ist das?", "wordId": "w.wer" },
+        { "id": "a1-10.card.8", "de": "Du bist müde, oder?", "back": "You're tired, right? oder? turns a statement into a question.", "wordId": "w.oder-frage" }
+      ]
+    },
+    {
+      "id": "a1-10.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-10.mistake.1",
+          "when": "No \"do\"",
+          "setup": "Maya builds a question the English way.",
+          "said": { "id": "a1-10.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Machst du sprechen Deutsch?", "en": "Do you speak German?" },
+          "reply": { "id": "a1-10.mistake.1.reply", "who": "lena", "mood": "confused", "de": "Machst du ... was?", "en": "Do you ... what?" },
+          "fix": "There is no German \"do\". It's simply Sprichst du Deutsch?"
+        },
+        {
+          "id": "a1-10.mistake.2",
+          "when": "Wer is not \"where\"",
+          "setup": "Maya wants to know where the station is.",
+          "said": { "id": "a1-10.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Wer ist der Bahnhof?", "en": "Who is the station?" },
+          "reply": { "id": "a1-10.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Der Bahnhof ist keine Person. Du meinst: wo?", "en": "The station isn't a person. You mean: where?" },
+          "fix": "Wer is \"who\". \"Where\" is wo: Wo ist der Bahnhof?"
+        },
+        {
+          "id": "a1-10.mistake.3",
+          "when": "Movement needs wohin",
+          "setup": "Maya asks where Jonas is going tonight.",
+          "said": { "id": "a1-10.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Wo gehst du heute Abend?", "en": "Where are you going tonight?" },
+          "reply": { "id": "a1-10.mistake.3.reply", "who": "jonas", "mood": "confused", "de": "Wo? Ich gehe ... hier? Meinst du: wohin?", "en": "Where? I go ... here? Do you mean: where to?" },
+          "fix": "Wo is where you are. If you move somewhere, use wohin: Wohin gehst du heute Abend?"
+        }
+      ]
+    },
+    {
+      "id": "a1-10.s.fact",
+      "type": "fact",
+      "title": "The oder? trick",
+      "text": "Germans often add oder? to a statement to make it a question, like English \"right?\": Du kommst aus England, oder?"
+    },
+    {
+      "id": "a1-10.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-10.q1",
+          "q": "Make a question: Du hast Hunger.",
+          "accept": ["Hast du Hunger?"],
+          "why": "Hast du Hunger? The verb goes first."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-10.q2",
+          "q": "Make a question: Lena wohnt in Kreuzberg.",
+          "accept": ["Wohnt Lena in Kreuzberg?"],
+          "why": "Wohnt Lena in Kreuzberg?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-10.q3",
+          "q": "Fill in: ___ kommst du? (Where from?)",
+          "accept": ["Woher", "Woher kommst du?"],
+          "why": "Woher. The arrow coming from."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-10.q4",
+          "q": "Fill in: ___ ist das? (Who?)",
+          "accept": ["Wer", "Wer ist das?"],
+          "why": "Wer."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-10.q5",
+          "q": "Correct it: Wo gehst du heute Abend?",
+          "accept": ["Wohin gehst du heute Abend?"],
+          "why": "Wohin gehst du heute Abend? Going somewhere needs wohin."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-10.q6",
+          "q": "Translate: \"Do you speak English?\" (du)",
+          "accept": ["Sprichst du Englisch?"],
+          "why": "Sprichst du Englisch?"
+        },
+        {
+          "kind": "order",
+          "id": "a1-10.q7",
+          "q": "Put in order to make a question.",
+          "tokens": ["du", "wann", "arbeitest"],
+          "answer": [1, 2, 0],
+          "why": "Wann arbeitest du?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-10.q8",
+          "q": "Turn into an oder? question: Du bist müde.",
+          "accept": ["Du bist müde, oder?"],
+          "why": "Du bist müde, oder?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three W-words today (wer, was, wo) and make one question with each.",
+      "revisit": "a1-10.s.w-questions"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1, 2 or 6? Practise flipping: say five statements, then flip the verb to the front. Wrong on 3, 4 or 5? The W-word table and the arrow picture are your homework.",
+      "revisit": "a1-10.s.yes-no"
+    },
+    {
+      "min": 7,
+      "text": "You can now ask almost anything."
+    }
+  ],
+  "task": {
+    "text": "Ask a German speaker three questions.",
+    "checklist": ["One yes/no question", "One question with wo", "One question with warum"]
+  }
+}

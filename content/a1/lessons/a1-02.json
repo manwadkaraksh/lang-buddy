@@ -28,7 +28,7 @@
     { "id": "w.tut-mir-leid", "de": "Tut mir leid", "en": "I'm sorry (a real apology)", "pos": "phrase" },
     { "id": "w.ja", "de": "Ja", "en": "Yes", "pos": "other" },
     { "id": "w.nein", "de": "Nein", "en": "No", "pos": "other" },
-    { "id": "w.vielleicht", "de": "Vielleicht", "en": "Maybe", "pos": "adv" },
+    { "id": "w.vielleicht", "de": "vielleicht", "en": "maybe", "pos": "adv" },
     { "id": "w.kein-problem", "de": "Kein Problem", "en": "No problem", "pos": "phrase" },
     { "id": "w.gesundheit", "de": "Gesundheit!", "en": "Bless you! (literally: health)", "pos": "phrase" }
   ],

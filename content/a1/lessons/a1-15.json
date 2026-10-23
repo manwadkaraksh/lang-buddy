@@ -1,0 +1,286 @@
+{
+  "id": "a1-15",
+  "number": "15",
+  "module": "a1-m2",
+  "title": "Verbs that change",
+  "goal": "Handle the verbs that change their vowel, which happen to be some of the most useful ones.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya sent Sophie her week.",
+    "teaser": "Maya and Jonas scroll flat ads."
+  },
+  "words": [
+    { "id": "w.nehmen", "de": "nehmen", "en": "to take", "pos": "verb", "thirdPerson": "nimmt" },
+    { "id": "w.essen", "de": "essen", "en": "to eat", "pos": "verb", "thirdPerson": "isst" },
+    { "id": "w.sprechen", "de": "sprechen", "en": "to speak", "pos": "verb", "thirdPerson": "spricht" },
+    { "id": "w.fahren", "de": "fahren", "en": "to drive / ride", "pos": "verb", "thirdPerson": "fährt" },
+    { "id": "w.schlafen", "de": "schlafen", "en": "to sleep", "pos": "verb", "thirdPerson": "schläft" },
+    { "id": "w.tragen", "de": "tragen", "en": "to wear / carry", "pos": "verb", "thirdPerson": "trägt" },
+    { "id": "w.waschen", "de": "waschen", "en": "to wash", "pos": "verb", "thirdPerson": "wäscht" },
+    { "id": "w.laufen", "de": "laufen", "en": "to run / walk", "pos": "verb", "thirdPerson": "läuft" },
+    { "id": "w.helfen", "de": "helfen", "en": "to help", "pos": "verb", "thirdPerson": "hilft" },
+    { "id": "w.geben", "de": "geben", "en": "to give", "pos": "verb", "thirdPerson": "gibt" },
+    { "id": "w.treffen", "de": "treffen", "en": "to meet", "pos": "verb", "thirdPerson": "trifft" },
+    { "id": "w.vergessen", "de": "vergessen", "en": "to forget", "pos": "verb", "thirdPerson": "vergisst" },
+    { "id": "w.lesen", "de": "lesen", "en": "to read", "pos": "verb", "thirdPerson": "liest" },
+    { "id": "w.sehen", "de": "sehen", "en": "to see", "pos": "verb", "thirdPerson": "sieht" },
+    { "id": "w.wissen", "de": "wissen", "en": "to know (a fact)", "pos": "verb", "thirdPerson": "weiß" },
+    { "id": "w.ich-weiss-nicht", "de": "Ich weiß nicht.", "en": "I don't know.", "pos": "phrase" },
+    { "id": "w.was-nimmst-du", "de": "Was nimmst du?", "en": "What are you having?", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-15.s.scene",
+      "type": "dialogue",
+      "title": "Dinner at the Döner shop",
+      "caption": "Listen for nimmst, nehme, isst and spricht. The vowel changes for du and er / sie / es.",
+      "moments": [
+        {
+          "id": "a1-15.scene.m1",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "At the Döner shop · 19:30",
+          "lines": [
+            { "id": "a1-15.scene.m1.1", "who": "jonas", "mood": "happy", "de": "Was nimmst du?", "en": "What are you having?" },
+            { "id": "a1-15.scene.m1.2", "who": "maya", "mood": "happy", "de": "Ich nehme einen Döner. Und du?", "en": "I'm having a döner. And you?" },
+            { "id": "a1-15.scene.m1.3", "who": "jonas", "mood": "neutral", "de": "Ich esse heute vegetarisch. Lena isst nie Fleisch.", "en": "I'm eating vegetarian today. Lena never eats meat." }
+          ],
+          "collects": ["w.nehmen", "w.essen", "w.was-nimmst-du"]
+        },
+        {
+          "id": "a1-15.scene.m2",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "Still at the Döner shop · 19:35",
+          "lines": [
+            { "id": "a1-15.scene.m2.1", "who": "maya", "mood": "neutral", "de": "Sprichst du Türkisch?", "en": "Do you speak Turkish?" },
+            { "id": "a1-15.scene.m2.2", "who": "jonas", "mood": "happy", "de": "Nein, aber Herr Öztürk spricht Türkisch, Deutsch und Kurdisch!", "en": "No, but Herr Öztürk speaks Turkish, German and Kurdish!" },
+            { "id": "a1-15.scene.m2.3", "who": "maya", "mood": "surprised", "de": "Wow. Und er fährt jeden Tag mit dem Fahrrad zur Arbeit.", "en": "Wow. And he cycles to work every day." }
+          ],
+          "collects": ["w.sprechen", "w.fahren"]
+        }
+      ]
+    },
+    {
+      "id": "a1-15.s.a-umlaut",
+      "type": "explore",
+      "title": "Group 1: a → ä",
+      "intro": "Some verbs change their vowel, but only for du and er / sie / es. Everyone else stays normal. Think of it as a \"du-er sandwich\": the change sits only in the middle two rows.",
+      "body": {
+        "widget": "table",
+        "columns": ["", "fahren (drive / ride)", "schlafen (sleep)"],
+        "rows": [
+          ["ich", "fahre", "schlafe"],
+          ["du", "fährst", "schläfst"],
+          ["er / sie / es", "fährt", "schläft"],
+          ["wir", "fahren", "schlafen"],
+          ["ihr", "fahrt", "schlaft"],
+          ["sie / Sie", "fahren", "schlafen"]
+        ],
+        "deColumns": [0, 1, 2]
+      },
+      "fact": "Also: tragen (wear / carry) → trägt, waschen (wash) → wäscht, laufen (run / walk) → läuft (au → äu)."
+    },
+    {
+      "id": "a1-15.s.e-i",
+      "type": "explore",
+      "title": "Group 2: e → i",
+      "body": {
+        "widget": "table",
+        "columns": ["", "sprechen (speak)", "essen (eat)", "nehmen (take)"],
+        "rows": [
+          ["ich", "spreche", "esse", "nehme"],
+          ["du", "sprichst", "isst", "nimmst"],
+          ["er / sie / es", "spricht", "isst", "nimmt"],
+          ["wir", "sprechen", "essen", "nehmen"]
+        ],
+        "deColumns": [0, 1, 2, 3]
+      },
+      "fact": "Also: helfen (help) → hilft, geben (give) → gibt, treffen (meet) → trifft, vergessen (forget) → vergisst."
+    },
+    {
+      "id": "a1-15.s.e-ie",
+      "type": "explore",
+      "title": "Group 3: e → ie",
+      "body": {
+        "widget": "table",
+        "columns": ["", "lesen (read)", "sehen (see)"],
+        "rows": [
+          ["ich", "lese", "sehe"],
+          ["du", "liest", "siehst"],
+          ["er / sie / es", "liest", "sieht"]
+        ],
+        "deColumns": [0, 1, 2]
+      }
+    },
+    {
+      "id": "a1-15.s.wissen",
+      "type": "explore",
+      "title": "The odd one out: wissen",
+      "intro": "wissen means to know a fact. Note that ich weiß and er weiß have no ending at all. Ich weiß nicht (I don't know) is one of the most useful sentences you'll ever learn.",
+      "body": {
+        "widget": "table",
+        "columns": ["", "wissen"],
+        "rows": [
+          ["ich", "weiß"],
+          ["du", "weißt"],
+          ["er / sie / es", "weiß"],
+          ["wir", "wissen"],
+          ["ihr", "wisst"],
+          ["sie / Sie", "wissen"]
+        ],
+        "deColumns": [0, 1]
+      }
+    },
+    {
+      "id": "a1-15.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-15.know.how", "label": "How to know if a verb changes", "de": "fahren, fährt", "detail": "You can't guess, but dictionaries and the app list the er form next to the verb (fahren, fährt). Learn verbs in pairs like that." },
+          { "id": "a1-15.know.more", "label": "More examples", "de": "Weißt du, wo der Bahnhof ist?", "detail": "Siehst du den Bus? (Do you see the bus?) Lena liest jeden Abend. (Lena reads every evening.) Kannst du mir helfen? Jonas hilft mir nie! (Can you help me? Jonas never helps me!) Weißt du, wo der Bahnhof ist? (Do you know where the station is?)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-15.s.cards",
+      "type": "flipCards",
+      "title": "Learn them in pairs",
+      "prompt": "Think of the er form, then tap the card to check.",
+      "cards": [
+        { "id": "a1-15.card.1", "de": "fahren", "back": "fährt. a → ä. Du fährst, er fährt.", "wordId": "w.fahren" },
+        { "id": "a1-15.card.2", "de": "schlafen", "back": "schläft. a → ä.", "wordId": "w.schlafen" },
+        { "id": "a1-15.card.3", "de": "sprechen", "back": "spricht. e → i.", "wordId": "w.sprechen" },
+        { "id": "a1-15.card.4", "de": "essen", "back": "isst. e → i. Du isst, er isst.", "wordId": "w.essen" },
+        { "id": "a1-15.card.5", "de": "nehmen", "back": "nimmt. Double m, no h: du nimmst, er nimmt.", "wordId": "w.nehmen" },
+        { "id": "a1-15.card.6", "de": "lesen", "back": "liest. e → ie. Du liest, er liest.", "wordId": "w.lesen" },
+        { "id": "a1-15.card.7", "de": "sehen", "back": "sieht. e → ie. Du siehst, er sieht.", "wordId": "w.sehen" },
+        { "id": "a1-15.card.8", "de": "Ich weiß nicht.", "back": "I don't know. wissen has no ending for ich and er.", "wordId": "w.ich-weiss-nicht" }
+      ]
+    },
+    {
+      "id": "a1-15.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-15.mistake.1",
+          "when": "Only du and er change",
+          "setup": "Maya changes the vowel for wir too.",
+          "said": { "id": "a1-15.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Wir fähren mit dem Zug.", "en": "We're travelling by train." },
+          "reply": { "id": "a1-15.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Fähren? Das sind Boote! Wir fahren.", "en": "Fähren? Those are ferries! We fahren." },
+          "fix": "The change is only for du and er / sie / es. Wir fahren is correct."
+        },
+        {
+          "id": "a1-15.mistake.2",
+          "when": "essen with du",
+          "setup": "Maya asks Jonas what he is eating.",
+          "said": { "id": "a1-15.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Du ist einen Döner.", "en": "You is a döner." },
+          "reply": { "id": "a1-15.mistake.2.reply", "who": "jonas", "mood": "surprised", "de": "Ich bin ein Döner? Nein, ich esse einen!", "en": "I am a döner? No, I eat one!" },
+          "fix": "It's du isst, with a double s. Du ist would be \"you is\"."
+        },
+        {
+          "id": "a1-15.mistake.3",
+          "when": "nehmen",
+          "setup": "Maya talks about Herr Öztürk's commute.",
+          "said": { "id": "a1-15.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Er nehmt den Bus.", "en": "He takes the bus." },
+          "reply": { "id": "a1-15.mistake.3.reply", "who": "jonas", "mood": "neutral", "de": "Nehmt? Er nimmt den Bus. Doppel-m, kein h.", "en": "Nehmt? He nimmt the bus. Double m, no h." },
+          "fix": "nehmen also changes its consonants: du nimmst, er nimmt."
+        }
+      ]
+    },
+    {
+      "id": "a1-15.s.fact",
+      "type": "fact",
+      "title": "Wheels and rails",
+      "text": "fahren covers driving, riding a bike, taking a train and even skiing (Ski fahren). If wheels or rails are involved, Germans fahren."
+    },
+    {
+      "id": "a1-15.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-15.q1",
+          "q": "Conjugate fahren for du.",
+          "accept": ["du fährst", "fährst"],
+          "why": "du fährst."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-15.q2",
+          "q": "Conjugate sprechen for er.",
+          "accept": ["er spricht", "spricht"],
+          "why": "er spricht."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-15.q3",
+          "q": "Conjugate lesen for sie (she).",
+          "accept": ["sie liest", "liest"],
+          "why": "sie liest."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-15.q4",
+          "q": "Fill in: Wir ___ (essen) um 19 Uhr.",
+          "accept": ["essen"],
+          "why": "essen. No change for wir."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-15.q5",
+          "q": "Fill in: ___ du Türkisch? (sprechen)",
+          "accept": ["Sprichst"],
+          "why": "Sprichst."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-15.q6",
+          "q": "Fill in: Er ___ (nehmen) den Bus.",
+          "accept": ["nimmt"],
+          "why": "nimmt."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-15.q7",
+          "q": "How do you say \"I don't know\"?",
+          "accept": ["Ich weiß nicht."],
+          "why": "Ich weiß nicht."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-15.q8",
+          "q": "Correct it: Jonas schlaft lange.",
+          "accept": ["Jonas schläft lange."],
+          "why": "Jonas schläft lange."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Master just three verbs today: fahren, sprechen, lesen. One per group.",
+      "revisit": "a1-15.s.a-umlaut"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 4? You changed a vowel where you shouldn't: remember the du-er sandwich. Wrong on 1, 2, 3, 5, 6 or 8? Learn the three groups as three little families.",
+      "revisit": "a1-15.s.e-i"
+    },
+    {
+      "min": 7,
+      "text": "Module 2 complete. You can build correct sentences with any verb."
+    }
+  ],
+  "task": {
+    "text": "Describe three people you know with a changing verb each.",
+    "checklist": ["Meine Mutter liest ...", "Mein Freund fährt ...", "Mein Kollege spricht ..."]
+  }
+}

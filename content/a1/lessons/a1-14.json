@@ -1,0 +1,273 @@
+{
+  "id": "a1-14",
+  "number": "14",
+  "module": "a1-m2",
+  "title": "Everyday actions",
+  "goal": "Describe your week using the most common regular verbs, and learn that German present tense does triple duty.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya learned verb endings the hard way.",
+    "teaser": "Dinner at the Döner shop gets complicated."
+  },
+  "words": [
+    { "id": "w.wohnen", "de": "wohnen", "en": "to live (somewhere)", "pos": "verb", "thirdPerson": "wohnt" },
+    { "id": "w.arbeiten", "de": "arbeiten", "en": "to work", "pos": "verb", "thirdPerson": "arbeitet" },
+    { "id": "w.lernen", "de": "lernen", "en": "to learn / study", "pos": "verb", "thirdPerson": "lernt" },
+    { "id": "w.machen", "de": "machen", "en": "to do / make", "pos": "verb", "thirdPerson": "macht" },
+    { "id": "w.kaufen", "de": "kaufen", "en": "to buy", "pos": "verb", "thirdPerson": "kauft" },
+    { "id": "w.kochen", "de": "kochen", "en": "to cook", "pos": "verb", "thirdPerson": "kocht" },
+    { "id": "w.spielen", "de": "spielen", "en": "to play", "pos": "verb", "thirdPerson": "spielt" },
+    { "id": "w.hoeren", "de": "hören", "en": "to hear / listen to", "pos": "verb", "thirdPerson": "hört" },
+    { "id": "w.trinken", "de": "trinken", "en": "to drink", "pos": "verb", "thirdPerson": "trinkt" },
+    { "id": "w.gehen", "de": "gehen", "en": "to go (on foot)", "pos": "verb", "thirdPerson": "geht" },
+    { "id": "w.kommen", "de": "kommen", "en": "to come", "pos": "verb", "thirdPerson": "kommt" },
+    { "id": "w.brauchen", "de": "brauchen", "en": "to need", "pos": "verb", "thirdPerson": "braucht" },
+    { "id": "w.suchen", "de": "suchen", "en": "to look for", "pos": "verb", "thirdPerson": "sucht" },
+    { "id": "w.bezahlen", "de": "bezahlen", "en": "to pay", "pos": "verb", "thirdPerson": "bezahlt" },
+    { "id": "w.fragen", "de": "fragen", "en": "to ask", "pos": "verb", "thirdPerson": "fragt" },
+    { "id": "w.leben", "de": "leben", "en": "to live (be alive)", "pos": "verb", "thirdPerson": "lebt" },
+    { "id": "w.was-machst-du-so", "de": "Was machst du so?", "en": "What are you up to?", "pos": "phrase" }
+  ],
+  "steps": [
+    { "id": "a1-14.s.cast", "type": "cast", "title": "Meet Sophie" },
+    {
+      "id": "a1-14.s.scene",
+      "type": "dialogue",
+      "title": "Maya's week in a voice note to her sister",
+      "caption": "Maya talks to Sophie. You only hear Maya's side. Spot the verbs: all of them follow the e, st, t, en, t, en pattern.",
+      "moments": [
+        {
+          "id": "a1-14.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Hi, Sophie! · 21:30",
+          "lines": [
+            { "id": "a1-14.scene.m1.1", "who": "maya", "mood": "happy", "stage": "(recording a voice note)", "de": "Hi Sophie! Also, ich arbeite von Montag bis Freitag.", "en": "Hi Sophie! So, I work Monday to Friday." },
+            { "id": "a1-14.scene.m1.2", "who": "maya", "mood": "neutral", "de": "Abends lerne ich Deutsch.", "en": "In the evenings I study German." }
+          ],
+          "collects": ["w.arbeiten", "w.lernen"]
+        },
+        {
+          "id": "a1-14.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The week · 21:31",
+          "lines": [
+            { "id": "a1-14.scene.m2.1", "who": "maya", "mood": "happy", "de": "Jonas kocht fast jeden Tag, ich kaufe ein.", "en": "Jonas cooks almost every day, I do the shopping." },
+            { "id": "a1-14.scene.m2.2", "who": "maya", "mood": "happy", "de": "Am Wochenende spielen wir manchmal Tischtennis im Park.", "en": "At the weekend we sometimes play table tennis in the park." },
+            { "id": "a1-14.scene.m2.3", "who": "maya", "mood": "happy", "de": "Und du? Was machst du so?", "en": "And you? What are you up to?" }
+          ],
+          "collects": ["w.kochen", "w.kaufen", "w.spielen", "w.was-machst-du-so"]
+        }
+      ]
+    },
+    {
+      "id": "a1-14.s.verbs-1",
+      "type": "explore",
+      "title": "15 verbs you'll use every day (1 of 2)",
+      "intro": "All of these follow the \"e, st, t, en, t, en\" pattern from Lesson 13.",
+      "body": {
+        "widget": "table",
+        "columns": ["Verb", "English", "Example"],
+        "rows": [
+          ["wohnen", "to live (somewhere)", "Ich wohne in Berlin."],
+          ["arbeiten", "to work", "Sie arbeitet im Büro."],
+          ["lernen", "to learn / study", "Wir lernen Deutsch."],
+          ["machen", "to do / make", "Was machst du?"],
+          ["kaufen", "to buy", "Er kauft Brot."],
+          ["kochen", "to cook", "Ich koche heute."],
+          ["spielen", "to play", "Spielst du Gitarre?"],
+          ["hören", "to hear / listen to", "Wir hören Musik."]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-14.s.verbs-2",
+      "type": "explore",
+      "title": "15 verbs you'll use every day (2 of 2)",
+      "body": {
+        "widget": "table",
+        "columns": ["Verb", "English", "Example"],
+        "rows": [
+          ["trinken", "to drink", "Trinkst du Kaffee?"],
+          ["gehen", "to go (on foot)", "Ich gehe nach Hause."],
+          ["kommen", "to come", "Kommst du mit?"],
+          ["brauchen", "to need", "Ich brauche Hilfe."],
+          ["suchen", "to look for", "Sie sucht eine Wohnung."],
+          ["bezahlen", "to pay", "Ich bezahle mit Karte."],
+          ["fragen", "to ask", "Frag doch Lena!"]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-14.s.one-tense",
+      "type": "explore",
+      "title": "One tense, three English meanings",
+      "intro": "German present tense covers all of these. There is no -ing form in German, so don't hunt for one.",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English options"],
+        "rows": [
+          ["Ich koche.", "I cook. / I'm cooking. / I do cook."],
+          ["Ich koche morgen.", "I'm cooking tomorrow. / I'll cook tomorrow."]
+        ],
+        "deColumns": [0]
+      },
+      "fact": "For plans, just add a time word: Morgen arbeite ich nicht means \"I'm not working tomorrow\"."
+    },
+    {
+      "id": "a1-14.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-14.know.live", "label": "\"Live\" has two verbs", "de": "wohnen · leben", "detail": "wohnen is to live at an address: Ich wohne in Kreuzberg. leben is to be alive, or to live in a broader sense: Ich lebe gern in Deutschland. For your address, always wohnen." },
+          { "id": "a1-14.know.more", "label": "More examples", "de": "Was machst du heute Abend?", "detail": "Was machst du heute Abend? Ich koche und höre Musik. Wir brauchen Milch. Kaufst du Milch? Lena sucht ihren Schlüssel. (Lena is looking for her key.)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-14.s.cards",
+      "type": "flipCards",
+      "title": "Everyday verbs",
+      "prompt": "Think of the meaning and an example, then tap the card to check.",
+      "cards": [
+        { "id": "a1-14.card.1", "de": "arbeiten", "back": "To work. Sie arbeitet im Büro.", "wordId": "w.arbeiten" },
+        { "id": "a1-14.card.2", "de": "kaufen", "back": "To buy. Er kauft Brot.", "wordId": "w.kaufen" },
+        { "id": "a1-14.card.3", "de": "kochen", "back": "To cook. Ich koche heute.", "wordId": "w.kochen" },
+        { "id": "a1-14.card.4", "de": "brauchen", "back": "To need. Ich brauche Hilfe.", "wordId": "w.brauchen" },
+        { "id": "a1-14.card.5", "de": "suchen", "back": "To look for. Sie sucht eine Wohnung.", "wordId": "w.suchen" },
+        { "id": "a1-14.card.6", "de": "bezahlen", "back": "To pay. Ich bezahle mit Karte.", "wordId": "w.bezahlen" },
+        { "id": "a1-14.card.7", "de": "Ich koche.", "back": "I cook. / I'm cooking. / I do cook. One German sentence, three English ones." },
+        { "id": "a1-14.card.8", "de": "wohnen oder leben?", "back": "For your address, wohnen. leben is for being alive.", "wordId": "w.wohnen" }
+      ]
+    },
+    {
+      "id": "a1-14.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-14.mistake.1",
+          "when": "No -ing form",
+          "setup": "Jonas asks what Maya is doing. She translates \"I am cooking\" word for word.",
+          "said": { "id": "a1-14.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich bin kochen.", "en": "I am cooking." },
+          "reply": { "id": "a1-14.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Du bist kochen? Du kochst, Maya!", "en": "You are cooking? You cook, Maya!" },
+          "fix": "\"I am cooking\" is just Ich koche. German has no -ing form."
+        },
+        {
+          "id": "a1-14.mistake.2",
+          "when": "Near plans",
+          "setup": "Maya talks about tomorrow in the future tense.",
+          "said": { "id": "a1-14.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich werde morgen arbeiten.", "en": "I will work tomorrow." },
+          "reply": { "id": "a1-14.mistake.2.reply", "who": "lena", "mood": "neutral", "de": "Richtig, aber so schwer! Sag einfach: Morgen arbeite ich.", "en": "Correct, but so heavy! Just say: Morgen arbeite ich." },
+          "fix": "Ich werde morgen arbeiten is correct but heavy. For near plans, Germans use the present: Morgen arbeite ich."
+        },
+        {
+          "id": "a1-14.mistake.3",
+          "when": "Your address",
+          "setup": "Maya tells Frau Schulz where she lives.",
+          "said": { "id": "a1-14.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich lebe in Kreuzberg.", "en": "I live in Kreuzberg." },
+          "reply": { "id": "a1-14.mistake.3.reply", "who": "schulz", "mood": "neutral", "de": "Maya, du wohnst in Kreuzberg. Leben ist größer.", "en": "Maya, you wohnen in Kreuzberg. Leben is bigger." },
+          "fix": "For your address, always wohnen: Ich wohne in Kreuzberg."
+        }
+      ]
+    },
+    {
+      "id": "a1-14.s.fact",
+      "type": "fact",
+      "title": "At the cooking",
+      "text": "German has no word for \"-ing\" continuous forms, but people sometimes say Ich bin am Kochen (I'm at the cooking) in casual speech, especially in the west."
+    },
+    {
+      "id": "a1-14.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-14.q1",
+          "q": "Translate: \"I'm cooking.\"",
+          "accept": ["Ich koche."],
+          "why": "Ich koche. There is no -ing form."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-14.q2",
+          "q": "Translate: \"We're playing football tomorrow.\"",
+          "accept": ["Morgen spielen wir Fußball.", "Wir spielen morgen Fußball."],
+          "why": "Morgen spielen wir Fußball. (or Wir spielen morgen Fußball.)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-14.q3",
+          "q": "Fill in: ___ du Kaffee? (trinken)",
+          "accept": ["Trinkst"],
+          "why": "Trinkst."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-14.q4",
+          "q": "Which verb do you use for your address?",
+          "options": ["wohnen", "leben"],
+          "answer": 0,
+          "why": "wohnen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-14.q5",
+          "q": "Fill in: Sie (she) ___ eine Wohnung. (suchen)",
+          "accept": ["sucht"],
+          "why": "sucht."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-14.q6",
+          "q": "Correct it: Ich bin arbeiten heute.",
+          "accept": ["Heute arbeite ich.", "Ich arbeite heute."],
+          "why": "Heute arbeite ich. (or Ich arbeite heute.)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-14.q7",
+          "q": "Fill in: Ich ___ mit Karte. (bezahlen)",
+          "accept": ["bezahle"],
+          "why": "bezahle."
+        },
+        {
+          "kind": "order",
+          "id": "a1-14.q8",
+          "q": "Build a sentence about your week, starting with Abends.",
+          "tokens": ["ich", "Deutsch", "Abends", "lerne"],
+          "answer": [2, 3, 0, 1],
+          "why": "Abends lerne ich Deutsch. The verb is in position 2 and has the right ending."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Pick five verbs from the table and write one true sentence about yourself with each.",
+      "revisit": "a1-14.s.verbs-1"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1, 2 or 6? The \"one tense, three meanings\" section is key: there's no bin ...-ing. Wrong on 3, 5 or 7? Review Lesson 13's endings.",
+      "revisit": "a1-14.s.one-tense"
+    },
+    {
+      "min": 7,
+      "text": "You can describe a normal week. That's real conversation material."
+    }
+  ],
+  "task": {
+    "text": "Record a 30-second voice note about your week, like Maya's.",
+    "checklist": ["Say what you do on weekdays", "Say what you do at the weekend", "Ask one question"]
+  }
+}

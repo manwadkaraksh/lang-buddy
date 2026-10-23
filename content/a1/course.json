@@ -26,7 +26,15 @@
       "subtitle": "Build simple sentences and questions",
       "description": "Talk about where you live, where you work and what you do on a weekday. By the end you can build simple statements and questions and conjugate common verbs.",
       "task": "Write five sentences about your week.",
-      "lessonIds": []
+      "lessonIds": [
+        "a1-09",
+        "a1-10",
+        "a1-11",
+        "a1-12",
+        "a1-13",
+        "a1-14",
+        "a1-15"
+      ]
     },
     {
       "id": "a1-m3",

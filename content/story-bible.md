@@ -26,11 +26,13 @@ Walk-ons (the `extra` speaker, named per line, never in *Meet the cast*): Seller
 | stairwell | Frau Schulz, the post, house rules, weather chat |
 | spaeti | Herr Öztürk's corner shop |
 | office | Work, lunch, the office kitchen, Lena |
-| street | Streets, directions, taxis, the airport pick-up |
+| street | Streets, directions, the taxi rank at the airport |
 | ubahn | U-Bahn platform and train, ticket inspection, announcements |
 | bedroom | Maya's room: getting up, phoning in sick |
-| bakery | Bakery, ice cream shop, department store |
+| bakery | Bakery, ice cream shop |
 | supermarket | The supermarket: shopping list, aisles, Pfand, checkout |
+| department-store | The Kaufhaus clothes floor: coats, sizes, the changing room |
+| taxi | Inside a taxi: the airport ride, paying and tipping |
 | cafe | Language café, cafés, ice cream shop, drinks |
 | waiting-room | Bürgeramt, doctor, pharmacy, bank, post office, gym desk |
 | park | Mauerpark, yoga, walks |
@@ -120,9 +122,9 @@ Previously and teaser are each one line; a lesson's teaser matches the next less
 | 50 | Let's meet up! | Maya made small talk. | Maya plans a housewarming party. |
 | 51 | You're invited! | Maya and Lena fixed a date. | Maya shows Jonas her new decor. |
 | 52 | I like it! | Maya sent invitations. | Maya and Sophie pick a present for Mum. |
-| 53 | Which one? | Jonas liked the decor. | Maya and Sophie browse Mauerpark. |
+| 53 | Which one? | Jonas liked the decor. | Maya and Jonas browse Mauerpark. |
 | 54 | This one! | Maya chose a present. | Maya needs a winter coat. |
-| 55 | Shopping for clothes | Maya bargained for Mum's gift. | Sophie arrives at the airport. |
+| 55 | Shopping for clothes | Maya haggled at the flea market. | Sophie arrives at the airport. |
 | 56 | Taxi! | Maya bought a coat. | Jonas and Maya argue about chores. |
 | 57 | Always, often, never | Sophie arrived in Berlin. | Maya calls the internet company. |
 | 58 | On the phone | Maya and Jonas made a chore rota. | Maya's back hurts. |

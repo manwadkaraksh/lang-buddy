@@ -1,0 +1,761 @@
+{
+  "id": "a1-57",
+  "number": "57",
+  "module": "a1-m8",
+  "title": "Always, often, never",
+  "goal": "Say how often and when you do things, and put those words in the right place.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Sophie arrived in Berlin.",
+    "teaser": "Maya calls the internet company."
+  },
+  "words": [
+    {
+      "id": "w.immer",
+      "de": "immer",
+      "en": "always",
+      "pos": "adv"
+    },
+    {
+      "id": "w.fast-immer",
+      "de": "fast immer",
+      "en": "almost always",
+      "pos": "adv"
+    },
+    {
+      "id": "w.meistens",
+      "de": "meistens",
+      "en": "usually",
+      "pos": "adv"
+    },
+    {
+      "id": "w.oft",
+      "de": "oft",
+      "en": "often",
+      "pos": "adv"
+    },
+    {
+      "id": "w.manchmal",
+      "de": "manchmal",
+      "en": "sometimes",
+      "pos": "adv"
+    },
+    {
+      "id": "w.selten",
+      "de": "selten",
+      "en": "rarely",
+      "pos": "adv"
+    },
+    {
+      "id": "w.fast-nie",
+      "de": "fast nie",
+      "en": "hardly ever",
+      "pos": "adv"
+    },
+    {
+      "id": "w.nie",
+      "de": "nie",
+      "en": "never",
+      "pos": "adv"
+    },
+    {
+      "id": "w.jeden-tag",
+      "de": "jeden Tag",
+      "en": "every day",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.jeden-abend",
+      "de": "jeden Abend",
+      "en": "every evening",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.einmal-pro-woche",
+      "de": "einmal pro Woche",
+      "en": "once a week",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.montags",
+      "de": "montags",
+      "en": "on Mondays",
+      "pos": "adv"
+    },
+    {
+      "id": "w.schon",
+      "de": "schon",
+      "en": "already",
+      "pos": "adv"
+    },
+    {
+      "id": "w.noch-nicht",
+      "de": "noch nicht",
+      "en": "not yet",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.jetzt",
+      "de": "jetzt",
+      "en": "now",
+      "pos": "adv"
+    },
+    {
+      "id": "w.sofort",
+      "de": "sofort",
+      "en": "immediately",
+      "pos": "adv"
+    },
+    {
+      "id": "w.gleich",
+      "de": "gleich",
+      "en": "in a moment",
+      "pos": "adv"
+    },
+    {
+      "id": "w.bald",
+      "de": "bald",
+      "en": "soon",
+      "pos": "adv"
+    },
+    {
+      "id": "w.spaeter",
+      "de": "später",
+      "en": "later",
+      "pos": "adv"
+    },
+    {
+      "id": "w.muell",
+      "de": "Müll",
+      "en": "rubbish",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.putzen",
+      "de": "putzen",
+      "en": "to clean",
+      "pos": "verb",
+      "thirdPerson": "putzt"
+    },
+    {
+      "id": "w.spuelen",
+      "de": "spülen",
+      "en": "to wash up",
+      "pos": "verb",
+      "thirdPerson": "spült"
+    },
+    {
+      "id": "w.aufraeumen",
+      "de": "aufräumen",
+      "en": "to tidy up",
+      "pos": "verb",
+      "thirdPerson": "räumt auf"
+    },
+    {
+      "id": "w.versprochen",
+      "de": "Versprochen!",
+      "en": "Promise!",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-57.s.scene",
+      "type": "dialogue",
+      "title": "Jonas and Maya argue about the flat chores",
+      "caption": "Count the frequency words. They carry the whole argument.",
+      "moments": [
+        {
+          "id": "a1-57.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Never, sometimes, always",
+          "lines": [
+            {
+              "id": "a1-57.scene.m1.1",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Jonas, du räumst nie die Küche auf!",
+              "en": "Jonas, you never tidy the kitchen!"
+            },
+            {
+              "id": "a1-57.scene.m1.2",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Das stimmt nicht! Ich räume manchmal auf.",
+              "en": "That's not true! I sometimes tidy up."
+            },
+            {
+              "id": "a1-57.scene.m1.3",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Manchmal? Ich putze immer! Und ich gehe jeden Tag einkaufen.",
+              "en": "Sometimes? I always clean! And I go shopping every day."
+            },
+            {
+              "id": "a1-57.scene.m1.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Ich bringe oft den Müll runter!",
+              "en": "I often take the rubbish down!"
+            }
+          ],
+          "collects": [
+            "w.nie",
+            "w.manchmal",
+            "w.immer",
+            "w.putzen",
+            "w.jeden-tag",
+            "w.oft",
+            "w.muell"
+          ]
+        },
+        {
+          "id": "a1-57.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The promise",
+          "lines": [
+            {
+              "id": "a1-57.scene.m2.1",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Einmal pro Woche ist nicht \"oft\".",
+              "en": "Once a week isn't \"often\"."
+            },
+            {
+              "id": "a1-57.scene.m2.2",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Okay, okay. Ab morgen spüle ich jeden Abend. Versprochen!",
+              "en": "OK, OK. From tomorrow I'll wash up every evening. Promise!"
+            },
+            {
+              "id": "a1-57.scene.m2.3",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Das sagst du immer.",
+              "en": "You always say that."
+            },
+            {
+              "id": "a1-57.scene.m2.4",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Und dieses Mal meine ich es ernst.",
+              "en": "And this time I mean it."
+            }
+          ],
+          "collects": [
+            "w.einmal-pro-woche",
+            "w.spuelen",
+            "w.jeden-abend",
+            "w.versprochen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-57.s.ladder",
+      "type": "explore",
+      "title": "The frequency ladder",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English",
+          "%"
+        ],
+        "rows": [
+          [
+            "immer",
+            "always",
+            "100%"
+          ],
+          [
+            "fast immer",
+            "almost always",
+            "90%"
+          ],
+          [
+            "meistens",
+            "usually",
+            "80%"
+          ],
+          [
+            "oft",
+            "often",
+            "70%"
+          ],
+          [
+            "manchmal",
+            "sometimes",
+            "40%"
+          ],
+          [
+            "selten",
+            "rarely",
+            "15%"
+          ],
+          [
+            "fast nie",
+            "hardly ever",
+            "5%"
+          ],
+          [
+            "nie",
+            "never",
+            "0%"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-57.s.repeat",
+      "type": "explore",
+      "title": "Repetition phrases",
+      "intro": "jed- takes the same endings as dies- (Lesson 54): jeden Tag (der), jede Woche (die), jedes Jahr (das). They are in the accusative because they are time phrases.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "jeden Tag / Morgen / Abend",
+            "every day / morning / evening"
+          ],
+          [
+            "jede Woche",
+            "every week"
+          ],
+          [
+            "jedes Jahr",
+            "every year"
+          ],
+          [
+            "einmal / zweimal pro Woche",
+            "once / twice a week"
+          ],
+          [
+            "montags, abends, morgens",
+            "on Mondays, in the evenings, in the mornings"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-57.s.order",
+      "type": "explore",
+      "title": "Where does the time word go?",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-57.order.after",
+            "label": "1. After the verb, the normal place",
+            "de": "Ich trinke oft Kaffee. Er kommt nie pünktlich.",
+            "detail": "This is where frequency words usually sit."
+          },
+          {
+            "id": "a1-57.order.first",
+            "label": "2. In position 1 for emphasis",
+            "de": "Manchmal trinke ich Tee. Jeden Tag gehe ich einkaufen.",
+            "detail": "Then the verb and the subject swap (V2)."
+          },
+          {
+            "id": "a1-57.order.tekamolo",
+            "label": "3. Time before place",
+            "de": "Ich gehe jeden Tag ins Büro.",
+            "detail": "TeKaMoLo, Lesson 50. Ich gehe ins Büro jeden Tag is understood but less natural."
+          },
+          {
+            "id": "a1-57.order.bracket",
+            "label": "4. In the Perfekt or with modals, the time word stays inside the bracket",
+            "de": "Ich habe gestern viel gearbeitet. Ich kann heute nicht kommen.",
+            "detail": "The time word sits between the helper and the participle or infinitive."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-57.s.sequence",
+      "type": "explore",
+      "title": "Time sequence words",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "zuerst",
+            "first"
+          ],
+          [
+            "dann / danach",
+            "then / after that"
+          ],
+          [
+            "später",
+            "later"
+          ],
+          [
+            "sofort / gleich",
+            "immediately / in a moment"
+          ],
+          [
+            "schon",
+            "already"
+          ],
+          [
+            "noch nicht",
+            "not yet"
+          ],
+          [
+            "bald",
+            "soon"
+          ],
+          [
+            "jetzt",
+            "now"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-57.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-57.more.gym",
+            "label": "Twice a week",
+            "de": "Ich gehe zweimal pro Woche ins Fitnessstudio.",
+            "detail": "I go to the gym twice a week."
+          },
+          {
+            "id": "a1-57.more.mondays",
+            "label": "On Mondays",
+            "de": "Montags habe ich Deutschkurs.",
+            "detail": "I have German class on Mondays."
+          },
+          {
+            "id": "a1-57.more.oeztuerk",
+            "label": "Herr Öztürk",
+            "de": "Herr Öztürk arbeitet fast immer.",
+            "detail": "Herr Öztürk almost always works."
+          },
+          {
+            "id": "a1-57.more.schulz",
+            "label": "Frau Schulz",
+            "de": "Frau Schulz kommt nie zu spät.",
+            "detail": "Frau Schulz is never late."
+          },
+          {
+            "id": "a1-57.more.done",
+            "label": "Already or not yet",
+            "de": "Bist du schon fertig? Nein, noch nicht.",
+            "detail": "Are you done already? No, not yet."
+          },
+          {
+            "id": "a1-57.more.coming",
+            "label": "In a moment",
+            "de": "Ich komme gleich!",
+            "detail": "I'll be right there!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-57.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-57.good.gleich",
+            "label": "gleich can be elastic",
+            "de": "Ich komme gleich.",
+            "detail": "From a waiter it might mean 30 seconds or 10 minutes."
+          },
+          {
+            "id": "a1-57.good.montags",
+            "label": "montags with a small letter and -s",
+            "de": "montags / am Montag",
+            "detail": "montags means every Monday. am Montag means this Monday."
+          },
+          {
+            "id": "a1-57.good.nie",
+            "label": "nie or nicht",
+            "de": "Ich trinke nie Alkohol. Ich trinke heute nicht.",
+            "detail": "nie means never, nicht means not. The first is never, the second is not today."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-57.s.cards",
+      "type": "flipCards",
+      "title": "How often?",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-57.card.1",
+          "de": "You never tidy up!",
+          "back": "Du räumst nie auf!",
+          "wordId": "w.nie"
+        },
+        {
+          "id": "a1-57.card.2",
+          "de": "I sometimes tidy up.",
+          "back": "Ich räume manchmal auf.",
+          "wordId": "w.manchmal"
+        },
+        {
+          "id": "a1-57.card.3",
+          "de": "I always clean.",
+          "back": "Ich putze immer.",
+          "wordId": "w.immer"
+        },
+        {
+          "id": "a1-57.card.4",
+          "de": "every day",
+          "back": "jeden Tag",
+          "wordId": "w.jeden-tag"
+        },
+        {
+          "id": "a1-57.card.5",
+          "de": "once a week",
+          "back": "einmal pro Woche",
+          "wordId": "w.einmal-pro-woche"
+        },
+        {
+          "id": "a1-57.card.6",
+          "de": "on Mondays",
+          "back": "montags",
+          "wordId": "w.montags"
+        },
+        {
+          "id": "a1-57.card.7",
+          "de": "Not yet.",
+          "back": "Noch nicht.",
+          "wordId": "w.noch-nicht"
+        },
+        {
+          "id": "a1-57.card.8",
+          "de": "I'll be right there!",
+          "back": "Ich komme gleich!",
+          "wordId": "w.gleich"
+        }
+      ]
+    },
+    {
+      "id": "a1-57.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-57.mistake.1",
+          "when": "Verb second after the time word",
+          "setup": "Maya keeps the subject before the verb after manchmal.",
+          "said": {
+            "id": "a1-57.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Manchmal ich trinke Tee.",
+            "en": "Sometimes I drink tea."
+          },
+          "reply": {
+            "id": "a1-57.mistake.1.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Manchmal trinke ich Tee. Das Verb ist immer auf Platz zwei.",
+            "en": "Manchmal trinke ich Tee. The verb is always in position two."
+          },
+          "fix": "Manchmal trinke ich Tee. With the time word in position 1, the verb is second and the subject follows."
+        },
+        {
+          "id": "a1-57.mistake.2",
+          "when": "jed- needs the right ending",
+          "setup": "Maya uses the wrong ending on jed-.",
+          "said": {
+            "id": "a1-57.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich gehe jede Tag einkaufen.",
+            "en": "I go shopping every day."
+          },
+          "reply": {
+            "id": "a1-57.mistake.2.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Der Tag, also jeden Tag, mit -en.",
+            "en": "Der Tag, so jeden Tag, with -en."
+          },
+          "fix": "jeden Tag. der Tag in the accusative: den → jeden. jede Woche, jedes Jahr."
+        },
+        {
+          "id": "a1-57.mistake.3",
+          "when": "montags or am Montag, not both",
+          "setup": "Maya mixes the two forms.",
+          "said": {
+            "id": "a1-57.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich habe Deutschkurs am Montags.",
+            "en": "I have German class on Mondays."
+          },
+          "reply": {
+            "id": "a1-57.mistake.3.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Montags, ohne am. Oder: am Montag.",
+            "en": "Montags, without am. Or: am Montag."
+          },
+          "fix": "montags (every Monday) or am Montag (this Monday), never am montags."
+        }
+      ]
+    },
+    {
+      "id": "a1-57.s.fact",
+      "type": "fact",
+      "title": "On time, almost",
+      "text": "Germans are often stereotyped as immer pünktlich. Deutsche Bahn trains, however, are another story: long-distance trains are often late, and Germans joke about it constantly. That makes Der Zug hat mal wieder Verspätung (the train is late again) a great small-talk line."
+    },
+    {
+      "id": "a1-57.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "order",
+          "id": "a1-57.q1",
+          "q": "Put on the ladder from most to least: selten, immer, manchmal, oft, nie.",
+          "tokens": [
+            "selten",
+            "immer",
+            "manchmal",
+            "oft",
+            "nie"
+          ],
+          "answer": [
+            1,
+            3,
+            2,
+            0,
+            4
+          ],
+          "why": "immer, oft, manchmal, selten, nie."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-57.q2",
+          "q": "Translate: \"I sometimes drink tea.\"",
+          "accept": [
+            "Ich trinke manchmal Tee."
+          ],
+          "why": "Ich trinke manchmal Tee. The adverb comes after the verb."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-57.q3",
+          "q": "Start with Manchmal: Ich trinke Tee.",
+          "accept": [
+            "Manchmal trinke ich Tee."
+          ],
+          "why": "Manchmal trinke ich Tee. V2: verb second, subject third."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-57.q4",
+          "q": "Fill in: ___ Woche gehe ich schwimmen. (every, die Woche)",
+          "accept": [
+            "Jede"
+          ],
+          "why": "Jede. die Woche → jede."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-57.q5",
+          "q": "Translate: \"twice a week\"",
+          "accept": [
+            "zweimal pro Woche",
+            "zweimal in der Woche",
+            "zweimal die Woche"
+          ],
+          "why": "zweimal pro Woche. (or zweimal in der Woche)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-57.q6",
+          "q": "Translate: \"I go to work every day.\" (zur Arbeit)",
+          "accept": [
+            "Ich gehe jeden Tag zur Arbeit."
+          ],
+          "why": "Ich gehe jeden Tag zur Arbeit. Time before place."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-57.q7",
+          "q": "Translate: \"on Mondays\"",
+          "accept": [
+            "montags"
+          ],
+          "why": "montags."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-57.q8",
+          "q": "Translate: \"Not yet.\"",
+          "accept": [
+            "Noch nicht."
+          ],
+          "why": "Noch nicht."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Write the ladder on a card and make one sentence about yourself for each step.",
+      "revisit": "a1-57.s.ladder"
+    },
+    {
+      "min": 4,
+      "text": "If 3 or 6 went wrong, revisit word order (V2 and TeKaMoLo). If 4, check the jed- endings.",
+      "revisit": "a1-57.s.order"
+    },
+    {
+      "min": 7,
+      "text": "You can now describe your whole routine. Jonas should take notes."
+    }
+  ],
+  "task": {
+    "text": "Write your weekly routine in five sentences, each with a different frequency word (immer, oft, manchmal, selten, nie).",
+    "checklist": [
+      "Five sentences",
+      "A different frequency word in each",
+      "At least one with the time word first"
+    ]
+  }
+}

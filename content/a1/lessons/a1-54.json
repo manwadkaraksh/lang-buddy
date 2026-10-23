@@ -1,0 +1,664 @@
+{
+  "id": "a1-54",
+  "number": "54",
+  "module": "a1-m8",
+  "title": "This one! (dies-)",
+  "goal": "Point things out with dieser, diese, dieses, and answer welch- questions naturally.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya chose a present.",
+    "teaser": "Maya needs a winter coat."
+  },
+  "words": [
+    {
+      "id": "w.dies",
+      "de": "dies-",
+      "en": "this",
+      "pos": "other"
+    },
+    {
+      "id": "w.diese-woche",
+      "de": "diese Woche",
+      "en": "this week",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.geht-da-noch-was",
+      "de": "Geht da noch was?",
+      "en": "Can you do any better?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.spiegel",
+      "de": "Spiegel",
+      "en": "mirror",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Spiegel"
+    },
+    {
+      "id": "w.bild",
+      "de": "Bild",
+      "en": "picture",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Bilder"
+    },
+    {
+      "id": "w.lampe",
+      "de": "Lampe",
+      "en": "lamp",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Lampen"
+    },
+    {
+      "id": "w.mantel",
+      "de": "Mantel",
+      "en": "coat",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Mäntel"
+    },
+    {
+      "id": "w.geld",
+      "de": "Geld",
+      "en": "money",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.flohmarkt",
+      "de": "Flohmarkt",
+      "en": "flea market",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Flohmärkte"
+    },
+    {
+      "id": "w.handeln",
+      "de": "handeln",
+      "en": "to haggle",
+      "pos": "verb",
+      "thirdPerson": "handelt"
+    },
+    {
+      "id": "w.ausgeben",
+      "de": "ausgeben",
+      "en": "to spend (money)",
+      "pos": "verb",
+      "thirdPerson": "gibt aus"
+    },
+    {
+      "id": "w.nehmen",
+      "de": "nehmen",
+      "en": "to take",
+      "pos": "verb",
+      "thirdPerson": "nimmt"
+    },
+    {
+      "id": "w.abgemacht",
+      "de": "Abgemacht!",
+      "en": "Deal!",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-54.s.scene",
+      "type": "dialogue",
+      "title": "At the flea market at Mauerpark",
+      "caption": "Maya points at everything. Listen to the endings on dies-.",
+      "moments": [
+        {
+          "id": "a1-54.scene.m1",
+          "scene": "flea-market",
+          "time": "day",
+          "place": "The lamp and the mirror",
+          "lines": [
+            {
+              "id": "a1-54.scene.m1.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Was kostet diese Lampe?",
+              "en": "How much is this lamp?"
+            },
+            {
+              "id": "a1-54.scene.m1.2",
+              "who": "extra",
+              "name": "Seller",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Diese hier? Zwanzig Euro.",
+              "en": "This one here? Twenty euros."
+            },
+            {
+              "id": "a1-54.scene.m1.3",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Und dieser Spiegel?",
+              "en": "And this mirror?"
+            },
+            {
+              "id": "a1-54.scene.m1.4",
+              "who": "extra",
+              "name": "Seller",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Fünfzehn.",
+              "en": "Fifteen."
+            },
+            {
+              "id": "a1-54.scene.m1.5",
+              "who": "jonas",
+              "mood": "confused",
+              "stage": "(whispering)",
+              "de": "Maya, nicht noch eine Lampe! Nimm diesen Spiegel.",
+              "en": "Maya, not another lamp! Take this mirror."
+            }
+          ],
+          "collects": [
+            "w.dies",
+            "w.lampe",
+            "w.spiegel",
+            "w.nehmen"
+          ]
+        },
+        {
+          "id": "a1-54.scene.m2",
+          "scene": "flea-market",
+          "time": "day",
+          "place": "The picture",
+          "lines": [
+            {
+              "id": "a1-54.scene.m2.1",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ok, ok. Und dieses Bild?",
+              "en": "OK, OK. And this picture?"
+            },
+            {
+              "id": "a1-54.scene.m2.2",
+              "who": "extra",
+              "name": "Seller",
+              "look": 3,
+              "mood": "happy",
+              "de": "Dieses Bild ist von meiner Oma. Zehn Euro.",
+              "en": "This picture is by my grandma. Ten euros."
+            },
+            {
+              "id": "a1-54.scene.m2.3",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Diese Woche habe ich zu viel Geld ausgegeben ... Ich nehme den Spiegel und das Bild. Zwanzig für beide?",
+              "en": "This week I've spent too much money ... I'll take the mirror and the picture. Twenty for both?"
+            },
+            {
+              "id": "a1-54.scene.m2.4",
+              "who": "extra",
+              "name": "Seller",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Fünfundzwanzig.",
+              "en": "Twenty-five."
+            },
+            {
+              "id": "a1-54.scene.m2.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Abgemacht!",
+              "en": "Deal!"
+            }
+          ],
+          "collects": [
+            "w.bild",
+            "w.diese-woche",
+            "w.geld",
+            "w.ausgeben",
+            "w.abgemacht"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-54.s.idea",
+      "type": "explore",
+      "title": "dies- = this",
+      "intro": "Tap to read.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-54.idea.same",
+            "label": "Exactly the same endings as welch-",
+            "de": "welcher → dieser, welchen → diesen",
+            "detail": "dies- takes the same endings as welch- (Lesson 53). So this lesson is mostly a victory lap. Same pattern, different stem."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-54.s.table",
+      "type": "explore",
+      "title": "dies- in every case",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Noun",
+          "Nominative",
+          "Accusative",
+          "Dative"
+        ],
+        "rows": [
+          [
+            "der",
+            "dieser",
+            "diesen",
+            "diesem"
+          ],
+          [
+            "die",
+            "diese",
+            "diese",
+            "dieser"
+          ],
+          [
+            "das",
+            "dieses",
+            "dieses",
+            "diesem"
+          ],
+          [
+            "plural",
+            "diese",
+            "diese",
+            "diesen"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "a1-54.s.pairs",
+      "type": "explore",
+      "title": "The question-and-answer pair",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-54.pairs.bus",
+            "label": "Welcher Bus?",
+            "de": "Dieser Bus.",
+            "detail": "The answer copies the ending of the question."
+          },
+          {
+            "id": "a1-54.pairs.coat",
+            "label": "Welchen Mantel nimmst du?",
+            "de": "Diesen Mantel.",
+            "detail": "Masculine accusative: diesen."
+          },
+          {
+            "id": "a1-54.pairs.shoes",
+            "label": "Welche Schuhe?",
+            "de": "Diese Schuhe.",
+            "detail": "Plural: diese."
+          },
+          {
+            "id": "a1-54.pairs.train",
+            "label": "Mit welchem Zug?",
+            "de": "Mit diesem Zug.",
+            "detail": "mit + dative: diesem."
+          },
+          {
+            "id": "a1-54.pairs.alone",
+            "label": "Dropping the noun",
+            "de": "Welcher Schal? Dieser (hier).",
+            "detail": "When the noun is obvious you can drop it. The ending stays the same."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-54.s.time",
+      "type": "explore",
+      "title": "Time expressions with dies-",
+      "intro": "These are extremely common and are in the accusative, with no preposition.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "diese Woche",
+            "this week"
+          ],
+          [
+            "diesen Monat",
+            "this month"
+          ],
+          [
+            "dieses Jahr",
+            "this year"
+          ],
+          [
+            "diesen Sommer",
+            "this summer"
+          ],
+          [
+            "dieses Wochenende",
+            "this weekend"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-54.s.short",
+      "type": "explore",
+      "title": "The spoken shortcut",
+      "intro": "Tap to read.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-54.short.hier",
+            "label": "der / die / das hier",
+            "de": "Was kostet die hier?",
+            "detail": "In conversation many Germans say der, die or das hier instead of dieser. How much is this one? Both are fine, and you'll hear the short version constantly."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-54.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-54.more.restaurant",
+            "label": "A restaurant",
+            "de": "Dieses Restaurant ist super!",
+            "detail": "This restaurant is great!"
+          },
+          {
+            "id": "a1-54.more.man",
+            "label": "A man",
+            "de": "Ich kenne diesen Mann.",
+            "detail": "I know this man."
+          },
+          {
+            "id": "a1-54.more.week",
+            "label": "This week",
+            "de": "Diese Woche arbeite ich viel.",
+            "detail": "This week I'm working a lot."
+          },
+          {
+            "id": "a1-54.more.house",
+            "label": "In this house",
+            "de": "In diesem Haus wohnt Frau Schulz.",
+            "detail": "Frau Schulz lives in this building."
+          },
+          {
+            "id": "a1-54.more.what",
+            "label": "What's this?",
+            "de": "Was ist das hier?",
+            "detail": "What's this here?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-54.s.cards",
+      "type": "flipCards",
+      "title": "Point and ask",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-54.card.1",
+          "de": "How much is this lamp?",
+          "back": "Was kostet diese Lampe?",
+          "wordId": "w.lampe"
+        },
+        {
+          "id": "a1-54.card.2",
+          "de": "This mirror (object)",
+          "back": "diesen Spiegel",
+          "wordId": "w.spiegel"
+        },
+        {
+          "id": "a1-54.card.3",
+          "de": "This picture",
+          "back": "dieses Bild",
+          "wordId": "w.bild"
+        },
+        {
+          "id": "a1-54.card.4",
+          "de": "This week",
+          "back": "diese Woche. No preposition.",
+          "wordId": "w.diese-woche"
+        },
+        {
+          "id": "a1-54.card.5",
+          "de": "In this house",
+          "back": "in diesem Haus",
+          "wordId": "w.dies"
+        },
+        {
+          "id": "a1-54.card.6",
+          "de": "These shoes",
+          "back": "diese Schuhe. diese is plural too."
+        },
+        {
+          "id": "a1-54.card.7",
+          "de": "Can you do any better?",
+          "back": "Geht da noch was?",
+          "wordId": "w.geht-da-noch-was"
+        },
+        {
+          "id": "a1-54.card.8",
+          "de": "Deal!",
+          "back": "Abgemacht!",
+          "wordId": "w.abgemacht"
+        }
+      ]
+    },
+    {
+      "id": "a1-54.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-54.mistake.1",
+          "when": "Time phrases take no preposition",
+          "setup": "Maya puts in before diese Woche.",
+          "said": {
+            "id": "a1-54.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "In diese Woche arbeite ich viel.",
+            "en": "This week I'm working a lot."
+          },
+          "reply": {
+            "id": "a1-54.mistake.1.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Ohne in: Diese Woche arbeite ich viel.",
+            "en": "Without in: Diese Woche arbeite ich viel."
+          },
+          "fix": "diese Woche, not in diese Woche. Accusative time phrases take no preposition."
+        },
+        {
+          "id": "a1-54.mistake.2",
+          "when": "diese is plural too",
+          "setup": "Maya uses the masculine form for plural shoes.",
+          "said": {
+            "id": "a1-54.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Dieser Schuhe sind schön.",
+            "en": "These shoes are nice."
+          },
+          "reply": {
+            "id": "a1-54.mistake.2.reply",
+            "who": "extra",
+            "name": "Seller",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Schuhe sind Plural: Diese Schuhe sind schön.",
+            "en": "Schuhe is plural: Diese Schuhe sind schön."
+          },
+          "fix": "diese Schuhe. German doesn't need a separate word for these."
+        },
+        {
+          "id": "a1-54.mistake.3",
+          "when": "The ending follows the case",
+          "setup": "Maya uses the nominative for an object.",
+          "said": {
+            "id": "a1-54.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich nehme dieser Spiegel.",
+            "en": "I'll take this mirror."
+          },
+          "reply": {
+            "id": "a1-54.mistake.3.reply",
+            "who": "extra",
+            "name": "Seller",
+            "look": 3,
+            "mood": "happy",
+            "de": "Den Spiegel, ja! Diesen Spiegel.",
+            "en": "The mirror, yes! Diesen Spiegel."
+          },
+          "fix": "Ich nehme diesen Spiegel. Masculine accusative: den → diesen."
+        }
+      ]
+    },
+    {
+      "id": "a1-54.s.fact",
+      "type": "fact",
+      "title": "Haggling is expected",
+      "text": "German flea markets (Flohmärkte) are a weekend institution, and haggling (handeln) is expected there, unlike in shops. Opening with a slightly lower price and Geht da noch was? (Can you do any better?) is completely normal."
+    },
+    {
+      "id": "a1-54.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-54.q1",
+          "q": "___ Lampe ist schön. (die Lampe)",
+          "accept": [
+            "Diese"
+          ],
+          "why": "Diese. Feminine nominative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-54.q2",
+          "q": "Ich nehme ___ Spiegel. (der Spiegel, accusative)",
+          "accept": [
+            "diesen"
+          ],
+          "why": "diesen. Masculine accusative: den → diesen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-54.q3",
+          "q": "___ Bild ist von meiner Oma. (das Bild)",
+          "accept": [
+            "Dieses"
+          ],
+          "why": "Dieses. Neuter."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-54.q4",
+          "q": "Ich wohne in ___ Haus. (das Haus, dative)",
+          "accept": [
+            "diesem"
+          ],
+          "why": "diesem. in + dative (location), neuter → dem → diesem."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-54.q5",
+          "q": "Translate: \"this week\"",
+          "accept": [
+            "diese Woche"
+          ],
+          "why": "diese Woche. No preposition."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-54.q6",
+          "q": "Answer with dies-: Welchen Mantel kaufst du?",
+          "accept": [
+            "Diesen Mantel",
+            "Diesen"
+          ],
+          "why": "Diesen (Mantel). Same ending as the question."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-54.q7",
+          "q": "Translate: \"these shoes\"",
+          "accept": [
+            "diese Schuhe"
+          ],
+          "why": "diese Schuhe."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-54.q8",
+          "q": "Translate (casual spoken): \"How much is this one?\" (die Jacke)",
+          "accept": [
+            "Was kostet die hier?",
+            "Was kostet die?",
+            "Was kostet diese hier?",
+            "Was kostet diese?"
+          ],
+          "why": "Was kostet die hier?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Say dieser, diese, dieses while pointing at things around you: dieser Tisch, diese Tür, dieses Fenster.",
+      "revisit": "a1-54.s.table"
+    },
+    {
+      "min": 4,
+      "text": "If 2 or 4 went wrong, revisit the case column in the table. If 5, review the time expressions.",
+      "revisit": "a1-54.s.time"
+    },
+    {
+      "min": 7,
+      "text": "You can now shop, point and haggle. Flea market time."
+    }
+  ],
+  "task": {
+    "text": "Visit a market or a shop and ask about the price of three things using dieser / diese / dieses (or der / die / das hier).",
+    "checklist": [
+      "Three prices asked",
+      "dieser, diese or dieses each time",
+      "One haggle: Geht da noch was?"
+    ]
+  }
+}

@@ -1,0 +1,607 @@
+{
+  "id": "a1-53",
+  "number": "53",
+  "module": "a1-m8",
+  "title": "Which one? (welch-)",
+  "goal": "Ask \"which?\" correctly and learn the endings that power a whole family of German words.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Jonas liked the decor.",
+    "teaser": "Maya and Jonas browse Mauerpark."
+  },
+  "words": [
+    {
+      "id": "w.welch",
+      "de": "welch-",
+      "en": "which (welcher, welche, welches)",
+      "pos": "other"
+    },
+    {
+      "id": "w.was-fuer-ein",
+      "de": "Was für ein ...?",
+      "en": "What kind of ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.geschenk",
+      "de": "Geschenk",
+      "en": "present",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Geschenke"
+    },
+    {
+      "id": "w.schal",
+      "de": "Schal",
+      "en": "scarf",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schals"
+    },
+    {
+      "id": "w.farbe",
+      "de": "Farbe",
+      "en": "colour",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Farben"
+    },
+    {
+      "id": "w.groesse",
+      "de": "Größe",
+      "en": "size",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Größen"
+    },
+    {
+      "id": "w.paket",
+      "de": "Paket",
+      "en": "parcel",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Pakete"
+    },
+    {
+      "id": "w.welt",
+      "de": "Welt",
+      "en": "world",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.blau",
+      "de": "blau",
+      "en": "blue",
+      "pos": "adj"
+    },
+    {
+      "id": "w.gruen",
+      "de": "grün",
+      "en": "green",
+      "pos": "adj"
+    },
+    {
+      "id": "w.schicken",
+      "de": "schicken",
+      "en": "to send",
+      "pos": "verb",
+      "thirdPerson": "schickt"
+    },
+    {
+      "id": "w.kaufen",
+      "de": "kaufen",
+      "en": "to buy",
+      "pos": "verb",
+      "thirdPerson": "kauft"
+    },
+    {
+      "id": "w.moegen",
+      "de": "mögen",
+      "en": "to like",
+      "pos": "verb",
+      "thirdPerson": "mag"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-53.s.scene",
+      "type": "dialogue",
+      "title": "Maya and Sophie choose a present for Mum",
+      "caption": "A video call across two countries. Listen for welch- and its endings.",
+      "moments": [
+        {
+          "id": "a1-53.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Which present?",
+          "lines": [
+            {
+              "id": "a1-53.scene.m1.1",
+              "who": "sophie",
+              "mood": "happy",
+              "stage": "(video call)",
+              "de": "Welches Geschenk kaufen wir für Mama?",
+              "en": "Which present shall we buy for Mum?"
+            },
+            {
+              "id": "a1-53.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Vielleicht einen Schal. Welche Farbe mag sie?",
+              "en": "Maybe a scarf. Which colour does she like?"
+            },
+            {
+              "id": "a1-53.scene.m1.3",
+              "who": "sophie",
+              "mood": "neutral",
+              "stage": "(video call)",
+              "de": "Blau. Oder Grün.",
+              "en": "Blue. Or green."
+            }
+          ],
+          "collects": [
+            "w.welch",
+            "w.geschenk",
+            "w.schal",
+            "w.farbe",
+            "w.blau",
+            "w.gruen"
+          ]
+        },
+        {
+          "id": "a1-53.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Which scarf?",
+          "lines": [
+            {
+              "id": "a1-53.scene.m2.1",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(holding up two scarves)",
+              "de": "Hier sind zwei. Welchen Schal findest du schöner?",
+              "en": "Here are two. Which scarf do you think is nicer?"
+            },
+            {
+              "id": "a1-53.scene.m2.2",
+              "who": "sophie",
+              "mood": "happy",
+              "stage": "(video call)",
+              "de": "Den blauen!",
+              "en": "The blue one!"
+            },
+            {
+              "id": "a1-53.scene.m2.3",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Und mit welchem Paket schicke ich ihn? Groß oder klein?",
+              "en": "And with which parcel shall I send it? Big or small?"
+            },
+            {
+              "id": "a1-53.scene.m2.4",
+              "who": "sophie",
+              "mood": "surprised",
+              "stage": "(video call)",
+              "de": "Maya, in welcher Welt brauchst du ein großes Paket für einen Schal?",
+              "en": "Maya, in which world do you need a big parcel for a scarf?"
+            }
+          ],
+          "collects": [
+            "w.paket",
+            "w.schicken",
+            "w.welt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-53.s.idea",
+      "type": "explore",
+      "title": "welch- always has an ending",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-53.idea.copy",
+            "label": "The ending copies the definite article",
+            "de": "welcher Schal (der Schal)",
+            "detail": "welch- means which. It never appears without an ending, and the ending copies der, die, das. If you know the articles, you already know welch-."
+          },
+          {
+            "id": "a1-53.idea.hook",
+            "label": "Memory hook",
+            "de": "der → welcher, den → welchen, dem → welchem",
+            "detail": "The last letter of the article becomes the ending. das is the only odd one: das → welches."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-53.s.table",
+      "type": "explore",
+      "title": "welch- in every case",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Noun",
+          "Nominative",
+          "Accusative",
+          "Dative"
+        ],
+        "rows": [
+          [
+            "der",
+            "welcher",
+            "welchen",
+            "welchem"
+          ],
+          [
+            "die",
+            "welche",
+            "welche",
+            "welcher"
+          ],
+          [
+            "das",
+            "welches",
+            "welches",
+            "welchem"
+          ],
+          [
+            "plural",
+            "welche",
+            "welche",
+            "welchen"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "a1-53.s.steps",
+      "type": "explore",
+      "title": "Pick the right one in three steps",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-53.steps.gender",
+            "label": "1. What's the noun's gender?",
+            "de": "der Schal → masculine",
+            "detail": "Find the article first."
+          },
+          {
+            "id": "a1-53.steps.job",
+            "label": "2. What's its job in the sentence?",
+            "de": "Welchen Schal findest du schöner?",
+            "detail": "It's what you find (the object), so accusative."
+          },
+          {
+            "id": "a1-53.steps.ending",
+            "label": "3. Take the article's ending",
+            "de": "den → welchen",
+            "detail": "Masculine accusative is den, so welchen. After a preposition the preposition decides the case: mit welchem Bus? mit welcher Linie?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-53.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-53.more.bus",
+            "label": "Subject, masculine",
+            "de": "Welcher Bus fährt zum Bahnhof?",
+            "detail": "Which bus goes to the station?"
+          },
+          {
+            "id": "a1-53.more.languages",
+            "label": "Plural",
+            "de": "Welche Sprachen sprichst du?",
+            "detail": "Which languages do you speak?"
+          },
+          {
+            "id": "a1-53.more.date",
+            "label": "Neuter",
+            "de": "Welches Datum ist heute?",
+            "detail": "What's the date today? (das Datum)"
+          },
+          {
+            "id": "a1-53.more.day",
+            "label": "With a preposition",
+            "de": "An welchem Tag hast du Geburtstag?",
+            "detail": "On which day is your birthday? (an + dative)"
+          },
+          {
+            "id": "a1-53.more.film",
+            "label": "Object",
+            "de": "Welchen Film wollen wir sehen?",
+            "detail": "Which film shall we watch?"
+          },
+          {
+            "id": "a1-53.more.size",
+            "label": "In a shop",
+            "de": "Welche Größe haben Sie?",
+            "detail": "What size are you? A shop phrase, Lesson 55."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-53.s.type",
+      "type": "explore",
+      "title": "welch- or was für ein?",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-53.type.choose",
+            "label": "welch-: choose from a known set",
+            "de": "Welches Auto nimmst du?",
+            "detail": "Which of these cars do you take?"
+          },
+          {
+            "id": "a1-53.type.kind",
+            "label": "was für ein: ask about the type",
+            "de": "Was für ein Auto hast du?",
+            "detail": "What kind of car do you have?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-53.s.cards",
+      "type": "flipCards",
+      "title": "Which one?",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-53.card.1",
+          "de": "Which colour? (die Farbe)",
+          "back": "Welche Farbe?",
+          "wordId": "w.farbe"
+        },
+        {
+          "id": "a1-53.card.2",
+          "de": "Which scarf? (object)",
+          "back": "Welchen Schal?",
+          "wordId": "w.schal"
+        },
+        {
+          "id": "a1-53.card.3",
+          "de": "Which present? (das Geschenk)",
+          "back": "Welches Geschenk?",
+          "wordId": "w.geschenk"
+        },
+        {
+          "id": "a1-53.card.4",
+          "de": "Which languages?",
+          "back": "Welche Sprachen?",
+          "wordId": "w.welch"
+        },
+        {
+          "id": "a1-53.card.5",
+          "de": "With which parcel?",
+          "back": "Mit welchem Paket?",
+          "wordId": "w.paket"
+        },
+        {
+          "id": "a1-53.card.6",
+          "de": "In which world?",
+          "back": "In welcher Welt?",
+          "wordId": "w.welt"
+        },
+        {
+          "id": "a1-53.card.7",
+          "de": "What size are you?",
+          "back": "Welche Größe haben Sie?",
+          "wordId": "w.groesse"
+        },
+        {
+          "id": "a1-53.card.8",
+          "de": "What kind of car?",
+          "back": "Was für ein Auto?",
+          "wordId": "w.was-fuer-ein"
+        }
+      ]
+    },
+    {
+      "id": "a1-53.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-53.mistake.1",
+          "when": "English \"what\" is often welch-",
+          "setup": "Maya asks about colour with was.",
+          "said": {
+            "id": "a1-53.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Was Farbe mag sie?",
+            "en": "What colour does she like?"
+          },
+          "reply": {
+            "id": "a1-53.mistake.1.reply",
+            "who": "sophie",
+            "mood": "confused",
+            "stage": "(video call)",
+            "de": "Was Farbe? Das heißt: Welche Farbe.",
+            "en": "Was Farbe? It's: Welche Farbe."
+          },
+          "fix": "Welche Farbe? not Was Farbe. For the time use Wie spät? or Um wie viel Uhr?"
+        },
+        {
+          "id": "a1-53.mistake.2",
+          "when": "Never leave off the ending",
+          "setup": "Maya forgets the ending on welch-.",
+          "said": {
+            "id": "a1-53.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Welch Schal findest du schöner?",
+            "en": "Which scarf do you think is nicer?"
+          },
+          "reply": {
+            "id": "a1-53.mistake.2.reply",
+            "who": "sophie",
+            "mood": "neutral",
+            "stage": "(video call)",
+            "de": "Welch? Da fehlt was: Welchen Schal.",
+            "en": "Welch? Something is missing: Welchen Schal."
+          },
+          "fix": "welch- always has an ending: welchen Schal."
+        },
+        {
+          "id": "a1-53.mistake.3",
+          "when": "The plural is always welche",
+          "setup": "Maya puts an -n ending on a plural subject.",
+          "said": {
+            "id": "a1-53.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Welchen Schuhe kaufst du?",
+            "en": "Which shoes are you buying?"
+          },
+          "reply": {
+            "id": "a1-53.mistake.3.reply",
+            "who": "sophie",
+            "mood": "confused",
+            "stage": "(video call)",
+            "de": "Schuhe sind Plural: Welche Schuhe.",
+            "en": "Schuhe is plural: Welche Schuhe."
+          },
+          "fix": "Welche Schuhe? The plural is welche in the nominative and the accusative, whatever the gender."
+        }
+      ]
+    },
+    {
+      "id": "a1-53.s.fact",
+      "type": "fact",
+      "title": "Learn one, get four",
+      "text": "The same endings you just learned (-er, -e, -es, -en, -em) also work for dies- (this), jed- (every) and manch- (some). Learn one, get four. That's why Lesson 54 will feel like a bonus round."
+    },
+    {
+      "id": "a1-53.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-53.q1",
+          "q": "___ Farbe magst du? (die Farbe)",
+          "accept": [
+            "Welche"
+          ],
+          "why": "Welche. die → welche."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-53.q2",
+          "q": "___ Bus nehmen wir? (der Bus, accusative)",
+          "accept": [
+            "Welchen"
+          ],
+          "why": "Welchen. Object, masculine → den → welchen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-53.q3",
+          "q": "___ Buch liest du? (das Buch)",
+          "accept": [
+            "Welches"
+          ],
+          "why": "Welches. das → welches."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-53.q4",
+          "q": "___ Schuhe kaufst du? (plural)",
+          "accept": [
+            "Welche"
+          ],
+          "why": "Welche. Plural."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-53.q5",
+          "q": "Mit ___ Zug fährst du? (der Zug, dative)",
+          "accept": [
+            "welchem",
+            "Welchem"
+          ],
+          "why": "welchem. mit + dative, masculine → dem → welchem."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-53.q6",
+          "q": "___ Bus fährt zum Zoo? (der Bus, subject)",
+          "accept": [
+            "Welcher"
+          ],
+          "why": "Welcher. Subject, masculine → der → welcher."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-53.q7",
+          "q": "Translate: \"What size do you take?\" (die Größe)",
+          "accept": [
+            "Welche Größe haben Sie?",
+            "Welche Größe hast du?"
+          ],
+          "why": "Welche Größe haben Sie? (or Welche Größe hast du?)"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-53.q8",
+          "q": "Which question asks about the type?",
+          "options": [
+            "Welches Auto?",
+            "Was für ein Auto?"
+          ],
+          "answer": 1,
+          "why": "Was für ein Auto? asks what kind of car."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Focus on one rule: the last letter of the article becomes the ending. Write der / die / das / den / dem next to welch- and match them.",
+      "revisit": "a1-53.s.idea"
+    },
+    {
+      "min": 4,
+      "text": "If 2, 5 or 6 went wrong, practise the three-step method. If 1, 3 or 4, review the nominative row of the table.",
+      "revisit": "a1-53.s.steps"
+    },
+    {
+      "min": 7,
+      "text": "You've mastered a whole ending system. Lesson 54 is now free."
+    }
+  ],
+  "task": {
+    "text": "In a shop or online, ask yourself three welch- questions in German about what you're choosing (Welche Farbe? Welchen Preis? Welches Modell?) and answer them.",
+    "checklist": [
+      "Three welch- questions",
+      "The right ending each time",
+      "An answer to each"
+    ]
+  }
+}

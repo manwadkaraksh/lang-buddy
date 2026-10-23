@@ -114,8 +114,8 @@
       "title": "Communication and Shopping",
       "subtitle": "Write messages, compare, buy clothes",
       "description": "Write an invitation, say what you like, buy clothes and take a taxi. By the end you can write a short message, compare and choose, and shop for clothes.",
-      "task": "Write a birthday invitation.",
-      "lessonIds": []
+      "task": "You are buying a present for a friend. Write a short invitation to their birthday (four-part recipe), then a dialogue at a shop where you choose a gift using welch-, dies- and gefallen, ask about size or colour, and take a taxi home. Finish with two sentences about how often you go shopping.",
+      "lessonIds": ["a1-51", "a1-52", "a1-53", "a1-54", "a1-55", "a1-56", "a1-57"]
     },
     {
       "id": "a1-m9",

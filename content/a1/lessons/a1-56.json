@@ -1,0 +1,763 @@
+{
+  "id": "a1-56",
+  "number": "56",
+  "module": "a1-m8",
+  "title": "Taxi!",
+  "goal": "Order a taxi, give an address, ask the price and pay with a tip.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya bought a coat.",
+    "teaser": "Jonas and Maya argue about chores."
+  },
+  "words": [
+    {
+      "id": "w.taxi",
+      "de": "Taxi",
+      "en": "taxi",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Taxis"
+    },
+    {
+      "id": "w.taxistand",
+      "de": "Taxistand",
+      "en": "taxi rank",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Taxistände"
+    },
+    {
+      "id": "w.fahrt",
+      "de": "Fahrt",
+      "en": "ride, journey",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Fahrten"
+    },
+    {
+      "id": "w.quittung",
+      "de": "Quittung",
+      "en": "receipt",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Quittungen"
+    },
+    {
+      "id": "w.trinkgeld",
+      "de": "Trinkgeld",
+      "en": "tip",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.karte",
+      "de": "Karte",
+      "en": "card",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Karten"
+    },
+    {
+      "id": "w.flughafen",
+      "de": "Flughafen",
+      "en": "airport",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Flughäfen"
+    },
+    {
+      "id": "w.sind-sie-frei",
+      "de": "Sind Sie frei?",
+      "en": "Are you free? (taxi)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wohin-moechten-sie",
+      "de": "Wohin möchten Sie?",
+      "en": "Where would you like to go?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.zum-flughafen-bitte",
+      "de": "Zum Flughafen, bitte.",
+      "en": "To the airport, please.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wie-lange-dauert-es",
+      "de": "Wie lange dauert es?",
+      "en": "How long does it take?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.stimmt-so",
+      "de": "Stimmt so.",
+      "en": "Keep the change.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.machen-sie-20",
+      "de": "Machen Sie 20.",
+      "en": "Make it 20. (keep the change)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.halten-sie-bitte-hier",
+      "de": "Halten Sie bitte hier.",
+      "en": "Please stop here.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-habe-es-eilig",
+      "de": "Ich habe es eilig.",
+      "en": "I'm in a hurry.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.das-macht",
+      "de": "Das macht ...",
+      "en": "That's ... (the total)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.dauern",
+      "de": "dauern",
+      "en": "to take (time)",
+      "pos": "verb",
+      "thirdPerson": "dauert"
+    },
+    {
+      "id": "w.halten",
+      "de": "halten",
+      "en": "to stop, to hold",
+      "pos": "verb",
+      "thirdPerson": "hält"
+    },
+    {
+      "id": "w.zahlen",
+      "de": "zahlen",
+      "en": "to pay",
+      "pos": "verb",
+      "thirdPerson": "zahlt"
+    },
+    {
+      "id": "w.wohin",
+      "de": "Wohin?",
+      "en": "Where to?",
+      "pos": "adv"
+    },
+    {
+      "id": "w.wo",
+      "de": "Wo?",
+      "en": "Where (at)?",
+      "pos": "adv"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-56.s.scene",
+      "type": "dialogue",
+      "title": "Sophie arrives at Berlin airport",
+      "caption": "Sophie lands at BER at midnight. The trains have stopped. Taxi time.",
+      "moments": [
+        {
+          "id": "a1-56.scene.m1",
+          "scene": "street",
+          "time": "night",
+          "place": "The taxi rank · midnight",
+          "lines": [
+            {
+              "id": "a1-56.scene.m1.1",
+              "who": "sophie",
+              "mood": "neutral",
+              "de": "Guten Abend. Sind Sie frei?",
+              "en": "Good evening. Are you free?"
+            },
+            {
+              "id": "a1-56.scene.m1.2",
+              "who": "extra",
+              "name": "Driver",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Ja, steigen Sie ein! Wohin möchten Sie?",
+              "en": "Yes, get in! Where would you like to go?"
+            },
+            {
+              "id": "a1-56.scene.m1.3",
+              "who": "sophie",
+              "mood": "happy",
+              "de": "In die Kastanienallee 12, bitte. In Prenzlauer Berg.",
+              "en": "To Kastanienallee 12, please. In Prenzlauer Berg."
+            }
+          ],
+          "collects": [
+            "w.taxi",
+            "w.sind-sie-frei",
+            "w.wohin-moechten-sie",
+            "w.wohin"
+          ]
+        },
+        {
+          "id": "a1-56.scene.m2",
+          "scene": "taxi",
+          "time": "night",
+          "place": "In the taxi",
+          "lines": [
+            {
+              "id": "a1-56.scene.m2.1",
+              "who": "extra",
+              "name": "Driver",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Alles klar.",
+              "en": "All right."
+            },
+            {
+              "id": "a1-56.scene.m2.2",
+              "who": "sophie",
+              "mood": "neutral",
+              "de": "Wie lange dauert es ungefähr?",
+              "en": "Roughly how long does it take?"
+            },
+            {
+              "id": "a1-56.scene.m2.3",
+              "who": "extra",
+              "name": "Driver",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Um diese Zeit? Etwa 40 Minuten.",
+              "en": "At this time? About 40 minutes."
+            },
+            {
+              "id": "a1-56.scene.m2.4",
+              "who": "sophie",
+              "mood": "neutral",
+              "de": "Und was kostet das ungefähr?",
+              "en": "And roughly how much does it cost?"
+            },
+            {
+              "id": "a1-56.scene.m2.5",
+              "who": "extra",
+              "name": "Driver",
+              "look": 1,
+              "mood": "neutral",
+              "de": "So 60, 65 Euro.",
+              "en": "About 60, 65 euros."
+            }
+          ],
+          "collects": [
+            "w.wie-lange-dauert-es",
+            "w.dauern",
+            "w.fahrt"
+          ]
+        },
+        {
+          "id": "a1-56.scene.m3",
+          "scene": "street",
+          "time": "night",
+          "place": "Kastanienallee 12",
+          "lines": [
+            {
+              "id": "a1-56.scene.m3.1",
+              "who": "extra",
+              "name": "Driver",
+              "look": 1,
+              "mood": "happy",
+              "stage": "(later)",
+              "de": "So, da sind wir. Das macht 62,50.",
+              "en": "So, here we are. That comes to 62.50."
+            },
+            {
+              "id": "a1-56.scene.m3.2",
+              "who": "sophie",
+              "mood": "neutral",
+              "de": "Machen Sie 65. Kann ich mit Karte zahlen?",
+              "en": "Make it 65. Can I pay by card?"
+            },
+            {
+              "id": "a1-56.scene.m3.3",
+              "who": "extra",
+              "name": "Driver",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Klar. Brauchen Sie eine Quittung?",
+              "en": "Sure. Do you need a receipt?"
+            },
+            {
+              "id": "a1-56.scene.m3.4",
+              "who": "sophie",
+              "mood": "happy",
+              "de": "Nein, danke. Schönen Abend noch!",
+              "en": "No, thanks. Have a nice evening!"
+            }
+          ],
+          "collects": [
+            "w.das-macht",
+            "w.machen-sie-20",
+            "w.karte",
+            "w.zahlen",
+            "w.quittung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-56.s.order",
+      "type": "explore",
+      "title": "Ordering a taxi",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Ich hätte gern ein Taxi.",
+            "I'd like a taxi."
+          ],
+          [
+            "Ich brauche ein Taxi zum Bahnhof.",
+            "I need a taxi to the station."
+          ],
+          [
+            "Wann kommt das Taxi?",
+            "When is the taxi coming?"
+          ],
+          [
+            "Wo ist der Taxistand?",
+            "Where is the taxi rank?"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-56.s.address",
+      "type": "explore",
+      "title": "Going to an address",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-56.address.place",
+            "label": "zum / zur + place",
+            "de": "zum Flughafen, zum Hauptbahnhof, zur Charité",
+            "detail": "You met zum and zur in Lesson 40."
+          },
+          {
+            "id": "a1-56.address.street",
+            "label": "in die + street",
+            "de": "In die Kastanienallee, bitte.",
+            "detail": "In die + street is accusative, for direction. Or just the address: Kastanienallee 12, bitte. Drivers are used to it."
+          },
+          {
+            "id": "a1-56.address.person",
+            "label": "zu + dative for a person's place",
+            "de": "zu meiner Schwester",
+            "detail": "To my sister's."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-56.s.wohin",
+      "type": "explore",
+      "title": "Wohin or wo?",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-56.wohin.wohin",
+            "label": "Wohin? asks about direction",
+            "de": "Wohin möchten Sie?",
+            "detail": "Where to? You answer with direction words: nach, zu, in die."
+          },
+          {
+            "id": "a1-56.wohin.wo",
+            "label": "Wo? asks about location",
+            "de": "Wo sind Sie?",
+            "detail": "Where are you?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-56.s.paying",
+      "type": "explore",
+      "title": "Paying and tipping",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Was kostet die Fahrt?",
+            "How much is the ride?"
+          ],
+          [
+            "Das macht ... Euro.",
+            "That comes to ... euros."
+          ],
+          [
+            "Stimmt so.",
+            "Keep the change."
+          ],
+          [
+            "Machen Sie 20.",
+            "Make it 20."
+          ],
+          [
+            "Die Quittung, bitte.",
+            "The receipt, please."
+          ],
+          [
+            "Halten Sie bitte hier.",
+            "Please stop here."
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-56.s.tip",
+      "type": "explore",
+      "title": "How the tip works",
+      "intro": "Tap to read.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-56.tip.round",
+            "label": "Both phrases just round up",
+            "de": "Stimmt so. Machen Sie 20.",
+            "detail": "Say Stimmt so (literally that's right like that) when you hand over a note. Say Machen Sie ... plus the total you want to pay when paying by card. Around 5 to 10 percent is normal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-56.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-56.more.slow",
+            "label": "Slower, please",
+            "de": "Können Sie bitte langsamer fahren?",
+            "detail": "Could you drive more slowly?"
+          },
+          {
+            "id": "a1-56.more.hurry",
+            "label": "In a hurry",
+            "de": "Ich habe es eilig.",
+            "detail": "I'm in a hurry."
+          },
+          {
+            "id": "a1-56.more.case",
+            "label": "Help with the suitcase",
+            "de": "Können Sie mir mit dem Koffer helfen?",
+            "detail": "Could you help me with the suitcase?"
+          },
+          {
+            "id": "a1-56.more.station",
+            "label": "To the station",
+            "de": "Fahren Sie bitte zum Hauptbahnhof.",
+            "detail": "Please drive to the main station."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-56.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-56.good.rank",
+            "label": "Taxi stands and apps",
+            "de": "Wo ist der Taxistand?",
+            "detail": "In Germany you rarely hail a taxi on the street. Go to a Taxistand or book by phone or app."
+          },
+          {
+            "id": "a1-56.good.dauern",
+            "label": "dauern for time",
+            "de": "Wie lange dauert es?",
+            "detail": "How long does it take? Not Wie lange nimmt es?"
+          },
+          {
+            "id": "a1-56.good.colour",
+            "label": "Taxis are light ivory",
+            "de": "ein beiges Taxi",
+            "detail": "Taxis are beige (hellelfenbein, light ivory) almost everywhere in Germany, so they're easy to spot."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-56.s.cards",
+      "type": "flipCards",
+      "title": "In a taxi",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-56.card.1",
+          "de": "Are you free?",
+          "back": "Sind Sie frei?",
+          "wordId": "w.sind-sie-frei"
+        },
+        {
+          "id": "a1-56.card.2",
+          "de": "Where would you like to go?",
+          "back": "Wohin möchten Sie?",
+          "wordId": "w.wohin-moechten-sie"
+        },
+        {
+          "id": "a1-56.card.3",
+          "de": "To the airport, please.",
+          "back": "Zum Flughafen, bitte.",
+          "wordId": "w.zum-flughafen-bitte"
+        },
+        {
+          "id": "a1-56.card.4",
+          "de": "How long does it take?",
+          "back": "Wie lange dauert es?",
+          "wordId": "w.wie-lange-dauert-es"
+        },
+        {
+          "id": "a1-56.card.5",
+          "de": "Keep the change.",
+          "back": "Stimmt so.",
+          "wordId": "w.stimmt-so"
+        },
+        {
+          "id": "a1-56.card.6",
+          "de": "Make it 20.",
+          "back": "Machen Sie 20.",
+          "wordId": "w.machen-sie-20"
+        },
+        {
+          "id": "a1-56.card.7",
+          "de": "Please stop here.",
+          "back": "Halten Sie bitte hier.",
+          "wordId": "w.halten-sie-bitte-hier"
+        },
+        {
+          "id": "a1-56.card.8",
+          "de": "I'm in a hurry.",
+          "back": "Ich habe es eilig.",
+          "wordId": "w.ich-habe-es-eilig"
+        }
+      ]
+    },
+    {
+      "id": "a1-56.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-56.mistake.1",
+          "when": "dauern, not nehmen",
+          "setup": "Sophie uses nehmen for time.",
+          "said": {
+            "id": "a1-56.mistake.1.said",
+            "who": "sophie",
+            "mood": "neutral",
+            "de": "Wie lange nimmt es?",
+            "en": "How long does it take?"
+          },
+          "reply": {
+            "id": "a1-56.mistake.1.reply",
+            "who": "extra",
+            "name": "Driver",
+            "look": 1,
+            "mood": "confused",
+            "de": "Nimmt? Es dauert. Wie lange dauert es, meinen Sie?",
+            "en": "Nimmt? It lasts. How long does it take, you mean?"
+          },
+          "fix": "Wie lange dauert es? not Wie lange nimmt es?"
+        },
+        {
+          "id": "a1-56.mistake.2",
+          "when": "zum for der Flughafen",
+          "setup": "Sophie uses zur for a masculine noun.",
+          "said": {
+            "id": "a1-56.mistake.2.said",
+            "who": "sophie",
+            "mood": "neutral",
+            "de": "Zur Flughafen, bitte.",
+            "en": "To the airport, please."
+          },
+          "reply": {
+            "id": "a1-56.mistake.2.reply",
+            "who": "extra",
+            "name": "Driver",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Der Flughafen, also zum Flughafen.",
+            "en": "Der Flughafen, so zum Flughafen."
+          },
+          "fix": "Zum Flughafen, bitte. der Flughafen → zum; die Charité → zur."
+        },
+        {
+          "id": "a1-56.mistake.3",
+          "when": "Ich habe es eilig",
+          "setup": "Sophie uses sein for being in a hurry.",
+          "said": {
+            "id": "a1-56.mistake.3.said",
+            "who": "sophie",
+            "mood": "neutral",
+            "de": "Ich bin eilig.",
+            "en": "I'm in a hurry."
+          },
+          "reply": {
+            "id": "a1-56.mistake.3.reply",
+            "who": "extra",
+            "name": "Driver",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Sie haben es eilig, alles klar. Dann fahre ich schneller.",
+            "en": "You're in a hurry, all right. Then I'll drive faster."
+          },
+          "fix": "Ich habe es eilig. A fixed phrase with haben."
+        }
+      ]
+    },
+    {
+      "id": "a1-56.s.fact",
+      "type": "fact",
+      "title": "The knowledge test",
+      "text": "Berlin taxi drivers have to pass a famously tough local-knowledge test (Ortskundeprüfung), memorising streets and landmarks across the city. So when your driver says Ach, die Kastanienallee, kenn ich!, they really do."
+    },
+    {
+      "id": "a1-56.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-56.q1",
+          "q": "Translate: \"Where would you like to go?\" (formal)",
+          "accept": [
+            "Wohin möchten Sie?"
+          ],
+          "why": "Wohin möchten Sie?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-56.q2",
+          "q": "Translate: \"To the airport, please.\"",
+          "accept": [
+            "Zum Flughafen, bitte.",
+            "Zum Flughafen bitte."
+          ],
+          "why": "Zum Flughafen, bitte. der Flughafen → zum."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-56.q3",
+          "q": "Translate: \"How long does it take?\"",
+          "accept": [
+            "Wie lange dauert es?"
+          ],
+          "why": "Wie lange dauert es?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-56.q4",
+          "q": "What does Stimmt so mean?",
+          "options": [
+            "Keep the change",
+            "That's wrong",
+            "How much is it?",
+            "Stop here"
+          ],
+          "answer": 0,
+          "why": "Keep the change."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-56.q5",
+          "q": "You owe 18 euros and want to pay 20 by card. What do you say?",
+          "options": [
+            "Machen Sie 20.",
+            "Das macht 18.",
+            "Halten Sie hier.",
+            "Wie lange dauert es?"
+          ],
+          "answer": 0,
+          "why": "Machen Sie 20."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-56.q6",
+          "q": "Wo or Wohin: ___ fahren Sie?",
+          "options": [
+            "Wo",
+            "Wohin"
+          ],
+          "answer": 1,
+          "why": "Wohin. fahren = movement, so direction."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-56.q7",
+          "q": "Translate: \"Please stop here.\"",
+          "accept": [
+            "Halten Sie bitte hier.",
+            "Bitte halten Sie hier."
+          ],
+          "why": "Halten Sie bitte hier."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-56.q8",
+          "q": "Translate: \"I'm in a hurry.\"",
+          "accept": [
+            "Ich habe es eilig."
+          ],
+          "why": "Ich habe es eilig."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn Sophie's four key lines: Sind Sie frei? / Zum ..., bitte. / Was kostet das? / Stimmt so.",
+      "revisit": "a1-56.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "If 4 or 5 went wrong, learn the paying table. If 2 or 6, revisit wohin/wo and zum/zur.",
+      "revisit": "a1-56.s.paying"
+    },
+    {
+      "min": 7,
+      "text": "You can get home from any airport in Germany."
+    }
+  ],
+  "task": {
+    "text": "Look up the nearest taxi rank to your home on a map and write how you'd order a taxi from there to the main station in German.",
+    "checklist": [
+      "The taxi rank found",
+      "How you'd ask for the station",
+      "How you'd pay and tip"
+    ]
+  }
+}

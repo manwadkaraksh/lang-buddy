@@ -1,0 +1,703 @@
+{
+  "id": "a1-52",
+  "number": "52",
+  "module": "a1-m8",
+  "title": "I like it! (gefallen)",
+  "goal": "Say what you like and don't like in four different ways, and master the back-to-front verb gefallen.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya sent invitations.",
+    "teaser": "Maya and Sophie pick a present for Mum."
+  },
+  "words": [
+    {
+      "id": "w.gefallen",
+      "de": "gefallen",
+      "en": "to please (like)",
+      "pos": "verb",
+      "thirdPerson": "gefällt"
+    },
+    {
+      "id": "w.moegen",
+      "de": "mögen",
+      "en": "to like",
+      "pos": "verb",
+      "thirdPerson": "mag"
+    },
+    {
+      "id": "w.schmecken",
+      "de": "schmecken",
+      "en": "to taste (good)",
+      "pos": "verb",
+      "thirdPerson": "schmeckt"
+    },
+    {
+      "id": "w.finden",
+      "de": "finden",
+      "en": "to find / think of",
+      "pos": "verb",
+      "thirdPerson": "findet"
+    },
+    {
+      "id": "w.das-gefaellt-mir",
+      "de": "Das gefällt mir.",
+      "en": "I like that.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.das-gefaellt-mir-nicht",
+      "de": "Das gefällt mir nicht.",
+      "en": "I don't like that.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wie-gefaellt-dir",
+      "de": "Wie gefällt dir ...?",
+      "en": "How do you like ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.schmeckts",
+      "de": "Schmeckt's?",
+      "en": "Does it taste good?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.gern",
+      "de": "gern",
+      "en": "gladly, like to",
+      "pos": "adv"
+    },
+    {
+      "id": "w.lieber",
+      "de": "lieber",
+      "en": "rather, prefer to",
+      "pos": "adv"
+    },
+    {
+      "id": "w.am-liebsten",
+      "de": "am liebsten",
+      "en": "most of all",
+      "pos": "adv"
+    },
+    {
+      "id": "w.geschmack",
+      "de": "Geschmack",
+      "en": "taste",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Geschmäcker"
+    },
+    {
+      "id": "w.bild",
+      "de": "Bild",
+      "en": "picture",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Bilder"
+    },
+    {
+      "id": "w.pflanze",
+      "de": "Pflanze",
+      "en": "plant",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Pflanzen"
+    },
+    {
+      "id": "w.sofa",
+      "de": "Sofa",
+      "en": "sofa",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Sofas"
+    },
+    {
+      "id": "w.lampe",
+      "de": "Lampe",
+      "en": "lamp",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Lampen"
+    },
+    {
+      "id": "w.mir",
+      "de": "mir",
+      "en": "(to) me",
+      "pos": "other"
+    },
+    {
+      "id": "w.dir",
+      "de": "dir",
+      "en": "(to) you (informal)",
+      "pos": "other"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-52.s.scene",
+      "type": "dialogue",
+      "title": "Maya shows Jonas her new flat decor",
+      "caption": "Listen for the back-to-front verb: the sofa pleases Jonas.",
+      "moments": [
+        {
+          "id": "a1-52.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The sofa and the lamp",
+          "lines": [
+            {
+              "id": "a1-52.scene.m1.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Und? Gefällt dir das neue Sofa?",
+              "en": "So? Do you like the new sofa?"
+            },
+            {
+              "id": "a1-52.scene.m1.2",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Das Sofa gefällt mir sehr! Aber die Lampe ...",
+              "en": "I really like the sofa! But the lamp ..."
+            },
+            {
+              "id": "a1-52.scene.m1.3",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Was? Die Lampe gefällt dir nicht?",
+              "en": "What? You don't like the lamp?"
+            },
+            {
+              "id": "a1-52.scene.m1.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Na ja, sie ist sehr ... orange.",
+              "en": "Well, it's very ... orange."
+            }
+          ],
+          "collects": [
+            "w.gefallen",
+            "w.wie-gefaellt-dir",
+            "w.sofa",
+            "w.das-gefaellt-mir-nicht",
+            "w.lampe"
+          ]
+        },
+        {
+          "id": "a1-52.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Maya has taste",
+          "lines": [
+            {
+              "id": "a1-52.scene.m2.1",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ich mag Orange! Und die Bilder?",
+              "en": "I like orange! And the pictures?"
+            },
+            {
+              "id": "a1-52.scene.m2.2",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Die Bilder gefallen mir. Und ich finde die Pflanzen super.",
+              "en": "I like the pictures. And I think the plants are great."
+            },
+            {
+              "id": "a1-52.scene.m2.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Siehst du! Ich habe Geschmack.",
+              "en": "See! I've got taste."
+            },
+            {
+              "id": "a1-52.scene.m2.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Außer bei Lampen.",
+              "en": "Except with lamps."
+            }
+          ],
+          "collects": [
+            "w.moegen",
+            "w.bild",
+            "w.finden",
+            "w.pflanze",
+            "w.geschmack"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-52.s.ways",
+      "type": "explore",
+      "title": "Four ways to like",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-52.ways.moegen",
+            "label": "1. mögen: general likes",
+            "de": "Ich mag Schokolade.",
+            "detail": "Use mögen for food, people and things in general."
+          },
+          {
+            "id": "a1-52.ways.gern",
+            "label": "2. gern + verb: activities",
+            "de": "Ich schwimme gern.",
+            "detail": "Put gern after the verb for things you like doing."
+          },
+          {
+            "id": "a1-52.ways.gefallen",
+            "label": "3. gefallen: things you see or experience",
+            "de": "Das Kleid gefällt mir.",
+            "detail": "Looks, places, films."
+          },
+          {
+            "id": "a1-52.ways.finden",
+            "label": "4. finden + adjective: your opinion",
+            "de": "Ich finde den Film toll.",
+            "detail": "I think the film is great."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-52.s.backwards",
+      "type": "explore",
+      "title": "gefallen works back to front",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-52.backwards.subject",
+            "label": "The thing is the subject",
+            "de": "Das Sofa gefällt mir.",
+            "detail": "In English I like the sofa: I am the subject. In German the sofa pleases me: das Sofa is the subject (nominative) and the person is in the dative."
+          },
+          {
+            "id": "a1-52.backwards.agree",
+            "label": "The verb agrees with the thing",
+            "de": "Das Bild gefällt mir. Die Bilder gefallen mir.",
+            "detail": "One thing: gefällt. Several things: gefallen. The person never changes the verb."
+          },
+          {
+            "id": "a1-52.backwards.same",
+            "label": "Other verbs that work this way",
+            "de": "Die Suppe schmeckt mir. Das passt mir.",
+            "detail": "schmecken (I like the taste of the soup) and passen (that suits me) work the same way."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-52.s.dative",
+      "type": "explore",
+      "title": "The person is a dative pronoun (Lesson 36)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Person",
+          "Dative",
+          "Example"
+        ],
+        "rows": [
+          [
+            "I",
+            "mir",
+            "Das gefällt mir."
+          ],
+          [
+            "you (du)",
+            "dir",
+            "Gefällt es dir?"
+          ],
+          [
+            "he",
+            "ihm",
+            "Berlin gefällt ihm."
+          ],
+          [
+            "she",
+            "ihr",
+            "Die Musik gefällt ihr nicht."
+          ],
+          [
+            "we",
+            "uns",
+            "Die Wohnung gefällt uns."
+          ],
+          [
+            "you (ihr)",
+            "euch",
+            "Gefallen euch die Fotos?"
+          ],
+          [
+            "they / you (Sie)",
+            "ihnen / Ihnen",
+            "Wie gefällt Ihnen Deutschland?"
+          ]
+        ],
+        "deColumns": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-52.s.mogen",
+      "type": "explore",
+      "title": "mögen",
+      "intro": "Again: no ending for ich and er!",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Person",
+          "mögen"
+        ],
+        "rows": [
+          [
+            "ich",
+            "mag"
+          ],
+          [
+            "du",
+            "magst"
+          ],
+          [
+            "er / sie / es",
+            "mag"
+          ],
+          [
+            "wir",
+            "mögen"
+          ],
+          [
+            "ihr",
+            "mögt"
+          ],
+          [
+            "sie / Sie",
+            "mögen"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-52.s.gern",
+      "type": "explore",
+      "title": "gern, lieber, am liebsten",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-52.gern.gern",
+            "label": "gern: like",
+            "de": "Ich trinke gern Tee.",
+            "detail": "I like drinking tea."
+          },
+          {
+            "id": "a1-52.gern.lieber",
+            "label": "lieber: prefer",
+            "de": "Ich trinke lieber Kaffee.",
+            "detail": "I prefer coffee."
+          },
+          {
+            "id": "a1-52.gern.liebsten",
+            "label": "am liebsten: most of all",
+            "de": "Ich trinke am liebsten Wein.",
+            "detail": "I like wine most of all."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-52.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-52.more.berlin",
+            "label": "The classic question",
+            "de": "Wie gefällt dir Berlin?",
+            "detail": "How do you like Berlin? The question every newcomer hears."
+          },
+          {
+            "id": "a1-52.more.shoes",
+            "label": "Liking and the price",
+            "de": "Die Schuhe gefallen mir, aber sie sind zu teuer.",
+            "detail": "I like the shoes, but they are too expensive."
+          },
+          {
+            "id": "a1-52.more.mushrooms",
+            "label": "Not liking",
+            "de": "Ich mag keine Pilze.",
+            "detail": "I don't like mushrooms."
+          },
+          {
+            "id": "a1-52.more.oeztuerk",
+            "label": "Herr Öztürk",
+            "de": "Herr Öztürk mag seine Kunden.",
+            "detail": "Herr Öztürk likes his customers."
+          },
+          {
+            "id": "a1-52.more.german",
+            "label": "Your opinion",
+            "de": "Ich finde Deutsch schwer, aber interessant.",
+            "detail": "I find German hard, but interesting."
+          },
+          {
+            "id": "a1-52.more.tasty",
+            "label": "At the dinner table",
+            "de": "Schmeckt's?",
+            "detail": "Do you like it? Said at every German dinner table."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-52.s.cards",
+      "type": "flipCards",
+      "title": "Say what you like",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-52.card.1",
+          "de": "I like the dress.",
+          "back": "Das Kleid gefällt mir.",
+          "wordId": "w.gefallen"
+        },
+        {
+          "id": "a1-52.card.2",
+          "de": "I don't like the shoes.",
+          "back": "Die Schuhe gefallen mir nicht. Plural: gefallen.",
+          "wordId": "w.das-gefaellt-mir-nicht"
+        },
+        {
+          "id": "a1-52.card.3",
+          "de": "How do you like Berlin? (du)",
+          "back": "Wie gefällt dir Berlin?",
+          "wordId": "w.wie-gefaellt-dir"
+        },
+        {
+          "id": "a1-52.card.4",
+          "de": "I like swimming.",
+          "back": "Ich schwimme gern.",
+          "wordId": "w.gern"
+        },
+        {
+          "id": "a1-52.card.5",
+          "de": "I prefer tea.",
+          "back": "Ich trinke lieber Tee.",
+          "wordId": "w.lieber"
+        },
+        {
+          "id": "a1-52.card.6",
+          "de": "I don't like mushrooms.",
+          "back": "Ich mag keine Pilze.",
+          "wordId": "w.moegen"
+        },
+        {
+          "id": "a1-52.card.7",
+          "de": "I think the plants are great.",
+          "back": "Ich finde die Pflanzen super.",
+          "wordId": "w.finden"
+        },
+        {
+          "id": "a1-52.card.8",
+          "de": "Does it taste good?",
+          "back": "Schmeckt's?",
+          "wordId": "w.schmeckts"
+        }
+      ]
+    },
+    {
+      "id": "a1-52.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-52.mistake.1",
+          "when": "Flip it: the thing is the subject",
+          "setup": "Maya makes herself the subject of gefallen.",
+          "said": {
+            "id": "a1-52.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich gefalle das Sofa.",
+            "en": "I like the sofa."
+          },
+          "reply": {
+            "id": "a1-52.mistake.1.reply",
+            "who": "jonas",
+            "mood": "surprised",
+            "de": "Du gefällst dem Sofa? Dreh es um: Das Sofa gefällt dir. Äh, mir.",
+            "en": "You please the sofa? Flip it around: the sofa pleases you. Er, me."
+          },
+          "fix": "Das Sofa gefällt mir. gefallen works back to front."
+        },
+        {
+          "id": "a1-52.mistake.2",
+          "when": "gefallen for people sounds like attraction",
+          "setup": "Maya talks about Ali with gefallen.",
+          "said": {
+            "id": "a1-52.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ali gefällt mir.",
+            "en": "I like Ali."
+          },
+          "reply": {
+            "id": "a1-52.mistake.2.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Aha! Du findest ihn attraktiv. Wenn du nur nett meinst: Ich mag ihn.",
+            "en": "Aha! You find him attractive. If you just mean nice: Ich mag ihn."
+          },
+          "fix": "Er gefällt mir means I find him attractive. For simply liking a person, use Ich mag ihn."
+        },
+        {
+          "id": "a1-52.mistake.3",
+          "when": "mag is not liebe",
+          "setup": "Maya says ich liebe dich to a flatmate.",
+          "said": {
+            "id": "a1-52.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Jonas, ich liebe dich, du machst Kaffee!",
+            "en": "Jonas, I love you, you're making coffee!"
+          },
+          "reply": {
+            "id": "a1-52.mistake.3.reply",
+            "who": "jonas",
+            "mood": "surprised",
+            "de": "Moin?! Ähm ... Du meinst: Ich mag dich.",
+            "en": "Moin?! Um ... You mean: Ich mag dich."
+          },
+          "fix": "Ich mag dich means I like you. Ich liebe dich means I love you, and Germans don't say it lightly."
+        }
+      ]
+    },
+    {
+      "id": "a1-52.s.fact",
+      "type": "fact",
+      "title": "Ich hab dich lieb",
+      "text": "Germans use Ich hab dich lieb for family and close friends, a warm \"love you\" that's not romantic. Ich liebe dich is saved for a partner, and many Germans say it far less often than English speakers say \"love you\"."
+    },
+    {
+      "id": "a1-52.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-52.q1",
+          "q": "Fill in: Das Kleid ___ mir. (gefallen)",
+          "accept": [
+            "gefällt"
+          ],
+          "why": "gefällt. One dress: singular."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-52.q2",
+          "q": "Fill in: Die Schuhe ___ mir nicht. (gefallen)",
+          "accept": [
+            "gefallen"
+          ],
+          "why": "gefallen. Shoes are plural, so the verb is plural."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-52.q3",
+          "q": "Translate: \"How do you like Berlin?\" (du)",
+          "accept": [
+            "Wie gefällt dir Berlin?"
+          ],
+          "why": "Wie gefällt dir Berlin?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-52.q4",
+          "q": "Fill in the pronoun: Die Musik gefällt ___. (she)",
+          "accept": [
+            "ihr"
+          ],
+          "why": "ihr. Dative of sie (she)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-52.q5",
+          "q": "Translate: \"I like swimming.\" (gern)",
+          "accept": [
+            "Ich schwimme gern."
+          ],
+          "why": "Ich schwimme gern. gern for activities."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-52.q6",
+          "q": "Fill in mögen: Er ___ keinen Fisch.",
+          "accept": [
+            "mag"
+          ],
+          "why": "mag. er-form, no ending."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-52.q7",
+          "q": "Correct the mistake: Ich gefalle den Film.",
+          "accept": [
+            "Der Film gefällt mir."
+          ],
+          "why": "Der Film gefällt mir. The film is the subject."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-52.q8",
+          "q": "Translate: \"I prefer tea.\" (lieber)",
+          "accept": [
+            "Ich trinke lieber Tee.",
+            "Tee trinke ich lieber."
+          ],
+          "why": "Ich trinke lieber Tee."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn just Das gefällt mir and Das gefällt mir nicht, and use them about everything you see today.",
+      "revisit": "a1-52.s.ways"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 2 or 7 went wrong, reread \"gefallen works back to front\". If 4, revisit the dative pronoun table.",
+      "revisit": "a1-52.s.backwards"
+    },
+    {
+      "min": 7,
+      "text": "You can now give opinions like a German, flipping sentences and all."
+    }
+  ],
+  "task": {
+    "text": "Text a friend three things you like about where you live and one thing you don't, using a different \"like\" structure each time.",
+    "checklist": [
+      "Three things you like",
+      "One thing you don't",
+      "A different structure each time"
+    ]
+  }
+}

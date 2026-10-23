@@ -1,0 +1,634 @@
+{
+  "id": "a1-51",
+  "number": "51",
+  "module": "a1-m8",
+  "title": "You're invited!",
+  "goal": "Write and answer a short invitation, informal and formal, the way you'll need it for WhatsApp, email and the A1 exam.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya and Lena fixed a date.",
+    "teaser": "Maya shows Jonas her new decor."
+  },
+  "words": [
+    {
+      "id": "w.einweihungsparty",
+      "de": "Einweihungsparty",
+      "en": "housewarming party",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Einweihungspartys"
+    },
+    {
+      "id": "w.einladung",
+      "de": "Einladung",
+      "en": "invitation",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Einladungen"
+    },
+    {
+      "id": "w.getraenk",
+      "de": "Getränk",
+      "en": "drink",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Getränke"
+    },
+    {
+      "id": "w.sekt",
+      "de": "Sekt",
+      "en": "sparkling wine",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.liebe-lena",
+      "de": "Liebe ..., / Lieber ...,",
+      "en": "Dear ... (informal greeting)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.sehr-geehrte",
+      "de": "Sehr geehrte ... / Sehr geehrter ...",
+      "en": "Dear ... (formal greeting)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.liebe-gruesse",
+      "de": "Liebe Grüße",
+      "en": "kind regards (informal)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.mit-freundlichen-gruessen",
+      "de": "Mit freundlichen Grüßen",
+      "en": "kind regards (formal)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.vielen-dank-fuer-die-einladung",
+      "de": "Vielen Dank für die Einladung!",
+      "en": "Thank you for the invitation!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-freue-mich",
+      "de": "Ich freue mich!",
+      "en": "I'm looking forward to it!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-komme-gern",
+      "de": "Ich komme gern.",
+      "en": "I'd love to come.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.einladen",
+      "de": "einladen",
+      "en": "to invite",
+      "pos": "verb",
+      "thirdPerson": "lädt ein"
+    },
+    {
+      "id": "w.feiern",
+      "de": "feiern",
+      "en": "to celebrate, to party",
+      "pos": "verb",
+      "thirdPerson": "feiert"
+    },
+    {
+      "id": "w.antworten",
+      "de": "antworten",
+      "en": "to answer",
+      "pos": "verb",
+      "thirdPerson": "antwortet"
+    },
+    {
+      "id": "w.mitbringen",
+      "de": "mitbringen",
+      "en": "to bring along",
+      "pos": "verb",
+      "thirdPerson": "bringt mit"
+    },
+    {
+      "id": "w.anfangen",
+      "de": "anfangen",
+      "en": "to begin",
+      "pos": "verb",
+      "thirdPerson": "fängt an"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-51.s.scene",
+      "type": "dialogue",
+      "title": "Maya plans a housewarming party",
+      "caption": "Maya writes to Lena (informal) and to Frau Schulz (formal, because of the noise). Watch how the two letters differ.",
+      "moments": [
+        {
+          "id": "a1-51.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The message to Lena",
+          "lines": [
+            {
+              "id": "a1-51.scene.m1.1",
+              "who": "narrator",
+              "mood": "neutral",
+              "de": "Maya und Jonas möchten eine Einweihungsparty machen. Maya schreibt zuerst an Lena.",
+              "en": "Maya and Jonas want to throw a housewarming party. Maya writes to Lena first."
+            },
+            {
+              "id": "a1-51.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(writing)",
+              "de": "Liebe Lena, am Samstag, den 14. Juni, machen Jonas und ich eine Einweihungsparty. Wir fangen um 19 Uhr an.",
+              "en": "Dear Lena, on Saturday, 14 June, Jonas and I are having a housewarming party. We start at 7 pm."
+            },
+            {
+              "id": "a1-51.scene.m1.3",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(writing)",
+              "de": "Es gibt Pizza und Getränke. Hast du Lust zu kommen? Du kannst gern auch deinen Freund mitbringen!",
+              "en": "There will be pizza and drinks. Do you fancy coming? You're welcome to bring your boyfriend too!"
+            },
+            {
+              "id": "a1-51.scene.m1.4",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(writing)",
+              "de": "Bitte antworte bis Mittwoch. Liebe Grüße, Maya",
+              "en": "Please reply by Wednesday. Best wishes, Maya"
+            }
+          ],
+          "collects": [
+            "w.einweihungsparty",
+            "w.getraenk",
+            "w.anfangen",
+            "w.mitbringen",
+            "w.liebe-lena",
+            "w.liebe-gruesse"
+          ]
+        },
+        {
+          "id": "a1-51.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The note to Frau Schulz",
+          "lines": [
+            {
+              "id": "a1-51.scene.m2.1",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(writing)",
+              "de": "Sehr geehrte Frau Schulz, am Samstag, den 14. Juni, feiern wir unsere Einweihungsparty. Es wird vielleicht etwas laut. Das tut uns leid!",
+              "en": "Dear Frau Schulz, on Saturday, 14 June, we are celebrating our housewarming party. It might get a bit loud. We are sorry!"
+            },
+            {
+              "id": "a1-51.scene.m2.2",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(writing)",
+              "de": "Wir möchten Sie herzlich einladen. Kommen Sie doch auf ein Glas Sekt vorbei! Mit freundlichen Grüßen, Maya Brooks und Jonas",
+              "en": "We would like to invite you warmly. Do drop by for a glass of sparkling wine! Kind regards, Maya Brooks and Jonas"
+            }
+          ],
+          "collects": [
+            "w.sehr-geehrte",
+            "w.feiern",
+            "w.einladen",
+            "w.sekt",
+            "w.mit-freundlichen-gruessen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-51.s.parts",
+      "type": "explore",
+      "title": "Every A1 letter has four parts",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-51.parts.greeting",
+            "label": "1. Greeting",
+            "de": "Liebe Lena, / Sehr geehrte Frau Schulz,",
+            "detail": "Informal (du): Liebe Lena, / Lieber Jonas, / Hallo Ali, . Formal (Sie): Sehr geehrte Frau Schulz, / Sehr geehrter Herr Becker, / Sehr geehrte Damen und Herren, ."
+          },
+          {
+            "id": "a1-51.parts.reason",
+            "label": "2. Reason",
+            "de": "Ich feiere ...",
+            "detail": "Informal: ich habe eine Frage / ich feiere ... Formal: ich schreibe Ihnen, weil ..."
+          },
+          {
+            "id": "a1-51.parts.details",
+            "label": "3. Details",
+            "de": "wann, wo, was?",
+            "detail": "The same in both: when, where, what."
+          },
+          {
+            "id": "a1-51.parts.closing",
+            "label": "4. Closing",
+            "de": "Liebe Grüße / Mit freundlichen Grüßen",
+            "detail": "Informal: Liebe Grüße / Viele Grüße / LG. Formal: Mit freundlichen Grüßen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-51.s.liebe",
+      "type": "explore",
+      "title": "liebe or lieber? geehrte or geehrter?",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-51.liebe.gender",
+            "label": "The adjective changes with gender",
+            "de": "Liebe Lena, Lieber Jonas",
+            "detail": "Liebe Lena (female), Lieber Jonas (male), Liebe Freunde (plural). Sehr geehrte Frau Schulz, Sehr geehrter Herr Becker. Memory hook: men get the extra r, like der Mann."
+          },
+          {
+            "id": "a1-51.liebe.comma",
+            "label": "The punctuation trick",
+            "de": "Liebe Lena, am Samstag ...",
+            "detail": "After the greeting comes a comma, and the next line starts with a small letter (unless it's a noun or Sie). The closing has no full stop and no comma: Liebe Grüße, then your name."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-51.s.wq",
+      "type": "explore",
+      "title": "The W-questions every invitation answers",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Question",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Was?",
+            "eine Party, ein Grillfest, mein Geburtstag"
+          ],
+          [
+            "Wann?",
+            "am Samstag, den 14. Juni, um 19 Uhr"
+          ],
+          [
+            "Wo?",
+            "bei uns, in der Kastanienallee 12"
+          ],
+          [
+            "Was mitbringen?",
+            "Bring bitte einen Salat mit."
+          ],
+          [
+            "Antwort bis?",
+            "Bitte antworte bis Mittwoch. / Bitte antworten Sie bis ..."
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-51.s.yes",
+      "type": "explore",
+      "title": "Answering: yes",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Say yes"
+        ],
+        "rows": [
+          [
+            "Vielen Dank für die Einladung! Ich komme gern."
+          ],
+          [
+            "Soll ich etwas mitbringen?"
+          ],
+          [
+            "Ich freue mich!"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-51.s.no",
+      "type": "explore",
+      "title": "Answering: no",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Say no"
+        ],
+        "rows": [
+          [
+            "Vielen Dank für die Einladung, aber ich kann leider nicht kommen."
+          ],
+          [
+            "Ich habe am Samstag schon einen Termin."
+          ],
+          [
+            "Ich wünsche euch viel Spaß!"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-51.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-51.more.invite",
+            "label": "Inviting",
+            "de": "Ich lade dich zu meinem Geburtstag ein.",
+            "detail": "I'm inviting you to my birthday. einladen is separable."
+          },
+          {
+            "id": "a1-51.more.tell",
+            "label": "Asking for an answer",
+            "de": "Kommst du? Sag mir bitte Bescheid.",
+            "detail": "Are you coming? Please let me know."
+          },
+          {
+            "id": "a1-51.more.look",
+            "label": "Looking forward",
+            "de": "Wir freuen uns auf dich!",
+            "detail": "We're looking forward to seeing you!"
+          },
+          {
+            "id": "a1-51.more.sorry",
+            "label": "Declining",
+            "de": "Leider bin ich am Wochenende in Hamburg.",
+            "detail": "Unfortunately I'm in Hamburg at the weekend."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-51.s.cards",
+      "type": "flipCards",
+      "title": "Write an invitation",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-51.card.1",
+          "de": "Dear Lena,",
+          "back": "Liebe Lena,",
+          "wordId": "w.liebe-lena"
+        },
+        {
+          "id": "a1-51.card.2",
+          "de": "Dear Herr Becker,",
+          "back": "Sehr geehrter Herr Becker,",
+          "wordId": "w.sehr-geehrte"
+        },
+        {
+          "id": "a1-51.card.3",
+          "de": "Kind regards (informal)",
+          "back": "Liebe Grüße",
+          "wordId": "w.liebe-gruesse"
+        },
+        {
+          "id": "a1-51.card.4",
+          "de": "Kind regards (formal)",
+          "back": "Mit freundlichen Grüßen",
+          "wordId": "w.mit-freundlichen-gruessen"
+        },
+        {
+          "id": "a1-51.card.5",
+          "de": "Thank you for the invitation!",
+          "back": "Vielen Dank für die Einladung!",
+          "wordId": "w.vielen-dank-fuer-die-einladung"
+        },
+        {
+          "id": "a1-51.card.6",
+          "de": "I'd love to come.",
+          "back": "Ich komme gern.",
+          "wordId": "w.ich-komme-gern"
+        },
+        {
+          "id": "a1-51.card.7",
+          "de": "I'm looking forward to it!",
+          "back": "Ich freue mich!",
+          "wordId": "w.ich-freue-mich"
+        },
+        {
+          "id": "a1-51.card.8",
+          "de": "I'm inviting you.",
+          "back": "Ich lade dich ein. einladen is separable.",
+          "wordId": "w.einladen"
+        }
+      ]
+    },
+    {
+      "id": "a1-51.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-51.mistake.1",
+          "when": "Men get the extra r",
+          "setup": "Maya starts a message to Lena with the wrong ending.",
+          "said": {
+            "id": "a1-51.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(reading her message)",
+            "de": "Lieber Lena, am Samstag ...",
+            "en": "Dear Lena, on Saturday ..."
+          },
+          "reply": {
+            "id": "a1-51.mistake.1.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Lieber? Ich bin eine Lena, also: Liebe Lena.",
+            "en": "Lieber? I'm a Lena, so: Liebe Lena."
+          },
+          "fix": "Liebe Lena (female), Lieber Jonas (male), Sehr geehrte Frau Schulz, Sehr geehrter Herr Becker."
+        },
+        {
+          "id": "a1-51.mistake.2",
+          "when": "Small letter after the comma",
+          "setup": "Maya starts the next line with a capital.",
+          "said": {
+            "id": "a1-51.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(reading her message)",
+            "de": "Liebe Lena, Am Samstag ...",
+            "en": "Dear Lena, On Saturday ..."
+          },
+          "reply": {
+            "id": "a1-51.mistake.2.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Nach dem Komma schreibt man klein: am Samstag.",
+            "en": "After the comma you write a small letter: am Samstag."
+          },
+          "fix": "Liebe Lena, am Samstag ... The line after the greeting starts with a small letter, unless it's a noun or Sie."
+        },
+        {
+          "id": "a1-51.mistake.3",
+          "when": "Dates use den + ordinal",
+          "setup": "Maya writes a date with a plain number.",
+          "said": {
+            "id": "a1-51.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Am Samstag, den vierzehn Juni, feiere ich.",
+            "en": "On Saturday, 14 June, I'm celebrating."
+          },
+          "reply": {
+            "id": "a1-51.mistake.3.reply",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Den vierzehnten Juni, mit -ten. Im Brief: den 14. Juni.",
+            "en": "Den vierzehnten Juni, with -ten. In a letter: den 14. Juni."
+          },
+          "fix": "am Samstag, den 14. (vierzehnten) Juni. The dot after the number makes it an ordinal (Lesson 33)."
+        }
+      ]
+    },
+    {
+      "id": "a1-51.s.fact",
+      "type": "fact",
+      "title": "Birthday luck",
+      "text": "At a German birthday, the person celebrating often pays for the drinks and brings the cake to work themselves. And never wish someone Happy Birthday before the day: it's considered bad luck in Germany."
+    },
+    {
+      "id": "a1-51.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-51.q1",
+          "q": "Greeting for a letter to Herr Becker?",
+          "accept": [
+            "Sehr geehrter Herr Becker,",
+            "Sehr geehrter Herr Becker"
+          ],
+          "why": "Sehr geehrter Herr Becker, masculine, so -r."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-51.q2",
+          "q": "Greeting for a message to your friend Ali?",
+          "accept": [
+            "Lieber Ali,",
+            "Hallo Ali,",
+            "Lieber Ali",
+            "Hallo Ali"
+          ],
+          "why": "Lieber Ali, (or Hallo Ali,)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-51.q3",
+          "q": "Formal closing?",
+          "accept": [
+            "Mit freundlichen Grüßen"
+          ],
+          "why": "Mit freundlichen Grüßen"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-51.q4",
+          "q": "Fill in: Lieb___ Jonas, ...",
+          "accept": [
+            "er",
+            "Lieber"
+          ],
+          "why": "Lieber. Male: extra r."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-51.q5",
+          "q": "Translate: \"Thank you for the invitation.\"",
+          "accept": [
+            "Vielen Dank für die Einladung!",
+            "Vielen Dank für die Einladung"
+          ],
+          "why": "Vielen Dank für die Einladung!"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-51.q6",
+          "q": "Translate: \"I'm inviting you to my party.\" (einladen, du)",
+          "accept": [
+            "Ich lade dich zu meiner Party ein."
+          ],
+          "why": "Ich lade dich zu meiner Party ein. Separable: ein at the end; zu + dative (meiner)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-51.q7",
+          "q": "Correct the punctuation: Liebe Lena, Am Samstag ist die Party.",
+          "accept": [
+            "Liebe Lena, am Samstag ist die Party."
+          ],
+          "why": "Liebe Lena, am Samstag ist die Party. A small letter after the comma."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-51.q8",
+          "q": "Translate: \"Unfortunately I can't come.\"",
+          "accept": [
+            "Ich kann leider nicht kommen."
+          ],
+          "why": "Ich kann leider nicht kommen."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Copy Maya's two letters by hand, then change the names and dates to make your own.",
+      "revisit": "a1-51.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "If 1 to 4 went wrong, review the greeting step and the liebe/lieber rule. If 7, reread the punctuation trick.",
+      "revisit": "a1-51.s.parts"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for Schreiben Teil 2 in the A1 exam."
+    }
+  ],
+  "task": {
+    "text": "Write a real invitation in German (birthday, dinner, coffee) to someone you know, using the four-part recipe.",
+    "checklist": [
+      "A greeting",
+      "A reason",
+      "When, where, what",
+      "A closing",
+      "An answer date"
+    ]
+  }
+}

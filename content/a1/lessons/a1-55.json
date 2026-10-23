@@ -1,0 +1,882 @@
+{
+  "id": "a1-55",
+  "number": "55",
+  "module": "a1-m8",
+  "title": "Shopping for clothes",
+  "goal": "Ask for sizes and colours, try things on, and decide, all in German.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya haggled at the flea market.",
+    "teaser": "Sophie arrives at the airport."
+  },
+  "words": [
+    {
+      "id": "w.kaufhaus",
+      "de": "Kaufhaus",
+      "en": "department store",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Kaufhäuser"
+    },
+    {
+      "id": "w.wintermantel",
+      "de": "Wintermantel",
+      "en": "winter coat",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Wintermäntel"
+    },
+    {
+      "id": "w.groesse",
+      "de": "Größe",
+      "en": "size",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Größen"
+    },
+    {
+      "id": "w.umkleidekabine",
+      "de": "Umkleidekabine",
+      "en": "changing room",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Umkleidekabinen"
+    },
+    {
+      "id": "w.mantel",
+      "de": "Mantel",
+      "en": "coat",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Mäntel"
+    },
+    {
+      "id": "w.pullover",
+      "de": "Pullover",
+      "en": "jumper",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Pullover"
+    },
+    {
+      "id": "w.rock",
+      "de": "Rock",
+      "en": "skirt",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Röcke"
+    },
+    {
+      "id": "w.schal",
+      "de": "Schal",
+      "en": "scarf",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schals"
+    },
+    {
+      "id": "w.hose",
+      "de": "Hose",
+      "en": "trousers (a pair)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Hosen"
+    },
+    {
+      "id": "w.jacke",
+      "de": "Jacke",
+      "en": "jacket",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Jacken"
+    },
+    {
+      "id": "w.bluse",
+      "de": "Bluse",
+      "en": "blouse",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Blusen"
+    },
+    {
+      "id": "w.muetze",
+      "de": "Mütze",
+      "en": "woolly hat",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mützen"
+    },
+    {
+      "id": "w.hemd",
+      "de": "Hemd",
+      "en": "shirt",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Hemden"
+    },
+    {
+      "id": "w.kleid",
+      "de": "Kleid",
+      "en": "dress",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Kleider"
+    },
+    {
+      "id": "w.t-shirt",
+      "de": "T-Shirt",
+      "en": "T-shirt",
+      "pos": "noun",
+      "article": "das",
+      "plural": "T-Shirts"
+    },
+    {
+      "id": "w.schuhe",
+      "de": "Schuhe",
+      "en": "shoes (plural)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.socken",
+      "de": "Socken",
+      "en": "socks (plural)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.stiefel",
+      "de": "Stiefel",
+      "en": "boots (plural)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.handschuhe",
+      "de": "Handschuhe",
+      "en": "gloves (plural)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.ich-suche",
+      "de": "Ich suche ...",
+      "en": "I'm looking for ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-schaue-nur",
+      "de": "Ich schaue nur.",
+      "en": "I'm just looking.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.welche-groesse-haben-sie",
+      "de": "Welche Größe haben Sie?",
+      "en": "What size are you?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.kann-ich-ihnen-helfen",
+      "de": "Kann ich Ihnen helfen?",
+      "en": "Can I help you? (formal)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-nehme-ihn",
+      "de": "Ich nehme ihn.",
+      "en": "I'll take it. (der)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.das-steht-dir",
+      "de": "Das steht dir.",
+      "en": "That suits you.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.anprobieren",
+      "de": "anprobieren",
+      "en": "to try on",
+      "pos": "verb",
+      "thirdPerson": "probiert an"
+    },
+    {
+      "id": "w.umtauschen",
+      "de": "umtauschen",
+      "en": "to exchange",
+      "pos": "verb",
+      "thirdPerson": "tauscht um"
+    },
+    {
+      "id": "w.stehen",
+      "de": "stehen",
+      "en": "to suit, to stand",
+      "pos": "verb",
+      "thirdPerson": "steht"
+    },
+    {
+      "id": "w.passen",
+      "de": "passen",
+      "en": "to suit, to fit",
+      "pos": "verb",
+      "thirdPerson": "passt"
+    },
+    {
+      "id": "w.gefallen",
+      "de": "gefallen",
+      "en": "to please (like)",
+      "pos": "verb",
+      "thirdPerson": "gefällt"
+    },
+    {
+      "id": "w.eng",
+      "de": "eng",
+      "en": "tight",
+      "pos": "adj"
+    },
+    {
+      "id": "w.weit",
+      "de": "weit",
+      "en": "far",
+      "pos": "adj"
+    },
+    {
+      "id": "w.bequem",
+      "de": "bequem",
+      "en": "comfortable",
+      "pos": "adj"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-55.s.scene",
+      "type": "dialogue",
+      "title": "Maya needs a winter coat",
+      "caption": "Frau Schulz insisted. Listen for er, sie, es and ihn: the pronouns copy the noun's gender.",
+      "moments": [
+        {
+          "id": "a1-55.scene.m1",
+          "scene": "department-store",
+          "time": "day",
+          "place": "Kaufhaus · Looking for a coat",
+          "lines": [
+            {
+              "id": "a1-55.scene.m1.1",
+              "who": "extra",
+              "name": "Assistant",
+              "look": 2,
+              "mood": "happy",
+              "de": "Guten Tag! Kann ich Ihnen helfen?",
+              "en": "Hello! Can I help you?"
+            },
+            {
+              "id": "a1-55.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ja, ich suche einen Wintermantel.",
+              "en": "Yes, I'm looking for a winter coat."
+            },
+            {
+              "id": "a1-55.scene.m1.3",
+              "who": "extra",
+              "name": "Assistant",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Welche Größe haben Sie?",
+              "en": "What size are you?"
+            },
+            {
+              "id": "a1-55.scene.m1.4",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Größe 38.",
+              "en": "Size 38."
+            },
+            {
+              "id": "a1-55.scene.m1.5",
+              "who": "extra",
+              "name": "Assistant",
+              "look": 2,
+              "mood": "happy",
+              "de": "Wie finden Sie diesen hier? In Schwarz oder Rot?",
+              "en": "What do you think of this one? In black or red?"
+            },
+            {
+              "id": "a1-55.scene.m1.6",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Den roten, bitte. Kann ich ihn anprobieren?",
+              "en": "The red one, please. Can I try it on?"
+            },
+            {
+              "id": "a1-55.scene.m1.7",
+              "who": "extra",
+              "name": "Assistant",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Natürlich. Die Umkleidekabine ist dort hinten.",
+              "en": "Of course. The changing room is back there."
+            }
+          ],
+          "collects": [
+            "w.kaufhaus",
+            "w.kann-ich-ihnen-helfen",
+            "w.ich-suche",
+            "w.wintermantel",
+            "w.welche-groesse-haben-sie",
+            "w.groesse",
+            "w.anprobieren",
+            "w.umkleidekabine"
+          ]
+        },
+        {
+          "id": "a1-55.scene.m2",
+          "scene": "department-store",
+          "time": "day",
+          "place": "The changing room",
+          "lines": [
+            {
+              "id": "a1-55.scene.m2.1",
+              "who": "maya",
+              "mood": "confused",
+              "stage": "(coming out)",
+              "de": "Hmm, er ist zu groß. Haben Sie ihn eine Nummer kleiner?",
+              "en": "Hmm, it's too big. Do you have it a size smaller?"
+            },
+            {
+              "id": "a1-55.scene.m2.2",
+              "who": "extra",
+              "name": "Assistant",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Hier, in 36.",
+              "en": "Here, in 36."
+            },
+            {
+              "id": "a1-55.scene.m2.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Der passt perfekt! Und er steht mir, oder?",
+              "en": "This one fits perfectly! And it suits me, doesn't it?"
+            },
+            {
+              "id": "a1-55.scene.m2.4",
+              "who": "extra",
+              "name": "Assistant",
+              "look": 2,
+              "mood": "happy",
+              "de": "Sehr gut sogar!",
+              "en": "Very well, actually!"
+            },
+            {
+              "id": "a1-55.scene.m2.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ich nehme ihn.",
+              "en": "I'll take it."
+            }
+          ],
+          "collects": [
+            "w.passen",
+            "w.stehen",
+            "w.ich-nehme-ihn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-55.s.clothes",
+      "type": "explore",
+      "title": "Clothes, with their articles",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "der Mantel",
+            "coat"
+          ],
+          [
+            "der Pullover",
+            "jumper"
+          ],
+          [
+            "der Rock",
+            "skirt"
+          ],
+          [
+            "der Schal",
+            "scarf"
+          ],
+          [
+            "die Hose",
+            "trousers"
+          ],
+          [
+            "die Jacke",
+            "jacket"
+          ],
+          [
+            "die Bluse",
+            "blouse"
+          ],
+          [
+            "die Mütze",
+            "woolly hat"
+          ],
+          [
+            "das Hemd",
+            "shirt"
+          ],
+          [
+            "das Kleid",
+            "dress"
+          ],
+          [
+            "das T-Shirt",
+            "T-shirt"
+          ],
+          [
+            "die Schuhe",
+            "shoes"
+          ],
+          [
+            "die Socken",
+            "socks"
+          ],
+          [
+            "die Stiefel",
+            "boots"
+          ],
+          [
+            "die Handschuhe",
+            "gloves"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-55.s.hose",
+      "type": "explore",
+      "title": "One pair of trousers is singular",
+      "intro": "Tap to read.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-55.hose.hose",
+            "label": "die Hose is singular",
+            "de": "Ich suche eine Hose.",
+            "detail": "One pair of trousers is eine Hose. German counts trousers as one thing. The plural is die Hosen: several pairs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-55.s.pronouns",
+      "type": "explore",
+      "title": "Pronouns follow the noun's gender",
+      "intro": "When you talk about a clothing item without repeating it, the pronoun must match its grammatical gender, not it. So a coat is \"he\" and a jacket is \"she\". Embrace it.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Noun",
+          "Nominative",
+          "Accusative"
+        ],
+        "rows": [
+          [
+            "der Mantel",
+            "er ist zu groß",
+            "ich nehme ihn"
+          ],
+          [
+            "die Jacke",
+            "sie ist schön",
+            "ich probiere sie an"
+          ],
+          [
+            "das Kleid",
+            "es passt",
+            "ich kaufe es"
+          ],
+          [
+            "die Schuhe",
+            "sie sind bequem",
+            "ich nehme sie"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-55.s.verbs",
+      "type": "explore",
+      "title": "Three verbs for \"fit\" and \"suit\"",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-55.verbs.passen",
+            "label": "passen: the size fits",
+            "de": "Die Hose passt mir nicht.",
+            "detail": "All three take the dative: Die Hose passt mir nicht. (the size is wrong)"
+          },
+          {
+            "id": "a1-55.verbs.stehen",
+            "label": "stehen: it looks good on you",
+            "de": "Rot steht dir!",
+            "detail": "Red looks good on you!"
+          },
+          {
+            "id": "a1-55.verbs.gefallen",
+            "label": "gefallen: you like it",
+            "de": "Der Mantel gefällt mir.",
+            "detail": "I like the coat."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-55.s.zu",
+      "type": "explore",
+      "title": "Too much: zu + adjective",
+      "intro": "Tap to read.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-55.zu.zu",
+            "label": "zu groß, zu klein, zu lang, zu kurz",
+            "de": "Das ist mir zu teuer.",
+            "detail": "Also zu eng (tight), zu weit (loose) and zu teuer (too expensive). Das ist mir zu teuer: that's too expensive for me."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-55.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-55.more.blue",
+            "label": "Other colours",
+            "de": "Haben Sie das auch in Blau?",
+            "detail": "Do you have it in blue too?"
+          },
+          {
+            "id": "a1-55.more.till",
+            "label": "The till",
+            "de": "Wo ist die Kasse?",
+            "detail": "Where's the till?"
+          },
+          {
+            "id": "a1-55.more.look",
+            "label": "Just looking",
+            "de": "Ich schaue nur, danke.",
+            "detail": "I'm just looking, thanks. The most useful shop phrase ever."
+          },
+          {
+            "id": "a1-55.more.exchange",
+            "label": "Exchanging",
+            "de": "Kann ich das umtauschen?",
+            "detail": "Can I exchange it?"
+          },
+          {
+            "id": "a1-55.more.sale",
+            "label": "On sale",
+            "de": "Ist das im Angebot / reduziert?",
+            "detail": "Is it on sale / reduced?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-55.s.good",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-55.good.colour",
+            "label": "Colours after the noun don't change",
+            "de": "Der Mantel ist rot. den roten Mantel",
+            "detail": "After the noun: Der Mantel ist rot. Before a noun they get an ending: der rote Mantel, einen roten Mantel. At A1, den roten as a fixed chunk is enough."
+          },
+          {
+            "id": "a1-55.good.sizes",
+            "label": "German sizes differ from UK and US sizes",
+            "de": "Größe 38",
+            "detail": "UK 10 is about German 38. Shoes: UK 6 is about 39 or 40."
+          },
+          {
+            "id": "a1-55.good.floors",
+            "label": "The Kaufhaus layout",
+            "de": "Damenmode, Herrenmode",
+            "detail": "Damenmode (womenswear), Herrenmode (menswear), Kinderabteilung (kids'), Erdgeschoss (ground floor), erster Stock (first floor)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-55.s.cards",
+      "type": "flipCards",
+      "title": "In the shop",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-55.card.1",
+          "de": "I'm looking for a coat.",
+          "back": "Ich suche einen Mantel.",
+          "wordId": "w.ich-suche"
+        },
+        {
+          "id": "a1-55.card.2",
+          "de": "What size are you?",
+          "back": "Welche Größe haben Sie?",
+          "wordId": "w.welche-groesse-haben-sie"
+        },
+        {
+          "id": "a1-55.card.3",
+          "de": "Can I try it on? (der Mantel)",
+          "back": "Kann ich ihn anprobieren?",
+          "wordId": "w.anprobieren"
+        },
+        {
+          "id": "a1-55.card.4",
+          "de": "It's too big.",
+          "back": "Er ist zu groß.",
+          "wordId": "w.groesse"
+        },
+        {
+          "id": "a1-55.card.5",
+          "de": "Red suits you!",
+          "back": "Rot steht dir!",
+          "wordId": "w.stehen"
+        },
+        {
+          "id": "a1-55.card.6",
+          "de": "The trousers don't fit me.",
+          "back": "Die Hose passt mir nicht.",
+          "wordId": "w.passen"
+        },
+        {
+          "id": "a1-55.card.7",
+          "de": "I'm just looking.",
+          "back": "Ich schaue nur.",
+          "wordId": "w.ich-schaue-nur"
+        },
+        {
+          "id": "a1-55.card.8",
+          "de": "Can I exchange it?",
+          "back": "Kann ich das umtauschen?",
+          "wordId": "w.umtauschen"
+        }
+      ]
+    },
+    {
+      "id": "a1-55.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-55.mistake.1",
+          "when": "The pronoun follows the gender",
+          "setup": "Maya says es about a coat.",
+          "said": {
+            "id": "a1-55.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Der Mantel ist schön. Ich nehme es.",
+            "en": "The coat is lovely. I'll take it."
+          },
+          "reply": {
+            "id": "a1-55.mistake.1.reply",
+            "who": "extra",
+            "name": "Assistant",
+            "look": 2,
+            "mood": "happy",
+            "de": "Der Mantel, also: ich nehme ihn. Ein Mantel ist ein er!",
+            "en": "Der Mantel, so: ich nehme ihn. A coat is a he!"
+          },
+          "fix": "Ich nehme ihn. der Mantel → er in the nominative, ihn in the accusative."
+        },
+        {
+          "id": "a1-55.mistake.2",
+          "when": "die Hose is singular",
+          "setup": "Maya uses a plural verb for one pair of trousers.",
+          "said": {
+            "id": "a1-55.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Die Hose passen mir nicht.",
+            "en": "The trousers don't fit me."
+          },
+          "reply": {
+            "id": "a1-55.mistake.2.reply",
+            "who": "extra",
+            "name": "Assistant",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Eine Hose, eine Hose passt. Die Hose passt Ihnen nicht, ja?",
+            "en": "One Hose, one passt. The trousers don't fit you, right?"
+          },
+          "fix": "Die Hose passt mir nicht. One pair of trousers is singular."
+        },
+        {
+          "id": "a1-55.mistake.3",
+          "when": "passen is size, stehen is looks",
+          "setup": "Maya says passen when she means the colour looks good.",
+          "said": {
+            "id": "a1-55.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Rot passt mir!",
+            "en": "Red looks good on me!"
+          },
+          "reply": {
+            "id": "a1-55.mistake.3.reply",
+            "who": "extra",
+            "name": "Assistant",
+            "look": 2,
+            "mood": "happy",
+            "de": "Rot steht Ihnen, ja! Passen ist die Größe.",
+            "en": "Red suits you, yes! Passen is the size."
+          },
+          "fix": "Rot steht mir. stehen = looks good, passen = the size fits."
+        }
+      ]
+    },
+    {
+      "id": "a1-55.s.fact",
+      "type": "fact",
+      "title": "Sale season",
+      "text": "Germany has an official name for the time of year when shops slash prices: Winterschlussverkauf (end-of-winter sale) and Sommerschlussverkauf. The official versions were abolished in 2004, but everyone still uses the words, often shortened to WSV and SSV."
+    },
+    {
+      "id": "a1-55.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-55.q1",
+          "q": "Translate: \"I'm looking for a jumper.\"",
+          "accept": [
+            "Ich suche einen Pullover."
+          ],
+          "why": "Ich suche einen Pullover. der Pullover → accusative einen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-55.q2",
+          "q": "Pronoun: Die Jacke ist schön. Ich nehme ___.",
+          "accept": [
+            "sie"
+          ],
+          "why": "sie. die Jacke, feminine accusative = sie."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-55.q3",
+          "q": "Pronoun: Der Mantel ist zu groß. Haben Sie ___ kleiner?",
+          "accept": [
+            "ihn"
+          ],
+          "why": "ihn. der Mantel, masculine accusative = ihn."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-55.q4",
+          "q": "Which verb: Die Hose ___ mir nicht. (the size is wrong)",
+          "accept": [
+            "passt"
+          ],
+          "why": "passt. passen = size."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-55.q5",
+          "q": "Which verb: Grün ___ dir super! (it looks good)",
+          "accept": [
+            "steht"
+          ],
+          "why": "steht. stehen = looks good."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-55.q6",
+          "q": "Translate: \"Can I try it on?\" (das Kleid)",
+          "accept": [
+            "Kann ich es anprobieren?"
+          ],
+          "why": "Kann ich es anprobieren? das Kleid = es; anprobieren is separable but stays together as an infinitive."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-55.q7",
+          "q": "Translate: \"I'm just looking.\"",
+          "accept": [
+            "Ich schaue nur.",
+            "Ich schaue nur, danke."
+          ],
+          "why": "Ich schaue nur."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-55.q8",
+          "q": "Is eine Hose one pair of trousers or one trouser leg?",
+          "options": [
+            "One pair of trousers",
+            "One trouser leg"
+          ],
+          "answer": 0,
+          "why": "One pair of trousers. German counts trousers as one thing."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Act out the scene with your own clothes at home, playing both parts.",
+      "revisit": "a1-55.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "If 2 or 3 went wrong, review the pronoun table. If 4 or 5, learn passen / stehen / gefallen.",
+      "revisit": "a1-55.s.pronouns"
+    },
+    {
+      "min": 7,
+      "text": "You're ready to go shopping. Your wallet may not be."
+    }
+  ],
+  "task": {
+    "text": "Go into a clothes shop and use at least two German sentences: Ich schaue nur and Haben Sie das in Größe ...?",
+    "checklist": [
+      "Ich schaue nur",
+      "Haben Sie das in Größe ...?",
+      "One colour or size question"
+    ]
+  }
+}

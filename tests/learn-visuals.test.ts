@@ -7,7 +7,7 @@ import { Avatar, MAX_AVATAR_SIZE, MIN_AVATAR_SIZE } from "@/components/learn/Ava
 import { AVATAR_WHO, MOODS, isAvatarWho } from "@/components/learn/avatar/avatar-types";
 import { Backdrop } from "@/components/learn/Backdrop";
 import { LessonPlayer } from "@/components/learn/player/LessonPlayer";
-import { BUILT_SCENES, SCENE_COMPONENTS, SCENE_LABELS } from "@/components/learn/scenes/scene-registry";
+import { BUILT_SCENES, SCENE_COMPONENTS, SCENE_LABELS, SCENE_SETTING } from "@/components/learn/scenes/scene-registry";
 import { Cast } from "@/lib/content/course-schema";
 import { Lesson, Scene, TimeOfDay } from "@/lib/content/schema";
 
@@ -59,6 +59,14 @@ describe("Backdrop", () => {
   it("writes every scene name the way people spell it", () => {
     expect(Object.keys(SCENE_LABELS).sort()).toEqual([...Scene.options].sort());
     expect(SCENE_LABELS.spaeti).toBe("Späti");
+  });
+
+  it("says whether every scene is indoors or outdoors", () => {
+    expect(Object.keys(SCENE_SETTING).sort()).toEqual([...Scene.options].sort());
+    expect(SCENE_SETTING.bedroom).toBe("indoor");
+    expect(SCENE_SETTING.supermarket).toBe("indoor");
+    expect(SCENE_SETTING.street).toBe("outdoor");
+    expect(SCENE_SETTING.park).toBe("outdoor");
   });
 
   it("has artwork for every scene", () => {

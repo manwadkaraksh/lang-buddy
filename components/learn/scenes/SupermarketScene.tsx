@@ -1,5 +1,5 @@
+import { CeilingTube, SignText } from "./scene-parts";
 const fill = (token: string) => ({ fill: `var(--${token})` });
-const LAMP_LIT = { fill: "var(--bd-lamp-colour)", opacity: "calc(0.6 + var(--bd-lamp-o) * 0.4)" };
 const GLASS = { fill: "#dfe9ef", opacity: 0.8 };
 const COLOURS = ["bd-accent-1", "bd-accent-2", "bd-accent-3", "bd-plant"];
 const pick = (i: number) => COLOURS[i % COLOURS.length];
@@ -97,20 +97,14 @@ export function SupermarketScene() {
       {/* ceiling and lights */}
       <rect width="400" height="20" style={fill("bd-metal")} />
       {[70, 200, 330].map((x) => (
-        <g key={x}>
-          <rect x={x - 30} y="20" width="60" height="6" rx="3" style={LAMP_LIT} />
-          <rect x={x - 42} y="24" width="84" height="34" rx="17" style={{ fill: "var(--bd-lamp-colour)", opacity: "calc(var(--bd-lamp-o) * 0.2)" }} />
-        </g>
+        <CeilingTube key={x} x={x} y={18} w={60} />
       ))}
 
       {/* the hanging aisle sign: two wires, a board and three dots for the number */}
       <rect x="150" y="20" width="1.5" height="14" style={fill("bd-metal")} />
       <rect x="198" y="20" width="1.5" height="14" style={fill("bd-metal")} />
       <rect x="138" y="34" width="72" height="20" rx="4" style={fill("bd-accent-2")} />
-      <rect x="146" y="41" width="30" height="6" rx="2" style={{ fill: "var(--bd-paper)" }} />
-      {[184, 192, 200].map((x) => (
-        <circle key={x} cx={x} cy="44" r="2.5" style={{ fill: "var(--bd-paper)" }} />
-      ))}
+      <SignText x={174} y={48.5} size={12}>Gang 3</SignText>
 
       {/* the shelf unit */}
       <rect x="8" y="60" width="244" height="112" rx="3" style={fill("bd-wood-2")} />
@@ -122,6 +116,14 @@ export function SupermarketScene() {
           {Array.from({ length: 8 }, (_, i) => (
             <rect key={i} x={20 + i * 29} y={b + 1} width="9" height="2.5" rx="0.5" style={{ fill: i % 3 === 0 ? "var(--bd-accent-3)" : "var(--bd-paper)" }} />
           ))}
+        </g>
+      ))}
+
+      {/* category tags on the shelf edges */}
+      {[[96, "Getränke"], [128, "Milch · Brot"], [160, "Wasser · Eier"]].map(([b, label]) => (
+        <g key={b as number}>
+          <rect x="14" y={(b as number) + 0.5} width="46" height="8" rx="1.5" style={{ fill: "var(--bd-paper)" }} />
+          <SignText x={37} y={(b as number) + 6.6} size={6} fillColour="var(--bd-wood-2)">{label as string}</SignText>
         </g>
       ))}
 
@@ -161,7 +163,9 @@ export function SupermarketScene() {
         <Box key={i} x={140 + i * 25} b={boards[2]} w={21} h={26} c={pick(i)} />
       ))}
 
-      {/* the chilled cabinet: frame, glass door and cartons */}
+      {/* the chilled cabinet: frame, glass door and cartons, with its sign */}
+      <rect x="258" y="50" width="52" height="11" rx="3" style={fill("bd-accent-2")} />
+      <SignText x={284} y={58.5} size={7.5}>Kühlregal</SignText>
       <rect x="258" y="62" width="52" height="108" rx="3" style={fill("bd-metal")} />
       <rect x="262" y="66" width="44" height="100" rx="2" style={GLASS} />
       <rect x="262" y="66" width="44" height="100" rx="2" style={{ fill: "var(--bd-accent-2)", opacity: 0.18 }} />
@@ -180,8 +184,8 @@ export function SupermarketScene() {
       <rect x="296" y="66" width="2" height="100" style={{ fill: "var(--bd-paper)", opacity: 0.6 }} />
 
       {/* the checkout: lamp pole with its number, counter, belt and items on it */}
-      <rect x="352" y="62" width="14" height="12" rx="3" style={fill("bd-accent-1")} />
-      <circle cx="359" cy="68" r="2" style={{ fill: "var(--bd-paper)" }} />
+      <rect x="330" y="58" width="56" height="15" rx="3" style={fill("bd-accent-1")} />
+      <SignText x={358} y={69} size={9.5}>Kasse 3</SignText>
       <rect x="358" y="74" width="2.5" height="62" style={fill("bd-metal")} />
       <rect x="322" y="138" width="78" height="42" rx="4" style={fill("bd-wood")} />
       <rect x="322" y="138" width="78" height="9" rx="2" style={fill("bd-metal")} />
@@ -200,9 +204,10 @@ export function SupermarketScene() {
       <rect y="206" width="400" height="2" style={{ fill: "var(--bd-paper)", opacity: 0.4 }} />
 
       {/* an offer sign on the floor: a yellow A-frame with a price circle */}
-      <polygon points="206,226 220,190 234,226" style={fill("bd-accent-3")} />
-      <circle cx="220" cy="208" r="6" style={fill("bd-accent-1")} />
-      <rect x="216" y="207" width="8" height="2" rx="1" style={{ fill: "var(--bd-paper)" }} />
+      <polygon points="194,230 220,184 246,230" style={fill("bd-accent-3")} />
+      <polygon points="202,228 220,194 238,228" style={{ fill: "var(--bd-paper)", opacity: 0.9 }} />
+      <SignText x={220} y={217} size={6} fillColour="var(--bd-accent-1)">Angebot</SignText>
+      <SignText x={220} y={225.5} size={5.5} fillColour="var(--bd-wood-2)">0,99 €</SignText>
 
       {/* a trolley with shopping in it */}
       <g>
@@ -219,8 +224,9 @@ export function SupermarketScene() {
         <circle cx="120" cy="224" r="5" style={fill("bd-wood-2")} />
       </g>
 
-      {/* apples in a crate by the till */}
+      {/* apples in a crate by the till, with a label */}
       <rect x="276" y="206" width="36" height="16" rx="2" style={fill("bd-wood")} />
+      <SignText x={294} y={217} size={7} fillColour="var(--bd-paper)">Äpfel</SignText>
       {[283, 292, 301].map((cx, i) => (
         <Apple key={cx} cx={cx} cy={204} c={i === 1 ? "bd-plant" : "bd-accent-1"} />
       ))}

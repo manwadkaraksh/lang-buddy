@@ -1,7 +1,7 @@
 import type { z } from "zod";
 import type { TimeOfDay } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
-import { SCENE_COMPONENTS, type SceneName } from "./scenes/scene-registry";
+import { SCENE_COMPONENTS, SCENE_SETTING, type SceneName } from "./scenes/scene-registry";
 
 export type TimeName = z.infer<typeof TimeOfDay>;
 
@@ -12,7 +12,7 @@ export type TimeName = z.infer<typeof TimeOfDay>;
 export function Backdrop({ scene, time, className }: { scene: SceneName; time: TimeName; className?: string }) {
   const Scene = SCENE_COMPONENTS[scene];
   return (
-    <div aria-hidden className={cn("lb-scene overflow-hidden", className)} data-scene={scene} data-time={time}>
+    <div aria-hidden className={cn("lb-scene overflow-hidden", className)} data-scene={scene} data-setting={SCENE_SETTING[scene]} data-time={time}>
       <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMax slice" className="block size-full">
         <Scene />
         <rect width="400" height="240" style={{ fill: "var(--bd-tint)", opacity: "var(--bd-tint-o)" }} />

@@ -175,6 +175,11 @@
 .lb-scene[data-time="evening"] { --bd-sky: #f3c6a0; --bd-sun: #ee8a3c; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: 16px;  --bd-sun-y: 14px; --bd-tint: #ff9a5c; --bd-tint-o: 0.16; --bd-lamp-o: 0.35; }
 .lb-scene[data-time="night"]   { --bd-sky: #1f2a44; --bd-sun: #f7c948; --bd-sun-o: 0; --bd-moon-o: 1; --bd-sun-x: 0px;   --bd-sun-y: 0px;   --bd-tint: #1d2f7a; --bd-tint-o: 0.42; --bd-lamp-o: 0.8; }
 
+/* Indoors the night comes through the windows and the lights, not as a dark wash over the room: a light cool tint, and every lamp, sign and bulb glows at full strength. */
+.lb-scene[data-setting="indoor"][data-time="evening"] { --bd-lamp-o: 0.65; }
+.lb-scene[data-setting="indoor"][data-time="night"]   { --bd-tint: #2a3a7a; --bd-tint-o: 0.16; --bd-lamp-o: 1; }
+.lb-scene[data-setting="outdoor"][data-time="night"]  { --bd-lamp-o: 1; }
+
 /* Avatars: idle bob, blink and a short reaction when the mood changes (happy hops, surprised pops, confused tilts). */
 @keyframes lb-bob          { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
 @keyframes lb-blink        { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }

@@ -1,3 +1,4 @@
+import { Glow } from "./scene-parts";
 const fill = (token: string) => ({ fill: `var(--${token})` });
 const LAMP_LIT = { fill: "var(--bd-lamp-colour)", opacity: "calc(0.55 + var(--bd-lamp-o) * 0.45)" };
 const GLASS = { fill: "#dfe9ef", opacity: 0.55 };
@@ -39,6 +40,10 @@ export function TaxiScene() {
       <rect width="400" height="22" style={fill("bd-wall")} />
       <polygon points="0,0 50,0 74,142 0,142" style={fill("bd-wall")} />
       <polygon points="400,0 350,0 326,142 400,142" style={fill("bd-wall")} />
+      {/* the dome light in the roof lining: a bulb that glows at night */}
+      <Glow cx={290} cy={26} r={46} strength={0.5} />
+      <ellipse cx="290" cy="14" rx="16" ry="6" style={fill("bd-metal")} />
+      <ellipse cx="290" cy="15" rx="10" ry="3.6" style={LAMP_LIT} />
       {/* the rear-view mirror, a sun visor and an air freshener */}
       <rect x="182" y="22" width="40" height="14" rx="5" style={fill("bd-metal")} />
       <rect x="199" y="17" width="5" height="7" style={fill("bd-metal")} />

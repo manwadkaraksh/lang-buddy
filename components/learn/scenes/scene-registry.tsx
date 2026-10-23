@@ -73,5 +73,29 @@ export const SCENE_LABELS: Record<SceneName, string> = {
   station: "Station",
 };
 
+/** Where a scene is set. Indoors (enclosed, with or without windows) night comes through the window and the lights, and the room stays readable; outdoors (and open-sided places like the platform) the whole scene darkens. */
+export const SCENE_SETTING: Record<SceneName, "indoor" | "outdoor"> = {
+  kitchen: "indoor",
+  stairwell: "indoor",
+  office: "indoor",
+  spaeti: "indoor",
+  street: "outdoor",
+  ubahn: "indoor",
+  bakery: "indoor",
+  cafe: "indoor",
+  "waiting-room": "indoor",
+  park: "outdoor",
+  gasthaus: "indoor",
+  "flea-market": "outdoor",
+  bedroom: "indoor",
+  supermarket: "indoor",
+  "department-store": "indoor",
+  taxi: "indoor",
+  pharmacy: "indoor",
+  gym: "indoor",
+  "post-office": "indoor",
+  station: "outdoor",
+};
+
 /** The scenes that have their own artwork, for /dev/visuals. */
 export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market", "ubahn", "bedroom", "supermarket", "department-store", "taxi", "pharmacy", "gym", "post-office", "station"];

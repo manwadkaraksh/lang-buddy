@@ -1,3 +1,4 @@
+import { CeilingTube } from "./scene-parts";
 const fill = (token: string) => ({ fill: `var(--${token})` });
 const LAMP_LIT = { fill: "var(--bd-lamp-colour)", opacity: "calc(0.6 + var(--bd-lamp-o) * 0.4)" };
 const TEXT = { fontFamily: "var(--font-sans), sans-serif", fontWeight: 800 } as const;
@@ -21,10 +22,7 @@ export function PostOfficeScene() {
       {/* ceiling and lights */}
       <rect width="400" height="16" style={fill("bd-metal")} />
       {[70, 200, 330].map((x) => (
-        <g key={x}>
-          <rect x={x - 28} y="16" width="56" height="5" rx="2.5" style={LAMP_LIT} />
-          <rect x={x - 40} y="20" width="80" height="30" rx="15" style={{ fill: "var(--bd-lamp-colour)", opacity: "calc(var(--bd-lamp-o) * 0.2)" }} />
-        </g>
+        <CeilingTube key={x} x={x} y={14} w={56} />
       ))}
 
       {/* the yellow banner */}

@@ -1,3 +1,4 @@
+import { CeilingTube } from "./scene-parts";
 const fill = (token: string) => ({ fill: `var(--${token})` });
 const LAMP_LIT = { fill: "var(--bd-lamp-colour)", opacity: "calc(0.6 + var(--bd-lamp-o) * 0.4)" };
 const TEXT = { fontFamily: "var(--font-sans), sans-serif", fontWeight: 800 } as const;
@@ -33,10 +34,7 @@ export function GymScene() {
         <rect key={i} x={20 + i * 52} y="16" width="2" height="7" style={{ fill: "var(--bd-paper)", opacity: 0.5 }} />
       ))}
       {[60, 200, 340].map((x) => (
-        <g key={x}>
-          <rect x={x - 30} y="23" width="60" height="5" rx="2.5" style={LAMP_LIT} />
-          <rect x={x - 42} y="26" width="84" height="26" rx="13" style={{ fill: "var(--bd-lamp-colour)", opacity: "calc(var(--bd-lamp-o) * 0.2)" }} />
-        </g>
+        <CeilingTube key={x} x={x} y={21} w={60} />
       ))}
 
       {/* the studio name on a stripe */}

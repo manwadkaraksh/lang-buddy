@@ -1,5 +1,5 @@
+import { CeilingTube } from "./scene-parts";
 const fill = (token: string) => ({ fill: `var(--${token})` });
-const LAMP_LIT = { fill: "var(--bd-lamp-colour)", opacity: "calc(0.6 + var(--bd-lamp-o) * 0.4)" };
 const COLOURS = ["bd-accent-1", "bd-accent-2", "bd-accent-3", "bd-plant"];
 const pick = (i: number) => COLOURS[i % COLOURS.length];
 const TEXT = { fontFamily: "var(--font-sans), sans-serif", fontWeight: 800 } as const;
@@ -41,10 +41,7 @@ export function PharmacyScene() {
       {/* ceiling and lights */}
       <rect width="400" height="18" style={fill("bd-metal")} />
       {[60, 200, 340].map((x) => (
-        <g key={x}>
-          <rect x={x - 26} y="18" width="52" height="5" rx="2.5" style={LAMP_LIT} />
-          <rect x={x - 38} y="22" width="76" height="30" rx="15" style={{ fill: "var(--bd-lamp-colour)", opacity: "calc(var(--bd-lamp-o) * 0.2)" }} />
-        </g>
+        <CeilingTube key={x} x={x} y={16} w={52} />
       ))}
 
       {/* the hanging sign: a green cross and the word */}

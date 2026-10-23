@@ -1,7 +1,7 @@
 import { German } from "@/components/learn/German";
 import type { WidgetProps } from "../explore-widgets";
 
-/** A plain grid. Columns listed in deColumns are German and get lang="de". */
+/** A plain grid. Columns listed in deColumns are German and get lang="de"; long German words hyphenate so the table fits a phone. */
 export function TableWidget({ body }: WidgetProps<"table">) {
   return (
     <div className="overflow-x-auto rounded-lg border border-line bg-surface">
@@ -9,7 +9,7 @@ export function TableWidget({ body }: WidgetProps<"table">) {
         <thead>
           <tr className="border-b border-line">
             {body.columns.map((column) => (
-              <th key={column} scope="col" className="px-4 py-3 text-label uppercase text-ink-2">
+              <th key={column} scope="col" className="px-3 py-3 text-label uppercase text-ink-2 sm:px-4">
                 {column}
               </th>
             ))}
@@ -19,8 +19,8 @@ export function TableWidget({ body }: WidgetProps<"table">) {
           {body.rows.map((row, r) => (
             <tr key={r} className="border-b border-line last:border-b-0">
               {row.map((cell, c) => (
-                <td key={c} className="px-4 py-3 align-top">
-                  {body.deColumns.includes(c) ? <German className="text-german">{cell}</German> : cell}
+                <td key={c} className="px-3 py-3 align-top sm:px-4">
+                  {body.deColumns.includes(c) ? <German className="hyphens-auto text-german">{cell}</German> : cell}
                 </td>
               ))}
             </tr>

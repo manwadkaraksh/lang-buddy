@@ -1,0 +1,312 @@
+{
+  "id": "a1-17",
+  "number": "17",
+  "module": "a1-m3",
+  "title": "Describe it",
+  "goal": "Describe places, things and people with the 30 most useful adjectives.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya compared rents with Jonas.",
+    "teaser": "Friday drinks: three worlds collide."
+  },
+  "words": [
+    { "id": "w.gross", "de": "groß", "en": "big", "pos": "adj" },
+    { "id": "w.klein", "de": "klein", "en": "small", "pos": "adj" },
+    { "id": "w.alt", "de": "alt", "en": "old", "pos": "adj" },
+    { "id": "w.neu", "de": "neu", "en": "new", "pos": "adj" },
+    { "id": "w.jung", "de": "jung", "en": "young", "pos": "adj" },
+    { "id": "w.teuer", "de": "teuer", "en": "expensive", "pos": "adj" },
+    { "id": "w.billig", "de": "billig", "en": "cheap (can sound cheap and nasty)", "pos": "adj" },
+    { "id": "w.guenstig", "de": "günstig", "en": "affordable, good value", "pos": "adj" },
+    { "id": "w.laut", "de": "laut", "en": "loud", "pos": "adj" },
+    { "id": "w.leise", "de": "leise", "en": "quiet", "pos": "adj" },
+    { "id": "w.ruhig", "de": "ruhig", "en": "calm, quiet", "pos": "adj" },
+    { "id": "w.hell", "de": "hell", "en": "bright", "pos": "adj" },
+    { "id": "w.dunkel", "de": "dunkel", "en": "dark", "pos": "adj" },
+    { "id": "w.schoen", "de": "schön", "en": "beautiful, nice", "pos": "adj" },
+    { "id": "w.haesslich", "de": "hässlich", "en": "ugly", "pos": "adj" },
+    { "id": "w.gut", "de": "gut", "en": "good", "pos": "adj" },
+    { "id": "w.schlecht-adj", "de": "schlecht", "en": "bad", "pos": "adj" },
+    { "id": "w.warm", "de": "warm", "en": "warm", "pos": "adj" },
+    { "id": "w.kalt", "de": "kalt", "en": "cold", "pos": "adj" },
+    { "id": "w.schnell", "de": "schnell", "en": "fast", "pos": "adj" },
+    { "id": "w.langsam", "de": "langsam", "en": "slow", "pos": "adj" },
+    { "id": "w.lang", "de": "lang", "en": "long", "pos": "adj" },
+    { "id": "w.kurz", "de": "kurz", "en": "short", "pos": "adj" },
+    { "id": "w.voll", "de": "voll", "en": "full", "pos": "adj" },
+    { "id": "w.leer", "de": "leer", "en": "empty", "pos": "adj" },
+    { "id": "w.einfach", "de": "einfach", "en": "easy", "pos": "adj" },
+    { "id": "w.schwierig", "de": "schwierig", "en": "difficult", "pos": "adj" },
+    { "id": "w.nah", "de": "nah", "en": "near", "pos": "adj" },
+    { "id": "w.weit", "de": "weit", "en": "far", "pos": "adj" },
+    { "id": "w.sauber", "de": "sauber", "en": "clean", "pos": "adj" },
+    { "id": "w.schmutzig", "de": "schmutzig", "en": "dirty", "pos": "adj" },
+    { "id": "w.lecker", "de": "lecker", "en": "tasty", "pos": "adj" },
+    { "id": "w.riesig", "de": "riesig", "en": "huge", "pos": "adj" },
+    { "id": "w.frisch", "de": "frisch", "en": "fresh", "pos": "adj" },
+    { "id": "w.ein-bisschen", "de": "ein bisschen", "en": "a bit", "pos": "adv" },
+    { "id": "w.ziemlich", "de": "ziemlich", "en": "quite", "pos": "adv" },
+    { "id": "w.sehr", "de": "sehr", "en": "very", "pos": "adv" },
+    { "id": "w.zu", "de": "zu", "en": "too (a problem)", "pos": "adv" }
+  ],
+  "steps": [
+    {
+      "id": "a1-17.s.scene",
+      "type": "dialogue",
+      "title": "Maya and Jonas review a new café",
+      "caption": "Spot the adjectives after ist. They never change.",
+      "moments": [
+        {
+          "id": "a1-17.scene.m1",
+          "scene": "cafe",
+          "time": "day",
+          "place": "First impressions · 15:00",
+          "lines": [
+            { "id": "a1-17.scene.m1.1", "who": "maya", "mood": "happy", "de": "Das Café ist schön, oder?", "en": "The café is nice, isn't it?" },
+            { "id": "a1-17.scene.m1.2", "who": "jonas", "mood": "neutral", "de": "Ja, aber es ist laut. Und voll.", "en": "Yes, but it's loud. And full." },
+            { "id": "a1-17.scene.m1.3", "who": "maya", "mood": "happy", "de": "Der Kaffee ist lecker!", "en": "The coffee is delicious!" }
+          ],
+          "collects": ["w.schoen", "w.laut", "w.voll", "w.lecker"]
+        },
+        {
+          "id": "a1-17.scene.m2",
+          "scene": "cafe",
+          "time": "day",
+          "place": "The bill · 15:10",
+          "lines": [
+            { "id": "a1-17.scene.m2.1", "who": "jonas", "mood": "neutral", "de": "Lecker, ja. Aber zu teuer. Fünf Euro!", "en": "Delicious, yes. But too expensive. Five euros!" },
+            { "id": "a1-17.scene.m2.2", "who": "maya", "mood": "happy", "de": "Der Kuchen ist riesig! Und frisch.", "en": "The cake is huge! And fresh." },
+            { "id": "a1-17.scene.m2.3", "who": "jonas", "mood": "happy", "de": "Okay, okay. Ich komme wieder.", "en": "OK, OK. I'll come back." }
+          ],
+          "collects": ["w.zu", "w.teuer", "w.riesig", "w.frisch"]
+        }
+      ]
+    },
+    {
+      "id": "a1-17.s.after-sein",
+      "type": "explore",
+      "title": "Adjectives after sein",
+      "intro": "Good news: when an adjective comes after sein (ist, sind ...), it never changes. Der Kaffee ist gut. Die Pizza ist gut. Die Brötchen sind gut. Always just gut. Endings come later, at A2, when adjectives go before a noun.",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Der Kaffee ist gut.", "The coffee is good."],
+          ["Die Pizza ist gut.", "The pizza is good."],
+          ["Die Brötchen sind gut.", "The rolls are good."]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-17.s.pairs-1",
+      "type": "explore",
+      "title": "Opposite pairs (1 of 2)",
+      "intro": "Learn adjectives in opposite pairs.",
+      "body": {
+        "widget": "table",
+        "columns": ["Pair", "English", "Example"],
+        "rows": [
+          ["groß – klein", "big – small", "Die Wohnung ist klein."],
+          ["alt – neu", "old – new", "Das Handy ist neu."],
+          ["alt – jung", "old – young", "Frau Schulz ist alt, aber fit."],
+          ["teuer – billig / günstig", "expensive – cheap / affordable", "Der Späti ist günstig."],
+          ["laut – leise / ruhig", "loud – quiet / calm", "Die Straße ist ruhig."],
+          ["hell – dunkel", "bright – dark", "Das Zimmer ist hell."],
+          ["schön – hässlich", "beautiful, nice – ugly", "Das Wetter ist schön."],
+          ["gut – schlecht", "good – bad", "Der Film ist schlecht."]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-17.s.pairs-2",
+      "type": "explore",
+      "title": "Opposite pairs (2 of 2)",
+      "body": {
+        "widget": "table",
+        "columns": ["Pair", "English", "Example"],
+        "rows": [
+          ["warm – kalt", "warm – cold", "Der Kaffee ist kalt!"],
+          ["schnell – langsam", "fast – slow", "Das WLAN ist langsam."],
+          ["lang – kurz", "long – short", "Die Schlange ist lang."],
+          ["voll – leer", "full – empty", "Der Zug ist voll."],
+          ["einfach – schwierig", "easy – difficult", "Deutsch ist ... schwierig!"],
+          ["nah – weit", "near – far", "Ist das weit?"],
+          ["sauber – schmutzig", "clean – dirty", "Die Küche ist sauber."]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-17.s.volume",
+      "type": "explore",
+      "title": "Turn up the volume",
+      "body": {
+        "widget": "table",
+        "columns": ["Word", "Strength", "Example"],
+        "rows": [
+          ["ein bisschen", "a bit", "ein bisschen teuer"],
+          ["ziemlich", "quite", "ziemlich laut"],
+          ["sehr", "very", "sehr schön"],
+          ["total / echt / mega", "really (casual)", "total lecker, echt cool"],
+          ["zu", "too (a problem!)", "zu teuer"]
+        ],
+        "deColumns": [0, 2]
+      },
+      "fact": "Sehr teuer is just very expensive. Zu teuer means too expensive for you, so you won't buy it."
+    },
+    {
+      "id": "a1-17.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-17.know.food", "label": "Food words", "de": "lecker · Schmeckt gut!", "detail": "lecker (tasty) is the everyday word. Schmeckt gut! also means \"tastes good\"." },
+          { "id": "a1-17.know.more", "label": "More examples", "de": "Die U-Bahn ist sauber und schnell.", "detail": "Mein Chef ist nett, aber sehr streng. (My boss is nice, but very strict.) Die U-Bahn ist sauber und schnell. (The U-Bahn is clean and fast.) Die Party ist langweilig. Komm, wir gehen! (The party is boring. Come on, let's go!)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-17.s.cards",
+      "type": "flipCards",
+      "title": "Opposites",
+      "prompt": "Think of the opposite, then tap the card to check.",
+      "cards": [
+        { "id": "a1-17.card.1", "de": "laut", "back": "Loud. The opposite is leise or ruhig.", "wordId": "w.laut" },
+        { "id": "a1-17.card.2", "de": "teuer", "back": "Expensive. The positive opposite is günstig; billig can sound cheap and nasty.", "wordId": "w.teuer" },
+        { "id": "a1-17.card.3", "de": "voll", "back": "Full. The opposite is leer.", "wordId": "w.voll" },
+        { "id": "a1-17.card.4", "de": "schnell", "back": "Fast. The opposite is langsam.", "wordId": "w.schnell" },
+        { "id": "a1-17.card.5", "de": "hell", "back": "Bright. The opposite is dunkel.", "wordId": "w.hell" },
+        { "id": "a1-17.card.6", "de": "nah", "back": "Near. The opposite is weit.", "wordId": "w.nah" },
+        { "id": "a1-17.card.7", "de": "lecker", "back": "Tasty. The everyday food word.", "wordId": "w.lecker" },
+        { "id": "a1-17.card.8", "de": "zu teuer", "back": "Too expensive: a problem. sehr teuer is just very expensive.", "wordId": "w.zu" }
+      ]
+    },
+    {
+      "id": "a1-17.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-17.mistake.1",
+          "when": "Endings after sein",
+          "setup": "Maya describes the flat and adds an ending out of habit.",
+          "said": { "id": "a1-17.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Die Wohnung ist kleine.", "en": "The flat is small." },
+          "reply": { "id": "a1-17.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Kleine? Da fehlt ein Wort.", "en": "Kleine? A word is missing." },
+          "fix": "No endings after sein: Die Wohnung ist klein."
+        },
+        {
+          "id": "a1-17.mistake.2",
+          "when": "billig",
+          "setup": "Maya compliments Herr Öztürk's prices.",
+          "said": { "id": "a1-17.mistake.2.said", "who": "maya", "mood": "happy", "de": "Dein Laden ist billig!", "en": "Your shop is cheap!" },
+          "reply": { "id": "a1-17.mistake.2.reply", "who": "ozturk", "mood": "surprised", "de": "Billig? Ich bin günstig, nicht billig!", "en": "Cheap? I'm good value, not cheap!" },
+          "fix": "billig can sound like cheap and nasty. For prices, günstig sounds better."
+        },
+        {
+          "id": "a1-17.mistake.3",
+          "when": "zu or sehr",
+          "setup": "Maya says the coffee is too expensive, but she is happy to buy two.",
+          "said": { "id": "a1-17.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Der Kaffee ist zu teuer, aber ich nehme zwei!", "en": "The coffee is too expensive, but I'll take two!" },
+          "reply": { "id": "a1-17.mistake.3.reply", "who": "jonas", "mood": "confused", "de": "Zu teuer ... und du nimmst zwei?", "en": "Too expensive ... and you take two?" },
+          "fix": "zu teuer means too expensive for you, so you won't buy it. Say sehr teuer for very expensive."
+        }
+      ]
+    },
+    {
+      "id": "a1-17.s.fact",
+      "type": "fact",
+      "title": "Geil",
+      "text": "Germans use geil (literally \"horny\") among friends to mean \"awesome\". You'll hear it, but don't use it with your landlord."
+    },
+    {
+      "id": "a1-17.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-17.q1",
+          "q": "What is the opposite of laut?",
+          "accept": ["leise", "ruhig"],
+          "why": "leise or ruhig."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-17.q2",
+          "q": "What is the opposite of teuer (one that sounds positive)?",
+          "accept": ["günstig"],
+          "why": "günstig."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-17.q3",
+          "q": "Fill in: Die Pizza ist ___. (tasty)",
+          "accept": ["lecker"],
+          "why": "lecker."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-17.q4",
+          "q": "Correct it: Die Küche ist saubere.",
+          "accept": ["Die Küche ist sauber."],
+          "why": "Die Küche ist sauber. No ending after sein."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-17.q5",
+          "q": "Which one is a problem?",
+          "options": ["sehr teuer", "zu teuer"],
+          "answer": 1,
+          "why": "zu teuer. Too expensive for you."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-17.q6",
+          "q": "Translate: \"The train is full.\"",
+          "accept": ["Der Zug ist voll."],
+          "why": "Der Zug ist voll."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-17.q7",
+          "q": "Translate: \"The Wi-Fi is quite slow.\"",
+          "accept": ["Das WLAN ist ziemlich langsam."],
+          "why": "Das WLAN ist ziemlich langsam."
+        },
+        {
+          "kind": "order",
+          "id": "a1-17.q8",
+          "q": "Build a sentence about your home, starting with Die.",
+          "tokens": ["klein", "ist", "Die", "Wohnung"],
+          "answer": [2, 3, 1, 0],
+          "why": "Die Wohnung ist klein. No ending after ist."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn five opposite pairs today, five tomorrow, five the day after.",
+      "revisit": "a1-17.s.pairs-1"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 4 or 8? Remember: no endings after sein. Wrong on 5 or 7? Review \"Turn up the volume\".",
+      "revisit": "a1-17.s.volume"
+    },
+    {
+      "min": 7,
+      "text": "Your descriptions just got much more colourful."
+    }
+  ],
+  "task": {
+    "text": "Describe your street, your room and your favourite café in one sentence each.",
+    "checklist": ["One sentence about your street", "One sentence about your room", "One sentence about your favourite café"]
+  }
+}

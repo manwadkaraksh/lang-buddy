@@ -1,0 +1,269 @@
+{
+  "id": "a1-18",
+  "number": "18",
+  "module": "a1-m3",
+  "title": "This is my colleague",
+  "goal": "Introduce other people, casually and formally, and react when you're introduced.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya described the café.",
+    "teaser": "Sticky notes appear all over the kitchen."
+  },
+  "words": [
+    { "id": "w.das-ist", "de": "Das ist ...", "en": "This is ...", "pos": "phrase" },
+    { "id": "w.das-sind", "de": "Das sind ...", "en": "These are ...", "pos": "phrase" },
+    { "id": "w.freut-mich", "de": "Freut mich!", "en": "Nice to meet you!", "pos": "phrase" },
+    { "id": "w.mitbewohner", "de": "Mitbewohner", "en": "flatmate", "pos": "noun", "article": "der", "plural": "Mitbewohner" },
+    { "id": "w.mitbewohnerin", "de": "Mitbewohnerin", "en": "flatmate (f)", "pos": "noun", "article": "die", "plural": "Mitbewohnerinnen" },
+    { "id": "w.kollege", "de": "Kollege", "en": "colleague (m)", "pos": "noun", "article": "der", "plural": "Kollegen" },
+    { "id": "w.kollegin", "de": "Kollegin", "en": "colleague (f)", "pos": "noun", "article": "die", "plural": "Kolleginnen" },
+    { "id": "w.freund", "de": "Freund", "en": "friend (m), boyfriend", "pos": "noun", "article": "der", "plural": "Freunde" },
+    { "id": "w.freundin", "de": "Freundin", "en": "friend (f), girlfriend", "pos": "noun", "article": "die", "plural": "Freundinnen" },
+    { "id": "w.nachbar", "de": "Nachbar", "en": "neighbour (m)", "pos": "noun", "article": "der", "plural": "Nachbarn" },
+    { "id": "w.nachbarin", "de": "Nachbarin", "en": "neighbour (f)", "pos": "noun", "article": "die", "plural": "Nachbarinnen" },
+    { "id": "w.chef", "de": "Chef", "en": "boss (m)", "pos": "noun", "article": "der", "plural": "Chefs" },
+    { "id": "w.chefin", "de": "Chefin", "en": "boss (f)", "pos": "noun", "article": "die", "plural": "Chefinnen" },
+    { "id": "w.eine-freundin-von-mir", "de": "eine Freundin von mir", "en": "a friend of mine (f)", "pos": "phrase" },
+    { "id": "w.darf-ich-vorstellen", "de": "Darf ich vorstellen?", "en": "May I introduce ...?", "pos": "phrase" },
+    { "id": "w.freut-mich-sie-kennenzulernen", "de": "Freut mich, Sie kennenzulernen.", "en": "Pleased to meet you. (formal)", "pos": "phrase" },
+    { "id": "w.sehr-angenehm", "de": "Sehr angenehm.", "en": "Pleased to meet you. (formal)", "pos": "phrase" },
+    { "id": "w.wir-kennen-uns-schon", "de": "Wir kennen uns schon.", "en": "We already know each other.", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-18.s.scene",
+      "type": "dialogue",
+      "title": "Friday drinks, three worlds collide",
+      "caption": "Maya's flat and Maya's work meet for the first time. Listen to how she introduces each person.",
+      "moments": [
+        {
+          "id": "a1-18.scene.m1",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "Friday drinks · 19:00",
+          "lines": [
+            { "id": "a1-18.scene.m1.1", "who": "maya", "mood": "happy", "de": "Lena, das ist Jonas, mein Mitbewohner.", "en": "Lena, this is Jonas, my flatmate." },
+            { "id": "a1-18.scene.m1.2", "who": "lena", "mood": "happy", "de": "Servus, Jonas!", "en": "Hi, Jonas!" },
+            { "id": "a1-18.scene.m1.3", "who": "jonas", "mood": "happy", "de": "Moin! Freut mich.", "en": "Hi! Nice to meet you." }
+          ],
+          "collects": ["w.das-ist", "w.mitbewohner", "w.freut-mich"]
+        },
+        {
+          "id": "a1-18.scene.m2",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "Two worlds · 19:03",
+          "lines": [
+            { "id": "a1-18.scene.m2.1", "who": "maya", "mood": "happy", "de": "Jonas, das ist Lena. Sie kommt aus München und arbeitet mit mir.", "en": "Jonas, this is Lena. She's from Munich and works with me." },
+            { "id": "a1-18.scene.m2.2", "who": "jonas", "mood": "surprised", "de": "Ah, München! Und ihr arbeitet zusammen?", "en": "Ah, Munich! And you work together?" },
+            { "id": "a1-18.scene.m2.3", "who": "lena", "mood": "happy", "de": "Ja, wir sind im selben Team.", "en": "Yes, we're in the same team." }
+          ],
+          "collects": ["w.kollegin"]
+        }
+      ]
+    },
+    {
+      "id": "a1-18.s.das-ist",
+      "type": "explore",
+      "title": "Introducing others",
+      "intro": "The magic phrase is Das ist ... It works for one person: Das ist Lena. For two or more, it's Das sind ...: Das sind Lena und Jonas. Then add facts with er or sie forms (Lessons 11 and 13 come together).",
+      "body": {
+        "widget": "table",
+        "columns": ["About him", "About her"],
+        "rows": [
+          ["Er heißt Jonas.", "Sie heißt Lena."],
+          ["Er kommt aus Hamburg.", "Sie kommt aus München."],
+          ["Er wohnt in Berlin.", "Sie wohnt in Kreuzberg."],
+          ["Er ist Student.", "Sie ist Ingenieurin."],
+          ["Er spricht Englisch.", "Sie spricht Italienisch."]
+        ],
+        "deColumns": [0, 1]
+      }
+    },
+    {
+      "id": "a1-18.s.labels",
+      "type": "explore",
+      "title": "Useful labels",
+      "intro": "Use mein for a man, meine for a woman. Lesson 24 explains the full system.",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["mein Mitbewohner / meine Mitbewohnerin", "my flatmate (m / f)"],
+          ["mein Kollege / meine Kollegin", "my colleague (m / f)"],
+          ["mein Freund / meine Freundin", "my friend, or my boyfriend / girlfriend"],
+          ["ein Freund von mir / eine Freundin von mir", "a friend of mine (clearly just a friend)"],
+          ["mein Nachbar / meine Nachbarin", "my neighbour (m / f)"],
+          ["mein Chef / meine Chefin", "my boss (m / f)"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-18.s.formal",
+      "type": "explore",
+      "title": "Formal introductions",
+      "body": {
+        "widget": "table",
+        "columns": ["Situation", "German"],
+        "rows": [
+          ["Introducing someone formally", "Darf ich vorstellen? Das ist Frau Schulz."],
+          ["Reacting, casual", "Freut mich! / Hi! / Hallo!"],
+          ["Reacting, formal", "Freut mich, Sie kennenzulernen. / Sehr angenehm."],
+          ["Already met", "Wir kennen uns schon."]
+        ],
+        "deColumns": [1]
+      }
+    },
+    {
+      "id": "a1-18.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-18.know.more", "label": "More examples", "de": "Das sind meine Eltern. Sie wohnen in Leeds.", "detail": "Das ist Ali, ein Freund von Jonas. Er ist Koch. Das sind meine Eltern. Sie wohnen in Leeds. (These are my parents. They live in Leeds.) At work: Darf ich vorstellen? Das ist Herr Becker, unser neuer Chef." },
+          { "id": "a1-18.know.greeting", "label": "Hands, nods and hugs", "de": "Freut mich!", "detail": "When introducing, Germans often shake hands in formal situations. With friends, a nod or a hug is normal." }
+        ]
+      }
+    },
+    {
+      "id": "a1-18.s.cards",
+      "type": "flipCards",
+      "title": "Say it in German",
+      "prompt": "Say it aloud, then tap the card to check.",
+      "cards": [
+        { "id": "a1-18.card.1", "de": "This is Lena.", "back": "Das ist Lena.", "wordId": "w.das-ist" },
+        { "id": "a1-18.card.2", "de": "These are Lena and Jonas.", "back": "Das sind Lena und Jonas.", "wordId": "w.das-sind" },
+        { "id": "a1-18.card.3", "de": "She is from Munich.", "back": "Sie kommt aus München." },
+        { "id": "a1-18.card.4", "de": "my colleague (f)", "back": "meine Kollegin.", "wordId": "w.kollegin" },
+        { "id": "a1-18.card.5", "de": "a friend of mine (f)", "back": "eine Freundin von mir. Clearly just a friend.", "wordId": "w.eine-freundin-von-mir" },
+        { "id": "a1-18.card.6", "de": "May I introduce ...?", "back": "Darf ich vorstellen?", "wordId": "w.darf-ich-vorstellen" },
+        { "id": "a1-18.card.7", "de": "Nice to meet you (formal)", "back": "Freut mich, Sie kennenzulernen. Or Sehr angenehm.", "wordId": "w.freut-mich-sie-kennenzulernen" },
+        { "id": "a1-18.card.8", "de": "We already know each other.", "back": "Wir kennen uns schon.", "wordId": "w.wir-kennen-uns-schon" }
+      ]
+    },
+    {
+      "id": "a1-18.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-18.mistake.1",
+          "when": "Two people",
+          "setup": "Maya introduces two people at once.",
+          "said": { "id": "a1-18.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Das ist Lena und Ali.", "en": "This is Lena and Ali." },
+          "reply": { "id": "a1-18.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Das ist? Das sind zwei Leute, Maya.", "en": "This is? That's two people, Maya." },
+          "fix": "For two or more people, it's Das sind ...: Das sind Lena und Ali."
+        },
+        {
+          "id": "a1-18.mistake.2",
+          "when": "meine Freundin",
+          "setup": "Maya introduces Lena to Herr Öztürk, and he hears more than she meant.",
+          "said": { "id": "a1-18.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Das ist meine Freundin Lena.", "en": "This is my friend Lena." },
+          "reply": { "id": "a1-18.mistake.2.reply", "who": "ozturk", "mood": "surprised", "de": "Ach so! Deine Freundin? Gratulation!", "en": "Oh! Your girlfriend? Congratulations!" },
+          "fix": "meine Freundin usually means girlfriend. Say eine Freundin von mir, or just use her name."
+        },
+        {
+          "id": "a1-18.mistake.3",
+          "when": "A formal hello",
+          "setup": "Jonas meets Frau Schulz after a formal introduction, and answers casually.",
+          "said": { "id": "a1-18.mistake.3.said", "who": "jonas", "mood": "happy", "de": "Hi! Freut mich.", "en": "Hi! Nice to meet you." },
+          "reply": { "id": "a1-18.mistake.3.reply", "who": "schulz", "mood": "neutral", "stage": "(offers her hand)", "de": "Sehr angenehm, junger Mann. Aber ein bisschen förmlicher, bitte.", "en": "Pleased to meet you, young man. But a little more formal, please." },
+          "fix": "In formal situations say Freut mich, Sie kennenzulernen or Sehr angenehm, and shake hands."
+        }
+      ]
+    },
+    {
+      "id": "a1-18.s.fact",
+      "type": "fact",
+      "title": "Who introduces whom",
+      "text": "In Germany, the person who knows both people is expected to make the introduction. Leaving two people standing awkwardly is considered rude."
+    },
+    {
+      "id": "a1-18.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-18.q1",
+          "q": "Introduce your flatmate Tom.",
+          "accept": ["Das ist Tom, mein Mitbewohner."],
+          "why": "Das ist Tom, mein Mitbewohner."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-18.q2",
+          "q": "Introduce two people: Lena and Ali.",
+          "accept": ["Das sind Lena und Ali."],
+          "why": "Das sind Lena und Ali."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-18.q3",
+          "q": "Fill in: Sie ___ (kommen) aus Polen.",
+          "accept": ["kommt"],
+          "why": "kommt."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-18.q4",
+          "q": "Fill in: Er ___ (arbeiten) bei Siemens.",
+          "accept": ["arbeitet"],
+          "why": "arbeitet. The -t stem needs the extra e."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-18.q5",
+          "q": "How do you react, casually, when someone is introduced?",
+          "accept": ["Freut mich!", "Hi!", "Hallo!"],
+          "why": "Freut mich! (or Hi! / Hallo!)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-18.q6",
+          "q": "How do you make clear someone is \"just a friend\" (female)?",
+          "accept": ["Das ist eine Freundin von mir."],
+          "why": "Das ist eine Freundin von mir."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-18.q7",
+          "q": "Formal: introduce your boss, Frau Wagner.",
+          "accept": ["Darf ich vorstellen? Das ist Frau Wagner, meine Chefin.", "Darf ich vorstellen? Das ist meine Chefin, Frau Wagner."],
+          "why": "Darf ich vorstellen? Das ist Frau Wagner, meine Chefin."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-18.q8",
+          "q": "You already know the person. What do you say?",
+          "accept": ["Wir kennen uns schon."],
+          "why": "Wir kennen uns schon."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Practise just Das ist ... Er/Sie kommt aus ... with photos of three friends.",
+      "revisit": "a1-18.s.das-ist"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 3 or 4? The er/sie endings need review (Lesson 13). Wrong on 6 or 7? Reread the labels and formal tables.",
+      "revisit": "a1-18.s.labels"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for parties and first days at work."
+    }
+  ],
+  "task": {
+    "text": "Introduce two friends to each other in German, even if only in a group chat.",
+    "checklist": ["Say who each person is", "Add one fact about each"]
+  }
+}

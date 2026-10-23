@@ -1,0 +1,593 @@
+{
+  "id": "a1-16",
+  "number": "16",
+  "module": "a1-m3",
+  "title": "Rent and prices",
+  "goal": "Read rents, years, postcodes and big prices.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya ordered a surprising Döner.",
+    "teaser": "Maya and Jonas review a new café."
+  },
+  "words": [
+    {
+      "id": "w.kaltmiete",
+      "de": "Kaltmiete",
+      "en": "rent without bills",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kaltmieten"
+    },
+    {
+      "id": "w.warmmiete",
+      "de": "Warmmiete",
+      "en": "rent with heating and service costs",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Warmmieten"
+    },
+    {
+      "id": "w.baujahr",
+      "de": "Baujahr",
+      "en": "year built",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Baujahre"
+    },
+    {
+      "id": "w.altbau",
+      "de": "Altbau",
+      "en": "old building",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Altbauten"
+    },
+    {
+      "id": "w.einwohner",
+      "de": "Einwohner",
+      "en": "inhabitants",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Einwohner"
+    },
+    {
+      "id": "w.postleitzahl",
+      "de": "Postleitzahl",
+      "en": "postcode",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Postleitzahlen"
+    },
+    {
+      "id": "w.hundert",
+      "de": "hundert",
+      "en": "a hundred",
+      "pos": "number"
+    },
+    {
+      "id": "w.tausend",
+      "de": "tausend",
+      "en": "a thousand",
+      "pos": "number"
+    },
+    {
+      "id": "w.eine-million",
+      "de": "eine Million",
+      "en": "a million",
+      "pos": "number"
+    },
+    {
+      "id": "w.neunhundertfuenfzig",
+      "de": "neunhundertfünfzig",
+      "en": "950",
+      "pos": "number"
+    },
+    {
+      "id": "w.tausendzweihundert",
+      "de": "tausendzweihundert",
+      "en": "1,200",
+      "pos": "number"
+    },
+    {
+      "id": "w.neunzehnhundertfuenf",
+      "de": "neunzehnhundertfünf",
+      "en": "1905",
+      "pos": "number"
+    },
+    {
+      "id": "w.im-jahr",
+      "de": "im Jahr ...",
+      "en": "in the year ...",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-16.s.scene",
+      "type": "dialogue",
+      "title": "Scrolling flat ads with Jonas",
+      "caption": "Listen for the big numbers: neunhundertfünfzig, tausendzweihundert, neunzehnhundertfünf.",
+      "moments": [
+        {
+          "id": "a1-16.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Flat ads · 20:00",
+          "lines": [
+            {
+              "id": "a1-16.scene.m1.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Hier: Zwei Zimmer, Kreuzberg, neunhundertfünfzig Euro kalt.",
+              "en": "Here: two rooms, Kreuzberg, 950 euros without bills."
+            },
+            {
+              "id": "a1-16.scene.m1.2",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Und warm?",
+              "en": "And with bills?"
+            },
+            {
+              "id": "a1-16.scene.m1.3",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Tausendzweihundert Euro.",
+              "en": "1,200 euros."
+            }
+          ],
+          "collects": [
+            "w.neunhundertfuenfzig",
+            "w.tausendzweihundert",
+            "w.kaltmiete",
+            "w.warmmiete"
+          ]
+        },
+        {
+          "id": "a1-16.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Year built · 20:03",
+          "lines": [
+            {
+              "id": "a1-16.scene.m2.1",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Puh. Baujahr?",
+              "en": "Phew. Year built?"
+            },
+            {
+              "id": "a1-16.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Neunzehnhundertfünf.",
+              "en": "1905."
+            },
+            {
+              "id": "a1-16.scene.m2.3",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Altbau! Schön, aber kalt im Winter.",
+              "en": "Old building! Pretty, but cold in winter."
+            }
+          ],
+          "collects": [
+            "w.baujahr",
+            "w.neunzehnhundertfuenf",
+            "w.altbau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-16.s.big-numbers",
+      "type": "explore",
+      "title": "Building big numbers",
+      "intro": "Big numbers are built like Lego, biggest piece first, all in one word.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Number",
+          "German"
+        ],
+        "rows": [
+          [
+            "100",
+            "(ein)hundert"
+          ],
+          [
+            "120",
+            "hundertzwanzig"
+          ],
+          [
+            "345",
+            "dreihundertfünfundvierzig"
+          ],
+          [
+            "999",
+            "neunhundertneunundneunzig"
+          ],
+          [
+            "1.000",
+            "(ein)tausend"
+          ],
+          [
+            "1.250",
+            "tausendzweihundertfünfzig"
+          ],
+          [
+            "10.000",
+            "zehntausend"
+          ],
+          [
+            "1.000.000",
+            "eine Million"
+          ]
+        ],
+        "deColumns": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-16.s.built-as",
+      "type": "explore",
+      "title": "How the pieces fit",
+      "intro": "The \"one-and-twenty\" flip from Lesson 4 still happens at the end: 345 is three-hundred-five-and-forty.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Number",
+          "Built as"
+        ],
+        "rows": [
+          [
+            "100",
+            "hundred"
+          ],
+          [
+            "120",
+            "hundred + twenty"
+          ],
+          [
+            "345",
+            "three-hundred + five-and-forty"
+          ],
+          [
+            "999",
+            "nine-hundred + nine-and-ninety"
+          ],
+          [
+            "1.000",
+            "thousand"
+          ],
+          [
+            "1.250",
+            "thousand + two-hundred + fifty"
+          ],
+          [
+            "10.000",
+            "ten-thousand"
+          ],
+          [
+            "1.000.000",
+            "a million"
+          ]
+        ],
+        "deColumns": []
+      }
+    },
+    {
+      "id": "a1-16.s.years",
+      "type": "explore",
+      "title": "Years",
+      "intro": "Up to 1999, say years in hundreds. From 2000, say them in thousands.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Year",
+          "Said"
+        ],
+        "rows": [
+          [
+            "1905",
+            "neunzehnhundertfünf"
+          ],
+          [
+            "1989",
+            "neunzehnhundertneunundachtzig"
+          ],
+          [
+            "2010",
+            "zweitausendzehn"
+          ],
+          [
+            "2026",
+            "zweitausendsechsundzwanzig"
+          ]
+        ],
+        "deColumns": [
+          1
+        ]
+      },
+      "fact": "To say \"in 1989\", just say the year, or im Jahr 1989. Never \"in 1989\"."
+    },
+    {
+      "id": "a1-16.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-16.know.dot-comma",
+            "label": "Dot and comma are swapped",
+            "de": "1.250 · 2,50",
+            "detail": "Germany writes 1.250 for one thousand two hundred fifty, and 2,50 for two point five zero (zwei Euro fünfzig). Check carefully on price tags and bank statements."
+          },
+          {
+            "id": "a1-16.know.postcodes",
+            "label": "Postcodes",
+            "de": "10437",
+            "detail": "A postcode has five digits, for example 10437. It is said digit by digit or in pairs: eins, null, vier, drei, sieben."
+          },
+          {
+            "id": "a1-16.know.rent",
+            "label": "Rent words",
+            "de": "kalt · warm",
+            "detail": "kalt (Kaltmiete) is rent without bills. warm (Warmmiete) is rent with heating and service costs."
+          },
+          {
+            "id": "a1-16.know.more",
+            "label": "More examples",
+            "de": "Das Fahrrad kostet dreihundertneunzig Euro.",
+            "detail": "Das Fahrrad kostet dreihundertneunzig Euro. (390 €) Berlin hat fast vier Millionen Einwohner. (Berlin has almost four million inhabitants.) Die Mauer fällt neunzehnhundertneunundachtzig. (The Wall falls in 1989.)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-16.s.cards",
+      "type": "flipCards",
+      "title": "Say it in German",
+      "prompt": "Say the number aloud, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-16.card.1",
+          "de": "345",
+          "back": "dreihundertfünfundvierzig. Hundreds first, then five-and-forty."
+        },
+        {
+          "id": "a1-16.card.2",
+          "de": "1.250",
+          "back": "tausendzweihundertfünfzig. One thousand two hundred fifty."
+        },
+        {
+          "id": "a1-16.card.3",
+          "de": "1905",
+          "back": "neunzehnhundertfünf. Up to 1999, say years in hundreds.",
+          "wordId": "w.neunzehnhundertfuenf"
+        },
+        {
+          "id": "a1-16.card.4",
+          "de": "2026",
+          "back": "zweitausendsechsundzwanzig. From 2000, say years in thousands."
+        },
+        {
+          "id": "a1-16.card.5",
+          "de": "10437",
+          "back": "A postcode: eins, null, vier, drei, sieben.",
+          "wordId": "w.postleitzahl"
+        },
+        {
+          "id": "a1-16.card.6",
+          "de": "2,50 €",
+          "back": "zwei Euro fünfzig. The comma is the decimal point."
+        },
+        {
+          "id": "a1-16.card.7",
+          "de": "Kaltmiete",
+          "back": "Rent without bills.",
+          "wordId": "w.kaltmiete"
+        },
+        {
+          "id": "a1-16.card.8",
+          "de": "Warmmiete",
+          "back": "Rent with heating and service costs.",
+          "wordId": "w.warmmiete"
+        }
+      ]
+    },
+    {
+      "id": "a1-16.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-16.mistake.1",
+          "when": "Years",
+          "setup": "Maya talks about the Wall and adds an English \"in\".",
+          "said": {
+            "id": "a1-16.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "In neunzehnhundertneunundachtzig fällt die Mauer.",
+            "en": "In 1989 the Wall falls."
+          },
+          "reply": {
+            "id": "a1-16.mistake.1.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Du sagst das wie auf Englisch, oder?",
+            "en": "You're saying that like in English, aren't you?"
+          },
+          "fix": "Say the year alone, or im Jahr 1989: Neunzehnhundertneunundachtzig fällt die Mauer."
+        },
+        {
+          "id": "a1-16.mistake.2",
+          "when": "1.000",
+          "setup": "Maya reads the price of a sofa and takes the dot for a comma.",
+          "said": {
+            "id": "a1-16.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Das Sofa kostet eins Komma null null null Euro.",
+            "en": "The sofa costs one point zero zero zero euros."
+          },
+          "reply": {
+            "id": "a1-16.mistake.2.reply",
+            "who": "jonas",
+            "mood": "surprised",
+            "de": "Ein Euro für ein Sofa? Wo?!",
+            "en": "One euro for a sofa? Where?!"
+          },
+          "fix": "1.000 is a thousand, not one point zero. The dot separates thousands: tausend Euro."
+        },
+        {
+          "id": "a1-16.mistake.3",
+          "when": "2,50 €",
+          "setup": "Maya reads a coffee price and takes the comma for a thousands dot.",
+          "said": {
+            "id": "a1-16.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Der Kaffee kostet zweitausendfünfhundert Euro!",
+            "en": "The coffee costs 2,500 euros!"
+          },
+          "reply": {
+            "id": "a1-16.mistake.3.reply",
+            "who": "jonas",
+            "mood": "surprised",
+            "de": "Für einen Kaffee?!",
+            "en": "For a coffee?!"
+          },
+          "fix": "In German the comma is the decimal point: 2,50 € is zwei Euro fünfzig."
+        }
+      ]
+    },
+    {
+      "id": "a1-16.s.fact",
+      "type": "fact",
+      "title": "Crossed sevens",
+      "text": "Germans write a seven with a line through it (7) and a one with a long tail, so handwritten 1 and 7 don't get confused. Try it on forms."
+    },
+    {
+      "id": "a1-16.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-16.q1",
+          "q": "Write 230 in German.",
+          "accept": [
+            "zweihundertdreißig"
+          ],
+          "why": "zweihundertdreißig."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-16.q2",
+          "q": "What number is sechshundertachtundsiebzig?",
+          "options": [
+            "678",
+            "687",
+            "768",
+            "876"
+          ],
+          "answer": 0,
+          "why": "678: sechshundert + acht-und-siebzig (eight-and-seventy)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-16.q3",
+          "q": "Say the year 1995 in German.",
+          "accept": [
+            "neunzehnhundertfünfundneunzig"
+          ],
+          "why": "neunzehnhundertfünfundneunzig."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-16.q4",
+          "q": "Say the year 2024 in German.",
+          "accept": [
+            "zweitausendvierundzwanzig"
+          ],
+          "why": "zweitausendvierundzwanzig."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-16.q5",
+          "q": "A price tag says 1.499 €. Is that about one euro or about 1,500 euros?",
+          "options": [
+            "About 1,500 euros",
+            "About one euro",
+            "About 15 euros",
+            "About 150 euros"
+          ],
+          "answer": 0,
+          "why": "About 1,500 euros. The dot separates thousands."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-16.q6",
+          "q": "Correct it (fix the year phrase only): Ich bin in 2019 nach Berlin gekommen.",
+          "accept": [
+            "Ich bin 2019 nach Berlin gekommen.",
+            "Ich bin im Jahr 2019 nach Berlin gekommen."
+          ],
+          "why": "Ich bin 2019 nach Berlin gekommen. (or im Jahr 2019)"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-16.q7",
+          "q": "What does Warmmiete include?",
+          "options": [
+            "Rent plus heating and service costs",
+            "Rent only",
+            "Rent plus furniture",
+            "Rent plus a deposit"
+          ],
+          "answer": 0,
+          "why": "Rent plus heating and service costs."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-16.q8",
+          "q": "Write 1.250 in German.",
+          "accept": [
+            "tausendzweihundertfünfzig"
+          ],
+          "why": "tausendzweihundertfünfzig."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Build three numbers a day with the Lego method, starting with hundreds only.",
+      "revisit": "a1-16.s.big-numbers"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 3 or 4? Practise the year table aloud. Wrong on 5 or 8? Reread \"dot and comma\".",
+      "revisit": "a1-16.s.years"
+    },
+    {
+      "min": 7,
+      "text": "You can read any flat ad's numbers."
+    }
+  ],
+  "task": {
+    "text": "Read out three real flat ads in German.",
+    "checklist": [
+      "The rent of each ad",
+      "The size of each ad",
+      "The year built of each ad"
+    ]
+  }
+}

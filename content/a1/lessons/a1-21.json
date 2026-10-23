@@ -1,0 +1,277 @@
+{
+  "id": "a1-21",
+  "number": "21",
+  "module": "a1-m3",
+  "title": "Not any",
+  "goal": "Say no properly, and finally understand kein versus nicht.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya bought furniture at the flea market.",
+    "teaser": "Maya races to the Bürgeramt."
+  },
+  "words": [
+    { "id": "w.hafermilch", "de": "Hafermilch", "en": "oat milk", "pos": "noun", "article": "die" },
+    { "id": "w.banane", "de": "Banane", "en": "banana", "pos": "noun", "article": "die", "plural": "Bananen" },
+    { "id": "w.brot", "de": "Brot", "en": "bread", "pos": "noun", "article": "das", "plural": "Brote" },
+    { "id": "w.fahrrad", "de": "Fahrrad", "en": "bike", "pos": "noun", "article": "das", "plural": "Fahrräder" },
+    { "id": "w.kein", "de": "kein / keine", "en": "not a, no, not any", "pos": "other" },
+    { "id": "w.nicht", "de": "nicht", "en": "not", "pos": "adv" },
+    { "id": "w.kein-problem", "de": "Kein Problem", "en": "No problem", "pos": "phrase" },
+    { "id": "w.keine-ahnung", "de": "Keine Ahnung.", "en": "No idea.", "pos": "phrase" },
+    { "id": "w.keine-zeit", "de": "Keine Zeit!", "en": "No time!", "pos": "phrase" },
+    { "id": "w.ich-habe-keine-lust", "de": "Ich habe keine Lust.", "en": "I don't feel like it.", "pos": "phrase" },
+    { "id": "w.kein-wunder", "de": "Kein Wunder.", "en": "No wonder.", "pos": "phrase" },
+    { "id": "w.ich-habe-keinen-hunger", "de": "Ich habe keinen Hunger.", "en": "I'm not hungry.", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-21.s.scene",
+      "type": "dialogue",
+      "title": "The Späti has nothing",
+      "caption": "Listen for keine and kein, and for the two nicht at the end.",
+      "moments": [
+        {
+          "id": "a1-21.scene.m1",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "No oat milk · 17:30",
+          "lines": [
+            { "id": "a1-21.scene.m1.1", "who": "maya", "mood": "neutral", "de": "Haben Sie Hafermilch?", "en": "Do you have oat milk?" },
+            { "id": "a1-21.scene.m1.2", "who": "ozturk", "mood": "neutral", "de": "Nein, leider keine Hafermilch.", "en": "No, sorry, no oat milk." },
+            { "id": "a1-21.scene.m1.3", "who": "maya", "mood": "neutral", "de": "Und Bananen?", "en": "And bananas?" }
+          ],
+          "collects": ["w.hafermilch", "w.banane"]
+        },
+        {
+          "id": "a1-21.scene.m2",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "Not a good day · 17:32",
+          "lines": [
+            { "id": "a1-21.scene.m2.1", "who": "ozturk", "mood": "neutral", "de": "Keine Bananen. Heute ist kein guter Tag.", "en": "No bananas. Today isn't a good day." },
+            { "id": "a1-21.scene.m2.2", "who": "maya", "mood": "confused", "de": "Oh. Ist das Brot frisch?", "en": "Oh. Is the bread fresh?" },
+            { "id": "a1-21.scene.m2.3", "who": "ozturk", "mood": "happy", "de": "Ehrlich? Es ist nicht frisch. Aber nicht teuer!", "en": "Honestly? It's not fresh. But not expensive!" }
+          ],
+          "collects": ["w.brot", "w.kein", "w.nicht"]
+        }
+      ]
+    },
+    {
+      "id": "a1-21.s.kein",
+      "type": "explore",
+      "title": "kein is \"not a\" / \"no\"",
+      "intro": "kein works exactly like ein, with a k in front, and it has a plural.",
+      "body": {
+        "widget": "table",
+        "columns": ["Gender", "a", "not a / no"],
+        "rows": [
+          ["masculine", "ein Tisch", "kein Tisch"],
+          ["feminine", "eine Lampe", "keine Lampe"],
+          ["neuter", "ein Sofa", "kein Sofa"],
+          ["plural", "Tische", "keine Tische"]
+        ],
+        "deColumns": [1, 2]
+      }
+    },
+    {
+      "id": "a1-21.s.test",
+      "type": "explore",
+      "title": "kein or nicht? The one-question test",
+      "intro": "Ask: is there a noun with ein, or with no article at all? Then use kein. Everything else gets nicht.",
+      "body": {
+        "widget": "table",
+        "columns": ["Situation", "Use", "Example"],
+        "rows": [
+          ["Noun with ein / eine", "kein", "Ich habe ein Auto. → Ich habe kein Auto."],
+          ["Noun with no article", "kein", "Ich habe Zeit. → Ich habe keine Zeit."],
+          ["Plural with no article", "kein", "Wir haben Kinder. → Wir haben keine Kinder."],
+          ["Noun with der / die / das", "nicht", "Das ist nicht der Bus."],
+          ["Verb", "nicht", "Ich arbeite nicht."],
+          ["Adjective", "nicht", "Das ist nicht teuer."],
+          ["Name", "nicht", "Das ist nicht Jonas."]
+        ],
+        "deColumns": [1, 2]
+      }
+    },
+    {
+      "id": "a1-21.s.where-nicht",
+      "type": "explore",
+      "title": "Where does nicht go?",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-21.nicht.end", "label": "At the end", "de": "Ich komme heute nicht.", "detail": "To negate the whole sentence, put nicht at the end: Ich komme heute nicht. (I'm not coming today.)" },
+          { "id": "a1-21.nicht.before", "label": "Before what it negates", "de": "Das ist nicht gut. Ich wohne nicht in Berlin.", "detail": "For adjectives, places and specific parts, nicht comes before them: Das ist nicht gut. Ich wohne nicht in Berlin." }
+        ]
+      }
+    },
+    {
+      "id": "a1-21.s.expressions",
+      "type": "explore",
+      "title": "Everyday expressions with kein",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Kein Problem!", "No problem!"],
+          ["Keine Ahnung.", "No idea."],
+          ["Keine Zeit!", "No time!"],
+          ["Ich habe keine Lust.", "I don't feel like it."],
+          ["Kein Wunder.", "No wonder."]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-21.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-21.know.more", "label": "More examples", "de": "Ich spreche kein Spanisch.", "detail": "Ich spreche kein Spanisch. (I don't speak Spanish. Languages without an article take kein.) Das ist kein Kaffee, das ist Tee! (That's not coffee, that's tea!) Der Zug kommt nicht. (The train isn't coming.)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-21.s.cards",
+      "type": "flipCards",
+      "title": "kein or nicht?",
+      "prompt": "Ask the one-question test, then tap the card to check.",
+      "cards": [
+        { "id": "a1-21.card.1", "de": "Ich habe ein Fahrrad. →", "back": "Ich habe kein Fahrrad. A noun with ein takes kein.", "wordId": "w.fahrrad" },
+        { "id": "a1-21.card.2", "de": "Wir haben Zeit. →", "back": "Wir haben keine Zeit. A noun with no article takes kein." },
+        { "id": "a1-21.card.3", "de": "Das ist teuer. →", "back": "Das ist nicht teuer. An adjective takes nicht." },
+        { "id": "a1-21.card.4", "de": "Das ist der Bus. →", "back": "Das ist nicht der Bus. A noun with der / die / das takes nicht." },
+        { "id": "a1-21.card.5", "de": "Ich arbeite heute. →", "back": "Ich arbeite heute nicht. A verb takes nicht, at the end." },
+        { "id": "a1-21.card.6", "de": "Keine Ahnung.", "back": "No idea.", "wordId": "w.keine-ahnung" },
+        { "id": "a1-21.card.7", "de": "Ich habe keine Lust.", "back": "I don't feel like it.", "wordId": "w.ich-habe-keine-lust" },
+        { "id": "a1-21.card.8", "de": "Kein Wunder.", "back": "No wonder.", "wordId": "w.kein-wunder" }
+      ]
+    },
+    {
+      "id": "a1-21.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-21.mistake.1",
+          "when": "A noun with no article",
+          "setup": "Lena asks Maya to join her, and Maya says she is busy.",
+          "said": { "id": "a1-21.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich habe nicht Zeit.", "en": "I don't have time." },
+          "reply": { "id": "a1-21.mistake.1.reply", "who": "lena", "mood": "confused", "de": "Nicht Zeit? Keine Zeit, Maya.", "en": "Not time? No time, Maya." },
+          "fix": "Zeit has no article, so: Ich habe keine Zeit."
+        },
+        {
+          "id": "a1-21.mistake.2",
+          "when": "A noun with ein",
+          "setup": "Maya says she has no car and negates it like an English sentence.",
+          "said": { "id": "a1-21.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich habe nicht ein Auto.", "en": "I don't have a car." },
+          "reply": { "id": "a1-21.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Nicht ein Auto? Du meinst: kein Auto.", "en": "Not a car? You mean: kein Auto." },
+          "fix": "Ich habe nicht ein Auto sounds wrong. Use kein Auto."
+        },
+        {
+          "id": "a1-21.mistake.3",
+          "when": "An adjective",
+          "setup": "Maya complains about the bread.",
+          "said": { "id": "a1-21.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Das Brot ist kein frisch.", "en": "The bread isn't fresh." },
+          "reply": { "id": "a1-21.mistake.3.reply", "who": "ozturk", "mood": "neutral", "de": "Kein frisch? Nicht frisch, Chefin. Aber ehrlich.", "en": "Kein frisch? Not fresh, boss. But honest." },
+          "fix": "kein goes with nouns. With an adjective use nicht: Das Brot ist nicht frisch."
+        }
+      ]
+    },
+    {
+      "id": "a1-21.s.fact",
+      "type": "fact",
+      "title": "ka",
+      "text": "Keine Ahnung (no idea) is so common that German teenagers shorten it in texts to \"ka\"."
+    },
+    {
+      "id": "a1-21.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-21.q1",
+          "q": "Negate: Ich habe ein Fahrrad.",
+          "accept": ["Ich habe kein Fahrrad."],
+          "why": "Ich habe kein Fahrrad."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-21.q2",
+          "q": "Negate: Das ist teuer.",
+          "accept": ["Das ist nicht teuer."],
+          "why": "Das ist nicht teuer."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-21.q3",
+          "q": "Negate: Wir haben Zeit.",
+          "accept": ["Wir haben keine Zeit."],
+          "why": "Wir haben keine Zeit."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-21.q4",
+          "q": "kein or nicht? Ich spreche ___ Französisch.",
+          "options": ["kein", "nicht"],
+          "answer": 0,
+          "why": "kein. A language with no article takes kein."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-21.q5",
+          "q": "kein or nicht? Das ist ___ mein Handy. (mein works like der/die/das here)",
+          "options": ["kein", "nicht"],
+          "answer": 1,
+          "why": "nicht."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-21.q6",
+          "q": "Negate: Ich arbeite heute.",
+          "accept": ["Ich arbeite heute nicht."],
+          "why": "Ich arbeite heute nicht."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-21.q7",
+          "q": "Translate: \"No idea!\"",
+          "accept": ["Keine Ahnung!"],
+          "why": "Keine Ahnung!"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-21.q8",
+          "q": "Correct it: Ich habe nicht Hunger.",
+          "accept": ["Ich habe keinen Hunger."],
+          "why": "Ich habe keinen Hunger. (der Hunger) The -en ending comes from the accusative, which you'll meet in Lesson 26. For now, learn it as a phrase."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise the five everyday expressions first; they'll train your ear for kein.",
+      "revisit": "a1-21.s.expressions"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 3, 4 or 8? You used nicht with a bare noun. Use the one-question test. Wrong on 2, 5 or 6? Reread \"Where does nicht go?\".",
+      "revisit": "a1-21.s.test"
+    },
+    {
+      "min": 7,
+      "text": "Module 3 done. You've got the article system's foundations."
+    }
+  ],
+  "task": {
+    "text": "Say three things you don't have and three things that aren't true about you.",
+    "checklist": ["Three things you don't have, like: Ich habe kein Auto.", "Three things that aren't true, like: Ich bin nicht müde."]
+  }
+}

@@ -11,18 +11,87 @@
     "teaser": "Maya records her week for Sophie."
   },
   "words": [
-    { "id": "w.ziehen", "de": "ziehen", "en": "to pull", "pos": "verb", "thirdPerson": "zieht" },
-    { "id": "w.druecken", "de": "drücken", "en": "to push", "pos": "verb", "thirdPerson": "drückt" },
-    { "id": "w.wohnen", "de": "wohnen", "en": "to live (somewhere)", "pos": "verb", "thirdPerson": "wohnt" },
-    { "id": "w.machen", "de": "machen", "en": "to do / make", "pos": "verb", "thirdPerson": "macht" },
-    { "id": "w.lernen", "de": "lernen", "en": "to learn / study", "pos": "verb", "thirdPerson": "lernt" },
-    { "id": "w.arbeiten", "de": "arbeiten", "en": "to work", "pos": "verb", "thirdPerson": "arbeitet" },
-    { "id": "w.heissen", "de": "heißen", "en": "to be called", "pos": "verb", "thirdPerson": "heißt" },
-    { "id": "w.tanzen", "de": "tanzen", "en": "to dance", "pos": "verb", "thirdPerson": "tanzt" },
-    { "id": "w.finden", "de": "finden", "en": "to find / think of", "pos": "verb", "thirdPerson": "findet" },
-    { "id": "w.bitte-nicht-rauchen", "de": "Bitte nicht rauchen", "en": "Please don't smoke", "pos": "phrase" },
-    { "id": "w.bitte-ticket-entwerten", "de": "Bitte Ticket entwerten", "en": "Please validate your ticket", "pos": "phrase" },
-    { "id": "w.nicht-hinauslehnen", "de": "Nicht hinauslehnen", "en": "Don't lean out", "pos": "phrase" }
+    {
+      "id": "w.ziehen",
+      "de": "ziehen",
+      "en": "to pull",
+      "pos": "verb",
+      "thirdPerson": "zieht"
+    },
+    {
+      "id": "w.druecken",
+      "de": "drücken",
+      "en": "to push",
+      "pos": "verb",
+      "thirdPerson": "drückt"
+    },
+    {
+      "id": "w.wohnen",
+      "de": "wohnen",
+      "en": "to live (somewhere)",
+      "pos": "verb",
+      "thirdPerson": "wohnt"
+    },
+    {
+      "id": "w.machen",
+      "de": "machen",
+      "en": "to do / make",
+      "pos": "verb",
+      "thirdPerson": "macht"
+    },
+    {
+      "id": "w.lernen",
+      "de": "lernen",
+      "en": "to learn / study",
+      "pos": "verb",
+      "thirdPerson": "lernt"
+    },
+    {
+      "id": "w.arbeiten",
+      "de": "arbeiten",
+      "en": "to work",
+      "pos": "verb",
+      "thirdPerson": "arbeitet"
+    },
+    {
+      "id": "w.heissen",
+      "de": "heißen",
+      "en": "to be called",
+      "pos": "verb",
+      "thirdPerson": "heißt"
+    },
+    {
+      "id": "w.tanzen",
+      "de": "tanzen",
+      "en": "to dance",
+      "pos": "verb",
+      "thirdPerson": "tanzt"
+    },
+    {
+      "id": "w.finden",
+      "de": "finden",
+      "en": "to find / think of",
+      "pos": "verb",
+      "thirdPerson": "findet"
+    },
+    {
+      "id": "w.bitte-nicht-rauchen",
+      "de": "Bitte nicht rauchen",
+      "en": "Please don't smoke",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.bitte-ticket-entwerten",
+      "de": "Bitte Ticket entwerten",
+      "en": "Please validate your ticket",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.nicht-hinauslehnen",
+      "de": "Nicht hinauslehnen",
+      "en": "Don't lean out",
+      "pos": "phrase"
+    }
   ],
   "steps": [
     {
@@ -37,10 +106,25 @@
           "time": "morning",
           "place": "A stubborn door · 8:45",
           "lines": [
-            { "id": "a1-13.scene.m1.1", "who": "maya", "mood": "confused", "stage": "(pushing a door hard)", "de": "Es geht nicht!", "en": "It won't open!" },
-            { "id": "a1-13.scene.m1.2", "who": "ozturk", "mood": "happy", "de": "Chefin, da steht \"Ziehen\"!", "en": "Boss, it says \"Pull\"!" }
+            {
+              "id": "a1-13.scene.m1.1",
+              "who": "maya",
+              "mood": "confused",
+              "stage": "(pushing a door hard)",
+              "de": "Es geht nicht!",
+              "en": "It won't open!"
+            },
+            {
+              "id": "a1-13.scene.m1.2",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Chefin, da steht \"Ziehen\"!",
+              "en": "Boss, it says \"Pull\"!"
+            }
           ],
-          "collects": ["w.ziehen"]
+          "collects": [
+            "w.ziehen"
+          ]
         },
         {
           "id": "a1-13.scene.m2",
@@ -48,10 +132,24 @@
           "time": "morning",
           "place": "Pull · 8:46",
           "lines": [
-            { "id": "a1-13.scene.m2.1", "who": "maya", "mood": "surprised", "de": "Ziehen? Ah ... ich ziehe!", "en": "Pull? Ah ... I pull!" },
-            { "id": "a1-13.scene.m2.2", "who": "ozturk", "mood": "happy", "de": "Genau. Du ziehst, ich lache.", "en": "Exactly. You pull, I laugh." }
+            {
+              "id": "a1-13.scene.m2.1",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Ziehen? Ah ... ich ziehe!",
+              "en": "Pull? Ah ... I pull!"
+            },
+            {
+              "id": "a1-13.scene.m2.2",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Genau. Du ziehst, ich lache.",
+              "en": "Exactly. You pull, I laugh."
+            }
           ],
-          "collects": ["w.druecken"]
+          "collects": [
+            "w.druecken"
+          ]
         }
       ]
     },
@@ -62,16 +160,56 @@
       "intro": "Every German verb in the dictionary ends in -en (sometimes just -n). Chop that off and you have the stem: wohnen = wohn + en. Then glue on the ending for the person.",
       "body": {
         "widget": "table",
-        "columns": ["Person", "Ending", "wohnen", "machen", "lernen"],
-        "rows": [
-          ["ich", "-e", "wohne", "mache", "lerne"],
-          ["du", "-st", "wohnst", "machst", "lernst"],
-          ["er / sie / es", "-t", "wohnt", "macht", "lernt"],
-          ["wir", "-en", "wohnen", "machen", "lernen"],
-          ["ihr", "-t", "wohnt", "macht", "lernt"],
-          ["sie / Sie", "-en", "wohnen", "machen", "lernen"]
+        "columns": [
+          "Person (ending)",
+          "wohnen",
+          "machen",
+          "lernen"
         ],
-        "deColumns": [0, 2, 3, 4]
+        "rows": [
+          [
+            "ich (-e)",
+            "wohne",
+            "mache",
+            "lerne"
+          ],
+          [
+            "du (-st)",
+            "wohnst",
+            "machst",
+            "lernst"
+          ],
+          [
+            "er / sie / es (-t)",
+            "wohnt",
+            "macht",
+            "lernt"
+          ],
+          [
+            "wir (-en)",
+            "wohnen",
+            "machen",
+            "lernen"
+          ],
+          [
+            "ihr (-t)",
+            "wohnt",
+            "macht",
+            "lernt"
+          ],
+          [
+            "sie / Sie (-en)",
+            "wohnen",
+            "machen",
+            "lernen"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3
+        ]
       },
       "fact": "Memory hook: say it like a rhythm, e - st - t, en - t - en. And wir and sie/Sie always look exactly like the infinitive. Free points!"
     },
@@ -81,12 +219,26 @@
       "title": "Two sound-fixes",
       "body": {
         "widget": "table",
-        "columns": ["Stem ends in...", "What happens", "Example"],
-        "rows": [
-          ["-t or -d", "add an extra e so you can pronounce it", "arbeiten: du arbeitest, er arbeitet"],
-          ["-s, -ß, -z", "du just takes -t (no double s)", "heißen: du heißt; tanzen: du tanzt"]
+        "columns": [
+          "Stem ends in...",
+          "What happens",
+          "Example"
         ],
-        "deColumns": [2]
+        "rows": [
+          [
+            "-t or -d",
+            "add an extra e so you can pronounce it",
+            "arbeiten: du arbeitest, er arbeitet"
+          ],
+          [
+            "-s, -ß, -z",
+            "du just takes -t (no double s)",
+            "heißen: du heißt; tanzen: du tanzt"
+          ]
+        ],
+        "deColumns": [
+          2
+        ]
       }
     },
     {
@@ -96,14 +248,31 @@
       "intro": "Signs and instructions use the infinitive as a polite command.",
       "body": {
         "widget": "table",
-        "columns": ["Sign", "Meaning"],
-        "rows": [
-          ["Ziehen / Drücken", "Pull / Push"],
-          ["Bitte nicht rauchen", "Please don't smoke"],
-          ["Bitte Ticket entwerten", "Please validate your ticket"],
-          ["Nicht hinauslehnen", "Don't lean out (train windows)"]
+        "columns": [
+          "Sign",
+          "Meaning"
         ],
-        "deColumns": [0]
+        "rows": [
+          [
+            "Ziehen / Drücken",
+            "Pull / Push"
+          ],
+          [
+            "Bitte nicht rauchen",
+            "Please don't smoke"
+          ],
+          [
+            "Bitte Ticket entwerten",
+            "Please validate your ticket"
+          ],
+          [
+            "Nicht hinauslehnen",
+            "Don't lean out (train windows)"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
       }
     },
     {
@@ -114,9 +283,24 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-13.know.kaufen", "label": "kaufen", "de": "Ich kaufe Brot. Kaufst du Milch?", "detail": "I buy bread. Do you buy milk? Stem kauf, plus the endings." },
-          { "id": "a1-13.know.trinken", "label": "trinken", "de": "Er trinkt Tee. Wir trinken Kaffee.", "detail": "He drinks tea. We drink coffee." },
-          { "id": "a1-13.know.finden", "label": "finden", "de": "Du findest das gut? Sie findet das doof.", "detail": "You think that's good? She thinks that's silly. The stem find ends in -d, so it gets the extra e." }
+          {
+            "id": "a1-13.know.kaufen",
+            "label": "kaufen",
+            "de": "Ich kaufe Brot. Kaufst du Milch?",
+            "detail": "I buy bread. Do you buy milk? Stem kauf, plus the endings."
+          },
+          {
+            "id": "a1-13.know.trinken",
+            "label": "trinken",
+            "de": "Er trinkt Tee. Wir trinken Kaffee.",
+            "detail": "He drinks tea. We drink coffee."
+          },
+          {
+            "id": "a1-13.know.finden",
+            "label": "finden",
+            "de": "Du findest das gut? Sie findet das doof.",
+            "detail": "You think that's good? She thinks that's silly. The stem find ends in -d, so it gets the extra e."
+          }
         ]
       }
     },
@@ -126,14 +310,54 @@
       "title": "Build the form",
       "prompt": "Build the form in your head, then tap the card to check.",
       "cards": [
-        { "id": "a1-13.card.1", "de": "du + wohnen", "back": "du wohnst. Stem wohn + st.", "wordId": "w.wohnen" },
-        { "id": "a1-13.card.2", "de": "er + lernen", "back": "er lernt. Stem lern + t.", "wordId": "w.lernen" },
-        { "id": "a1-13.card.3", "de": "du + arbeiten", "back": "du arbeitest. Stem ends in -t, so add an e.", "wordId": "w.arbeiten" },
-        { "id": "a1-13.card.4", "de": "du + heißen", "back": "du heißt. The s is already in the stem.", "wordId": "w.heissen" },
-        { "id": "a1-13.card.5", "de": "du + tanzen", "back": "du tanzt. After -z, du just takes -t.", "wordId": "w.tanzen" },
-        { "id": "a1-13.card.6", "de": "ihr + machen", "back": "ihr macht. Same as er / sie / es.", "wordId": "w.machen" },
-        { "id": "a1-13.card.7", "de": "Ziehen", "back": "Pull. The infinitive on a door.", "wordId": "w.ziehen" },
-        { "id": "a1-13.card.8", "de": "Drücken", "back": "Push.", "wordId": "w.druecken" }
+        {
+          "id": "a1-13.card.1",
+          "de": "du + wohnen",
+          "back": "du wohnst. Stem wohn + st.",
+          "wordId": "w.wohnen"
+        },
+        {
+          "id": "a1-13.card.2",
+          "de": "er + lernen",
+          "back": "er lernt. Stem lern + t.",
+          "wordId": "w.lernen"
+        },
+        {
+          "id": "a1-13.card.3",
+          "de": "du + arbeiten",
+          "back": "du arbeitest. Stem ends in -t, so add an e.",
+          "wordId": "w.arbeiten"
+        },
+        {
+          "id": "a1-13.card.4",
+          "de": "du + heißen",
+          "back": "du heißt. The s is already in the stem.",
+          "wordId": "w.heissen"
+        },
+        {
+          "id": "a1-13.card.5",
+          "de": "du + tanzen",
+          "back": "du tanzt. After -z, du just takes -t.",
+          "wordId": "w.tanzen"
+        },
+        {
+          "id": "a1-13.card.6",
+          "de": "ihr + machen",
+          "back": "ihr macht. Same as er / sie / es.",
+          "wordId": "w.machen"
+        },
+        {
+          "id": "a1-13.card.7",
+          "de": "Ziehen",
+          "back": "Pull. The infinitive on a door.",
+          "wordId": "w.ziehen"
+        },
+        {
+          "id": "a1-13.card.8",
+          "de": "Drücken",
+          "back": "Push.",
+          "wordId": "w.druecken"
+        }
       ]
     },
     {
@@ -145,24 +369,61 @@
           "id": "a1-13.mistake.1",
           "when": "Stems ending in -t",
           "setup": "Maya tells Herr Öztürk he works too much.",
-          "said": { "id": "a1-13.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Du arbeitst jeden Tag!", "en": "You work every day!" },
-          "reply": { "id": "a1-13.mistake.1.reply", "who": "ozturk", "mood": "confused", "de": "Arbeitst? Das kann niemand aussprechen. Du arbeitest!", "en": "Arbeitst? Nobody can pronounce that. You work: arbeitest!" },
+          "said": {
+            "id": "a1-13.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Du arbeitst jeden Tag!",
+            "en": "You work every day!"
+          },
+          "reply": {
+            "id": "a1-13.mistake.1.reply",
+            "who": "ozturk",
+            "mood": "confused",
+            "de": "Arbeitst? Das kann niemand aussprechen. Du arbeitest!",
+            "en": "Arbeitst? Nobody can pronounce that. You work: arbeitest!"
+          },
           "fix": "After -t or -d, add an e: du arbeitest. Du arbeitst is impossible to say."
         },
         {
           "id": "a1-13.mistake.2",
           "when": "Stems ending in -ß",
           "setup": "Maya checks Lena's name and doubles the s.",
-          "said": { "id": "a1-13.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Du heißst Lena, richtig?", "en": "Your name is Lena, right?" },
-          "reply": { "id": "a1-13.mistake.2.reply", "who": "lena", "mood": "confused", "de": "Heißst? Das stimmt nicht. Es heißt: du heißt.", "en": "Heißst? That's not right. It's: du heißt." },
+          "said": {
+            "id": "a1-13.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Du heißst Lena, richtig?",
+            "en": "Your name is Lena, right?"
+          },
+          "reply": {
+            "id": "a1-13.mistake.2.reply",
+            "who": "lena",
+            "mood": "confused",
+            "de": "Heißst? Das stimmt nicht. Es heißt: du heißt.",
+            "en": "Heißst? That's not right. It's: du heißt."
+          },
           "fix": "The s is already in the stem: du heißt."
         },
         {
           "id": "a1-13.mistake.3",
           "when": "Read the sign",
           "setup": "The door says Drücken, but Maya pulls.",
-          "said": { "id": "a1-13.mistake.3.said", "who": "maya", "mood": "neutral", "stage": "(pulls hard)", "de": "Ich ziehe!", "en": "I pull!" },
-          "reply": { "id": "a1-13.mistake.3.reply", "who": "ozturk", "mood": "happy", "de": "Drücken, Chefin! Nicht ziehen!", "en": "Push, boss! Not pull!" },
+          "said": {
+            "id": "a1-13.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "stage": "(pulls hard)",
+            "de": "Ich ziehe!",
+            "en": "I pull!"
+          },
+          "reply": {
+            "id": "a1-13.mistake.3.reply",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Drücken, Chefin! Nicht ziehen!",
+            "en": "Push, boss! Not pull!"
+          },
           "fix": "Ziehen is pull, Drücken is push. Read the sign first."
         }
       ]
@@ -182,42 +443,60 @@
           "kind": "typed",
           "id": "a1-13.q1",
           "q": "What is the stem of spielen?",
-          "accept": ["spiel"],
+          "accept": [
+            "spiel"
+          ],
           "why": "spiel. Chop off -en."
         },
         {
           "kind": "typed",
           "id": "a1-13.q2",
           "q": "Conjugate kochen for du.",
-          "accept": ["du kochst", "kochst"],
+          "accept": [
+            "du kochst",
+            "kochst"
+          ],
           "why": "du kochst."
         },
         {
           "kind": "typed",
           "id": "a1-13.q3",
           "q": "Conjugate arbeiten for er.",
-          "accept": ["er arbeitet", "arbeitet"],
+          "accept": [
+            "er arbeitet",
+            "arbeitet"
+          ],
           "why": "er arbeitet. The stem ends in -t, so it gets the extra e."
         },
         {
           "kind": "typed",
           "id": "a1-13.q4",
           "q": "Conjugate tanzen for du.",
-          "accept": ["du tanzt", "tanzt"],
+          "accept": [
+            "du tanzt",
+            "tanzt"
+          ],
           "why": "du tanzt. After -z, du takes only -t."
         },
         {
           "kind": "typed",
           "id": "a1-13.q5",
           "q": "Fill in: Wir ___ (lernen) Deutsch.",
-          "accept": ["lernen"],
+          "accept": [
+            "lernen"
+          ],
           "why": "lernen. wir looks like the infinitive."
         },
         {
           "kind": "choice",
           "id": "a1-13.q6",
           "q": "A door says Drücken. What do you do?",
-          "options": ["Push", "Pull", "Knock", "Slide"],
+          "options": [
+            "Push",
+            "Pull",
+            "Knock",
+            "Slide"
+          ],
           "answer": 0,
           "why": "Push."
         },
@@ -225,14 +504,18 @@
           "kind": "typed",
           "id": "a1-13.q7",
           "q": "Fill in: Ihr ___ (wohnen) in München.",
-          "accept": ["wohnt"],
+          "accept": [
+            "wohnt"
+          ],
           "why": "wohnt. ihr takes -t."
         },
         {
           "kind": "typed",
           "id": "a1-13.q8",
           "q": "Correct it: Sie (she) arbeit in Berlin.",
-          "accept": ["Sie arbeitet in Berlin."],
+          "accept": [
+            "Sie arbeitet in Berlin."
+          ],
           "why": "Sie arbeitet in Berlin."
         }
       ]
@@ -256,6 +539,9 @@
   ],
   "task": {
     "text": "Find three signs with infinitives in your city (doors, trains, parks) and translate them.",
-    "checklist": ["Find three signs", "Translate each one"]
+    "checklist": [
+      "Find three signs",
+      "Translate each one"
+    ]
   }
 }

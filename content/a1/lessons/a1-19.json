@@ -1,0 +1,645 @@
+{
+  "id": "a1-19",
+  "number": "19",
+  "module": "a1-m3",
+  "title": "der, die, das",
+  "goal": "Understand why German has three words for \"the\", and learn tricks to guess the right one.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya introduced Lena to Jonas.",
+    "teaser": "Maya furnishes her empty room."
+  },
+  "words": [
+    {
+      "id": "w.kuehlschrank",
+      "de": "Kühlschrank",
+      "en": "fridge",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kühlschränke"
+    },
+    {
+      "id": "w.kaffeemaschine",
+      "de": "Kaffeemaschine",
+      "en": "coffee machine",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kaffeemaschinen"
+    },
+    {
+      "id": "w.fenster",
+      "de": "Fenster",
+      "en": "window",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fenster"
+    },
+    {
+      "id": "w.gabel",
+      "de": "Gabel",
+      "en": "fork",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Gabeln"
+    },
+    {
+      "id": "w.loeffel",
+      "de": "Löffel",
+      "en": "spoon",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Löffel"
+    },
+    {
+      "id": "w.messer",
+      "de": "Messer",
+      "en": "knife",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Messer"
+    },
+    {
+      "id": "w.tisch",
+      "de": "Tisch",
+      "en": "table",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Tische"
+    },
+    {
+      "id": "w.lampe",
+      "de": "Lampe",
+      "en": "lamp",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Lampen"
+    },
+    {
+      "id": "w.bett",
+      "de": "Bett",
+      "en": "bed",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Betten"
+    },
+    {
+      "id": "w.wohnung",
+      "de": "Wohnung",
+      "en": "flat",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Wohnungen"
+    },
+    {
+      "id": "w.broetchen",
+      "de": "Brötchen",
+      "en": "bread roll",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Brötchen"
+    },
+    {
+      "id": "w.lehrer",
+      "de": "Lehrer",
+      "en": "teacher (m)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Lehrer"
+    },
+    {
+      "id": "w.universitaet",
+      "de": "Universität",
+      "en": "university",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Universitäten"
+    },
+    {
+      "id": "w.sommer",
+      "de": "Sommer",
+      "en": "summer",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Sommer"
+    },
+    {
+      "id": "w.zeitung",
+      "de": "Zeitung",
+      "en": "newspaper",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Zeitungen"
+    },
+    {
+      "id": "w.haeuschen",
+      "de": "Häuschen",
+      "en": "little house",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Häuschen"
+    },
+    {
+      "id": "w.haustuer",
+      "de": "Haustür",
+      "en": "front door",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Haustüren"
+    },
+    {
+      "id": "w.kuechentisch",
+      "de": "Küchentisch",
+      "en": "kitchen table",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Küchentische"
+    },
+    {
+      "id": "w.name",
+      "de": "Name",
+      "en": "name",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Namen"
+    },
+    {
+      "id": "w.kunde",
+      "de": "Kunde",
+      "en": "customer (m)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kunden"
+    },
+    {
+      "id": "w.ende",
+      "de": "Ende",
+      "en": "end",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Enden"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-19.s.scene",
+      "type": "dialogue",
+      "title": "Maya's sticky-note kitchen",
+      "caption": "Maya covers the kitchen in coloured sticky notes. Blue for der, red for die, green for das.",
+      "moments": [
+        {
+          "id": "a1-19.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Sticky notes everywhere · 18:00",
+          "lines": [
+            {
+              "id": "a1-19.scene.m1.1",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Was ist das?!",
+              "en": "What is this?!"
+            },
+            {
+              "id": "a1-19.scene.m1.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Mein System! Der Kühlschrank, die Kaffeemaschine, das Fenster ...",
+              "en": "My system! The fridge, the coffee machine, the window ..."
+            }
+          ],
+          "collects": [
+            "w.kuehlschrank",
+            "w.kaffeemaschine",
+            "w.fenster"
+          ]
+        },
+        {
+          "id": "a1-19.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The fork · 18:02",
+          "lines": [
+            {
+              "id": "a1-19.scene.m2.1",
+              "who": "jonas",
+              "mood": "confused",
+              "de": "Und warum ist die Gabel rot?",
+              "en": "And why is the fork red?"
+            },
+            {
+              "id": "a1-19.scene.m2.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Weil es die Gabel ist! Aber der Löffel und das Messer!",
+              "en": "Because it's \"die Gabel\"! But \"der Löffel\" and \"das Messer\"!"
+            },
+            {
+              "id": "a1-19.scene.m2.3",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Fork, spoon, knife: drei Artikel. Willkommen in Deutschland.",
+              "en": "Fork, spoon, knife: three articles. Welcome to Germany."
+            }
+          ],
+          "collects": [
+            "w.gabel",
+            "w.loeffel",
+            "w.messer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-19.s.gender",
+      "type": "explore",
+      "title": "Grammatical gender",
+      "intro": "Every German noun has a gender: masculine, feminine or neuter. It's a grammar label, not about real-life sex. A fork isn't female; Gabel just belongs to the die group.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Gender",
+          "\"the\"",
+          "Example",
+          "Replace with"
+        ],
+        "rows": [
+          [
+            "masculine",
+            "der",
+            "der Tisch (table)",
+            "er"
+          ],
+          [
+            "feminine",
+            "die",
+            "die Lampe (lamp)",
+            "sie"
+          ],
+          [
+            "neuter",
+            "das",
+            "das Bett (bed)",
+            "es"
+          ],
+          [
+            "plural (all genders)",
+            "die",
+            "die Tische, die Lampen, die Betten",
+            "sie"
+          ]
+        ],
+        "deColumns": [
+          1,
+          2,
+          3
+        ]
+      },
+      "fact": "Good news #1: the plural is always die. No exceptions."
+    },
+    {
+      "id": "a1-19.s.endings",
+      "type": "explore",
+      "title": "Good news #2: endings tell you the gender",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Ending",
+          "Gender",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "-ung, -heit, -keit, -schaft",
+            "die",
+            "die Wohnung, die Freiheit, die Möglichkeit, die Freundschaft"
+          ],
+          [
+            "-ion, -tät, -ik, -ei",
+            "die",
+            "die Station, die Universität, die Musik, die Bäckerei"
+          ],
+          [
+            "-e",
+            "die",
+            "die Tasche, die Straße, die Lampe"
+          ],
+          [
+            "-chen, -lein",
+            "das",
+            "das Brötchen, das Mädchen"
+          ],
+          [
+            "-ment, -um",
+            "das",
+            "das Dokument, das Zentrum"
+          ],
+          [
+            "-er (people doing a job)",
+            "der",
+            "der Lehrer, der Fahrer"
+          ],
+          [
+            "-ling, -ismus",
+            "der",
+            "der Frühling, der Tourismus"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ]
+      },
+      "intro": "The endings -ung, -heit, -keit, -schaft, -chen, -lein, -ling and -ismus are 100% reliable. -ion, -tät, -ik, -ei, -ment, -um and the -er of a job are almost always right. -e is die about 90% of the time."
+    },
+    {
+      "id": "a1-19.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-19.know.groups",
+            "label": "Meaning groups",
+            "de": "der Montag, der Mai, der Sommer",
+            "detail": "Days, months and seasons are der (der Montag, der Mai, der Sommer). Weather words are mostly der (der Regen, der Schnee, der Wind). Cars and alcohol (except beer) are der (der BMW, der Wein) but das Bier. Metals and most languages are das (das Gold, das Deutsch)."
+          },
+          {
+            "id": "a1-19.know.compound",
+            "label": "Compound nouns: the last word is the boss",
+            "de": "die Haustür · der Küchentisch",
+            "detail": "das Haus + die Tür = die Haustür. die Küche + der Tisch = der Küchentisch. The last word decides the article."
+          },
+          {
+            "id": "a1-19.know.golden",
+            "label": "Golden rule: never learn a noun without its article",
+            "de": "der Tisch",
+            "detail": "Not Tisch, but der Tisch. Use colours, like Maya: blue der, red die, green das."
+          },
+          {
+            "id": "a1-19.know.more",
+            "label": "More examples",
+            "de": "Die Zeitung ist alt.",
+            "detail": "Der Zug ist spät. Die U-Bahn ist pünktlich. Das Taxi ist teuer. Die Zeitung ist alt. (The newspaper is old; -ung = die.) Das Häuschen ist süß. (The little house is cute; -chen = das.)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-19.s.cards",
+      "type": "flipCards",
+      "title": "Guess the article",
+      "prompt": "Guess der, die or das, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-19.card.1",
+          "de": "Wohnung",
+          "back": "die Wohnung. -ung is always die.",
+          "wordId": "w.wohnung"
+        },
+        {
+          "id": "a1-19.card.2",
+          "de": "Brötchen",
+          "back": "das Brötchen. -chen is always das.",
+          "wordId": "w.broetchen"
+        },
+        {
+          "id": "a1-19.card.3",
+          "de": "Lehrer",
+          "back": "der Lehrer. -er for a person who does a job.",
+          "wordId": "w.lehrer"
+        },
+        {
+          "id": "a1-19.card.4",
+          "de": "Universität",
+          "back": "die Universität. -tät is die.",
+          "wordId": "w.universitaet"
+        },
+        {
+          "id": "a1-19.card.5",
+          "de": "Sommer",
+          "back": "der Sommer. Seasons are der.",
+          "wordId": "w.sommer"
+        },
+        {
+          "id": "a1-19.card.6",
+          "de": "Haustür",
+          "back": "die Haustür. The last word, die Tür, is the boss.",
+          "wordId": "w.haustuer"
+        },
+        {
+          "id": "a1-19.card.7",
+          "de": "Name",
+          "back": "der Name. One of the -e words that is not die.",
+          "wordId": "w.name"
+        },
+        {
+          "id": "a1-19.card.8",
+          "de": "the plural of anything",
+          "back": "die. Always. No exceptions."
+        }
+      ]
+    },
+    {
+      "id": "a1-19.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-19.mistake.1",
+          "when": "Don't guess from real-life sex",
+          "setup": "Jonas thinks a girl must be feminine.",
+          "said": {
+            "id": "a1-19.mistake.1.said",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Die Mädchen ist nett.",
+            "en": "The girl is nice."
+          },
+          "reply": {
+            "id": "a1-19.mistake.1.reply",
+            "who": "maya",
+            "mood": "happy",
+            "stage": "(points at the sticky note)",
+            "de": "Mädchen: -chen heißt immer das!",
+            "en": "Mädchen: -chen is always das!"
+          },
+          "fix": "Don't guess from English or real-life sex: das Mädchen (girl) is neuter because of -chen."
+        },
+        {
+          "id": "a1-19.mistake.2",
+          "when": "The -e exceptions",
+          "setup": "Maya trusts the -e rule too far.",
+          "said": {
+            "id": "a1-19.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Die Name ist kurz.",
+            "en": "The name is short."
+          },
+          "reply": {
+            "id": "a1-19.mistake.2.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Der Name, Maya. Eine Ausnahme!",
+            "en": "Der Name, Maya. An exception!"
+          },
+          "fix": "About 10% of -e words are not die: der Name, der Kunde (customer), das Ende."
+        },
+        {
+          "id": "a1-19.mistake.3",
+          "when": "Learning without the article",
+          "setup": "Maya asks for the table, having learnt only the bare noun.",
+          "said": {
+            "id": "a1-19.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Wo ist Tisch?",
+            "en": "Where is table?"
+          },
+          "reply": {
+            "id": "a1-19.mistake.3.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Welcher Tisch? Der Tisch? Ein Tisch?",
+            "en": "Which table? The table? A table?"
+          },
+          "fix": "Never learn a noun without its article: der Tisch, not Tisch."
+        }
+      ]
+    },
+    {
+      "id": "a1-19.s.fact",
+      "type": "fact",
+      "title": "Mark Twain's turnip",
+      "text": "Mark Twain joked that in German \"a young lady has no sex, but a turnip has\". He meant das Mädchen and die Rübe. Germans have been laughing about it for 150 years."
+    },
+    {
+      "id": "a1-19.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-19.q1",
+          "q": "___ Wohnung",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 1,
+          "why": "die. -ung is always die."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-19.q2",
+          "q": "___ Brötchen",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 2,
+          "why": "das. -chen is always das."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-19.q3",
+          "q": "___ Lehrer",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 0,
+          "why": "der. -er for a person who does a job."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-19.q4",
+          "q": "The plural of any noun takes which article?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 1,
+          "why": "die."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-19.q5",
+          "q": "___ Universität",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 1,
+          "why": "die. -tät is die."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-19.q6",
+          "q": "das Fenster + der Platz = ___ Fensterplatz",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 0,
+          "why": "der. The last word decides."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-19.q7",
+          "q": "___ Sommer",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 0,
+          "why": "der. Seasons are der."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-19.q8",
+          "q": "Replace the noun: Die Lampe ist neu. → ___ ist neu.",
+          "accept": [
+            "Sie",
+            "Sie ist neu."
+          ],
+          "why": "Sie. die Lampe is feminine."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn only two rules this week: -ung = die, -chen = das. Then add more.",
+      "revisit": "a1-19.s.endings"
+    },
+    {
+      "min": 4,
+      "text": "Misses on 1, 2, 3 or 5? Learn the endings table, starting with the 100% rows. Miss on 6? Review \"the last word is the boss\".",
+      "revisit": "a1-19.s.good-to-know"
+    },
+    {
+      "min": 7,
+      "text": "You already guess better than most beginners. Keep using colours."
+    }
+  ],
+  "task": {
+    "text": "Label ten objects in your home with their article, using three colours.",
+    "checklist": [
+      "Ten objects labelled",
+      "Blue for der, red for die, green for das"
+    ]
+  }
+}

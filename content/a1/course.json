@@ -41,8 +41,15 @@
       "title": "Vocabulary, Descriptions and Articles",
       "subtitle": "der, die, das, ein, kein and describing things",
       "description": "Talk about prices and rent, describe your flat and the people in it, and introduce a colleague. By the end you can use der / die / das, ein / eine and kein, and describe things.",
-      "task": "Label 10 things in your home with their article.",
-      "lessonIds": []
+      "task": "Label 10 things in your home with their article and one adjective each.",
+      "lessonIds": [
+        "a1-16",
+        "a1-17",
+        "a1-18",
+        "a1-19",
+        "a1-20",
+        "a1-21"
+      ]
     },
     {
       "id": "a1-m4",

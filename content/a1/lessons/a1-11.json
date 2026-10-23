@@ -11,18 +11,78 @@
     "teaser": "Monday morning, and Maya is not okay."
   },
   "words": [
-    { "id": "w.ich", "de": "ich", "en": "I", "pos": "other" },
-    { "id": "w.du", "de": "du", "en": "you (informal)", "pos": "other" },
-    { "id": "w.er", "de": "er", "en": "he / it", "pos": "other" },
-    { "id": "w.sie-she", "de": "sie", "en": "she / it", "pos": "other" },
-    { "id": "w.es", "de": "es", "en": "it", "pos": "other" },
-    { "id": "w.wir", "de": "wir", "en": "we", "pos": "other" },
-    { "id": "w.ihr", "de": "ihr", "en": "you (several people, casual)", "pos": "other" },
-    { "id": "w.sie-they", "de": "sie", "en": "they", "pos": "other" },
-    { "id": "w.sie-formal", "de": "Sie", "en": "you (formal)", "pos": "other" },
-    { "id": "w.wir-vermissen-dich", "de": "Wir vermissen dich!", "en": "We miss you!", "pos": "phrase" },
-    { "id": "w.was-macht-ihr-heute", "de": "Was macht ihr heute?", "en": "What are you (all) doing today?", "pos": "phrase" },
-    { "id": "w.kommt-ihr-mit", "de": "Kommt ihr mit?", "en": "Are you (all) coming along?", "pos": "phrase" }
+    {
+      "id": "w.ich",
+      "de": "ich",
+      "en": "I",
+      "pos": "other"
+    },
+    {
+      "id": "w.du",
+      "de": "du",
+      "en": "you (informal)",
+      "pos": "other"
+    },
+    {
+      "id": "w.er",
+      "de": "er",
+      "en": "he / it",
+      "pos": "other"
+    },
+    {
+      "id": "w.sie-she",
+      "de": "sie",
+      "en": "she / it",
+      "pos": "other"
+    },
+    {
+      "id": "w.es",
+      "de": "es",
+      "en": "it",
+      "pos": "other"
+    },
+    {
+      "id": "w.wir",
+      "de": "wir",
+      "en": "we",
+      "pos": "other"
+    },
+    {
+      "id": "w.ihr",
+      "de": "ihr",
+      "en": "you (several people, casual)",
+      "pos": "other"
+    },
+    {
+      "id": "w.sie-they",
+      "de": "sie",
+      "en": "they",
+      "pos": "other"
+    },
+    {
+      "id": "w.sie-formal",
+      "de": "Sie",
+      "en": "you (formal)",
+      "pos": "other"
+    },
+    {
+      "id": "w.wir-vermissen-dich",
+      "de": "Wir vermissen dich!",
+      "en": "We miss you!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.was-macht-ihr-heute",
+      "de": "Was macht ihr heute?",
+      "en": "What are you (all) doing today?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.kommt-ihr-mit",
+      "de": "Kommt ihr mit?",
+      "en": "Are you (all) coming along?",
+      "pos": "phrase"
+    }
   ],
   "steps": [
     {
@@ -37,10 +97,26 @@
           "time": "evening",
           "place": "Video call home · 19:00",
           "lines": [
-            { "id": "a1-11.scene.m1.1", "who": "maya", "mood": "happy", "de": "Ich wohne jetzt mit Jonas. Er ist sehr nett.", "en": "I live with Jonas now. He's very nice." },
-            { "id": "a1-11.scene.m1.2", "who": "maya", "mood": "happy", "de": "Frau Schulz wohnt unten. Sie ist 78 und sehr aktiv!", "en": "Frau Schulz lives downstairs. She's 78 and very active!" }
+            {
+              "id": "a1-11.scene.m1.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ich wohne jetzt mit Jonas. Er ist sehr nett.",
+              "en": "I live with Jonas now. He's very nice."
+            },
+            {
+              "id": "a1-11.scene.m1.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Frau Schulz wohnt unten. Sie ist 78 und sehr aktiv!",
+              "en": "Frau Schulz lives downstairs. She's 78 and very active!"
+            }
           ],
-          "collects": ["w.ich", "w.er", "w.sie-she"]
+          "collects": [
+            "w.ich",
+            "w.er",
+            "w.sie-she"
+          ]
         },
         {
           "id": "a1-11.scene.m2",
@@ -48,11 +124,36 @@
           "time": "evening",
           "place": "Still on the call · 19:03",
           "lines": [
-            { "id": "a1-11.scene.m2.1", "who": "maya", "mood": "happy", "de": "Jonas und ich kochen oft. Wir kochen gut!", "en": "Jonas and I often cook. We cook well!" },
-            { "id": "a1-11.scene.m2.2", "who": "maya", "mood": "neutral", "de": "Und ihr? Wie geht's euch?", "en": "And you (all)? How are you all?" },
-            { "id": "a1-11.scene.m2.3", "who": "extra", "name": "Mum", "look": 2, "mood": "happy", "stage": "(on the screen)", "de": "Wir vermissen dich!", "en": "We miss you!" }
+            {
+              "id": "a1-11.scene.m2.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Jonas und ich kochen oft. Wir kochen gut!",
+              "en": "Jonas and I often cook. We cook well!"
+            },
+            {
+              "id": "a1-11.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Und ihr? Wie geht's euch?",
+              "en": "And you (all)? How are you all?"
+            },
+            {
+              "id": "a1-11.scene.m2.3",
+              "who": "extra",
+              "name": "Mum",
+              "look": 2,
+              "mood": "happy",
+              "stage": "(on the screen)",
+              "de": "Wir vermissen dich!",
+              "en": "We miss you!"
+            }
           ],
-          "collects": ["w.wir", "w.ihr", "w.wir-vermissen-dich"]
+          "collects": [
+            "w.wir",
+            "w.ihr",
+            "w.wir-vermissen-dich"
+          ]
         }
       ]
     },
@@ -62,19 +163,62 @@
       "title": "The nine pronouns",
       "body": {
         "widget": "table",
-        "columns": ["German", "English", "Example"],
-        "rows": [
-          ["ich", "I", "Ich lerne Deutsch."],
-          ["du", "you (one person, casual)", "Du bist lustig."],
-          ["er", "he / it", "Er kommt aus Hamburg."],
-          ["sie", "she / it", "Sie ist Lehrerin."],
-          ["es", "it", "Es regnet."],
-          ["wir", "we", "Wir gehen ins Kino."],
-          ["ihr", "you (several people, casual)", "Ihr seid super!"],
-          ["sie", "they", "Sie wohnen in Köln."],
-          ["Sie", "you (formal, one or many)", "Sie sind sehr freundlich."]
+        "columns": [
+          "German",
+          "English",
+          "Example"
         ],
-        "deColumns": [0, 2]
+        "rows": [
+          [
+            "ich",
+            "I",
+            "Ich lerne Deutsch."
+          ],
+          [
+            "du",
+            "you (one person, casual)",
+            "Du bist lustig."
+          ],
+          [
+            "er",
+            "he / it",
+            "Er kommt aus Hamburg."
+          ],
+          [
+            "sie",
+            "she / it",
+            "Sie ist Lehrerin."
+          ],
+          [
+            "es",
+            "it",
+            "Es regnet."
+          ],
+          [
+            "wir",
+            "we",
+            "Wir gehen ins Kino."
+          ],
+          [
+            "ihr",
+            "you (several people, casual)",
+            "Ihr seid super!"
+          ],
+          [
+            "sie",
+            "they",
+            "Sie wohnen in Köln."
+          ],
+          [
+            "Sie",
+            "you (formal, one or many)",
+            "Sie sind sehr freundlich."
+          ]
+        ],
+        "deColumns": [
+          0,
+          2
+        ]
       },
       "fact": "Meet ihr, the German \"y'all\". English has no common plural you; German does. Use ihr when you talk to two or more friends: Was macht ihr heute?"
     },
@@ -84,13 +228,31 @@
       "title": "Three words that look like sie",
       "body": {
         "widget": "table",
-        "columns": ["Word", "Means", "How to tell"],
-        "rows": [
-          ["sie + ist", "she", "singular verb"],
-          ["sie + sind", "they", "plural verb"],
-          ["Sie + sind", "you (formal)", "capital S; context"]
+        "columns": [
+          "Word",
+          "Means",
+          "How to tell"
         ],
-        "deColumns": [0]
+        "rows": [
+          [
+            "sie + ist",
+            "she",
+            "singular verb"
+          ],
+          [
+            "sie + sind",
+            "they",
+            "plural verb"
+          ],
+          [
+            "Sie + sind",
+            "you (formal)",
+            "capital S; context"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
       }
     },
     {
@@ -100,13 +262,32 @@
       "intro": "In German, er and sie also mean \"it\", depending on the noun's gender. The endings even match: der/er, die/sie, das/es.",
       "body": {
         "widget": "table",
-        "columns": ["Noun", "Pronoun", "Example", "English"],
-        "rows": [
-          ["der Tisch", "er", "Der Tisch ist alt. Er ist alt.", "The table is old. It is old."],
-          ["die Lampe", "sie", "Die Lampe ist neu. Sie ist neu.", "The lamp is new. It is new."],
-          ["das Sofa", "es", "Das Sofa ist bequem. Es ist bequem.", "The sofa is comfy. It is comfy."]
+        "columns": [
+          "Noun → pronoun",
+          "Example",
+          "English"
         ],
-        "deColumns": [0, 1, 2]
+        "rows": [
+          [
+            "der Tisch → er",
+            "Der Tisch ist alt. Er ist alt.",
+            "The table is old. It is old."
+          ],
+          [
+            "die Lampe → sie",
+            "Die Lampe ist neu. Sie ist neu.",
+            "The lamp is new. It is new."
+          ],
+          [
+            "das Sofa → es",
+            "Das Sofa ist bequem. Es ist bequem.",
+            "The sofa is comfy. It is comfy."
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
       }
     },
     {
@@ -117,8 +298,18 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-11.know.more", "label": "More examples", "de": "Wo ist der Bus? Er kommt gleich.", "detail": "Wo ist der Bus? Er kommt gleich. (Where's the bus? It's coming soon.) Die Wohnung ist toll, aber sie ist teuer. (The flat is great, but it's expensive.) Kommt ihr mit? (Are you guys coming along?)" },
-          { "id": "a1-11.know.small-i", "label": "Small ich", "de": "ich", "detail": "ich has a small i unless it starts a sentence, unlike English \"I\"." }
+          {
+            "id": "a1-11.know.more",
+            "label": "More examples",
+            "de": "Wo ist der Bus? Er kommt gleich.",
+            "detail": "Wo ist der Bus? Er kommt gleich. (Where's the bus? It's coming soon.) Die Wohnung ist toll, aber sie ist teuer. (The flat is great, but it's expensive.) Kommt ihr mit? (Are you guys coming along?)"
+          },
+          {
+            "id": "a1-11.know.small-i",
+            "label": "Small ich",
+            "de": "ich",
+            "detail": "ich has a small i unless it starts a sentence, unlike English \"I\"."
+          }
         ]
       }
     },
@@ -128,14 +319,51 @@
       "title": "Who is it?",
       "prompt": "Think of the pronoun, then tap the card to check.",
       "cards": [
-        { "id": "a1-11.card.1", "de": "ihr", "back": "You, to two or more friends. Was macht ihr heute?", "wordId": "w.ihr" },
-        { "id": "a1-11.card.2", "de": "Sie ist 78 und sehr aktiv!", "back": "She is 78 and very active. sie + ist means she.", "wordId": "w.sie-she" },
-        { "id": "a1-11.card.3", "de": "Sie wohnen in Köln.", "back": "They live in Cologne. sie + plural verb means they.", "wordId": "w.sie-they" },
-        { "id": "a1-11.card.4", "de": "Sie sind sehr freundlich.", "back": "You (formal) are very friendly. Capital S.", "wordId": "w.sie-formal" },
-        { "id": "a1-11.card.5", "de": "der Tisch → ?", "back": "er. Der Tisch ist alt. Er ist alt." },
-        { "id": "a1-11.card.6", "de": "die Lampe → ?", "back": "sie. Die Lampe ist neu. Sie ist neu." },
-        { "id": "a1-11.card.7", "de": "das Sofa → ?", "back": "es. Das Sofa ist bequem. Es ist bequem." },
-        { "id": "a1-11.card.8", "de": "Wir vermissen dich!", "back": "We miss you!", "wordId": "w.wir-vermissen-dich" }
+        {
+          "id": "a1-11.card.1",
+          "de": "ihr",
+          "back": "You, to two or more friends. Was macht ihr heute?",
+          "wordId": "w.ihr"
+        },
+        {
+          "id": "a1-11.card.2",
+          "de": "Sie ist 78 und sehr aktiv!",
+          "back": "She is 78 and very active. sie + ist means she.",
+          "wordId": "w.sie-she"
+        },
+        {
+          "id": "a1-11.card.3",
+          "de": "Sie wohnen in Köln.",
+          "back": "They live in Cologne. sie + plural verb means they.",
+          "wordId": "w.sie-they"
+        },
+        {
+          "id": "a1-11.card.4",
+          "de": "Sie sind sehr freundlich.",
+          "back": "You (formal) are very friendly. Capital S.",
+          "wordId": "w.sie-formal"
+        },
+        {
+          "id": "a1-11.card.5",
+          "de": "der Tisch → ?",
+          "back": "er. Der Tisch ist alt. Er ist alt."
+        },
+        {
+          "id": "a1-11.card.6",
+          "de": "die Lampe → ?",
+          "back": "sie. Die Lampe ist neu. Sie ist neu."
+        },
+        {
+          "id": "a1-11.card.7",
+          "de": "das Sofa → ?",
+          "back": "es. Das Sofa ist bequem. Es ist bequem."
+        },
+        {
+          "id": "a1-11.card.8",
+          "de": "Wir vermissen dich!",
+          "back": "We miss you!",
+          "wordId": "w.wir-vermissen-dich"
+        }
       ]
     },
     {
@@ -147,24 +375,61 @@
           "id": "a1-11.mistake.1",
           "when": "Two friends",
           "setup": "Maya asks Jonas and Lena what they're doing, using du.",
-          "said": { "id": "a1-11.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Was machst du heute?", "en": "What are you doing today?" },
-          "reply": { "id": "a1-11.mistake.1.reply", "who": "lena", "mood": "confused", "de": "Du? Wir sind zwei!", "en": "You (one person)? There are two of us!" },
+          "said": {
+            "id": "a1-11.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Was machst du heute?",
+            "en": "What are you doing today?"
+          },
+          "reply": {
+            "id": "a1-11.mistake.1.reply",
+            "who": "lena",
+            "mood": "confused",
+            "de": "Du? Wir sind zwei!",
+            "en": "You (one person)? There are two of us!"
+          },
           "fix": "du is for one person. For two or more friends, use ihr: Was macht ihr heute?"
         },
         {
           "id": "a1-11.mistake.2",
           "when": "Things",
           "setup": "Maya talks about the table because English says \"it\".",
-          "said": { "id": "a1-11.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Der Tisch ist alt. Es ist alt.", "en": "The table is old. It is old." },
-          "reply": { "id": "a1-11.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Es? Der Tisch ist doch kein Sofa!", "en": "Es? The table isn't a sofa!" },
+          "said": {
+            "id": "a1-11.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Der Tisch ist alt. Es ist alt.",
+            "en": "The table is old. It is old."
+          },
+          "reply": {
+            "id": "a1-11.mistake.2.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Es? Der Tisch ist doch kein Sofa!",
+            "en": "Es? The table isn't a sofa!"
+          },
           "fix": "Check the article. der Tisch is masculine, so it is er: Der Tisch ist alt. Er ist alt."
         },
         {
           "id": "a1-11.mistake.3",
           "when": "Capital I",
           "setup": "Maya writes to Frau Schulz and uses an English-style capital.",
-          "said": { "id": "a1-11.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich bin 28 und Ich wohne in Berlin.", "en": "I am 28 and I live in Berlin." },
-          "reply": { "id": "a1-11.mistake.3.reply", "who": "schulz", "mood": "neutral", "stage": "(raises an eyebrow)", "de": "Das zweite ich bitte klein.", "en": "The second ich in lower case, please." },
+          "said": {
+            "id": "a1-11.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich bin 28 und Ich wohne in Berlin.",
+            "en": "I am 28 and I live in Berlin."
+          },
+          "reply": {
+            "id": "a1-11.mistake.3.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "stage": "(raises an eyebrow)",
+            "de": "Das zweite ich bitte klein.",
+            "en": "The second ich in lower case, please."
+          },
           "fix": "ich has a small i unless it starts a sentence: Ich bin 28 und ich wohne in Berlin."
         }
       ]
@@ -184,7 +449,12 @@
           "kind": "choice",
           "id": "a1-11.q1",
           "q": "Which pronoun do you use when talking to two friends?",
-          "options": ["du", "ihr", "sie", "er"],
+          "options": [
+            "du",
+            "ihr",
+            "sie",
+            "er"
+          ],
           "answer": 1,
           "why": "ihr."
         },
@@ -192,28 +462,42 @@
           "kind": "typed",
           "id": "a1-11.q2",
           "q": "Der Kaffee ist heiß. Replace der Kaffee with a pronoun: ___ ist heiß.",
-          "accept": ["Er", "Er ist heiß."],
+          "accept": [
+            "Er",
+            "Er ist heiß."
+          ],
           "why": "Er ist heiß. der Kaffee is masculine."
         },
         {
           "kind": "typed",
           "id": "a1-11.q3",
           "q": "Die Bahn ist spät. Replace die Bahn: ___ ist spät.",
-          "accept": ["Sie", "Sie ist spät."],
+          "accept": [
+            "Sie",
+            "Sie ist spät."
+          ],
           "why": "Sie ist spät. die Bahn is feminine."
         },
         {
           "kind": "typed",
           "id": "a1-11.q4",
           "q": "Das Handy ist kaputt. Replace das Handy: ___ ist kaputt.",
-          "accept": ["Es", "Es ist kaputt."],
+          "accept": [
+            "Es",
+            "Es ist kaputt."
+          ],
           "why": "Es ist kaputt. das Handy is neuter."
         },
         {
           "kind": "choice",
           "id": "a1-11.q5",
           "q": "Sie sind aus Spanien. Which two meanings are possible?",
-          "options": ["They are from Spain, or you (formal) are from Spain.", "She is from Spain, or it is from Spain.", "We are from Spain, or you (all) are from Spain.", "He is from Spain, or they are from Spain."],
+          "options": [
+            "They are from Spain, or you (formal) are from Spain.",
+            "She is from Spain, or it is from Spain.",
+            "We are from Spain, or you (all) are from Spain.",
+            "He is from Spain, or they are from Spain."
+          ],
           "answer": 0,
           "why": "sind is plural, so Sie can mean \"they\" or \"you (formal)\"."
         },
@@ -221,14 +505,21 @@
           "kind": "typed",
           "id": "a1-11.q6",
           "q": "Translate: \"We live in Berlin.\"",
-          "accept": ["Wir wohnen in Berlin."],
+          "accept": [
+            "Wir wohnen in Berlin."
+          ],
           "why": "Wir wohnen in Berlin."
         },
         {
           "kind": "choice",
           "id": "a1-11.q7",
           "q": "___ ist müde. (she) Pick the pronoun.",
-          "options": ["Er", "Es", "Sie", "Ihr"],
+          "options": [
+            "Er",
+            "Es",
+            "Sie",
+            "Ihr"
+          ],
           "answer": 2,
           "why": "Sie ist müde. sie + ist means she."
         },
@@ -236,7 +527,9 @@
           "kind": "typed",
           "id": "a1-11.q8",
           "q": "Ask your two flatmates: \"What are you doing today?\"",
-          "accept": ["Was macht ihr heute?"],
+          "accept": [
+            "Was macht ihr heute?"
+          ],
           "why": "Was macht ihr heute?"
         }
       ]
@@ -260,6 +553,10 @@
   ],
   "task": {
     "text": "Describe three people you know in one sentence each.",
-    "checklist": ["One sentence with er", "One sentence with sie (she)", "One sentence with sie (they)"]
+    "checklist": [
+      "One sentence with er",
+      "One sentence with sie (she)",
+      "One sentence with sie (they)"
+    ]
   }
 }

@@ -1,0 +1,250 @@
+{
+  "id": "a1-20",
+  "number": "20",
+  "module": "a1-m3",
+  "title": "a, an",
+  "goal": "Use ein and eine, and know when to say \"a\" and when to say \"the\".",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya labelled the kitchen.",
+    "teaser": "The Späti has nothing."
+  },
+  "words": [
+    { "id": "w.tisch", "de": "Tisch", "en": "table", "pos": "noun", "article": "der", "plural": "Tische" },
+    { "id": "w.lampe", "de": "Lampe", "en": "lamp", "pos": "noun", "article": "die", "plural": "Lampen" },
+    { "id": "w.bett", "de": "Bett", "en": "bed", "pos": "noun", "article": "das", "plural": "Betten" },
+    { "id": "w.sofa", "de": "Sofa", "en": "sofa", "pos": "noun", "article": "das", "plural": "Sofas" },
+    { "id": "w.stuhl", "de": "Stuhl", "en": "chair", "pos": "noun", "article": "der", "plural": "Stühle" },
+    { "id": "w.tasche", "de": "Tasche", "en": "bag", "pos": "noun", "article": "die", "plural": "Taschen" },
+    { "id": "w.fenster", "de": "Fenster", "en": "window", "pos": "noun", "article": "das", "plural": "Fenster" },
+    { "id": "w.kugelschreiber", "de": "Kugelschreiber", "en": "pen", "pos": "noun", "article": "der", "plural": "Kugelschreiber" },
+    { "id": "w.apotheke", "de": "Apotheke", "en": "pharmacy", "pos": "noun", "article": "die", "plural": "Apotheken" },
+    { "id": "w.idee", "de": "Idee", "en": "idea", "pos": "noun", "article": "die", "plural": "Ideen" },
+    { "id": "w.problem", "de": "Problem", "en": "problem", "pos": "noun", "article": "das", "plural": "Probleme" },
+    { "id": "w.supermarkt", "de": "Supermarkt", "en": "supermarket", "pos": "noun", "article": "der", "plural": "Supermärkte" },
+    { "id": "w.ein", "de": "ein / eine", "en": "a / an", "pos": "other" },
+    { "id": "w.gibt-es-hier", "de": "Gibt es hier ...?", "en": "Is there ... here?", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-20.s.scene",
+      "type": "dialogue",
+      "title": "Furnishing Maya's empty room at the flea market",
+      "caption": "Notice the pattern: first mention is ein / eine (a), second mention is der / die / das (the). Exactly like English.",
+      "moments": [
+        {
+          "id": "a1-20.scene.m1",
+          "scene": "park",
+          "time": "day",
+          "place": "At the flea market · 11:00",
+          "lines": [
+            { "id": "a1-20.scene.m1.1", "who": "maya", "mood": "neutral", "de": "Ich brauche einen ... nein, ein Bett, einen Tisch und eine Lampe.", "en": "I need a ... no, a bed, a table and a lamp." },
+            { "id": "a1-20.scene.m1.2", "who": "jonas", "mood": "happy", "de": "Schau mal, da ist ein Tisch!", "en": "Look, there's a table!" },
+            { "id": "a1-20.scene.m1.3", "who": "maya", "mood": "neutral", "de": "Der Tisch ist schön, aber groß.", "en": "The table is nice, but big." }
+          ],
+          "collects": ["w.bett", "w.tisch", "w.lampe"]
+        },
+        {
+          "id": "a1-20.scene.m2",
+          "scene": "park",
+          "time": "day",
+          "place": "More finds · 11:10",
+          "lines": [
+            { "id": "a1-20.scene.m2.1", "who": "jonas", "mood": "happy", "de": "Und da ist eine Lampe. Die Lampe ist super!", "en": "And there's a lamp. The lamp is great!" },
+            { "id": "a1-20.scene.m2.2", "who": "maya", "mood": "surprised", "de": "Und ein Sofa! Oh nein, das Sofa ist pink.", "en": "And a sofa! Oh no, the sofa is pink." }
+          ],
+          "collects": ["w.sofa"]
+        }
+      ]
+    },
+    {
+      "id": "a1-20.s.ein-eine",
+      "type": "explore",
+      "title": "ein and eine",
+      "intro": "Two tricks. der and das both become ein; only die gets the extra -e: eine. Feminine has -e in both: di-e / ein-e. And the plural has no \"a\", same as English: \"tables\", not \"a tables\".",
+      "body": {
+        "widget": "table",
+        "columns": ["Gender", "the", "a / an", "Example"],
+        "rows": [
+          ["masculine", "der", "ein", "ein Tisch"],
+          ["feminine", "die", "eine", "eine Lampe"],
+          ["neuter", "das", "ein", "ein Sofa"],
+          ["plural", "die", "—", "Tische, Lampen, Sofas"]
+        ],
+        "deColumns": [1, 2, 3]
+      }
+    },
+    {
+      "id": "a1-20.s.a-or-the",
+      "type": "explore",
+      "title": "\"a\" or \"the\"?",
+      "intro": "The same logic as English.",
+      "body": {
+        "widget": "table",
+        "columns": ["Use", "When", "Example"],
+        "rows": [
+          ["ein / eine", "new, one of many, not specific", "Ich suche eine Wohnung. (any flat)"],
+          ["der / die / das", "known, specific, already mentioned", "Die Wohnung ist toll. (that flat)"]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-20.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-20.know.why", "label": "Why learn der / die / das if ein hides the difference?", "de": "einen Tisch · ein Sofa", "detail": "Because ein only hides masculine versus neuter in this case. In the next modules (accusative, dative) they split apart: einen Tisch but ein Sofa. Learning the article now saves pain later." },
+          { "id": "a1-20.know.naming", "label": "Naming things: Das ist ein ...", "de": "Das ist ein Kugelschreiber.", "detail": "Das ist ein Kugelschreiber. (That's a pen.) Note that das here means \"that\", whatever the noun's gender." },
+          { "id": "a1-20.know.jobs", "label": "Jobs and nationalities: no article", "de": "Ich bin Lehrerin.", "detail": "From Lesson 6: Ich bin Lehrerin, not Ich bin eine Lehrerin." },
+          { "id": "a1-20.know.more", "label": "More examples", "de": "Gibt es hier eine Apotheke?", "detail": "Gibt es hier eine Apotheke? (Is there a pharmacy here?) Ich habe eine Idee! (I have an idea!) Das ist ein Problem. (That's a problem.) Hier ist ein Café. Das Café ist neu. (Here's a café. The café is new.)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-20.s.cards",
+      "type": "flipCards",
+      "title": "ein or eine?",
+      "prompt": "Look up the gender in your head, then tap the card to check.",
+      "cards": [
+        { "id": "a1-20.card.1", "de": "der Stuhl", "back": "ein Stuhl. der becomes ein.", "wordId": "w.stuhl" },
+        { "id": "a1-20.card.2", "de": "die Tasche", "back": "eine Tasche. Only die gets the extra -e.", "wordId": "w.tasche" },
+        { "id": "a1-20.card.3", "de": "das Fenster", "back": "ein Fenster. das becomes ein.", "wordId": "w.fenster" },
+        { "id": "a1-20.card.4", "de": "die Tische", "back": "Tische. Plurals have no ein." },
+        { "id": "a1-20.card.5", "de": "Da ist ein Bus. ___ Bus ist voll.", "back": "Der Bus ist voll. Second mention: the." },
+        { "id": "a1-20.card.6", "de": "Das ist ... Lampe.", "back": "Das ist eine Lampe. Lampe is die, so eine; das at the start doesn't matter.", "wordId": "w.lampe" },
+        { "id": "a1-20.card.7", "de": "Ich bin Lehrerin.", "back": "No article for jobs and nationalities." },
+        { "id": "a1-20.card.8", "de": "Ich habe eine Idee!", "back": "I have an idea! Idee is die, so eine.", "wordId": "w.idee" }
+      ]
+    },
+    {
+      "id": "a1-20.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-20.mistake.1",
+          "when": "Plurals",
+          "setup": "Maya wants several chairs.",
+          "said": { "id": "a1-20.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich brauche eine Stühle.", "en": "I need a chairs." },
+          "reply": { "id": "a1-20.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Eine Stühle? Ein Stuhl oder Stühle, Maya.", "en": "A chairs? One chair or chairs, Maya." },
+          "fix": "Plurals have no ein: not eine Stühle, just Stühle."
+        },
+        {
+          "id": "a1-20.mistake.2",
+          "when": "Das ist ein ...",
+          "setup": "Maya points at a lamp and lets das decide the article.",
+          "said": { "id": "a1-20.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Das ist ein Lampe.", "en": "That is a lamp." },
+          "reply": { "id": "a1-20.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Ein Lampe? Lampe ist doch die. Also: eine Lampe!", "en": "Ein Lampe? Lampe is die. So: eine Lampe!" },
+          "fix": "Lampe is die, so eine Lampe. The das at the start doesn't matter."
+        },
+        {
+          "id": "a1-20.mistake.3",
+          "when": "Jobs",
+          "setup": "Maya tells Frau Schulz her job.",
+          "said": { "id": "a1-20.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich bin eine Designerin.", "en": "I am a designer." },
+          "reply": { "id": "a1-20.mistake.3.reply", "who": "schulz", "mood": "neutral", "stage": "(smiles)", "de": "Ohne eine, Maya: Ich bin Designerin.", "en": "Without eine, Maya: Ich bin Designerin." },
+          "fix": "Jobs and nationalities take no article: Ich bin Designerin."
+        }
+      ]
+    },
+    {
+      "id": "a1-20.s.fact",
+      "type": "fact",
+      "title": "One coffee, or a coffee?",
+      "text": "ein also means \"one\": ein Kaffee can be \"a coffee\" or \"one coffee\". Germans stress it when they mean the number: Nur EIN Kaffee, bitte!"
+    },
+    {
+      "id": "a1-20.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-20.q1",
+          "q": "___ Stuhl (der Stuhl)",
+          "options": ["ein", "eine"],
+          "answer": 0,
+          "why": "ein Stuhl. der becomes ein."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-20.q2",
+          "q": "___ Tasche (die Tasche)",
+          "options": ["ein", "eine"],
+          "answer": 1,
+          "why": "eine Tasche. die becomes eine."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-20.q3",
+          "q": "___ Fenster (das Fenster)",
+          "options": ["ein", "eine"],
+          "answer": 0,
+          "why": "ein Fenster. das becomes ein."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-20.q4",
+          "q": "\"Books\" in German needs which article?",
+          "options": ["ein", "eine", "no article", "der"],
+          "answer": 2,
+          "why": "None: Bücher."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-20.q5",
+          "q": "Correct it: Das ist ein Wohnung.",
+          "accept": ["Das ist eine Wohnung."],
+          "why": "Das ist eine Wohnung. (die Wohnung)"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-20.q6",
+          "q": "First mention or second? Da ist ein Bus. ___ Bus ist voll.",
+          "options": ["Der", "Ein", "Eine", "Das"],
+          "answer": 0,
+          "why": "Der Bus ist voll. It's the second mention, so \"the\"."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-20.q7",
+          "q": "Correct it: Ich bin ein Student.",
+          "accept": ["Ich bin Student."],
+          "why": "Ich bin Student. No article with jobs."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-20.q8",
+          "q": "Translate: \"Is there a supermarket here?\"",
+          "accept": ["Gibt es hier einen Supermarkt?"],
+          "why": "Gibt es hier einen Supermarkt? You'll learn why it's einen in Lesson 26: Gibt es takes the accusative. For now, learn it as a phrase."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Take ten nouns from Lesson 19, say each with der/die/das, then with ein/eine.",
+      "revisit": "a1-20.s.ein-eine"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1 to 3 or 5? Look up the noun's gender first, then pick: die = eine, else ein. Wrong on 6? Reread \"a or the\".",
+      "revisit": "a1-20.s.a-or-the"
+    },
+    {
+      "min": 7,
+      "text": "Perfect. Next up: saying \"not a\"."
+    }
+  ],
+  "task": {
+    "text": "Walk through your home and name five things aloud: Das ist ein ..., das ist eine ...",
+    "checklist": ["Name five things", "Use ein or eine for each"]
+  }
+}

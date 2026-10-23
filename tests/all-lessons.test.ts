@@ -27,10 +27,10 @@ describe("every lesson in course.json", () => {
     }
   });
 
-  it.each(lessons.map((lesson) => [lesson.id, lesson] as const))("%s has a story line, a quiz of 8 and a task", (_id, lesson) => {
+  it.each(lessons.map((lesson) => [lesson.id, lesson] as const))("%s has a story line, a quiz of 8 (10 in lesson 26) and a task", (_id, lesson) => {
     expect(lesson.story.teaser).toBeTruthy();
     const quiz = lesson.steps.find((s) => s.type === "quiz");
-    expect(quiz?.type === "quiz" ? quiz.questions.length : 0).toBe(8);
+    expect(quiz?.type === "quiz" ? quiz.questions.length : 0).toBe(lesson.id === "a1-26" ? 10 : 8);
     expect(lesson.task.checklist.length).toBeGreaterThan(0);
   });
 });

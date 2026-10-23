@@ -1,0 +1,249 @@
+{
+  "id": "a1-27",
+  "number": "27",
+  "module": "a1-m4",
+  "title": "I'm looking for my keys",
+  "goal": "Combine possessives with the accusative, and stop losing your keys (in German at least).",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya ordered at the bakery.",
+    "teaser": "An ice cream shop, a serious decision."
+  },
+  "words": [
+    { "id": "w.schluessel", "de": "Schlüssel", "en": "key", "pos": "noun", "article": "der", "plural": "Schlüssel" },
+    { "id": "w.brille", "de": "Brille", "en": "glasses", "pos": "noun", "article": "die", "plural": "Brillen" },
+    { "id": "w.handy", "de": "Handy", "en": "mobile phone", "pos": "noun", "article": "das", "plural": "Handys" },
+    { "id": "w.ausweis", "de": "Ausweis", "en": "ID card", "pos": "noun", "article": "der", "plural": "Ausweise" },
+    { "id": "w.pass", "de": "Pass", "en": "passport", "pos": "noun", "article": "der", "plural": "Pässe" },
+    { "id": "w.bordkarte", "de": "Bordkarte", "en": "boarding pass", "pos": "noun", "article": "die", "plural": "Bordkarten" },
+    { "id": "w.schluesselbrett", "de": "Schlüsselbrett", "en": "key board", "pos": "noun", "article": "das", "plural": "Schlüsselbretter" },
+    { "id": "w.suchen", "de": "suchen", "en": "to look for", "pos": "verb", "thirdPerson": "sucht" },
+    { "id": "w.vermissen", "de": "vermissen", "en": "to miss", "pos": "verb", "thirdPerson": "vermisst" },
+    { "id": "w.besuchen", "de": "besuchen", "en": "to visit", "pos": "verb", "thirdPerson": "besucht" },
+    { "id": "w.verkaufen", "de": "verkaufen", "en": "to sell", "pos": "verb", "thirdPerson": "verkauft" },
+    { "id": "w.ich-suche-meinen-schluessel", "de": "Ich suche meinen Schlüssel.", "en": "I'm looking for my key.", "pos": "phrase" },
+    { "id": "w.ihren-pass-bitte", "de": "Ihren Pass, bitte.", "en": "Your passport, please.", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-27.s.scene",
+      "type": "dialogue",
+      "title": "7:58 am, Maya is late again",
+      "caption": "Listen for meinen, meine and mein: only the masculine word gets the -en.",
+      "moments": [
+        {
+          "id": "a1-27.scene.m1",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "Where's my key? · 7:58",
+          "lines": [
+            { "id": "a1-27.scene.m1.1", "who": "maya", "mood": "surprised", "de": "Jonas! Ich suche meinen Schlüssel!", "en": "Jonas! I'm looking for my key!" },
+            { "id": "a1-27.scene.m1.2", "who": "jonas", "mood": "neutral", "de": "Dein Schlüssel ist auf dem Tisch.", "en": "Your key is on the table." },
+            { "id": "a1-27.scene.m1.3", "who": "maya", "mood": "surprised", "de": "Danke! Und ich brauche meine Brille ... und mein Handy!", "en": "Thanks! And I need my glasses ... and my phone!" }
+          ],
+          "collects": ["w.ich-suche-meinen-schluessel", "w.schluessel", "w.brille", "w.handy"]
+        },
+        {
+          "id": "a1-27.scene.m2",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "Everything is close · 8:00",
+          "lines": [
+            { "id": "a1-27.scene.m2.1", "who": "jonas", "mood": "neutral", "de": "Brille: Bad. Handy: Sofa.", "en": "Glasses: bathroom. Phone: sofa." },
+            { "id": "a1-27.scene.m2.2", "who": "maya", "mood": "confused", "de": "Und hast du meinen Ausweis gesehen?", "en": "And have you seen my ID card?" },
+            { "id": "a1-27.scene.m2.3", "who": "jonas", "mood": "happy", "de": "Maya. Du hast deinen Ausweis in der Hand.", "en": "Maya. You have your ID in your hand." }
+          ],
+          "collects": ["w.ausweis"]
+        }
+      ]
+    },
+    {
+      "id": "a1-27.s.rule",
+      "type": "explore",
+      "title": "Possessives in the accusative",
+      "intro": "Same rule as Lesson 26: only masculine changes, and it gets -en. Possessives behave exactly like ein and kein.",
+      "body": {
+        "widget": "table",
+        "columns": ["", "Nominative", "Accusative"],
+        "rows": [
+          ["masculine", "mein Schlüssel", "meinen Schlüssel"],
+          ["feminine", "meine Brille", "meine Brille"],
+          ["neuter", "mein Handy", "mein Handy"],
+          ["plural", "meine Schuhe", "meine Schuhe"]
+        ],
+        "deColumns": [1, 2]
+      }
+    },
+    {
+      "id": "a1-27.s.all",
+      "type": "explore",
+      "title": "All possessives, masculine accusative",
+      "body": {
+        "widget": "table",
+        "columns": ["Owner", "Accusative (masc.)", "Example"],
+        "rows": [
+          ["ich", "meinen", "Ich suche meinen Schlüssel."],
+          ["du", "deinen", "Hast du deinen Ausweis?"],
+          ["er", "seinen", "Er ruft seinen Bruder an."],
+          ["sie", "ihren", "Sie liebt ihren Hund."],
+          ["wir", "unseren", "Wir besuchen unseren Opa."],
+          ["ihr", "euren", "Habt ihr euren Schlüssel?"],
+          ["sie / Sie", "ihren / Ihren", "Haben Sie Ihren Pass, bitte?"]
+        ],
+        "deColumns": [0, 1, 2]
+      }
+    },
+    {
+      "id": "a1-27.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-27.know.side", "label": "Side by side", "de": "Wo ist mein Schlüssel? · Ich suche meinen Schlüssel.", "detail": "Wo ist mein Schlüssel? The key is the subject: nominative. Ich suche meinen Schlüssel. I'm looking for it: accusative." },
+          { "id": "a1-27.know.more", "label": "More examples", "de": "Ich vermisse meinen Vater.", "detail": "Ich vermisse meinen Vater. (I miss my father.) Kennst du meine Freundin Lena? (Do you know my friend Lena?) Er verkauft sein Fahrrad. (He's selling his bike.) At the airport: Ihren Pass und Ihre Bordkarte, bitte. (Your passport and boarding pass, please.)" },
+          { "id": "a1-27.know.chunks", "label": "Two things you'll meet properly later", "de": "Sie ruft ihren Bruder an. · gesehen", "detail": "ruft ... an (to phone someone) and gesehen (seen) are verb forms you will learn in later lessons. For now, just notice the possessive and its -en." }
+        ]
+      }
+    },
+    {
+      "id": "a1-27.s.cards",
+      "type": "flipCards",
+      "title": "Does it get -en?",
+      "prompt": "Check the gender first, then tap the card to check.",
+      "cards": [
+        { "id": "a1-27.card.1", "de": "Ich suche ___ Handy. (my)", "back": "mein Handy. das Handy: no change." },
+        { "id": "a1-27.card.2", "de": "Ich suche ___ Ausweis. (my)", "back": "meinen Ausweis. der Ausweis: masculine, so -en.", "wordId": "w.ausweis" },
+        { "id": "a1-27.card.3", "de": "Hast du ___ Jacke? (your, du)", "back": "deine Jacke. die Jacke: feminine, only -e." },
+        { "id": "a1-27.card.4", "de": "Er besucht ___ Vater. (his)", "back": "seinen Vater. der Vater: masculine.", "wordId": "w.besuchen" },
+        { "id": "a1-27.card.5", "de": "Wir lieben ___ Wohnung. (our)", "back": "unsere Wohnung. die Wohnung: feminine." },
+        { "id": "a1-27.card.6", "de": "Habt ihr ___ Schlüssel? (your, ihr)", "back": "euren Schlüssel. euer drops an e.", "wordId": "w.schluessel" },
+        { "id": "a1-27.card.7", "de": "Ihren Pass, bitte.", "back": "Your passport, please (formal).", "wordId": "w.ihren-pass-bitte" },
+        { "id": "a1-27.card.8", "de": "Schlüsselbrett", "back": "A key board by the front door. Most German homes have one.", "wordId": "w.schluesselbrett" }
+      ]
+    },
+    {
+      "id": "a1-27.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-27.mistake.1",
+          "when": "Feminine never changes",
+          "setup": "Maya looks for her bag and adds -en to everything.",
+          "said": { "id": "a1-27.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich suche meinen Tasche.", "en": "I'm looking for my bag." },
+          "reply": { "id": "a1-27.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Meinen Tasche? Tasche ist feminin: meine Tasche!", "en": "Meinen Tasche? Tasche is feminine: meine Tasche!" },
+          "fix": "Feminine never changes here: Ich suche meine Tasche."
+        },
+        {
+          "id": "a1-27.mistake.2",
+          "when": "Masculine needs -en",
+          "setup": "Maya looks for her key and forgets the ending.",
+          "said": { "id": "a1-27.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich suche mein Schlüssel.", "en": "I'm looking for my key." },
+          "reply": { "id": "a1-27.mistake.2.reply", "who": "jonas", "mood": "neutral", "de": "Mein Schlüssel ... da fehlt ein -en, Maya.", "en": "Mein Schlüssel ... there's an -en missing, Maya." },
+          "fix": "der Schlüssel is masculine, and you are doing something to it: meinen Schlüssel."
+        },
+        {
+          "id": "a1-27.mistake.3",
+          "when": "euer",
+          "setup": "Maya asks Jonas and Lena about their key and keeps both e's.",
+          "said": { "id": "a1-27.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Habt ihr eueren Schlüssel?", "en": "Do you have your key?" },
+          "reply": { "id": "a1-27.mistake.3.reply", "who": "lena", "mood": "neutral", "de": "Euren, Maya. Das e vor dem r fällt weg.", "en": "Euren, Maya. The e before the r drops out." },
+          "fix": "euer drops an e before an ending: euren. unser keeps its -er and adds -en: unseren."
+        }
+      ]
+    },
+    {
+      "id": "a1-27.s.fact",
+      "type": "fact",
+      "title": "The key board",
+      "text": "German has no special word for searching for something you're already holding. But it does have Schlüsselbrett, a key board by the front door, which most German homes have. Maya should get one."
+    },
+    {
+      "id": "a1-27.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-27.q1",
+          "q": "Ich suche ___ Handy. (my)",
+          "accept": ["mein"],
+          "why": "mein. das Handy: no change."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-27.q2",
+          "q": "Ich suche ___ Ausweis. (my)",
+          "accept": ["meinen"],
+          "why": "meinen. der Ausweis is masculine."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-27.q3",
+          "q": "Hast du ___ Jacke? (your, du)",
+          "accept": ["deine"],
+          "why": "deine. die Jacke is feminine."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-27.q4",
+          "q": "Er besucht ___ Vater. (his)",
+          "accept": ["seinen"],
+          "why": "seinen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-27.q5",
+          "q": "Sie ruft ___ Bruder an. (her)",
+          "accept": ["ihren"],
+          "why": "ihren."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-27.q6",
+          "q": "Wir lieben ___ Wohnung. (our)",
+          "accept": ["unsere"],
+          "why": "unsere. die Wohnung is feminine."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-27.q7",
+          "q": "Nominative or accusative? Mein Kaffee ist kalt.",
+          "options": ["Nominative", "Accusative"],
+          "answer": 0,
+          "why": "Nominative. The coffee is the subject."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-27.q8",
+          "q": "Formal: \"Your passport, please.\"",
+          "accept": ["Ihren Pass, bitte."],
+          "why": "Ihren Pass, bitte. der Pass is masculine."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Review Lesson 26's table, then come back. This lesson is that rule plus mein.",
+      "revisit": "a1-27.s.rule"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1, 3 or 6? You added -en to a non-masculine noun. Wrong on 4, 5 or 8? You forgot the -en on a masculine one. Check gender first, every time.",
+      "revisit": "a1-27.s.all"
+    },
+    {
+      "min": 7,
+      "text": "Module 4's grammar is coming together."
+    }
+  ],
+  "task": {
+    "text": "List five things you always look for in the morning.",
+    "checklist": ["Ich suche meinen ...", "Ich suche meine ...", "Ich suche mein ..."]
+  }
+}

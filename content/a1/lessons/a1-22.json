@@ -1,0 +1,268 @@
+{
+  "id": "a1-22",
+  "number": "22",
+  "module": "a1-m4",
+  "title": "Train and opening times",
+  "goal": "Read and say times the way timetables, shops and offices do.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Öztürk had nothing for Maya.",
+    "teaser": "Maya is an hour late."
+  },
+  "words": [
+    { "id": "w.uhr", "de": "Uhr", "en": "o'clock; clock", "pos": "noun", "article": "die", "plural": "Uhren" },
+    { "id": "w.stunde", "de": "Stunde", "en": "hour (a duration)", "pos": "noun", "article": "die", "plural": "Stunden" },
+    { "id": "w.buergeramt", "de": "Bürgeramt", "en": "citizens' office", "pos": "noun", "article": "das", "plural": "Bürgerämter" },
+    { "id": "w.termin", "de": "Termin", "en": "appointment", "pos": "noun", "article": "der", "plural": "Termine" },
+    { "id": "w.abfahrt", "de": "Abfahrt", "en": "departure", "pos": "noun", "article": "die", "plural": "Abfahrten" },
+    { "id": "w.ankunft", "de": "Ankunft", "en": "arrival", "pos": "noun", "article": "die", "plural": "Ankünfte" },
+    { "id": "w.geoeffnet", "de": "geöffnet", "en": "open", "pos": "adj" },
+    { "id": "w.geschlossen", "de": "geschlossen", "en": "closed", "pos": "adj" },
+    { "id": "w.wie-spaet-ist-es", "de": "Wie spät ist es?", "en": "What time is it?", "pos": "phrase" },
+    { "id": "w.wie-viel-uhr-ist-es", "de": "Wie viel Uhr ist es?", "en": "What time is it?", "pos": "phrase" },
+    { "id": "w.wann-oeffnet", "de": "Wann öffnet ...?", "en": "When does ... open?", "pos": "phrase" },
+    { "id": "w.um", "de": "um", "en": "at (a clock time)", "pos": "other" },
+    { "id": "w.von-bis", "de": "von ... bis", "en": "from ... to", "pos": "phrase" },
+    { "id": "w.ab", "de": "ab", "en": "from (onwards)", "pos": "other" },
+    { "id": "w.gegen", "de": "gegen", "en": "around", "pos": "other" }
+  ],
+  "steps": [
+    {
+      "id": "a1-22.s.scene",
+      "type": "dialogue",
+      "title": "Maya plans her Bürgeramt day",
+      "caption": "Listen for the clock times: acht Uhr, neun Uhr fünfzehn, acht Uhr zweiundvierzig.",
+      "moments": [
+        {
+          "id": "a1-22.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The night before · 20:00",
+          "lines": [
+            { "id": "a1-22.scene.m1.1", "who": "maya", "mood": "confused", "de": "Wann öffnet das Bürgeramt?", "en": "When does the citizens' office open?" },
+            { "id": "a1-22.scene.m1.2", "who": "jonas", "mood": "neutral", "de": "Um acht Uhr. Aber dein Termin ist um neun Uhr fünfzehn, oder?", "en": "At eight. But your appointment is at 9:15, right?" }
+          ],
+          "collects": ["w.wann-oeffnet", "w.buergeramt", "w.termin", "w.um"]
+        },
+        {
+          "id": "a1-22.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The bus · 20:03",
+          "lines": [
+            { "id": "a1-22.scene.m2.1", "who": "maya", "mood": "neutral", "de": "Ja. Und der Bus fährt um acht Uhr zweiundvierzig.", "en": "Yes. And the bus leaves at 8:42." },
+            { "id": "a1-22.scene.m2.2", "who": "jonas", "mood": "happy", "de": "Perfekt. Und danach? Arbeit?", "en": "Perfect. And after that? Work?" },
+            { "id": "a1-22.scene.m2.3", "who": "maya", "mood": "neutral", "de": "Ja, von zehn bis achtzehn Uhr.", "en": "Yes, from ten to six." }
+          ],
+          "collects": ["w.uhr", "w.von-bis"]
+        }
+      ]
+    },
+    {
+      "id": "a1-22.s.clock",
+      "type": "explore",
+      "title": "The 24-hour clock",
+      "intro": "Official German time is simple: hours from 0 to 24, then minutes. The word Uhr sits between them.",
+      "body": {
+        "widget": "table",
+        "columns": ["Written", "Said", "English"],
+        "rows": [
+          ["8:00", "acht Uhr", "8 am"],
+          ["9:15", "neun Uhr fünfzehn", "9:15 am"],
+          ["13:30", "dreizehn Uhr dreißig", "1:30 pm"],
+          ["18:45", "achtzehn Uhr fünfundvierzig", "6:45 pm"],
+          ["0:10", "null Uhr zehn", "12:10 am"]
+        ],
+        "deColumns": [1]
+      },
+      "fact": "To ask the time, say Wie spät ist es? or Wie viel Uhr ist es? The answer starts Es ist ..."
+    },
+    {
+      "id": "a1-22.s.prepositions",
+      "type": "explore",
+      "title": "Time prepositions",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English", "Example"],
+        "rows": [
+          ["um", "at (a clock time)", "Der Film beginnt um 20 Uhr."],
+          ["von ... bis", "from ... to", "Ich arbeite von 9 bis 17 Uhr."],
+          ["ab", "from (onwards)", "Ab 22 Uhr ist Ruhe. (Quiet from 10 pm.)"],
+          ["gegen", "around", "Ich komme gegen 19 Uhr."]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-22.s.signs",
+      "type": "explore",
+      "title": "Reading signs",
+      "body": {
+        "widget": "table",
+        "columns": ["Sign", "Meaning"],
+        "rows": [
+          ["Mo–Fr 8–20 Uhr", "Monday to Friday, 8 am to 8 pm"],
+          ["Sa 9–14 Uhr", "Saturday 9 am to 2 pm"],
+          ["So geschlossen", "Closed Sunday"],
+          ["Geöffnet / Geschlossen", "Open / Closed"],
+          ["Abfahrt / Ankunft", "Departure / Arrival"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-22.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-22.know.uhr-stunde", "label": "Uhr or Stunde?", "de": "Der Film dauert zwei Stunden.", "detail": "Uhr is the clock time (it's 3 o'clock). Stunde is a duration (an hour). Der Film dauert zwei Stunden (the film lasts two hours) and Er beginnt um zwei Uhr (it starts at two)." },
+          { "id": "a1-22.know.more", "label": "More examples", "de": "Der Zug nach Hamburg fährt um 14 Uhr 6 von Gleis 3.", "detail": "Der Zug nach Hamburg fährt um 14 Uhr 6 von Gleis 3. (The train to Hamburg leaves at 14:06 from platform 3.) Die Praxis ist von 8 bis 12 Uhr geöffnet. (The practice is open 8 to 12.)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-22.s.cards",
+      "type": "flipCards",
+      "title": "Say the time",
+      "prompt": "Say it aloud, then tap the card to check.",
+      "cards": [
+        { "id": "a1-22.card.1", "de": "9:15", "back": "neun Uhr fünfzehn. Hour, Uhr, minutes." },
+        { "id": "a1-22.card.2", "de": "13:30", "back": "dreizehn Uhr dreißig. 1:30 pm." },
+        { "id": "a1-22.card.3", "de": "18:45", "back": "achtzehn Uhr fünfundvierzig." },
+        { "id": "a1-22.card.4", "de": "0:10", "back": "null Uhr zehn. Ten past midnight." },
+        { "id": "a1-22.card.5", "de": "Wie spät ist es?", "back": "What time is it? Also: Wie viel Uhr ist es?", "wordId": "w.wie-spaet-ist-es" },
+        { "id": "a1-22.card.6", "de": "von ... bis", "back": "From ... to. Ich arbeite von 9 bis 17 Uhr.", "wordId": "w.von-bis" },
+        { "id": "a1-22.card.7", "de": "So geschlossen", "back": "Closed on Sunday.", "wordId": "w.geschlossen" },
+        { "id": "a1-22.card.8", "de": "Abfahrt", "back": "Departure. The opposite is Ankunft, arrival.", "wordId": "w.abfahrt" }
+      ]
+    },
+    {
+      "id": "a1-22.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-22.mistake.1",
+          "when": "No \"pm\"",
+          "setup": "Maya says when the film starts the English way.",
+          "said": { "id": "a1-22.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Der Film beginnt um acht Uhr pm.", "en": "The film starts at eight pm." },
+          "reply": { "id": "a1-22.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Pm? Wir sind in Berlin, Maya. Sag: zwanzig Uhr.", "en": "Pm? We're in Berlin, Maya. Say: twenty o'clock." },
+          "fix": "Don't say \"pm\": zwanzig Uhr, not acht Uhr pm."
+        },
+        {
+          "id": "a1-22.mistake.2",
+          "when": "Where Uhr goes",
+          "setup": "Maya says when she will arrive, with Uhr at the end like in English.",
+          "said": { "id": "a1-22.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich komme um neun fünfzehn Uhr.", "en": "I'll come at nine fifteen." },
+          "reply": { "id": "a1-22.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Neun fünfzehn Uhr? Uhr gehört in die Mitte.", "en": "Nine fifteen Uhr? Uhr belongs in the middle." },
+          "fix": "Uhr goes between hour and minutes: neun Uhr fünfzehn, never neun fünfzehn Uhr."
+        },
+        {
+          "id": "a1-22.mistake.3",
+          "when": "Sunday shopping",
+          "setup": "Maya plans to do the weekly shop on Sunday.",
+          "said": { "id": "a1-22.mistake.3.said", "who": "maya", "mood": "happy", "de": "Am Sonntag kaufe ich im Supermarkt ein.", "en": "On Sunday I'll do my shopping at the supermarket." },
+          "reply": { "id": "a1-22.mistake.3.reply", "who": "ozturk", "mood": "happy", "de": "Sonntag? Supermarkt geschlossen. Aber der Späti ist offen!", "en": "Sunday? Supermarket closed. But the Späti is open!" },
+          "fix": "Most shops in Germany are closed on Sundays (So geschlossen). Stock up on Saturday, or use a bakery, a Späti or a station shop."
+        }
+      ]
+    },
+    {
+      "id": "a1-22.s.fact",
+      "type": "fact",
+      "title": "Closed on Sundays",
+      "text": "Most shops in Germany close on Sundays by law. Locals stock up on Saturday; newcomers discover this rule the hard way. Bakeries, Spätis and station shops are the lifesavers."
+    },
+    {
+      "id": "a1-22.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-22.q1",
+          "q": "Say 7:20 officially.",
+          "accept": ["sieben Uhr zwanzig"],
+          "why": "sieben Uhr zwanzig."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-22.q2",
+          "q": "Say 21:45.",
+          "accept": ["einundzwanzig Uhr fünfundvierzig"],
+          "why": "einundzwanzig Uhr fünfundvierzig."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-22.q3",
+          "q": "Ask what time it is (either way).",
+          "accept": ["Wie spät ist es?", "Wie viel Uhr ist es?"],
+          "why": "Wie spät ist es? or Wie viel Uhr ist es?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-22.q4",
+          "q": "Der Kurs ist ___ 18 ___ 20 Uhr. (from ... to)",
+          "options": ["von ... bis", "um ... bis", "ab ... um", "gegen ... bis"],
+          "answer": 0,
+          "why": "von ... bis."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-22.q5",
+          "q": "Uhr or Stunde? Ich warte seit einer ___.",
+          "options": ["Uhr", "Stunde"],
+          "answer": 1,
+          "why": "Stunde. It's a duration."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-22.q6",
+          "q": "What does So geschlossen mean?",
+          "options": ["Closed on Sunday", "Open on Sunday", "Open from Sunday", "Sale on Sunday"],
+          "answer": 0,
+          "why": "Closed on Sunday."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-22.q7",
+          "q": "Translate: \"The film starts at 8 pm.\"",
+          "accept": ["Der Film beginnt um zwanzig Uhr.", "Der Film beginnt um 20 Uhr."],
+          "why": "Der Film beginnt um zwanzig Uhr."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-22.q8",
+          "q": "What does Abfahrt mean on a board?",
+          "options": ["Departure", "Arrival", "Platform", "Delay"],
+          "answer": 0,
+          "why": "Departure."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Read the times on your phone aloud in German every time you check it today.",
+      "revisit": "a1-22.s.clock"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1, 2 or 7? Practise the \"hour + Uhr + minutes\" order. Wrong on 4 or 5? Review the preposition table and Uhr versus Stunde.",
+      "revisit": "a1-22.s.prepositions"
+    },
+    {
+      "min": 7,
+      "text": "You can read any timetable."
+    }
+  ],
+  "task": {
+    "text": "Find the opening hours of your nearest supermarket and say them in German.",
+    "checklist": ["Find the opening hours", "Say them aloud in German"]
+  }
+}

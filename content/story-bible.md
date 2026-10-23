@@ -14,7 +14,7 @@ One continuity file for all 70 lessons. Every conversion run reads it, so Jonas 
 
 **Lena.** 31, from Munich, Maya's team colleague, senior designer *(proposed)*. Du with colleagues, Sie with clients. Catchphrases: "Servus", "Also, die Regel ist …", "aber es gibt Ausnahmen". Never says *Moin*. Loves explaining rules and mountains. *Joke:* every rule comes with exceptions.
 
-**Sophie Brooks.** 24, Maya's younger sister, a student in Leeds *(proposed)*. Known through voice notes and phone calls until she visits in Module 8; first named in lesson 14 and first speaks in lesson 46. Speaks English with a few German words she is proud of. Catchphrases: "Say it slower!", "Wait, what did you just say?". Teases Maya, adores her. *Joke:* she keeps a list of Maya's funniest mistakes. *Sixth cast member; introduced in lesson 14.*
+**Sophie Brooks.** 24, Maya's younger sister, a student in London *(proposed)*. Known through voice notes and phone calls until she visits in Module 8; first named in lesson 14 and first speaks in lesson 46. Speaks English with a few German words she is proud of. Catchphrases: "Say it slower!", "Wait, what did you just say?". Teases Maya, adores her. *Joke:* she keeps a list of Maya's funniest mistakes. *Sixth cast member; introduced in lesson 14.*
 
 Walk-ons (the `extra` speaker, named per line, never in *Meet the cast*): Seller, Receptionist, Host, Ali, Maya's mum (lesson 11), Jonas's mum (32), Herr Becker the boss (43), Dr. Wagner and the rest.
 
@@ -40,7 +40,7 @@ New recurring characters or backdrops are proposed to the owner and approved bef
 - **Module 1, week 1 (lessons 1–8).** She arrives, her first day, joins the flat chat, bargains at Mauerpark, registers at a doctor's, goes to her first language café, learns du and Sie.
 - **Module 2, weeks 2–3 (9–15).** Weekend plans, lunch with Lena, a video call home to Mum, a bad Monday, a door, a voice note to Sophie, dinner at the Döner shop.
 - **Module 3, weeks 3–4 (16–21).** Flat ads, a café review, Friday drinks, sticky notes, furnishing her room, the Späti sold out.
-- **Module 4, weeks 5–6 (22–28).** She races to the Bürgeramt for her Anmeldung and can only get an appointment in five months. Late again, a flat mix-up, coffee with Frau Schulz, bakery, keys, ice cream.
+- **Module 4, weeks 5–6 (22–28).** She has a Bürgeramt appointment for her Anmeldung, five months after she asked, and plans the day around it. Late again, a flat mix-up, coffee with Frau Schulz, bakery, keys, ice cream.
 - **Module 5, weeks 7–10 (29–36).** Her first week on a new team project, the Gasthaus, a lamp, Jonas's mum visits, her birthday plans, a cold office.
 - **Module 6, weeks 11–14 (37–43, E1).** Routines, a ticket inspection, yoga, a lost tourist, the Späti rules, calling in sick.
 - **Module 7, weeks 15–18 (44–50, E2).** Weekend stories, Jonas at 4 am, holiday photos, the supermarket, weather, small talk, planning dinner.
@@ -82,9 +82,9 @@ Previously and teaser are each one line; a lesson's teaser matches the next less
 | 18 | This is my colleague | Maya described the café. | Sticky notes appear all over the kitchen. |
 | 19 | der, die, das | Maya introduced Lena to Jonas. | Maya furnishes her empty room. |
 | 20 | a, an | Maya labelled the kitchen. | The Späti has nothing. |
-| 21 | Not any | Maya bought furniture at the flea market. | Maya races to the Bürgeramt. |
+| 21 | Not any | Maya bought furniture at the flea market. | Maya plans her Bürgeramt morning. |
 | 22 | Train and opening times | Öztürk had nothing for Maya. | Maya is an hour late. |
-| 23 | Meet at half past | Maya was told to wait five months. | The great flat mix-up. |
+| 23 | Meet at half past | Maya planned her Bürgeramt morning. | The great flat mix-up. |
 | 24 | My, your | Maya was an hour late for the cinema. | Frau Schulz invites Maya for cake. |
 | 25 | My family | Maya sorted out whose is whose. | Saturday morning at the bakery. |
 | 26 | One coffee, one pretzel | Maya met Frau Schulz's family photos. | Maya is late again and loses her keys. |

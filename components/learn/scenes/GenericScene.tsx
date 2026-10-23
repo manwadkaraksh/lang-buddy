@@ -2,7 +2,7 @@ import { SceneWindow } from "./SceneWindow";
 
 const fill = (token: string) => ({ fill: `var(--${token})` });
 
-/** A plain room with a window, for scenes that have no artwork yet (spaeti, street, ubahn, bakery, cafe, waiting-room, park). */
+/** A plain room with a window, for scenes that have no artwork yet (ubahn). */
 export function GenericScene() {
   return (
     <g>

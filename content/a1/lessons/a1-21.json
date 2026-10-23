@@ -8,7 +8,7 @@
   "dependsOn": [],
   "story": {
     "previously": "Maya bought furniture at the flea market.",
-    "teaser": "Maya races to the Bürgeramt."
+    "teaser": "Maya plans her Bürgeramt morning."
   },
   "words": [
     { "id": "w.hafermilch", "de": "Hafermilch", "en": "oat milk", "pos": "noun", "article": "die" },

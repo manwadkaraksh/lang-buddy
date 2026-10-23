@@ -1,0 +1,281 @@
+{
+  "id": "a1-26",
+  "number": "26",
+  "module": "a1-m4",
+  "title": "One coffee, one pretzel",
+  "goal": "Understand the accusative, the most important grammar idea at A1, and use it at the bakery.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya met Frau Schulz's family photos.",
+    "teaser": "Maya is late again and loses her keys."
+  },
+  "words": [
+    { "id": "w.kaffee", "de": "Kaffee", "en": "coffee", "pos": "noun", "article": "der", "plural": "Kaffees" },
+    { "id": "w.brezel", "de": "Brezel", "en": "pretzel", "pos": "noun", "article": "die", "plural": "Brezeln" },
+    { "id": "w.croissant", "de": "Croissant", "en": "croissant", "pos": "noun", "article": "das", "plural": "Croissants" },
+    { "id": "w.apfelkuchen", "de": "Apfelkuchen", "en": "apple cake", "pos": "noun", "article": "der", "plural": "Apfelkuchen" },
+    { "id": "w.becher", "de": "Becher", "en": "cup", "pos": "noun", "article": "der", "plural": "Becher" },
+    { "id": "w.hund", "de": "Hund", "en": "dog", "pos": "noun", "article": "der", "plural": "Hunde" },
+    { "id": "w.ich-haette-gern", "de": "Ich hätte gern ...", "en": "I'd like ... (extra polite)", "pos": "phrase" },
+    { "id": "w.was-darfs-sein", "de": "Was darf's sein?", "en": "What can I get you?", "pos": "phrase" },
+    { "id": "w.fuer-hier-oder-zum-mitnehmen", "de": "Für hier oder zum Mitnehmen?", "en": "Eat in or take away?", "pos": "phrase" },
+    { "id": "w.zum-mitnehmen", "de": "Zum Mitnehmen.", "en": "To take away.", "pos": "phrase" },
+    { "id": "w.das-macht", "de": "Das macht ...", "en": "That's ... (the total)", "pos": "phrase" },
+    { "id": "w.den", "de": "den / einen / keinen", "en": "the / a / no (masculine, accusative)", "pos": "other" },
+    { "id": "w.es-gibt", "de": "es gibt", "en": "there is / there are", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-26.s.scene",
+      "type": "dialogue",
+      "title": "Saturday morning at the bakery",
+      "caption": "Listen to the articles after the verbs: einen Kaffee, eine Brezel, ein Croissant, den Apfelkuchen.",
+      "moments": [
+        {
+          "id": "a1-26.scene.m1",
+          "scene": "bakery",
+          "time": "morning",
+          "place": "Ordering · 9:00",
+          "lines": [
+            { "id": "a1-26.scene.m1.1", "who": "extra", "name": "Seller", "look": 1, "mood": "happy", "de": "Guten Morgen! Was darf's sein?", "en": "Good morning! What can I get you?" },
+            { "id": "a1-26.scene.m1.2", "who": "maya", "mood": "happy", "de": "Ich hätte gern einen Kaffee, eine Brezel und ein Croissant.", "en": "I'd like a coffee, a pretzel and a croissant." },
+            { "id": "a1-26.scene.m1.3", "who": "extra", "name": "Seller", "look": 1, "mood": "neutral", "de": "Die Brezeln sind leider aus.", "en": "Sorry, the pretzels are sold out." }
+          ],
+          "collects": ["w.was-darfs-sein", "w.ich-haette-gern", "w.kaffee", "w.brezel", "w.croissant"]
+        },
+        {
+          "id": "a1-26.scene.m2",
+          "scene": "bakery",
+          "time": "morning",
+          "place": "Apple cake · 9:03",
+          "lines": [
+            { "id": "a1-26.scene.m2.1", "who": "maya", "mood": "surprised", "de": "Oh! Dann nehme ich den Apfelkuchen.", "en": "Oh! Then I'll take the apple cake." },
+            { "id": "a1-26.scene.m2.2", "who": "extra", "name": "Seller", "look": 1, "mood": "neutral", "de": "Für hier oder zum Mitnehmen?", "en": "Eat in or take away?" },
+            { "id": "a1-26.scene.m2.3", "who": "maya", "mood": "neutral", "de": "Zum Mitnehmen. Haben Sie einen Becher? Ich habe keinen.", "en": "Take away. Do you have a cup? I don't have one." },
+            { "id": "a1-26.scene.m2.4", "who": "extra", "name": "Seller", "look": 1, "mood": "happy", "de": "Klar. Das macht 7,80 Euro.", "en": "Sure. That's 7.80 euros." }
+          ],
+          "collects": ["w.apfelkuchen", "w.fuer-hier-oder-zum-mitnehmen", "w.becher", "w.das-macht"]
+        }
+      ]
+    },
+    {
+      "id": "a1-26.s.accusative",
+      "type": "explore",
+      "title": "The accusative",
+      "intro": "Every sentence has a doer (the subject) and often a thing being done to (the object). German marks the object with a different article: that's the accusative. The shocking news: only masculine changes.",
+      "body": {
+        "widget": "table",
+        "columns": ["", "Nominative (doer)", "Accusative (object)"],
+        "rows": [
+          ["masculine", "der / ein / kein Kaffee", "den / einen / keinen Kaffee"],
+          ["feminine", "die / eine / keine Brezel", "die / eine / keine Brezel"],
+          ["neuter", "das / ein / kein Croissant", "das / ein / kein Croissant"],
+          ["plural", "die / – / keine Brötchen", "die / – / keine Brötchen"]
+        ],
+        "deColumns": [1, 2]
+      },
+      "fact": "Memory hook: \"The masculine man gets an N.\" der → den, ein → einen, kein → keinen. Nothing else moves."
+    },
+    {
+      "id": "a1-26.s.find-object",
+      "type": "explore",
+      "title": "How to find the object",
+      "intro": "Ask \"what?\" or \"whom?\" after the verb.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-26.object.kaufe", "label": "Accusative", "de": "Ich kaufe einen Kaffee.", "detail": "I buy what? A coffee. The coffee is the object, so it is accusative: einen Kaffee." },
+          { "id": "a1-26.object.ist", "label": "Nominative", "de": "Der Kaffee ist heiß.", "detail": "The coffee is the subject: it is hot, nothing is done to it. So it is nominative: der Kaffee." },
+          { "id": "a1-26.object.sein", "label": "sein never takes the accusative", "de": "Das ist ein Kaffee.", "detail": "Das ist ein Kaffee, not einen, because ist is an equals sign, not an action." },
+          { "id": "a1-26.object.order", "label": "Why word order can move", "de": "Den Mann sieht der Hund.", "detail": "Because the article shows who does what, German can move things around. Der Hund sieht den Mann (the dog sees the man). Den Mann sieht der Hund: still the dog sees the man! Den marks the man as the object." }
+        ]
+      }
+    },
+    {
+      "id": "a1-26.s.verbs",
+      "type": "explore",
+      "title": "Verbs that almost always want an accusative object",
+      "body": {
+        "widget": "table",
+        "columns": ["Verb", "Example"],
+        "rows": [
+          ["haben", "Ich habe einen Bruder."],
+          ["möchten / hätte gern", "Ich möchte einen Tee."],
+          ["brauchen", "Wir brauchen einen Tisch."],
+          ["kaufen", "Er kauft den Kuchen."],
+          ["nehmen", "Ich nehme den Bus."],
+          ["essen / trinken", "Sie isst einen Apfel."],
+          ["suchen / finden", "Ich suche den Bahnhof."],
+          ["sehen", "Siehst du den Hund?"],
+          ["es gibt (there is)", "Es gibt einen Späti um die Ecke."]
+        ],
+        "deColumns": [0, 1]
+      }
+    },
+    {
+      "id": "a1-26.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-26.know.more", "label": "More examples", "de": "Hast du einen Stift?", "detail": "Hast du einen Stift? (Do you have a pen?) Ich nehme den Salat. (I'll have the salad.) Wir haben keinen Zucker mehr. (We're out of sugar.) Es gibt keinen Parkplatz. (There's no parking space.)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-26.s.cards",
+      "type": "flipCards",
+      "title": "Only masculine changes",
+      "prompt": "Decide whether the word changes, then tap the card to check.",
+      "cards": [
+        { "id": "a1-26.card.1", "de": "Ich kaufe ___ Tisch. (ein)", "back": "einen Tisch. der Tisch is masculine, so einen." },
+        { "id": "a1-26.card.2", "de": "Ich kaufe ___ Lampe. (ein)", "back": "eine Lampe. Feminine does not change." },
+        { "id": "a1-26.card.3", "de": "Ich kaufe ___ Sofa. (ein)", "back": "ein Sofa. Neuter does not change." },
+        { "id": "a1-26.card.4", "de": "Ich trinke ___ Kaffee. (der)", "back": "den Kaffee. der becomes den.", "wordId": "w.kaffee" },
+        { "id": "a1-26.card.5", "de": "Wir haben ___ Hund. (kein)", "back": "keinen Hund. kein becomes keinen.", "wordId": "w.hund" },
+        { "id": "a1-26.card.6", "de": "Das ist ___ Apfel.", "back": "ein Apfel. After ist, no change." },
+        { "id": "a1-26.card.7", "de": "Ich hätte gern ...", "back": "I'd like ... Extra polite for ordering.", "wordId": "w.ich-haette-gern" },
+        { "id": "a1-26.card.8", "de": "Für hier oder zum Mitnehmen?", "back": "Eat in or take away?", "wordId": "w.fuer-hier-oder-zum-mitnehmen" }
+      ]
+    },
+    {
+      "id": "a1-26.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-26.mistake.1",
+          "when": "Check the gender first",
+          "setup": "Maya orders a croissant and puts einen in front of everything.",
+          "said": { "id": "a1-26.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich hätte gern einen Croissant.", "en": "I'd like a croissant." },
+          "reply": { "id": "a1-26.mistake.1.reply", "who": "extra", "name": "Seller", "look": 1, "mood": "confused", "de": "Einen? Das Croissant ist sächlich: ein Croissant!", "en": "Einen? Croissant is neuter: ein Croissant!" },
+          "fix": "Only masculine nouns change. das Croissant is neuter: ein Croissant."
+        },
+        {
+          "id": "a1-26.mistake.2",
+          "when": "After ist",
+          "setup": "Maya names the cake as if it were being bought.",
+          "said": { "id": "a1-26.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Das ist einen Apfel.", "en": "That is an apple." },
+          "reply": { "id": "a1-26.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Das ist einen Apfel? Ist ist ein Gleichheitszeichen: ein Apfel!", "en": "That is einen apple? Ist is an equals sign: ein Apfel!" },
+          "fix": "After ist / sind, no den / einen: Das ist ein Apfel."
+        },
+        {
+          "id": "a1-26.mistake.3",
+          "when": "Feminine stays the same",
+          "setup": "Maya has learnt the N rule and applies it everywhere.",
+          "said": { "id": "a1-26.mistake.3.said", "who": "maya", "mood": "happy", "de": "Ich nehme einen Brezel.", "en": "I'll take a pretzel." },
+          "reply": { "id": "a1-26.mistake.3.reply", "who": "extra", "name": "Seller", "look": 1, "mood": "confused", "de": "Einen Brezel? Die Brezel bleibt die Brezel: eine Brezel!", "en": "Einen Brezel? Die Brezel stays die Brezel: eine Brezel!" },
+          "fix": "Only masculine changes. Brezel is die, so eine Brezel."
+        }
+      ]
+    },
+    {
+      "id": "a1-26.s.fact",
+      "type": "fact",
+      "title": "One roll, many names",
+      "text": "Bread roll names change across the country: Brötchen in most places, Semmel in Bavaria and Austria, Schrippe in Berlin, Weckle in Swabia. Bakers in Berlin understand all of them."
+    },
+    {
+      "id": "a1-26.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-26.q1",
+          "q": "Ich kaufe ___ Tisch. (ein)",
+          "accept": ["einen"],
+          "why": "einen. der Tisch is masculine."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-26.q2",
+          "q": "Ich kaufe ___ Lampe. (ein)",
+          "accept": ["eine"],
+          "why": "eine. die Lampe: no change."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-26.q3",
+          "q": "Ich kaufe ___ Sofa. (ein)",
+          "accept": ["ein"],
+          "why": "ein. das Sofa: no change."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-26.q4",
+          "q": "___ Kaffee ist kalt. (der) Nominative or accusative?",
+          "options": ["Der: nominative", "Den: accusative"],
+          "answer": 0,
+          "why": "Der, nominative. The coffee is the subject."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-26.q5",
+          "q": "Ich trinke ___ Kaffee. (der)",
+          "accept": ["den"],
+          "why": "den."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-26.q6",
+          "q": "Wir haben ___ Hund. (kein)",
+          "accept": ["keinen"],
+          "why": "keinen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-26.q7",
+          "q": "Correct it: Das ist einen Apfel.",
+          "accept": ["Das ist ein Apfel."],
+          "why": "Das ist ein Apfel. sein takes no accusative."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-26.q8",
+          "q": "Who sees whom? Den Lehrer sieht der Schüler.",
+          "options": ["The student sees the teacher", "The teacher sees the student", "They see each other", "Nobody sees anyone"],
+          "answer": 0,
+          "why": "The student sees the teacher. Den Lehrer is the object."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-26.q9",
+          "q": "Es gibt ___ Supermarkt hier. (ein)",
+          "accept": ["einen"],
+          "why": "einen. der Supermarkt is masculine."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-26.q10",
+          "q": "Order at a bakery: a coffee and a pretzel.",
+          "accept": ["Ich hätte gern einen Kaffee und eine Brezel, bitte.", "Ich hätte gern einen Kaffee und eine Brezel", "Ich möchte einen Kaffee und eine Brezel, bitte."],
+          "why": "Ich hätte gern einen Kaffee und eine Brezel, bitte."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Go slow. For one day, practise only masculine nouns with Ich habe einen ... and Ich kaufe den ... Add the others once that feels automatic.",
+      "revisit": "a1-26.s.accusative"
+    },
+    {
+      "min": 6,
+      "text": "Wrong on 2 or 3? You changed a feminine or neuter word; only masculine changes. Wrong on 4 or 7? You used the accusative with a subject or after sein; ask \"what am I doing to it?\".",
+      "revisit": "a1-26.s.find-object"
+    },
+    {
+      "min": 9,
+      "text": "You've cracked the accusative. This is a big milestone."
+    }
+  ],
+  "task": {
+    "text": "Order something at a bakery or café in German this week.",
+    "checklist": ["Order something", "Use einen if it's masculine"]
+  }
+}

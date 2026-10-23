@@ -1,0 +1,270 @@
+{
+  "id": "a1-25",
+  "number": "25",
+  "module": "a1-m4",
+  "title": "My family",
+  "goal": "Talk about your family using everything from the last lessons.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya sorted out whose is whose.",
+    "teaser": "Saturday morning at the bakery."
+  },
+  "words": [
+    { "id": "w.vater", "de": "Vater", "en": "father", "pos": "noun", "article": "der", "plural": "Väter" },
+    { "id": "w.mutter", "de": "Mutter", "en": "mother", "pos": "noun", "article": "die", "plural": "Mütter" },
+    { "id": "w.eltern", "de": "Eltern", "en": "parents", "pos": "noun", "article": "die" },
+    { "id": "w.bruder", "de": "Bruder", "en": "brother", "pos": "noun", "article": "der", "plural": "Brüder" },
+    { "id": "w.schwester", "de": "Schwester", "en": "sister", "pos": "noun", "article": "die", "plural": "Schwestern" },
+    { "id": "w.geschwister", "de": "Geschwister", "en": "siblings", "pos": "noun", "article": "die" },
+    { "id": "w.sohn", "de": "Sohn", "en": "son", "pos": "noun", "article": "der", "plural": "Söhne" },
+    { "id": "w.tochter", "de": "Tochter", "en": "daughter", "pos": "noun", "article": "die", "plural": "Töchter" },
+    { "id": "w.kind", "de": "Kind", "en": "child", "pos": "noun", "article": "das", "plural": "Kinder" },
+    { "id": "w.opa", "de": "Opa", "en": "grandpa", "pos": "noun", "article": "der", "plural": "Opas" },
+    { "id": "w.oma", "de": "Oma", "en": "grandma", "pos": "noun", "article": "die", "plural": "Omas" },
+    { "id": "w.grosseltern", "de": "Großeltern", "en": "grandparents", "pos": "noun", "article": "die" },
+    { "id": "w.enkel", "de": "Enkel", "en": "grandson", "pos": "noun", "article": "der", "plural": "Enkel" },
+    { "id": "w.enkelin", "de": "Enkelin", "en": "granddaughter", "pos": "noun", "article": "die", "plural": "Enkelinnen" },
+    { "id": "w.onkel", "de": "Onkel", "en": "uncle", "pos": "noun", "article": "der", "plural": "Onkel" },
+    { "id": "w.tante", "de": "Tante", "en": "aunt", "pos": "noun", "article": "die", "plural": "Tanten" },
+    { "id": "w.cousin", "de": "Cousin", "en": "cousin (m)", "pos": "noun", "article": "der", "plural": "Cousins" },
+    { "id": "w.cousine", "de": "Cousine", "en": "cousin (f)", "pos": "noun", "article": "die", "plural": "Cousinen" },
+    { "id": "w.mann", "de": "Mann", "en": "man; husband", "pos": "noun", "article": "der", "plural": "Männer" },
+    { "id": "w.frau", "de": "Frau", "en": "woman; wife; Mrs", "pos": "noun", "article": "die", "plural": "Frauen" },
+    { "id": "w.partner", "de": "Partner", "en": "partner (m)", "pos": "noun", "article": "der", "plural": "Partner" },
+    { "id": "w.partnerin", "de": "Partnerin", "en": "partner (f)", "pos": "noun", "article": "die", "plural": "Partnerinnen" },
+    { "id": "w.einzelkind", "de": "Einzelkind", "en": "only child", "pos": "noun", "article": "das", "plural": "Einzelkinder" },
+    { "id": "w.verheiratet", "de": "verheiratet", "en": "married", "pos": "adj" },
+    { "id": "w.ledig", "de": "ledig", "en": "single", "pos": "adj" },
+    { "id": "w.geschieden", "de": "geschieden", "en": "divorced", "pos": "adj" },
+    { "id": "w.ich-habe-einen-bruder", "de": "Ich habe einen Bruder.", "en": "I have a brother.", "pos": "phrase" },
+    { "id": "w.haben-sie-geschwister", "de": "Haben Sie Geschwister?", "en": "Do you have siblings? (formal)", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-25.s.scene",
+      "type": "dialogue",
+      "title": "Frau Schulz invites Maya for coffee and cake",
+      "caption": "Frau Schulz uses Sie with Maya, and Maya answers with meine and mein.",
+      "moments": [
+        {
+          "id": "a1-25.scene.m1",
+          "scene": "kitchen",
+          "time": "day",
+          "place": "Frau Schulz's flat · 15:00",
+          "lines": [
+            { "id": "a1-25.scene.m1.1", "who": "schulz", "mood": "happy", "de": "Haben Sie Geschwister, Frau Brooks?", "en": "Do you have siblings, Ms Brooks?" },
+            { "id": "a1-25.scene.m1.2", "who": "maya", "mood": "happy", "de": "Ja, eine Schwester. Sie heißt Sophie und wohnt in London.", "en": "Yes, a sister. Her name is Sophie and she lives in London." },
+            { "id": "a1-25.scene.m1.3", "who": "schulz", "mood": "neutral", "de": "Und Ihre Eltern?", "en": "And your parents?" }
+          ],
+          "collects": ["w.haben-sie-geschwister", "w.geschwister", "w.schwester"]
+        },
+        {
+          "id": "a1-25.scene.m2",
+          "scene": "kitchen",
+          "time": "day",
+          "place": "The photos · 15:05",
+          "lines": [
+            { "id": "a1-25.scene.m2.1", "who": "maya", "mood": "neutral", "de": "Meine Eltern wohnen in Leeds. Mein Vater ist Lehrer, meine Mutter ist Ärztin.", "en": "My parents live in Leeds. My father is a teacher, my mother is a doctor." },
+            { "id": "a1-25.scene.m2.2", "who": "schulz", "mood": "happy", "de": "Schön! Schauen Sie: das ist mein Enkel, Paul. Er ist sechs.", "en": "Lovely! Look: this is my grandson, Paul. He's six." },
+            { "id": "a1-25.scene.m2.3", "who": "maya", "mood": "happy", "de": "Oh, süß!", "en": "Oh, cute!" }
+          ],
+          "collects": ["w.eltern", "w.vater", "w.mutter", "w.enkel"]
+        }
+      ]
+    },
+    {
+      "id": "a1-25.s.tree",
+      "type": "explore",
+      "title": "The family tree",
+      "body": {
+        "widget": "table",
+        "columns": ["Male", "Female", "Group"],
+        "rows": [
+          ["der Vater (Papa)", "die Mutter (Mama)", "die Eltern"],
+          ["der Bruder", "die Schwester", "die Geschwister"],
+          ["der Sohn", "die Tochter", "die Kinder"],
+          ["der Opa / Großvater", "die Oma / Großmutter", "die Großeltern"],
+          ["der Enkel", "die Enkelin", "die Enkelkinder"],
+          ["der Onkel", "die Tante", "–"],
+          ["der Cousin", "die Cousine", "–"],
+          ["der Mann", "die Frau", "–"],
+          ["der Partner", "die Partnerin", "–"]
+        ],
+        "deColumns": [0, 1, 2]
+      }
+    },
+    {
+      "id": "a1-25.s.patterns",
+      "type": "explore",
+      "title": "Handy patterns",
+      "body": {
+        "widget": "table",
+        "columns": ["You want to say", "German"],
+        "rows": [
+          ["I have a brother / sister.", "Ich habe einen Bruder / eine Schwester."],
+          ["I have two brothers.", "Ich habe zwei Brüder."],
+          ["I'm an only child.", "Ich bin Einzelkind."],
+          ["I'm married / single.", "Ich bin verheiratet / ledig."],
+          ["My brother is 30.", "Mein Bruder ist 30."],
+          ["My parents are divorced.", "Meine Eltern sind geschieden."]
+        ],
+        "deColumns": [1]
+      }
+    },
+    {
+      "id": "a1-25.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-25.know.einen", "label": "Why einen Bruder?", "de": "Ich habe einen Bruder.", "detail": "After haben, masculine ein becomes einen. That's the accusative, coming in the next lesson. For now, learn Ich habe einen Bruder as a chunk." },
+          { "id": "a1-25.know.plurals", "label": "Plurals to know", "de": "Brüder · Schwestern · Söhne · Töchter · Kinder", "detail": "Brüder (brothers), Schwestern, Söhne, Töchter, Kinder. Notice the umlauts appearing: plurals love them." },
+          { "id": "a1-25.know.mann-frau", "label": "Mann and Frau", "de": "mein Mann · meine Frau · Frau Schulz", "detail": "mein Mann is my husband, meine Frau is my wife. Frau Schulz is Ms or Mrs Schulz; Herr Öztürk is Mr Öztürk. Context does all the work." },
+          { "id": "a1-25.know.more", "label": "More examples", "de": "Meine Oma ist 92 und spielt noch Tennis!", "detail": "Meine Oma ist 92 und spielt noch Tennis! Hast du Kinder? Ja, eine Tochter. Sie ist drei. Mein Onkel wohnt in Kanada. Seine Kinder sprechen Englisch und Französisch." }
+        ]
+      }
+    },
+    {
+      "id": "a1-25.s.cards",
+      "type": "flipCards",
+      "title": "Who is who?",
+      "prompt": "Think of the German, then tap the card to check.",
+      "cards": [
+        { "id": "a1-25.card.1", "de": "siblings", "back": "die Geschwister. Brothers and sisters together.", "wordId": "w.geschwister" },
+        { "id": "a1-25.card.2", "de": "parents", "back": "die Eltern. Always plural.", "wordId": "w.eltern" },
+        { "id": "a1-25.card.3", "de": "grandson / granddaughter", "back": "der Enkel / die Enkelin.", "wordId": "w.enkel" },
+        { "id": "a1-25.card.4", "de": "uncle / aunt", "back": "der Onkel / die Tante.", "wordId": "w.onkel" },
+        { "id": "a1-25.card.5", "de": "the plural of Bruder", "back": "die Brüder. An umlaut appears.", "wordId": "w.bruder" },
+        { "id": "a1-25.card.6", "de": "I'm an only child.", "back": "Ich bin Einzelkind.", "wordId": "w.einzelkind" },
+        { "id": "a1-25.card.7", "de": "I'm married / single.", "back": "Ich bin verheiratet / ledig.", "wordId": "w.verheiratet" },
+        { "id": "a1-25.card.8", "de": "I have a brother.", "back": "Ich habe einen Bruder. Learn it as a chunk for now.", "wordId": "w.ich-habe-einen-bruder" }
+      ]
+    },
+    {
+      "id": "a1-25.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-25.mistake.1",
+          "when": "Eltern is plural",
+          "setup": "Maya talks about her parents with a singular verb.",
+          "said": { "id": "a1-25.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Meine Eltern ist in Leeds.", "en": "My parents is in Leeds." },
+          "reply": { "id": "a1-25.mistake.1.reply", "who": "schulz", "mood": "neutral", "de": "Eltern ist? Meine Eltern sind, Frau Brooks.", "en": "Parents is? My parents are, Ms Brooks." },
+          "fix": "Eltern is always plural: Meine Eltern sind ..., never ist."
+        },
+        {
+          "id": "a1-25.mistake.2",
+          "when": "Geschwister",
+          "setup": "Maya wants to say she has one brother or sister.",
+          "said": { "id": "a1-25.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich habe ein Geschwister.", "en": "I have one sibling." },
+          "reply": { "id": "a1-25.mistake.2.reply", "who": "schulz", "mood": "confused", "de": "Ein Geschwister? Das sagt man nicht, Frau Brooks.", "en": "One sibling? One doesn't say that, Ms Brooks." },
+          "fix": "Geschwister covers brothers and sisters together; there is no common singular in daily speech. Say eine Schwester or einen Bruder, or zwei Geschwister."
+        },
+        {
+          "id": "a1-25.mistake.3",
+          "when": "Frau",
+          "setup": "Maya introduces Frau Schulz to a neighbour and says it the English way.",
+          "said": { "id": "a1-25.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Das ist meine Frau Schulz.", "en": "This is Mrs Schulz." },
+          "reply": { "id": "a1-25.mistake.3.reply", "who": "schulz", "mood": "surprised", "stage": "(raises an eyebrow)", "de": "Ihre Frau? Ich bin Frau Schulz, nicht Ihre Frau!", "en": "Your wife? I'm Frau Schulz, not your wife!" },
+          "fix": "meine Frau means my wife. Say Das ist Frau Schulz."
+        }
+      ]
+    },
+    {
+      "id": "a1-25.s.fact",
+      "type": "fact",
+      "title": "In-laws",
+      "text": "German has a word for parents-in-law, Schwiegereltern, and you can stack it: Schwiegermutter, Schwiegersohn, Schwiegertochter."
+    },
+    {
+      "id": "a1-25.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-25.q1",
+          "q": "What is \"siblings\" in German?",
+          "options": ["Geschwister", "Eltern", "Kinder", "Großeltern"],
+          "answer": 0,
+          "why": "Geschwister."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-25.q2",
+          "q": "What is the plural of Bruder?",
+          "accept": ["Brüder", "die Brüder"],
+          "why": "Brüder."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-25.q3",
+          "q": "Translate: \"I have a sister.\"",
+          "accept": ["Ich habe eine Schwester."],
+          "why": "Ich habe eine Schwester."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-25.q4",
+          "q": "Fill in: Meine Eltern ___ in Spanien. (wohnen)",
+          "accept": ["wohnen"],
+          "why": "wohnen. Eltern is plural."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-25.q5",
+          "q": "Translate: \"My father is a teacher.\"",
+          "accept": ["Mein Vater ist Lehrer."],
+          "why": "Mein Vater ist Lehrer. No article for jobs."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-25.q6",
+          "q": "What does Einzelkind mean?",
+          "options": ["Only child", "Single person", "Grandchild", "Cousin"],
+          "answer": 0,
+          "why": "Only child."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-25.q7",
+          "q": "Paul is Frau Schulz's grandson. Fill in with a possessive: Paul ist ___ Enkel.",
+          "accept": ["ihr"],
+          "why": "ihr. A woman owns it; Enkel is der, so no ending."
+        },
+        {
+          "kind": "order",
+          "id": "a1-25.q8",
+          "q": "Say you have a brother, starting with Ich.",
+          "tokens": ["Bruder", "habe", "Ich", "einen"],
+          "answer": [2, 1, 3, 0],
+          "why": "Ich habe einen Bruder."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Draw your family tree and label each person in German.",
+      "revisit": "a1-25.s.tree"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 4 or 7? Review possessives and plural verbs. Wrong on 1, 2 or 6? Make flashcards of the family table.",
+      "revisit": "a1-25.s.patterns"
+    },
+    {
+      "min": 7,
+      "text": "You can now chat about family, one of the most common small-talk topics."
+    }
+  ],
+  "task": {
+    "text": "Show someone a family photo and describe two people in it in German.",
+    "checklist": ["Say who each person is", "Add one fact about each"]
+  }
+}

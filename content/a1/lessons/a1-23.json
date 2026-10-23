@@ -1,0 +1,281 @@
+{
+  "id": "a1-23",
+  "number": "23",
+  "module": "a1-m4",
+  "title": "Meet at half past",
+  "goal": "Understand everyday time, especially the famous halb trap.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya planned her Bürgeramt morning.",
+    "teaser": "The great flat mix-up."
+  },
+  "words": [
+    { "id": "w.halb", "de": "halb", "en": "half (to the next hour)", "pos": "other" },
+    { "id": "w.halb-acht", "de": "halb acht", "en": "7:30", "pos": "phrase" },
+    { "id": "w.viertel-nach", "de": "Viertel nach", "en": "quarter past", "pos": "phrase" },
+    { "id": "w.viertel-vor", "de": "Viertel vor", "en": "quarter to", "pos": "phrase" },
+    { "id": "w.kurz-nach", "de": "kurz nach", "en": "just after", "pos": "phrase" },
+    { "id": "w.kurz-vor", "de": "kurz vor", "en": "just before", "pos": "phrase" },
+    { "id": "w.gleich", "de": "gleich", "en": "in a moment", "pos": "adv" },
+    { "id": "w.puenktlich", "de": "pünktlich", "en": "on time", "pos": "adj" },
+    { "id": "w.zu-spaet", "de": "zu spät", "en": "too late", "pos": "phrase" },
+    { "id": "w.morgens", "de": "morgens", "en": "in the morning", "pos": "adv" },
+    { "id": "w.mittags", "de": "mittags", "en": "at midday", "pos": "adv" },
+    { "id": "w.nachmittags", "de": "nachmittags", "en": "in the afternoon", "pos": "adv" },
+    { "id": "w.abends", "de": "abends", "en": "in the evening", "pos": "adv" },
+    { "id": "w.nachts", "de": "nachts", "en": "at night", "pos": "adv" },
+    { "id": "w.kino", "de": "Kino", "en": "cinema", "pos": "noun", "article": "das", "plural": "Kinos" },
+    { "id": "w.treffen-wir-uns", "de": "Treffen wir uns ...?", "en": "Shall we meet ...?", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-23.s.scene",
+      "type": "dialogue",
+      "title": "Maya is an hour late",
+      "caption": "Friday: a text. Saturday: the cinema. Listen to what halb acht means.",
+      "moments": [
+        {
+          "id": "a1-23.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The text · Friday",
+          "lines": [
+            { "id": "a1-23.scene.m1.1", "who": "jonas", "mood": "happy", "stage": "(text)", "de": "Treffen wir uns morgen um halb acht am Kino?", "en": "Shall we meet tomorrow at half seven at the cinema?" },
+            { "id": "a1-23.scene.m1.2", "who": "maya", "mood": "happy", "stage": "(text)", "de": "Klar! Bis morgen!", "en": "Sure! See you tomorrow!" }
+          ],
+          "collects": ["w.treffen-wir-uns", "w.halb-acht", "w.kino"]
+        },
+        {
+          "id": "a1-23.scene.m2",
+          "scene": "street",
+          "time": "evening",
+          "place": "At the cinema · Saturday, 20:25",
+          "lines": [
+            { "id": "a1-23.scene.m2.1", "who": "maya", "mood": "happy", "de": "Hallo! Ich bin pünktlich!", "en": "Hi! I'm on time!" },
+            { "id": "a1-23.scene.m2.2", "who": "jonas", "mood": "surprised", "de": "Pünktlich?! Es ist fast halb neun! Der Film ist fast vorbei!", "en": "On time?! It's almost half eight! The film's nearly over!" }
+          ],
+          "collects": ["w.puenktlich"]
+        },
+        {
+          "id": "a1-23.scene.m3",
+          "scene": "street",
+          "time": "evening",
+          "place": "The halb trap · 20:27",
+          "lines": [
+            { "id": "a1-23.scene.m3.1", "who": "maya", "mood": "confused", "de": "Aber ... halb acht ist acht Uhr dreißig, oder?", "en": "But ... half seven is 8:30, right?" },
+            { "id": "a1-23.scene.m3.2", "who": "jonas", "mood": "neutral", "de": "Nein! Halb acht ist sieben Uhr dreißig!", "en": "No! Halb acht is 7:30!" }
+          ],
+          "collects": ["w.halb"]
+        }
+      ]
+    },
+    {
+      "id": "a1-23.s.clock-face",
+      "type": "explore",
+      "title": "The clock face, German style",
+      "intro": "In everyday speech, Germans use a 12-hour clock and words like quarter and half.",
+      "body": {
+        "widget": "table",
+        "columns": ["Time", "German", "Think of it as"],
+        "rows": [
+          ["3:00", "drei (Uhr)", "three o'clock"],
+          ["3:05", "fünf nach drei", "five past three"],
+          ["3:10", "zehn nach drei", "ten past three"],
+          ["3:15", "Viertel nach drei", "quarter past three"],
+          ["3:20", "zwanzig nach drei", "twenty past three"],
+          ["3:25", "fünf vor halb vier", "five before half-to-four"],
+          ["3:30", "halb vier", "half (way) to four"],
+          ["3:35", "fünf nach halb vier", "five after half-to-four"],
+          ["3:40", "zwanzig vor vier", "twenty to four"],
+          ["3:45", "Viertel vor vier", "quarter to four"],
+          ["3:55", "fünf vor vier", "five to four"]
+        ],
+        "deColumns": [1]
+      }
+    },
+    {
+      "id": "a1-23.s.halb",
+      "type": "explore",
+      "title": "The halb rule",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-23.halb.rule", "label": "halb looks forward", "de": "halb vier = 3:30", "detail": "halb looks forward to the next hour. Halb vier is \"half on the way to four\", which is 3:30. British \"half four\" (4:30) is the opposite. This trap catches everyone." },
+          { "id": "a1-23.halb.glass", "label": "Picture a glass", "de": "halb vier", "detail": "Imagine the hour as a glass you're filling up. At 3:30, the glass for \"four\" is half full: halb vier." },
+          { "id": "a1-23.halb.regional", "label": "Regional bonus", "de": "Viertel vier", "detail": "In parts of eastern and southern Germany, people say Viertel vier for 3:15 and drei viertel vier for 3:45 (counting quarters toward four). If you hear it, ask: Also, Viertel nach drei?" }
+        ]
+      }
+    },
+    {
+      "id": "a1-23.s.extras",
+      "type": "explore",
+      "title": "Friendly extras",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["kurz nach drei", "just after three"],
+          ["kurz vor vier", "just before four"],
+          ["gleich", "in a moment"],
+          ["pünktlich", "on time"],
+          ["zu spät", "too late"],
+          ["morgens / mittags / nachmittags / abends / nachts", "in the morning / at midday / in the afternoon / in the evening / at night"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-23.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-23.know.more", "label": "More examples", "de": "Ich komme um halb sechs.", "detail": "Ich komme um halb sechs. (I'll come at 5:30.) Der Unterricht beginnt um Viertel nach neun. (Class starts at 9:15.) Es ist kurz vor zwölf. (It's just before twelve. Also an idiom: \"it's the last minute\".)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-23.s.cards",
+      "type": "flipCards",
+      "title": "Say it casually",
+      "prompt": "Say the time casually, then tap the card to check.",
+      "cards": [
+        { "id": "a1-23.card.1", "de": "3:30", "back": "halb vier. Half on the way to four.", "wordId": "w.halb" },
+        { "id": "a1-23.card.2", "de": "7:30", "back": "halb acht. Never 8:30.", "wordId": "w.halb-acht" },
+        { "id": "a1-23.card.3", "de": "6:15", "back": "Viertel nach sechs.", "wordId": "w.viertel-nach" },
+        { "id": "a1-23.card.4", "de": "9:45", "back": "Viertel vor zehn.", "wordId": "w.viertel-vor" },
+        { "id": "a1-23.card.5", "de": "3:25", "back": "fünf vor halb vier. Five before half-to-four." },
+        { "id": "a1-23.card.6", "de": "1:35", "back": "fünf nach halb zwei. Five after half-to-two." },
+        { "id": "a1-23.card.7", "de": "kurz nach acht", "back": "Just after eight.", "wordId": "w.kurz-nach" },
+        { "id": "a1-23.card.8", "de": "pünktlich", "back": "On time. Germans value Pünktlichkeit.", "wordId": "w.puenktlich" }
+      ]
+    },
+    {
+      "id": "a1-23.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-23.mistake.1",
+          "when": "halb",
+          "setup": "Maya works out when the film starts, with the British half.",
+          "said": { "id": "a1-23.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Der Film beginnt um halb acht, also um acht Uhr dreißig.", "en": "The film starts at half seven, so at 8:30." },
+          "reply": { "id": "a1-23.mistake.1.reply", "who": "jonas", "mood": "surprised", "de": "Halb acht ist sieben Uhr dreißig, Maya!", "en": "Half seven is 7:30, Maya!" },
+          "fix": "halb acht is 7:30, never 8:30. halb always looks forward to the next hour."
+        },
+        {
+          "id": "a1-23.mistake.2",
+          "when": "Being late",
+          "setup": "Maya arrives fifteen minutes late and shrugs it off.",
+          "said": { "id": "a1-23.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich bin fünfzehn Minuten zu spät. Na und?", "en": "I'm fifteen minutes late. So what?" },
+          "reply": { "id": "a1-23.mistake.2.reply", "who": "schulz", "mood": "neutral", "stage": "(taps her watch)", "de": "Fünfzehn Minuten? Ohne Entschuldigung? In Deutschland?", "en": "Fifteen minutes? Without an apology? In Germany?" },
+          "fix": "Germans value Pünktlichkeit. Five minutes late is fine to text about; fifteen minutes needs an apology: Entschuldigung, ich bin zu spät."
+        },
+        {
+          "id": "a1-23.mistake.3",
+          "when": "Before half",
+          "setup": "Maya says 3:25 and gets the five minutes the wrong way round.",
+          "said": { "id": "a1-23.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Es ist fünf vor halb vier, also fünf vor vier.", "en": "It's five before half four, so five to four." },
+          "reply": { "id": "a1-23.mistake.3.reply", "who": "jonas", "mood": "confused", "de": "Nein: halb vier ist 3:30. Fünf davor ist 3:25.", "en": "No: half four is 3:30. Five before it is 3:25." },
+          "fix": "fünf vor halb vier is 3:25: five minutes before half-to-four. fünf vor vier is 3:55."
+        }
+      ]
+    },
+    {
+      "id": "a1-23.s.fact",
+      "type": "fact",
+      "title": "The academic quarter",
+      "text": "The phrase akademisches Viertel (academic quarter) means university lectures listed at 10:00 really start at 10:15. Written 10 c.t., it's the only time Germans officially plan to be late."
+    },
+    {
+      "id": "a1-23.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-23.q1",
+          "q": "What time is halb drei?",
+          "options": ["2:30", "3:30", "2:15", "3:15"],
+          "answer": 0,
+          "why": "2:30. halb drei is half on the way to three."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-23.q2",
+          "q": "Say 6:15 casually.",
+          "accept": ["Viertel nach sechs"],
+          "why": "Viertel nach sechs."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-23.q3",
+          "q": "Say 9:45 casually.",
+          "accept": ["Viertel vor zehn"],
+          "why": "Viertel vor zehn."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-23.q4",
+          "q": "What time is zwanzig vor elf?",
+          "options": ["10:40", "11:20", "10:20", "11:40"],
+          "answer": 0,
+          "why": "10:40."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-23.q5",
+          "q": "Say 4:30 casually.",
+          "accept": ["halb fünf"],
+          "why": "halb fünf."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-23.q6",
+          "q": "Your friend says um halb zehn. You arrive at 10:30. On time?",
+          "options": ["No, you're an hour late", "Yes, on time", "No, you're half an hour late", "No, you're early"],
+          "answer": 0,
+          "why": "No, you're an hour late! Halb zehn is 9:30."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-23.q7",
+          "q": "What does kurz nach acht mean?",
+          "options": ["Just after eight", "Just before eight", "Half past eight", "Eight sharp"],
+          "answer": 0,
+          "why": "Just after eight."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-23.q8",
+          "q": "Say 1:35 casually.",
+          "accept": ["fünf nach halb zwei"],
+          "why": "fünf nach halb zwei."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Today, learn only Viertel nach, halb and Viertel vor. Add the five-minute steps tomorrow.",
+      "revisit": "a1-23.s.halb"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 5 or 6 went wrong, the halb rule hasn't clicked yet. Draw a clock and label each half hour with the next hour. If 8 went wrong, the \"five past half\" pattern needs practice.",
+      "revisit": "a1-23.s.clock-face"
+    },
+    {
+      "min": 7,
+      "text": "You'll never be Maya at the cinema."
+    }
+  ],
+  "task": {
+    "text": "Set your phone to remind you three times today and say the time in casual German each time it buzzes.",
+    "checklist": ["First reminder: say the time", "Second reminder: say the time", "Third reminder: say the time"]
+  }
+}

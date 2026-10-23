@@ -4,9 +4,11 @@ import type { z } from "zod";
 import { CafeScene } from "./CafeScene";
 import { GenericScene } from "./GenericScene";
 import { KitchenScene } from "./KitchenScene";
+import { BakeryScene } from "./BakeryScene";
 import { OfficeScene } from "./OfficeScene";
 import { ParkScene } from "./ParkScene";
 import { SpaetiScene } from "./SpaetiScene";
+import { StreetScene } from "./StreetScene";
 import { StairwellScene } from "./StairwellScene";
 import { WaitingRoomScene } from "./WaitingRoomScene";
 
@@ -19,13 +21,13 @@ export const SCENE_COMPONENTS: Record<SceneName, ComponentType> = {
   stairwell: StairwellScene,
   office: OfficeScene,
   spaeti: SpaetiScene,
-  street: GenericScene,
+  street: StreetScene,
   ubahn: GenericScene,
-  bakery: GenericScene,
+  bakery: BakeryScene,
   cafe: CafeScene,
   "waiting-room": WaitingRoomScene,
   park: ParkScene,
 };
 
 /** The scenes that have their own artwork, for /dev/visuals. */
-export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe"];
+export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery"];

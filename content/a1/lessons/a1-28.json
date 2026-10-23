@@ -1,0 +1,277 @@
+{
+  "id": "a1-28",
+  "number": "28",
+  "module": "a1-m4",
+  "title": "I'd like...",
+  "goal": "Ask for things politely, and meet your first modal verb.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya found her keys.",
+    "teaser": "Maya's first week on a new project."
+  },
+  "words": [
+    { "id": "w.moechten", "de": "möchten", "en": "would like to", "pos": "verb", "thirdPerson": "möchte" },
+    { "id": "w.ich-moechte", "de": "Ich möchte ...", "en": "I'd like ...", "pos": "phrase" },
+    { "id": "w.ich-haette-gern", "de": "Ich hätte gern ...", "en": "I'd like ... (extra polite)", "pos": "phrase" },
+    { "id": "w.ich-will", "de": "Ich will ...", "en": "I want ... (direct)", "pos": "phrase" },
+    { "id": "w.kugel", "de": "Kugel", "en": "scoop", "pos": "noun", "article": "die", "plural": "Kugeln" },
+    { "id": "w.sorte", "de": "Sorte", "en": "flavour, kind", "pos": "noun", "article": "die", "plural": "Sorten" },
+    { "id": "w.waffel", "de": "Waffel", "en": "cone, waffle", "pos": "noun", "article": "die", "plural": "Waffeln" },
+    { "id": "w.becher", "de": "Becher", "en": "cup", "pos": "noun", "article": "der", "plural": "Becher" },
+    { "id": "w.pistazie", "de": "Pistazie", "en": "pistachio", "pos": "noun", "article": "die", "plural": "Pistazien" },
+    { "id": "w.mango", "de": "Mango", "en": "mango", "pos": "noun", "article": "die", "plural": "Mangos" },
+    { "id": "w.ich-moechte-zahlen", "de": "Ich möchte zahlen.", "en": "I'd like to pay.", "pos": "phrase" },
+    { "id": "w.ich-moechte-einen-termin-machen", "de": "Ich möchte einen Termin machen.", "en": "I'd like to make an appointment.", "pos": "phrase" },
+    { "id": "w.ich-moechte-das-zurueckgeben", "de": "Ich möchte das zurückgeben.", "en": "I'd like to return this.", "pos": "phrase" },
+    { "id": "w.moechten-sie-etwas-trinken", "de": "Möchten Sie etwas trinken?", "en": "Would you like something to drink?", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-28.s.scene",
+      "type": "dialogue",
+      "title": "The ice cream shop, a serious decision",
+      "caption": "Listen for möchte and möchtest, and for the verb at the end of Jonas's sentences.",
+      "moments": [
+        {
+          "id": "a1-28.scene.m1",
+          "scene": "cafe",
+          "time": "day",
+          "place": "Choosing flavours · 14:00",
+          "lines": [
+            { "id": "a1-28.scene.m1.1", "who": "extra", "name": "Server", "look": 3, "mood": "happy", "de": "Hallo! Was möchtest du?", "en": "Hi! What would you like?" },
+            { "id": "a1-28.scene.m1.2", "who": "maya", "mood": "happy", "de": "Ich möchte zwei Kugeln, bitte.", "en": "I'd like two scoops, please." },
+            { "id": "a1-28.scene.m1.3", "who": "extra", "name": "Server", "look": 3, "mood": "neutral", "de": "Welche Sorten?", "en": "Which flavours?" },
+            { "id": "a1-28.scene.m1.4", "who": "maya", "mood": "confused", "de": "Hmm ... Pistazie und Mango.", "en": "Hmm ... pistachio and mango." }
+          ],
+          "collects": ["w.ich-moechte", "w.kugel", "w.sorte", "w.pistazie", "w.mango"]
+        },
+        {
+          "id": "a1-28.scene.m2",
+          "scene": "cafe",
+          "time": "day",
+          "place": "Cup or cone · 14:03",
+          "lines": [
+            { "id": "a1-28.scene.m2.1", "who": "extra", "name": "Server", "look": 3, "mood": "neutral", "de": "Im Becher oder in der Waffel?", "en": "In a cup or a cone?" },
+            { "id": "a1-28.scene.m2.2", "who": "maya", "mood": "happy", "de": "Waffel. Und Jonas, was möchtest du?", "en": "Cone. And Jonas, what would you like?" },
+            { "id": "a1-28.scene.m2.3", "who": "jonas", "mood": "neutral", "de": "Ich möchte heute nichts essen. Ich möchte nur einen Kaffee trinken.", "en": "I don't want to eat anything today. I just want to drink a coffee." },
+            { "id": "a1-28.scene.m2.4", "who": "maya", "mood": "surprised", "de": "Wer bist du und was hast du mit Jonas gemacht?!", "en": "Who are you and what have you done with Jonas?!" }
+          ],
+          "collects": ["w.becher", "w.waffel", "w.moechten"]
+        }
+      ]
+    },
+    {
+      "id": "a1-28.s.conjugation",
+      "type": "explore",
+      "title": "möchten",
+      "intro": "möchten means \"would like\". It's the polite way to want things. Ich and er / sie / es are identical: ich möchte, er möchte (no -t!). This is true for all modal verbs.",
+      "body": {
+        "widget": "table",
+        "columns": ["Person", "möchten"],
+        "rows": [
+          ["ich", "möchte"],
+          ["du", "möchtest"],
+          ["er / sie / es", "möchte"],
+          ["wir", "möchten"],
+          ["ihr", "möchtet"],
+          ["sie / Sie", "möchten"]
+        ],
+        "deColumns": [0, 1]
+      }
+    },
+    {
+      "id": "a1-28.s.two-ways",
+      "type": "explore",
+      "title": "Two ways to use it",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-28.way.thing", "label": "1. With a thing (accusative)", "de": "Ich möchte einen Tee.", "detail": "Ich möchte einen Tee. (I'd like a tea.) Möchtest du ein Wasser? (Would you like a water?)" },
+          { "id": "a1-28.way.action", "label": "2. With an action: the second verb goes to the END", "de": "Ich möchte einen Kaffee trinken.", "detail": "The second verb goes to the end, in the infinitive. Ich möchte einen Kaffee trinken. Wir möchten morgen ins Kino gehen. Möchtest du heute Abend kochen?" },
+          { "id": "a1-28.way.bracket", "label": "The sentence bracket (Satzklammer)", "de": "Ich möchte ... trinken.", "detail": "The conjugated verb and the infinitive hug the rest of the sentence. You'll see it with every modal verb (können, müssen, wollen ...) later." }
+        ]
+      }
+    },
+    {
+      "id": "a1-28.s.bracket",
+      "type": "explore",
+      "title": "See the bracket",
+      "body": {
+        "widget": "table",
+        "columns": ["Chair 1", "Chair 2", "Middle", "End"],
+        "rows": [
+          ["Ich", "möchte", "einen Kaffee", "trinken."],
+          ["Wir", "möchten", "morgen ins Kino", "gehen."],
+          ["Möchtest", "du", "heute Abend", "kochen?"]
+        ],
+        "deColumns": [0, 1, 2, 3]
+      }
+    },
+    {
+      "id": "a1-28.s.three-levels",
+      "type": "explore",
+      "title": "Three levels of wanting",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "Tone", "Use it"],
+        "rows": [
+          ["Ich will einen Kaffee.", "Direct, can sound demanding", "With friends, or children say it"],
+          ["Ich möchte einen Kaffee.", "Polite", "Shops, restaurants, everywhere"],
+          ["Ich hätte gern einen Kaffee.", "Extra polite", "Ordering in cafés, bakeries"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-28.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-28.know.phrases", "label": "Super-useful möchten phrases", "de": "Ich möchte zahlen.", "detail": "Ich möchte bezahlen / zahlen. (I'd like to pay.) Ich möchte einen Termin machen. (I'd like to make an appointment.) Ich möchte das zurückgeben. (I'd like to return this.) Möchten Sie etwas trinken? (Would you like something to drink?)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-28.s.cards",
+      "type": "flipCards",
+      "title": "How polite is it?",
+      "prompt": "Think of the tone, then tap the card to check.",
+      "cards": [
+        { "id": "a1-28.card.1", "de": "Ich will einen Kaffee.", "back": "Direct, can sound demanding. Fine with friends.", "wordId": "w.ich-will" },
+        { "id": "a1-28.card.2", "de": "Ich möchte einen Kaffee.", "back": "Polite. Shops, restaurants, everywhere.", "wordId": "w.ich-moechte" },
+        { "id": "a1-28.card.3", "de": "Ich hätte gern einen Kaffee.", "back": "Extra polite. Cafés and bakeries.", "wordId": "w.ich-haette-gern" },
+        { "id": "a1-28.card.4", "de": "er + möchten", "back": "er möchte. No -t, same as ich.", "wordId": "w.moechten" },
+        { "id": "a1-28.card.5", "de": "Ich möchte ... trinken.", "back": "The second verb goes to the end, in the infinitive." },
+        { "id": "a1-28.card.6", "de": "I'd like to pay.", "back": "Ich möchte zahlen, bitte.", "wordId": "w.ich-moechte-zahlen" },
+        { "id": "a1-28.card.7", "de": "I'd like to make an appointment.", "back": "Ich möchte einen Termin machen.", "wordId": "w.ich-moechte-einen-termin-machen" },
+        { "id": "a1-28.card.8", "de": "Would you like something to drink? (formal)", "back": "Möchten Sie etwas trinken?", "wordId": "w.moechten-sie-etwas-trinken" }
+      ]
+    },
+    {
+      "id": "a1-28.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-28.mistake.1",
+          "when": "er and möchten",
+          "setup": "Maya orders for Jonas.",
+          "said": { "id": "a1-28.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Er möchtet einen Kaffee.", "en": "He'd like a coffee." },
+          "reply": { "id": "a1-28.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Möchtet? Er möchte, Maya. Ohne -t.", "en": "Möchtet? Er möchte, Maya. No -t." },
+          "fix": "Er möchtet doesn't exist. It's er möchte, same as ich möchte."
+        },
+        {
+          "id": "a1-28.mistake.2",
+          "when": "The second verb",
+          "setup": "Maya orders a coffee and puts the second verb in chair 3.",
+          "said": { "id": "a1-28.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich möchte trinken einen Kaffee.", "en": "I'd like to drink a coffee." },
+          "reply": { "id": "a1-28.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Trinken einen Kaffee? Das Verb muss ans Ende!", "en": "Trinken einen Kaffee? The verb must go to the end!" },
+          "fix": "The second verb goes to the end: Ich möchte einen Kaffee trinken."
+        },
+        {
+          "id": "a1-28.mistake.3",
+          "when": "Ich will",
+          "setup": "Maya orders ice cream with a very direct verb.",
+          "said": { "id": "a1-28.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich will zwei Kugeln!", "en": "I want two scoops!" },
+          "reply": { "id": "a1-28.mistake.3.reply", "who": "extra", "name": "Server", "look": 3, "mood": "neutral", "stage": "(smiles)", "de": "Na, na. Möchte, bitte!", "en": "Now, now. Möchte, please!" },
+          "fix": "Ich will isn't rude among friends, but to a waiter it sounds like a toddler. Say Ich möchte or Ich hätte gern."
+        }
+      ]
+    },
+    {
+      "id": "a1-28.s.fact",
+      "type": "fact",
+      "title": "Spaghettieis",
+      "text": "German ice cream parlours (Eiscafés) were popularised by Italian immigrants, which is why so many have Italian names and why Spaghettieis (ice cream shaped like spaghetti with strawberry sauce) is a German invention, not an Italian one."
+    },
+    {
+      "id": "a1-28.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-28.q1",
+          "q": "Conjugate möchten for er.",
+          "accept": ["er möchte", "möchte"],
+          "why": "er möchte. No -t."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-28.q2",
+          "q": "Fill in: ___ du einen Tee?",
+          "accept": ["Möchtest"],
+          "why": "Möchtest."
+        },
+        {
+          "kind": "order",
+          "id": "a1-28.q3",
+          "q": "Put in order to say \"I'd like to go to the cinema.\"",
+          "tokens": ["möchte", "ich", "gehen", "ins Kino"],
+          "answer": [1, 0, 3, 2],
+          "why": "Ich möchte ins Kino gehen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-28.q4",
+          "q": "Correct it: Ich möchte essen eine Pizza.",
+          "accept": ["Ich möchte eine Pizza essen."],
+          "why": "Ich möchte eine Pizza essen. The second verb goes to the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-28.q5",
+          "q": "Which is the most polite?",
+          "options": ["Ich will ...", "Ich möchte ...", "Ich hätte gern ..."],
+          "answer": 2,
+          "why": "Ich hätte gern ..."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-28.q6",
+          "q": "Tell the waiter you'd like to pay.",
+          "accept": ["Ich möchte zahlen, bitte.", "Ich möchte bezahlen, bitte.", "Ich möchte zahlen", "Ich möchte bezahlen"],
+          "why": "Ich möchte zahlen, bitte."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-28.q7",
+          "q": "Fill in: Wir ___ einen Termin machen.",
+          "accept": ["möchten"],
+          "why": "möchten."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-28.q8",
+          "q": "Ich möchte ___ Salat. (ein, der Salat)",
+          "accept": ["einen"],
+          "why": "einen. der Salat is masculine."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Start with Ich möchte + thing. Add actions (verb at the end) once that's easy.",
+      "revisit": "a1-28.s.conjugation"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 3 or 4? Practise the sentence bracket table with five new sentences. Wrong on 1 or 8? Review the conjugation and Lesson 26.",
+      "revisit": "a1-28.s.bracket"
+    },
+    {
+      "min": 7,
+      "text": "Module 4 complete! You've mastered time, family and the accusative. That's the hardest stretch of A1 behind you."
+    }
+  ],
+  "task": {
+    "text": "Use möchte or hätte gern every time you order something this week.",
+    "checklist": ["Order something with möchte", "Order something with hätte gern"]
+  }
+}

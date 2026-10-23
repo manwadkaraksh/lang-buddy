@@ -56,8 +56,16 @@
       "title": "Time, Family and the Accusative",
       "subtitle": "Tell the time, talk family, order food",
       "description": "Read train times and opening hours, talk about family photos and order at a bakery. By the end you can tell the time both ways, talk about your family and order food.",
-      "task": "Order at a bakery in German.",
-      "lessonIds": []
+      "task": "Order at a bakery or cafe entirely in German, including the time you will come back.",
+      "lessonIds": [
+        "a1-22",
+        "a1-23",
+        "a1-24",
+        "a1-25",
+        "a1-26",
+        "a1-27",
+        "a1-28"
+      ]
     },
     {
       "id": "a1-m5",

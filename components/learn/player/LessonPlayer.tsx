@@ -3,10 +3,12 @@
 import { useCallback, useEffect, useReducer, useRef, useState, type ComponentType } from "react";
 import Link from "next/link";
 import { Film, X } from "lucide-react";
+import { completeLesson, openLessonProgress, saveAnswer, saveStep, saveTasks } from "@/app/learn/actions";
 import "@/components/learn/learn.css";
 import { Button } from "@/components/ui/button";
 import { FOCUS_RING } from "@/components/learn/styles";
 import type { Cast } from "@/lib/content/course-schema";
+import { resumeStepIndex } from "@/lib/content/course-progress";
 import { canContinue, initialPlayerState, playerReducer, stepFraction, type PlayerAction, type PlayerState } from "@/lib/content/player-reducer";
 import type { Lesson, Line, Step } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
@@ -18,11 +20,31 @@ import { DoneStep } from "./steps/DoneStep";
 
 /**
  * Full-screen focus mode for one lesson: a top bar with progress, one step at a time and one filled Continue button.
- * `devTools` adds a step picker for checking converted lessons (used only by /dev/lessons).
+ * `devTools` adds a step picker for checking converted lessons (used only by /dev/lessons). `persist` saves the learner's
+ * progress (step, answers, task ticks, completion) and resumes where they left off; the lesson page turns it on and the
+ * dev pages leave it off.
  */
-export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0 }: { lesson: Lesson; cast: Cast; devTools?: boolean; initialStep?: number }) {
+export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, persist = false }: { lesson: Lesson; cast: Cast; devTools?: boolean; initialStep?: number; persist?: boolean }) {
   const [state, dispatch] = useReducer((s: PlayerState, a: PlayerAction) => playerReducer(s, a, lesson), undefined, () => initialPlayerState(lesson, initialStep));
   const [announcement, setAnnouncement] = useState({ text: "", n: 0 });
+  // With `persist`, the saved lesson is fetched first; nothing is saved until it has been.
+  const [ready, setReady] = useState(!persist);
+  const [bestScore, setBestScore] = useState<number | null>(null);
+  const [saveProblem, setSaveProblem] = useState(false);
+  const stateRef = useRef(state);
+  useEffect(() => {
+    stateRef.current = state;
+  }, [state]);
+  const saveQueue = useRef<Promise<unknown>>(Promise.resolve());
+  const savedAnswers = useRef<Set<string>>(new Set());
+  const savedTasks = useRef<string>("");
+  // Saves run one after another, so a later answer never overwrites an earlier one on the server.
+  const track = useCallback((job: () => Promise<{ ok: boolean }>) => {
+    saveQueue.current = saveQueue.current.then(job).then(
+      (result) => setSaveProblem(!result.ok),
+      () => setSaveProblem(true),
+    );
+  }, []);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const continueRef = useRef<HTMLButtonElement>(null);
   const mainRef = useRef<HTMLElement>(null);
@@ -33,6 +55,77 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0 }
       line.who === "extra" ? (line.name ?? "Someone") : line.who === "narrator" ? "Narrator" : (cast.characters.find((c) => c.id === line.who)?.name ?? line.who),
     [cast],
   );
+
+  // Open: load the learner's saved progress and, for a lesson in progress, put it back.
+  useEffect(() => {
+    if (!persist) return;
+    let cancelled = false;
+    const timeout = new Promise<null>((resolve) => setTimeout(() => resolve(null), 3000));
+    Promise.race([openLessonProgress(lesson.id), timeout])
+      .then((result) => {
+        if (cancelled) return;
+        if (!result || !result.ok) setSaveProblem(true);
+        else if (result.progress) {
+          const { progress } = result;
+          setBestScore(progress.bestScore);
+          if (progress.status === "started") {
+            Object.keys(progress.answers).forEach((id) => savedAnswers.current.add(id));
+            savedTasks.current = JSON.stringify(progress.tasksDone);
+            dispatch({ type: "restore", stepIndex: resumeStepIndex(lesson.steps.map((s) => s.id), progress.resumeStepId), answers: progress.answers, tasksDone: progress.tasksDone });
+          }
+        }
+        setReady(true);
+      })
+      .catch(() => {
+        if (cancelled) return;
+        setSaveProblem(true);
+        setReady(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [persist, lesson]);
+
+  // Save the step the learner is on.
+  useEffect(() => {
+    if (!persist || !ready) return;
+    const current = lesson.steps[state.stepIndex];
+    if (current) track(() => saveStep(lesson.id, current.id));
+  }, [persist, ready, lesson, state.stepIndex, track]);
+
+  // Save each new quiz answer once (and forget the ones a retake cleared).
+  useEffect(() => {
+    if (!persist || !ready) return;
+    for (const id of [...savedAnswers.current]) if (!(id in state.answers)) savedAnswers.current.delete(id);
+    for (const [questionId, given] of Object.entries(state.answers)) {
+      if (savedAnswers.current.has(questionId)) continue;
+      savedAnswers.current.add(questionId);
+      track(() => saveAnswer(lesson.id, questionId, given));
+    }
+  }, [persist, ready, lesson, state.answers, track]);
+
+  // On the Done screen: mark the lesson completed (the server works out the score), then save the task ticks as they change.
+  const reachedDone = lesson.steps[state.stepIndex] === undefined;
+  useEffect(() => {
+    if (!persist || !ready || !reachedDone) return;
+    const { answers, tasksDone } = stateRef.current;
+    savedTasks.current = JSON.stringify(tasksDone);
+    track(async () => {
+      const result = await completeLesson(lesson.id, { answers, tasksDone });
+      if (result.ok) setBestScore(result.bestScore);
+      return result;
+    });
+  }, [persist, ready, reachedDone, lesson, track]);
+  useEffect(() => {
+    if (!persist || !ready || !reachedDone) return;
+    const timer = setTimeout(() => {
+      const json = JSON.stringify(state.tasksDone);
+      if (json === savedTasks.current) return;
+      savedTasks.current = json;
+      track(() => saveTasks(lesson.id, state.tasksDone));
+    }, 500);
+    return () => clearTimeout(timer);
+  }, [persist, ready, reachedDone, lesson, state.tasksDone, track]);
 
   // On a new step, scroll to the top and move focus to its heading.
   const isFirstStep = useRef(true);
@@ -55,7 +148,7 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0 }
 
   const step = lesson.steps[state.stepIndex];
   const isDone = !step;
-  const ctx: PlayerContext = { lesson, cast, state, dispatch, headingRef, announce, speakerLabel };
+  const ctx: PlayerContext = { lesson, cast, state, dispatch, headingRef, announce, speakerLabel, persist, bestScore };
   const Component = step ? (STEP_COMPONENTS[step.type] as ComponentType<{ step: Step; ctx: PlayerContext }>) : null;
 
   const subStepBack =
@@ -113,13 +206,23 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0 }
         )}
       </header>
 
-      <main ref={mainRef} className="relative min-h-0 flex-1 overflow-y-auto">
-        <div key={state.stepIndex} className="lb-step mx-auto w-full max-w-3xl px-4 py-8 sm:px-6">
-          {Component && step ? <Component step={step} ctx={ctx} /> : <DoneStep ctx={ctx} />}
-        </div>
+      {saveProblem && (
+        <p role="status" className="shrink-0 bg-brand-wash px-4 py-2 text-center text-sm text-ink">
+          Your progress could not be saved just now. The lesson still works, and we will try again.
+        </p>
+      )}
+
+      <main ref={mainRef} aria-busy={!ready} className="relative min-h-0 flex-1 overflow-y-auto">
+        {!ready ? (
+          <p className="mx-auto w-full max-w-3xl px-4 py-8 text-ink-2 sm:px-6">Opening your lesson ...</p>
+        ) : (
+          <div key={state.stepIndex} className="lb-step mx-auto w-full max-w-3xl px-4 py-8 sm:px-6">
+            {Component && step ? <Component step={step} ctx={ctx} /> : <DoneStep ctx={ctx} />}
+          </div>
+        )}
       </main>
 
-      {!isDone && (
+      {!isDone && ready && (
         <footer className="shrink-0 border-t border-line bg-surface pb-[env(safe-area-inset-bottom)]">
           <div className="mx-auto flex w-full max-w-5xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3 sm:px-6">
             <Button

@@ -1,6 +1,6 @@
 import { MIN_QUIZ_WORDS, QUIZ_LENGTH } from "@/lib/quiz/config";
 
-/** What Today's "Your next step" card offers. A lesson joins these in Milestone 4. */
+/** What Today's "Your next step" card offers. The next lesson has its own card above it (components/NextLessonCard.tsx). */
 export type NextStep =
   | { kind: "save-words"; wordCount: number }
   | { kind: "review"; dueCount: number; quizLength: number }

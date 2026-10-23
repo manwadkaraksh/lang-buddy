@@ -3,7 +3,7 @@ import type { Lesson } from "./schema";
 
 /**
  * All the lesson player's state in one place. `stepIndex === lesson.steps.length` is the Done screen.
- * Nothing here is saved yet (progress saving comes with the course path).
+ * The saved copy lives in lesson_progress: the player saves the step, each answer and the ticks, and `restore` puts a saved lesson back.
  */
 export type PlayerState = {
   stepIndex: number;
@@ -29,7 +29,8 @@ export type PlayerAction =
   | { type: "toggleEnglish" }
   | { type: "toggleMotion" }
   | { type: "retakeQuiz" }
-  | { type: "replayScene" };
+  | { type: "replayScene" }
+  | { type: "restore"; stepIndex: number; answers: Record<string, Given>; tasksDone: boolean[] };
 
 export function initialPlayerState(lesson: Lesson, startStep = 0): PlayerState {
   return {
@@ -89,6 +90,13 @@ export function playerReducer(state: PlayerState, action: PlayerAction, lesson: 
       const ids = quiz.type === "quiz" ? quiz.questions.map((q) => q.id) : [];
       const answers = Object.fromEntries(Object.entries(state.answers).filter(([id]) => !ids.includes(id)));
       return { ...state, answers, quizIndex: 0, stepIndex: index };
+    }
+    case "restore": {
+      const stepIndex = Math.min(Math.max(action.stepIndex, 0), lesson.steps.length);
+      const target = lesson.steps[stepIndex];
+      // Back on a quiz step, carry on at the first question not yet answered.
+      const quizIndex = target?.type === "quiz" ? Math.max(0, target.questions.findIndex((q) => !action.answers[q.id])) : 0;
+      return { ...state, stepIndex, answers: action.answers, tasksDone: lesson.task.checklist.map((_, i) => action.tasksDone[i] === true), quizIndex };
     }
     case "replayScene": {
       const index = lesson.steps.findIndex((s) => s.type === "dialogue");

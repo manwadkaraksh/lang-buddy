@@ -13,7 +13,9 @@ const plural = (count: number, one: string, many: string) => `${count} ${count =
  * Today's one filled button. The quiz is not started from here (starting costs a Claude call, so it always waits
  * for a tap on Practice); the link goes to the Quiz me card.
  */
-export function NextStepCard({ step }: { step: NextStep }) {
+export function NextStepCard({ step, quiet = false }: { step: NextStep; quiet?: boolean }) {
+  // With a lesson waiting, the lesson holds the screen's one filled button and this card's button is outlined.
+  const variant = quiet ? "outline" : "default";
   return (
     <section aria-labelledby="next-step" className="space-y-3 rounded-lg border border-line bg-surface p-5 md:p-6">
       <h2 id="next-step" className={LABEL}>
@@ -26,7 +28,7 @@ export function NextStepCard({ step }: { step: NextStep }) {
             A quiz needs at least {MIN_QUIZ_WORDS} saved words. Tap any German word in a tutor reply, or look one up in the
             Dictionary, then tap Save. You have {plural(step.wordCount, "word", "words")} so far.
           </p>
-          <Button asChild>
+          <Button asChild variant={variant}>
             <Link href="/ask">
               Ask the tutor <ArrowRight aria-hidden />
             </Link>
@@ -45,7 +47,7 @@ export function NextStepCard({ step }: { step: NextStep }) {
               : `A short quiz of ${step.quizLength} questions keeps your words fresh.`}
           </p>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-            <Button asChild>
+            <Button asChild variant={variant}>
               <Link href="/practice">
                 Quiz me <ArrowRight aria-hidden />
               </Link>

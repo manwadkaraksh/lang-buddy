@@ -20,6 +20,8 @@ export type Progress = Activity & {
   answersThisWeek: number;
   wordsThisWeek: number;
   wordsTotal: number;
+  /** Lessons completed since Monday. */
+  lessonsThisWeek: number;
   /** Quiz answers per topic over the last 30 days. */
   accuracy: TopicAccuracy[];
 };
@@ -53,12 +55,14 @@ export async function loadProgress(supabase: SupabaseClient, timeZone: string, n
   if (counts.error) throw new Error(`progress counts failed: ${counts.error.code} ${counts.error.message}`);
   if (accuracy.error) throw new Error(`quiz accuracy failed: ${accuracy.error.code} ${accuracy.error.message}`);
 
-  const row = ((counts.data ?? []) as { answers_this_week: number; words_this_week: number; words_total: number }[])[0];
+  const row = ((counts.data ?? []) as { answers_this_week: number; words_this_week: number; words_total: number; lessons_this_week?: number }[])[0];
   return {
     ...activity,
     answersThisWeek: row?.answers_this_week ?? 0,
     wordsThisWeek: row?.words_this_week ?? 0,
     wordsTotal: row?.words_total ?? 0,
+    // Zero until migration 0016 is applied: the old function does not return the column.
+    lessonsThisWeek: row?.lessons_this_week ?? 0,
     accuracy: ((accuracy.data ?? []) as TopicAccuracy[]).map(({ topic, attempts, correct }) => ({ topic, attempts, correct })),
   };
 }

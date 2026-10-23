@@ -66,19 +66,20 @@ export function daysThisWeek(activeDays: Iterable<string>, today: string): numbe
 const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
 /**
- * "This week: 4 days, 38 quiz answers, 23 new words." Parts that are zero are left out; with nothing at all it
+ * "This week: 4 days, 38 quiz answers, 23 new words, 2 lessons." Parts that are zero are left out; with nothing at all it
  * is a kind invitation, and "Welcome back" for someone who has been here before.
  */
-export function weekSentence(params: { days: number; answers: number; words: number; hasHistory: boolean }): string {
-  const { days, answers, words, hasHistory } = params;
-  if (days === 0 && answers === 0 && words === 0) {
+export function weekSentence(params: { days: number; answers: number; words: number; lessons?: number; hasHistory: boolean }): string {
+  const { days, answers, words, lessons = 0, hasHistory } = params;
+  if (days === 0 && answers === 0 && words === 0 && lessons === 0) {
     return hasHistory
-      ? "Welcome back. A quiz or a saved word makes a start this week."
-      : "A quiz or a saved word makes a start this week.";
+      ? "Welcome back. A lesson, a quiz or a saved word makes a start this week."
+      : "A lesson, a quiz or a saved word makes a start this week.";
   }
   const parts = [count(days, "day", "days")];
   if (answers > 0) parts.push(count(answers, "quiz answer", "quiz answers"));
   if (words > 0) parts.push(count(words, "new word", "new words"));
+  if (lessons > 0) parts.push(count(lessons, "lesson", "lessons"));
   return `This week: ${parts.join(", ")}.`;
 }
 
@@ -86,7 +87,7 @@ export function weekSentence(params: { days: number; answers: number; words: num
 export function streakText(streak: number, hasHistory: boolean): string {
   if (streak >= 2) return `${streak} days in a row`;
   if (streak === 1) return "1 day so far. A good start.";
-  return hasHistory ? "Welcome back. Today is a good day to begin again." : "Your first day is one quiz or one saved word away.";
+  return hasHistory ? "Welcome back. Today is a good day to begin again." : "Your first day is one lesson, one quiz or one saved word away.";
 }
 
 /** "3 of 5 days this week", or the goal reached. */

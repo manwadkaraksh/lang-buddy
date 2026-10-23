@@ -2,11 +2,15 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { AccuracyByTopic } from "@/components/AccuracyByTopic";
 import { FocusNext } from "@/components/FocusNext";
+import { LessonRings } from "@/components/LessonRings";
 import { FormError } from "@/components/form-error";
 import { PageContainer } from "@/components/PageContainer";
 import { ProgressCalendar } from "@/components/ProgressCalendar";
 import { ProgressSummaryCard } from "@/components/ProgressSummaryCard";
 import { Button } from "@/components/ui/button";
+import { buildCoursePath } from "@/lib/content/course-progress";
+import { getCourse } from "@/lib/content/load";
+import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
 import { buildCalendar, weekSentence } from "@/lib/progress/activity";
@@ -46,7 +50,7 @@ export default async function Page() {
     );
   }
 
-  const [words, notes, weak] = await Promise.all([
+  const [words, notes, weak, lessonProgress] = await Promise.all([
     getSavedWords(supabase),
     getAllNotes(supabase),
     // Without the ranking the page just has no Focus next card.
@@ -54,7 +58,9 @@ export default async function Page() {
       logger.error("weak topics failed", { type: String(error) });
       return [];
     }),
+    getLessonProgress(supabase),
   ]);
+  const coursePath = buildCoursePath(getCourse(), lessonProgress);
 
   return (
     <PageContainer className="max-w-6xl space-y-6">
@@ -72,6 +78,7 @@ export default async function Page() {
             days: progress.daysThisWeek,
             answers: progress.answersThisWeek,
             words: progress.wordsThisWeek,
+            lessons: progress.lessonsThisWeek,
             hasHistory: progress.hasHistory,
           })}
         </p>
@@ -98,6 +105,7 @@ export default async function Page() {
 
         <div className="space-y-6 lg:col-start-1 lg:row-span-3 lg:row-start-1">
           <ProgressCalendar weeks={buildCalendar(progress.activeDays, progress.today, CALENDAR_WEEKS)} />
+          <LessonRings modules={coursePath.modules} />
           <AccuracyByTopic accuracy={progress.accuracy} />
         </div>
 

@@ -59,7 +59,7 @@ export function ProgressCalendar({ weeks }: { weeks: CalendarDay[][] }) {
         <span aria-hidden className="grid size-5 place-items-center rounded-full bg-brand text-brand-foreground">
           <Check size={12} />
         </span>
-        A quiz answer, a saved word, or a question to the tutor.
+        A lesson, a quiz answer, a saved word, or a question to the tutor.
       </p>
     </section>
   );

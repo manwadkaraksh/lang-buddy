@@ -26,7 +26,7 @@ export function KitchenScene() {
       <rect x="46" y="58" width="3" height="20" rx="1.5" style={fill("bd-metal")} />
       <rect x="46" y="100" width="3" height="28" rx="1.5" style={fill("bd-metal")} />
       <rect x="16" y="96" width="30" height="24" style={{ fill: "var(--bd-accent-3)", opacity: 0.85 }} />
-      <SignText x={31} y="105" size={6.5} fillColour="var(--bd-wood-2)">Einkauf</SignText>
+      <SignText x={31} y={105} size={6.5} fillColour="var(--bd-wood-2)">Einkauf</SignText>
       <rect x="20" y="109" width="22" height="1.4" style={{ fill: "var(--bd-wood-2)", opacity: 0.6 }} />
       <rect x="20" y="113" width="18" height="1.4" style={{ fill: "var(--bd-wood-2)", opacity: 0.6 }} />
       <circle cx="18" cy="130" r="3.5" style={fill("bd-accent-1")} />

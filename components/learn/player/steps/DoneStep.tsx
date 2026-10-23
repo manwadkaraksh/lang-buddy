@@ -1,6 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
+import { saveLessonWords } from "@/app/learn/actions";
 import { Avatar } from "@/components/learn/Avatar";
 import { German } from "@/components/learn/German";
 import { LABEL } from "@/components/learn/styles";
@@ -9,6 +11,7 @@ import { lessonSpeakers } from "@/lib/content/lesson-speakers";
 import { allQuestions } from "@/lib/content/player-reducer";
 import { isCorrect } from "@/lib/content/check-answer";
 import { scoreMessage } from "@/lib/content/score-tone";
+import { lessonWordRows } from "@/lib/learn/lesson-words";
 import { cn } from "@/lib/utils";
 import type { PlayerContext } from "../player-types";
 
@@ -24,7 +27,14 @@ const PIECES = Array.from({ length: 16 }, (_, i) => ({
 
 /** The Done screen after the last step: score, what to revisit, the real-world task and what comes next. */
 export function DoneStep({ ctx }: { ctx: PlayerContext }) {
-  const { lesson, cast, state, dispatch, headingRef } = ctx;
+  const { lesson, cast, state, dispatch, headingRef, persist, bestScore } = ctx;
+  const [words, setWords] = useState<{ status: "idle" | "saving" | "saved" | "error"; added: number; alreadySaved: number }>({ status: "idle", added: 0, alreadySaved: 0 });
+  const wordCount = lessonWordRows(lesson).length;
+  const saveWords = async () => {
+    setWords({ status: "saving", added: 0, alreadySaved: 0 });
+    const result = await saveLessonWords(lesson.id);
+    setWords(result.ok ? { status: "saved", added: result.added, alreadySaved: result.alreadySaved } : { status: "error", added: 0, alreadySaved: 0 });
+  };
   const questions = allQuestions(lesson);
   const score = questions.filter((q) => state.answers[q.id] && isCorrect(q, state.answers[q.id])).length;
   const band = [...lesson.scoreBands].sort((a, b) => b.min - a.min).find((b) => score >= b.min) ?? lesson.scoreBands[0];
@@ -64,6 +74,7 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
             You got {score} of {questions.length}
           </p>
           <p className="font-semibold">{tone.message}</p>
+          {persist && bestScore !== null && bestScore > score && <p className="text-sm text-ink-2">Your best so far: {bestScore} of {questions.length}.</p>}
           <p className="text-ink-2">{band.text}</p>
           {revisit >= 0 && (
             <Button type="button" variant="outline" onClick={() => dispatch({ type: "goToStep", index: revisit })}>
@@ -87,6 +98,25 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
           ))}
         </ul>
       </section>
+
+      {persist && wordCount > 0 && (
+        <section className="space-y-3 rounded-lg border border-line bg-surface p-5">
+          <p className={LABEL}>Words from this lesson</p>
+          <p className="text-ink-2">
+            Keep the {wordCount} words and phrases from this lesson in your Collection, so you can practise them later.
+          </p>
+          <Button type="button" variant="outline" disabled={words.status === "saving" || words.status === "saved"} onClick={saveWords}>
+            {words.status === "saving" ? "Saving ..." : words.status === "saved" ? "Saved" : "Save these words"}
+          </Button>
+          <p aria-live="polite" className="text-sm text-ink-2">
+            {words.status === "saved" &&
+              (words.added > 0
+                ? `Saved ${words.added} new ${words.added === 1 ? "word" : "words"}${words.alreadySaved > 0 ? `, and ${words.alreadySaved} ${words.alreadySaved === 1 ? "was" : "were"} already in your Collection` : ""}.`
+                : "All of these words were already in your Collection.")}
+            {words.status === "error" && "The words could not be saved just now. Please try again."}
+          </p>
+        </section>
+      )}
 
       {lesson.story.teaser && (
         <section className="space-y-1 rounded-md bg-brand-wash p-4">

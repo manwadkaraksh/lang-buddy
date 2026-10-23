@@ -1,9 +1,12 @@
 import Link from "next/link";
+import { NextLessonCard } from "@/components/NextLessonCard";
 import { NextStepCard } from "@/components/NextStepCard";
 import { PageContainer } from "@/components/PageContainer";
 import { ProgressSummaryCard } from "@/components/ProgressSummaryCard";
 import { RecentlySavedCard } from "@/components/RecentlySavedCard";
 import { Button } from "@/components/ui/button";
+import { nextLessonFor } from "@/lib/learn/next-lesson";
+import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
 import { weakTopicInsight } from "@/lib/progress/insight";
@@ -29,7 +32,7 @@ export default async function TodayPage() {
   const timeZone = await getTimeZone();
 
   // Either piece can fail without taking the page down: it just leaves that card out.
-  const [activity, weak, words, notes] = await Promise.all([
+  const [activity, weak, words, notes, lessonProgress] = await Promise.all([
     loadActivity(supabase, timeZone).catch((error): Activity | null => {
       logger.error("activity failed", { type: String(error) });
       return null;
@@ -40,7 +43,9 @@ export default async function TodayPage() {
     }),
     getSavedWords(supabase),
     getAllNotes(supabase),
+    getLessonProgress(supabase),
   ]);
+  const nextLesson = nextLessonFor(lessonProgress);
 
   // The most important weak topic that can be practised today.
   const availability = topicAvailability(words, notes);
@@ -58,7 +63,8 @@ export default async function TodayPage() {
       {/* Phones read top to bottom in this order; from lg the second group sits in a column on the right. */}
       <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="space-y-6">
-          <NextStepCard step={nextStep(words.length, countDueWords(words))} />
+          {nextLesson && <NextLessonCard lesson={nextLesson} />}
+          <NextStepCard step={nextStep(words.length, countDueWords(words))} quiet={Boolean(nextLesson)} />
 
           {focus && (
             <section aria-labelledby="today-focus" className="space-y-3 rounded-lg border border-line bg-surface p-5 md:p-6">

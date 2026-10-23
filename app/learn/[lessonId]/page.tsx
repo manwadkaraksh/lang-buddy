@@ -17,5 +17,5 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
   const { lessonId } = await params;
   const lesson = getLesson(lessonId); // zod-parsed JSON, read at build time
   if (!lesson) notFound();
-  return <LessonPlayer lesson={lesson} cast={getCast()} />;
+  return <LessonPlayer lesson={lesson} cast={getCast()} persist />;
 }

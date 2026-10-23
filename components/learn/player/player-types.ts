@@ -15,6 +15,10 @@ export type PlayerContext = {
   announce: (message: string) => void;
   /** Who is speaking: a cast member's name, the narrator, or a walk-on's name from the line. */
   speakerLabel: (line: Line) => string;
+  /** True when the lesson is saved to the learner's account (not in /dev/lessons). */
+  persist: boolean;
+  /** The highest quiz score saved for this lesson, if any. */
+  bestScore: number | null;
 };
 
 export type StepProps<K extends Step["type"]> = { step: Extract<Step, { type: K }>; ctx: PlayerContext };

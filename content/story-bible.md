@@ -27,7 +27,8 @@ Walk-ons (the `extra` speaker, named per line, never in *Meet the cast*): Seller
 | spaeti | Herr Öztürk's corner shop |
 | office | Work, lunch, the office kitchen, Lena |
 | street | Streets, directions, taxis, the airport pick-up |
-| ubahn | U-Bahn, trams, trains, ticket inspection |
+| ubahn | U-Bahn platform and train, ticket inspection, announcements |
+| bedroom | Maya's room: getting up, phoning in sick |
 | bakery | Bakery, ice cream shop, supermarket, department store |
 | cafe | Language café, cafés, ice cream shop, drinks |
 | waiting-room | Bürgeramt, doctor, pharmacy, bank, post office, gym desk |
@@ -103,7 +104,7 @@ Previously and teaser are each one line; a lesson's teaser matches the next less
 | 37 | Get up, shop, call | Maya borrowed Lena's jumper. | Maya describes a whole Tuesday. |
 | 38 | My weekday | Jonas woke her early. | Maya's first ticket inspection. |
 | E1 | Bus, tram and U-Bahn | Maya described her weekday. | Maya's first yoga class in German. |
-| 39 | Please do this | Maya forgot to validate her ticket. | A lost tourist finds Maya. |
+| 39 | Please do this | Maya survived her first ticket inspection. | A lost tourist finds Maya. |
 | 40 | Asking the way | Maya followed yoga commands. | Lena asks where Maya was. |
 | 41 | Yesterday I was... | Maya gave directions. | Öztürk explains the Späti rules. |
 | 42 | Understand, forget, pay | Maya said where she had been. | Maya calls her boss on Monday morning. |

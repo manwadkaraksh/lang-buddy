@@ -1,36 +1,38 @@
 import type { ComponentType } from "react";
 import type { Scene } from "@/lib/content/schema";
 import type { z } from "zod";
+import { BedroomScene } from "./BedroomScene";
 import { CafeScene } from "./CafeScene";
 import { FleaMarketScene } from "./FleaMarketScene";
 import { GasthausScene } from "./GasthausScene";
-import { GenericScene } from "./GenericScene";
 import { KitchenScene } from "./KitchenScene";
 import { BakeryScene } from "./BakeryScene";
 import { OfficeScene } from "./OfficeScene";
 import { ParkScene } from "./ParkScene";
 import { SpaetiScene } from "./SpaetiScene";
 import { StreetScene } from "./StreetScene";
+import { UbahnScene } from "./UbahnScene";
 import { StairwellScene } from "./StairwellScene";
 import { WaitingRoomScene } from "./WaitingRoomScene";
 
 export type SceneName = z.infer<typeof Scene>;
 
-// Every scene name in the schema has an entry. To add artwork for one, write its file and put it here:
-// until then it shows the plain room.
+// Every scene name in the schema needs an entry (the type requires it): write the artwork file, add the name
+// to the schema and the registry, a label below and its colours in learn.css.
 export const SCENE_COMPONENTS: Record<SceneName, ComponentType> = {
   kitchen: KitchenScene,
   stairwell: StairwellScene,
   office: OfficeScene,
   spaeti: SpaetiScene,
   street: StreetScene,
-  ubahn: GenericScene,
+  ubahn: UbahnScene,
   bakery: BakeryScene,
   cafe: CafeScene,
   "waiting-room": WaitingRoomScene,
   park: ParkScene,
   gasthaus: GasthausScene,
   "flea-market": FleaMarketScene,
+  bedroom: BedroomScene,
 };
 
 /** How each scene is written for people (German places keep their real spelling; the ids stay ASCII). Used on /dev/visuals. */
@@ -47,7 +49,8 @@ export const SCENE_LABELS: Record<SceneName, string> = {
   park: "Park",
   gasthaus: "Gasthaus",
   "flea-market": "Flea market",
+  bedroom: "Bedroom",
 };
 
 /** The scenes that have their own artwork, for /dev/visuals. */
-export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market"];
+export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market", "ubahn", "bedroom"];

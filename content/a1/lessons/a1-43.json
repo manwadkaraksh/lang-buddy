@@ -1,0 +1,294 @@
+{
+  "id": "a1-43",
+  "number": "43",
+  "module": "a1-m6",
+  "title": "Calling in sick",
+  "goal": "Say what hurts, call in sick at work, and understand what happens next in Germany.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya learned the Späti rules.",
+    "teaser": "Monday at the office, Maya tells the weekend."
+  },
+  "words": [
+    { "id": "w.kopf", "de": "Kopf", "en": "head", "pos": "noun", "article": "der", "plural": "Köpfe" },
+    { "id": "w.hals", "de": "Hals", "en": "throat, neck", "pos": "noun", "article": "der", "plural": "Hälse" },
+    { "id": "w.bauch", "de": "Bauch", "en": "belly", "pos": "noun", "article": "der", "plural": "Bäuche" },
+    { "id": "w.ruecken", "de": "Rücken", "en": "back", "pos": "noun", "article": "der", "plural": "Rücken" },
+    { "id": "w.zahn", "de": "Zahn", "en": "tooth", "pos": "noun", "article": "der", "plural": "Zähne" },
+    { "id": "w.hand", "de": "Hand", "en": "hand", "pos": "noun", "article": "die", "plural": "Hände" },
+    { "id": "w.nase", "de": "Nase", "en": "nose", "pos": "noun", "article": "die", "plural": "Nasen" },
+    { "id": "w.schulter", "de": "Schulter", "en": "shoulder", "pos": "noun", "article": "die", "plural": "Schultern" },
+    { "id": "w.auge", "de": "Auge", "en": "eye", "pos": "noun", "article": "das", "plural": "Augen" },
+    { "id": "w.ohr", "de": "Ohr", "en": "ear", "pos": "noun", "article": "das", "plural": "Ohren" },
+    { "id": "w.bein", "de": "Bein", "en": "leg", "pos": "noun", "article": "das", "plural": "Beine" },
+    { "id": "w.knie", "de": "Knie", "en": "knee", "pos": "noun", "article": "das", "plural": "Knie" },
+    { "id": "w.krank", "de": "krank", "en": "ill", "pos": "adj" },
+    { "id": "w.fieber", "de": "Fieber", "en": "fever", "pos": "noun", "article": "das" },
+    { "id": "w.husten", "de": "Husten", "en": "cough", "pos": "noun", "article": "der" },
+    { "id": "w.schnupfen", "de": "Schnupfen", "en": "runny nose", "pos": "noun", "article": "der" },
+    { "id": "w.erkaeltung", "de": "Erkältung", "en": "cold", "pos": "noun", "article": "die", "plural": "Erkältungen" },
+    { "id": "w.grippe", "de": "Grippe", "en": "flu", "pos": "noun", "article": "die" },
+    { "id": "w.krankmeldung", "de": "Krankmeldung", "en": "sick note", "pos": "noun", "article": "die", "plural": "Krankmeldungen" },
+    { "id": "w.kopfschmerzen", "de": "Kopfschmerzen", "en": "headache", "pos": "noun", "article": "die" },
+    { "id": "w.halsschmerzen", "de": "Halsschmerzen", "en": "sore throat", "pos": "noun", "article": "die" },
+    { "id": "w.wehtun", "de": "wehtun", "en": "to hurt", "pos": "verb", "thirdPerson": "tut weh" },
+    { "id": "w.koennen", "de": "können", "en": "can, to be able to", "pos": "verb", "thirdPerson": "kann" },
+    { "id": "w.ich-bin-krank", "de": "Ich bin krank.", "en": "I'm ill.", "pos": "phrase" },
+    { "id": "w.was-fehlt-ihnen", "de": "Was fehlt Ihnen?", "en": "What's wrong? (formal)", "pos": "phrase" },
+    { "id": "w.gute-besserung", "de": "Gute Besserung!", "en": "Get well soon!", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-43.s.scene",
+      "type": "dialogue",
+      "title": "Monday, 7:30 am, Maya calls her boss",
+      "caption": "Maya's phone call is the script you'll actually need. Learn it by heart.",
+      "moments": [
+        {
+          "id": "a1-43.scene.m1",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "The call · 7:30",
+          "lines": [
+            { "id": "a1-43.scene.m1.1", "who": "extra", "name": "Herr Becker", "look": 0, "mood": "neutral", "stage": "(phone)", "de": "Becker, guten Morgen.", "en": "Becker, good morning." },
+            { "id": "a1-43.scene.m1.2", "who": "maya", "mood": "confused", "stage": "(phone)", "de": "Guten Morgen, Herr Becker, hier ist Maya. Ich bin krank.", "en": "Good morning, Herr Becker, it's Maya. I'm ill." },
+            { "id": "a1-43.scene.m1.3", "who": "extra", "name": "Herr Becker", "look": 0, "mood": "surprised", "stage": "(phone)", "de": "Oh, was fehlt Ihnen denn?", "en": "Oh, what's wrong?" },
+            { "id": "a1-43.scene.m1.4", "who": "maya", "mood": "confused", "stage": "(phone)", "de": "Ich habe Fieber und Halsschmerzen. Mein Kopf tut weh.", "en": "I have a fever and a sore throat. My head hurts." }
+          ],
+          "collects": ["w.ich-bin-krank", "w.was-fehlt-ihnen", "w.fieber", "w.halsschmerzen", "w.wehtun"]
+        },
+        {
+          "id": "a1-43.scene.m2",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "The sick note · 7:33",
+          "lines": [
+            { "id": "a1-43.scene.m2.1", "who": "maya", "mood": "neutral", "stage": "(phone)", "de": "Ich kann heute nicht zur Arbeit kommen.", "en": "I can't come to work today." },
+            { "id": "a1-43.scene.m2.2", "who": "extra", "name": "Herr Becker", "look": 0, "mood": "neutral", "stage": "(phone)", "de": "Kein Problem. Gehen Sie zum Arzt. Ich brauche die Krankmeldung.", "en": "No problem. Go to the doctor. I need the sick note." },
+            { "id": "a1-43.scene.m2.3", "who": "maya", "mood": "neutral", "stage": "(phone)", "de": "Natürlich. Vielen Dank.", "en": "Of course. Thanks a lot." },
+            { "id": "a1-43.scene.m2.4", "who": "extra", "name": "Herr Becker", "look": 0, "mood": "happy", "stage": "(phone)", "de": "Gute Besserung!", "en": "Get well soon!" }
+          ],
+          "collects": ["w.koennen", "w.krankmeldung", "w.gute-besserung"]
+        }
+      ]
+    },
+    {
+      "id": "a1-43.s.body",
+      "type": "explore",
+      "title": "The body (with articles!)",
+      "body": {
+        "widget": "table",
+        "columns": ["der", "die", "das"],
+        "rows": [
+          ["der Kopf (head)", "die Hand (hand)", "das Auge (eye)"],
+          ["der Hals (throat, neck)", "die Nase (nose)", "das Ohr (ear)"],
+          ["der Bauch (belly)", "die Schulter (shoulder)", "das Bein (leg)"],
+          ["der Rücken (back)", "–", "das Knie (knee)"],
+          ["der Zahn (tooth)", "–", "–"]
+        ],
+        "deColumns": [0, 1, 2]
+      }
+    },
+    {
+      "id": "a1-43.s.ways",
+      "type": "explore",
+      "title": "Three ways to say what's wrong",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-43.ways.schmerzen", "label": "1. A -schmerzen compound", "de": "Ich habe Kopfschmerzen.", "detail": "Ich habe Kopfschmerzen / Bauchschmerzen / Rückenschmerzen / Zahnschmerzen. Body part + schmerzen, always plural. Easy and very common." },
+          { "id": "a1-43.ways.wehtun", "label": "2. wehtun", "de": "Mein Kopf tut weh. Meine Beine tun weh.", "detail": "It's a separable verb: tut ... weh. Singular body part → tut, plural → tun." },
+          { "id": "a1-43.ways.haben", "label": "3. haben + illness", "de": "Ich habe Fieber / Husten / Schnupfen.", "detail": "Ich habe Fieber / Husten / Schnupfen / eine Erkältung / die Grippe. (fever / a cough / a runny nose / a cold / the flu)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-43.s.koennen",
+      "type": "explore",
+      "title": "können (can)",
+      "intro": "To say you can't come, you need the modal verb können. It's irregular in the singular: ich kann and er kann have no ending, just like war and hatte in Lesson 41.",
+      "body": {
+        "widget": "table",
+        "columns": ["Person", "können"],
+        "rows": [
+          ["ich", "kann"],
+          ["du", "kannst"],
+          ["er / sie / es", "kann"],
+          ["wir", "können"],
+          ["ihr", "könnt"],
+          ["sie / Sie", "können"]
+        ],
+        "deColumns": [0, 1]
+      }
+    },
+    {
+      "id": "a1-43.s.rules",
+      "type": "explore",
+      "title": "Two rules make modals work",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-43.rules.v2", "label": "1. The modal is the verb in position 2", "de": "Ich kann heute nicht kommen.", "detail": "The modal is conjugated and sits in position 2." },
+          { "id": "a1-43.rules.end", "label": "2. The main verb goes to the end, as an infinitive", "de": "Kannst du mir Tee machen?", "detail": "A sentence bracket, like separable verbs. Ich kann heute nicht kommen. Kannst du mir Tee machen? Maya kann nicht schlafen." },
+          { "id": "a1-43.rules.more", "label": "More examples", "de": "Mir ist schlecht.", "detail": "Ich fühle mich nicht gut. (I don't feel well.) Mir ist schlecht. (I feel sick / nauseous. This is the dative, Lesson 36.) Ich bleibe heute im Bett. (I'm staying in bed today.) Kannst du für mich einkaufen? (Can you do the shopping for me?) Ich bin seit zwei Tagen krank. (I've been ill for two days.)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-43.s.sick-leave",
+      "type": "explore",
+      "title": "How sick leave works in Germany",
+      "intro": "Tap each one. Rules like these change, so check your contract.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-43.leave.call", "label": "Call or message before work starts", "de": "Ich bin krank.", "detail": "Tell your boss you are ill and roughly how long." },
+          { "id": "a1-43.leave.note", "label": "From day 4 you usually need a doctor's note", "de": "die Krankmeldung", "detail": "The Arbeitsunfähigkeitsbescheinigung (AU, also called Krankmeldung or Krankschreibung). Many employers ask for it from day 1, so check your contract." },
+          { "id": "a1-43.leave.eau", "label": "Since 2023 it usually goes in electronically", "de": "eAU", "detail": "Most doctors now send it to the health insurance electronically (eAU), so you often just tell your employer you're signed off." },
+          { "id": "a1-43.leave.holiday", "label": "Sick days are not holiday days", "de": "Urlaub", "detail": "You keep your Urlaub." }
+        ]
+      }
+    },
+    {
+      "id": "a1-43.s.cards",
+      "type": "flipCards",
+      "title": "What hurts?",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        { "id": "a1-43.card.1", "de": "I have a headache.", "back": "Ich habe Kopfschmerzen.", "wordId": "w.kopfschmerzen" },
+        { "id": "a1-43.card.2", "de": "My legs hurt.", "back": "Meine Beine tun weh. Plural: tun.", "wordId": "w.wehtun" },
+        { "id": "a1-43.card.3", "de": "I can't come today.", "back": "Ich kann heute nicht kommen.", "wordId": "w.koennen" },
+        { "id": "a1-43.card.4", "de": "I have a cold.", "back": "Ich habe eine Erkältung. Or: Ich bin erkältet.", "wordId": "w.erkaeltung" },
+        { "id": "a1-43.card.5", "de": "I'm ill.", "back": "Ich bin krank. krank is an adjective, so sein.", "wordId": "w.ich-bin-krank" },
+        { "id": "a1-43.card.6", "de": "I feel sick.", "back": "Mir ist schlecht." },
+        { "id": "a1-43.card.7", "de": "Get well soon!", "back": "Gute Besserung!", "wordId": "w.gute-besserung" },
+        { "id": "a1-43.card.8", "de": "Krankmeldung", "back": "The doctor's sick note for your employer.", "wordId": "w.krankmeldung" }
+      ]
+    },
+    {
+      "id": "a1-43.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-43.mistake.1",
+          "when": "krank goes with sein",
+          "setup": "Maya tells her boss she is ill, using haben.",
+          "said": { "id": "a1-43.mistake.1.said", "who": "maya", "mood": "neutral", "stage": "(phone)", "de": "Ich habe krank.", "en": "I'm ill." },
+          "reply": { "id": "a1-43.mistake.1.reply", "who": "extra", "name": "Herr Becker", "look": 0, "mood": "confused", "stage": "(phone)", "de": "Sie haben krank? Sie sind krank, Frau Brooks.", "en": "You have ill? You are ill, Ms Brooks." },
+          "fix": "Ich bin krank, not ich habe krank. krank is an adjective, so it goes with sein."
+        },
+        {
+          "id": "a1-43.mistake.2",
+          "when": "Mir ist schlecht",
+          "setup": "Maya wants to say she feels sick, and uses sein.",
+          "said": { "id": "a1-43.mistake.2.said", "who": "maya", "mood": "neutral", "stage": "(phone)", "de": "Ich bin schlecht.", "en": "I feel sick." },
+          "reply": { "id": "a1-43.mistake.2.reply", "who": "extra", "name": "Herr Becker", "look": 0, "mood": "confused", "stage": "(phone)", "de": "Sie sind schlecht? Ach so, Ihnen ist schlecht.", "en": "You are bad? Oh, you mean: you feel sick." },
+          "fix": "Mir ist schlecht means you feel nauseous. Ich bin schlecht does not. Mir ist kalt = I'm cold (Ich bin kalt sounds like you're emotionally cold)."
+        },
+        {
+          "id": "a1-43.mistake.3",
+          "when": "schmerzen is plural",
+          "setup": "Maya names the pain in the singular.",
+          "said": { "id": "a1-43.mistake.3.said", "who": "maya", "mood": "neutral", "stage": "(phone)", "de": "Ich habe Kopfschmerz.", "en": "I have a headache." },
+          "reply": { "id": "a1-43.mistake.3.reply", "who": "extra", "name": "Herr Becker", "look": 0, "mood": "neutral", "stage": "(phone)", "de": "Man sagt Kopfschmerzen, immer Plural.", "en": "One says Kopfschmerzen, always plural." },
+          "fix": "In everyday speech it's Kopfschmerzen, not Kopfschmerz."
+        }
+      ]
+    },
+    {
+      "id": "a1-43.s.fact",
+      "type": "fact",
+      "title": "Kamillentee",
+      "text": "Germans take colds seriously. You'll hear Zieh dich warm an! (Dress warmly!), be offered Kamillentee (chamomile tea) as a universal cure, and may be told that sitting in a draught (Durchzug) is dangerous. Frau Schulz will definitely tell Maya this."
+    },
+    {
+      "id": "a1-43.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-43.q1",
+          "q": "Translate: \"I have a headache.\"",
+          "accept": ["Ich habe Kopfschmerzen."],
+          "why": "Ich habe Kopfschmerzen. Body part + schmerzen."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-43.q2",
+          "q": "Fill in: Meine Beine ___ weh.",
+          "accept": ["tun"],
+          "why": "tun. Beine is plural."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-43.q3",
+          "q": "Fill in with können: Ich ___ heute nicht kommen.",
+          "accept": ["kann"],
+          "why": "kann. The ich-form has no ending."
+        },
+        {
+          "kind": "order",
+          "id": "a1-43.q4",
+          "q": "Put in order to ask \"Can you make me tea?\"",
+          "tokens": ["du", "kannst", "machen", "mir", "Tee"],
+          "answer": [1, 0, 3, 4, 2],
+          "why": "Kannst du mir Tee machen? Modal first (yes/no question), infinitive at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-43.q5",
+          "q": "Translate: \"I have a cold.\"",
+          "accept": ["Ich habe eine Erkältung.", "Ich bin erkältet."],
+          "why": "Ich habe eine Erkältung. (or Ich bin erkältet.)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-43.q6",
+          "q": "What do you say to someone who is ill?",
+          "accept": ["Gute Besserung!"],
+          "why": "Gute Besserung!"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-43.q7",
+          "q": "Correct it: Ich habe krank.",
+          "accept": ["Ich bin krank."],
+          "why": "Ich bin krank. krank is an adjective, so sein."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-43.q8",
+          "q": "What is the Krankmeldung?",
+          "options": ["The doctor's sick note for your employer", "A hospital bill", "A medicine", "A holiday request"],
+          "answer": 0,
+          "why": "The doctor's sick note for your employer (also AU / Krankschreibung)."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn Maya's phone call by heart. It's the script you'll actually need.",
+      "revisit": "a1-43.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "If 3 or 4 went wrong, revisit the können box and the two rules. If 1, 2 or 5, review \"Three ways to say what's wrong\".",
+      "revisit": "a1-43.s.koennen"
+    },
+    {
+      "min": 7,
+      "text": "You can survive a bad Monday in German. Now go and drink a Kamillentee."
+    }
+  ],
+  "task": {
+    "text": "Write the WhatsApp message you'd send your boss if you were sick tomorrow.",
+    "checklist": ["Who you are", "What's wrong", "That you can't come", "That you'll get a Krankmeldung"]
+  }
+}

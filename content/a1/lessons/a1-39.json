@@ -1,0 +1,287 @@
+{
+  "id": "a1-39",
+  "number": "39",
+  "module": "a1-m6",
+  "title": "Please do this",
+  "goal": "Give instructions, make requests and understand the commands around you.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya survived her first ticket inspection.",
+    "teaser": "A lost tourist finds Maya."
+  },
+  "words": [
+    { "id": "w.atmen", "de": "atmen", "en": "to breathe", "pos": "verb", "thirdPerson": "atmet" },
+    { "id": "w.heben", "de": "heben", "en": "to raise, lift", "pos": "verb", "thirdPerson": "hebt" },
+    { "id": "w.bleiben", "de": "bleiben", "en": "to stay", "pos": "verb", "thirdPerson": "bleibt" },
+    { "id": "w.entspannen", "de": "entspannen", "en": "to relax", "pos": "verb", "thirdPerson": "entspannt" },
+    { "id": "w.mitmachen", "de": "mitmachen", "en": "to join in", "pos": "verb", "thirdPerson": "macht mit" },
+    { "id": "w.leise", "de": "leise", "en": "quiet", "pos": "adj" },
+    { "id": "w.kommen-sie", "de": "Kommen Sie!", "en": "Come! (formal)", "pos": "phrase" },
+    { "id": "w.komm", "de": "Komm!", "en": "Come! (du)", "pos": "phrase" },
+    { "id": "w.nimm", "de": "Nimm!", "en": "Take! (du)", "pos": "phrase" },
+    { "id": "w.warte", "de": "Warte!", "en": "Wait! (du)", "pos": "phrase" },
+    { "id": "w.sei-ruhig", "de": "Sei ruhig!", "en": "Be quiet! (du)", "pos": "phrase" },
+    { "id": "w.fahr-langsam", "de": "Fahr langsam!", "en": "Drive slowly! (du)", "pos": "phrase" },
+    { "id": "w.lies-das", "de": "Lies das!", "en": "Read this! (du)", "pos": "phrase" },
+    { "id": "w.komm-doch-mit", "de": "Komm doch mit!", "en": "Why don't you come along!", "pos": "phrase" },
+    { "id": "w.bitte-warten", "de": "Bitte warten!", "en": "Please wait!", "pos": "phrase" },
+    { "id": "w.achtung", "de": "Achtung!", "en": "Attention!", "pos": "phrase" },
+    { "id": "w.vorsicht", "de": "Vorsicht!", "en": "Careful!", "pos": "phrase" },
+    { "id": "w.nehmen-sie-platz", "de": "Nehmen Sie Platz.", "en": "Take a seat.", "pos": "phrase" },
+    { "id": "w.lass-das", "de": "Lass das!", "en": "Stop that!", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-39.s.scene",
+      "type": "dialogue",
+      "title": "Maya's first yoga class in German",
+      "caption": "Spot the verb at the start of each instruction: Atmen Sie, Heben Sie, Mach, Seid.",
+      "moments": [
+        {
+          "id": "a1-39.scene.m1",
+          "scene": "park",
+          "time": "morning",
+          "place": "Breathe in · 7:30",
+          "lines": [
+            { "id": "a1-39.scene.m1.1", "who": "extra", "name": "Teacher", "look": 1, "mood": "neutral", "de": "Atmen Sie tief ein.", "en": "Breathe in deeply." },
+            { "id": "a1-39.scene.m1.2", "who": "extra", "name": "Teacher", "look": 1, "mood": "neutral", "de": "Heben Sie die Arme.", "en": "Raise your arms." },
+            { "id": "a1-39.scene.m1.3", "who": "extra", "name": "Teacher", "look": 1, "mood": "neutral", "de": "Und jetzt ... bleiben Sie so!", "en": "And now ... stay like that!" }
+          ],
+          "collects": ["w.atmen", "w.heben", "w.bleiben"]
+        },
+        {
+          "id": "a1-39.scene.m2",
+          "scene": "park",
+          "time": "morning",
+          "place": "Whispering · 7:35",
+          "lines": [
+            { "id": "a1-39.scene.m2.1", "who": "maya", "mood": "confused", "stage": "(whispering to Lena)", "de": "Was sagt sie?", "en": "What's she saying?" },
+            { "id": "a1-39.scene.m2.2", "who": "lena", "mood": "happy", "de": "Mach einfach mit!", "en": "Just join in!" },
+            { "id": "a1-39.scene.m2.3", "who": "extra", "name": "Teacher", "look": 1, "mood": "surprised", "de": "Psst! Seid bitte leise, ihr zwei!", "en": "Shh! Be quiet please, you two!" },
+            { "id": "a1-39.scene.m2.4", "who": "extra", "name": "Teacher", "look": 1, "mood": "happy", "de": "Atmen Sie aus ... und entspannen Sie sich.", "en": "Breathe out ... and relax." }
+          ],
+          "collects": ["w.leise", "w.entspannen", "w.mitmachen"]
+        }
+      ]
+    },
+    {
+      "id": "a1-39.s.three-ways",
+      "type": "explore",
+      "title": "Three ways to command",
+      "intro": "German has a different imperative for each \"you\".",
+      "body": {
+        "widget": "table",
+        "columns": ["For", "How to build it"],
+        "rows": [
+          ["Sie (formal)", "infinitive + Sie"],
+          ["du (one friend)", "du form minus -st, no du"],
+          ["ihr (several friends)", "ihr form, no ihr"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-39.s.forms",
+      "type": "explore",
+      "title": "The three forms side by side",
+      "body": {
+        "widget": "table",
+        "columns": ["", "kommen", "nehmen", "warten"],
+        "rows": [
+          ["Sie", "Kommen Sie!", "Nehmen Sie!", "Warten Sie!"],
+          ["du", "Komm!", "Nimm!", "Warte!"],
+          ["ihr", "Kommt!", "Nehmt!", "Wartet!"]
+        ],
+        "deColumns": [0, 1, 2, 3]
+      }
+    },
+    {
+      "id": "a1-39.s.du-steps",
+      "type": "explore",
+      "title": "The du form step by step",
+      "intro": "du kommst → drop du and -st → Komm! Tap each rule.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-39.du.e-i", "label": "e → i verbs keep the change", "de": "Nimm! Lies! Sprich!", "detail": "du nimmst → Nimm! du liest → Lies! du sprichst → Sprich!" },
+          { "id": "a1-39.du.a-ae", "label": "a → ä verbs DON'T", "de": "Fahr! Schlaf!", "detail": "du fährst → Fahr! (not Fähr), du schläfst → Schlaf!" },
+          { "id": "a1-39.du.t-d", "label": "Stems in -t / -d add -e", "de": "Warte! Arbeite! Finde!", "detail": "Warte! Arbeite! Finde!" },
+          { "id": "a1-39.du.sein", "label": "The rebel: sein", "de": "Seien Sie ruhig! · Sei ruhig! · Seid ruhig!", "detail": "Sie: Seien Sie ruhig! du: Sei ruhig! ihr: Seid ruhig!" },
+          { "id": "a1-39.du.separable", "label": "Separable verbs split as usual", "de": "Steh auf! Ruf mich an! Kommen Sie mit!", "detail": "Steh auf! Ruf mich an! Kommen Sie mit! Steigen Sie aus!" }
+        ]
+      }
+    },
+    {
+      "id": "a1-39.s.softeners",
+      "type": "explore",
+      "title": "Make it softer",
+      "intro": "A bare command can sound harsh. Germans soften with small words.",
+      "body": {
+        "widget": "table",
+        "columns": ["Softener", "Effect", "Example"],
+        "rows": [
+          ["bitte", "please", "Komm bitte her."],
+          ["mal", "casual \"just\"", "Schau mal! (Have a look!)"],
+          ["doch", "encouraging \"why don't you\"", "Komm doch mit!"],
+          ["doch mal", "friendly nudge", "Ruf doch mal an! (Give me a call sometime!)"]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-39.s.signs",
+      "type": "explore",
+      "title": "Commands you will see and hear",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Bitte warten!", "Please wait!"],
+          ["Achtung! / Vorsicht!", "Attention! / Careful!"],
+          ["Bitte nicht stören.", "Please do not disturb."],
+          ["Halt!", "Stop!"],
+          ["Nehmen Sie Platz.", "Take a seat."],
+          ["Lass das!", "Stop that!"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-39.s.cards",
+      "type": "flipCards",
+      "title": "Command it",
+      "prompt": "Say the command, then tap the card to check.",
+      "cards": [
+        { "id": "a1-39.card.1", "de": "Formal: \"Come!\"", "back": "Kommen Sie!", "wordId": "w.kommen-sie" },
+        { "id": "a1-39.card.2", "de": "To a friend: \"Wait!\"", "back": "Warte! Stems in -t add -e.", "wordId": "w.warte" },
+        { "id": "a1-39.card.3", "de": "To a friend: \"Take the bus!\"", "back": "Nimm den Bus! e → i is kept.", "wordId": "w.nimm" },
+        { "id": "a1-39.card.4", "de": "To a friend: \"Drive slowly!\"", "back": "Fahr langsam! a → ä is dropped.", "wordId": "w.fahr-langsam" },
+        { "id": "a1-39.card.5", "de": "To a friend: \"Be quiet!\"", "back": "Sei ruhig! sein is the rebel.", "wordId": "w.sei-ruhig" },
+        { "id": "a1-39.card.6", "de": "To two friends: \"Come along!\"", "back": "Kommt mit!" },
+        { "id": "a1-39.card.7", "de": "Make it friendly: Komm mit!", "back": "Komm doch mit! (or Komm doch mal mit!)", "wordId": "w.komm-doch-mit" },
+        { "id": "a1-39.card.8", "de": "To a friend: \"Read this!\"", "back": "Lies das!", "wordId": "w.lies-das" }
+      ]
+    },
+    {
+      "id": "a1-39.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-39.mistake.1",
+          "when": "du with a stranger",
+          "setup": "Maya asks the yoga teacher to wait, using the du-command.",
+          "said": { "id": "a1-39.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Warte kurz, bitte!", "en": "Wait a second, please!" },
+          "reply": { "id": "a1-39.mistake.1.reply", "who": "extra", "name": "Teacher", "look": 1, "mood": "neutral", "stage": "(raises an eyebrow)", "de": "Warte? Wir siezen uns, bitte: Warten Sie.", "en": "Warte? We use Sie, please: Warten Sie." },
+          "fix": "Never use du-commands with strangers or officials: Warten Sie, bitte."
+        },
+        {
+          "id": "a1-39.mistake.2",
+          "when": "a → ä verbs",
+          "setup": "Maya tells Lena to slow down, keeping the umlaut.",
+          "said": { "id": "a1-39.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Fähr langsam!", "en": "Drive slowly!" },
+          "reply": { "id": "a1-39.mistake.2.reply", "who": "lena", "mood": "confused", "de": "Fähr? Bei fahren fällt der Umlaut weg: Fahr langsam!", "en": "Fähr? With fahren the umlaut drops: Fahr langsam!" },
+          "fix": "a → ä verbs lose the umlaut in the du-command: Fahr langsam!"
+        },
+        {
+          "id": "a1-39.mistake.3",
+          "when": "sein",
+          "setup": "Maya tries the du-form of sein, as if it were regular.",
+          "said": { "id": "a1-39.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Bist ruhig!", "en": "Be quiet!" },
+          "reply": { "id": "a1-39.mistake.3.reply", "who": "lena", "mood": "happy", "de": "Bist? Sei ruhig! Sein ist ein Rebell.", "en": "Bist? Sei ruhig! Sein is a rebel." },
+          "fix": "sein is the rebel: Sei ruhig! (du), Seid ruhig! (ihr), Seien Sie ruhig! (Sie)."
+        }
+      ]
+    },
+    {
+      "id": "a1-39.s.fact",
+      "type": "fact",
+      "title": "Mal",
+      "text": "Mal in commands is short for einmal (once) and makes requests sound relaxed. Germans add it to almost every casual request: Gib mal das Salz!"
+    },
+    {
+      "id": "a1-39.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-39.q1",
+          "q": "Formal: \"Come in!\" (reinkommen)",
+          "accept": ["Kommen Sie rein!", "Kommen Sie herein!"],
+          "why": "Kommen Sie rein!"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-39.q2",
+          "q": "To a friend: \"Wait!\"",
+          "accept": ["Warte!"],
+          "why": "Warte!"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-39.q3",
+          "q": "To a friend: \"Take the bus!\"",
+          "accept": ["Nimm den Bus!"],
+          "why": "Nimm den Bus!"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-39.q4",
+          "q": "To two friends: \"Come along!\" (mitkommen)",
+          "accept": ["Kommt mit!"],
+          "why": "Kommt mit!"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-39.q5",
+          "q": "To a friend: \"Be quiet!\"",
+          "accept": ["Sei ruhig!", "Sei leise!"],
+          "why": "Sei ruhig! (or Sei leise!)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-39.q6",
+          "q": "To a friend: \"Drive slowly!\"",
+          "accept": ["Fahr langsam!"],
+          "why": "Fahr langsam!"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-39.q7",
+          "q": "Make it friendly: Komm mit!",
+          "accept": ["Komm doch mit!", "Komm doch mal mit!"],
+          "why": "Komm doch mit! (or Komm doch mal mit!)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-39.q8",
+          "q": "To a friend: \"Read this!\"",
+          "accept": ["Lies das!"],
+          "why": "Lies das!"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Start with the Sie form, it's the easiest: infinitive + Sie.",
+      "revisit": "a1-39.s.three-ways"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 3, 6 or 8? Check the vowel rules: e → i stays, a → ä goes. Wrong on 5? Learn the sein forms. Wrong on 1 or 4? Practise the separable split.",
+      "revisit": "a1-39.s.du-steps"
+    },
+    {
+      "min": 7,
+      "text": "You can tell people what to do, politely."
+    }
+  ],
+  "task": {
+    "text": "Spot five commands on signs or hear them in announcements, and write them down.",
+    "checklist": ["Find five commands", "Write each one down"]
+  }
+}

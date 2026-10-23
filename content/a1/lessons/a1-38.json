@@ -1,0 +1,294 @@
+{
+  "id": "a1-38",
+  "number": "38",
+  "module": "a1-m6",
+  "title": "My weekday",
+  "goal": "Describe your whole day from alarm clock to bedtime.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Jonas woke her early.",
+    "teaser": "Maya's first ticket inspection."
+  },
+  "words": [
+    { "id": "w.wecker", "de": "Wecker", "en": "alarm clock", "pos": "noun", "article": "der", "plural": "Wecker" },
+    { "id": "w.klingeln", "de": "klingeln", "en": "to ring", "pos": "verb", "thirdPerson": "klingelt" },
+    { "id": "w.duschen", "de": "duschen", "en": "to shower", "pos": "verb", "thirdPerson": "duscht" },
+    { "id": "w.fruehstuecken", "de": "frühstücken", "en": "to have breakfast", "pos": "verb", "thirdPerson": "frühstückt" },
+    { "id": "w.aufwachen", "de": "aufwachen", "en": "to wake up", "pos": "verb", "thirdPerson": "wacht auf" },
+    { "id": "w.buero", "de": "Büro", "en": "office", "pos": "noun", "article": "das", "plural": "Büros" },
+    { "id": "w.kantine", "de": "Kantine", "en": "canteen", "pos": "noun", "article": "die", "plural": "Kantinen" },
+    { "id": "w.mittagspause", "de": "Mittagspause", "en": "lunch break", "pos": "noun", "article": "die", "plural": "Mittagspausen" },
+    { "id": "w.feierabend", "de": "Feierabend", "en": "end of the working day", "pos": "noun", "article": "der" },
+    { "id": "w.dann", "de": "dann", "en": "then", "pos": "adv" },
+    { "id": "w.danach", "de": "danach", "en": "after that", "pos": "adv" },
+    { "id": "w.zuerst", "de": "zuerst", "en": "first", "pos": "adv" },
+    { "id": "w.nach-hause", "de": "nach Hause", "en": "home (going)", "pos": "phrase" },
+    { "id": "w.zu-hause", "de": "zu Hause", "en": "at home", "pos": "phrase" },
+    { "id": "w.ins-bett-gehen", "de": "ins Bett gehen", "en": "to go to bed", "pos": "phrase" },
+    { "id": "w.schoenen-feierabend", "de": "Schönen Feierabend!", "en": "Have a nice evening off!", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-38.s.scene",
+      "type": "dialogue",
+      "title": "Maya's Tuesday, in her own words",
+      "caption": "The clock times show with each line. Notice how almost every sentence starts with a time.",
+      "moments": [
+        {
+          "id": "a1-38.scene.m1",
+          "scene": "kitchen",
+          "time": "morning",
+          "place": "Morning · 6:45",
+          "lines": [
+            { "id": "a1-38.scene.m1.1", "who": "maya", "mood": "neutral", "stage": "(6:45)", "de": "Um Viertel vor sieben klingelt der Wecker.", "en": "At quarter to seven the alarm goes off." },
+            { "id": "a1-38.scene.m1.2", "who": "maya", "mood": "neutral", "stage": "(7:00)", "de": "Ich stehe auf und dusche.", "en": "I get up and shower." },
+            { "id": "a1-38.scene.m1.3", "who": "maya", "mood": "happy", "stage": "(7:30)", "de": "Dann frühstücke ich: Kaffee und ein Brötchen.", "en": "Then I have breakfast: coffee and a roll." }
+          ],
+          "collects": ["w.wecker", "w.klingeln", "w.duschen", "w.fruehstuecken"]
+        },
+        {
+          "id": "a1-38.scene.m2",
+          "scene": "ubahn",
+          "time": "morning",
+          "place": "Commute · 8:10",
+          "lines": [
+            { "id": "a1-38.scene.m2.1", "who": "maya", "mood": "neutral", "stage": "(8:10)", "de": "Um zehn nach acht fährt meine U-Bahn ab.", "en": "At ten past eight my U-Bahn leaves." }
+          ],
+          "collects": ["w.dann"]
+        },
+        {
+          "id": "a1-38.scene.m3",
+          "scene": "office",
+          "time": "day",
+          "place": "At work · 9:00",
+          "lines": [
+            { "id": "a1-38.scene.m3.1", "who": "maya", "mood": "neutral", "stage": "(9:00)", "de": "Von neun bis eins arbeite ich im Büro.", "en": "From nine to one I work in the office." },
+            { "id": "a1-38.scene.m3.2", "who": "maya", "mood": "happy", "stage": "(13:00)", "de": "Mittags esse ich mit Lena in der Kantine.", "en": "At lunchtime I eat with Lena in the canteen." },
+            { "id": "a1-38.scene.m3.3", "who": "maya", "mood": "happy", "stage": "(17:30)", "de": "Um halb sechs habe ich Feierabend.", "en": "At half five I finish work." }
+          ],
+          "collects": ["w.buero", "w.kantine", "w.feierabend"]
+        },
+        {
+          "id": "a1-38.scene.m4",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Evening · 18:00",
+          "lines": [
+            { "id": "a1-38.scene.m4.1", "who": "maya", "mood": "neutral", "stage": "(18:00)", "de": "Ich kaufe ein und koche.", "en": "I do the shopping and cook." },
+            { "id": "a1-38.scene.m4.2", "who": "maya", "mood": "neutral", "stage": "(20:00)", "de": "Abends sehe ich fern oder lerne Deutsch.", "en": "In the evening I watch TV or study German." },
+            { "id": "a1-38.scene.m4.3", "who": "maya", "mood": "happy", "stage": "(23:00)", "de": "Um elf gehe ich ins Bett.", "en": "At eleven I go to bed." }
+          ],
+          "collects": ["w.ins-bett-gehen"]
+        }
+      ]
+    },
+    {
+      "id": "a1-38.s.recipe",
+      "type": "explore",
+      "title": "Putting your day together",
+      "intro": "This lesson combines three things you already know. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-38.recipe.v2", "label": "1. Time first, verb second (Lesson 9)", "de": "Um sieben stehe ich auf.", "detail": "Starting sentences with a time makes your story flow: Um sieben stehe ich auf. Mittags esse ich in der Kantine. Abends lerne ich Deutsch." },
+          { "id": "a1-38.recipe.separable", "label": "2. Separable verbs (Lesson 37)", "de": "aufstehen, einkaufen, fernsehen, abfahren", "detail": "The prefix goes to the end: Ich stehe auf. Ich kaufe ein. Ich sehe fern." },
+          { "id": "a1-38.recipe.times", "label": "3. Times (Lessons 22 and 23)", "de": "um halb acht · von 9 bis 17 Uhr", "detail": "Um halb acht, von 9 bis 17 Uhr." }
+        ]
+      }
+    },
+    {
+      "id": "a1-38.s.parts",
+      "type": "explore",
+      "title": "Parts of the day",
+      "intro": "Add -s (small letter) for habits: Montags gehe ich schwimmen means I go swimming on Mondays (every Monday).",
+      "body": {
+        "widget": "table",
+        "columns": ["On a specific day", "Every day (habit)"],
+        "rows": [
+          ["am Morgen", "morgens"],
+          ["am Vormittag", "vormittags"],
+          ["am Mittag", "mittags"],
+          ["am Nachmittag", "nachmittags"],
+          ["am Abend", "abends"],
+          ["in der Nacht", "nachts"]
+        ],
+        "deColumns": [0, 1]
+      }
+    },
+    {
+      "id": "a1-38.s.routine",
+      "type": "explore",
+      "title": "Routine verbs",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["aufwachen", "wake up"],
+          ["aufstehen", "get up"],
+          ["duschen", "shower"],
+          ["frühstücken", "have breakfast"],
+          ["zur Arbeit fahren / gehen", "go to work"],
+          ["Mittagspause machen", "have a lunch break"],
+          ["Feierabend haben", "finish work for the day"],
+          ["nach Hause kommen", "come home"],
+          ["ins Bett gehen", "go to bed"],
+          ["schlafen", "sleep"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-38.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-38.know.linking", "label": "Linking words", "de": "und · dann · danach · zuerst", "detail": "und (and), dann (then), danach (after that), zuerst (first). After dann and danach, the verb comes next: Dann frühstücke ich. After und, nothing changes: Ich stehe auf und dusche." }
+        ]
+      }
+    },
+    {
+      "id": "a1-38.s.cards",
+      "type": "flipCards",
+      "title": "Say your day",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        { "id": "a1-38.card.1", "de": "At 7 I get up.", "back": "Um sieben stehe ich auf." },
+        { "id": "a1-38.card.2", "de": "At lunchtime I eat in the canteen.", "back": "Mittags esse ich in der Kantine." },
+        { "id": "a1-38.card.3", "de": "In the evening I study German. (every evening)", "back": "Abends lerne ich Deutsch." },
+        { "id": "a1-38.card.4", "de": "Every Monday I go swimming.", "back": "Montags gehe ich schwimmen." },
+        { "id": "a1-38.card.5", "de": "First I shower, then I have breakfast.", "back": "Zuerst dusche ich, dann frühstücke ich." },
+        { "id": "a1-38.card.6", "de": "Going home / being at home", "back": "Ich gehe nach Hause. Ich bin zu Hause.", "wordId": "w.zu-hause" },
+        { "id": "a1-38.card.7", "de": "Feierabend", "back": "The end of the working day. Schönen Feierabend!", "wordId": "w.feierabend" },
+        { "id": "a1-38.card.8", "de": "I go to bed at eleven.", "back": "Um elf gehe ich ins Bett.", "wordId": "w.ins-bett-gehen" }
+      ]
+    },
+    {
+      "id": "a1-38.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-38.mistake.1",
+          "when": "nach Hause or zu Hause",
+          "setup": "Maya tells Lena her evening plan and mixes up going and being.",
+          "said": { "id": "a1-38.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich gehe heute Abend zu Hause.", "en": "I'm going home tonight." },
+          "reply": { "id": "a1-38.mistake.1.reply", "who": "lena", "mood": "confused", "de": "Zu Hause? Du bist zu Hause oder du gehst nach Hause!", "en": "Zu Hause? You are at home, or you go home!" },
+          "fix": "nach Hause is going home, zu Hause is at home: Ich gehe nach Hause. Ich bin zu Hause."
+        },
+        {
+          "id": "a1-38.mistake.2",
+          "when": "Feierabend",
+          "setup": "Maya thinks Feierabend means a party.",
+          "said": { "id": "a1-38.mistake.2.said", "who": "maya", "mood": "happy", "de": "Wir machen am Samstag Feierabend, mit Party!", "en": "On Saturday we're having Feierabend, with a party!" },
+          "reply": { "id": "a1-38.mistake.2.reply", "who": "lena", "mood": "neutral", "de": "Feierabend ist kein Fest, Maya. Es ist das Ende vom Arbeitstag.", "en": "Feierabend is not a party, Maya. It's the end of the working day." },
+          "fix": "Feierabend is not \"party evening\". It means the end of the working day, and Germans treat it as sacred."
+        },
+        {
+          "id": "a1-38.mistake.3",
+          "when": "The verb after dann",
+          "setup": "Maya tells Jonas her morning routine and keeps the English word order.",
+          "said": { "id": "a1-38.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Zuerst dusche ich, dann ich frühstücke.", "en": "First I shower, then I have breakfast." },
+          "reply": { "id": "a1-38.mistake.3.reply", "who": "jonas", "mood": "confused", "de": "Dann ich frühstücke? Nach dann kommt das Verb.", "en": "Dann ich frühstücke? After dann comes the verb." },
+          "fix": "After dann and danach the verb comes next: Dann frühstücke ich."
+        }
+      ]
+    },
+    {
+      "id": "a1-38.s.fact",
+      "type": "fact",
+      "title": "Celebration evening",
+      "text": "Feierabend literally means \"celebration evening\". The phrase Schönen Feierabend! (Have a nice evening off!) is what colleagues say to each other when leaving work."
+    },
+    {
+      "id": "a1-38.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-38.q1",
+          "q": "Start with Um 7 Uhr: Ich stehe auf.",
+          "accept": ["Um 7 Uhr stehe ich auf.", "Um sieben Uhr stehe ich auf."],
+          "why": "Um 7 Uhr stehe ich auf."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-38.q2",
+          "q": "Translate: \"In the evening I watch TV.\" (a habit)",
+          "accept": ["Abends sehe ich fern."],
+          "why": "Abends sehe ich fern."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-38.q3",
+          "q": "What does Feierabend mean?",
+          "options": ["The end of the working day", "A party evening", "The lunch break", "The weekend"],
+          "answer": 0,
+          "why": "The end of the working day."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-38.q4",
+          "q": "nach Hause or zu Hause? Ich bin heute Abend ___.",
+          "options": ["zu Hause", "nach Hause"],
+          "answer": 0,
+          "why": "zu Hause. You are at home."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-38.q5",
+          "q": "Fill in: Zuerst dusche ich, ___ frühstücke ich. (then)",
+          "accept": ["dann"],
+          "why": "dann."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-38.q6",
+          "q": "Translate: \"Every Monday I go swimming.\"",
+          "accept": ["Montags gehe ich schwimmen."],
+          "why": "Montags gehe ich schwimmen."
+        },
+        {
+          "kind": "order",
+          "id": "a1-38.q7",
+          "q": "Put in order, starting with Um 12.",
+          "tokens": ["ich", "Mittagspause", "Um 12", "mache"],
+          "answer": [2, 3, 0, 1],
+          "why": "Um 12 mache ich Mittagspause."
+        },
+        {
+          "kind": "order",
+          "id": "a1-38.q8",
+          "q": "Put in order to describe your morning, starting with Zuerst.",
+          "tokens": ["ich", "auf", "stehe", "Zuerst"],
+          "answer": [3, 2, 0, 1],
+          "why": "Zuerst stehe ich auf. Time first, verb second, prefix at the end."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Copy Maya's day, then change three details to match your day.",
+      "revisit": "a1-38.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1, 5 or 7? Verb-second after time words again. Wrong on 2 or 6? Review the \"-s for habits\" table.",
+      "revisit": "a1-38.s.parts"
+    },
+    {
+      "min": 7,
+      "text": "You can talk about your life in detail."
+    }
+  ],
+  "task": {
+    "text": "Write your own daily timeline like Maya's, with at least six times.",
+    "checklist": ["Write at least six times", "Start sentences with the time", "Use at least one separable verb"]
+  }
+}

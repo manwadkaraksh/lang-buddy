@@ -37,6 +37,14 @@ import a133 from "@/content/a1/lessons/a1-33.json";
 import a134 from "@/content/a1/lessons/a1-34.json";
 import a135 from "@/content/a1/lessons/a1-35.json";
 import a136 from "@/content/a1/lessons/a1-36.json";
+import a137 from "@/content/a1/lessons/a1-37.json";
+import a138 from "@/content/a1/lessons/a1-38.json";
+import a1E1 from "@/content/a1/lessons/a1-e1.json";
+import a139 from "@/content/a1/lessons/a1-39.json";
+import a140 from "@/content/a1/lessons/a1-40.json";
+import a141 from "@/content/a1/lessons/a1-41.json";
+import a142 from "@/content/a1/lessons/a1-42.json";
+import a143 from "@/content/a1/lessons/a1-43.json";
 import { Cast, Course } from "./course-schema";
 import { Lesson } from "./schema";
 
@@ -79,6 +87,14 @@ const LESSON_FILES: Record<string, unknown> = {
   "a1-34": a134,
   "a1-35": a135,
   "a1-36": a136,
+  "a1-37": a137,
+  "a1-38": a138,
+  "a1-e1": a1E1,
+  "a1-39": a139,
+  "a1-40": a140,
+  "a1-41": a141,
+  "a1-42": a142,
+  "a1-43": a143,
 };
 
 const course = Course.parse(courseJson);

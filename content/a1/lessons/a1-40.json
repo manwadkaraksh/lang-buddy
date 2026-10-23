@@ -1,0 +1,281 @@
+{
+  "id": "a1-40",
+  "number": "40",
+  "module": "a1-m6",
+  "title": "Asking the way",
+  "goal": "Ask for directions, understand the answer, and give simple directions yourself.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya followed yoga commands.",
+    "teaser": "Lena asks where Maya was."
+  },
+  "words": [
+    { "id": "w.geradeaus", "de": "geradeaus", "en": "straight on", "pos": "adv" },
+    { "id": "w.links", "de": "links", "en": "left", "pos": "adv" },
+    { "id": "w.rechts", "de": "rechts", "en": "right", "pos": "adv" },
+    { "id": "w.abbiegen", "de": "abbiegen", "en": "to turn (left / right)", "pos": "verb", "thirdPerson": "biegt ab" },
+    { "id": "w.ampel", "de": "Ampel", "en": "traffic lights", "pos": "noun", "article": "die", "plural": "Ampeln" },
+    { "id": "w.kreuzung", "de": "Kreuzung", "en": "crossroads", "pos": "noun", "article": "die", "plural": "Kreuzungen" },
+    { "id": "w.ecke", "de": "Ecke", "en": "corner", "pos": "noun", "article": "die", "plural": "Ecken" },
+    { "id": "w.bruecke", "de": "Brücke", "en": "bridge", "pos": "noun", "article": "die", "plural": "Brücken" },
+    { "id": "w.strasse", "de": "Straße", "en": "street", "pos": "noun", "article": "die", "plural": "Straßen" },
+    { "id": "w.post", "de": "Post", "en": "post office", "pos": "noun", "article": "die" },
+    { "id": "w.bahnhof", "de": "Bahnhof", "en": "station", "pos": "noun", "article": "der", "plural": "Bahnhöfe" },
+    { "id": "w.apotheke", "de": "Apotheke", "en": "pharmacy", "pos": "noun", "article": "die", "plural": "Apotheken" },
+    { "id": "w.gegenueber", "de": "gegenüber (von)", "en": "opposite", "pos": "other" },
+    { "id": "w.neben", "de": "neben", "en": "next to", "pos": "other" },
+    { "id": "w.zu-fuss", "de": "zu Fuß", "en": "on foot", "pos": "phrase" },
+    { "id": "w.wie-komme-ich-zum", "de": "Wie komme ich zum ...?", "en": "How do I get to the ...? (der / das)", "pos": "phrase" },
+    { "id": "w.wie-komme-ich-zur", "de": "Wie komme ich zur ...?", "en": "How do I get to the ...? (die)", "pos": "phrase" },
+    { "id": "w.ist-das-weit", "de": "Ist das weit?", "en": "Is it far?", "pos": "phrase" },
+    { "id": "w.koennen-sie-das-wiederholen", "de": "Können Sie das bitte wiederholen?", "en": "Could you repeat that, please?", "pos": "phrase" },
+    { "id": "w.gehen-sie-geradeaus", "de": "Gehen Sie geradeaus.", "en": "Go straight on. (formal)", "pos": "phrase" },
+    { "id": "w.um-die-ecke", "de": "um die Ecke", "en": "around the corner", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-40.s.scene",
+      "type": "dialogue",
+      "title": "A lost tourist finds Maya",
+      "caption": "Two months ago Maya was the lost one. Now she's giving directions. That's progress you can walk on.",
+      "moments": [
+        {
+          "id": "a1-40.scene.m1",
+          "scene": "street",
+          "time": "day",
+          "place": "Where is the Mauerpark? · 14:00",
+          "lines": [
+            { "id": "a1-40.scene.m1.1", "who": "extra", "name": "Tourist", "look": 3, "mood": "confused", "de": "Entschuldigung, wie komme ich zum Mauerpark?", "en": "Excuse me, how do I get to the Mauerpark?" },
+            { "id": "a1-40.scene.m1.2", "who": "maya", "mood": "happy", "de": "Oh, das ist nicht weit. Gehen Sie geradeaus bis zur Ampel.", "en": "Oh, it's not far. Go straight on to the traffic lights." },
+            { "id": "a1-40.scene.m1.3", "who": "extra", "name": "Tourist", "look": 3, "mood": "neutral", "de": "Bis zur Ampel. Und dann?", "en": "To the lights. And then?" },
+            { "id": "a1-40.scene.m1.4", "who": "maya", "mood": "happy", "de": "Dann biegen Sie links ab. Das ist die Kastanienallee.", "en": "Then turn left. That's Kastanienallee." }
+          ],
+          "collects": ["w.wie-komme-ich-zum", "w.gehen-sie-geradeaus", "w.ampel", "w.abbiegen"]
+        },
+        {
+          "id": "a1-40.scene.m2",
+          "scene": "street",
+          "time": "day",
+          "place": "Almost there · 14:03",
+          "lines": [
+            { "id": "a1-40.scene.m2.1", "who": "maya", "mood": "happy", "de": "Nehmen Sie die zweite Straße rechts. Der Park ist gegenüber vom Supermarkt.", "en": "Take the second street on the right. The park is opposite the supermarket." },
+            { "id": "a1-40.scene.m2.2", "who": "extra", "name": "Tourist", "look": 3, "mood": "neutral", "de": "Ist das zu Fuß weit?", "en": "Is it far on foot?" },
+            { "id": "a1-40.scene.m2.3", "who": "maya", "mood": "happy", "de": "Nein, zehn Minuten zu Fuß.", "en": "No, ten minutes on foot." },
+            { "id": "a1-40.scene.m2.4", "who": "extra", "name": "Tourist", "look": 3, "mood": "happy", "de": "Vielen Dank! Sie sprechen sehr gut Deutsch!", "en": "Thanks! You speak German very well!" },
+            { "id": "a1-40.scene.m2.5", "who": "maya", "mood": "happy", "stage": "(beaming)", "de": "Danke! Ich bin auch neu hier.", "en": "Thanks! I'm new here too." }
+          ],
+          "collects": ["w.gegenueber", "w.zu-fuss", "w.strasse"]
+        }
+      ]
+    },
+    {
+      "id": "a1-40.s.asking",
+      "type": "explore",
+      "title": "Asking",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["Wie komme ich zum Bahnhof? (der)", "How do I get to the station?"],
+          ["Wie komme ich zur Post? (die)", "How do I get to the post office?"],
+          ["Wo ist hier eine Apotheke?", "Where is there a pharmacy around here?"],
+          ["Ist das weit? / Ist das in der Nähe?", "Is it far? / Is it nearby?"],
+          ["Können Sie das bitte wiederholen?", "Could you repeat that, please?"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-40.s.zum-zur",
+      "type": "explore",
+      "title": "zum / zur: the dative sneaking back in",
+      "intro": "zu always takes the dative (Lesson 32). Memory hook: zur is for die words (both have an r at the dative feminine: der → zur). Everything else gets zum.",
+      "body": {
+        "widget": "table",
+        "columns": ["Noun", "zu + dative", "Result"],
+        "rows": [
+          ["der Bahnhof", "zu dem", "zum Bahnhof"],
+          ["das Kino", "zu dem", "zum Kino"],
+          ["die Post", "zu der", "zur Post"]
+        ],
+        "deColumns": [0, 1, 2]
+      }
+    },
+    {
+      "id": "a1-40.s.answering",
+      "type": "explore",
+      "title": "Answering",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["geradeaus", "straight on"],
+          ["(nach) links / (nach) rechts", "(to the) left / right"],
+          ["links / rechts abbiegen", "turn left / right"],
+          ["die erste / zweite / dritte Straße links", "the first / second / third street on the left"],
+          ["bis zur Ampel / bis zur Kreuzung", "as far as the lights / the crossroads"],
+          ["an der Ecke", "on the corner"],
+          ["gegenüber (von)", "opposite"],
+          ["neben", "next to"],
+          ["zu Fuß / mit dem Bus", "on foot / by bus"],
+          ["um die Ecke", "around the corner"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-40.s.polite",
+      "type": "explore",
+      "title": "Giving directions politely",
+      "intro": "Directions to a stranger use the Sie-imperative (Lesson 39): verb first, then Sie. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-40.polite.sie", "label": "To a stranger: Sie", "de": "Gehen Sie geradeaus. Biegen Sie an der Ampel rechts ab.", "detail": "Gehen Sie geradeaus. Nehmen Sie die erste Straße links. Biegen Sie an der Ampel rechts ab. abbiegen is separable (Lesson 37), so ab jumps to the end." },
+          { "id": "a1-40.polite.du", "label": "To a friend: du", "de": "Geh geradeaus, bieg links ab.", "detail": "Geh geradeaus, bieg links ab. Even more casual (and very common): plain statements with du: Du gehst geradeaus und dann links." },
+          { "id": "a1-40.polite.more", "label": "More examples", "de": "Die Apotheke ist neben der Bank.", "detail": "Die Apotheke ist neben der Bank. (The pharmacy is next to the bank.) Das Café ist an der Ecke. (The café is on the corner.) Gehen Sie über die Brücke. (Go over the bridge.) Fahren Sie mit der U2 bis Alexanderplatz. (Take the U2 to Alexanderplatz.) Es ist gleich um die Ecke. (It's just around the corner.)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-40.s.cards",
+      "type": "flipCards",
+      "title": "Find the way",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        { "id": "a1-40.card.1", "de": "How do I get to the station?", "back": "Wie komme ich zum Bahnhof?", "wordId": "w.wie-komme-ich-zum" },
+        { "id": "a1-40.card.2", "de": "How do I get to the post office?", "back": "Wie komme ich zur Post?", "wordId": "w.wie-komme-ich-zur" },
+        { "id": "a1-40.card.3", "de": "Go straight on. (formal)", "back": "Gehen Sie geradeaus.", "wordId": "w.gehen-sie-geradeaus" },
+        { "id": "a1-40.card.4", "de": "Turn left at the lights. (formal)", "back": "Biegen Sie an der Ampel links ab.", "wordId": "w.abbiegen" },
+        { "id": "a1-40.card.5", "de": "Turn right. (to a friend)", "back": "Bieg rechts ab!" },
+        { "id": "a1-40.card.6", "de": "opposite the supermarket", "back": "gegenüber vom Supermarkt. von + dem = vom.", "wordId": "w.gegenueber" },
+        { "id": "a1-40.card.7", "de": "Is it far on foot?", "back": "Ist das zu Fuß weit?", "wordId": "w.ist-das-weit" },
+        { "id": "a1-40.card.8", "de": "Could you repeat that, please?", "back": "Können Sie das bitte wiederholen?", "wordId": "w.koennen-sie-das-wiederholen" }
+      ]
+    },
+    {
+      "id": "a1-40.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-40.mistake.1",
+          "when": "recht or rechts",
+          "setup": "Maya wants to tell the tourist they are right, and mixes up the word.",
+          "said": { "id": "a1-40.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Sie haben rechts!", "en": "You're right!" },
+          "reply": { "id": "a1-40.mistake.1.reply", "who": "extra", "name": "Tourist", "look": 3, "mood": "confused", "de": "Rechts? Ich gehe doch geradeaus!", "en": "On the right? But I'm going straight on!" },
+          "fix": "Sie haben recht means \"you're right\" (correct), not \"you're on the right\". Directions use rechts with an s."
+        },
+        {
+          "id": "a1-40.mistake.2",
+          "when": "zum or zur",
+          "setup": "Maya asks the way to the pharmacy.",
+          "said": { "id": "a1-40.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Wie komme ich zum Apotheke?", "en": "How do I get to the pharmacy?" },
+          "reply": { "id": "a1-40.mistake.2.reply", "who": "extra", "name": "Tourist", "look": 3, "mood": "confused", "de": "Zum Apotheke? Es heißt die Apotheke, also: zur Apotheke!", "en": "Zum Apotheke? It's die Apotheke, so: zur Apotheke!" },
+          "fix": "zur is for die words: zur Apotheke. Everything else gets zum."
+        },
+        {
+          "id": "a1-40.mistake.3",
+          "when": "Sie with a stranger",
+          "setup": "Maya gives a stranger directions with the du-command.",
+          "said": { "id": "a1-40.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Geh geradeaus!", "en": "Go straight on!" },
+          "reply": { "id": "a1-40.mistake.3.reply", "who": "extra", "name": "Tourist", "look": 3, "mood": "surprised", "stage": "(smiles)", "de": "Per du? Na gut, ich gehe!", "en": "On first-name terms? All right, I'm going!" },
+          "fix": "To a stranger use the Sie-imperative: Gehen Sie geradeaus."
+        }
+      ]
+    },
+    {
+      "id": "a1-40.s.fact",
+      "type": "fact",
+      "title": "Da lang",
+      "text": "Germans love precision so much that \"in 200 Metern\" in a sat-nav voice feels natural. But ask a Berliner the way and you may just get \"Da lang\" (that way) with a vague arm wave. Both are authentic German."
+    },
+    {
+      "id": "a1-40.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-40.q1",
+          "q": "zum or zur? Wie komme ich ___ Bahnhof?",
+          "accept": ["zum"],
+          "why": "zum. der Bahnhof is masculine: zu + dem."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-40.q2",
+          "q": "zum or zur? Wie komme ich ___ Apotheke?",
+          "accept": ["zur"],
+          "why": "zur. die Apotheke is feminine: zu + der."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-40.q3",
+          "q": "Translate: \"Go straight on.\" (formal)",
+          "accept": ["Gehen Sie geradeaus."],
+          "why": "Gehen Sie geradeaus. Sie-imperative: verb first, then Sie."
+        },
+        {
+          "kind": "order",
+          "id": "a1-40.q4",
+          "q": "Put in order to say \"Turn left at the lights.\" (formal)",
+          "tokens": ["Sie", "ab", "an der Ampel", "links", "biegen"],
+          "answer": [4, 0, 2, 3, 1],
+          "why": "Biegen Sie an der Ampel links ab. Verb first (imperative), the prefix ab at the very end."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-40.q5",
+          "q": "What does gegenüber vom Supermarkt mean?",
+          "options": ["Opposite the supermarket", "Next to the supermarket", "Behind the supermarket", "Inside the supermarket"],
+          "answer": 0,
+          "why": "Opposite the supermarket. gegenüber von + dative; von dem shrinks to vom."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-40.q6",
+          "q": "Say \"Turn right\" to a friend (du).",
+          "accept": ["Bieg rechts ab!", "Biege rechts ab!"],
+          "why": "Bieg rechts ab! The du-imperative drops -st and du; the prefix still goes last."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-40.q7",
+          "q": "Translate: \"Is it far on foot?\"",
+          "accept": ["Ist das zu Fuß weit?"],
+          "why": "Ist das zu Fuß weit? zu Fuß is a fixed phrase."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-40.q8",
+          "q": "Sie haben recht means:",
+          "options": ["You're on the right", "You're correct"],
+          "answer": 1,
+          "why": "You're correct. recht haben = to be right. The direction is rechts."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn the answering table as a little song: geradeaus, links, rechts, Ampel, Ecke. Then redo the quiz.",
+      "revisit": "a1-40.s.answering"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 2 or 5 tripped you, revisit the zum / zur box. If 4 or 6, review separable verbs in Lesson 37.",
+      "revisit": "a1-40.s.zum-zur"
+    },
+    {
+      "min": 7,
+      "text": "You could guide a tourist today. Go and do it."
+    }
+  ],
+  "task": {
+    "text": "Write directions from your front door to your nearest supermarket in German, using at least three words from the table. Then walk it and check you were right.",
+    "checklist": ["Write the directions", "Use at least three words from the answering table", "Walk it and check"]
+  }
+}

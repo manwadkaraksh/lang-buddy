@@ -1,0 +1,295 @@
+{
+  "id": "a1-37",
+  "number": "37",
+  "module": "a1-m6",
+  "title": "Get up, shop, call",
+  "goal": "Use the verbs that split in two, one of German's most distinctive features.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya borrowed Lena's jumper.",
+    "teaser": "Maya describes a whole Tuesday."
+  },
+  "words": [
+    { "id": "w.aufstehen", "de": "aufstehen", "en": "to get up", "pos": "verb", "thirdPerson": "steht auf" },
+    { "id": "w.anrufen", "de": "anrufen", "en": "to call (phone)", "pos": "verb", "thirdPerson": "ruft an" },
+    { "id": "w.einkaufen", "de": "einkaufen", "en": "to do the shopping", "pos": "verb", "thirdPerson": "kauft ein" },
+    { "id": "w.aufraeumen", "de": "aufräumen", "en": "to tidy up", "pos": "verb", "thirdPerson": "räumt auf" },
+    { "id": "w.fernsehen", "de": "fernsehen", "en": "to watch TV", "pos": "verb", "thirdPerson": "sieht fern" },
+    { "id": "w.mitkommen", "de": "mitkommen", "en": "to come along", "pos": "verb", "thirdPerson": "kommt mit" },
+    { "id": "w.mitbringen", "de": "mitbringen", "en": "to bring along", "pos": "verb", "thirdPerson": "bringt mit" },
+    { "id": "w.ankommen", "de": "ankommen", "en": "to arrive", "pos": "verb", "thirdPerson": "kommt an" },
+    { "id": "w.abfahren", "de": "abfahren", "en": "to depart", "pos": "verb", "thirdPerson": "fährt ab" },
+    { "id": "w.einsteigen", "de": "einsteigen", "en": "to get on", "pos": "verb", "thirdPerson": "steigt ein" },
+    { "id": "w.aussteigen", "de": "aussteigen", "en": "to get off", "pos": "verb", "thirdPerson": "steigt aus" },
+    { "id": "w.umsteigen", "de": "umsteigen", "en": "to change (trains)", "pos": "verb", "thirdPerson": "steigt um" },
+    { "id": "w.aufmachen", "de": "aufmachen", "en": "to open", "pos": "verb", "thirdPerson": "macht auf" },
+    { "id": "w.zumachen", "de": "zumachen", "en": "to close", "pos": "verb", "thirdPerson": "macht zu" },
+    { "id": "w.anfangen", "de": "anfangen", "en": "to begin", "pos": "verb", "thirdPerson": "fängt an" },
+    { "id": "w.aufhoeren", "de": "aufhören", "en": "to stop", "pos": "verb", "thirdPerson": "hört auf" },
+    { "id": "w.ausgehen", "de": "ausgehen", "en": "to go out", "pos": "verb", "thirdPerson": "geht aus" },
+    { "id": "w.zurueckkommen", "de": "zurückkommen", "en": "to come back", "pos": "verb", "thirdPerson": "kommt zurück" },
+    { "id": "w.vorhaben", "de": "vorhaben", "en": "to plan", "pos": "verb", "thirdPerson": "hat vor" },
+    { "id": "w.einladen", "de": "einladen", "en": "to invite", "pos": "verb", "thirdPerson": "lädt ein" },
+    { "id": "w.abholen", "de": "abholen", "en": "to pick up", "pos": "verb", "thirdPerson": "holt ab" },
+    { "id": "w.ausfuellen", "de": "ausfüllen", "en": "to fill in", "pos": "verb", "thirdPerson": "füllt aus" },
+    { "id": "w.steh-auf", "de": "Steh auf!", "en": "Get up!", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-37.s.scene",
+      "type": "dialogue",
+      "title": "Saturday, 7 am, Jonas is too awake",
+      "caption": "Listen for the little words at the end: auf, ein, an, mit. They belong to the verbs.",
+      "moments": [
+        {
+          "id": "a1-37.scene.m1",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "Seven o'clock · Saturday",
+          "lines": [
+            { "id": "a1-37.scene.m1.1", "who": "jonas", "mood": "happy", "de": "Maya! Steh auf! Wir kaufen heute ein!", "en": "Maya! Get up! We're doing the shopping today!" },
+            { "id": "a1-37.scene.m1.2", "who": "maya", "mood": "confused", "de": "Es ist sieben Uhr. Ich stehe um zehn auf.", "en": "It's seven o'clock. I'm getting up at ten." },
+            { "id": "a1-37.scene.m1.3", "who": "jonas", "mood": "happy", "de": "Der Markt macht um acht auf!", "en": "The market opens at eight!" }
+          ],
+          "collects": ["w.steh-auf", "w.aufstehen", "w.einkaufen", "w.aufmachen"]
+        },
+        {
+          "id": "a1-37.scene.m2",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "Call me · 7:05",
+          "lines": [
+            { "id": "a1-37.scene.m2.1", "who": "maya", "mood": "neutral", "de": "Dann ruf mich vom Markt an.", "en": "Then call me from the market." },
+            { "id": "a1-37.scene.m2.2", "who": "jonas", "mood": "surprised", "de": "Kommst du wirklich nicht mit?", "en": "Are you really not coming along?" },
+            { "id": "a1-37.scene.m2.3", "who": "maya", "mood": "neutral", "stage": "(door closes)", "de": "Nein. Ich schlafe noch ein bisschen.", "en": "No. I'm sleeping a bit more." }
+          ],
+          "collects": ["w.anrufen", "w.mitkommen"]
+        }
+      ]
+    },
+    {
+      "id": "a1-37.s.split",
+      "type": "explore",
+      "title": "Verbs that split",
+      "intro": "Some German verbs have a detachable prefix. In a normal sentence, the verb stays in chair 2 and the prefix jumps to the very end. aufstehen (to get up) = auf + stehen. It's the sentence bracket again (Lesson 28): verb and prefix hug the sentence.",
+      "body": {
+        "widget": "table",
+        "columns": ["Chair 1", "Chair 2", "Middle", "End"],
+        "rows": [
+          ["Ich", "stehe", "um sieben Uhr", "auf."],
+          ["Morgen", "stehe", "ich früh", "auf."],
+          ["Wann", "stehst", "du", "auf?"]
+        ],
+        "deColumns": [0, 1, 2, 3]
+      }
+    },
+    {
+      "id": "a1-37.s.prefixes",
+      "type": "explore",
+      "title": "Prefixes and stress",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-37.prefix.list", "label": "Common separable prefixes", "de": "ab-, an-, auf-, aus-, ein-, mit-, vor-, weg-, zu-, zurück-, fern-", "detail": "They are often real words on their own (auf = up, mit = with)." },
+          { "id": "a1-37.prefix.stress", "label": "The stress is on the prefix", "de": "AUF-stehen · AN-rufen", "detail": "The stress always falls on the prefix: AUF-stehen, AN-rufen." }
+        ]
+      }
+    },
+    {
+      "id": "a1-37.s.verbs-1",
+      "type": "explore",
+      "title": "20 everyday separable verbs (1 of 2)",
+      "body": {
+        "widget": "table",
+        "columns": ["Verb", "English", "Example"],
+        "rows": [
+          ["aufstehen", "get up", "Ich stehe um 7 auf."],
+          ["anrufen", "call (phone)", "Ich rufe dich morgen an."],
+          ["einkaufen", "do the shopping", "Wir kaufen am Samstag ein."],
+          ["aufräumen", "tidy up", "Jonas räumt nie auf!"],
+          ["fernsehen", "watch TV", "Siehst du oft fern?"],
+          ["mitkommen", "come along", "Kommst du mit?"],
+          ["mitbringen", "bring along", "Bring bitte Brot mit."],
+          ["ankommen", "arrive", "Der Zug kommt um 9 an."],
+          ["abfahren", "depart", "Wann fährt der Bus ab?"],
+          ["einsteigen / aussteigen", "get on / off", "Steigen Sie hier aus."]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-37.s.verbs-2",
+      "type": "explore",
+      "title": "20 everyday separable verbs (2 of 2)",
+      "body": {
+        "widget": "table",
+        "columns": ["Verb", "English", "Example"],
+        "rows": [
+          ["umsteigen", "change (trains)", "Ich steige in Hamburg um."],
+          ["aufmachen / zumachen", "open / close", "Mach bitte das Fenster zu!"],
+          ["anfangen", "begin", "Der Film fängt um 8 an."],
+          ["aufhören", "stop", "Hör auf!"],
+          ["ausgehen", "go out", "Wir gehen heute aus."],
+          ["zurückkommen", "come back", "Ich komme gleich zurück."],
+          ["vorhaben", "plan", "Was hast du heute vor?"],
+          ["einladen", "invite", "Ich lade dich ein. (my treat!)"],
+          ["abholen", "pick up", "Ich hole dich ab."],
+          ["ausfüllen", "fill in", "Füllen Sie das Formular aus."]
+        ],
+        "deColumns": [0, 2]
+      }
+    },
+    {
+      "id": "a1-37.s.good-to-know",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-37.know.modal", "label": "With a modal verb, they reunite", "de": "Ich muss morgen früh aufstehen.", "detail": "At the end the verb is whole again: Ich muss morgen früh aufstehen. Ich möchte heute einkaufen." },
+          { "id": "a1-37.know.vowel", "label": "Vowel-changing ones still change", "de": "er fängt an · der Zug fährt ab · er sieht fern", "detail": "anfangen → er fängt an, abfahren → der Zug fährt ab, fernsehen → er sieht fern." }
+        ]
+      }
+    },
+    {
+      "id": "a1-37.s.cards",
+      "type": "flipCards",
+      "title": "Where does the prefix go?",
+      "prompt": "Say the sentence, then tap the card to check.",
+      "cards": [
+        { "id": "a1-37.card.1", "de": "aufstehen: ich / um 7", "back": "Ich stehe um 7 auf.", "wordId": "w.aufstehen" },
+        { "id": "a1-37.card.2", "de": "anrufen: ich / dich / morgen", "back": "Ich rufe dich morgen an.", "wordId": "w.anrufen" },
+        { "id": "a1-37.card.3", "de": "einkaufen: wir / am Samstag", "back": "Wir kaufen am Samstag ein.", "wordId": "w.einkaufen" },
+        { "id": "a1-37.card.4", "de": "mitkommen: du?", "back": "Kommst du mit?", "wordId": "w.mitkommen" },
+        { "id": "a1-37.card.5", "de": "ankommen: der Zug / um 9", "back": "Der Zug kommt um 9 an.", "wordId": "w.ankommen" },
+        { "id": "a1-37.card.6", "de": "Ich muss morgen früh ... (aufstehen)", "back": "aufstehen. With a modal the verb stays whole.", "wordId": "w.aufstehen" },
+        { "id": "a1-37.card.7", "de": "zumachen: du, the window!", "back": "Mach das Fenster zu!", "wordId": "w.zumachen" },
+        { "id": "a1-37.card.8", "de": "Ich lade dich ein.", "back": "It's my treat: I'm inviting you.", "wordId": "w.einladen" }
+      ]
+    },
+    {
+      "id": "a1-37.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-37.mistake.1",
+          "when": "Don't forget the prefix",
+          "setup": "Maya tells Jonas when she gets up and forgets the prefix.",
+          "said": { "id": "a1-37.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich stehe um zehn.", "en": "I get up at ten." },
+          "reply": { "id": "a1-37.mistake.1.reply", "who": "jonas", "mood": "confused", "de": "Du stehst um zehn ... wo? Ohne auf bleibst du stehen!", "en": "You stand at ten ... where? Without auf you just stay standing!" },
+          "fix": "Ich stehe um 7 means \"I stand at 7\". Without auf the meaning changes or collapses: Ich stehe um zehn auf."
+        },
+        {
+          "id": "a1-37.mistake.2",
+          "when": "A long wait for the prefix",
+          "setup": "Maya starts a long sentence and never delivers the prefix.",
+          "said": { "id": "a1-37.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich rufe meine Mutter am Sonntag nach dem Frühstück.", "en": "I'll call my mother on Sunday after breakfast." },
+          "reply": { "id": "a1-37.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Du rufst deine Mutter ... was? Ich warte auf das Ende!", "en": "You call your mother ... what? I'm waiting for the end!" },
+          "fix": "Long sentences mean a long wait for the prefix: Ich rufe meine Mutter am Sonntag nach dem Frühstück an. Listen to the end!"
+        },
+        {
+          "id": "a1-37.mistake.3",
+          "when": "With a modal",
+          "setup": "Maya splits the verb after möchte, as if it were a normal sentence.",
+          "said": { "id": "a1-37.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich möchte heute ein kaufen.", "en": "I'd like to do the shopping today." },
+          "reply": { "id": "a1-37.mistake.3.reply", "who": "jonas", "mood": "confused", "de": "Ein kaufen? Mit möchte bleibt das Verb ganz: einkaufen!", "en": "Ein kaufen? With möchte the verb stays whole: einkaufen!" },
+          "fix": "With a modal verb the separable verb is whole again, at the end: Ich möchte heute einkaufen."
+        }
+      ]
+    },
+    {
+      "id": "a1-37.s.fact",
+      "type": "fact",
+      "title": "Wait for it",
+      "text": "Germans joke that you must listen to the end of a sentence to know what's happening: Ich mache ... das Fenster ... auf / zu. Open or close? Wait for it."
+    },
+    {
+      "id": "a1-37.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-37.q1",
+          "q": "Make a sentence: aufstehen / ich / um 6 Uhr",
+          "accept": ["Ich stehe um 6 Uhr auf.", "Ich stehe um sechs Uhr auf."],
+          "why": "Ich stehe um 6 Uhr auf. The prefix goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-37.q2",
+          "q": "Make a sentence: anrufen / Jonas / mich / heute",
+          "accept": ["Jonas ruft mich heute an."],
+          "why": "Jonas ruft mich heute an."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-37.q3",
+          "q": "Ask \"Are you coming along?\"",
+          "accept": ["Kommst du mit?"],
+          "why": "Kommst du mit?"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-37.q4",
+          "q": "Fill in both gaps: Der Zug ___ um 10 Uhr ___. (ankommen)",
+          "accept": ["kommt an", "kommt ... an"],
+          "why": "kommt ... an."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-37.q5",
+          "q": "Fill in both gaps: Wann ___ der Film ___? (anfangen)",
+          "accept": ["fängt an", "fängt ... an"],
+          "why": "fängt ... an. The vowel still changes."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-37.q6",
+          "q": "With a modal: Ich möchte heute ___. (einkaufen)",
+          "accept": ["einkaufen"],
+          "why": "einkaufen. With a modal, the verb stays whole."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-37.q7",
+          "q": "Command: \"Close the window!\" (du)",
+          "accept": ["Mach das Fenster zu!"],
+          "why": "Mach das Fenster zu!"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-37.q8",
+          "q": "What does Ich lade dich ein mean in a restaurant?",
+          "options": ["It's my treat (I'm paying)", "I'm inviting you to my flat", "I'm loading you", "I'd like the bill"],
+          "answer": 0,
+          "why": "\"It's my treat\": I'm paying."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn five verbs today (aufstehen, anrufen, einkaufen, mitkommen, ankommen) and make one sentence each.",
+      "revisit": "a1-37.s.verbs-1"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 1, 2, 4 or 5? You forgot to send the prefix to the end. Wrong on 6? With a modal, the verb stays whole.",
+      "revisit": "a1-37.s.split"
+    },
+    {
+      "min": 7,
+      "text": "You've mastered one of German's signature features."
+    }
+  ],
+  "task": {
+    "text": "Write your plan for tomorrow using three separable verbs.",
+    "checklist": ["Use three separable verbs", "Send each prefix to the end"]
+  }
+}

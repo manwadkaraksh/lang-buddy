@@ -1,0 +1,269 @@
+{
+  "id": "a1-41",
+  "number": "41",
+  "module": "a1-m6",
+  "title": "Yesterday I was...",
+  "goal": "Talk about the past with the two most important past forms in everyday German.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya gave directions.",
+    "teaser": "Öztürk explains the Späti rules."
+  },
+  "words": [
+    { "id": "w.war", "de": "war", "en": "was (sein, past)", "pos": "verb" },
+    { "id": "w.hatte", "de": "hatte", "en": "had (haben, past)", "pos": "verb" },
+    { "id": "w.wo-warst-du", "de": "Wo warst du?", "en": "Where were you?", "pos": "phrase" },
+    { "id": "w.wie-wars", "de": "Wie war's?", "en": "How was it?", "pos": "phrase" },
+    { "id": "w.gestern", "de": "gestern", "en": "yesterday", "pos": "adv" },
+    { "id": "w.vorgestern", "de": "vorgestern", "en": "the day before yesterday", "pos": "adv" },
+    { "id": "w.letzte-woche", "de": "letzte Woche", "en": "last week", "pos": "phrase" },
+    { "id": "w.frueher", "de": "früher", "en": "in the past, used to", "pos": "adv" },
+    { "id": "w.biergarten", "de": "Biergarten", "en": "beer garden", "pos": "noun", "article": "der", "plural": "Biergärten" },
+    { "id": "w.fieber", "de": "Fieber", "en": "fever", "pos": "noun", "article": "das" },
+    { "id": "w.kopfschmerzen", "de": "Kopfschmerzen", "en": "headache", "pos": "noun", "article": "die" },
+    { "id": "w.glueck", "de": "Glück", "en": "luck", "pos": "noun", "article": "das" },
+    { "id": "w.angst", "de": "Angst", "en": "fear", "pos": "noun", "article": "die" },
+    { "id": "w.ich-hatte-keine-zeit", "de": "Ich hatte keine Zeit.", "en": "I had no time.", "pos": "phrase" },
+    { "id": "w.es-war-super", "de": "Es war super.", "en": "It was great.", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-41.s.scene",
+      "type": "dialogue",
+      "title": "Lena wants to know where Maya was",
+      "caption": "Listen for war, hatte and their friends: warst, waren, hatten.",
+      "moments": [
+        {
+          "id": "a1-41.scene.m1",
+          "scene": "office",
+          "time": "morning",
+          "place": "Where were you? · Monday",
+          "lines": [
+            { "id": "a1-41.scene.m1.1", "who": "lena", "mood": "happy", "de": "Servus Maya! Wo warst du gestern?", "en": "Hi Maya! Where were you yesterday?" },
+            { "id": "a1-41.scene.m1.2", "who": "maya", "mood": "confused", "de": "Ich war krank. Ich hatte Fieber.", "en": "I was ill. I had a fever." },
+            { "id": "a1-41.scene.m1.3", "who": "lena", "mood": "surprised", "de": "Oh nein! Und wart ihr am Wochenende nicht im Biergarten?", "en": "Oh no! And weren't you all at the beer garden at the weekend?" }
+          ],
+          "collects": ["w.wo-warst-du", "w.war", "w.hatte", "w.fieber"]
+        },
+        {
+          "id": "a1-41.scene.m2",
+          "scene": "office",
+          "time": "morning",
+          "place": "The beer garden · Monday",
+          "lines": [
+            { "id": "a1-41.scene.m2.1", "who": "maya", "mood": "happy", "de": "Doch, wir waren da. Jonas hatte zu viel Bier ...", "en": "Yes, we were there. Jonas had too much beer ..." },
+            { "id": "a1-41.scene.m2.2", "who": "lena", "mood": "happy", "de": "Ha! Und dann?", "en": "Ha! And then?" },
+            { "id": "a1-41.scene.m2.3", "who": "maya", "mood": "happy", "de": "Dann hatten wir alle Kopfschmerzen. Aber es war super!", "en": "Then we all had headaches. But it was great!" }
+          ],
+          "collects": ["w.biergarten", "w.kopfschmerzen", "w.es-war-super"]
+        }
+      ]
+    },
+    {
+      "id": "a1-41.s.table",
+      "type": "explore",
+      "title": "war and hatte",
+      "intro": "German has two ways of talking about the past. For most verbs, spoken German uses the Perfekt (coming in Module 7: ich habe gekauft). But for sein and haben, Germans almost always use the short Präteritum: war and hatte. Nobody says ich bin krank gewesen when ich war krank is right there.",
+      "body": {
+        "widget": "table",
+        "columns": ["", "sein →", "haben →"],
+        "rows": [
+          ["ich", "war", "hatte"],
+          ["du", "warst", "hattest"],
+          ["er / sie / es", "war", "hatte"],
+          ["wir", "waren", "hatten"],
+          ["ihr", "wart", "hattet"],
+          ["sie / Sie", "waren", "hatten"]
+        ],
+        "deColumns": [0, 1, 2]
+      }
+    },
+    {
+      "id": "a1-41.s.pattern",
+      "type": "explore",
+      "title": "The pattern behind it",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-41.pattern.same", "label": "ich and er / sie / es are identical", "de": "Ich war, er war. Ich hatte, sie hatte.", "detail": "No -t ending in the past for these two. One fewer thing to learn." },
+          { "id": "a1-41.pattern.plural", "label": "wir and sie / Sie are identical", "de": "wir waren · sie waren", "detail": "Just as in the present." },
+          { "id": "a1-41.pattern.du-ihr", "label": "du adds -st, ihr adds -t", "de": "warst, wart · hattest, hattet", "detail": "warst, wart; hattest, hattet." },
+          { "id": "a1-41.pattern.order", "label": "Word order doesn't change", "de": "Gestern war ich krank.", "detail": "The V2 rule still applies: Gestern war ich krank. Time first, verb second, subject after." }
+        ]
+      }
+    },
+    {
+      "id": "a1-41.s.timewords",
+      "type": "explore",
+      "title": "Useful time words for the past",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["gestern", "yesterday"],
+          ["vorgestern", "the day before yesterday"],
+          ["letzte Woche", "last week"],
+          ["letztes Wochenende", "last weekend"],
+          ["letzten Monat", "last month"],
+          ["vor zwei Jahren", "two years ago"],
+          ["früher", "in the past, used to"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-41.s.good-to-know",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-41.more.film", "label": "How was it?", "de": "Wie war der Film? Er war langweilig.", "detail": "How was the film? It was boring." },
+          { "id": "a1-41.more.excuse", "label": "The classic excuse", "de": "Ich hatte keine Zeit.", "detail": "I had no time." },
+          { "id": "a1-41.more.luck", "label": "Luck", "de": "Hattest du Glück?", "detail": "Were you lucky? (literally: did you have luck?)" },
+          { "id": "a1-41.more.travel", "label": "Where we were", "de": "Letztes Jahr waren wir in Wien.", "detail": "Last year we were in Vienna. Früher hatte ich einen Hund. (I used to have a dog.) Wart ihr schon mal in Hamburg? (Have you all ever been to Hamburg?)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-41.s.cards",
+      "type": "flipCards",
+      "title": "war or hatte?",
+      "prompt": "Pick the form, then tap the card to check.",
+      "cards": [
+        { "id": "a1-41.card.1", "de": "Ich ___ gestern im Kino. (sein)", "back": "war.", "wordId": "w.war" },
+        { "id": "a1-41.card.2", "de": "Du ___ keine Zeit. (haben)", "back": "hattest. du adds -st.", "wordId": "w.hatte" },
+        { "id": "a1-41.card.3", "de": "Wir ___ in Köln. (sein)", "back": "waren." },
+        { "id": "a1-41.card.4", "de": "___ ihr Hunger? (haben)", "back": "Hattet. ihr adds -t." },
+        { "id": "a1-41.card.5", "de": "I was scared.", "back": "Ich hatte Angst. German HAS fear.", "wordId": "w.angst" },
+        { "id": "a1-41.card.6", "de": "How was the party?", "back": "Wie war die Party? Or just: Wie war's?", "wordId": "w.wie-wars" },
+        { "id": "a1-41.card.7", "de": "I had no time.", "back": "Ich hatte keine Zeit.", "wordId": "w.ich-hatte-keine-zeit" },
+        { "id": "a1-41.card.8", "de": "It was great.", "back": "Es war super.", "wordId": "w.es-war-super" }
+      ]
+    },
+    {
+      "id": "a1-41.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-41.mistake.1",
+          "when": "haben, not sein",
+          "setup": "Maya tells Lena how she felt at the beer garden, in English.",
+          "said": { "id": "a1-41.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich war Angst.", "en": "I was scared." },
+          "reply": { "id": "a1-41.mistake.1.reply", "who": "lena", "mood": "confused", "de": "Du warst Angst? Du hattest Angst, Maya!", "en": "You were fear? You HAD fear, Maya!" },
+          "fix": "German uses haben where English uses be for some states: Ich hatte Hunger, Ich hatte Angst, Ich hatte Glück. Copy the German, not the English."
+        },
+        {
+          "id": "a1-41.mistake.2",
+          "when": "er and hatte",
+          "setup": "Maya talks about Jonas's headache and adds the ihr ending.",
+          "said": { "id": "a1-41.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Er hattet Kopfschmerzen.", "en": "He had a headache." },
+          "reply": { "id": "a1-41.mistake.2.reply", "who": "lena", "mood": "confused", "de": "Hattet ist ihr, Maya. Er hatte.", "en": "Hattet is ihr, Maya. Er hatte." },
+          "fix": "-et is the ihr ending. er / sie / es has no ending in the past: Er hatte Kopfschmerzen."
+        },
+        {
+          "id": "a1-41.mistake.3",
+          "when": "The spelling of war",
+          "setup": "Maya adds a letter she thinks is missing.",
+          "said": { "id": "a1-41.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Gestern ware ich müde.", "en": "Yesterday I was tired." },
+          "reply": { "id": "a1-41.mistake.3.reply", "who": "lena", "mood": "confused", "de": "Ware? Ich war, ohne e. Gestern war ich müde.", "en": "Ware? Ich war, without an e. Gestern war ich müde." },
+          "fix": "It's ich war, not ich ware. And never ich hat or ich hatt."
+        }
+      ]
+    },
+    {
+      "id": "a1-41.s.fact",
+      "type": "fact",
+      "title": "Wie war's?",
+      "text": "Wie war's? (How was it?) is probably the most-asked question in German after every holiday, party and date. Answer with Es war toll / super / okay / eine Katastrophe! and you can hold your own in any Monday-morning office chat. And ihr wart (you were) looks like the English word \"wart\": enjoy that, and you'll never forget it."
+    },
+    {
+      "id": "a1-41.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-41.q1",
+          "q": "Ich ___ gestern im Kino. (sein)",
+          "accept": ["war"],
+          "why": "war. ich and er / sie / es share war."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-41.q2",
+          "q": "Du ___ keine Zeit. (haben)",
+          "accept": ["hattest"],
+          "why": "hattest. du adds -st."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-41.q3",
+          "q": "Wir ___ letzte Woche in Köln. (sein)",
+          "accept": ["waren"],
+          "why": "waren."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-41.q4",
+          "q": "___ ihr Hunger? (haben)",
+          "accept": ["Hattet"],
+          "why": "Hattet. ihr adds -t; a question, so the verb is first."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-41.q5",
+          "q": "Translate: \"How was the party?\"",
+          "accept": ["Wie war die Party?"],
+          "why": "Wie war die Party? die Party is singular, so war."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-41.q6",
+          "q": "Translate: \"I was scared.\" (use haben)",
+          "accept": ["Ich hatte Angst."],
+          "why": "Ich hatte Angst. German has fear."
+        },
+        {
+          "kind": "order",
+          "id": "a1-41.q7",
+          "q": "Put in V2 order, starting with Gestern.",
+          "tokens": ["gestern", "müde", "war", "ich"],
+          "answer": [0, 2, 3, 1],
+          "why": "Gestern war ich müde. Time first, verb second, subject third."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-41.q8",
+          "q": "Correct the mistake: Er hattet Kopfschmerzen.",
+          "accept": ["Er hatte Kopfschmerzen."],
+          "why": "Er hatte Kopfschmerzen. -et is the ihr ending; er has no ending in the past."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn just three sentences by heart: Ich war müde. Ich hatte keine Zeit. Es war super. Then build out from them.",
+      "revisit": "a1-41.s.table"
+    },
+    {
+      "min": 4,
+      "text": "If 1 to 4 or 8 went wrong, recite both tables out loud three times. If 7, revisit V2 in Lesson 10.",
+      "revisit": "a1-41.s.pattern"
+    },
+    {
+      "min": 7,
+      "text": "You can tell stories already. Try Lena's question on a friend: Wie war dein Wochenende?"
+    }
+  ],
+  "task": {
+    "text": "Send someone a three-sentence voice message about your last weekend.",
+    "checklist": ["Where you were", "What you had", "How it was"]
+  }
+}

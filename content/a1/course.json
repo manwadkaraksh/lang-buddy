@@ -89,8 +89,17 @@
       "title": "Routines, Commands and Directions",
       "subtitle": "Your day, the way and the U-Bahn",
       "description": "Follow a normal weekday, ask the way, ride the U-Bahn and call in sick. By the end you can describe your day, give and follow directions and use transport.",
-      "task": "Plan a trip across town in German.",
-      "lessonIds": []
+      "task": "Plan a Saturday in German for a friend visiting your town: when you get up, what you buy, how you get to three places, and one imperative tip. Then write two sentences about last Saturday.",
+      "lessonIds": [
+        "a1-37",
+        "a1-38",
+        "a1-e1",
+        "a1-39",
+        "a1-40",
+        "a1-41",
+        "a1-42",
+        "a1-43"
+      ]
     },
     {
       "id": "a1-m7",

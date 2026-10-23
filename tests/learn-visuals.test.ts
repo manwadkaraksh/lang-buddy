@@ -61,8 +61,8 @@ describe("Backdrop", () => {
     expect(SCENE_LABELS.spaeti).toBe("Späti");
   });
 
-  it("has artwork for every scene except the U-Bahn", () => {
-    expect(BUILT_SCENES).toEqual(["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market"]);
+  it("has artwork for every scene", () => {
+    expect(BUILT_SCENES).toEqual(["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market", "ubahn", "bedroom"]);
   });
 
   it.each(Scene.options.flatMap((scene) => TimeOfDay.options.map((time) => [scene, time] as const)))("renders %s at %s", (scene, time) => {

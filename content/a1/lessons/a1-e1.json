@@ -1,0 +1,299 @@
+{
+  "id": "a1-e1",
+  "number": "E1",
+  "module": "a1-m6",
+  "title": "Bus, tram and U-Bahn",
+  "goal": "Use public transport confidently: tickets, changes, announcements and delays.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya described her weekday.",
+    "teaser": "Maya's first yoga class in German."
+  },
+  "words": [
+    { "id": "w.u-bahn", "de": "U-Bahn", "en": "underground", "pos": "noun", "article": "die", "plural": "U-Bahnen" },
+    { "id": "w.s-bahn", "de": "S-Bahn", "en": "city train", "pos": "noun", "article": "die", "plural": "S-Bahnen" },
+    { "id": "w.tram", "de": "Tram", "en": "tram", "pos": "noun", "article": "die", "plural": "Trams" },
+    { "id": "w.zug", "de": "Zug", "en": "train", "pos": "noun", "article": "der", "plural": "Züge" },
+    { "id": "w.fahrkarte", "de": "Fahrkarte", "en": "ticket", "pos": "noun", "article": "die", "plural": "Fahrkarten" },
+    { "id": "w.einzelfahrschein", "de": "Einzelfahrschein", "en": "single ticket", "pos": "noun", "article": "der", "plural": "Einzelfahrscheine" },
+    { "id": "w.tageskarte", "de": "Tageskarte", "en": "day ticket", "pos": "noun", "article": "die", "plural": "Tageskarten" },
+    { "id": "w.monatskarte", "de": "Monatskarte", "en": "monthly ticket", "pos": "noun", "article": "die", "plural": "Monatskarten" },
+    { "id": "w.deutschlandticket", "de": "Deutschlandticket", "en": "monthly subscription for local transport across Germany", "pos": "noun", "article": "das", "plural": "Deutschlandtickets" },
+    { "id": "w.automat", "de": "Automat", "en": "ticket machine", "pos": "noun", "article": "der", "plural": "Automaten" },
+    { "id": "w.entwerten", "de": "entwerten", "en": "to validate (stamp) a ticket", "pos": "verb", "thirdPerson": "entwertet" },
+    { "id": "w.kontrolle", "de": "Kontrolle", "en": "ticket inspection", "pos": "noun", "article": "die", "plural": "Kontrollen" },
+    { "id": "w.schwarzfahren", "de": "schwarzfahren", "en": "to ride without a ticket", "pos": "verb", "thirdPerson": "fährt schwarz" },
+    { "id": "w.verspaetung", "de": "Verspätung", "en": "delay", "pos": "noun", "article": "die", "plural": "Verspätungen" },
+    { "id": "w.station", "de": "Station", "en": "stop, station", "pos": "noun", "article": "die", "plural": "Stationen" },
+    { "id": "w.linie", "de": "Linie", "en": "line", "pos": "noun", "article": "die", "plural": "Linien" },
+    { "id": "w.hauptbahnhof", "de": "Hauptbahnhof", "en": "main station", "pos": "noun", "article": "der", "plural": "Hauptbahnhöfe" },
+    { "id": "w.flughafen", "de": "Flughafen", "en": "airport", "pos": "noun", "article": "der", "plural": "Flughäfen" },
+    { "id": "w.zu-fuss", "de": "zu Fuß", "en": "on foot", "pos": "phrase" },
+    { "id": "w.einsteigen", "de": "einsteigen", "en": "to get on", "pos": "verb", "thirdPerson": "steigt ein" },
+    { "id": "w.aussteigen", "de": "aussteigen", "en": "to get off", "pos": "verb", "thirdPerson": "steigt aus" },
+    { "id": "w.umsteigen", "de": "umsteigen", "en": "to change (trains)", "pos": "verb", "thirdPerson": "steigt um" },
+    { "id": "w.naechste-station", "de": "Nächste Station", "en": "Next stop", "pos": "phrase" },
+    { "id": "w.ausstieg-links", "de": "Ausstieg links", "en": "Exit on the left", "pos": "phrase" },
+    { "id": "w.zurueckbleiben-bitte", "de": "Zurückbleiben, bitte!", "en": "Stand back, please!", "pos": "phrase" },
+    { "id": "w.der-zug-faellt-aus", "de": "Der Zug fällt aus.", "en": "The train is cancelled.", "pos": "phrase" },
+    { "id": "w.schienenersatzverkehr", "de": "Schienenersatzverkehr", "en": "replacement bus service", "pos": "noun", "article": "der" },
+    { "id": "w.wo-muss-ich-aussteigen", "de": "Wo muss ich aussteigen?", "en": "Where do I have to get off?", "pos": "phrase" }
+  ],
+  "steps": [
+    {
+      "id": "a1-e1.s.scene",
+      "type": "dialogue",
+      "title": "Maya's first ticket inspection",
+      "caption": "Two moments on the U-Bahn: the inspection, then the announcement and a question to a stranger.",
+      "moments": [
+        {
+          "id": "a1-e1.scene.m1",
+          "scene": "ubahn",
+          "time": "morning",
+          "place": "Ticket inspection · 8:30",
+          "lines": [
+            { "id": "a1-e1.scene.m1.1", "who": "extra", "name": "Inspector", "look": 0, "mood": "neutral", "de": "Guten Tag, die Fahrkarten, bitte!", "en": "Hello, tickets please!" },
+            { "id": "a1-e1.scene.m1.2", "who": "maya", "mood": "neutral", "de": "Hier, mein Deutschlandticket.", "en": "Here, my Deutschlandticket." },
+            { "id": "a1-e1.scene.m1.3", "who": "extra", "name": "Inspector", "look": 0, "mood": "neutral", "de": "Danke. Und Ihr Ausweis?", "en": "Thanks. And your ID?" },
+            { "id": "a1-e1.scene.m1.4", "who": "maya", "mood": "confused", "de": "Moment ... hier.", "en": "One moment ... here." },
+            { "id": "a1-e1.scene.m1.5", "who": "extra", "name": "Inspector", "look": 0, "mood": "happy", "de": "Alles gut. Gute Fahrt!", "en": "All good. Have a good journey!" }
+          ],
+          "collects": ["w.fahrkarte", "w.deutschlandticket", "w.kontrolle"]
+        },
+        {
+          "id": "a1-e1.scene.m2",
+          "scene": "ubahn",
+          "time": "morning",
+          "place": "Alexanderplatz · 8:45",
+          "lines": [
+            { "id": "a1-e1.scene.m2.1", "who": "narrator", "stage": "(announcement)", "de": "Nächste Station: Alexanderplatz. Ausstieg links.", "en": "Next stop: Alexanderplatz. Exit on the left." },
+            { "id": "a1-e1.scene.m2.2", "who": "maya", "mood": "confused", "stage": "(to a stranger)", "de": "Entschuldigung, wo muss ich in die U2 umsteigen?", "en": "Excuse me, where do I change to the U2?" },
+            { "id": "a1-e1.scene.m2.3", "who": "extra", "name": "Stranger", "look": 2, "mood": "happy", "de": "Hier, am Alex. Folgen Sie einfach den Schildern.", "en": "Here, at Alex. Just follow the signs." }
+          ],
+          "collects": ["w.naechste-station", "w.ausstieg-links", "w.umsteigen"]
+        }
+      ]
+    },
+    {
+      "id": "a1-e1.s.transport",
+      "type": "explore",
+      "title": "Transport with mit + dative",
+      "intro": "You met mit + dative in Lesson 32.",
+      "body": {
+        "widget": "table",
+        "columns": ["Transport", "With mit"],
+        "rows": [
+          ["der Bus", "mit dem Bus"],
+          ["die U-Bahn (underground)", "mit der U-Bahn"],
+          ["die S-Bahn (city train)", "mit der S-Bahn"],
+          ["die Tram / Straßenbahn", "mit der Tram"],
+          ["der Zug", "mit dem Zug"],
+          ["das Fahrrad", "mit dem Fahrrad"],
+          ["das Auto", "mit dem Auto"],
+          ["zu Fuß", "on foot (no mit!)"]
+        ],
+        "deColumns": [0, 1]
+      }
+    },
+    {
+      "id": "a1-e1.s.tickets",
+      "type": "explore",
+      "title": "Tickets",
+      "body": {
+        "widget": "table",
+        "columns": ["German", "English"],
+        "rows": [
+          ["die Fahrkarte / das Ticket", "ticket"],
+          ["der Einzelfahrschein", "single ticket"],
+          ["die Tageskarte", "day ticket"],
+          ["die Monatskarte", "monthly ticket"],
+          ["das Deutschlandticket", "monthly subscription for local transport across Germany"],
+          ["der Automat", "ticket machine"],
+          ["entwerten", "to validate (stamp) a paper ticket"],
+          ["die Kontrolle / der Kontrolleur", "ticket inspection / inspector"],
+          ["schwarzfahren", "to ride without a ticket"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-e1.s.moving",
+      "type": "explore",
+      "title": "Moving around and asking for help",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-e1.move.separable", "label": "Separable verbs from Lesson 37", "de": "Ich steige am Alexanderplatz ein.", "detail": "Ich steige am Alexanderplatz ein. (I get on at Alexanderplatz.) Wo muss ich aussteigen? (Where do I get off?) Ich steige in Friedrichstraße um. (I change at Friedrichstraße.) Der Bus fährt alle zehn Minuten. (The bus runs every ten minutes.)" },
+          { "id": "a1-e1.move.help", "label": "Asking for help", "de": "Welche Linie fährt zum Hauptbahnhof?", "detail": "Welche Linie fährt zum Hauptbahnhof? (Which line goes to the main station?) Fährt dieser Bus zum Flughafen? (Does this bus go to the airport?) Wie viele Stationen sind es noch? (How many more stops?)" }
+        ]
+      }
+    },
+    {
+      "id": "a1-e1.s.announcements",
+      "type": "explore",
+      "title": "Announcements you will hear",
+      "body": {
+        "widget": "table",
+        "columns": ["Announcement", "Meaning"],
+        "rows": [
+          ["Nächste Station / Nächster Halt: ...", "Next stop: ..."],
+          ["Ausstieg links / rechts", "Exit on the left / right"],
+          ["Zurückbleiben, bitte!", "Stand back, please! (doors closing, Berlin U-Bahn)"],
+          ["Der Zug hat zehn Minuten Verspätung.", "The train is ten minutes late."],
+          ["Der Zug fällt heute aus.", "The train is cancelled today."],
+          ["Gleiswechsel: Abfahrt heute von Gleis 5.", "Platform change: departs from platform 5 today."],
+          ["Schienenersatzverkehr (SEV)", "Replacement bus service"],
+          ["Bitte alle aussteigen.", "Everyone off, please. (end of line)"]
+        ],
+        "deColumns": [0]
+      }
+    },
+    {
+      "id": "a1-e1.s.cards",
+      "type": "flipCards",
+      "title": "Train and tram words",
+      "prompt": "Think of the meaning, then tap the card to check.",
+      "cards": [
+        { "id": "a1-e1.card.1", "de": "by tram", "back": "mit der Tram (or mit der Straßenbahn).", "wordId": "w.tram" },
+        { "id": "a1-e1.card.2", "de": "Der Zug fällt aus.", "back": "The train is cancelled.", "wordId": "w.der-zug-faellt-aus" },
+        { "id": "a1-e1.card.3", "de": "Verspätung", "back": "Delay. Der Zug hat zehn Minuten Verspätung.", "wordId": "w.verspaetung" },
+        { "id": "a1-e1.card.4", "de": "Schienenersatzverkehr", "back": "A replacement bus service (SEV).", "wordId": "w.schienenersatzverkehr" },
+        { "id": "a1-e1.card.5", "de": "Ausstieg rechts", "back": "Exit on the right: get off on the right side.", "wordId": "w.ausstieg-links" },
+        { "id": "a1-e1.card.6", "de": "Wo muss ich aussteigen?", "back": "Where do I have to get off?", "wordId": "w.wo-muss-ich-aussteigen" },
+        { "id": "a1-e1.card.7", "de": "entwerten", "back": "To validate (stamp) a paper ticket before you ride.", "wordId": "w.entwerten" },
+        { "id": "a1-e1.card.8", "de": "schwarzfahren", "back": "To ride without a ticket. Not a good idea: expect a fine.", "wordId": "w.schwarzfahren" }
+      ]
+    },
+    {
+      "id": "a1-e1.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-e1.mistake.1",
+          "when": "Paper tickets",
+          "setup": "Maya shows a paper single ticket she has not stamped.",
+          "said": { "id": "a1-e1.mistake.1.said", "who": "maya", "mood": "neutral", "de": "Ich habe ein Ticket. Das reicht doch, oder?", "en": "I have a ticket. That's enough, isn't it?" },
+          "reply": { "id": "a1-e1.mistake.1.reply", "who": "extra", "name": "Inspector", "look": 0, "mood": "neutral", "de": "Nicht entwertet? Dann zählt es als kein Ticket.", "en": "Not validated? Then it counts as no ticket." },
+          "fix": "In many cities, paper single tickets must be stamped (entwerten) before you ride. An unstamped ticket counts as no ticket."
+        },
+        {
+          "id": "a1-e1.mistake.2",
+          "when": "Riding without a ticket",
+          "setup": "Maya is tempted on a short hop.",
+          "said": { "id": "a1-e1.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Ich fahre schwarz, nur eine Station.", "en": "I'm riding without a ticket, just one stop." },
+          "reply": { "id": "a1-e1.mistake.2.reply", "who": "extra", "name": "Inspector", "look": 0, "mood": "neutral", "de": "Nur eine Station? Das kostet sechzig Euro.", "en": "Just one stop? That costs sixty euros." },
+          "fix": "Riding without a valid ticket usually costs a fine of around 60 euros, and inspectors are often in plain clothes."
+        },
+        {
+          "id": "a1-e1.mistake.3",
+          "when": "On foot",
+          "setup": "Maya says how she gets to work, and adds mit.",
+          "said": { "id": "a1-e1.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ich gehe mit dem Fuß zur Arbeit.", "en": "I go to work on foot." },
+          "reply": { "id": "a1-e1.mistake.3.reply", "who": "extra", "name": "Stranger", "look": 2, "mood": "confused", "de": "Mit dem Fuß? Man geht zu Fuß!", "en": "With the foot? One goes zu Fuß!" },
+          "fix": "zu Fuß means on foot, with no mit: Ich gehe zu Fuß zur Arbeit."
+        }
+      ]
+    },
+    {
+      "id": "a1-e1.s.fact",
+      "type": "fact",
+      "title": "Zurückbleiben, bitte!",
+      "text": "Berlin's famous Zurückbleiben, bitte! announcement is so iconic it's printed on T-shirts and souvenir mugs."
+    },
+    {
+      "id": "a1-e1.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-e1.q1",
+          "q": "How do you say \"by tram\"?",
+          "accept": ["mit der Tram", "mit der Straßenbahn"],
+          "why": "mit der Tram (or mit der Straßenbahn)."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e1.q2",
+          "q": "What does Der Zug fällt aus mean?",
+          "options": ["The train is cancelled", "The train is late", "The train is full", "The train leaves from platform 5"],
+          "answer": 0,
+          "why": "The train is cancelled."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e1.q3",
+          "q": "Ask \"Where do I have to get off?\"",
+          "accept": ["Wo muss ich aussteigen?"],
+          "why": "Wo muss ich aussteigen?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e1.q4",
+          "q": "What is Schienenersatzverkehr?",
+          "options": ["A replacement bus service", "A rail strike", "A ticket machine", "A night train"],
+          "answer": 0,
+          "why": "A replacement bus service."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e1.q5",
+          "q": "You hear Ausstieg rechts. What do you do?",
+          "options": ["Get off on the right side", "Get on at the right door", "Stand on the right", "Show your ticket on the right"],
+          "answer": 0,
+          "why": "Get off on the right side."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e1.q6",
+          "q": "Fill in both gaps: Ich ___ am Hauptbahnhof ___. (umsteigen)",
+          "accept": ["steige um", "steige ... um"],
+          "why": "steige ... um."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e1.q7",
+          "q": "Ask \"Does this bus go to the airport?\"",
+          "accept": ["Fährt dieser Bus zum Flughafen?"],
+          "why": "Fährt dieser Bus zum Flughafen?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e1.q8",
+          "q": "What does schwarzfahren mean, and is it a good idea?",
+          "options": [
+            "Riding without a ticket; no, expect a fine",
+            "Riding at night; yes, it's cheaper",
+            "Riding without a ticket; yes, it's common",
+            "Riding a black bus; yes, it's fun"
+          ],
+          "answer": 0,
+          "why": "Riding without a ticket. No: expect a fine."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn the three most vital: Verspätung, fällt aus, umsteigen.",
+      "revisit": "a1-e1.s.announcements"
+    },
+    {
+      "min": 4,
+      "text": "Wrong on 2, 4 or 5? Learn the announcements table. Your ears matter more than your mouth here. Wrong on 3 or 6? Review separable verbs.",
+      "revisit": "a1-e1.s.moving"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for any German transport network."
+    }
+  ],
+  "task": {
+    "text": "Ride somewhere new and listen for three announcements you can now understand.",
+    "checklist": ["Ride somewhere new", "Understand three announcements"]
+  }
+}

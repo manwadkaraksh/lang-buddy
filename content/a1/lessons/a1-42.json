@@ -1,0 +1,645 @@
+{
+  "id": "a1-42",
+  "number": "42",
+  "module": "a1-m6",
+  "title": "Understand, forget, pay",
+  "goal": "Recognise verbs whose prefix never splits off, and stop mixing them up with separable ones.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya said where she had been.",
+    "teaser": "Maya calls her boss on Monday morning."
+  },
+  "words": [
+    {
+      "id": "w.bezahlen",
+      "de": "bezahlen",
+      "en": "to pay",
+      "pos": "verb",
+      "thirdPerson": "bezahlt"
+    },
+    {
+      "id": "w.besuchen",
+      "de": "besuchen",
+      "en": "to visit",
+      "pos": "verb",
+      "thirdPerson": "besucht"
+    },
+    {
+      "id": "w.bekommen",
+      "de": "bekommen",
+      "en": "to get, receive",
+      "pos": "verb",
+      "thirdPerson": "bekommt"
+    },
+    {
+      "id": "w.verstehen",
+      "de": "verstehen",
+      "en": "to understand",
+      "pos": "verb",
+      "thirdPerson": "versteht"
+    },
+    {
+      "id": "w.vergessen",
+      "de": "vergessen",
+      "en": "to forget",
+      "pos": "verb",
+      "thirdPerson": "vergisst"
+    },
+    {
+      "id": "w.verkaufen",
+      "de": "verkaufen",
+      "en": "to sell",
+      "pos": "verb",
+      "thirdPerson": "verkauft"
+    },
+    {
+      "id": "w.erklaeren",
+      "de": "erklären",
+      "en": "to explain",
+      "pos": "verb",
+      "thirdPerson": "erklärt"
+    },
+    {
+      "id": "w.erzaehlen",
+      "de": "erzählen",
+      "en": "to tell (a story)",
+      "pos": "verb",
+      "thirdPerson": "erzählt"
+    },
+    {
+      "id": "w.empfehlen",
+      "de": "empfehlen",
+      "en": "to recommend",
+      "pos": "verb",
+      "thirdPerson": "empfiehlt"
+    },
+    {
+      "id": "w.gefallen",
+      "de": "gefallen",
+      "en": "to please (like)",
+      "pos": "verb",
+      "thirdPerson": "gefällt"
+    },
+    {
+      "id": "w.zerstoeren",
+      "de": "zerstören",
+      "en": "to destroy",
+      "pos": "verb",
+      "thirdPerson": "zerstört"
+    },
+    {
+      "id": "w.entschuldigen",
+      "de": "entschuldigen",
+      "en": "to excuse",
+      "pos": "verb",
+      "thirdPerson": "entschuldigt"
+    },
+    {
+      "id": "w.missverstehen",
+      "de": "missverstehen",
+      "en": "to misunderstand",
+      "pos": "verb",
+      "thirdPerson": "missversteht"
+    },
+    {
+      "id": "w.bargeld",
+      "de": "Bargeld",
+      "en": "cash",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.eistee",
+      "de": "Eistee",
+      "en": "iced tea",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Eistees"
+    },
+    {
+      "id": "w.ich-verstehe-nur-bahnhof",
+      "de": "Ich verstehe nur Bahnhof.",
+      "en": "I don't understand a thing.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.aufstehen",
+      "de": "aufstehen",
+      "en": "to get up",
+      "pos": "verb",
+      "thirdPerson": "steht auf"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-42.s.scene",
+      "type": "dialogue",
+      "title": "Herr Öztürk explains the Späti rules",
+      "caption": "bezahlst, vergesse, empfehle, verstehe, erkläre, bekomme: the prefix never moves.",
+      "moments": [
+        {
+          "id": "a1-42.scene.m1",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "Paying · 17:00",
+          "lines": [
+            {
+              "id": "a1-42.scene.m1.1",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Chefin! Du bezahlst heute mit Karte?",
+              "en": "Boss! You're paying by card today?"
+            },
+            {
+              "id": "a1-42.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ja. Ich vergesse immer mein Bargeld.",
+              "en": "Yes. I always forget my cash."
+            },
+            {
+              "id": "a1-42.scene.m1.3",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Kein Problem. Ich empfehle dir den neuen Eistee.",
+              "en": "No problem. I recommend the new iced tea."
+            }
+          ],
+          "collects": [
+            "w.bezahlen",
+            "w.vergessen",
+            "w.bargeld",
+            "w.empfehlen"
+          ]
+        },
+        {
+          "id": "a1-42.scene.m2",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "Explaining · 17:03",
+          "lines": [
+            {
+              "id": "a1-42.scene.m2.1",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Wie bitte? Ich verstehe \"empfehle\" nicht.",
+              "en": "Sorry? I don't understand \"empfehle\"."
+            },
+            {
+              "id": "a1-42.scene.m2.2",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Ich erkläre es: Ich sage, der Eistee ist gut. Probier ihn!",
+              "en": "I'll explain: I'm saying the iced tea is good. Try it!"
+            },
+            {
+              "id": "a1-42.scene.m2.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ah! Dann bekomme ich einen Eistee.",
+              "en": "Ah! Then I'll get an iced tea."
+            }
+          ],
+          "collects": [
+            "w.verstehen",
+            "w.erklaeren",
+            "w.bekommen",
+            "w.eistee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-42.s.prefixes",
+      "type": "explore",
+      "title": "Prefixes that stick",
+      "intro": "In Lesson 37 you met separable verbs: aufstehen → Ich stehe um 7 Uhr auf. The prefix flies to the end. Now meet their stubborn cousins: inseparable verbs. Their prefix is glued on forever.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-42.prefix.eight",
+            "label": "The eight glue prefixes",
+            "de": "be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+            "detail": "A silly sentence helps them stick: \"Ben Gets Eric's Very Zero Entry Empty Mission.\" Be-, ge-, er-, ver-, zer-, ent-, emp-, miss-."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-42.s.verbs-1",
+      "type": "explore",
+      "title": "Glued verbs (1 of 2)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Verb",
+          "English",
+          "Example"
+        ],
+        "rows": [
+          [
+            "bezahlen",
+            "to pay",
+            "Ich bezahle die Rechnung."
+          ],
+          [
+            "besuchen",
+            "to visit",
+            "Wir besuchen Oma."
+          ],
+          [
+            "bekommen",
+            "to get, receive",
+            "Ich bekomme ein Paket."
+          ],
+          [
+            "verstehen",
+            "to understand",
+            "Verstehst du das?"
+          ],
+          [
+            "vergessen",
+            "to forget",
+            "Ich vergesse alles!"
+          ],
+          [
+            "verkaufen",
+            "to sell",
+            "Er verkauft sein Fahrrad."
+          ],
+          [
+            "erklären",
+            "to explain",
+            "Kannst du das erklären?"
+          ]
+        ],
+        "deColumns": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-42.s.verbs-2",
+      "type": "explore",
+      "title": "Glued verbs (2 of 2)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Verb",
+          "English",
+          "Example"
+        ],
+        "rows": [
+          [
+            "erzählen",
+            "to tell (a story)",
+            "Erzähl mal!"
+          ],
+          [
+            "empfehlen",
+            "to recommend",
+            "Was empfehlen Sie?"
+          ],
+          [
+            "gefallen",
+            "to please (like)",
+            "Das gefällt mir."
+          ],
+          [
+            "zerstören",
+            "to destroy",
+            "Der Hund zerstört das Sofa."
+          ],
+          [
+            "entschuldigen",
+            "to excuse",
+            "Entschuldigen Sie!"
+          ],
+          [
+            "missverstehen",
+            "to misunderstand",
+            "Du missverstehst mich."
+          ]
+        ],
+        "deColumns": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-42.s.tell-apart",
+      "type": "explore",
+      "title": "How to tell them apart",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-42.apart.stress",
+            "label": "1. Stress",
+            "de": "AUFstehen · beZAHlen",
+            "detail": "Separable prefixes are stressed: AUFstehen, EINkaufen. Inseparable prefixes are never stressed: beZAHlen, verSTEhen. Say it out loud and your ear will know."
+          },
+          {
+            "id": "a1-42.apart.stay",
+            "label": "2. The prefix stays put in every sentence",
+            "de": "Ich bezahle.",
+            "detail": "Ich bezahle. Never Ich zahle be."
+          },
+          {
+            "id": "a1-42.apart.imperative",
+            "label": "3. Imperative too",
+            "de": "Vergiss das nicht!",
+            "detail": "Vergiss das nicht! Erklären Sie das bitte."
+          },
+          {
+            "id": "a1-42.apart.meaning",
+            "label": "4. Same root, different meaning",
+            "de": "stehen → aufstehen → verstehen",
+            "detail": "stehen (stand) → aufstehen (get up) → verstehen (understand). kaufen (buy) → einkaufen (go shopping) → verkaufen (sell). suchen (look for) → besuchen (visit)."
+          },
+          {
+            "id": "a1-42.apart.perfekt",
+            "label": "5. Preview for Module 7",
+            "de": "ich habe bezahlt",
+            "detail": "In the Perfekt, inseparable verbs get no ge-: ich habe bezahlt, not gebezahlt. Remember this now and Lesson 46 will be easy."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-42.s.good-to-know",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-42.more.bahnhof",
+            "label": "Ich verstehe nur Bahnhof",
+            "de": "Ich verstehe nur Bahnhof.",
+            "detail": "I don't understand a thing. Literally: I only understand \"station\"."
+          },
+          {
+            "id": "a1-42.more.bekommen",
+            "label": "Was bekommen Sie?",
+            "de": "Was bekommen Sie?",
+            "detail": "What can I get you? A waiter's classic."
+          },
+          {
+            "id": "a1-42.more.others",
+            "label": "Three more",
+            "de": "Vergiss deinen Schlüssel nicht!",
+            "detail": "Vergiss deinen Schlüssel nicht! (Don't forget your key!) Kannst du mir ein Restaurant empfehlen? (Can you recommend a restaurant?) Am Sonntag besuche ich Frau Schulz. (On Sunday I'm visiting Frau Schulz.)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-42.s.cards",
+      "type": "flipCards",
+      "title": "Glued or split?",
+      "prompt": "Decide, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-42.card.1",
+          "de": "aufstehen",
+          "back": "Separable. Ich stehe auf. AUF is stressed.",
+          "wordId": "w.aufstehen"
+        },
+        {
+          "id": "a1-42.card.2",
+          "de": "bezahlen",
+          "back": "Inseparable. Ich bezahle. be- is never stressed.",
+          "wordId": "w.bezahlen"
+        },
+        {
+          "id": "a1-42.card.3",
+          "de": "verstehen",
+          "back": "Inseparable. Ich verstehe das nicht.",
+          "wordId": "w.verstehen"
+        },
+        {
+          "id": "a1-42.card.4",
+          "de": "einkaufen",
+          "back": "Separable. Wir kaufen ein."
+        },
+        {
+          "id": "a1-42.card.5",
+          "de": "er + vergessen",
+          "back": "er vergisst. e → i still happens.",
+          "wordId": "w.vergessen"
+        },
+        {
+          "id": "a1-42.card.6",
+          "de": "Ich bekomme einen Kaffee.",
+          "back": "I'll have a coffee. bekommen = get, never become.",
+          "wordId": "w.bekommen"
+        },
+        {
+          "id": "a1-42.card.7",
+          "de": "Was empfehlen Sie?",
+          "back": "What do you recommend? (formal)",
+          "wordId": "w.empfehlen"
+        },
+        {
+          "id": "a1-42.card.8",
+          "de": "Ich verstehe nur Bahnhof.",
+          "back": "I don't understand a thing.",
+          "wordId": "w.ich-verstehe-nur-bahnhof"
+        }
+      ]
+    },
+    {
+      "id": "a1-42.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-42.mistake.1",
+          "when": "The prefix stays",
+          "setup": "Maya treats bezahlen like a separable verb.",
+          "said": {
+            "id": "a1-42.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich zahle die Rechnung be.",
+            "en": "I'll pay the bill."
+          },
+          "reply": {
+            "id": "a1-42.mistake.1.reply",
+            "who": "ozturk",
+            "mood": "confused",
+            "de": "Be? Das Be bleibt vorn: Ich bezahle.",
+            "en": "Be? The be- stays at the front: Ich bezahle."
+          },
+          "fix": "be- never separates: Ich bezahle die Rechnung."
+        },
+        {
+          "id": "a1-42.mistake.2",
+          "when": "Vowel changes",
+          "setup": "Maya forgets the vowel change in vergessen.",
+          "said": {
+            "id": "a1-42.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Du vergesst immer alles!",
+            "en": "You always forget everything!"
+          },
+          "reply": {
+            "id": "a1-42.mistake.2.reply",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Vergesst? Du vergisst, Chefin.",
+            "en": "Vergesst? You vergisst, boss."
+          },
+          "fix": "vergessen and empfehlen change their vowel: du vergisst, er vergisst; du empfiehlst, er empfiehlt."
+        },
+        {
+          "id": "a1-42.mistake.3",
+          "when": "bekommen is a false friend",
+          "setup": "Maya uses bekommen the way English uses \"become\".",
+          "said": {
+            "id": "a1-42.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich bekomme Lehrerin.",
+            "en": "I'm becoming a teacher."
+          },
+          "reply": {
+            "id": "a1-42.mistake.3.reply",
+            "who": "ozturk",
+            "mood": "confused",
+            "de": "Du bekommst eine Lehrerin? Wer ist es?",
+            "en": "You're getting a teacher? Who is it?"
+          },
+          "fix": "bekommen means to get, never to become. Ich bekomme einen Fisch in a restaurant is your order, not a transformation."
+        }
+      ]
+    },
+    {
+      "id": "a1-42.s.fact",
+      "type": "fact",
+      "title": "Only station",
+      "text": "Ich verstehe nur Bahnhof (\"I only understand station\") supposedly comes from World War I soldiers who could think of nothing but the train station that would take them home. Today it's what Germans say when a conversation goes completely over their heads."
+    },
+    {
+      "id": "a1-42.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a1-42.q1",
+          "q": "Which of these verbs is inseparable?",
+          "options": [
+            "aufstehen",
+            "bezahlen",
+            "einkaufen",
+            "anrufen"
+          ],
+          "answer": 1,
+          "why": "bezahlen. be- is a glue prefix; auf-, ein- and an- are separable."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-42.q2",
+          "q": "Fill in: Ich ___ das nicht. (verstehen)",
+          "accept": [
+            "verstehe"
+          ],
+          "why": "verstehe. Regular ich-form; the prefix stays."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-42.q3",
+          "q": "Translate: \"Can you explain that?\"",
+          "accept": [
+            "Kannst du das erklären?",
+            "Können Sie das erklären?"
+          ],
+          "why": "Kannst du das erklären? The infinitive goes to the end, prefix included."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-42.q4",
+          "q": "Fill in: Er ___ immer seinen Schlüssel. (vergessen)",
+          "accept": [
+            "vergisst"
+          ],
+          "why": "vergisst. e → i for er / sie / es."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-42.q5",
+          "q": "What does Ich bekomme einen Kaffee mean?",
+          "options": [
+            "I'll have a coffee",
+            "I'm becoming a coffee",
+            "I'm buying a coffee shop",
+            "I'm making coffee"
+          ],
+          "answer": 0,
+          "why": "I'll have a coffee (I get a coffee). Not \"I become a coffee\"."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-42.q6",
+          "q": "Correct the mistake: Ich zahle die Rechnung be.",
+          "accept": [
+            "Ich bezahle die Rechnung."
+          ],
+          "why": "Ich bezahle die Rechnung. be- never separates."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-42.q7",
+          "q": "Which syllable is stressed in besuchen?",
+          "options": [
+            "be-SU-chen",
+            "BE-su-chen"
+          ],
+          "answer": 0,
+          "why": "be-SU-chen. Inseparable prefixes are unstressed."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-42.q8",
+          "q": "Translate: \"What do you recommend?\" (formal)",
+          "accept": [
+            "Was empfehlen Sie?"
+          ],
+          "why": "Was empfehlen Sie? The Sie-form is the infinitive form."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Say each verb in the big table out loud with the stress marked, then redo the quiz.",
+      "revisit": "a1-42.s.verbs-1"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 6 or 7 went wrong, reread the five-point \"how to tell them apart\" list. If 4 or 5, look at Watch out.",
+      "revisit": "a1-42.s.tell-apart"
+    },
+    {
+      "min": 7,
+      "text": "Your prefix radar works. Bonus: tell someone Ich verstehe nur Bahnhof today."
+    }
+  ],
+  "task": {
+    "text": "At a café or bakery, ask Was empfehlen Sie? and pay with Ich bezahle mit Karte.",
+    "checklist": [
+      "Ask Was empfehlen Sie?",
+      "Say Ich bezahle mit Karte"
+    ]
+  }
+}

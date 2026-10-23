@@ -1,0 +1,804 @@
+{
+  "id": "a1-46",
+  "number": "46",
+  "module": "a1-m7",
+  "title": "Where does ge- go? (Perfekt, part 3)",
+  "goal": "Build participles for separable, inseparable and -ieren verbs, the three groups that break the ge- rule.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Jonas explained his 4 am.",
+    "teaser": "Frau Schulz shows her holiday photos."
+  },
+  "words": [
+    {
+      "id": "w.ich-habe-das-nicht-verstanden",
+      "de": "Ich habe das nicht verstanden.",
+      "en": "I didn't understand that.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.koennen-sie-das-erklaeren",
+      "de": "Können Sie das bitte erklären?",
+      "en": "Could you explain that, please?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.miete",
+      "de": "Miete",
+      "en": "rent",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mieten"
+    },
+    {
+      "id": "w.deutschkurs",
+      "de": "Deutschkurs",
+      "en": "German course",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Deutschkurse"
+    },
+    {
+      "id": "w.lehrer",
+      "de": "Lehrer",
+      "en": "teacher (m)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Lehrer"
+    },
+    {
+      "id": "w.rechnung",
+      "de": "Rechnung",
+      "en": "bill",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Rechnungen"
+    },
+    {
+      "id": "w.anstrengend",
+      "de": "anstrengend",
+      "en": "exhausting",
+      "pos": "adj"
+    },
+    {
+      "id": "w.aufstehen",
+      "de": "aufstehen",
+      "en": "to get up",
+      "pos": "verb",
+      "thirdPerson": "steht auf"
+    },
+    {
+      "id": "w.einkaufen",
+      "de": "einkaufen",
+      "en": "to do the shopping",
+      "pos": "verb",
+      "thirdPerson": "kauft ein"
+    },
+    {
+      "id": "w.anrufen",
+      "de": "anrufen",
+      "en": "to call (phone)",
+      "pos": "verb",
+      "thirdPerson": "ruft an"
+    },
+    {
+      "id": "w.aufraeumen",
+      "de": "aufräumen",
+      "en": "to tidy up",
+      "pos": "verb",
+      "thirdPerson": "räumt auf"
+    },
+    {
+      "id": "w.mitbringen",
+      "de": "mitbringen",
+      "en": "to bring along",
+      "pos": "verb",
+      "thirdPerson": "bringt mit"
+    },
+    {
+      "id": "w.fernsehen",
+      "de": "fernsehen",
+      "en": "to watch TV",
+      "pos": "verb",
+      "thirdPerson": "sieht fern"
+    },
+    {
+      "id": "w.abfahren",
+      "de": "abfahren",
+      "en": "to depart",
+      "pos": "verb",
+      "thirdPerson": "fährt ab"
+    },
+    {
+      "id": "w.bezahlen",
+      "de": "bezahlen",
+      "en": "to pay",
+      "pos": "verb",
+      "thirdPerson": "bezahlt"
+    },
+    {
+      "id": "w.besuchen",
+      "de": "besuchen",
+      "en": "to visit",
+      "pos": "verb",
+      "thirdPerson": "besucht"
+    },
+    {
+      "id": "w.bekommen",
+      "de": "bekommen",
+      "en": "to get, receive",
+      "pos": "verb",
+      "thirdPerson": "bekommt"
+    },
+    {
+      "id": "w.verstehen",
+      "de": "verstehen",
+      "en": "to understand",
+      "pos": "verb",
+      "thirdPerson": "versteht"
+    },
+    {
+      "id": "w.vergessen",
+      "de": "vergessen",
+      "en": "to forget",
+      "pos": "verb",
+      "thirdPerson": "vergisst"
+    },
+    {
+      "id": "w.erklaeren",
+      "de": "erklären",
+      "en": "to explain",
+      "pos": "verb",
+      "thirdPerson": "erklärt"
+    },
+    {
+      "id": "w.erzaehlen",
+      "de": "erzählen",
+      "en": "to tell (a story)",
+      "pos": "verb",
+      "thirdPerson": "erzählt"
+    },
+    {
+      "id": "w.gefallen",
+      "de": "gefallen",
+      "en": "to please (like)",
+      "pos": "verb",
+      "thirdPerson": "gefällt"
+    },
+    {
+      "id": "w.telefonieren",
+      "de": "telefonieren",
+      "en": "to be on the phone",
+      "pos": "verb",
+      "thirdPerson": "telefoniert"
+    },
+    {
+      "id": "w.studieren",
+      "de": "studieren",
+      "en": "to study (at university)",
+      "pos": "verb",
+      "thirdPerson": "studiert"
+    },
+    {
+      "id": "w.reparieren",
+      "de": "reparieren",
+      "en": "to repair",
+      "pos": "verb",
+      "thirdPerson": "repariert"
+    },
+    {
+      "id": "w.fotografieren",
+      "de": "fotografieren",
+      "en": "to take photos",
+      "pos": "verb",
+      "thirdPerson": "fotografiert"
+    },
+    {
+      "id": "w.organisieren",
+      "de": "organisieren",
+      "en": "to organise",
+      "pos": "verb",
+      "thirdPerson": "organisiert"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-46.s.scene",
+      "type": "dialogue",
+      "title": "Maya's busy Tuesday, told to Sophie",
+      "caption": "Sophie phones from London, and she is practising her German. Watch where ge- goes.",
+      "moments": [
+        {
+          "id": "a1-46.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Tuesday evening · The call",
+          "lines": [
+            {
+              "id": "a1-46.scene.m1.1",
+              "who": "sophie",
+              "mood": "happy",
+              "stage": "(on the phone)",
+              "de": "Und, was hast du heute gemacht?",
+              "en": "So, what did you do today?"
+            },
+            {
+              "id": "a1-46.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(on the phone)",
+              "de": "Ich bin um sechs aufgestanden.",
+              "en": "I got up at six."
+            },
+            {
+              "id": "a1-46.scene.m1.3",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(on the phone)",
+              "de": "Dann habe ich eingekauft und die Miete bezahlt.",
+              "en": "Then I went shopping and paid the rent."
+            },
+            {
+              "id": "a1-46.scene.m1.4",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(on the phone)",
+              "de": "Im Büro habe ich drei Stunden telefoniert.",
+              "en": "At the office I was on the phone for three hours."
+            }
+          ],
+          "collects": [
+            "w.aufstehen",
+            "w.einkaufen",
+            "w.miete",
+            "w.bezahlen",
+            "w.telefonieren"
+          ]
+        },
+        {
+          "id": "a1-46.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The German class",
+          "lines": [
+            {
+              "id": "a1-46.scene.m2.1",
+              "who": "sophie",
+              "mood": "neutral",
+              "stage": "(on the phone)",
+              "de": "Klingt anstrengend.",
+              "en": "Sounds exhausting."
+            },
+            {
+              "id": "a1-46.scene.m2.2",
+              "who": "maya",
+              "mood": "confused",
+              "stage": "(on the phone)",
+              "de": "Und ich habe meinen Deutschkurs vergessen!",
+              "en": "And I forgot my German class!"
+            },
+            {
+              "id": "a1-46.scene.m2.3",
+              "who": "sophie",
+              "mood": "surprised",
+              "stage": "(on the phone)",
+              "de": "Maya!",
+              "en": "Maya!"
+            },
+            {
+              "id": "a1-46.scene.m2.4",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(on the phone)",
+              "de": "Keine Sorge, ich habe den Lehrer angerufen. Er hat gesagt: kein Problem.",
+              "en": "Don't worry, I called the teacher. He said: no problem."
+            }
+          ],
+          "collects": [
+            "w.anstrengend",
+            "w.deutschkurs",
+            "w.vergessen",
+            "w.lehrer",
+            "w.anrufen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-46.s.sep",
+      "type": "explore",
+      "title": "Group 1: separable verbs, ge- in the middle",
+      "intro": "The prefix stays at the front, then ge-, then the rest. Memory hook: ge- is a sandwich filling between prefix and verb: auf + ge + standen.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Infinitive",
+          "Participle"
+        ],
+        "rows": [
+          [
+            "einkaufen",
+            "eingekauft"
+          ],
+          [
+            "aufstehen",
+            "aufgestanden"
+          ],
+          [
+            "anrufen",
+            "angerufen"
+          ],
+          [
+            "aufräumen",
+            "aufgeräumt"
+          ],
+          [
+            "mitbringen",
+            "mitgebracht"
+          ],
+          [
+            "fernsehen",
+            "ferngesehen"
+          ],
+          [
+            "abfahren",
+            "abgefahren"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-46.s.insep",
+      "type": "explore",
+      "title": "Group 2: inseparable verbs, no ge- at all",
+      "intro": "Remember the glue prefixes from Lesson 42 (be-, ge-, er-, ver-, zer-, ent-, emp-, miss-)? There is no room for another ge-.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Infinitive",
+          "Participle"
+        ],
+        "rows": [
+          [
+            "bezahlen",
+            "bezahlt"
+          ],
+          [
+            "besuchen",
+            "besucht"
+          ],
+          [
+            "bekommen",
+            "bekommen"
+          ],
+          [
+            "verstehen",
+            "verstanden"
+          ],
+          [
+            "vergessen",
+            "vergessen"
+          ],
+          [
+            "erklären",
+            "erklärt"
+          ],
+          [
+            "erzählen",
+            "erzählt"
+          ],
+          [
+            "gefallen",
+            "gefallen"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-46.s.ieren",
+      "type": "explore",
+      "title": "Group 3: -ieren verbs, no ge-, ending -t",
+      "intro": "These are mostly international words, so they're a gift.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Infinitive",
+          "Participle"
+        ],
+        "rows": [
+          [
+            "telefonieren",
+            "telefoniert"
+          ],
+          [
+            "studieren",
+            "studiert"
+          ],
+          [
+            "reparieren",
+            "repariert"
+          ],
+          [
+            "fotografieren",
+            "fotografiert"
+          ],
+          [
+            "passieren",
+            "passiert (with sein)"
+          ],
+          [
+            "organisieren",
+            "organisiert"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-46.s.why",
+      "type": "explore",
+      "title": "Why no ge-? The stress rule",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-46.why.rule",
+            "label": "ge- needs a stressed first syllable",
+            "de": "MA-chen → gemacht",
+            "detail": "ge- is only added when the verb's first syllable is stressed. be-ZAH-len, ver-STE-hen and te-le-fo-NIE-ren are stressed later, so no ge-."
+          },
+          {
+            "id": "a1-46.why.sep",
+            "label": "Separable verbs are stressed on the prefix",
+            "de": "EIN-kaufen → eingekauft",
+            "detail": "The stress is on the prefix, so ge- goes right after it. One rule explains all three groups."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-46.s.sheet",
+      "type": "explore",
+      "title": "The complete Perfekt cheat sheet",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Verb type",
+          "Example",
+          "Participle"
+        ],
+        "rows": [
+          [
+            "regular",
+            "kaufen",
+            "gekauft"
+          ],
+          [
+            "strong",
+            "trinken",
+            "getrunken"
+          ],
+          [
+            "separable",
+            "einkaufen",
+            "eingekauft"
+          ],
+          [
+            "inseparable",
+            "bezahlen",
+            "bezahlt"
+          ],
+          [
+            "-ieren",
+            "telefonieren",
+            "telefoniert"
+          ]
+        ],
+        "deColumns": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-46.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-46.more.kitchen",
+            "label": "Tidying up",
+            "de": "Hast du die Küche aufgeräumt?",
+            "detail": "Did you tidy the kitchen?"
+          },
+          {
+            "id": "a1-46.more.understand",
+            "label": "Not understanding",
+            "de": "Ich habe das nicht verstanden.",
+            "detail": "I didn't understand that."
+          },
+          {
+            "id": "a1-46.more.visit",
+            "label": "Visiting",
+            "de": "Wir haben Frau Schulz besucht.",
+            "detail": "We visited Frau Schulz."
+          },
+          {
+            "id": "a1-46.more.studied",
+            "label": "Studying",
+            "de": "Lena hat in München studiert.",
+            "detail": "Lena studied in Munich."
+          },
+          {
+            "id": "a1-46.more.train",
+            "label": "A train",
+            "de": "Der Zug ist schon abgefahren!",
+            "detail": "The train has already left!"
+          },
+          {
+            "id": "a1-46.more.film",
+            "label": "A film",
+            "de": "Hat dir der Film gefallen?",
+            "detail": "Did you like the film?"
+          },
+          {
+            "id": "a1-46.more.same",
+            "label": "bekommen and gefallen look like the infinitive",
+            "de": "Ich habe ein Paket bekommen.",
+            "detail": "The participle looks the same as the infinitive. Context tells you it's past."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-46.s.cards",
+      "type": "flipCards",
+      "title": "Where does ge- go?",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-46.card.1",
+          "de": "Participle of anrufen",
+          "back": "angerufen: an + ge + rufen.",
+          "wordId": "w.anrufen"
+        },
+        {
+          "id": "a1-46.card.2",
+          "de": "Participle of verstehen",
+          "back": "verstanden. Glue prefix ver-, so no ge-.",
+          "wordId": "w.verstehen"
+        },
+        {
+          "id": "a1-46.card.3",
+          "de": "Participle of studieren",
+          "back": "studiert. -ieren verb: no ge-.",
+          "wordId": "w.studieren"
+        },
+        {
+          "id": "a1-46.card.4",
+          "de": "Participle of aufräumen",
+          "back": "aufgeräumt.",
+          "wordId": "w.aufraeumen"
+        },
+        {
+          "id": "a1-46.card.5",
+          "de": "I got up at six.",
+          "back": "Ich bin um sechs aufgestanden. sein: change of state.",
+          "wordId": "w.aufstehen"
+        },
+        {
+          "id": "a1-46.card.6",
+          "de": "I didn't understand that.",
+          "back": "Ich habe das nicht verstanden.",
+          "wordId": "w.ich-habe-das-nicht-verstanden"
+        },
+        {
+          "id": "a1-46.card.7",
+          "de": "Could you explain that, please?",
+          "back": "Können Sie das bitte erklären?",
+          "wordId": "w.koennen-sie-das-erklaeren"
+        },
+        {
+          "id": "a1-46.card.8",
+          "de": "I forgot my class.",
+          "back": "Ich habe meinen Kurs vergessen.",
+          "wordId": "w.vergessen"
+        }
+      ]
+    },
+    {
+      "id": "a1-46.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-46.mistake.1",
+          "when": "Glue prefixes take no ge-",
+          "setup": "Maya puts ge- in front of a verb that already starts with be-.",
+          "said": {
+            "id": "a1-46.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich habe die Rechnung gebezahlt.",
+            "en": "I paid the bill."
+          },
+          "reply": {
+            "id": "a1-46.mistake.1.reply",
+            "who": "sophie",
+            "mood": "confused",
+            "stage": "(on the phone)",
+            "de": "Gebezahlt? Das klingt komisch. Bezahlt, oder?",
+            "en": "Gebezahlt? That sounds odd. Bezahlt, right?"
+          },
+          "fix": "Ich habe die Rechnung bezahlt. If you hear a ge- inside a glue prefix, stop."
+        },
+        {
+          "id": "a1-46.mistake.2",
+          "when": "ge- goes inside a separable verb",
+          "setup": "Maya puts ge- before the separable prefix.",
+          "said": {
+            "id": "a1-46.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich habe heute geeinkauft.",
+            "en": "I went shopping today."
+          },
+          "reply": {
+            "id": "a1-46.mistake.2.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Geeinkauft? Das Ge- kommt in die Mitte: eingekauft.",
+            "en": "Geeinkauft? The ge- goes in the middle: eingekauft."
+          },
+          "fix": "Ich habe eingekauft. The ge- goes inside, never before the separable prefix."
+        },
+        {
+          "id": "a1-46.mistake.3",
+          "when": "-ieren verbs take no ge-",
+          "setup": "Maya puts ge- on an -ieren verb.",
+          "said": {
+            "id": "a1-46.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich habe lange getelefoniert.",
+            "en": "I was on the phone for a long time."
+          },
+          "reply": {
+            "id": "a1-46.mistake.3.reply",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Telefoniert, ohne ge-. Das Wort endet auf -ieren.",
+            "en": "Telefoniert, without ge-. The word ends in -ieren."
+          },
+          "fix": "Ich habe lange telefoniert. -ieren verbs have no ge- and end in -t."
+        }
+      ]
+    },
+    {
+      "id": "a1-46.s.fact",
+      "type": "fact",
+      "title": "The most useful sentence",
+      "text": "Ich habe das nicht verstanden is the single most useful sentence of this lesson. Germans appreciate honesty and will happily repeat or explain. Add Können Sie das bitte erklären? and you've turned confusion into a lesson."
+    },
+    {
+      "id": "a1-46.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-46.q1",
+          "q": "Participle of anrufen?",
+          "accept": [
+            "angerufen"
+          ],
+          "why": "angerufen. Separable: an + ge + rufen (strong, -en)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-46.q2",
+          "q": "Participle of verstehen?",
+          "accept": [
+            "verstanden"
+          ],
+          "why": "verstanden. Inseparable: no ge-; strong verb."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-46.q3",
+          "q": "Participle of studieren?",
+          "accept": [
+            "studiert"
+          ],
+          "why": "studiert. An -ieren verb: no ge-, ending -t."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-46.q4",
+          "q": "Participle of aufräumen?",
+          "accept": [
+            "aufgeräumt"
+          ],
+          "why": "aufgeräumt. Separable, regular: auf + ge + räumt."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-46.q5",
+          "q": "Correct the mistake: Ich habe die Rechnung gebezahlt.",
+          "accept": [
+            "Ich habe die Rechnung bezahlt."
+          ],
+          "why": "Ich habe die Rechnung bezahlt. be- is a glue prefix."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-46.q6",
+          "q": "Translate: \"I didn't understand that.\"",
+          "accept": [
+            "Ich habe das nicht verstanden."
+          ],
+          "why": "Ich habe das nicht verstanden."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-46.q7",
+          "q": "haben or sein: Der Zug ___ abgefahren.",
+          "accept": [
+            "ist"
+          ],
+          "why": "ist. abfahren is movement, so sein."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-46.q8",
+          "q": "Translate: \"I went shopping.\" (einkaufen)",
+          "accept": [
+            "Ich habe eingekauft."
+          ],
+          "why": "Ich habe eingekauft. The ge- sits in the middle."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Copy out the cheat sheet by hand and stick it on your fridge. Then try again tomorrow.",
+      "revisit": "a1-46.s.sheet"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 4 or 8 were wrong, focus on Group 1 (the sandwich). If 2, 3 or 5, focus on Groups 2 and 3 and the stress rule.",
+      "revisit": "a1-46.s.sep"
+    },
+    {
+      "min": 7,
+      "text": "You now know the whole Perfekt system. That's genuinely a big deal at A1."
+    }
+  ],
+  "task": {
+    "text": "Send a friend a message about yesterday using one verb from each group: a separable verb, an inseparable verb and an -ieren verb.",
+    "checklist": [
+      "One separable verb",
+      "One inseparable verb",
+      "One -ieren verb",
+      "Helper in position 2"
+    ]
+  }
+}

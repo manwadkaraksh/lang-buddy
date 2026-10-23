@@ -29,7 +29,8 @@ Walk-ons (the `extra` speaker, named per line, never in *Meet the cast*): Seller
 | street | Streets, directions, taxis, the airport pick-up |
 | ubahn | U-Bahn platform and train, ticket inspection, announcements |
 | bedroom | Maya's room: getting up, phoning in sick |
-| bakery | Bakery, ice cream shop, supermarket, department store |
+| bakery | Bakery, ice cream shop, department store |
+| supermarket | The supermarket: shopping list, aisles, Pfand, checkout |
 | cafe | Language café, cafés, ice cream shop, drinks |
 | waiting-room | Bürgeramt, doctor, pharmacy, bank, post office, gym desk |
 | park | Mauerpark, yoga, walks |

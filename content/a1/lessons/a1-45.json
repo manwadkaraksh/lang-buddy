@@ -1,0 +1,839 @@
+{
+  "id": "a1-45",
+  "number": "45",
+  "module": "a1-m7",
+  "title": "Gone, eaten, slept (Perfekt, part 2)",
+  "goal": "Use irregular participles and know when to use sein instead of haben.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya told Lena her weekend.",
+    "teaser": "Maya's busy Tuesday, told to Sophie."
+  },
+  "words": [
+    {
+      "id": "w.wo-bist-du-gewesen",
+      "de": "Wo bist du gewesen?",
+      "en": "Where have you been?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.was-ist-passiert",
+      "de": "Was ist passiert?",
+      "en": "What happened?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.bar",
+      "de": "Bar",
+      "en": "bar",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Bars"
+    },
+    {
+      "id": "w.doener",
+      "de": "Döner",
+      "en": "doner kebab",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.kino",
+      "de": "Kino",
+      "en": "cinema",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Kinos"
+    },
+    {
+      "id": "w.gehen",
+      "de": "gehen",
+      "en": "to go (on foot)",
+      "pos": "verb",
+      "thirdPerson": "geht"
+    },
+    {
+      "id": "w.fahren",
+      "de": "fahren",
+      "en": "to drive / ride",
+      "pos": "verb",
+      "thirdPerson": "fährt"
+    },
+    {
+      "id": "w.kommen",
+      "de": "kommen",
+      "en": "to come",
+      "pos": "verb",
+      "thirdPerson": "kommt"
+    },
+    {
+      "id": "w.laufen",
+      "de": "laufen",
+      "en": "to run / walk",
+      "pos": "verb",
+      "thirdPerson": "läuft"
+    },
+    {
+      "id": "w.bleiben",
+      "de": "bleiben",
+      "en": "to stay",
+      "pos": "verb",
+      "thirdPerson": "bleibt"
+    },
+    {
+      "id": "w.aufstehen",
+      "de": "aufstehen",
+      "en": "to get up",
+      "pos": "verb",
+      "thirdPerson": "steht auf"
+    },
+    {
+      "id": "w.aufwachen",
+      "de": "aufwachen",
+      "en": "to wake up",
+      "pos": "verb",
+      "thirdPerson": "wacht auf"
+    },
+    {
+      "id": "w.einschlafen",
+      "de": "einschlafen",
+      "en": "to fall asleep",
+      "pos": "verb",
+      "thirdPerson": "schläft ein"
+    },
+    {
+      "id": "w.fliegen",
+      "de": "fliegen",
+      "en": "to fly",
+      "pos": "verb",
+      "thirdPerson": "fliegt"
+    },
+    {
+      "id": "w.passieren",
+      "de": "passieren",
+      "en": "to happen",
+      "pos": "verb",
+      "thirdPerson": "passiert"
+    },
+    {
+      "id": "w.werden",
+      "de": "werden",
+      "en": "to become",
+      "pos": "verb",
+      "thirdPerson": "wird"
+    },
+    {
+      "id": "w.singen",
+      "de": "singen",
+      "en": "to sing",
+      "pos": "verb",
+      "thirdPerson": "singt"
+    },
+    {
+      "id": "w.schreiben",
+      "de": "schreiben",
+      "en": "to write",
+      "pos": "verb",
+      "thirdPerson": "schreibt"
+    },
+    {
+      "id": "w.essen",
+      "de": "essen",
+      "en": "to eat",
+      "pos": "verb",
+      "thirdPerson": "isst"
+    },
+    {
+      "id": "w.trinken",
+      "de": "trinken",
+      "en": "to drink",
+      "pos": "verb",
+      "thirdPerson": "trinkt"
+    },
+    {
+      "id": "w.sehen",
+      "de": "sehen",
+      "en": "to see",
+      "pos": "verb",
+      "thirdPerson": "sieht"
+    },
+    {
+      "id": "w.lesen",
+      "de": "lesen",
+      "en": "to read",
+      "pos": "verb",
+      "thirdPerson": "liest"
+    },
+    {
+      "id": "w.schlafen",
+      "de": "schlafen",
+      "en": "to sleep",
+      "pos": "verb",
+      "thirdPerson": "schläft"
+    },
+    {
+      "id": "w.nehmen",
+      "de": "nehmen",
+      "en": "to take",
+      "pos": "verb",
+      "thirdPerson": "nimmt"
+    },
+    {
+      "id": "w.helfen",
+      "de": "helfen",
+      "en": "to help",
+      "pos": "verb",
+      "thirdPerson": "hilft"
+    },
+    {
+      "id": "w.sprechen",
+      "de": "sprechen",
+      "en": "to speak",
+      "pos": "verb",
+      "thirdPerson": "spricht"
+    },
+    {
+      "id": "w.finden",
+      "de": "finden",
+      "en": "to find / think of",
+      "pos": "verb",
+      "thirdPerson": "findet"
+    },
+    {
+      "id": "w.sein",
+      "de": "sein",
+      "en": "to be",
+      "pos": "verb",
+      "thirdPerson": "ist"
+    },
+    {
+      "id": "w.tanzen",
+      "de": "tanzen",
+      "en": "to dance",
+      "pos": "verb",
+      "thirdPerson": "tanzt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-45.s.scene",
+      "type": "dialogue",
+      "title": "Jonas comes home at 4 am",
+      "caption": "Jonas tells his night in the Perfekt. Some of his helpers are not haben.",
+      "moments": [
+        {
+          "id": "a1-45.scene.m1",
+          "scene": "kitchen",
+          "time": "night",
+          "place": "4 am · Where were you?",
+          "lines": [
+            {
+              "id": "a1-45.scene.m1.1",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Jonas! Wo bist du gewesen?",
+              "en": "Jonas! Where have you been?"
+            },
+            {
+              "id": "a1-45.scene.m1.2",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Ich bin mit Ali ins Kino gegangen.",
+              "en": "I went to the cinema with Ali."
+            },
+            {
+              "id": "a1-45.scene.m1.3",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Bis vier Uhr morgens?!",
+              "en": "Until four in the morning?!"
+            },
+            {
+              "id": "a1-45.scene.m1.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Na ja, danach sind wir in eine Bar gefahren. Wir haben getanzt und Döner gegessen ...",
+              "en": "Well, afterwards we drove to a bar. We danced and ate döner ..."
+            }
+          ],
+          "collects": [
+            "w.wo-bist-du-gewesen",
+            "w.kino",
+            "w.gehen",
+            "w.bar",
+            "w.fahren",
+            "w.tanzen",
+            "w.doener",
+            "w.essen"
+          ]
+        },
+        {
+          "id": "a1-45.scene.m2",
+          "scene": "kitchen",
+          "time": "night",
+          "place": "The long way home",
+          "lines": [
+            {
+              "id": "a1-45.scene.m2.1",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Und dann?",
+              "en": "And then?"
+            },
+            {
+              "id": "a1-45.scene.m2.2",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Dann bin ich in der U-Bahn eingeschlafen. Ich bin bis Pankow gefahren!",
+              "en": "Then I fell asleep on the U-Bahn. I rode all the way to Pankow!"
+            },
+            {
+              "id": "a1-45.scene.m2.3",
+              "who": "maya",
+              "mood": "happy",
+              "stage": "(laughing)",
+              "de": "Und wie bist du nach Hause gekommen?",
+              "en": "And how did you get home?"
+            },
+            {
+              "id": "a1-45.scene.m2.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Ich bin gelaufen. Eine Stunde.",
+              "en": "I walked. An hour."
+            }
+          ],
+          "collects": [
+            "w.einschlafen",
+            "w.kommen",
+            "w.laufen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-45.s.sein",
+      "type": "explore",
+      "title": "haben or sein?",
+      "intro": "Most verbs use haben. Some use sein as the helper: movement from A to B and a change of state.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Kind",
+          "Infinitive",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "Movement",
+            "gehen",
+            "ist gegangen"
+          ],
+          [
+            "Movement",
+            "fahren",
+            "ist gefahren"
+          ],
+          [
+            "Movement",
+            "kommen",
+            "ist gekommen"
+          ],
+          [
+            "Movement",
+            "fliegen",
+            "ist geflogen"
+          ],
+          [
+            "Movement",
+            "laufen",
+            "ist gelaufen"
+          ],
+          [
+            "Movement",
+            "reisen",
+            "ist gereist"
+          ],
+          [
+            "Change",
+            "einschlafen",
+            "ist eingeschlafen"
+          ],
+          [
+            "Change",
+            "aufwachen",
+            "ist aufgewacht"
+          ],
+          [
+            "Change",
+            "aufstehen",
+            "ist aufgestanden"
+          ],
+          [
+            "Change",
+            "sterben",
+            "ist gestorben"
+          ],
+          [
+            "Change",
+            "werden",
+            "ist geworden"
+          ],
+          [
+            "Change",
+            "passieren",
+            "ist passiert"
+          ],
+          [
+            "Rebel",
+            "sein",
+            "ist gewesen"
+          ],
+          [
+            "Rebel",
+            "bleiben",
+            "ist geblieben"
+          ]
+        ],
+        "deColumns": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-45.s.hook",
+      "type": "explore",
+      "title": "How to remember sein verbs",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-45.hook.journey",
+            "label": "Picture a journey",
+            "de": "Ich bin eingeschlafen.",
+            "detail": "You go, you come, you fall asleep (a journey into dreamland), you die (the final journey). All of these use sein."
+          },
+          {
+            "id": "a1-45.hook.rebels",
+            "label": "Two rebels",
+            "de": "Ich bin geblieben. Ich bin gewesen.",
+            "detail": "sein and bleiben have no movement, but they still use sein. Just learn them."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-45.s.strong",
+      "type": "explore",
+      "title": "Strong (irregular) participles",
+      "intro": "Strong verbs end in -en and often change their vowel. There is no perfect rule, so learn them in families.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Pattern",
+          "Infinitive",
+          "Participle"
+        ],
+        "rows": [
+          [
+            "same vowel",
+            "essen",
+            "gegessen"
+          ],
+          [
+            "same vowel",
+            "sehen",
+            "gesehen"
+          ],
+          [
+            "same vowel",
+            "lesen",
+            "gelesen"
+          ],
+          [
+            "same vowel",
+            "fahren",
+            "gefahren"
+          ],
+          [
+            "same vowel",
+            "schlafen",
+            "geschlafen"
+          ],
+          [
+            "i → u",
+            "trinken",
+            "getrunken"
+          ],
+          [
+            "i → u",
+            "finden",
+            "gefunden"
+          ],
+          [
+            "i → u",
+            "singen",
+            "gesungen"
+          ],
+          [
+            "ei → ie",
+            "schreiben",
+            "geschrieben"
+          ],
+          [
+            "ei → ie",
+            "bleiben",
+            "geblieben"
+          ],
+          [
+            "e → o",
+            "sprechen",
+            "gesprochen"
+          ],
+          [
+            "e → o",
+            "helfen",
+            "geholfen"
+          ],
+          [
+            "e → o",
+            "nehmen",
+            "genommen (and mm!)"
+          ],
+          [
+            "weird",
+            "gehen",
+            "gegangen"
+          ],
+          [
+            "weird",
+            "sein",
+            "gewesen"
+          ]
+        ],
+        "deColumns": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-45.s.picture",
+      "type": "explore",
+      "title": "The full picture",
+      "intro": "The bracket stays the same: Ich bin nach Hause gegangen.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Type",
+          "Helper",
+          "Participle"
+        ],
+        "rows": [
+          [
+            "Regular",
+            "usually haben",
+            "ge- + stem + -t (gekauft)"
+          ],
+          [
+            "Strong",
+            "usually haben",
+            "ge- + changed stem + -en (getrunken)"
+          ],
+          [
+            "Movement or change",
+            "sein",
+            "either type (gereist, gegangen)"
+          ]
+        ],
+        "deColumns": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-45.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-45.more.wien",
+            "label": "Flying somewhere",
+            "de": "Wir sind nach Wien geflogen.",
+            "detail": "We flew to Vienna."
+          },
+          {
+            "id": "a1-45.more.buch",
+            "label": "Reading a book",
+            "de": "Ich habe das Buch gelesen.",
+            "detail": "I read the book."
+          },
+          {
+            "id": "a1-45.more.sophie",
+            "label": "Staying put",
+            "de": "Sophie ist zu Hause geblieben.",
+            "detail": "Sophie stayed at home."
+          },
+          {
+            "id": "a1-45.more.key",
+            "label": "Asking about a key",
+            "de": "Hast du meinen Schlüssel gesehen?",
+            "detail": "Have you seen my key?"
+          },
+          {
+            "id": "a1-45.more.wine",
+            "label": "Too much wine",
+            "de": "Wir haben zu viel Wein getrunken.",
+            "detail": "We drank too much wine."
+          },
+          {
+            "id": "a1-45.more.south",
+            "label": "A southern habit",
+            "de": "Ich bin gesessen.",
+            "detail": "In southern Germany, Austria and Switzerland you may hear ich bin gesessen / gestanden / gelegen. Standard German is ich habe gesessen. Use haben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-45.s.cards",
+      "type": "flipCards",
+      "title": "Tell the night",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-45.card.1",
+          "de": "I went to the cinema.",
+          "back": "Ich bin ins Kino gegangen.",
+          "wordId": "w.gehen"
+        },
+        {
+          "id": "a1-45.card.2",
+          "de": "We drove to a bar.",
+          "back": "Wir sind in eine Bar gefahren.",
+          "wordId": "w.fahren"
+        },
+        {
+          "id": "a1-45.card.3",
+          "de": "We ate döner.",
+          "back": "Wir haben Döner gegessen.",
+          "wordId": "w.essen"
+        },
+        {
+          "id": "a1-45.card.4",
+          "de": "I fell asleep.",
+          "back": "Ich bin eingeschlafen. Change of state: sein.",
+          "wordId": "w.einschlafen"
+        },
+        {
+          "id": "a1-45.card.5",
+          "de": "I walked.",
+          "back": "Ich bin gelaufen.",
+          "wordId": "w.laufen"
+        },
+        {
+          "id": "a1-45.card.6",
+          "de": "Maya stayed at home.",
+          "back": "Maya ist zu Hause geblieben. bleiben is a rebel: sein.",
+          "wordId": "w.bleiben"
+        },
+        {
+          "id": "a1-45.card.7",
+          "de": "What happened?",
+          "back": "Was ist passiert?",
+          "wordId": "w.was-ist-passiert"
+        },
+        {
+          "id": "a1-45.card.8",
+          "de": "We drank wine.",
+          "back": "Wir haben Wein getrunken.",
+          "wordId": "w.trinken"
+        }
+      ]
+    },
+    {
+      "id": "a1-45.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-45.mistake.1",
+          "when": "fahren with an object uses haben",
+          "setup": "Maya says she drove the car, with sein.",
+          "said": {
+            "id": "a1-45.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich bin das Auto gefahren.",
+            "en": "I drove the car."
+          },
+          "reply": {
+            "id": "a1-45.mistake.1.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Das Auto? Mit Objekt nimmt man haben: Ich habe das Auto gefahren.",
+            "en": "The car? With an object you use haben."
+          },
+          "fix": "Ich bin nach Hamburg gefahren (I travelled) but Ich habe das Auto gefahren (I drove the car). The object changes the helper. Rare at A1, but impressive."
+        },
+        {
+          "id": "a1-45.mistake.2",
+          "when": "Strong verbs end in -en",
+          "setup": "Maya builds the participle of trinken like a regular verb.",
+          "said": {
+            "id": "a1-45.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Wir haben Wein getrinkt.",
+            "en": "We drank wine."
+          },
+          "reply": {
+            "id": "a1-45.mistake.2.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Getrinkt? Nein, nein, Frau Brooks: getrunken.",
+            "en": "Getrinkt? No, no, Ms Brooks: getrunken."
+          },
+          "fix": "getrunken, not getrinkt. Strong verbs end in -en. German toddlers make the same mistake."
+        },
+        {
+          "id": "a1-45.mistake.3",
+          "when": "gehen takes sein",
+          "setup": "Maya uses haben for a movement verb.",
+          "said": {
+            "id": "a1-45.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich habe nach Hause gegangen.",
+            "en": "I went home."
+          },
+          "reply": {
+            "id": "a1-45.mistake.3.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Gegangen ist Bewegung, also sein: Ich bin nach Hause gegangen.",
+            "en": "Gegangen is movement, so sein."
+          },
+          "fix": "Ich bin gegangen. Movement from A to B uses sein."
+        }
+      ]
+    },
+    {
+      "id": "a1-45.s.fact",
+      "type": "fact",
+      "title": "Same mistakes as toddlers",
+      "text": "Kids learning German make exactly the same mistakes you do. German toddlers say gegeht and getrinkt before they learn gegangen and getrunken. You're in excellent company."
+    },
+    {
+      "id": "a1-45.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-45.q1",
+          "q": "haben or sein? Ich ___ nach Berlin gefahren.",
+          "accept": [
+            "bin"
+          ],
+          "why": "bin. fahren nach Berlin is movement from A to B."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-45.q2",
+          "q": "haben or sein? Wir ___ Pizza gegessen.",
+          "accept": [
+            "haben"
+          ],
+          "why": "haben. essen has no movement."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-45.q3",
+          "q": "Participle of trinken?",
+          "accept": [
+            "getrunken"
+          ],
+          "why": "getrunken. The i → u family."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-45.q4",
+          "q": "Participle of schreiben?",
+          "accept": [
+            "geschrieben"
+          ],
+          "why": "geschrieben. The ei → ie family."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-45.q5",
+          "q": "Fill in: Maya ___ zu Hause geblieben.",
+          "accept": [
+            "ist"
+          ],
+          "why": "ist. bleiben is a rebel: sein."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-45.q6",
+          "q": "Translate: \"What happened?\"",
+          "accept": [
+            "Was ist passiert?"
+          ],
+          "why": "Was ist passiert? passieren uses sein and gets no ge- (Lesson 46 explains why)."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-45.q7",
+          "q": "Correct the mistake: Ich habe gegangen.",
+          "accept": [
+            "Ich bin gegangen."
+          ],
+          "why": "Ich bin gegangen. gehen is movement, so sein."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-45.q8",
+          "q": "Translate: \"I fell asleep.\" (einschlafen)",
+          "accept": [
+            "Ich bin eingeschlafen."
+          ],
+          "why": "Ich bin eingeschlafen. A change of state uses sein; the verb is separable, so ge- sits in the middle."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn just six: ich bin gegangen, gefahren, gekommen and ich habe gegessen, getrunken, gesehen. They cover half of what you'll need.",
+      "revisit": "a1-45.s.sein"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 2, 5 or 7 went wrong, reread the haben or sein table and the journey hook. If 3 or 4, drill the strong-verb families.",
+      "revisit": "a1-45.s.strong"
+    },
+    {
+      "min": 7,
+      "text": "You can now tell Jonas-style stories. Make one up!"
+    }
+  ],
+  "task": {
+    "text": "Tell someone (or your phone's voice recorder) about your last night out: where you went, what you ate and drank, and how you got home.",
+    "checklist": [
+      "Where you went",
+      "What you ate and drank",
+      "How you got home",
+      "At least one verb with sein"
+    ]
+  }
+}

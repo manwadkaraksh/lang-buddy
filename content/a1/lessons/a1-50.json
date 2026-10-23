@@ -1,0 +1,793 @@
+{
+  "id": "a1-50",
+  "number": "50",
+  "module": "a1-m7",
+  "title": "Let's meet up!",
+  "goal": "Suggest a time, accept or decline politely, and make plans with friends.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya made small talk.",
+    "teaser": "Maya plans a housewarming party."
+  },
+  "words": [
+    {
+      "id": "w.hast-du-lust",
+      "de": "Hast du Lust ...?",
+      "en": "Do you fancy ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wie-waere-es-mit",
+      "de": "Wie wäre es mit ...?",
+      "en": "How about ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wollen-wir",
+      "de": "Wollen wir ...?",
+      "en": "Shall we ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.lass-uns",
+      "de": "Lass uns ...!",
+      "en": "Let's ...!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.abgemacht",
+      "de": "Abgemacht!",
+      "en": "Deal!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.da-kann-ich-leider-nicht",
+      "de": "Da kann ich leider nicht.",
+      "en": "Unfortunately I can't then.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.da-habe-ich-schon-was-vor",
+      "de": "Da habe ich schon was vor.",
+      "en": "I've already got plans then.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.passt-dir",
+      "de": "Passt dir ...?",
+      "en": "Does ... suit you?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.lust",
+      "de": "Lust",
+      "en": "desire, fancy",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.verabredung",
+      "de": "Verabredung",
+      "en": "plan with friends, date",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Verabredungen"
+    },
+    {
+      "id": "w.termin",
+      "de": "Termin",
+      "en": "appointment",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Termine"
+    },
+    {
+      "id": "w.wann",
+      "de": "Wann?",
+      "en": "When?",
+      "pos": "adv"
+    },
+    {
+      "id": "w.treffen-wir-uns",
+      "de": "Treffen wir uns ...?",
+      "en": "Shall we meet ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.vorhaben",
+      "de": "vorhaben",
+      "en": "to plan",
+      "pos": "verb",
+      "thirdPerson": "hat vor"
+    },
+    {
+      "id": "w.koennen",
+      "de": "können",
+      "en": "can, to be able to",
+      "pos": "verb",
+      "thirdPerson": "kann"
+    },
+    {
+      "id": "w.wollen",
+      "de": "wollen",
+      "en": "to want to",
+      "pos": "verb",
+      "thirdPerson": "will"
+    },
+    {
+      "id": "w.passen",
+      "de": "passen",
+      "en": "to suit, to fit",
+      "pos": "verb",
+      "thirdPerson": "passt"
+    },
+    {
+      "id": "w.verschieben",
+      "de": "verschieben",
+      "en": "to postpone",
+      "pos": "verb",
+      "thirdPerson": "verschiebt"
+    },
+    {
+      "id": "w.treffen",
+      "de": "treffen",
+      "en": "to meet",
+      "pos": "verb",
+      "thirdPerson": "trifft"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-50.s.scene",
+      "type": "dialogue",
+      "title": "Maya tries to plan a dinner with Lena",
+      "caption": "Suggest, decline with a reason, and agree a time and place.",
+      "moments": [
+        {
+          "id": "a1-50.scene.m1",
+          "scene": "office",
+          "time": "day",
+          "place": "Hast du Lust?",
+          "lines": [
+            {
+              "id": "a1-50.scene.m1.1",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Lena, hast du Lust, mal zusammen essen zu gehen?",
+              "en": "Lena, do you fancy going out to eat together sometime?"
+            },
+            {
+              "id": "a1-50.scene.m1.2",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Ja, gern! Wann hast du Zeit?",
+              "en": "Yes, I'd love to! When are you free?"
+            },
+            {
+              "id": "a1-50.scene.m1.3",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Wie wäre es mit Donnerstag?",
+              "en": "How about Thursday?"
+            },
+            {
+              "id": "a1-50.scene.m1.4",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Donnerstag kann ich leider nicht. Ich habe Yoga. Geht Freitag?",
+              "en": "Unfortunately I can't on Thursday. I have yoga. Does Friday work?"
+            }
+          ],
+          "collects": [
+            "w.hast-du-lust",
+            "w.wann",
+            "w.wie-waere-es-mit",
+            "w.da-kann-ich-leider-nicht"
+          ]
+        },
+        {
+          "id": "a1-50.scene.m2",
+          "scene": "street",
+          "time": "evening",
+          "place": "Friday suits",
+          "lines": [
+            {
+              "id": "a1-50.scene.m2.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Freitag passt! Um wie viel Uhr?",
+              "en": "Friday suits me! What time?"
+            },
+            {
+              "id": "a1-50.scene.m2.2",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Um halb acht?",
+              "en": "At half past seven?"
+            },
+            {
+              "id": "a1-50.scene.m2.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Perfekt. Treffen wir uns vor dem Restaurant?",
+              "en": "Perfect. Shall we meet in front of the restaurant?"
+            },
+            {
+              "id": "a1-50.scene.m2.4",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Abgemacht! Bis Freitag!",
+              "en": "Deal! See you Friday!"
+            }
+          ],
+          "collects": [
+            "w.passen",
+            "w.treffen-wir-uns",
+            "w.abgemacht"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-50.s.suggest",
+      "type": "explore",
+      "title": "Suggesting",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Hast du Lust, ... zu ...?",
+            "Do you fancy ...?"
+          ],
+          [
+            "Hast du (am Samstag) Zeit?",
+            "Are you free (on Saturday)?"
+          ],
+          [
+            "Wie wäre es mit ...?",
+            "How about ...?"
+          ],
+          [
+            "Wollen wir ...?",
+            "Shall we ...?"
+          ],
+          [
+            "Lass uns ...!",
+            "Let's ...!"
+          ],
+          [
+            "Gehen wir ins Kino?",
+            "Shall we go to the cinema?"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-50.s.accept",
+      "type": "explore",
+      "title": "Accepting",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Ja, gern! / Gute Idee!",
+            "Yes, I'd love to! / Good idea!"
+          ],
+          [
+            "Das passt gut. / Das geht.",
+            "That suits me. / That works."
+          ],
+          [
+            "Abgemacht! / Super!",
+            "Deal! / Great!"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-50.s.decline",
+      "type": "explore",
+      "title": "Declining (with a reason and a counter-offer)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Da kann ich leider nicht.",
+            "Unfortunately I can't then."
+          ],
+          [
+            "Da habe ich schon was vor.",
+            "I've already got plans then."
+          ],
+          [
+            "Das passt mir leider nicht.",
+            "That doesn't suit me, sorry."
+          ],
+          [
+            "Vielleicht ein anderes Mal?",
+            "Maybe another time?"
+          ],
+          [
+            "Geht es auch am ...?",
+            "Does ... work too?"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-50.s.lust",
+      "type": "explore",
+      "title": "Lust haben + zu + infinitive",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-50.lust.zu",
+            "label": "The zu-infinitive goes to the end",
+            "de": "Hast du Lust, ins Kino zu gehen?",
+            "detail": "zu + the infinitive goes to the very end of the sentence."
+          },
+          {
+            "id": "a1-50.lust.sep",
+            "label": "With separable verbs, zu slips in the middle",
+            "de": "Hast du Lust, mitzukommen?",
+            "detail": "mit + zu + kommen becomes mitzukommen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-50.s.wollen",
+      "type": "explore",
+      "title": "wollen (want to)",
+      "intro": "wollen is a modal like können. Infinitive at the end: Wollen wir morgen schwimmen gehen? (Shall we go swimming tomorrow?)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Person",
+          "wollen"
+        ],
+        "rows": [
+          [
+            "ich",
+            "will"
+          ],
+          [
+            "du",
+            "willst"
+          ],
+          [
+            "er / sie / es",
+            "will"
+          ],
+          [
+            "wir",
+            "wollen"
+          ],
+          [
+            "ihr",
+            "wollt"
+          ],
+          [
+            "sie / Sie",
+            "wollen"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-50.s.time",
+      "type": "explore",
+      "title": "Time and place",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-50.time.prep",
+            "label": "am, um, im",
+            "de": "am Freitag, um acht, im Juli",
+            "detail": "am + day, um + clock time, im + month or season."
+          },
+          {
+            "id": "a1-50.time.order",
+            "label": "Time before place",
+            "de": "Wir treffen uns um acht vor dem Kino.",
+            "detail": "The order in a sentence is Time, Manner, Place. German classrooms call it TeKaMoLo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-50.s.passen",
+      "type": "explore",
+      "title": "passen and gehen for \"suits / works\"",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-50.passen.passt",
+            "label": "passen takes the dative",
+            "de": "Passt dir Montag?",
+            "detail": "Does Monday suit you? dir is dative."
+          },
+          {
+            "id": "a1-50.passen.geht",
+            "label": "gehen for \"works\"",
+            "de": "Montag geht nicht.",
+            "detail": "Monday doesn't work."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-50.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-50.more.coffee",
+            "label": "Let's grab a coffee",
+            "de": "Lass uns mal einen Kaffee trinken!",
+            "detail": "Let's grab a coffee sometime!"
+          },
+          {
+            "id": "a1-50.more.best",
+            "label": "What suits best",
+            "de": "Wann passt es dir am besten?",
+            "detail": "When suits you best?"
+          },
+          {
+            "id": "a1-50.more.seven",
+            "label": "Not before seven",
+            "de": "Ich kann erst um sieben.",
+            "detail": "I can't make it until seven."
+          },
+          {
+            "id": "a1-50.more.where",
+            "label": "Where to meet",
+            "de": "Wo treffen wir uns?",
+            "detail": "Where shall we meet?"
+          },
+          {
+            "id": "a1-50.more.postpone",
+            "label": "Postponing",
+            "de": "Ich verschiebe den Termin.",
+            "detail": "I'm postponing the appointment."
+          },
+          {
+            "id": "a1-50.more.late",
+            "label": "Running late",
+            "de": "Sorry, ich komme zehn Minuten später.",
+            "detail": "Sorry, I'll be ten minutes late."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-50.s.culture",
+      "type": "explore",
+      "title": "Good to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-50.culture.sollten",
+            "label": "\"Wir sollten mal ...\"",
+            "de": "Wir sollten mal ...",
+            "detail": "We should ... sometime can be a polite non-plan in German too. A real plan has a day and a time."
+          },
+          {
+            "id": "a1-50.culture.punctual",
+            "label": "Punctuality matters",
+            "de": "Sorry, ich komme zehn Minuten später.",
+            "detail": "Arriving 5 minutes late to a friend is fine if you message. For anything formal, be on time."
+          },
+          {
+            "id": "a1-50.culture.termin",
+            "label": "Termin or Verabredung",
+            "de": "der Termin / die Verabredung",
+            "detail": "Termin is an official appointment (doctor, office, hairdresser). Verabredung is a plan with friends or a date."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-50.s.cards",
+      "type": "flipCards",
+      "title": "Make a plan",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-50.card.1",
+          "de": "Do you fancy going to the cinema?",
+          "back": "Hast du Lust, ins Kino zu gehen?",
+          "wordId": "w.hast-du-lust"
+        },
+        {
+          "id": "a1-50.card.2",
+          "de": "How about Saturday?",
+          "back": "Wie wäre es mit Samstag?",
+          "wordId": "w.wie-waere-es-mit"
+        },
+        {
+          "id": "a1-50.card.3",
+          "de": "Unfortunately I can't then.",
+          "back": "Da kann ich leider nicht.",
+          "wordId": "w.da-kann-ich-leider-nicht"
+        },
+        {
+          "id": "a1-50.card.4",
+          "de": "I've already got plans then.",
+          "back": "Da habe ich schon was vor.",
+          "wordId": "w.da-habe-ich-schon-was-vor"
+        },
+        {
+          "id": "a1-50.card.5",
+          "de": "Does Friday suit you?",
+          "back": "Passt dir Freitag?",
+          "wordId": "w.passt-dir"
+        },
+        {
+          "id": "a1-50.card.6",
+          "de": "Shall we meet in front of the cinema?",
+          "back": "Treffen wir uns vor dem Kino?",
+          "wordId": "w.treffen-wir-uns"
+        },
+        {
+          "id": "a1-50.card.7",
+          "de": "Deal!",
+          "back": "Abgemacht!",
+          "wordId": "w.abgemacht"
+        },
+        {
+          "id": "a1-50.card.8",
+          "de": "Let's grab a coffee!",
+          "back": "Lass uns einen Kaffee trinken!",
+          "wordId": "w.lass-uns"
+        }
+      ]
+    },
+    {
+      "id": "a1-50.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-50.mistake.1",
+          "when": "Lust haben needs zu",
+          "setup": "Maya leaves out zu after Lust.",
+          "said": {
+            "id": "a1-50.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Hast du Lust, ins Kino gehen?",
+            "en": "Do you fancy going to the cinema?"
+          },
+          "reply": {
+            "id": "a1-50.mistake.1.reply",
+            "who": "lena",
+            "mood": "confused",
+            "de": "Da fehlt ein zu: Hast du Lust, ins Kino zu gehen?",
+            "en": "A zu is missing: Hast du Lust, ins Kino zu gehen?"
+          },
+          "fix": "Hast du Lust, ins Kino zu gehen? zu + infinitive at the end."
+        },
+        {
+          "id": "a1-50.mistake.2",
+          "when": "The modal and the infinitive",
+          "setup": "Maya puts the infinitive after wollen too early.",
+          "said": {
+            "id": "a1-50.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Wollen wir gehen morgen schwimmen?",
+            "en": "Shall we go swimming tomorrow?"
+          },
+          "reply": {
+            "id": "a1-50.mistake.2.reply",
+            "who": "lena",
+            "mood": "confused",
+            "de": "Gehen kommt ans Ende: Wollen wir morgen schwimmen gehen?",
+            "en": "Gehen goes at the end: Wollen wir morgen schwimmen gehen?"
+          },
+          "fix": "Wollen wir morgen schwimmen gehen? The modal is in position 1 or 2, the infinitive is last."
+        },
+        {
+          "id": "a1-50.mistake.3",
+          "when": "passen takes the dative",
+          "setup": "Maya asks Lena with du after passt.",
+          "said": {
+            "id": "a1-50.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Passt du Montag?",
+            "en": "Does Monday suit you?"
+          },
+          "reply": {
+            "id": "a1-50.mistake.3.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Passt dir Montag? Der Montag passt dir, nicht du dem Montag.",
+            "en": "Does Monday suit you? Monday suits you, not you Monday."
+          },
+          "fix": "Passt dir Montag? dir is the dative."
+        }
+      ]
+    },
+    {
+      "id": "a1-50.s.fact",
+      "type": "fact",
+      "title": "Lust",
+      "text": "Lust in German just means desire or wanting to do something. Hast du Lust auf Pizza? is completely innocent. Learners from English sometimes blush the first time they hear it. Now you won't."
+    },
+    {
+      "id": "a1-50.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-50.q1",
+          "q": "Translate: \"Do you fancy going to the cinema?\"",
+          "accept": [
+            "Hast du Lust, ins Kino zu gehen?"
+          ],
+          "why": "Hast du Lust, ins Kino zu gehen? zu + infinitive at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-50.q2",
+          "q": "Fill in: ___ wäre es mit Samstag?",
+          "accept": [
+            "Wie"
+          ],
+          "why": "Wie. Wie wäre es mit ...?"
+        },
+        {
+          "kind": "order",
+          "id": "a1-50.q3",
+          "q": "Decline politely: On Monday I've already got plans.",
+          "tokens": [
+            "was",
+            "leider",
+            "habe",
+            "vor",
+            "am Montag",
+            "schon",
+            "ich"
+          ],
+          "answer": [
+            4,
+            2,
+            6,
+            1,
+            5,
+            0,
+            3
+          ],
+          "why": "Am Montag habe ich leider schon was vor. Time first, verb second; vor at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-50.q4",
+          "q": "Fill in with wollen: ___ wir zusammen kochen?",
+          "accept": [
+            "Wollen"
+          ],
+          "why": "Wollen. wir-form."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-50.q5",
+          "q": "Which line is correct?",
+          "options": [
+            "am Sonntag, um acht Uhr, im Juli",
+            "im Sonntag, am acht Uhr, um Juli",
+            "um Sonntag, im acht Uhr, am Juli",
+            "am Sonntag, im acht Uhr, um Juli"
+          ],
+          "answer": 0,
+          "why": "am Sonntag, um acht Uhr, im Juli. am + day, um + clock time, im + month."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-50.q6",
+          "q": "Translate: \"Does Friday suit you?\" (passen)",
+          "accept": [
+            "Passt dir Freitag?"
+          ],
+          "why": "Passt dir Freitag? dir is dative."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-50.q7",
+          "q": "Termin or Verabredung: dinner with friends?",
+          "options": [
+            "Termin",
+            "Verabredung"
+          ],
+          "answer": 1,
+          "why": "Verabredung. A Termin is an official appointment."
+        },
+        {
+          "kind": "order",
+          "id": "a1-50.q8",
+          "q": "Put in order: uns / vor dem Kino / um acht / treffen / wir.",
+          "tokens": [
+            "uns",
+            "vor dem Kino",
+            "wir",
+            "treffen",
+            "um acht"
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            4,
+            1
+          ],
+          "why": "Wir treffen uns um acht vor dem Kino. Time before place."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Copy Maya and Lena's dialogue and practise both roles aloud.",
+      "revisit": "a1-50.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "If 1 or 4 went wrong, review the Lust and wollen steps. If 5 or 8, revisit time prepositions and TeKaMoLo. If 3, use the declining table.",
+      "revisit": "a1-50.s.decline"
+    },
+    {
+      "min": 7,
+      "text": "Your social calendar is about to fill up."
+    }
+  ],
+  "task": {
+    "text": "Invite a real person (a friend, a tandem partner, a classmate) to something in German, by message, with a day, a time and a place.",
+    "checklist": [
+      "A day",
+      "A time",
+      "A place",
+      "A suggestion in German"
+    ]
+  }
+}

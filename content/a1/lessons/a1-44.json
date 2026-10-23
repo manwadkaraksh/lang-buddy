@@ -1,0 +1,643 @@
+{
+  "id": "a1-44",
+  "number": "44",
+  "module": "a1-m7",
+  "title": "What did you do? (Perfekt, part 1)",
+  "goal": "Talk about what you did, using the past tense Germans actually speak, starting with regular verbs.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya called in sick.",
+    "teaser": "Jonas comes home at 4 am."
+  },
+  "words": [
+    {
+      "id": "w.perfekt",
+      "de": "Perfekt",
+      "en": "the spoken past tense",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.partizip",
+      "de": "Partizip",
+      "en": "participle",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Partizipien"
+    },
+    {
+      "id": "w.was-hast-du-gemacht",
+      "de": "Was hast du gemacht?",
+      "en": "What did you do?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wochenende",
+      "de": "Wochenende",
+      "en": "weekend",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Wochenenden"
+    },
+    {
+      "id": "w.pizza",
+      "de": "Pizza",
+      "en": "pizza",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Pizzen"
+    },
+    {
+      "id": "w.musik",
+      "de": "Musik",
+      "en": "music",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.machen",
+      "de": "machen",
+      "en": "to do / make",
+      "pos": "verb",
+      "thirdPerson": "macht"
+    },
+    {
+      "id": "w.kochen",
+      "de": "kochen",
+      "en": "to cook",
+      "pos": "verb",
+      "thirdPerson": "kocht"
+    },
+    {
+      "id": "w.kaufen",
+      "de": "kaufen",
+      "en": "to buy",
+      "pos": "verb",
+      "thirdPerson": "kauft"
+    },
+    {
+      "id": "w.spielen",
+      "de": "spielen",
+      "en": "to play",
+      "pos": "verb",
+      "thirdPerson": "spielt"
+    },
+    {
+      "id": "w.hoeren",
+      "de": "hören",
+      "en": "to hear / listen to",
+      "pos": "verb",
+      "thirdPerson": "hört"
+    },
+    {
+      "id": "w.arbeiten",
+      "de": "arbeiten",
+      "en": "to work",
+      "pos": "verb",
+      "thirdPerson": "arbeitet"
+    },
+    {
+      "id": "w.lernen",
+      "de": "lernen",
+      "en": "to learn / study",
+      "pos": "verb",
+      "thirdPerson": "lernt"
+    },
+    {
+      "id": "w.wohnen",
+      "de": "wohnen",
+      "en": "to live (somewhere)",
+      "pos": "verb",
+      "thirdPerson": "wohnt"
+    },
+    {
+      "id": "w.gewinnen",
+      "de": "gewinnen",
+      "en": "to win",
+      "pos": "verb",
+      "thirdPerson": "gewinnt"
+    },
+    {
+      "id": "w.sagen",
+      "de": "sagen",
+      "en": "to say",
+      "pos": "verb",
+      "thirdPerson": "sagt"
+    },
+    {
+      "id": "w.warten",
+      "de": "warten",
+      "en": "to wait",
+      "pos": "verb",
+      "thirdPerson": "wartet"
+    },
+    {
+      "id": "w.reden",
+      "de": "reden",
+      "en": "to talk",
+      "pos": "verb",
+      "thirdPerson": "redet"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-44.s.scene",
+      "type": "dialogue",
+      "title": "Monday at the office",
+      "caption": "Maya tells Lena about her weekend. Count the verbs that come in pairs.",
+      "moments": [
+        {
+          "id": "a1-44.scene.m1",
+          "scene": "office",
+          "time": "morning",
+          "place": "Monday morning",
+          "lines": [
+            {
+              "id": "a1-44.scene.m1.1",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Na, Maya, was hast du am Wochenende gemacht?",
+              "en": "So, Maya, what did you do at the weekend?"
+            },
+            {
+              "id": "a1-44.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ich habe viel gearbeitet. Und ich habe Pizza gekocht.",
+              "en": "I worked a lot. And I made pizza."
+            },
+            {
+              "id": "a1-44.scene.m1.3",
+              "who": "lena",
+              "mood": "surprised",
+              "de": "Selbst? Respekt!",
+              "en": "Yourself? Respect!"
+            },
+            {
+              "id": "a1-44.scene.m1.4",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Na ja ... Jonas hat sie dann gekauft. Meine Pizza war schwarz.",
+              "en": "Well ... Jonas bought one in the end. My pizza was black."
+            }
+          ],
+          "collects": [
+            "w.perfekt",
+            "w.was-hast-du-gemacht",
+            "w.wochenende",
+            "w.machen",
+            "w.arbeiten",
+            "w.kochen",
+            "w.pizza",
+            "w.kaufen"
+          ]
+        },
+        {
+          "id": "a1-44.scene.m2",
+          "scene": "office",
+          "time": "morning",
+          "place": "The Sunday story",
+          "lines": [
+            {
+              "id": "a1-44.scene.m2.1",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Ha! Und am Sonntag?",
+              "en": "Ha! And on Sunday?"
+            },
+            {
+              "id": "a1-44.scene.m2.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Wir haben Musik gehört und Karten gespielt. Jonas hat natürlich gewonnen.",
+              "en": "We listened to music and played cards. Jonas won, of course."
+            }
+          ],
+          "collects": [
+            "w.musik",
+            "w.hoeren",
+            "w.spielen",
+            "w.gewinnen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-44.s.recipe",
+      "type": "explore",
+      "title": "The recipe: helper + participle",
+      "intro": "German has a written past (ich kaufte) and a spoken past, the Perfekt (ich habe gekauft). In everyday talk, messages and emails you use the Perfekt for almost every verb. The exceptions are war, hatte and the modals (Lesson 41).",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Person",
+          "Helper",
+          "Example"
+        ],
+        "rows": [
+          [
+            "ich",
+            "habe",
+            "Ich habe Pizza gekocht."
+          ],
+          [
+            "du",
+            "hast",
+            "Du hast lange geschlafen."
+          ],
+          [
+            "er / sie / es",
+            "hat",
+            "Jonas hat Bier gekauft."
+          ],
+          [
+            "wir",
+            "haben",
+            "Wir haben Karten gespielt."
+          ],
+          [
+            "ihr",
+            "habt",
+            "Ihr habt Deutsch gelernt."
+          ],
+          [
+            "sie / Sie",
+            "haben",
+            "Sie haben viel gearbeitet."
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-44.s.bracket",
+      "type": "explore",
+      "title": "The sentence bracket",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-44.bracket.v2",
+            "label": "1. The helper is the verb in position 2",
+            "de": "Ich habe Pizza gekocht.",
+            "detail": "haben is conjugated and sits in position 2. The meaning verb, the past participle, goes to the very end. You have seen this bracket with separable verbs (Lesson 37) and with können (Lesson 43)."
+          },
+          {
+            "id": "a1-44.bracket.question",
+            "label": "2. In questions, the helper moves",
+            "de": "Hast du Brot gekauft? Was hast du gekauft?",
+            "detail": "The participle stays at the end. Only the helper moves, just like any verb in a question."
+          },
+          {
+            "id": "a1-44.bracket.time",
+            "label": "3. Time first? The helper is still second",
+            "de": "Gestern habe ich Brot gekauft.",
+            "detail": "Gestern takes position 1, so habe stays in position 2 and ich moves behind it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-44.s.regular",
+      "type": "explore",
+      "title": "Regular participles: ge- + stem + -t",
+      "intro": "Regular (weak) verbs follow one formula: ge- + stem + -t.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Infinitive",
+          "Stem",
+          "Participle"
+        ],
+        "rows": [
+          [
+            "machen",
+            "mach",
+            "gemacht"
+          ],
+          [
+            "kaufen",
+            "kauf",
+            "gekauft"
+          ],
+          [
+            "spielen",
+            "spiel",
+            "gespielt"
+          ],
+          [
+            "hören",
+            "hör",
+            "gehört"
+          ],
+          [
+            "kochen",
+            "koch",
+            "gekocht"
+          ],
+          [
+            "lernen",
+            "lern",
+            "gelernt"
+          ],
+          [
+            "wohnen",
+            "wohn",
+            "gewohnt"
+          ],
+          [
+            "sagen",
+            "sag",
+            "gesagt"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-44.s.extra-e",
+      "type": "explore",
+      "title": "Two more things to know",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-44.extra-e.te",
+            "label": "Stems ending in -t or -d add an -e-",
+            "de": "arbeiten → gearbeitet",
+            "detail": "So you can pronounce it: arbeiten → gearbeitet, warten → gewartet, reden → geredet."
+          },
+          {
+            "id": "a1-44.extra-e.mirror",
+            "label": "One English mirror",
+            "de": "Ich habe gekocht.",
+            "detail": "It can mean I cooked or I have cooked. German doesn't care about that difference, which is easier for you."
+          },
+          {
+            "id": "a1-44.extra-e.preview",
+            "label": "Some participles end in -en",
+            "de": "Hast du schon gegessen?",
+            "detail": "gegessen, gebacken and gewonnen are irregular and end in -en. That is Lesson 45. Others have no ge- at all: Ich habe dich vermisst (Lesson 46). More examples: Gestern habe ich drei Stunden Netflix geguckt. Was habt ihr gemacht? Frau Schulz hat einen Kuchen gebacken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-44.s.cards",
+      "type": "flipCards",
+      "title": "Say what you did",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-44.card.1",
+          "de": "I played cards.",
+          "back": "Ich habe Karten gespielt.",
+          "wordId": "w.spielen"
+        },
+        {
+          "id": "a1-44.card.2",
+          "de": "She bought bread.",
+          "back": "Sie hat Brot gekauft.",
+          "wordId": "w.kaufen"
+        },
+        {
+          "id": "a1-44.card.3",
+          "de": "We worked.",
+          "back": "Wir haben gearbeitet. Stem ends in -t, so -e- is added.",
+          "wordId": "w.arbeiten"
+        },
+        {
+          "id": "a1-44.card.4",
+          "de": "What did you do? (du)",
+          "back": "Was hast du gemacht?",
+          "wordId": "w.was-hast-du-gemacht"
+        },
+        {
+          "id": "a1-44.card.5",
+          "de": "Jonas won.",
+          "back": "Jonas hat gewonnen.",
+          "wordId": "w.gewinnen"
+        },
+        {
+          "id": "a1-44.card.6",
+          "de": "I cooked pizza.",
+          "back": "Ich habe Pizza gekocht.",
+          "wordId": "w.kochen"
+        },
+        {
+          "id": "a1-44.card.7",
+          "de": "You all learned German.",
+          "back": "Ihr habt Deutsch gelernt.",
+          "wordId": "w.lernen"
+        },
+        {
+          "id": "a1-44.card.8",
+          "de": "Participle of wohnen",
+          "back": "gewohnt: ge- + wohn + t.",
+          "wordId": "w.wohnen"
+        }
+      ]
+    },
+    {
+      "id": "a1-44.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-44.mistake.1",
+          "when": "The participle goes last",
+          "setup": "Maya tells Lena what she bought, with the participle in the middle.",
+          "said": {
+            "id": "a1-44.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich habe gekauft Brot.",
+            "en": "I bought bread."
+          },
+          "reply": {
+            "id": "a1-44.mistake.1.reply",
+            "who": "lena",
+            "mood": "confused",
+            "de": "Gekauft Brot? Das Partizip kommt ans Ende: Ich habe Brot gekauft.",
+            "en": "Bought bread? The participle goes at the end: I bought bread."
+          },
+          "fix": "Ich habe Brot gekauft. The helper is in position 2 and the participle is last."
+        },
+        {
+          "id": "a1-44.mistake.2",
+          "when": "In questions, the helper moves",
+          "setup": "Maya asks Jonas about his weekend, but the helper stays behind the subject.",
+          "said": {
+            "id": "a1-44.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Was du hast gemacht?",
+            "en": "What did you do?"
+          },
+          "reply": {
+            "id": "a1-44.mistake.2.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Na? Was ich habe ... äh. Was hast du gemacht, meinst du?",
+            "en": "Huh? What I have ... um. You mean: what did you do?"
+          },
+          "fix": "Was hast du gemacht? A question word comes first, then the helper, then the subject."
+        },
+        {
+          "id": "a1-44.mistake.3",
+          "when": "Time first? The helper is still second",
+          "setup": "Maya starts with gestern, but puts ich in front of the helper.",
+          "said": {
+            "id": "a1-44.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Gestern ich habe Brot gekauft.",
+            "en": "Yesterday I bought bread."
+          },
+          "reply": {
+            "id": "a1-44.mistake.3.reply",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Gestern ist Platz eins. Dann kommt gleich das Verb: Gestern habe ich Brot gekauft.",
+            "en": "Yesterday is position one. Then comes the verb right away."
+          },
+          "fix": "Gestern habe ich Brot gekauft. The conjugated verb stays in position 2."
+        }
+      ]
+    },
+    {
+      "id": "a1-44.s.fact",
+      "type": "fact",
+      "title": "Spoken German in the south",
+      "text": "In southern Germany, Austria and Switzerland, people use the Perfekt even more than in the north. Some Swiss German dialects have no simple past at all. So by mastering the Perfekt, you're speaking like the whole German-speaking world."
+    },
+    {
+      "id": "a1-44.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-44.q1",
+          "q": "Build the participle: spielen.",
+          "accept": [
+            "gespielt"
+          ],
+          "why": "gespielt. ge + spiel + t."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-44.q2",
+          "q": "Build the participle: arbeiten.",
+          "accept": [
+            "gearbeitet"
+          ],
+          "why": "gearbeitet. The stem ends in -t, so add -e- before the final -t."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-44.q3",
+          "q": "Fill in: Wir ___ Musik gehört.",
+          "accept": [
+            "haben"
+          ],
+          "why": "haben. wir → haben."
+        },
+        {
+          "kind": "order",
+          "id": "a1-44.q4",
+          "q": "Put in order: ich / habe / gekauft / Brot.",
+          "tokens": [
+            "gekauft",
+            "Brot",
+            "ich",
+            "habe"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "why": "Ich habe Brot gekauft. The participle goes at the very end."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-44.q5",
+          "q": "Translate: \"What did you do?\" (du)",
+          "accept": [
+            "Was hast du gemacht?"
+          ],
+          "why": "Was hast du gemacht? Question word, helper, subject, participle."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-44.q6",
+          "q": "Correct the mistake: Er hat gekocht Pasta.",
+          "accept": [
+            "Er hat Pasta gekocht."
+          ],
+          "why": "Er hat Pasta gekocht. The object goes inside the bracket."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-44.q7",
+          "q": "Start with Gestern: Ich habe viel gelernt.",
+          "accept": [
+            "Gestern habe ich viel gelernt."
+          ],
+          "why": "Gestern habe ich viel gelernt. The helper stays in position 2; the subject moves after it."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-44.q8",
+          "q": "Which one is the Perfekt?",
+          "options": [
+            "Ich war müde.",
+            "Ich habe gearbeitet.",
+            "Ich bin müde.",
+            "Ich arbeite."
+          ],
+          "answer": 1,
+          "why": "Ich habe gearbeitet. war is the exception: most verbs use the Perfekt in speech."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Pick three things you did today and say them aloud using the table pattern: Ich habe ... gemacht / gekauft / gelernt.",
+      "revisit": "a1-44.s.recipe"
+    },
+    {
+      "min": 4,
+      "text": "If 1 or 2 slipped, practise the ge- + stem + -t table. If 4, 6 or 7, focus on the bracket: helper in 2nd place, participle at the end.",
+      "revisit": "a1-44.s.regular"
+    },
+    {
+      "min": 7,
+      "text": "You've cracked the most important tense in spoken German. Celebrate (Ich habe gefeiert!)."
+    }
+  ],
+  "task": {
+    "text": "Tonight, write three sentences in your diary or notes app about your day using only regular verbs: Ich habe ... gearbeitet / gekocht / gespielt.",
+    "checklist": [
+      "Three sentences about today",
+      "Only regular verbs",
+      "The helper in position 2",
+      "The participle at the end"
+    ]
+  }
+}

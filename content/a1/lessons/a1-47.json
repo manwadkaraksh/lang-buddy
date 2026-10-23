@@ -1,0 +1,781 @@
+{
+  "id": "a1-47",
+  "number": "47",
+  "module": "a1-m7",
+  "title": "How was your holiday?",
+  "goal": "Tell a holiday story, combining the Perfekt with war and hatte.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya told Sophie everything.",
+    "teaser": "Maya and Jonas tackle the supermarket."
+  },
+  "words": [
+    {
+      "id": "w.wie-war-der-urlaub",
+      "de": "Wie war der Urlaub?",
+      "en": "How was the holiday?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.urlaub",
+      "de": "Urlaub",
+      "en": "holiday (from work)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Urlaube"
+    },
+    {
+      "id": "w.ferien",
+      "de": "Ferien",
+      "en": "school or university holidays (plural)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.reise",
+      "de": "Reise",
+      "en": "trip, journey",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Reisen"
+    },
+    {
+      "id": "w.strand",
+      "de": "Strand",
+      "en": "beach",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Strände"
+    },
+    {
+      "id": "w.meer",
+      "de": "Meer",
+      "en": "sea",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Meere"
+    },
+    {
+      "id": "w.berg",
+      "de": "Berg",
+      "en": "mountain",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Berge"
+    },
+    {
+      "id": "w.hotel",
+      "de": "Hotel",
+      "en": "hotel",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Hotels"
+    },
+    {
+      "id": "w.koffer",
+      "de": "Koffer",
+      "en": "suitcase",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Koffer"
+    },
+    {
+      "id": "w.sehenswuerdigkeit",
+      "de": "Sehenswürdigkeit",
+      "en": "sight, attraction",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Sehenswürdigkeiten"
+    },
+    {
+      "id": "w.foto",
+      "de": "Foto",
+      "en": "photo",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fotos"
+    },
+    {
+      "id": "w.spass",
+      "de": "Spaß",
+      "en": "fun",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.fliegen",
+      "de": "fliegen",
+      "en": "to fly",
+      "pos": "verb",
+      "thirdPerson": "fliegt"
+    },
+    {
+      "id": "w.fahren",
+      "de": "fahren",
+      "en": "to drive / ride",
+      "pos": "verb",
+      "thirdPerson": "fährt"
+    },
+    {
+      "id": "w.fotografieren",
+      "de": "fotografieren",
+      "en": "to take photos",
+      "pos": "verb",
+      "thirdPerson": "fotografiert"
+    },
+    {
+      "id": "w.war",
+      "de": "war",
+      "en": "was (sein, past)",
+      "pos": "verb"
+    },
+    {
+      "id": "w.hatte",
+      "de": "hatte",
+      "en": "had (haben, past)",
+      "pos": "verb"
+    },
+    {
+      "id": "w.zuerst",
+      "de": "zuerst",
+      "en": "first",
+      "pos": "adv"
+    },
+    {
+      "id": "w.dann",
+      "de": "dann",
+      "en": "then",
+      "pos": "adv"
+    },
+    {
+      "id": "w.danach",
+      "de": "danach",
+      "en": "after that",
+      "pos": "adv"
+    },
+    {
+      "id": "w.schwimmen",
+      "de": "schwimmen",
+      "en": "to swim",
+      "pos": "verb",
+      "thirdPerson": "schwimmt"
+    },
+    {
+      "id": "w.wandern",
+      "de": "wandern",
+      "en": "to hike",
+      "pos": "verb",
+      "thirdPerson": "wandert"
+    },
+    {
+      "id": "w.besichtigen",
+      "de": "besichtigen",
+      "en": "to visit (a sight)",
+      "pos": "verb",
+      "thirdPerson": "besichtigt"
+    },
+    {
+      "id": "w.ausruhen",
+      "de": "sich ausruhen",
+      "en": "to rest",
+      "pos": "verb",
+      "thirdPerson": "ruht sich aus"
+    },
+    {
+      "id": "w.regnen",
+      "de": "regnen",
+      "en": "to rain",
+      "pos": "verb",
+      "thirdPerson": "regnet"
+    },
+    {
+      "id": "w.am-abend",
+      "de": "am Abend",
+      "en": "in the evening",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.zum-schluss",
+      "de": "zum Schluss",
+      "en": "finally",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-47.s.scene",
+      "type": "dialogue",
+      "title": "Frau Schulz shows Maya her holiday photos",
+      "caption": "Frau Schulz tells her holiday in the Perfekt, with war and hatte for the rest.",
+      "moments": [
+        {
+          "id": "a1-47.scene.m1",
+          "scene": "stairwell",
+          "time": "day",
+          "place": "Back from Mallorca",
+          "lines": [
+            {
+              "id": "a1-47.scene.m1.1",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Frau Schulz, Sie sind ja braun! Wie war der Urlaub?",
+              "en": "Frau Schulz, you're tanned! How was the holiday?"
+            },
+            {
+              "id": "a1-47.scene.m1.2",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Wunderbar! Ich bin mit meiner Freundin nach Mallorca geflogen.",
+              "en": "Wonderful! I flew to Mallorca with my friend."
+            },
+            {
+              "id": "a1-47.scene.m1.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Toll! Was haben Sie dort gemacht?",
+              "en": "Great! What did you do there?"
+            }
+          ],
+          "collects": [
+            "w.wie-war-der-urlaub",
+            "w.urlaub",
+            "w.fliegen"
+          ]
+        },
+        {
+          "id": "a1-47.scene.m2",
+          "scene": "stairwell",
+          "time": "day",
+          "place": "Every day, and every evening",
+          "lines": [
+            {
+              "id": "a1-47.scene.m2.1",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Wir sind jeden Tag im Meer geschwommen und haben viel Fisch gegessen.",
+              "en": "We swam in the sea every day and ate lots of fish."
+            },
+            {
+              "id": "a1-47.scene.m2.2",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Und abends haben wir getanzt!",
+              "en": "And in the evenings we danced!"
+            },
+            {
+              "id": "a1-47.scene.m2.3",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Sie haben getanzt?",
+              "en": "You danced?"
+            },
+            {
+              "id": "a1-47.scene.m2.4",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Natürlich, Kind! Ich bin 78, nicht tot. Das Wetter war perfekt und wir hatten viel Spaß.",
+              "en": "Of course, dear! I'm 78, not dead. The weather was perfect and we had lots of fun."
+            }
+          ],
+          "collects": [
+            "w.meer",
+            "w.schwimmen",
+            "w.spass",
+            "w.war",
+            "w.hatte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-47.s.mix",
+      "type": "explore",
+      "title": "The golden mix",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-47.mix.rule",
+            "label": "War and hatte, plus the Perfekt",
+            "de": "Ich hatte viel Spaß. Das Wetter war schön.",
+            "detail": "In spoken German use war / hatte for sein and haben, and the Perfekt for everything else."
+          },
+          {
+            "id": "a1-47.mix.clunky",
+            "label": "Why not the Perfekt for haben?",
+            "de": "Ich habe viel Spaß gehabt.",
+            "detail": "This sounds clunky. Say Ich hatte viel Spaß. Das Wetter ist schön gewesen is possible but heavy. Say Das Wetter war schön."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-47.s.vocab",
+      "type": "explore",
+      "title": "Holiday vocabulary",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "der Urlaub",
+            "holiday (from work)"
+          ],
+          [
+            "die Ferien (plural)",
+            "school and university holidays"
+          ],
+          [
+            "die Reise",
+            "trip, journey"
+          ],
+          [
+            "der Strand",
+            "beach"
+          ],
+          [
+            "das Meer / die See",
+            "sea"
+          ],
+          [
+            "die Berge (plural)",
+            "mountains"
+          ],
+          [
+            "das Hotel / die Ferienwohnung",
+            "hotel / holiday flat"
+          ],
+          [
+            "der Koffer",
+            "suitcase"
+          ],
+          [
+            "die Sehenswürdigkeit",
+            "sight, attraction"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-47.s.verbs",
+      "type": "explore",
+      "title": "Holiday verbs in the Perfekt",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Infinitive",
+          "Perfekt",
+          "Means"
+        ],
+        "rows": [
+          [
+            "fliegen",
+            "ist geflogen",
+            "flew"
+          ],
+          [
+            "fahren",
+            "ist gefahren",
+            "went, travelled"
+          ],
+          [
+            "schwimmen",
+            "ist geschwommen",
+            "swam"
+          ],
+          [
+            "wandern",
+            "ist gewandert",
+            "hiked"
+          ],
+          [
+            "besichtigen",
+            "hat besichtigt",
+            "visited (a sight)"
+          ],
+          [
+            "fotografieren",
+            "hat fotografiert",
+            "took photos"
+          ],
+          [
+            "sich ausruhen",
+            "hat sich ausgeruht",
+            "rested"
+          ],
+          [
+            "Spaß haben",
+            "hatte Spaß",
+            "had fun"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-47.s.glue",
+      "type": "explore",
+      "title": "Storytelling glue",
+      "intro": "A story needs connectors. These all count as position 1, so the verb comes right after.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Connector",
+          "Example"
+        ],
+        "rows": [
+          [
+            "zuerst (first)",
+            "Zuerst sind wir nach Palma gefahren."
+          ],
+          [
+            "dann (then)",
+            "Dann haben wir die Kathedrale besichtigt."
+          ],
+          [
+            "danach (after that)",
+            "Danach sind wir an den Strand gegangen."
+          ],
+          [
+            "am Abend (in the evening)",
+            "Am Abend haben wir getanzt."
+          ],
+          [
+            "zum Schluss (finally)",
+            "Zum Schluss waren wir sehr müde."
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-47.s.pos0",
+      "type": "explore",
+      "title": "Position 0: und, aber, oder",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-47.pos0.und",
+            "label": "und does not count",
+            "de": "Wir haben gegessen und dann sind wir gegangen.",
+            "detail": "und, aber and oder are position 0. The next word can still be position 1, so the verb stays second after dann."
+          },
+          {
+            "id": "a1-47.pos0.aber",
+            "label": "aber does not count either",
+            "de": "Es war schön, aber ich war müde.",
+            "detail": "The subject stays in front of the verb."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-47.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-47.more.where",
+            "label": "Asking where",
+            "de": "Wo warst du im Urlaub?",
+            "detail": "Where were you on holiday?"
+          },
+          {
+            "id": "a1-47.more.alps",
+            "label": "Hiking",
+            "de": "Wir sind in den Alpen gewandert.",
+            "detail": "We hiked in the Alps."
+          },
+          {
+            "id": "a1-47.more.photos",
+            "label": "Photos",
+            "de": "Ich habe 500 Fotos gemacht.",
+            "detail": "I took 500 photos."
+          },
+          {
+            "id": "a1-47.more.rain",
+            "label": "Rain",
+            "de": "Es hat jeden Tag geregnet.",
+            "detail": "It rained every day."
+          },
+          {
+            "id": "a1-47.more.noisy",
+            "label": "A noisy hotel",
+            "de": "Das Hotel war leider sehr laut.",
+            "detail": "Unfortunately the hotel was very noisy."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-47.s.cards",
+      "type": "flipCards",
+      "title": "Tell a holiday",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-47.card.1",
+          "de": "How was the holiday?",
+          "back": "Wie war der Urlaub?",
+          "wordId": "w.wie-war-der-urlaub"
+        },
+        {
+          "id": "a1-47.card.2",
+          "de": "We flew to Italy.",
+          "back": "Wir sind nach Italien geflogen.",
+          "wordId": "w.fliegen"
+        },
+        {
+          "id": "a1-47.card.3",
+          "de": "I had fun.",
+          "back": "Ich hatte viel Spaß.",
+          "wordId": "w.hatte"
+        },
+        {
+          "id": "a1-47.card.4",
+          "de": "The weather was perfect.",
+          "back": "Das Wetter war perfekt.",
+          "wordId": "w.war"
+        },
+        {
+          "id": "a1-47.card.5",
+          "de": "We hiked in the Alps.",
+          "back": "Wir sind in den Alpen gewandert.",
+          "wordId": "w.wandern"
+        },
+        {
+          "id": "a1-47.card.6",
+          "de": "First we went to Palma.",
+          "back": "Zuerst sind wir nach Palma gefahren.",
+          "wordId": "w.zuerst"
+        },
+        {
+          "id": "a1-47.card.7",
+          "de": "Finally we were tired.",
+          "back": "Zum Schluss waren wir sehr müde.",
+          "wordId": "w.zum-schluss"
+        },
+        {
+          "id": "a1-47.card.8",
+          "de": "We swam in the sea.",
+          "back": "Wir sind im Meer geschwommen.",
+          "wordId": "w.schwimmen"
+        }
+      ]
+    },
+    {
+      "id": "a1-47.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-47.mistake.1",
+          "when": "nach for cities and most countries",
+          "setup": "Maya says she flew in Italy.",
+          "said": {
+            "id": "a1-47.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich bin in Italien geflogen.",
+            "en": "I flew in Italy."
+          },
+          "reply": {
+            "id": "a1-47.mistake.1.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Nach Italien, Frau Brooks. Bei Städten und den meisten Ländern sagt man nach.",
+            "en": "To Italy, Ms Brooks. With cities and most countries you say nach."
+          },
+          "fix": "nach Spanien, nach Wien. Countries with an article take in die: in die Türkei, in die Schweiz. The coast is an den Strand / ans Meer, mountains are in die Berge."
+        },
+        {
+          "id": "a1-47.mistake.2",
+          "when": "Urlaub or Ferien",
+          "setup": "Maya talks about children's holidays.",
+          "said": {
+            "id": "a1-47.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Die Kinder haben Sommerurlaub.",
+            "en": "The children have summer holiday."
+          },
+          "reply": {
+            "id": "a1-47.mistake.2.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Die Kinder haben Ferien. Urlaub haben nur Erwachsene.",
+            "en": "The children have Ferien. Only adults have Urlaub."
+          },
+          "fix": "Adults take Urlaub (Ich mache Urlaub). Schools and universities have Ferien."
+        },
+        {
+          "id": "a1-47.mistake.3",
+          "when": "Position 0 and the verb",
+          "setup": "Maya adds dann after und and keeps the subject first.",
+          "said": {
+            "id": "a1-47.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Wir haben gegessen und dann wir sind gegangen.",
+            "en": "We ate and then we left."
+          },
+          "reply": {
+            "id": "a1-47.mistake.3.reply",
+            "who": "schulz",
+            "mood": "confused",
+            "de": "Und dann sind wir gegangen. Nach dann kommt das Verb.",
+            "en": "And then we left. After dann comes the verb."
+          },
+          "fix": "und dann sind wir gegangen. dann is position 1, so the verb comes right after it."
+        }
+      ]
+    },
+    {
+      "id": "a1-47.s.fact",
+      "type": "fact",
+      "title": "Holiday champions",
+      "text": "Germans are famous holiday lovers: full-time workers get at least 20 legal holiday days (for a five-day week), and most contracts give 25 to 30. Mallorca is so popular with Germans that it's jokingly called das 17. Bundesland, the 17th federal state."
+    },
+    {
+      "id": "a1-47.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-47.q1",
+          "q": "Fill in: Wie ___ dein Urlaub? (sein, past)",
+          "accept": [
+            "war"
+          ],
+          "why": "war. Use the short past for sein."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-47.q2",
+          "q": "Fill in: Wir ___ nach Italien geflogen.",
+          "accept": [
+            "sind"
+          ],
+          "why": "sind. fliegen is movement."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-47.q3",
+          "q": "Which sounds better in spoken German?",
+          "options": [
+            "Ich habe viel Spaß gehabt.",
+            "Ich hatte viel Spaß."
+          ],
+          "answer": 1,
+          "why": "Ich hatte viel Spaß. haben prefers hatte in speech."
+        },
+        {
+          "kind": "order",
+          "id": "a1-47.q4",
+          "q": "Put in order: dann / wir / den Dom / haben / besichtigt.",
+          "tokens": [
+            "besichtigt",
+            "wir",
+            "den Dom",
+            "dann",
+            "haben"
+          ],
+          "answer": [
+            3,
+            4,
+            1,
+            2,
+            0
+          ],
+          "why": "Dann haben wir den Dom besichtigt. dann takes position 1; the verb comes second."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-47.q5",
+          "q": "Translate: \"It rained every day.\"",
+          "accept": [
+            "Es hat jeden Tag geregnet."
+          ],
+          "why": "Es hat jeden Tag geregnet."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-47.q6",
+          "q": "The kids have summer ___.",
+          "options": [
+            "Urlaub",
+            "Ferien"
+          ],
+          "answer": 1,
+          "why": "Ferien. Schools have Ferien."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-47.q7",
+          "q": "Fill in: Ich bin ___ Strand gegangen.",
+          "accept": [
+            "an den"
+          ],
+          "why": "an den. an + accusative for direction to the beach."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-47.q8",
+          "q": "Translate: \"I took lots of photos.\"",
+          "accept": [
+            "Ich habe viele Fotos gemacht.",
+            "Ich habe viele Fotos fotografiert.",
+            "Ich habe viel fotografiert."
+          ],
+          "why": "Ich habe viele Fotos gemacht. (or fotografiert)"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Retell Frau Schulz's story in your own words, sentence by sentence, then redo the quiz.",
+      "revisit": "a1-47.s.scene"
+    },
+    {
+      "min": 4,
+      "text": "If 1 or 3 went wrong, reread the golden mix. If 4, review the connectors table. If 7, look at Watch out.",
+      "revisit": "a1-47.s.mix"
+    },
+    {
+      "min": 7,
+      "text": "You can now be the person with the best holiday stories at the party."
+    }
+  ],
+  "task": {
+    "text": "Write a five-sentence postcard (or Instagram caption) in German about a real past holiday, using zuerst, dann, danach and zum Schluss.",
+    "checklist": [
+      "Five sentences",
+      "zuerst",
+      "dann",
+      "danach",
+      "zum Schluss"
+    ]
+  }
+}

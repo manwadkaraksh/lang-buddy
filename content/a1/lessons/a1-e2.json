@@ -1,0 +1,695 @@
+{
+  "id": "a1-e2",
+  "number": "E2",
+  "module": "a1-m7",
+  "title": "Small talk with neighbours and colleagues",
+  "goal": "Handle the short, friendly chats that make you feel at home: in the stairwell, the kitchen at work, the lift.",
+  "minutes": 12,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya talked weather with Schulz.",
+    "teaser": "Maya tries to plan dinner with Lena."
+  },
+  "words": [
+    {
+      "id": "w.mahlzeit",
+      "de": "Mahlzeit!",
+      "en": "Office lunchtime greeting",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.schoenes-wochenende",
+      "de": "Schönes Wochenende!",
+      "en": "Have a nice weekend!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.danke-gleichfalls",
+      "de": "Danke, gleichfalls!",
+      "en": "Thanks, you too!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.dir-auch",
+      "de": "Dir auch!",
+      "en": "You too!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.hast-du-was-vor",
+      "de": "Hast du was vor?",
+      "en": "Got any plans?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wie-laeufts",
+      "de": "Wie läuft's?",
+      "en": "How's it going?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.bis-montag",
+      "de": "Bis Montag!",
+      "en": "See you Monday!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.viel-spass",
+      "de": "Viel Spaß!",
+      "en": "Have fun!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wochenende",
+      "de": "Wochenende",
+      "en": "weekend",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Wochenenden"
+    },
+    {
+      "id": "w.feierabend",
+      "de": "Feierabend",
+      "en": "end of the working day",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.schoenen-feierabend",
+      "de": "Schönen Feierabend!",
+      "en": "Have a nice evening off!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.alles-klar",
+      "de": "Alles klar?",
+      "en": "All good?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.geht-so",
+      "de": "Geht so.",
+      "en": "So-so.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.oder-frage",
+      "de": ", oder?",
+      "en": "..., right? (tag question)",
+      "pos": "other"
+    },
+    {
+      "id": "w.vorhaben",
+      "de": "vorhaben",
+      "en": "to plan",
+      "pos": "verb",
+      "thirdPerson": "hat vor"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-e2.s.scene",
+      "type": "dialogue",
+      "title": "The office kitchen, Friday afternoon",
+      "caption": "Short, friendly chats make you feel at home. Listen for Mahlzeit!",
+      "moments": [
+        {
+          "id": "a1-e2.scene.m1",
+          "scene": "office",
+          "time": "day",
+          "place": "Friday afternoon",
+          "lines": [
+            {
+              "id": "a1-e2.scene.m1.1",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Na, Maya, alles klar?",
+              "en": "Hey Maya, all good?"
+            },
+            {
+              "id": "a1-e2.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ja, geht so. Viel zu tun. Und bei dir?",
+              "en": "Yeah, so-so. Lots to do. And you?"
+            },
+            {
+              "id": "a1-e2.scene.m1.3",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Auch. Aber endlich Wochenende! Hast du was vor?",
+              "en": "Same. But finally the weekend! Got any plans?"
+            },
+            {
+              "id": "a1-e2.scene.m1.4",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ich gehe vielleicht auf den Flohmarkt. Und du?",
+              "en": "Maybe I'll go to the flea market. And you?"
+            },
+            {
+              "id": "a1-e2.scene.m1.5",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Ich fahre zu meinen Eltern nach München.",
+              "en": "I'm going to my parents' in Munich."
+            }
+          ],
+          "collects": [
+            "w.alles-klar",
+            "w.geht-so",
+            "w.wochenende",
+            "w.hast-du-was-vor"
+          ]
+        },
+        {
+          "id": "a1-e2.scene.m2",
+          "scene": "office",
+          "time": "day",
+          "place": "Mahlzeit!",
+          "lines": [
+            {
+              "id": "a1-e2.scene.m2.1",
+              "who": "extra",
+              "name": "Herr Becker",
+              "look": 0,
+              "mood": "neutral",
+              "stage": "(walking in)",
+              "de": "Mahlzeit!",
+              "en": "(lunchtime greeting)"
+            },
+            {
+              "id": "a1-e2.scene.m2.2",
+              "who": "maya",
+              "mood": "confused",
+              "stage": "(whispering)",
+              "de": "Lena, was bedeutet \"Mahlzeit\"? Es ist drei Uhr!",
+              "en": "Lena, what does \"Mahlzeit\" mean? It's three o'clock!"
+            },
+            {
+              "id": "a1-e2.scene.m2.3",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Ha! Das sagt man im Büro einfach so. Sag \"Mahlzeit\" zurück!",
+              "en": "Ha! People just say it in the office. Say \"Mahlzeit\" back!"
+            }
+          ],
+          "collects": [
+            "w.mahlzeit"
+          ]
+        },
+        {
+          "id": "a1-e2.scene.m3",
+          "scene": "office",
+          "time": "day",
+          "place": "Going home",
+          "lines": [
+            {
+              "id": "a1-e2.scene.m3.1",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Schönes Wochenende!",
+              "en": "Have a nice weekend!"
+            },
+            {
+              "id": "a1-e2.scene.m3.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Danke, gleichfalls!",
+              "en": "Thanks, you too!"
+            }
+          ],
+          "collects": [
+            "w.schoenes-wochenende",
+            "w.danke-gleichfalls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-e2.s.openers",
+      "type": "explore",
+      "title": "Openers",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Casual",
+          "Polite / neighbours"
+        ],
+        "rows": [
+          [
+            "Na? / Na, alles klar?",
+            "Guten Morgen! Wie geht es Ihnen?"
+          ],
+          [
+            "Wie läuft's? (How's it going?)",
+            "Schönes Wetter heute, oder?"
+          ],
+          [
+            "Was geht? (very casual)",
+            "Sind Sie gut nach Hause gekommen?"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-e2.s.answers",
+      "type": "explore",
+      "title": "Answers (be honest, Germans are!)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Super! / Bestens!",
+            "great"
+          ],
+          [
+            "Gut, danke.",
+            "fine, thanks"
+          ],
+          [
+            "Geht so. / Na ja.",
+            "so-so"
+          ],
+          [
+            "Nicht so gut.",
+            "not great (expect follow-up questions!)"
+          ],
+          [
+            "Viel Stress gerade.",
+            "lots of stress at the moment"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-e2.s.tag",
+      "type": "explore",
+      "title": "The tag question: oder? and nicht?",
+      "intro": "Turn any statement into a friendly question by adding oder? or nicht?. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e2.tag.oder",
+            "label": "Add oder? at the end",
+            "de": "Das Wetter ist schön, oder?",
+            "detail": "Nice weather, isn't it? Word order stays the same as a statement."
+          },
+          {
+            "id": "a1-e2.tag.nicht",
+            "label": "Or nicht?",
+            "de": "Du bist neu hier, nicht?",
+            "detail": "You're new here, aren't you? In the south you also hear gell?, in the north ne?"
+          },
+          {
+            "id": "a1-e2.tag.gell",
+            "label": "gell? in the south",
+            "de": "Das war lecker, gell?",
+            "detail": "That was tasty, wasn't it? This is the easiest way to sound native: English needs isn't it / aren't you / didn't they, German has one word for everything."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e2.s.vorhaben",
+      "type": "explore",
+      "title": "Plans: vorhaben",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e2.vorhaben.ask",
+            "label": "Asking",
+            "de": "Hast du am Wochenende was vor?",
+            "detail": "Got plans for the weekend? vorhaben is separable: hast ... vor."
+          },
+          {
+            "id": "a1-e2.vorhaben.answer",
+            "label": "Answering",
+            "de": "Ich habe nichts vor.",
+            "detail": "I've got nothing planned."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e2.s.closers",
+      "type": "explore",
+      "title": "Closers and wishes",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English",
+          "Reply"
+        ],
+        "rows": [
+          [
+            "Schönes Wochenende!",
+            "Have a nice weekend!",
+            "Danke, gleichfalls! / Dir auch!"
+          ],
+          [
+            "Schönen Feierabend!",
+            "Enjoy your evening!",
+            "Danke, dir auch!"
+          ],
+          [
+            "Mahlzeit!",
+            "(office lunch greeting)",
+            "Mahlzeit!"
+          ],
+          [
+            "Bis Montag!",
+            "See you Monday!",
+            "Bis Montag!"
+          ],
+          [
+            "Guten Appetit!",
+            "Enjoy your meal!",
+            "Danke, gleichfalls!"
+          ]
+        ],
+        "deColumns": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-e2.s.wishes",
+      "type": "explore",
+      "title": "Wishes take the accusative",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e2.wishes.acc",
+            "label": "The invisible \"I wish you\"",
+            "de": "Schönen Feierabend! Schönes Wochenende!",
+            "detail": "The \"I wish you\" is invisible, but the endings remember it: (Ich wünsche dir ein) schönes Wochenende / schönen Feierabend / schönen Tag."
+          },
+          {
+            "id": "a1-e2.wishes.more",
+            "label": "More small talk",
+            "de": "Wohnen Sie schon lange hier?",
+            "detail": "Have you lived here long? Woher kommen Sie eigentlich? (Where are you from, actually?) Viel Spaß heute Abend! (Have fun tonight!) Wie war dein Urlaub? (Lesson 47 in action.)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e2.s.culture",
+      "type": "explore",
+      "title": "How small talk works",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-e2.culture.real",
+            "label": "\"Wie geht's?\" is a real question",
+            "de": "Geht so.",
+            "detail": "Unlike \"How are you?\" in English, Germans may expect an honest answer. Geht so is perfectly acceptable."
+          },
+          {
+            "id": "a1-e2.culture.feierabend",
+            "label": "Feierabend is a sacred word",
+            "de": "Schönen Feierabend!",
+            "detail": "The end of the workday. It is how colleagues say goodbye after work."
+          },
+          {
+            "id": "a1-e2.culture.calm",
+            "label": "Don't overdo it",
+            "de": "Gut, danke.",
+            "detail": "Don't overdo compliments or enthusiasm with new acquaintances. German small talk is shorter and more matter-of-fact. That's not coldness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-e2.s.cards",
+      "type": "flipCards",
+      "title": "Small talk",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-e2.card.1",
+          "de": "Have a nice weekend!",
+          "back": "Schönes Wochenende!",
+          "wordId": "w.schoenes-wochenende"
+        },
+        {
+          "id": "a1-e2.card.2",
+          "de": "Thanks, you too!",
+          "back": "Danke, gleichfalls! Or: Dir auch!",
+          "wordId": "w.danke-gleichfalls"
+        },
+        {
+          "id": "a1-e2.card.3",
+          "de": "Got plans for the weekend? (du)",
+          "back": "Hast du am Wochenende was vor?",
+          "wordId": "w.hast-du-was-vor"
+        },
+        {
+          "id": "a1-e2.card.4",
+          "de": "How's it going?",
+          "back": "Wie läuft's?",
+          "wordId": "w.wie-laeufts"
+        },
+        {
+          "id": "a1-e2.card.5",
+          "de": "So-so",
+          "back": "Geht so.",
+          "wordId": "w.geht-so"
+        },
+        {
+          "id": "a1-e2.card.6",
+          "de": "Enjoy your evening!",
+          "back": "Schönen Feierabend!",
+          "wordId": "w.schoenen-feierabend"
+        },
+        {
+          "id": "a1-e2.card.7",
+          "de": "See you Monday!",
+          "back": "Bis Montag!",
+          "wordId": "w.bis-montag"
+        },
+        {
+          "id": "a1-e2.card.8",
+          "de": "Have fun!",
+          "back": "Viel Spaß!",
+          "wordId": "w.viel-spass"
+        }
+      ]
+    },
+    {
+      "id": "a1-e2.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-e2.mistake.1",
+          "when": "Wishes take the accusative ending",
+          "setup": "Maya wishes Lena a nice evening with the wrong ending.",
+          "said": {
+            "id": "a1-e2.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Schönes Feierabend!",
+            "en": "Have a nice evening!"
+          },
+          "reply": {
+            "id": "a1-e2.mistake.1.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Schönen Feierabend! Der Feierabend, also -en. Aber ich versteh dich.",
+            "en": "Schönen Feierabend! Der Feierabend, so -en. But I get you."
+          },
+          "fix": "Schönen Feierabend! der Feierabend in the accusative takes -en, das Wochenende takes -es."
+        },
+        {
+          "id": "a1-e2.mistake.2",
+          "when": "vorhaben is separable",
+          "setup": "Maya puts vor in the wrong place.",
+          "said": {
+            "id": "a1-e2.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Hast du am Wochenende vor was?",
+            "en": "Got plans for the weekend?"
+          },
+          "reply": {
+            "id": "a1-e2.mistake.2.reply",
+            "who": "lena",
+            "mood": "confused",
+            "de": "Vor kommt ans Ende: Hast du am Wochenende was vor?",
+            "en": "Vor goes at the end: Hast du am Wochenende was vor?"
+          },
+          "fix": "Hast du am Wochenende was vor? The prefix vor goes to the end."
+        },
+        {
+          "id": "a1-e2.mistake.3",
+          "when": "Neighbours get Sie",
+          "setup": "Maya asks Frau Schulz with du.",
+          "said": {
+            "id": "a1-e2.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Wohnst du schon lange hier?",
+            "en": "Have you lived here long?"
+          },
+          "reply": {
+            "id": "a1-e2.mistake.3.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Wir siezen uns, Frau Brooks. Fragen Sie: Wohnen Sie schon lange hier?",
+            "en": "We use Sie, Ms Brooks. Ask: Wohnen Sie schon lange hier?"
+          },
+          "fix": "Wohnen Sie schon lange hier? Use Sie with a neighbour you do not know well."
+        }
+      ]
+    },
+    {
+      "id": "a1-e2.s.fact",
+      "type": "fact",
+      "title": "Mahlzeit",
+      "text": "Mahlzeit (literally \"mealtime\") is said in offices across Germany from about 11 am to 2 pm, and sometimes all day, as a greeting in corridors. Nobody fully knows when it's \"too late\" for Mahlzeit. Some people find it charming, some hate it, everybody says it."
+    },
+    {
+      "id": "a1-e2.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-e2.q1",
+          "q": "Reply to: Schönes Wochenende!",
+          "accept": [
+            "Danke, gleichfalls!",
+            "Dir auch!",
+            "Danke, dir auch!"
+          ],
+          "why": "Danke, gleichfalls! (or Dir auch!)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e2.q2",
+          "q": "Turn into a tag question: Du kommst aus England.",
+          "accept": [
+            "Du kommst aus England, oder?",
+            "Du kommst aus England, nicht?",
+            "Du kommst aus England, ne?",
+            "Du kommst aus England, gell?"
+          ],
+          "why": "Du kommst aus England, oder? (or nicht? / ne? / gell?) Word order doesn't change."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e2.q3",
+          "q": "Translate: \"Got plans for the weekend?\" (du)",
+          "accept": [
+            "Hast du am Wochenende was vor?"
+          ],
+          "why": "Hast du am Wochenende was vor? vorhaben is separable."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e2.q4",
+          "q": "What does Geht so mean?",
+          "options": [
+            "So-so",
+            "It's going great",
+            "I'm leaving",
+            "Not at all"
+          ],
+          "answer": 0,
+          "why": "So-so."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e2.q5",
+          "q": "Your colleague says Mahlzeit! What do you say?",
+          "options": [
+            "Mahlzeit!",
+            "Gute Nacht!",
+            "Wie bitte?",
+            "Guten Morgen!"
+          ],
+          "answer": 0,
+          "why": "Mahlzeit! Just echo it."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e2.q6",
+          "q": "Fill in the ending: Schön___ Feierabend!",
+          "accept": [
+            "en",
+            "Schönen"
+          ],
+          "why": "Schönen. der Feierabend, accusative = -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-e2.q7",
+          "q": "Translate (to a neighbour): \"Have you lived here long?\"",
+          "accept": [
+            "Wohnen Sie schon lange hier?"
+          ],
+          "why": "Wohnen Sie schon lange hier? Sie-form for a neighbour."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-e2.q8",
+          "q": "What is Feierabend?",
+          "options": [
+            "The end of the working day",
+            "A kind of meal",
+            "A weekend trip",
+            "A greeting at lunch"
+          ],
+          "answer": 0,
+          "why": "The end of the working day (and the free time after it)."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three phrases only: Alles klar? / Schönes Wochenende! / Danke, gleichfalls! Use them this week.",
+      "revisit": "a1-e2.s.closers"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 5 or 6 went wrong, learn the closers table. If 2, review the tag question box. If 3, revisit separable verbs (Lesson 37).",
+      "revisit": "a1-e2.s.closers"
+    },
+    {
+      "min": 7,
+      "text": "You're officially part of the office kitchen culture."
+    }
+  ],
+  "task": {
+    "text": "This Friday, wish three people Schönes Wochenende! and add one tag question to a conversation (... oder?).",
+    "checklist": [
+      "Schönes Wochenende! to three people",
+      "One tag question",
+      "Danke, gleichfalls!"
+    ]
+  }
+}

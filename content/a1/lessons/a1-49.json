@@ -1,0 +1,715 @@
+{
+  "id": "a1-49",
+  "number": "49",
+  "module": "a1-m7",
+  "title": "Talking about the weather",
+  "goal": "Describe the weather, understand a forecast, and master German's favourite small-talk topic.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya survived the supermarket.",
+    "teaser": "Small talk in the office kitchen."
+  },
+  "words": [
+    {
+      "id": "w.wie-ist-das-wetter",
+      "de": "Wie ist das Wetter?",
+      "en": "What's the weather like?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.was-fuer-ein-wetter",
+      "de": "Was für ein Wetter!",
+      "en": "What weather!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.mir-ist-heiss",
+      "de": "Mir ist heiß.",
+      "en": "I'm hot.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wetter",
+      "de": "Wetter",
+      "en": "weather",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.grad",
+      "de": "Grad",
+      "en": "degree",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Grad"
+    },
+    {
+      "id": "w.regenschirm",
+      "de": "Regenschirm",
+      "en": "umbrella",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Regenschirme"
+    },
+    {
+      "id": "w.gewitter",
+      "de": "Gewitter",
+      "en": "thunderstorm",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Gewitter"
+    },
+    {
+      "id": "w.sonne",
+      "de": "Sonne",
+      "en": "sun",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.regen",
+      "de": "Regen",
+      "en": "rain",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.wind",
+      "de": "Wind",
+      "en": "wind",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Winde"
+    },
+    {
+      "id": "w.schnee",
+      "de": "Schnee",
+      "en": "snow",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.wolke",
+      "de": "Wolke",
+      "en": "cloud",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Wolken"
+    },
+    {
+      "id": "w.nebel",
+      "de": "Nebel",
+      "en": "fog",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.fruehling",
+      "de": "Frühling",
+      "en": "spring",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.sommer",
+      "de": "Sommer",
+      "en": "summer",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Sommer"
+    },
+    {
+      "id": "w.herbst",
+      "de": "Herbst",
+      "en": "autumn",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.winter",
+      "de": "Winter",
+      "en": "winter",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.regnen",
+      "de": "regnen",
+      "en": "to rain",
+      "pos": "verb",
+      "thirdPerson": "regnet"
+    },
+    {
+      "id": "w.kalt",
+      "de": "kalt",
+      "en": "cold",
+      "pos": "adj"
+    },
+    {
+      "id": "w.warm",
+      "de": "warm",
+      "en": "warm",
+      "pos": "adj"
+    },
+    {
+      "id": "w.es-gibt",
+      "de": "es gibt",
+      "en": "there is / there are",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.mir-ist-kalt",
+      "de": "Mir ist kalt.",
+      "en": "I'm cold.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.schneien",
+      "de": "schneien",
+      "en": "to snow",
+      "pos": "verb",
+      "thirdPerson": "schneit"
+    },
+    {
+      "id": "w.scheinen",
+      "de": "scheinen",
+      "en": "to shine",
+      "pos": "verb",
+      "thirdPerson": "scheint"
+    },
+    {
+      "id": "w.sonnig",
+      "de": "sonnig",
+      "en": "sunny",
+      "pos": "adj"
+    },
+    {
+      "id": "w.windig",
+      "de": "windig",
+      "en": "windy",
+      "pos": "adj"
+    },
+    {
+      "id": "w.bewoelkt",
+      "de": "bewölkt",
+      "en": "cloudy",
+      "pos": "adj"
+    },
+    {
+      "id": "w.neblig",
+      "de": "neblig",
+      "en": "foggy",
+      "pos": "adj"
+    },
+    {
+      "id": "w.heiss",
+      "de": "heiß",
+      "en": "hot",
+      "pos": "adj"
+    },
+    {
+      "id": "w.schwuel",
+      "de": "schwül",
+      "en": "muggy",
+      "pos": "adj"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-49.s.scene",
+      "type": "dialogue",
+      "title": "In the stairwell with Frau Schulz",
+      "caption": "Weather is Germany's favourite small-talk topic. Listen for es.",
+      "moments": [
+        {
+          "id": "a1-49.scene.m1",
+          "scene": "stairwell",
+          "time": "morning",
+          "place": "Rainy morning",
+          "lines": [
+            {
+              "id": "a1-49.scene.m1.1",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Guten Morgen, Maya! Was für ein Wetter!",
+              "en": "Good morning, Maya! What weather!"
+            },
+            {
+              "id": "a1-49.scene.m1.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Ja, es regnet schon wieder.",
+              "en": "Yes, it's raining again."
+            },
+            {
+              "id": "a1-49.scene.m1.3",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Und es ist kalt. Nur zehn Grad! Im Mai!",
+              "en": "And it's cold. Only ten degrees! In May!"
+            },
+            {
+              "id": "a1-49.scene.m1.4",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Gestern war es so schön. Die Sonne hat geschienen.",
+              "en": "Yesterday it was so nice. The sun was shining."
+            }
+          ],
+          "collects": [
+            "w.was-fuer-ein-wetter",
+            "w.regnen",
+            "w.kalt",
+            "w.grad",
+            "w.sonne",
+            "w.scheinen"
+          ]
+        },
+        {
+          "id": "a1-49.scene.m2",
+          "scene": "stairwell",
+          "time": "morning",
+          "place": "And tomorrow?",
+          "lines": [
+            {
+              "id": "a1-49.scene.m2.1",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Typisch Berlin. Nehmen Sie einen Regenschirm mit!",
+              "en": "Typical Berlin. Take an umbrella!"
+            },
+            {
+              "id": "a1-49.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Und morgen?",
+              "en": "And tomorrow?"
+            },
+            {
+              "id": "a1-49.scene.m2.3",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Morgen soll es Gewitter geben.",
+              "en": "Tomorrow there's supposed to be a thunderstorm."
+            }
+          ],
+          "collects": [
+            "w.regenschirm",
+            "w.gewitter",
+            "w.wetter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-49.s.es",
+      "type": "explore",
+      "title": "The weather es",
+      "intro": "Weather verbs have no real subject, so German uses es (it), just like English.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Pattern",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "es + weather verb",
+            "es regnet, es schneit, es donnert, es blitzt, es hagelt"
+          ],
+          [
+            "es ist + adjective",
+            "es ist sonnig / warm / heiß / kalt / windig / bewölkt / neblig"
+          ],
+          [
+            "es gibt + accusative",
+            "es gibt ein Gewitter, es gibt einen Sturm"
+          ],
+          [
+            "the sun",
+            "die Sonne scheint"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "a1-49.s.es-moves",
+      "type": "explore",
+      "title": "es never disappears",
+      "intro": "Tap to read.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-49.es-moves.moves",
+            "label": "es moves behind the verb",
+            "de": "Heute regnet es. Morgen ist es kalt.",
+            "detail": "When something else is in position 1, es moves behind the verb, but it never disappears."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-49.s.words",
+      "type": "explore",
+      "title": "Noun, adjective, verb",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Noun",
+          "Adjective",
+          "Verb"
+        ],
+        "rows": [
+          [
+            "die Sonne",
+            "sonnig",
+            "scheinen"
+          ],
+          [
+            "der Regen",
+            "regnerisch",
+            "regnen"
+          ],
+          [
+            "der Wind",
+            "windig",
+            "wehen"
+          ],
+          [
+            "der Schnee",
+            "verschneit",
+            "schneien"
+          ],
+          [
+            "die Wolke",
+            "bewölkt / wolkig",
+            "–"
+          ],
+          [
+            "der Nebel",
+            "neblig",
+            "–"
+          ]
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "a1-49.s.units",
+      "type": "explore",
+      "title": "Degrees and seasons",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-49.units.temp",
+            "label": "Temperatures",
+            "de": "Es sind 20 Grad. Es ist minus fünf Grad.",
+            "detail": "Wie viel Grad sind es? Germans use Celsius: 0 is freezing, 20 is pleasant, 30 is a heatwave."
+          },
+          {
+            "id": "a1-49.units.seasons",
+            "label": "Seasons are masculine",
+            "de": "im Winter, im Sommer, im Mai",
+            "detail": "der Frühling, der Sommer, der Herbst, der Winter. Use im for in: im Winter. Months too: im Mai."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-49.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-49.more.today",
+            "label": "Asking",
+            "de": "Wie ist das Wetter heute?",
+            "detail": "What's the weather like today?"
+          },
+          {
+            "id": "a1-49.more.muggy",
+            "label": "Muggy",
+            "de": "Es ist schwül.",
+            "detail": "It's muggy."
+          },
+          {
+            "id": "a1-49.more.autumn",
+            "label": "Autumn",
+            "de": "Im Herbst ist es oft grau.",
+            "detail": "In autumn it's often grey."
+          },
+          {
+            "id": "a1-49.more.snow",
+            "label": "Yesterday",
+            "de": "Gestern hat es geschneit.",
+            "detail": "It snowed yesterday."
+          },
+          {
+            "id": "a1-49.more.warm",
+            "label": "Tomorrow",
+            "de": "Morgen wird es warm.",
+            "detail": "It'll be warm tomorrow."
+          },
+          {
+            "id": "a1-49.more.me",
+            "label": "Me",
+            "de": "Mir ist kalt. Mir ist heiß.",
+            "detail": "I'm cold. I'm hot. This is the dative, from Lesson 43."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-49.s.cards",
+      "type": "flipCards",
+      "title": "Talk about the weather",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-49.card.1",
+          "de": "It's raining.",
+          "back": "Es regnet.",
+          "wordId": "w.regnen"
+        },
+        {
+          "id": "a1-49.card.2",
+          "de": "It's sunny and warm.",
+          "back": "Es ist sonnig und warm.",
+          "wordId": "w.sonnig"
+        },
+        {
+          "id": "a1-49.card.3",
+          "de": "There's a thunderstorm.",
+          "back": "Es gibt ein Gewitter.",
+          "wordId": "w.gewitter"
+        },
+        {
+          "id": "a1-49.card.4",
+          "de": "It snowed yesterday.",
+          "back": "Gestern hat es geschneit.",
+          "wordId": "w.schneien"
+        },
+        {
+          "id": "a1-49.card.5",
+          "de": "I'm cold.",
+          "back": "Mir ist kalt.",
+          "wordId": "w.mir-ist-kalt"
+        },
+        {
+          "id": "a1-49.card.6",
+          "de": "I'm hot.",
+          "back": "Mir ist heiß.",
+          "wordId": "w.mir-ist-heiss"
+        },
+        {
+          "id": "a1-49.card.7",
+          "de": "What's the weather like?",
+          "back": "Wie ist das Wetter?",
+          "wordId": "w.wie-ist-das-wetter"
+        },
+        {
+          "id": "a1-49.card.8",
+          "de": "What weather!",
+          "back": "Was für ein Wetter!",
+          "wordId": "w.was-fuer-ein-wetter"
+        }
+      ]
+    },
+    {
+      "id": "a1-49.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-49.mistake.1",
+          "when": "Weather verbs use haben",
+          "setup": "Maya puts a weather verb into the Perfekt with sein.",
+          "said": {
+            "id": "a1-49.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Gestern ist es geregnet.",
+            "en": "It rained yesterday."
+          },
+          "reply": {
+            "id": "a1-49.mistake.1.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Es hat geregnet, Frau Brooks. Das Wetter nimmt haben. Die Sonne hat geschienen.",
+            "en": "Es hat geregnet, Ms Brooks. Weather takes haben."
+          },
+          "fix": "Es hat geregnet. Es hat geschneit. Die Sonne hat geschienen."
+        },
+        {
+          "id": "a1-49.mistake.2",
+          "when": "Mir ist heiß, not ich bin heiß",
+          "setup": "Maya says she is hot with ich bin.",
+          "said": {
+            "id": "a1-49.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich bin heiß.",
+            "en": "I'm hot."
+          },
+          "reply": {
+            "id": "a1-49.mistake.2.reply",
+            "who": "jonas",
+            "mood": "surprised",
+            "de": "Ha! Ich bin heiß heißt etwas ganz anderes. Du meinst: Mir ist heiß.",
+            "en": "Ha! Ich bin heiß means something quite different. You mean: Mir ist heiß."
+          },
+          "fix": "Mir ist heiß. For how you feel the temperature, use the dative: Mir ist kalt, Mir ist heiß."
+        },
+        {
+          "id": "a1-49.mistake.3",
+          "when": "Wetter is neuter",
+          "setup": "Maya gives the weather the wrong article.",
+          "said": {
+            "id": "a1-49.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Der Wetter ist schlecht heute.",
+            "en": "The weather is bad today."
+          },
+          "reply": {
+            "id": "a1-49.mistake.3.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Das Wetter, Frau Brooks. Und auch das Gewitter.",
+            "en": "Das Wetter, Ms Brooks. And das Gewitter too."
+          },
+          "fix": "das Wetter and das Gewitter are both neuter."
+        }
+      ]
+    },
+    {
+      "id": "a1-49.s.fact",
+      "type": "fact",
+      "title": "No bad weather",
+      "text": "Germans have a saying: Es gibt kein schlechtes Wetter, nur schlechte Kleidung. (There's no bad weather, only bad clothing.) And grey, drizzly, miserable days are called Schmuddelwetter (grubby weather). Complaining about the weather is a national pastime, so this is your easiest small-talk ticket."
+    },
+    {
+      "id": "a1-49.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-49.q1",
+          "q": "Translate: \"It's raining.\"",
+          "accept": [
+            "Es regnet."
+          ],
+          "why": "Es regnet."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-49.q2",
+          "q": "Translate: \"It's sunny and warm.\"",
+          "accept": [
+            "Es ist sonnig und warm."
+          ],
+          "why": "Es ist sonnig und warm."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-49.q3",
+          "q": "Start with Heute: Es schneit.",
+          "accept": [
+            "Heute schneit es."
+          ],
+          "why": "Heute schneit es. es moves after the verb but stays."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-49.q4",
+          "q": "Fill in: Es ___ ein Gewitter. (there is)",
+          "accept": [
+            "gibt"
+          ],
+          "why": "gibt. es gibt + accusative."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-49.q5",
+          "q": "Perfekt: Es regnet. → Gestern ...",
+          "accept": [
+            "Gestern hat es geregnet."
+          ],
+          "why": "Gestern hat es geregnet. haben + participle."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-49.q6",
+          "q": "Translate: \"I'm cold.\"",
+          "accept": [
+            "Mir ist kalt."
+          ],
+          "why": "Mir ist kalt. A dative feeling, not ich bin kalt."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-49.q7",
+          "q": "___ Winter ist es kalt.",
+          "options": [
+            "Im",
+            "Am",
+            "In",
+            "Um"
+          ],
+          "answer": 0,
+          "why": "Im. Seasons and months take im."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-49.q8",
+          "q": "Translate: \"What's the weather like?\"",
+          "accept": [
+            "Wie ist das Wetter?"
+          ],
+          "why": "Wie ist das Wetter?"
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Each morning this week, look out of the window and say one sentence about the weather in German.",
+      "revisit": "a1-49.s.es"
+    },
+    {
+      "min": 4,
+      "text": "If 3 or 4 went wrong, review the es patterns table. If 5, see Watch out. If 6, revisit mir ist from Lesson 43.",
+      "revisit": "a1-49.s.es"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for any stairwell conversation in Germany."
+    }
+  ],
+  "task": {
+    "text": "Check a German weather app or website (set to German) and tell someone tomorrow's weather in two sentences.",
+    "checklist": [
+      "A German weather source",
+      "Tomorrow's weather",
+      "Two sentences",
+      "es in the right place"
+    ]
+  }
+}

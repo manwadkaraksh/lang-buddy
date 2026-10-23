@@ -1,0 +1,821 @@
+{
+  "id": "a1-48",
+  "number": "48",
+  "module": "a1-m7",
+  "title": "The great supermarket mission",
+  "goal": "Find what you need, understand quantities and packaging, and survive the German checkout.",
+  "minutes": 15,
+  "dependsOn": [],
+  "story": {
+    "previously": "Maya heard about Schulz's holiday.",
+    "teaser": "Frau Schulz and the weather."
+  },
+  "words": [
+    {
+      "id": "w.einkaufsliste",
+      "de": "Einkaufsliste",
+      "en": "shopping list",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Einkaufslisten"
+    },
+    {
+      "id": "w.kilo",
+      "de": "Kilo",
+      "en": "kilo",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.gramm",
+      "de": "Gramm",
+      "en": "gram",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.liter",
+      "de": "Liter",
+      "en": "litre",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.flasche",
+      "de": "Flasche",
+      "en": "bottle",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Flaschen"
+    },
+    {
+      "id": "w.dose",
+      "de": "Dose",
+      "en": "tin, can",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Dosen"
+    },
+    {
+      "id": "w.packung",
+      "de": "Packung",
+      "en": "packet",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Packungen"
+    },
+    {
+      "id": "w.glas",
+      "de": "Glas",
+      "en": "jar, glass",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Gläser"
+    },
+    {
+      "id": "w.becher",
+      "de": "Becher",
+      "en": "cup",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Becher"
+    },
+    {
+      "id": "w.tafel",
+      "de": "Tafel",
+      "en": "bar (of chocolate)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Tafeln"
+    },
+    {
+      "id": "w.stueck",
+      "de": "Stück",
+      "en": "piece, block",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Stücke"
+    },
+    {
+      "id": "w.pfand",
+      "de": "Pfand",
+      "en": "deposit",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.pfandautomat",
+      "de": "Pfandautomat",
+      "en": "bottle return machine",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Pfandautomaten"
+    },
+    {
+      "id": "w.kasse",
+      "de": "Kasse",
+      "en": "checkout",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kassen"
+    },
+    {
+      "id": "w.gang",
+      "de": "Gang",
+      "en": "aisle",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Gänge"
+    },
+    {
+      "id": "w.tuete",
+      "de": "Tüte",
+      "en": "bag",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Tüten"
+    },
+    {
+      "id": "w.regal",
+      "de": "Regal",
+      "en": "shelf",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Regale"
+    },
+    {
+      "id": "w.angebot",
+      "de": "Angebot",
+      "en": "special offer",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Angebote"
+    },
+    {
+      "id": "w.kartoffel",
+      "de": "Kartoffel",
+      "en": "potato",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kartoffeln"
+    },
+    {
+      "id": "w.kaese",
+      "de": "Käse",
+      "en": "cheese",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.milch",
+      "de": "Milch",
+      "en": "milk",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.ei",
+      "de": "Ei",
+      "en": "egg",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Eier"
+    },
+    {
+      "id": "w.wo-finde-ich",
+      "de": "Wo finde ich ...?",
+      "en": "Where can I find ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.brauchen-sie-eine-tuete",
+      "de": "Brauchen Sie eine Tüte?",
+      "en": "Do you need a bag?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.darf-es-mehr-sein",
+      "de": "Darf es ein bisschen mehr sein?",
+      "en": "Is a bit more OK?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-haette-gern",
+      "de": "Ich hätte gern ...",
+      "en": "I'd like ... (extra polite)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.supermarkt",
+      "de": "Supermarkt",
+      "en": "supermarket",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Supermärkte"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1-48.s.scene",
+      "type": "dialogue",
+      "title": "Maya and Jonas at the supermarket",
+      "caption": "A shopping list, a question to an employee and the German checkout.",
+      "moments": [
+        {
+          "id": "a1-48.scene.m1",
+          "scene": "kitchen",
+          "time": "day",
+          "place": "At home · The list",
+          "lines": [
+            {
+              "id": "a1-48.scene.m1.1",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Hast du die Einkaufsliste?",
+              "en": "Have you got the shopping list?"
+            },
+            {
+              "id": "a1-48.scene.m1.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ja: ein Kilo Kartoffeln, zwei Flaschen Wasser, eine Packung Nudeln, 200 Gramm Käse ...",
+              "en": "Yes: a kilo of potatoes, two bottles of water, a packet of pasta, 200 grams of cheese ..."
+            }
+          ],
+          "collects": [
+            "w.einkaufsliste",
+            "w.kilo",
+            "w.kartoffel",
+            "w.flasche",
+            "w.packung",
+            "w.gramm",
+            "w.kaese"
+          ]
+        },
+        {
+          "id": "a1-48.scene.m2",
+          "scene": "supermarket",
+          "time": "day",
+          "place": "Supermarket · Aisle three",
+          "lines": [
+            {
+              "id": "a1-48.scene.m2.1",
+              "who": "maya",
+              "mood": "neutral",
+              "stage": "(to an employee)",
+              "de": "Entschuldigung, wo finde ich die Eier?",
+              "en": "Excuse me, where can I find the eggs?"
+            },
+            {
+              "id": "a1-48.scene.m2.2",
+              "who": "extra",
+              "name": "Employee",
+              "look": 1,
+              "mood": "neutral",
+              "de": "In Gang drei, neben der Milch.",
+              "en": "In aisle three, next to the milk."
+            },
+            {
+              "id": "a1-48.scene.m2.3",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Und Pfandflaschen! Wir haben zwanzig Flaschen zu Hause.",
+              "en": "And deposit bottles! We've got twenty bottles at home."
+            }
+          ],
+          "collects": [
+            "w.wo-finde-ich",
+            "w.ei",
+            "w.gang",
+            "w.milch",
+            "w.pfand"
+          ]
+        },
+        {
+          "id": "a1-48.scene.m3",
+          "scene": "supermarket",
+          "time": "day",
+          "place": "The checkout",
+          "lines": [
+            {
+              "id": "a1-48.scene.m3.1",
+              "who": "extra",
+              "name": "Cashier",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Brauchen Sie eine Tüte?",
+              "en": "Do you need a bag?"
+            },
+            {
+              "id": "a1-48.scene.m3.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Nein danke, ich habe eine Tasche.",
+              "en": "No thanks, I've got a bag."
+            },
+            {
+              "id": "a1-48.scene.m3.3",
+              "who": "extra",
+              "name": "Cashier",
+              "look": 2,
+              "mood": "neutral",
+              "de": "23,40 Euro. Haben Sie eine Payback-Karte?",
+              "en": "23.40 euros. Do you have a Payback card?"
+            },
+            {
+              "id": "a1-48.scene.m3.4",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Nein. Mit Karte, bitte.",
+              "en": "No. By card, please."
+            }
+          ],
+          "collects": [
+            "w.brauchen-sie-eine-tuete",
+            "w.tuete",
+            "w.kasse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-48.s.quantities",
+      "type": "explore",
+      "title": "Quantities: no \"of\" in German",
+      "intro": "English says a bottle of water. German just puts the noun after: eine Flasche Wasser. No von, no extra article, no case change.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "ein Kilo Tomaten",
+            "a kilo of tomatoes"
+          ],
+          [
+            "ein Pfund Hackfleisch",
+            "a pound (500 g) of mince"
+          ],
+          [
+            "200 Gramm Käse",
+            "200 grams of cheese"
+          ],
+          [
+            "ein Liter Milch",
+            "a litre of milk"
+          ],
+          [
+            "eine Flasche Wein",
+            "a bottle of wine"
+          ],
+          [
+            "eine Dose Tomaten",
+            "a tin of tomatoes"
+          ],
+          [
+            "eine Packung Nudeln",
+            "a packet of pasta"
+          ],
+          [
+            "ein Glas Honig",
+            "a jar of honey"
+          ],
+          [
+            "ein Becher Joghurt",
+            "a pot of yoghurt"
+          ],
+          [
+            "eine Tafel Schokolade",
+            "a bar of chocolate"
+          ],
+          [
+            "ein Stück Butter",
+            "a block of butter"
+          ],
+          [
+            "ein Bund Petersilie",
+            "a bunch of parsley"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-48.s.plural",
+      "type": "explore",
+      "title": "Measurements and containers",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-48.plural.measure",
+            "label": "Measurements have no plural",
+            "de": "zwei Kilo, drei Liter, 200 Gramm",
+            "detail": "Kilo, Gramm, Liter and Pfund stay singular after a number."
+          },
+          {
+            "id": "a1-48.plural.container",
+            "label": "Containers do have a plural",
+            "de": "zwei Flaschen, drei Dosen, zwei Packungen",
+            "detail": "Think: you count bottles, but you measure kilos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-48.s.layout",
+      "type": "explore",
+      "title": "Where's what in the store",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "rows": [
+          [
+            "Obst und Gemüse",
+            "fruit and veg"
+          ],
+          [
+            "die Kühltheke",
+            "chilled counter"
+          ],
+          [
+            "die Fleischtheke / Käsetheke",
+            "meat / cheese counter"
+          ],
+          [
+            "die Backwaren",
+            "bakery goods"
+          ],
+          [
+            "die Getränke",
+            "drinks"
+          ],
+          [
+            "die Tiefkühlware",
+            "frozen food"
+          ],
+          [
+            "der Gang",
+            "aisle"
+          ],
+          [
+            "die Kasse",
+            "checkout"
+          ]
+        ],
+        "deColumns": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "a1-48.s.where",
+      "type": "explore",
+      "title": "Saying where things are",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-48.where.dative",
+            "label": "Location uses the dative",
+            "de": "im Regal, neben der Milch, hinter dem Brot, in der Kühltheke",
+            "detail": "You met neben, hinter and im in Lesson 40. Where something is takes the dative."
+          },
+          {
+            "id": "a1-48.where.gang",
+            "label": "Aisles use in",
+            "de": "In Gang drei",
+            "detail": "In Gang drei, neben der Milch."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-48.s.more",
+      "type": "explore",
+      "title": "More examples",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-48.more.deli",
+            "label": "At the deli counter",
+            "de": "Ich hätte gern 100 Gramm Salami, bitte.",
+            "detail": "I'd like 100 grams of salami, please."
+          },
+          {
+            "id": "a1-48.more.more",
+            "label": "They always ask",
+            "de": "Darf es ein bisschen mehr sein?",
+            "detail": "Is a bit more OK?"
+          },
+          {
+            "id": "a1-48.more.none",
+            "label": "No eggs left",
+            "de": "Haben Sie keine Eier mehr?",
+            "detail": "Have you got no eggs left?"
+          },
+          {
+            "id": "a1-48.more.offer",
+            "label": "On special offer",
+            "de": "Das ist im Angebot.",
+            "detail": "That's on special offer."
+          },
+          {
+            "id": "a1-48.more.machine",
+            "label": "Bottle return",
+            "de": "Wo ist der Pfandautomat?",
+            "detail": "Where's the bottle return machine?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-48.s.survival",
+      "type": "explore",
+      "title": "Supermarket survival",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-48.survival.checkout",
+            "label": "The German checkout is a sport",
+            "de": "Mit Karte, bitte.",
+            "detail": "The cashier scans at high speed and there is no packer. Have your bag open and pack fast, or move everything to the shelf behind the till."
+          },
+          {
+            "id": "a1-48.survival.pfand",
+            "label": "Pfand: a deposit on bottles and cans",
+            "de": "Pfandflaschen",
+            "detail": "Most bottles and cans carry a deposit (8, 15 or 25 cents). Return them to the Pfandautomat and you get a receipt to redeem at the till."
+          },
+          {
+            "id": "a1-48.survival.sunday",
+            "label": "Sundays are closed",
+            "de": "Am Sonntag geschlossen",
+            "detail": "Almost all supermarkets shut on Sundays. Shop on Saturday or use a station supermarket."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-48.s.cards",
+      "type": "flipCards",
+      "title": "At the supermarket",
+      "prompt": "Say it in German, then tap the card to check.",
+      "cards": [
+        {
+          "id": "a1-48.card.1",
+          "de": "a bottle of water",
+          "back": "eine Flasche Wasser. No \"of\".",
+          "wordId": "w.flasche"
+        },
+        {
+          "id": "a1-48.card.2",
+          "de": "two kilos of potatoes",
+          "back": "zwei Kilo Kartoffeln. Kilo stays singular.",
+          "wordId": "w.kilo"
+        },
+        {
+          "id": "a1-48.card.3",
+          "de": "three tins of tomatoes",
+          "back": "drei Dosen Tomaten. Containers take a plural.",
+          "wordId": "w.dose"
+        },
+        {
+          "id": "a1-48.card.4",
+          "de": "Where can I find the milk?",
+          "back": "Wo finde ich die Milch?",
+          "wordId": "w.wo-finde-ich"
+        },
+        {
+          "id": "a1-48.card.5",
+          "de": "What is Pfand?",
+          "back": "A deposit on bottles and cans, paid back at the return machine.",
+          "wordId": "w.pfand"
+        },
+        {
+          "id": "a1-48.card.6",
+          "de": "Do you need a bag?",
+          "back": "Brauchen Sie eine Tüte?",
+          "wordId": "w.brauchen-sie-eine-tuete"
+        },
+        {
+          "id": "a1-48.card.7",
+          "de": "200 grams of cheese, please",
+          "back": "Ich hätte gern 200 Gramm Käse, bitte.",
+          "wordId": "w.ich-haette-gern"
+        },
+        {
+          "id": "a1-48.card.8",
+          "de": "Is a bit more OK?",
+          "back": "Darf es ein bisschen mehr sein?",
+          "wordId": "w.darf-es-mehr-sein"
+        }
+      ]
+    },
+    {
+      "id": "a1-48.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-48.mistake.1",
+          "when": "No von between the container and the thing",
+          "setup": "Maya asks for wine with a von.",
+          "said": {
+            "id": "a1-48.mistake.1.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Eine Flasche von Wein, bitte.",
+            "en": "A bottle of wine, please."
+          },
+          "reply": {
+            "id": "a1-48.mistake.1.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Von Wein? Du brauchst kein von: eine Flasche Wein.",
+            "en": "Von wine? You don't need von: eine Flasche Wein."
+          },
+          "fix": "eine Flasche Wein. German puts the noun straight after the container."
+        },
+        {
+          "id": "a1-48.mistake.2",
+          "when": "Containers take a plural",
+          "setup": "Maya counts bottles in the singular.",
+          "said": {
+            "id": "a1-48.mistake.2.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich brauche zwei Flasche Wasser.",
+            "en": "I need two bottles of water."
+          },
+          "reply": {
+            "id": "a1-48.mistake.2.reply",
+            "who": "extra",
+            "name": "Cashier",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Zwei Flaschen, ja? Die zählt man.",
+            "en": "Two bottles, yes? You count those."
+          },
+          "fix": "zwei Flaschen Wasser. Containers take a plural; measurements like Kilo and Liter do not."
+        },
+        {
+          "id": "a1-48.mistake.3",
+          "when": "Ich hätte gern, not ich habe gern",
+          "setup": "Maya orders at the deli with haben.",
+          "said": {
+            "id": "a1-48.mistake.3.said",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Ich habe gern 200 Gramm Käse.",
+            "en": "I'd like 200 grams of cheese."
+          },
+          "reply": {
+            "id": "a1-48.mistake.3.reply",
+            "who": "extra",
+            "name": "Employee",
+            "look": 1,
+            "mood": "confused",
+            "de": "Ach so, Sie hätten gern 200 Gramm Käse. Gern!",
+            "en": "Ah, you would like 200 grams of cheese. Gladly!"
+          },
+          "fix": "Ich hätte gern 200 Gramm Käse, bitte. hätte gern is the polite way to order."
+        }
+      ]
+    },
+    {
+      "id": "a1-48.s.fact",
+      "type": "fact",
+      "title": "The bottle kindness",
+      "text": "Germans return about 98% of single-use deposit bottles. In cities you'll see people leave empty bottles next to bins rather than inside, so collectors can return them easily. It's a small, very German act of kindness."
+    },
+    {
+      "id": "a1-48.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a1-48.q1",
+          "q": "Translate: \"a bottle of water\"",
+          "accept": [
+            "eine Flasche Wasser"
+          ],
+          "why": "eine Flasche Wasser. No \"of\"."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-48.q2",
+          "q": "Translate: \"two kilos of potatoes\"",
+          "accept": [
+            "zwei Kilo Kartoffeln",
+            "zwei Kilogramm Kartoffeln"
+          ],
+          "why": "zwei Kilo Kartoffeln. Kilo stays singular."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-48.q3",
+          "q": "Fill in: drei ___ Tomaten (tin, plural)",
+          "accept": [
+            "Dosen"
+          ],
+          "why": "Dosen. Containers take a plural."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-48.q4",
+          "q": "What is Pfand?",
+          "options": [
+            "A deposit on bottles and cans that you get back",
+            "A kind of shopping bag",
+            "A loyalty card",
+            "The checkout"
+          ],
+          "answer": 0,
+          "why": "A deposit on bottles and cans that you get back at the return machine."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-48.q5",
+          "q": "Translate: \"Where can I find the milk?\"",
+          "accept": [
+            "Wo finde ich die Milch?"
+          ],
+          "why": "Wo finde ich die Milch?"
+        },
+        {
+          "kind": "choice",
+          "id": "a1-48.q6",
+          "q": "The cashier asks Brauchen Sie eine Tüte? What does she want to know?",
+          "options": [
+            "Whether you need a bag",
+            "Whether you have a card",
+            "Whether you want a receipt",
+            "Whether you have cash"
+          ],
+          "answer": 0,
+          "why": "Whether you need a (plastic or paper) bag."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-48.q7",
+          "q": "Correct the mistake: eine Flasche von Wein",
+          "accept": [
+            "eine Flasche Wein"
+          ],
+          "why": "eine Flasche Wein. No von."
+        },
+        {
+          "kind": "typed",
+          "id": "a1-48.q8",
+          "q": "Translate: \"I'd like 200 grams of cheese, please.\"",
+          "accept": [
+            "Ich hätte gern 200 Gramm Käse, bitte.",
+            "Ich hätte gern 200 Gramm Käse.",
+            "Ich möchte 200 Gramm Käse, bitte."
+          ],
+          "why": "Ich hätte gern 200 Gramm Käse, bitte."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Write your real shopping list in German using the quantities table, then redo the quiz.",
+      "revisit": "a1-48.s.quantities"
+    },
+    {
+      "min": 4,
+      "text": "If 1, 2, 3 or 7 went wrong, review \"no of in German\" and the plural rule. If 4 or 6, reread Supermarket survival.",
+      "revisit": "a1-48.s.plural"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for the checkout sprint. Good luck."
+    }
+  ],
+  "task": {
+    "text": "Write your next shopping list in German, with quantities. Then return at least one Pfand bottle and say Danke to the machine (optional).",
+    "checklist": [
+      "A list in German",
+      "A quantity for each item",
+      "One container word",
+      "One Pfand bottle returned"
+    ]
+  }
+}

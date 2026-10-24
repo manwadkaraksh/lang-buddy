@@ -132,10 +132,16 @@ export function TranslatorView({
               className={`-ml-3 mt-1 w-[calc(100%+0.75rem)] flex-1 resize-none rounded-none bg-transparent px-3 py-2 placeholder:text-base placeholder:font-normal placeholder:text-muted-foreground focus-visible:outline-none ${SENTENCE}`}
             />
             <div className={`${PANE_FOOTER} justify-between`}>
-              <p className="text-sm text-ink-2">
-                {text.length} / {MAX_TRANSLATE_CHARS}
-                <span className="sr-only"> characters</span>
-              </p>
+              <div className="flex items-center gap-1">
+                {/* Only German is read aloud: the left pane is German when translating German to English. */}
+                {direction === "de-en" && text.trim().length > 0 && (
+                  <ListenButton request={{ text: text.trim() }} label="the German text" appearance="text" className="-ml-3" />
+                )}
+                <p className="text-sm text-ink-2">
+                  {text.length} / {MAX_TRANSLATE_CHARS}
+                  <span className="sr-only"> characters</span>
+                </p>
+              </div>
               <Button type="button" variant="ghost" size="sm" onClick={clear} disabled={text.length === 0 && !shown}>
                 Clear
               </Button>
@@ -208,8 +214,8 @@ export function TranslatorView({
             <div className={PANE_FOOTER}>
               {outcome?.status === "ready" && (
                 <>
-                  {/* The Listen button reads the German side: the result, or the learner's text when going into English. */}
-                  <ListenButton request={{ text: direction === "en-de" ? outcome.translation : text }} label="the German" appearance="text" />
+                  {/* Reads the German result; when translating German to English the German is on the left, which has its own button. */}
+                  {shown?.direction === "en-de" && <ListenButton request={{ text: outcome.translation }} label="the German translation" appearance="text" />}
                   <Button type="button" variant="ghost" size="sm" onClick={() => void copyTranslation(outcome.translation)}>
                     {isCopied ? <Check aria-hidden /> : <Copy aria-hidden />} {isCopied ? "Copied" : "Copy"}
                   </Button>

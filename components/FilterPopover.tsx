@@ -116,7 +116,11 @@ export function FilterPopover({ open, onOpenChange, activeCount, onReset, doneLa
       if (event.key === "Escape") close();
     }
     function handlePointerDown(event: PointerEvent) {
-      if (!wrapperRef.current?.contains(event.target as Node)) onOpenChange(false);
+      const target = event.target as Element;
+      // A Select's list is drawn outside this panel (so it can float above it). Choosing from it is still inside the panel;
+      // closing here would remove the Select before the choice registers, and the filter would never apply.
+      if (target.closest("[data-radix-popper-content-wrapper]")) return;
+      if (!wrapperRef.current?.contains(target)) onOpenChange(false);
     }
     document.addEventListener("keydown", handleKeyDown);
     document.addEventListener("pointerdown", handlePointerDown);

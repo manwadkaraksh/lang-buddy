@@ -30,6 +30,10 @@ export const wordSnapshotSchema = z.object({
   english: z.string().min(1).max(300),
   example: z.string().max(500).nullable(),
   source: z.enum(["chat", "lesson", "dictionary", "translator"]),
+  /** Set only on words saved from a lesson: "a1-05", its number ("5", "E1") and its module (1 to 9). */
+  lessonKey: z.string().max(20).nullable().optional(),
+  lessonNumber: z.string().max(8).nullable().optional(),
+  moduleNumber: z.number().int().min(1).max(99).nullable().optional(),
   createdAt: timestamp,
   review: reviewSnapshotSchema.nullable(),
 });
@@ -61,6 +65,9 @@ export function snapshotToRows(userId: string, snapshot: WordSnapshot) {
     english: snapshot.english,
     example: snapshot.example,
     source: snapshot.source,
+    lesson_key: snapshot.lessonKey ?? null,
+    lesson_number: snapshot.lessonNumber ?? null,
+    module_number: snapshot.moduleNumber ?? null,
     created_at: snapshot.createdAt,
   };
   const review = snapshot.review && {

@@ -3,6 +3,7 @@ import {
   NO_FILTERS,
   appliedFilters,
   countBySource,
+  countLessonWords,
   filterWords,
   listWords,
   normalizeForSearch,
@@ -11,6 +12,7 @@ import {
   typeLabel,
   withType,
   withoutFilter,
+  wordLessonTag,
   wordTypes,
 } from "@/lib/words/list";
 import { toSavedWord, type SavedWordRow } from "@/lib/words/saved-words";
@@ -132,7 +134,7 @@ describe("filter helpers", () => {
 
   it("makes one chip per active filter", () => {
     expect(appliedFilters(NO_FILTERS)).toEqual([]);
-    expect(appliedFilters({ type: "noun", article: "der", sources: ["chat", "dictionary"], saved: "week" })).toEqual([
+    expect(appliedFilters({ ...NO_FILTERS, type: "noun", article: "der", sources: ["chat", "dictionary"], saved: "week" })).toEqual([
       { key: "type", label: "Nouns" },
       { key: "source:dictionary", label: "Dictionary" },
       { key: "source:chat", label: "Chat" },
@@ -140,8 +142,26 @@ describe("filter helpers", () => {
     ]);
   });
 
+  it("filters by module and lesson, and makes chips for them", () => {
+    const fromLesson = word({ lemma: "Moin", source: "lesson", lessonKey: "a1-01", lessonNumber: "1", moduleNumber: 1 });
+    const other = word({ lemma: "Brot", source: "lesson", lessonKey: "a1-48", lessonNumber: "48", moduleNumber: 7 });
+    const none = word({ lemma: "Hund", source: "dictionary" });
+    const all = [fromLesson, other, none];
+    expect(filterWords(all, { ...NO_FILTERS, module: "7" })).toEqual([other]);
+    expect(filterWords(all, { ...NO_FILTERS, lesson: "a1-01" })).toEqual([fromLesson]);
+    expect(countLessonWords(all)).toBe(2);
+    expect(wordLessonTag(other)).toBe("Lesson 48 · Module 7");
+    expect(wordLessonTag(none)).toBeNull();
+    const course = [{ number: 7, title: "Perfekt and Daily Life", shortTitle: "Perfekt", lessons: [{ key: "a1-48", number: "48", title: "The great supermarket mission" }] }];
+    expect(appliedFilters({ ...NO_FILTERS, module: "7", lesson: "a1-48" }, course)).toEqual([
+      { key: "module", label: "Module 7 · Perfekt" },
+      { key: "lesson", label: "Lesson 48" },
+    ]);
+    expect(withoutFilter({ ...NO_FILTERS, module: "7", lesson: "a1-48" }, "module")).toMatchObject({ module: "all", lesson: "all" });
+  });
+
   it("removes only the filter of the chip, and resets the article with the type", () => {
-    const filters = { type: "noun", article: "die" as const, sources: ["chat" as const, "lesson" as const], saved: "month" as const };
+    const filters = { ...NO_FILTERS, type: "noun", article: "die" as const, sources: ["chat" as const, "lesson" as const], saved: "month" as const };
     expect(withoutFilter(filters, "source:chat").sources).toEqual(["lesson"]);
     expect(withoutFilter(filters, "saved").saved).toBe("any");
     expect(withoutFilter(filters, "type")).toMatchObject({ type: "all", article: "all", saved: "month" });
@@ -206,6 +226,9 @@ describe("toSavedWord", () => {
     english: "book",
     example: "Das Buch ist neu.",
     source: "chat",
+    lesson_key: null,
+    lesson_number: null,
+    module_number: null,
     created_at: "2026-10-17T12:00:00.123456+00:00",
     reviews: {
       due: "2026-10-17T12:00:00.123456+00:00",
@@ -249,6 +272,9 @@ describe("restore (Undo) input", () => {
       english: "book",
       example: null,
       source: "chat",
+      lesson_key: null,
+      lesson_number: null,
+      module_number: null,
       created_at: "2026-10-17T12:00:00.123456+00:00",
       reviews: {
         due: "2026-10-18T12:00:00+00:00",

@@ -2,6 +2,9 @@ import type { NoteTopic } from "@/lib/notes/config";
 
 export type NoteExample = { german: string; english: string };
 
+/** Where a note comes from: a lesson, the general notes, written by the learner, or saved from an Ask reply. */
+export type NoteOrigin = "lesson" | "general" | "mine" | "ask";
+
 /** A note as the screens use it (camelCase; the `notes` table is snake_case). */
 export type Note = {
   id: string;
@@ -19,6 +22,8 @@ export type Note = {
   moduleNumber: number | null;
   /** True for Grammar Guide notes (no owner). Learners can bookmark these but not edit them. */
   isSystem: boolean;
+  /** Where the note comes from (see NoteOrigin). */
+  origin: NoteOrigin;
   /** When the note was written, or when the learner bookmarked it. Used to sort My notes. */
   addedAt: string;
   updatedAt: string;

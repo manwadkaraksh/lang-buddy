@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { fetchAllRows } from "@/lib/supabase/fetch-all";
 
 type SavedRow = {
   entry_id: string | null;
@@ -20,10 +21,12 @@ export type SavedMarks = {
  * apart words that share a spelling, like essen and Essen.
  */
 export async function getSavedMarks(supabase: SupabaseClient): Promise<SavedMarks> {
-  const { data } = await supabase.from("words").select("entry_id, german, lemma, dictionary_entries(forms)");
+  const { data } = await fetchAllRows<SavedRow>((from, to) =>
+    supabase.from("words").select("entry_id, german, lemma, dictionary_entries(forms)").order("id").range(from, to).returns<SavedRow[]>(),
+  );
   const forms = new Set<string>();
   const entryIds = new Set<string>();
-  for (const row of (data ?? []) as SavedRow[]) {
+  for (const row of data) {
     if (row.entry_id) entryIds.add(row.entry_id);
     forms.add(row.german.toLowerCase());
     forms.add(row.lemma.toLowerCase());

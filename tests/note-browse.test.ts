@@ -29,6 +29,7 @@ const note = (overrides: Partial<Note> = {}): Note => ({
   lessonNumber: null,
   moduleNumber: null,
   isSystem: true,
+  origin: "lesson",
   addedAt: "2026-10-10T10:00:00Z",
   updatedAt: "2026-10-10T10:00:00Z",
   ...overrides,
@@ -45,7 +46,7 @@ const plural = note({
   topic: "Plurals",
   addedAt: "2026-10-16T10:00:00Z",
 });
-const mine = note({ id: "c", title: "Äpfel trick", isSystem: false, topic: "Other", addedAt: "2026-10-18T10:00:00Z" });
+const mine = note({ id: "c", title: "Äpfel trick", isSystem: false, origin: "mine", topic: "Other", addedAt: "2026-10-18T10:00:00Z" });
 const all = [curated, plural, mine];
 const now = Date.parse("2026-10-18T12:00:00Z");
 const ids = (notes: Note[]) => notes.map((n) => n.id);
@@ -95,6 +96,7 @@ describe("URL choices", () => {
       query: "dative",
       kind: "personal",
       topic: "Cases",
+      origin: "all",
       module: "all",
       lesson: "all",
       date: "7",
@@ -107,7 +109,7 @@ describe("URL choices", () => {
     const browse = parseNoteBrowse({ module: "3", lesson: "a1-e1" });
     expect(browse).toMatchObject({ module: "3", lesson: "a1-e1" });
     expect(noteBrowseParams(browse)).toMatchObject({ module: "3", lesson: "a1-e1" });
-    expect(parseNoteBrowse({ module: "12", lesson: "a2-01" })).toMatchObject({ module: "all", lesson: "all" });
+    expect(parseNoteBrowse({ module: "12", lesson: "lesson-1" })).toMatchObject({ module: "all", lesson: "all" });
   });
 
   it("opens the personal notes for an old My notes link", () => {

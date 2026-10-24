@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { LESSON_ID_PATTERN } from "../content/lesson-id";
 import {
   MAX_BODY_CHARS,
   MAX_EXAMPLES,
@@ -34,7 +35,7 @@ export const personalNoteSchema = noteContentSchema.extend({ rule: z.string().tr
 export const seedNoteSchema = noteContentSchema.extend({
   key: z.string().regex(/^[a-z0-9-]+$/).max(60),
   /** The lesson the note belongs to: "a1-05", or "a1-e1" for an extra. The seed script looks up its number and module. Left out for a general note. */
-  lessonId: z.string().regex(/^a1-(\d{2}|e\d)$/).optional(),
+  lessonId: z.string().regex(LESSON_ID_PATTERN).optional(),
   /** Finer themes than the topic ("greetings", "numbers"), searchable. */
   tags: z.array(z.string().trim().min(1).max(30)).max(8).default([]),
 });

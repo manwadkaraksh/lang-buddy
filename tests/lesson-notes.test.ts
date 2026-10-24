@@ -24,6 +24,7 @@ const asNote = (seed: (typeof notes)[number], index: number): Note => ({
   lessonNumber: seed.lessonId ? seed.lessonId.replace(/^a1-/, "").replace(/^0/, "").toUpperCase() : null,
   moduleNumber: seed.lessonId ? getCourse().modules.findIndex((m) => m.lessonIds.includes(seed.lessonId as string)) + 1 : null,
   isSystem: true,
+  origin: seed.lessonId ? "lesson" : "general",
   addedAt: "2026-10-01T00:00:00Z",
   updatedAt: "2026-10-01T00:00:00Z",
 });

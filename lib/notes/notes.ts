@@ -1,6 +1,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { GUIDE_SEARCH_LIMIT, NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
 import { logger } from "@/lib/logger";
+import { fetchAllRows } from "@/lib/supabase/fetch-all";
 import { buildTsQuery } from "@/lib/notes/search";
 import {
   MAX_NOTE_MATCHES,
@@ -27,11 +28,12 @@ export type NoteRow = {
   lesson_key: string | null;
   lesson_number: string | null;
   module_number: number | null;
+  source: "system" | "chat" | "lesson" | "manual";
   created_at: string;
   updated_at: string;
 };
 
-export const NOTE_SELECT = "id, owner_id, title, rule, body, examples, exceptions, topic, tags, lesson_key, lesson_number, module_number, created_at, updated_at";
+export const NOTE_SELECT = "id, owner_id, title, rule, body, examples, exceptions, topic, tags, lesson_key, lesson_number, module_number, source, created_at, updated_at";
 
 /** `addedAt` is when the learner bookmarked a system note; for other notes it is when they were written. */
 export function toNote(row: NoteRow, addedAt?: string): Note {
@@ -48,6 +50,7 @@ export function toNote(row: NoteRow, addedAt?: string): Note {
     lessonNumber: row.lesson_number,
     moduleNumber: row.module_number,
     isSystem: row.owner_id === null,
+    origin: row.owner_id === null ? (row.lesson_key ? "lesson" : "general") : row.source === "chat" ? "ask" : "mine",
     addedAt: addedAt ?? row.created_at,
     updatedAt: row.updated_at,
   };
@@ -87,9 +90,9 @@ export async function getGuideNotes(
 
 /** Every note the learner can see: the curated notes (the same for everyone) and their own. Row Level Security does the filtering. */
 export async function getAllNotes(supabase: SupabaseClient): Promise<Note[]> {
-  const { data, error } = await supabase.from("notes").select(NOTE_SELECT).returns<NoteRow[]>();
+  const { data, error } = await fetchAllRows<NoteRow>((from, to) => supabase.from("notes").select(NOTE_SELECT).order("id").range(from, to).returns<NoteRow[]>());
   if (error) throw new Error(`notes load failed: ${error.code}`);
-  return (data ?? []).map((row) => toNote(row)).sort((a, b) => b.addedAt.localeCompare(a.addedAt));
+  return data.map((row) => toNote(row)).sort((a, b) => b.addedAt.localeCompare(a.addedAt));
 }
 
 /**

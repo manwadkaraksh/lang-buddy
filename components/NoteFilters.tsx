@@ -7,14 +7,17 @@ import { Select } from "@/components/ui/select";
 import {
   NOTE_DATE_LABELS,
   NOTE_SORT_OPTIONS,
+  ORIGIN_LABELS,
   topicLabel,
   type CourseIndex,
   type NoteBrowse,
   type NoteDateRange,
   type NoteKind,
+  type NoteOriginFilter,
   type NoteSort,
 } from "@/lib/notes/browse";
 import type { NoteTopic } from "@/lib/notes/config";
+import type { NoteOrigin } from "@/lib/notes/types";
 import { cn } from "@/lib/utils";
 
 const KIND_OPTIONS: { value: NoteKind; label: string }[] = [
@@ -33,6 +36,7 @@ export function NoteFilters({
   onReset,
   topics,
   course,
+  originCounts,
   total,
   resultCount,
 }: {
@@ -44,11 +48,17 @@ export function NoteFilters({
   onReset: () => void;
   topics: { topic: NoteTopic; count: number }[];
   course: CourseIndex;
+  originCounts: Record<NoteOrigin, number>;
   total: number;
   resultCount: number;
 }) {
   const sortId = useId();
+  const originId = useId();
   const moduleId = useId();
+  const originOptions = [
+    { value: "all", label: `All notes (${total})` },
+    ...(Object.keys(ORIGIN_LABELS) as NoteOrigin[]).map((origin) => ({ value: origin, label: `${ORIGIN_LABELS[origin]} (${originCounts[origin]})` })),
+  ];
   const lessonId = useId();
   const moduleOptions = [{ value: "all", label: "All modules" }, ...course.map((module) => ({ value: String(module.number), label: `${module.number}. ${module.shortTitle}` }))];
   const lessonsInScope = (browse.module === "all" ? course : course.filter((module) => String(module.number) === browse.module)).flatMap((module) => module.lessons);
@@ -96,6 +106,13 @@ export function NoteFilters({
               ))}
             </div>
           </fieldset>
+
+          <div className="space-y-2">
+            <label htmlFor={originId} className={`${sectionLabel} block`}>
+              Where from
+            </label>
+            <Select id={originId} value={browse.origin} options={originOptions} onValueChange={(value) => onChange({ ...browse, origin: value as NoteOriginFilter })} />
+          </div>
 
           {course.length > 0 && (
             <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-1">

@@ -1,10 +1,12 @@
+import { isLessonId } from "@/lib/content/lesson-id";
 import { NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
-import type { Note } from "@/lib/notes/types";
+import type { Note, NoteOrigin } from "@/lib/notes/types";
 import { normalizeForSearch, type AppliedFilter } from "@/lib/words/list";
 
 // How the Notes screen searches, filters, sorts and describes notes. Pure functions, so they are easy to test.
 
 export type NoteKind = "all" | "curated" | "personal";
+export type NoteOriginFilter = "all" | NoteOrigin;
 export type NoteDateRange = "any" | "7" | "30";
 export type NoteSort = "newest" | "oldest" | "title";
 
@@ -14,6 +16,8 @@ export type NoteBrowse = {
   kind: NoteKind;
   /** "all" or one of the note topics. */
   topic: string;
+  /** "all", or where the notes come from: lessons, the general notes, written by me, or saved from Ask. */
+  origin: NoteOriginFilter;
   /** "all" or a module number ("3"): only the curated notes of that module. */
   module: string;
   /** "all" or a lesson id ("a1-12"): only the note of that lesson. */
@@ -22,7 +26,7 @@ export type NoteBrowse = {
   sort: NoteSort;
 };
 
-export const NO_NOTE_BROWSE: NoteBrowse = { query: "", kind: "all", topic: "all", module: "all", lesson: "all", date: "any", sort: "newest" };
+export const NO_NOTE_BROWSE: NoteBrowse = { query: "", kind: "all", topic: "all", origin: "all", module: "all", lesson: "all", date: "any", sort: "newest" };
 
 export const NOTE_SORT_OPTIONS: { value: NoteSort; label: string }[] = [
   { value: "newest", label: "Newest first" },
@@ -36,6 +40,21 @@ export const NOTE_DATE_LABELS: Record<Exclude<NoteDateRange, "any">, string> = {
 };
 
 export const KIND_LABELS: Record<Exclude<NoteKind, "all">, string> = { curated: "Curated", personal: "Personal" };
+
+/** The "Where from" choices, in this order. */
+export const ORIGIN_LABELS: Record<NoteOrigin, string> = {
+  lesson: "Lesson notes",
+  general: "General notes",
+  mine: "Written by me",
+  ask: "Saved from Ask",
+};
+
+/** How many notes each origin has, for the filter. */
+export function countByOrigin(notes: Note[]): Record<NoteOrigin, number> {
+  const counts: Record<NoteOrigin, number> = { lesson: 0, general: 0, mine: 0, ask: 0 };
+  for (const note of notes) counts[note.origin] += 1;
+  return counts;
+}
 
 const MAX_QUERY_CHARS = 200;
 
@@ -55,8 +74,9 @@ export function parseNoteBrowse(params: Record<string, string | undefined>): Not
     query: (params.q ?? "").slice(0, MAX_QUERY_CHARS),
     kind,
     topic: NOTE_TOPICS.find((topic) => topic === params.topic) ?? "all",
+    origin: (Object.keys(ORIGIN_LABELS) as NoteOrigin[]).find((origin) => origin === params.from) ?? "all",
     module: /^[1-9]$/.test(params.module ?? "") ? (params.module as string) : "all",
-    lesson: /^a1-(\d{2}|e\d)$/.test(params.lesson ?? "") ? (params.lesson as string) : "all",
+    lesson: isLessonId(params.lesson) ? params.lesson : "all",
     date: params.date === "7" || params.date === "30" ? params.date : "any",
     sort: params.sort === "oldest" || params.sort === "title" ? params.sort : "newest",
   };
@@ -68,6 +88,7 @@ export function noteBrowseParams(browse: NoteBrowse): Record<string, string> {
   if (browse.query.trim() !== "") params.q = browse.query;
   if (browse.kind !== "all") params.type = browse.kind;
   if (browse.topic !== "all") params.topic = browse.topic;
+  if (browse.origin !== "all") params.from = browse.origin;
   if (browse.module !== "all") params.module = browse.module;
   if (browse.lesson !== "all") params.lesson = browse.lesson;
   if (browse.date !== "any") params.date = browse.date;
@@ -88,6 +109,7 @@ export function browseNotes(notes: Note[], browse: NoteBrowse, now = Date.now())
     if (browse.kind === "curated" && !note.isSystem) return false;
     if (browse.kind === "personal" && note.isSystem) return false;
     if (browse.topic !== "all" && note.topic !== browse.topic) return false;
+    if (browse.origin !== "all" && note.origin !== browse.origin) return false;
     if (browse.module !== "all" && String(note.moduleNumber) !== browse.module) return false;
     if (browse.lesson !== "all" && note.lessonKey !== browse.lesson) return false;
     if (since !== null && addedAt(note) < since) return false;
@@ -138,6 +160,7 @@ export function appliedNoteFilters(browse: NoteBrowse, course: CourseIndex = [])
   const applied: AppliedFilter[] = [];
   if (browse.kind !== "all") applied.push({ key: "kind", label: KIND_LABELS[browse.kind] });
   if (browse.topic !== "all") applied.push({ key: "topic", label: topicLabel(browse.topic) });
+  if (browse.origin !== "all") applied.push({ key: "origin", label: ORIGIN_LABELS[browse.origin] });
   if (browse.module !== "all") {
     const entry = course.find((module) => String(module.number) === browse.module);
     applied.push({ key: "module", label: entry ? `Module ${entry.number} · ${entry.shortTitle}` : `Module ${browse.module}` });
@@ -153,6 +176,7 @@ export function appliedNoteFilters(browse: NoteBrowse, course: CourseIndex = [])
 export function withoutNoteFilter(browse: NoteBrowse, key: string): NoteBrowse {
   if (key === "kind") return { ...browse, kind: "all" };
   if (key === "topic") return { ...browse, topic: "all" };
+  if (key === "origin") return { ...browse, origin: "all" };
   if (key === "module") return { ...browse, module: "all", lesson: "all" };
   if (key === "lesson") return { ...browse, lesson: "all" };
   if (key === "date") return { ...browse, date: "any" };
@@ -164,6 +188,7 @@ export const clearNoteFilters = (browse: NoteBrowse): NoteBrowse => ({
   ...browse,
   kind: "all",
   topic: "all",
+  origin: "all",
   module: "all",
   lesson: "all",
   date: "any",

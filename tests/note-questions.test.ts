@@ -39,6 +39,7 @@ function note(overrides: Partial<Note> = {}): Note {
     lessonNumber: null,
     moduleNumber: null,
     isSystem: true,
+    origin: "lesson",
     addedAt: "2026-10-01T10:00:00Z",
     updatedAt: "2026-10-01T10:00:00Z",
     ...overrides,

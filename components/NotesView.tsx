@@ -12,14 +12,21 @@ import { NoteFilters } from "@/components/NoteFilters";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { NoteListRow } from "@/components/NoteListRow";
+import { ShowMore } from "@/components/ShowMore";
+import { VIEW_MODES, ViewToggle } from "@/components/ViewToggle";
 import { Select } from "@/components/ui/select";
 import { useMediaQuery } from "@/hooks/use-media-query";
+import { useStoredChoice } from "@/hooks/use-stored-choice";
+import { useWindowedList } from "@/hooks/use-windowed-list";
+import { WINDOW_SIZE } from "@/lib/collection/window";
 import {
   NOTE_SORT_OPTIONS,
   NO_NOTE_BROWSE,
   appliedNoteFilters,
   browseNotes,
   clearNoteFilters,
+  countByOrigin,
   noteBrowseParams,
   noteTopics,
   withoutNoteFilter,
@@ -63,6 +70,11 @@ export function NotesView({
   const returnFocusTo = useRef<HTMLElement | null>(null);
 
   const visible = useMemo(() => browseNotes(notes, browse), [notes, browse]);
+  // Search, filters and sort run on every note first; only then is the result cut to one page at a time.
+  const pageSize = isDesktop ? WINDOW_SIZE.desktop : WINDOW_SIZE.phone;
+  const page = useWindowedList(visible, JSON.stringify(browse), pageSize);
+  const [view, setView] = useStoredChoice("lb-notes-view", VIEW_MODES, "cards");
+  const originCounts = useMemo(() => countByOrigin(notes), [notes]);
   const applied = appliedNoteFilters(browse, course);
   const topics = useMemo(() => noteTopics(notes), [notes]);
   const isFiltering = browse.query.trim() !== "" || applied.length > 0;
@@ -127,6 +139,11 @@ export function NotesView({
     });
   }
 
+  function openFrom(note: Note, trigger: HTMLButtonElement) {
+    returnFocusTo.current = trigger;
+    setOpenNote(note);
+  }
+
   function newNote() {
     returnFocusTo.current = document.activeElement as HTMLElement | null;
     setEditing(null);
@@ -180,6 +197,7 @@ export function NotesView({
           onReset={() => setBrowse((prev) => clearNoteFilters(prev))}
           topics={topics}
           course={course}
+          originCounts={originCounts}
           total={notes.length}
           resultCount={visible.length}
         />
@@ -232,18 +250,30 @@ export function NotesView({
           </Button>
         </div>
       ) : (
-        <ul className="grid grid-cols-2 gap-2.5 md:grid-cols-[repeat(auto-fill,minmax(300px,1fr))] md:gap-4">
-          {visible.map((note) => (
-            <NoteCard
-              key={note.id}
-              note={note}
-              onOpen={(n, trigger) => {
-                returnFocusTo.current = trigger;
-                setOpenNote(n);
-              }}
-            />
-          ))}
-        </ul>
+        <>
+          <div className="flex items-center justify-between gap-3">
+            <p aria-hidden className="text-sm text-ink-2 max-md:hidden">
+              {countLabel(visible.length)}
+            </p>
+            <div className="ml-auto">
+              <ViewToggle value={view} onChange={setView} />
+            </div>
+          </div>
+          {view === "cards" ? (
+            <ul className="grid grid-cols-2 gap-2.5 md:grid-cols-[repeat(auto-fill,minmax(300px,1fr))] md:gap-4">
+              {page.shown.map((note) => (
+                <NoteCard key={note.id} note={note} onOpen={openFrom} />
+              ))}
+            </ul>
+          ) : (
+            <ul className="overflow-hidden rounded-lg border border-line bg-surface">
+              {page.shown.map((note) => (
+                <NoteListRow key={note.id} note={note} onOpen={openFrom} />
+              ))}
+            </ul>
+          )}
+          <ShowMore shown={page.shown.length} total={page.total} size={pageSize} noun={{ one: "note", many: "notes" }} onShowMore={page.showMore} />
+        </>
       )}
 
       {openNote && editing === undefined && (

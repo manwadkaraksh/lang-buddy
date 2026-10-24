@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { fetchAllRows } from "@/lib/supabase/fetch-all";
 import type { ReviewSnapshot, SavedWord } from "@/lib/words/snapshot";
 
 // Data access for the learner's saved words. Maps snake_case rows to camelCase at this boundary.
@@ -27,6 +28,9 @@ export type SavedWordRow = {
   english: string;
   example: string | null;
   source: SavedWord["source"];
+  lesson_key: string | null;
+  lesson_number: string | null;
+  module_number: number | null;
   created_at: string;
   reviews: ReviewRow | ReviewRow[] | null;
   dictionary_entries: { forms: string[] } | { forms: string[] }[] | null;
@@ -34,7 +38,7 @@ export type SavedWordRow = {
 
 /** The columns (and the joined review card and spellings) one saved word needs. */
 export const SAVED_WORD_SELECT =
-  "id, entry_id, german, lemma, article, plural, part_of_speech, english, example, source, created_at, " +
+  "id, entry_id, german, lemma, article, plural, part_of_speech, english, example, source, lesson_key, lesson_number, module_number, created_at, " +
   "reviews(due, stability, difficulty, elapsed_days, scheduled_days, learning_steps, reps, lapses, state, last_review), " +
   "dictionary_entries(forms)";
 
@@ -71,6 +75,9 @@ export function toSavedWord(row: SavedWordRow): SavedWord {
     english: row.english,
     example: row.example,
     source: row.source,
+    lessonKey: row.lesson_key,
+    lessonNumber: row.lesson_number,
+    moduleNumber: row.module_number,
     createdAt: row.created_at,
     review: toReview(one(row.reviews)),
     forms: one(row.dictionary_entries)?.forms ?? [],
@@ -79,10 +86,9 @@ export function toSavedWord(row: SavedWordRow): SavedWord {
 
 /** All of the signed-in learner's saved words, newest first. RLS limits the query to their own rows. */
 export async function getSavedWords(supabase: SupabaseClient): Promise<SavedWord[]> {
-  const { data } = await supabase
-    .from("words")
-    .select(SAVED_WORD_SELECT)
-    .order("created_at", { ascending: false })
-    .returns<SavedWordRow[]>();
-  return (data ?? []).map(toSavedWord);
+  // Read in pages: one query returns at most 1,000 rows. The id keeps the order stable between pages.
+  const { data } = await fetchAllRows<SavedWordRow>((from, to) =>
+    supabase.from("words").select(SAVED_WORD_SELECT).order("created_at", { ascending: false }).order("id").range(from, to).returns<SavedWordRow[]>(),
+  );
+  return data.map(toSavedWord);
 }

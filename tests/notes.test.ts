@@ -92,6 +92,7 @@ describe("toNote and parseTopic", () => {
     lesson_key: null,
     lesson_number: null,
     module_number: null,
+    source: "system",
     created_at: "2026-10-01T00:00:00Z",
     updated_at: "2026-10-02T00:00:00Z",
   };

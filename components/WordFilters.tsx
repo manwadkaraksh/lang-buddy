@@ -3,6 +3,7 @@
 import { useId } from "react";
 import { FilterOptionButton, FilterPopover, focusRing, sectionLabel } from "@/components/FilterPopover";
 import { Select } from "@/components/ui/select";
+import type { CourseIndex } from "@/lib/notes/browse";
 import { cn } from "@/lib/utils";
 import {
   SAVED_LABELS,
@@ -38,6 +39,8 @@ export function WordFilters({
   resultCount,
   sort,
   onSortChange,
+  course,
+  lessonWordCount,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -51,8 +54,16 @@ export function WordFilters({
   resultCount: number;
   sort: SortMode;
   onSortChange: (sort: SortMode) => void;
+  course: CourseIndex;
+  /** How many words know their lesson; the Module and Lesson filters only show when there are some. */
+  lessonWordCount: number;
 }) {
   const sortId = useId();
+  const moduleId = useId();
+  const lessonId = useId();
+  const moduleOptions = [{ value: "all", label: "All modules" }, ...course.map((module) => ({ value: String(module.number), label: `${module.number}. ${module.shortTitle}` }))];
+  const lessonsInScope = (filters.module === "all" ? course : course.filter((module) => String(module.number) === filters.module)).flatMap((module) => module.lessons);
+  const lessonOptions = [{ value: "all", label: "All lessons" }, ...lessonsInScope.map((lesson) => ({ value: lesson.key, label: `${lesson.number}. ${lesson.title}` }))];
 
   function toggleSource(source: Source, isOn: boolean) {
     const sources = isOn ? [...filters.sources, source] : filters.sources.filter((s) => s !== source);
@@ -89,6 +100,31 @@ export function WordFilters({
               ))}
             </div>
           </fieldset>
+
+          {course.length > 0 && lessonWordCount > 0 && (
+            <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-1">
+              <div className="space-y-2">
+                <label htmlFor={moduleId} className={`${sectionLabel} block`}>
+                  Module
+                </label>
+                <Select
+                  id={moduleId}
+                  value={filters.module}
+                  options={moduleOptions}
+                  onValueChange={(value) => {
+                    const stillInside = value === "all" || course.find((module) => String(module.number) === value)?.lessons.some((lesson) => lesson.key === filters.lesson);
+                    onChange({ ...filters, module: value, lesson: stillInside ? filters.lesson : "all" });
+                  }}
+                />
+              </div>
+              <div className="space-y-2">
+                <label htmlFor={lessonId} className={`${sectionLabel} block`}>
+                  Lesson
+                </label>
+                <Select id={lessonId} value={filters.lesson} options={lessonOptions} onValueChange={(value) => onChange({ ...filters, lesson: value })} />
+              </div>
+            </div>
+          )}
 
           {/* On desktop Sort sits beside the Filters button, so the panel only has it on phones. */}
           {isSheet && (

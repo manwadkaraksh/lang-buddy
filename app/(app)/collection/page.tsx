@@ -43,7 +43,7 @@ export default async function Page({
   return (
     <PageContainer className="max-w-none space-y-6">
       {current === "words" ? (
-        <WordsView initialWords={await getSavedWords(supabase)} switcher={switcher} />
+        <WordsView initialWords={await getSavedWords(supabase)} course={courseIndex()} switcher={switcher} />
       ) : (
         <NotesView
           initialNotes={notes}

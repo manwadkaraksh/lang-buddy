@@ -13,13 +13,21 @@ import { WordGridCard } from "@/components/WordGridCard";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { ShowMore } from "@/components/ShowMore";
+import { VIEW_MODES, ViewToggle } from "@/components/ViewToggle";
+import { WordListRow } from "@/components/WordListRow";
 import { Select } from "@/components/ui/select";
 import { useMediaQuery } from "@/hooks/use-media-query";
+import { useStoredChoice } from "@/hooks/use-stored-choice";
+import { useWindowedList } from "@/hooks/use-windowed-list";
+import { WINDOW_SIZE } from "@/lib/collection/window";
+import type { CourseIndex } from "@/lib/notes/browse";
 import { isSingleWord } from "@/lib/words/dictionary-search";
 import {
   NO_FILTERS,
   appliedFilters,
   countBySource,
+  countLessonWords,
   listWords,
   withoutFilter,
   wordTypes,
@@ -43,7 +51,7 @@ const countLabel = (count: number) => `${count} ${count === 1 ? "word" : "words"
  * The Words view of the Collection tab (the Wortschatz). `switcher` is the Words | Notes switch,
  * which sits beside the title on desktop and above it on phones.
  */
-export function WordsView({ initialWords, switcher }: { initialWords: SavedWord[]; switcher: React.ReactNode }) {
+export function WordsView({ initialWords, course, switcher }: { initialWords: SavedWord[]; course: CourseIndex; switcher: React.ReactNode }) {
   const saved = useSavedWords();
   const isDesktop = useMediaQuery("(min-width: 768px)");
   const [words, setWords] = useState(initialWords);
@@ -54,7 +62,12 @@ export function WordsView({ initialWords, switcher }: { initialWords: SavedWord[
   const summaryRef = useRef<HTMLParagraphElement>(null);
 
   const visible = useMemo(() => listWords(words, query, filters, sort), [words, query, filters, sort]);
-  const applied = appliedFilters(filters);
+  const applied = appliedFilters(filters, course);
+  // Search, filters and sort run on every word first; only then is the result cut to one page at a time.
+  const pageSize = isDesktop ? WINDOW_SIZE.desktop : WINDOW_SIZE.phone;
+  const page = useWindowedList(visible, JSON.stringify([query, filters, sort]), pageSize);
+  const [view, setView] = useStoredChoice("lb-words-view", VIEW_MODES, "cards");
+  const lessonWordCount = useMemo(() => countLessonWords(words), [words]);
   const isFiltering = query.trim() !== "" || applied.length > 0 || filters.article !== "all";
   const types = useMemo(() => wordTypes(words), [words]);
   const sourceCounts = useMemo(() => countBySource(words), [words]);
@@ -153,6 +166,8 @@ export function WordsView({ initialWords, switcher }: { initialWords: SavedWord[
               resultCount={visible.length}
               sort={sort}
               onSortChange={setSort}
+              course={course}
+              lessonWordCount={lessonWordCount}
             />
             <div className="hidden md:block">
               <Label htmlFor="word-sort" className="sr-only">
@@ -217,11 +232,30 @@ export function WordsView({ initialWords, switcher }: { initialWords: SavedWord[
               </Button>
             </div>
           ) : (
-            <ul className="grid grid-cols-2 gap-2.5 md:grid-cols-[repeat(auto-fill,minmax(240px,1fr))] md:gap-3">
-              {visible.map((word) => (
-                <WordGridCard key={word.id} word={word} onDelete={handleDelete} />
-              ))}
-            </ul>
+            <>
+              <div className="flex items-center justify-between gap-3">
+                <p aria-hidden className="text-sm text-ink-2 max-md:hidden">
+                  {countLabel(visible.length)}
+                </p>
+                <div className="ml-auto">
+                  <ViewToggle value={view} onChange={setView} />
+                </div>
+              </div>
+              {view === "cards" ? (
+                <ul className="grid grid-cols-2 gap-2.5 md:grid-cols-[repeat(auto-fill,minmax(240px,1fr))] md:gap-3">
+                  {page.shown.map((word) => (
+                    <WordGridCard key={word.id} word={word} onDelete={handleDelete} />
+                  ))}
+                </ul>
+              ) : (
+                <ul className="overflow-hidden rounded-lg border border-line bg-surface">
+                  {page.shown.map((word) => (
+                    <WordListRow key={word.id} word={word} onDelete={handleDelete} />
+                  ))}
+                </ul>
+              )}
+              <ShowMore shown={page.shown.length} total={page.total} size={pageSize} noun={{ one: "word", many: "words" }} onShowMore={page.showMore} />
+            </>
           )}
         </>
       )}

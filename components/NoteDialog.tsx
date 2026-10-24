@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Trash2, X } from "lucide-react";
+import { ListenButton } from "@/components/ListenButton";
 import { NoteBody } from "@/components/NoteBody";
 import { NoteModal, NoteModalTitle } from "@/components/NoteModal";
 import { NoteTypeTag } from "@/components/NoteTypeTag";
@@ -118,11 +119,14 @@ export function NoteDialog({
             <h3 className="text-label uppercase text-ink-2">Examples</h3>
             <ul className="divide-y divide-line">
               {note.examples.map((example, index) => (
-                <li key={index} className="py-2">
-                  <p className="text-german break-words">
-                    <TappableText text={example.german} source="lesson" />
-                  </p>
-                  {example.english && <p className="text-ink-2">{example.english}</p>}
+                <li key={index} className="flex items-start justify-between gap-2 py-2">
+                  <div className="min-w-0">
+                    <p className="text-german break-words">
+                      <TappableText text={example.german} source="lesson" />
+                    </p>
+                    {example.english && <p className="text-ink-2">{example.english}</p>}
+                  </div>
+                  <ListenButton request={{ text: example.german }} label={example.german} className="-mr-2 shrink-0 text-ink-2" />
                 </li>
               ))}
             </ul>

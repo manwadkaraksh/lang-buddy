@@ -61,6 +61,11 @@ export default function Page() {
             address.
           </li>
           <li>
+            <strong>Microsoft Azure (Speech)</strong> turns German text into audio when you press Listen. We send only
+            the German words or sentence to be read, never your email address or name. Each recording is stored once and
+            shared, so it holds nothing about you.
+          </li>
+          <li>
             <strong>Supabase</strong> stores your account and data and handles signing you in.
           </li>
           <li>

@@ -1,4 +1,5 @@
-import { Check, Volume2, X } from "lucide-react";
+import { Check, X } from "lucide-react";
+import { ListenButton } from "@/components/ListenButton";
 import { ArticlePill } from "@/components/ArticlePill";
 import { Button } from "@/components/ui/button";
 import type { WordEntry } from "@/lib/words/types";
@@ -97,10 +98,7 @@ export function WordCard({
                 {isSaving ? "Saving…" : "Save to Collection"}
               </Button>
             )}
-            {/* Audio arrives in Milestone 5 (8.10). */}
-            <Button type="button" variant="outline" disabled aria-label="Play pronunciation (coming soon)">
-              <Volume2 aria-hidden /> Play
-            </Button>
+            <ListenButton request={{ text: state.entry.lemma }} label={state.entry.lemma} appearance="text" />
           </div>
         </>
       )}

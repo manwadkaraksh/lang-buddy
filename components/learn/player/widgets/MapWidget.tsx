@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Check, Sparkles } from "lucide-react";
+import { ListenButton } from "@/components/ListenButton";
 import { Bubble } from "@/components/learn/Bubble";
 import { German } from "@/components/learn/German";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
@@ -78,8 +79,9 @@ export function MapWidget({ body, stepId, ctx, fact }: WidgetProps<"map">) {
                 {selected.label}
                 {selected.places !== selected.label && ` · ${selected.places}`}
               </p>
-              <p className="text-title-lg">
+              <p className="flex items-center gap-1 text-title-lg">
                 <German>{selected.hello}</German>
+                <ListenButton request={{ text: selected.hello }} label={selected.hello} className="text-ink-2" />
               </p>
               <p>{selected.detail}</p>
               {selected.line && (

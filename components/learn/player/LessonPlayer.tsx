@@ -7,6 +7,7 @@ import { completeLesson, openLessonProgress, saveAnswer, saveStep, saveTasks } f
 import "@/components/learn/learn.css";
 import { Button } from "@/components/ui/button";
 import { FOCUS_RING } from "@/components/learn/styles";
+import { stopSpeaking } from "@/hooks/use-speak";
 import type { Cast } from "@/lib/content/course-schema";
 import { resumeStepIndex } from "@/lib/content/course-progress";
 import { canContinue, initialPlayerState, playerReducer, stepFraction, type PlayerAction, type PlayerState } from "@/lib/content/player-reducer";
@@ -88,6 +89,9 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
       cancelled = true;
     };
   }, [persist, lesson]);
+
+  // A voice never carries on into the next step or after leaving the lesson.
+  useEffect(() => stopSpeaking, [state.stepIndex]);
 
   // Save the step the learner is on.
   useEffect(() => {

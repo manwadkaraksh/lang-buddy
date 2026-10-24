@@ -4,7 +4,7 @@ import { useId, useState } from "react";
 import { Moon } from "lucide-react";
 import { Avatar } from "@/components/learn/Avatar";
 import { German } from "@/components/learn/German";
-import { SpeakButton } from "@/components/learn/SpeakButton";
+import { ListenButton } from "@/components/ListenButton";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
 import { cn } from "@/lib/utils";
 import type { WidgetProps } from "../explore-widgets";
@@ -93,7 +93,7 @@ export function TimeSliderWidget({ body, stepId, ctx, fact }: WidgetProps<"timeS
             <p className="text-title-lg" aria-live="polite">
               <German>{active.de}</German>!
             </p>
-            <SpeakButton label={active.de} />
+            <ListenButton request={{ text: active.de, who: body.who ?? "narrator" }} label={active.de} className="text-ink-2" />
           </div>
         </div>
 

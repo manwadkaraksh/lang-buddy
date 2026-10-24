@@ -2,7 +2,8 @@
 
 import { useId } from "react";
 import Link from "next/link";
-import { Check, Volume2 } from "lucide-react";
+import { Check } from "lucide-react";
+import { ListenButton } from "@/components/ListenButton";
 import { ArticlePill } from "@/components/ArticlePill";
 import { useSavedWords } from "@/components/SavedWordsProvider";
 import { TappableText } from "@/components/TappableText";
@@ -42,10 +43,7 @@ export function DictionaryEntryCard({ entry }: { entry: WordEntry }) {
           </h2>
           <p className="text-title break-words">{entry.english}</p>
         </div>
-        {/* Audio arrives in Milestone 5 (8.10). */}
-        <Button type="button" variant="outline" size="sm" disabled aria-label={`Listen to ${entry.lemma} (coming soon)`}>
-          <Volume2 aria-hidden /> Listen
-        </Button>
+        <ListenButton request={{ text: entry.lemma }} label={entry.lemma} appearance="text" />
       </header>
 
       {senses.length > 0 && (

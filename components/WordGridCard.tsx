@@ -1,4 +1,5 @@
-import { Trash2, Volume2 } from "lucide-react";
+import { Trash2 } from "lucide-react";
+import { ListenButton } from "@/components/ListenButton";
 import { ArticlePill } from "@/components/ArticlePill";
 import { TappableText } from "@/components/TappableText";
 import { Button } from "@/components/ui/button";
@@ -32,16 +33,7 @@ export function WordGridCard({ word, onDelete }: { word: SavedWord; onDelete: (w
           </span>
         </p>
         <div className="-mr-2 flex shrink-0 self-end md:self-auto">
-          {/* Audio arrives in Milestone 5 (8.10). */}
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon"
-            disabled
-            aria-label={`Listen to ${word.lemma} (coming soon)`}
-          >
-            <Volume2 aria-hidden />
-          </Button>
+          <ListenButton request={{ text: word.lemma }} label={word.lemma} />
           <Button
             type="button"
             variant="ghost"

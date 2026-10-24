@@ -1,0 +1,58 @@
+// One voice per character, in one place, so a character sounds the same in every lesson and screen (PRD 8.10).
+// The voice is chosen from who is speaking, never from the lesson. Picks are by gender; check them by ear in
+// Azure's Voice Gallery and change a single line here if one sounds wrong. Changing a voice makes new clips on
+// the next `npm run audio:build`; the old ones stay in storage, unused.
+
+export type Speaker = {
+  /** The id from the lesson data: maya, jonas, schulz, ozturk, lena, sophie, extra or narrator. */
+  who: string;
+  /** Which of the four generic walk-on faces (0 to 3); walk-ons sound the same for the same face. */
+  look?: number;
+  /** One-off accent for a single line, such as the Swiss "Grüezi mitenand!". */
+  locale?: "de-CH";
+};
+
+export const NARRATOR_VOICE = "de-DE-KatjaNeural";
+
+export const CAST_VOICES: Record<string, string> = {
+  narrator: NARRATOR_VOICE,
+  maya: "de-DE-LouisaNeural",
+  jonas: "de-DE-KillianNeural",
+  schulz: "de-DE-ElkeNeural",
+  ozturk: "de-DE-ConradNeural",
+  lena: "de-DE-AmalaNeural",
+  sophie: "de-DE-SeraphinaMultilingualNeural",
+};
+
+/** Walk-ons by face. Faces 1 and 3 are drawn as women, 0 and 2 as men (see EXTRA_LOOKS). */
+export const WALK_ON_VOICES = ["de-DE-BerndNeural", "de-DE-TanjaNeural", "de-DE-ChristophNeural", "de-DE-MajaNeural"] as const;
+
+/** The Swiss German voice for a walk-on line marked de-CH, by the gender of the face. */
+export const SWISS_VOICES = { man: "de-CH-JanNeural", woman: "de-CH-LeniNeural" } as const;
+
+/**
+ * How a character is delivered on top of the voice. Azure has no elderly German voice, so Frau Schulz (a retired
+ * neighbour) is Elke spoken a little slower and lower. Only characters listed here are changed.
+ */
+export type Delivery = { rate: string; pitch: string };
+export const CAST_DELIVERY: Record<string, Delivery> = {
+  schulz: { rate: "-12%", pitch: "-8%" },
+};
+
+/** Anyone not listed gets this voice, so a new character is never silent. */
+export const FALLBACK_VOICE = "de-DE-BerndNeural";
+
+export function deliveryFor(speaker: Speaker): Delivery | undefined {
+  return CAST_DELIVERY[speaker.who];
+}
+
+const isWomanLook = (look: number) => look === 1 || look === 3;
+
+export function voiceFor(speaker: Speaker): string {
+  if (speaker.who === "extra") {
+    const look = speaker.look ?? 0;
+    if (speaker.locale === "de-CH") return isWomanLook(look) ? SWISS_VOICES.woman : SWISS_VOICES.man;
+    return WALK_ON_VOICES[look] ?? FALLBACK_VOICE;
+  }
+  return CAST_VOICES[speaker.who] ?? FALLBACK_VOICE;
+}

@@ -1,12 +1,15 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Check } from "lucide-react";
+import { Check, Square, Volume2 } from "lucide-react";
 import { isAvatarWho } from "@/components/learn/avatar/avatar-types";
 import { Bubble } from "@/components/learn/Bubble";
 import { SceneStage, type StageSpeaker } from "@/components/learn/SceneStage";
 import { German } from "@/components/learn/German";
 import { FOCUS_RING } from "@/components/learn/styles";
+import { Button } from "@/components/ui/button";
+import { speakAll, stopSpeaking, useSceneSpeaking } from "@/hooks/use-speak";
+import { speakerOfLine } from "@/lib/audio/speaker";
 import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
 import type { StepProps } from "../player-types";
@@ -17,6 +20,10 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
   const index = Math.min(state.momentIndex[step.id] ?? 0, step.moments.length - 1);
   const moment = step.moments[index];
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const isSceneSpeaking = useSceneSpeaking();
+
+  // Changing moment or leaving the step ends any audio, so a voice never carries on over a different scene.
+  useEffect(() => stopSpeaking, [moment.id]);
 
   // Opening a moment counts as hearing it, which collects its phrases.
   useEffect(() => {
@@ -47,15 +54,28 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
         <p className="text-ink-2">Goal: {lesson.goal}</p>
       </StepHeader>
 
-      <label className="flex min-h-11 w-fit cursor-pointer items-center gap-2 text-sm font-semibold">
-        <input
-          type="checkbox"
-          checked={state.showEnglish}
-          onChange={() => dispatch({ type: "toggleEnglish" })}
-          className="size-5 accent-brand"
-        />
-        Show English
-      </label>
+      <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+        <label className="flex min-h-11 w-fit cursor-pointer items-center gap-2 text-sm font-semibold">
+          <input
+            type="checkbox"
+            checked={state.showEnglish}
+            onChange={() => dispatch({ type: "toggleEnglish" })}
+            className="size-5 accent-brand"
+          />
+          Show English
+        </label>
+        {/* Reads the whole scene, each person in their own voice. The text stays on screen, so this is optional. */}
+        <Button
+          type="button"
+          variant="outline"
+          size="sm"
+          className="min-h-11"
+          onClick={() => (isSceneSpeaking ? stopSpeaking() : void speakAll(moment.lines.map((line) => ({ text: line.de, ...speakerOfLine(line) }))))}
+        >
+          {isSceneSpeaking ? <Square aria-hidden className="fill-current" /> : <Volume2 aria-hidden />}
+          {isSceneSpeaking ? "Stop the scene" : "Play the scene"}
+        </Button>
+      </div>
 
       <div role="tablist" aria-label="Moments of the scene" className="grid auto-cols-fr grid-flow-col gap-1 rounded-full bg-secondary p-1">
         {step.moments.map((m, i) => (

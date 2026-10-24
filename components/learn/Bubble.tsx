@@ -3,7 +3,8 @@ import { cn } from "@/lib/utils";
 import { Avatar } from "./Avatar";
 import { isAvatarWho } from "./avatar/avatar-types";
 import { German } from "./German";
-import { SpeakButton } from "./SpeakButton";
+import { speakerOfLine } from "@/lib/audio/speaker";
+import { ListenButton } from "@/components/ListenButton";
 
 /**
  * One spoken line as a chat bubble: speaker, German, a listen button and (optionally) the English underneath.
@@ -42,7 +43,7 @@ export function Bubble({
           {line.stage && <p className="text-sm italic text-ink-2">{line.stage}</p>}
           <div className="flex items-center gap-1">
             <German className="text-german">{line.de}</German>
-            <SpeakButton label={line.de} />
+            <ListenButton request={{ text: line.de, ...speakerOfLine(line) }} label={line.de} className="text-ink-2" />
           </div>
           {showEnglish && <p className="text-sm text-ink-2">{line.en}</p>}
         </div>

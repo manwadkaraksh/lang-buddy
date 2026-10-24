@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeftRight, ArrowUpDown, Check, Copy, Volume2 } from "lucide-react";
+import { ArrowLeftRight, ArrowUpDown, Check, Copy } from "lucide-react";
+import { ListenButton } from "@/components/ListenButton";
 import { TappableText } from "@/components/TappableText";
 import { TranslatedWords } from "@/components/TranslatedWords";
 import { Button } from "@/components/ui/button";
@@ -207,10 +208,8 @@ export function TranslatorView({
             <div className={PANE_FOOTER}>
               {outcome?.status === "ready" && (
                 <>
-                  {/* Audio arrives in Milestone 5 (8.10). */}
-                  <Button type="button" variant="ghost" size="sm" disabled aria-label="Listen (coming soon)">
-                    <Volume2 aria-hidden /> Listen
-                  </Button>
+                  {/* The Listen button reads the German side: the result, or the learner's text when going into English. */}
+                  <ListenButton request={{ text: direction === "en-de" ? outcome.translation : text }} label="the German" appearance="text" />
                   <Button type="button" variant="ghost" size="sm" onClick={() => void copyTranslation(outcome.translation)}>
                     {isCopied ? <Check aria-hidden /> : <Copy aria-hidden />} {isCopied ? "Copied" : "Copy"}
                   </Button>

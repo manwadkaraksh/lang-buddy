@@ -188,7 +188,7 @@ for (const { file, lesson } of lessons.values()) {
     } else if (step.type === "quiz") {
       step.questions.forEach((question, q) => {
         const qAt = `${at}.questions[${q}]`;
-        if (question.kind === "choice") {
+        if (question.kind === "choice" || question.kind === "listen") {
           if (question.answer >= question.options.length) fail(file, `${qAt}.answer`, `answer ${question.answer} is outside the ${question.options.length} options`);
         } else if (question.kind === "order") {
           const n = question.tokens.length;

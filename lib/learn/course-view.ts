@@ -14,6 +14,8 @@ export type LessonView = {
   minutes: number;
   status: LessonStatus;
   isExtra: boolean;
+  /** Recommended but skippable (lesson 0): counted apart from the main lessons. */
+  isOptional: boolean;
   bestScore: number | null;
   /** The first words of the lesson, for the "You'll learn" chips. */
   words: string[];
@@ -62,7 +64,7 @@ export function buildCourseView(course: Course, getLesson: (id: string) => Lesso
 
   // The main lesson that has to be finished before this one opens.
   const mainBefore = (index: number) => {
-    for (let i = index - 1; i >= 0; i -= 1) if (!path.lessons[i].isExtra) return path.lessons[i];
+    for (let i = index - 1; i >= 0; i -= 1) if (!path.lessons[i].isExtra && !path.lessons[i].isOptional) return path.lessons[i];
     return null;
   };
 
@@ -93,6 +95,7 @@ export function buildCourseView(course: Course, getLesson: (id: string) => Lesso
           minutes: lesson.minutes,
           status: lessonEntry.status,
           isExtra: lessonEntry.isExtra,
+          isOptional: lessonEntry.isOptional,
           bestScore: lessonEntry.progress?.bestScore ?? null,
           words: lesson.words.filter((word) => word.pos !== "other").slice(0, WORD_CHIPS).map((word) => word.de),
           stepCount: lesson.steps.length,

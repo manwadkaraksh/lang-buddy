@@ -1,0 +1,287 @@
+{
+  "id": "a1-00",
+  "number": "0",
+  "module": "a1-m1",
+  "title": "How German sounds",
+  "goal": "Say any German word out loud with confidence, using a few sound rules that almost never break.",
+  "minutes": 10,
+  "dependsOn": [],
+  "story": {
+    "teaser": "Next time, Maya meets four different ways to say hello in one day."
+  },
+  "words": [
+    { "id": "w.wein", "de": "Wein", "en": "wine", "pos": "noun", "article": "der" },
+    { "id": "w.wasser", "de": "Wasser", "en": "water", "pos": "noun", "article": "das" },
+    { "id": "w.stadt", "de": "Stadt", "en": "city, town", "pos": "noun", "article": "die" },
+    { "id": "w.schule", "de": "Schule", "en": "school", "pos": "noun", "article": "die" },
+    { "id": "w.strasse", "de": "Straße", "en": "street", "pos": "noun", "article": "die" },
+    { "id": "w.buch", "de": "Buch", "en": "book", "pos": "noun", "article": "das" },
+    { "id": "w.schoen", "de": "schön", "en": "beautiful, nice", "pos": "adj" },
+    { "id": "w.zehn", "de": "zehn", "en": "ten", "pos": "number" }
+  ],
+  "steps": [
+    {
+      "id": "a1-00.s.welcome",
+      "type": "explore",
+      "title": "Before we start",
+      "intro": "A minute on how this course works. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-00.welcome.listen",
+            "label": "Listen",
+            "de": "Hallo!",
+            "listen": true,
+            "detail": "Every German word and sentence has a Listen button. Press it as often as you like: nobody is counting. Try it here."
+          },
+          {
+            "id": "a1-00.welcome.scenes",
+            "label": "Scenes",
+            "de": "Guten Morgen!",
+            "detail": "Each lesson starts with a short scene. Maya has just moved to Berlin, and you follow her day. Read it, listen to it, and switch on Show English if you are stuck."
+          },
+          {
+            "id": "a1-00.welcome.mistakes",
+            "label": "Mistakes are part of it",
+            "de": "Kein Problem!",
+            "detail": "Every lesson has a Watch out step where Maya gets something wrong, so you can get it wrong here first, where it costs nothing. Everyone learning German says the odd wrong word."
+          },
+          {
+            "id": "a1-00.welcome.pace",
+            "label": "Your pace",
+            "de": "Langsam, bitte.",
+            "listen": true,
+            "detail": "There are no timers. You can retake a quiz as often as you like, and you can stop and come back: the app remembers where you were."
+          }
+        ]
+      },
+      "fact": "German spelling is much more regular than English spelling. Once you know the handful of rules in this lesson, you can read almost any German word out loud."
+    },
+    {
+      "id": "a1-00.s.scene",
+      "type": "dialogue",
+      "title": "Maya's first coach",
+      "caption": "Maya has just moved to Berlin. Jonas, her flatmate, turns out to be a patient pronunciation coach.",
+      "moments": [
+        {
+          "id": "a1-00.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Kitchen · 19:00",
+          "lines": [
+            { "id": "a1-00.scene.m1.1", "who": "maya", "mood": "confused", "de": "Ent... schul... digung? Ist das richtig?", "en": "Ent... schul... digung? Is that right?" },
+            { "id": "a1-00.scene.m1.2", "who": "jonas", "mood": "happy", "de": "Fast! Noch einmal: Ent-schul-di-gung.", "en": "Almost! Once more: Ent-schul-di-gung." },
+            { "id": "a1-00.scene.m1.3", "who": "maya", "mood": "happy", "de": "Entschuldigung!", "en": "Excuse me!" },
+            { "id": "a1-00.scene.m1.4", "who": "jonas", "mood": "happy", "de": "Super! Das klingt schon gut.", "en": "Great! That already sounds good." }
+          ],
+          "collects": []
+        },
+        {
+          "id": "a1-00.scene.m2",
+          "scene": "kitchen",
+          "time": "night",
+          "place": "Kitchen · 20:30",
+          "lines": [
+            { "id": "a1-00.scene.m2.1", "who": "maya", "mood": "confused", "de": "Ich spreche so schlecht!", "en": "I speak so badly!" },
+            { "id": "a1-00.scene.m2.2", "who": "jonas", "mood": "surprised", "de": "Nein! Du sprichst gut. Wirklich!", "en": "No! You speak well. Really!" },
+            { "id": "a1-00.scene.m2.3", "who": "maya", "mood": "neutral", "de": "Wirklich?", "en": "Really?" },
+            { "id": "a1-00.scene.m2.4", "who": "jonas", "mood": "happy", "de": "Ja. Und Fehler sind okay. Alle machen Fehler.", "en": "Yes. And mistakes are okay. Everyone makes mistakes." }
+          ],
+          "collects": []
+        }
+      ]
+    },
+    {
+      "id": "a1-00.s.letters",
+      "type": "explore",
+      "title": "Letters that surprise you",
+      "intro": "Most German letters sound the way you expect. These do not. Open each one, press Listen, then say the word out loud.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-00.letters.j", "label": "j", "de": "ja", "listen": true, "detail": "J is a 'y', like the y in 'yes'. ja sounds like 'yah'." },
+          { "id": "a1-00.letters.w", "label": "w", "de": "Wasser", "listen": true, "detail": "W is a 'v'. Wasser (water) sounds like 'VAH-suh'." },
+          { "id": "a1-00.letters.v", "label": "v", "de": "viel", "listen": true, "detail": "V is usually an 'f'. viel (a lot) sounds like 'feel'." },
+          { "id": "a1-00.letters.z", "label": "z", "de": "zehn", "listen": true, "detail": "Z is 'ts', like the end of 'cats'. zehn (ten) sounds like 'tsayn'." },
+          { "id": "a1-00.letters.s", "label": "s", "de": "Sonne", "listen": true, "detail": "S before a vowel buzzes like an English 'z': Sonne (sun) is 'ZON-nuh'. At the end of a word it is a plain 's', as in Haus (house)." },
+          { "id": "a1-00.letters.ss", "label": "ß", "de": "Straße", "listen": true, "detail": "ß is a sharp 's', the same as 'ss'. Straße (street) is 'SHTRAH-suh'." }
+        ]
+      },
+      "fact": "Letters are said the same way every time. If you can say a German word once, you can say every word that is spelled the same way."
+    },
+    {
+      "id": "a1-00.s.vowels",
+      "type": "explore",
+      "title": "Vowel teams and umlauts",
+      "intro": "Two vowels together make one sound, and the second letter is the clue. The two dots on ä, ö and ü change the vowel too.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-00.vowels.ei", "label": "ei", "de": "nein", "listen": true, "detail": "ei sounds like the English word 'eye'. nein (no) sounds like 'nine'." },
+          { "id": "a1-00.vowels.ie", "label": "ie", "de": "Bier", "listen": true, "detail": "ie sounds like 'ee'. Bier (beer) sounds like 'beer'. Trick: say the English name of the second letter. In ei the second letter is i ('eye'); in ie it is e ('ee')." },
+          { "id": "a1-00.vowels.eu", "label": "eu, äu", "de": "heute", "listen": true, "detail": "eu and äu sound like 'oy' in 'boy'. heute (today) is 'HOY-tuh'." },
+          { "id": "a1-00.vowels.au", "label": "au", "de": "Haus", "listen": true, "detail": "au sounds like 'ow' in 'cow'. Haus (house) rhymes with 'mouse'." },
+          { "id": "a1-00.vowels.ae", "label": "ä", "de": "Käse", "listen": true, "detail": "ä sounds like the 'e' in 'bed', or a longer 'ay'. Käse (cheese) is 'KAY-zuh'." },
+          { "id": "a1-00.vowels.oe", "label": "ö", "de": "schön", "listen": true, "detail": "ö: say 'ay', then round your lips as if you were saying 'oh', and keep the 'ay' sound. schön means beautiful or nice." },
+          { "id": "a1-00.vowels.ue", "label": "ü", "de": "für", "listen": true, "detail": "ü: say 'ee', then round your lips as if you were saying 'oo', and keep the 'ee' sound. für means for." }
+        ]
+      },
+      "fact": "The dots are part of the spelling, not decoration. schon (already) and schön (beautiful) are different words, and so are zehn (ten) and sehen (to see)."
+    },
+    {
+      "id": "a1-00.s.consonants",
+      "type": "explore",
+      "title": "ch, sch and friends",
+      "intro": "Four sounds that look scary and are easy once you have heard them.",
+      "body": {
+        "widget": "items",
+        "items": [
+          { "id": "a1-00.cons.ch1", "label": "ch (soft)", "de": "ich", "listen": true, "detail": "After e, i, ä, ö, ü and ei, ch is a soft hiss, like the 'h' in 'huge'. ich (I) is the word to practise." },
+          { "id": "a1-00.cons.ch2", "label": "ch (back of the throat)", "de": "Buch", "listen": true, "detail": "After a, o, u and au, ch is made further back in the throat, like gently clearing it: Buch (book), auch (also)." },
+          { "id": "a1-00.cons.sch", "label": "sch", "de": "Schule", "listen": true, "detail": "sch is 'sh'. Schule (school) is 'SHOO-luh'." },
+          { "id": "a1-00.cons.st", "label": "st, sp", "de": "Stadt", "listen": true, "detail": "At the start of a word, st is 'sht' and sp is 'shp'. Stadt (city) is 'shtat'." },
+          { "id": "a1-00.cons.r", "label": "r", "de": "rot", "listen": true, "detail": "The German r is made in the throat, a little like a soft gargle. While you learn, your usual r is fine: people will still understand you. At the end of a word it relaxes into a short 'uh', so Vater (father) is 'FAH-tuh'." }
+        ]
+      },
+      "fact": "You do not have to sound German to be understood. A clear, slow word with an English accent works far better than a fast word with a perfect one."
+    },
+    {
+      "id": "a1-00.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a1-00.mistake.1",
+          "when": "A café, 4 pm",
+          "setup": "Maya wants a glass of wine, but ei and ie sound different, so the word changes.",
+          "said": { "id": "a1-00.mistake.1.said", "who": "maya", "mood": "happy", "de": "Ich möchte Wien, bitte.", "en": "I'd like Vienna, please." },
+          "reply": { "id": "a1-00.mistake.1.reply", "who": "extra", "name": "Waiter", "look": 0, "mood": "confused", "de": "Wien? Das ist eine Stadt, kein Getränk!", "en": "Vienna? That's a city, not a drink!" },
+          "fix": "ei sounds like 'eye' and ie sounds like 'ee'. Wein (sounds like 'vine') is wine; Wien (sounds like 'veen') is Vienna."
+        },
+        {
+          "id": "a1-00.mistake.2",
+          "when": "A walk in the park",
+          "setup": "Maya says the weather is nice, but leaves the dots off.",
+          "said": { "id": "a1-00.mistake.2.said", "who": "maya", "mood": "happy", "de": "Das Wetter ist schon.", "en": "The weather is already." },
+          "reply": { "id": "a1-00.mistake.2.reply", "who": "jonas", "mood": "confused", "de": "Schon? Du meinst schön!", "en": "Already? You mean nice!" },
+          "fix": "The dots change the word. schön (nice) has an ö; schon (already) has a plain o."
+        },
+        {
+          "id": "a1-00.mistake.3",
+          "when": "The bakery, 8 am",
+          "setup": "Maya is told a price and repeats it, but z and s sound different.",
+          "said": { "id": "a1-00.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Das kostet sehn Euro.", "en": "That costs see Euro." },
+          "reply": { "id": "a1-00.mistake.3.reply", "who": "extra", "name": "Baker", "look": 1, "mood": "confused", "de": "Sehn? Du meinst zehn Euro.", "en": "See? You mean ten euros." },
+          "fix": "z is 'ts': zehn (tsayn) is ten. s before a vowel buzzes like 'z': sehen (ZAY-en) is to see."
+        }
+      ]
+    },
+    {
+      "id": "a1-00.s.fact",
+      "type": "fact",
+      "title": "The English you already have",
+      "text": "You already say many German words without knowing it: Hallo, Kindergarten, Rucksack, Angst, Bratwurst. And hundreds more look almost the same: Wasser (water), Haus (house), Buch (book), Finger, Hand. German and English are close cousins, and your ear is better prepared than you think."
+    },
+    {
+      "id": "a1-00.s.quiz",
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "kind": "listen",
+          "id": "a1-00.q1",
+          "q": "Which word did you hear?",
+          "audio": { "text": "Wein", "who": "narrator" },
+          "options": ["Wein", "Wien"],
+          "answer": 0,
+          "why": "Wein, with ei like 'eye'. Wien (Vienna) has ie, which sounds like 'ee'."
+        },
+        {
+          "kind": "listen",
+          "id": "a1-00.q2",
+          "q": "Which word did you hear?",
+          "audio": { "text": "schön", "who": "narrator" },
+          "options": ["schon", "schön"],
+          "answer": 1,
+          "why": "schön, with ö: 'ay' with rounded lips. schon (already) has a plain o."
+        },
+        {
+          "kind": "listen",
+          "id": "a1-00.q3",
+          "q": "Which number did you hear?",
+          "audio": { "text": "zehn", "who": "narrator" },
+          "optionsAre": "en",
+          "options": ["two", "six", "ten", "seven"],
+          "answer": 2,
+          "why": "zehn is ten: z sounds like 'ts', so it is 'tsayn'."
+        },
+        {
+          "kind": "listen",
+          "id": "a1-00.q4",
+          "q": "Which word did you hear?",
+          "audio": { "text": "ich", "who": "narrator" },
+          "options": ["ich", "ach"],
+          "answer": 0,
+          "why": "ich, with a soft ch after i, like the 'h' in 'huge'."
+        },
+        {
+          "kind": "listen",
+          "id": "a1-00.q5",
+          "q": "Which word did you hear?",
+          "audio": { "text": "Wasser", "who": "narrator" },
+          "options": ["Vater", "Wasser", "Wesen"],
+          "answer": 1,
+          "why": "Wasser, with w said like 'v': 'VAH-suh'. Vater (father) starts with v, which is an 'f': 'FAH-tuh'."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-00.q6",
+          "q": "How is the German letter z said?",
+          "options": ["Like 'ts', as at the end of 'cats'", "Like an English z", "Like an English s", "Like a y"],
+          "answer": 0,
+          "why": "z is 'ts': zehn is 'tsayn', and Zeit (time) is 'tsite'."
+        },
+        {
+          "kind": "choice",
+          "id": "a1-00.q7",
+          "q": "How is the German letter w said?",
+          "options": ["Like an English v", "Like an English w", "Like an f", "Like a y"],
+          "answer": 0,
+          "why": "w is 'v': Wasser is 'VAH-suh'. (And v is usually 'f': viel sounds like 'feel'.)"
+        },
+        {
+          "kind": "typed",
+          "id": "a1-00.q8",
+          "q": "Your keyboard has no ö. Write schön with oe instead.",
+          "accept": ["schoen"],
+          "why": "schoen. When you cannot type ä, ö, ü or ß, write ae, oe, ue and ss."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Go back to the sounds, open each one and press Listen twice. Say each word out loud before you open the next. Sounds come from ears and mouth, not from reading.",
+      "revisit": "a1-00.s.letters"
+    },
+    {
+      "min": 4,
+      "text": "Good start. If you missed ei and ie or the dots on ö, spend two more minutes on the vowel teams and listen again.",
+      "revisit": "a1-00.s.vowels"
+    },
+    {
+      "min": 7,
+      "text": "Your ears are ready. You will keep hearing these sounds in every lesson, and each time they get easier."
+    }
+  ],
+  "task": {
+    "text": "Say five German words out loud today: ja, Wasser, schön, ich and Straße.",
+    "checklist": [
+      "Say ja and Wasser out loud",
+      "Say schön with rounded lips",
+      "Say ich and Buch and hear the difference"
+    ]
+  }
+}

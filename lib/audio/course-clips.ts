@@ -29,6 +29,11 @@ export function collectCourseClips(lessons: LessonData[], noteExamples: string[]
     for (const word of lesson.words) add(word.de, { who: "narrator" });
     for (const step of lesson.steps) {
       if (step.type === "dialogue") step.moments.forEach((moment) => moment.lines.forEach(line));
+      if (step.type === "quiz") {
+        step.questions.forEach((question) => {
+          if (question.kind === "listen") add(question.audio.text, { who: question.audio.who });
+        });
+      }
       if (step.type === "mistakes") {
         step.items.forEach((item) => {
           line(item.said);
@@ -36,7 +41,10 @@ export function collectCourseClips(lessons: LessonData[], noteExamples: string[]
         });
       }
       if (step.type === "explore" && step.body.widget === "items") {
-        step.body.items.forEach((item) => (item.line ? line(item.line) : add(item.de, { who: item.who ?? "narrator" })));
+        step.body.items.forEach((item) => {
+          if (item.line) line(item.line);
+          else if (item.listen) add(item.de, { who: item.who ?? "narrator" });
+        });
       }
       if (step.type === "explore" && step.body.widget === "map") {
         step.body.pins.forEach((pin) => {

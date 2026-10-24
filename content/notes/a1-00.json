@@ -1,0 +1,33 @@
+{
+  "key": "a1-00",
+  "lessonId": "a1-00",
+  "title": "How German sounds: the rules that almost never break",
+  "topic": "Pronunciation",
+  "tags": [
+    "pronunciation",
+    "sounds",
+    "umlauts",
+    "ch"
+  ],
+  "rule": "German spells sounds regularly: j is 'y', w is 'v', z is 'ts', ei is 'eye', ie is 'ee', eu is 'oy', au is 'ow', sch is 'sh'. The same letters sound the same every time.",
+  "body": "**Letters that surprise English speakers**\n\n| Spelling | Sounds like | Example |\n| --- | --- | --- |\n| j | y in 'yes' | ja |\n| w | v | Wasser |\n| v | f (usually) | viel |\n| z | ts | zehn |\n| s before a vowel | z (buzzing) | Sonne |\n| ß | ss | Straße |\n\n**Vowel teams**\n\n| Spelling | Sounds like | Example |\n| --- | --- | --- |\n| ei | 'eye' | nein |\n| ie | 'ee' | Bier |\n| eu, äu | 'oy' | heute |\n| au | 'ow' | Haus |\n\nTrick: say the English name of the second letter. In **ei** the second letter is i ('eye'); in **ie** it is e ('ee').\n\n**Umlauts** change the vowel, so they change the word: **ä** is like 'e' in 'bed' (or a longer 'ay'); **ö** is 'ay' with rounded lips; **ü** is 'ee' with rounded lips.\n\n**ch, sch, st, sp**\n\n- **ch** after e, i, ä, ö, ü, ei is a soft hiss (ich); after a, o, u, au it is further back in the throat (Buch, auch).\n- **sch** is 'sh' (Schule).\n- At the start of a word **st** is 'sht' and **sp** is 'shp' (Stadt, Sport).\n- **r** is made in the throat; at the end of a word it relaxes into a short 'uh' (Vater).",
+  "examples": [
+    {
+      "german": "Ich möchte Wein, bitte.",
+      "english": "I'd like wine, please."
+    },
+    {
+      "german": "Das Wetter ist schön.",
+      "english": "The weather is nice."
+    },
+    {
+      "german": "Das kostet zehn Euro.",
+      "english": "That costs ten euros."
+    },
+    {
+      "german": "Ich wohne in der Stadt.",
+      "english": "I live in the city."
+    }
+  ],
+  "exceptions": "Words borrowed from other languages keep their own sounds (a few of them, such as Computer or Job, are said almost the English way). And the dots matter: schon (already) and schön (nice) are different words, as are zehn (ten) and sehen (to see)."
+}

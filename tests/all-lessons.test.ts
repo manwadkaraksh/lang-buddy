@@ -17,7 +17,7 @@ const render = (lesson: Lesson, initialStep: number) => renderToStaticMarkup(cre
 
 describe("every lesson in course.json", () => {
   it("has the module's lessons in order", () => {
-    expect(course.modules[0].lessonIds).toEqual(["a1-01", "a1-02", "a1-03", "a1-04", "a1-05", "a1-06", "a1-07", "a1-08"]);
+    expect(course.modules[0].lessonIds).toEqual(["a1-00", "a1-01", "a1-02", "a1-03", "a1-04", "a1-05", "a1-06", "a1-07", "a1-08"]);
   });
 
   it.each(lessons.map((lesson) => [lesson.id, lesson] as const))("%s renders every step and the Done screen", (_id, lesson) => {

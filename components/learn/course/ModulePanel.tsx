@@ -68,7 +68,7 @@ export function ModulePanel({
   return (
     <section aria-labelledby="module-heading" className="min-w-0 rounded-lg border border-line bg-surface p-5 md:p-6">
       <p className={LABEL}>
-        Module {module.number} · {mains} lessons{extras > 0 ? ` + ${extras} ${extras === 1 ? "extra" : "extras"}` : ""} + checkpoint
+        Module {module.number} · {mains} lessons{extras > 0 ? ` + ${extras} optional` : ""} + checkpoint
       </p>
       <div className="mt-1 flex flex-wrap items-baseline justify-between gap-x-4">
         <h2 id="module-heading" className="text-title">

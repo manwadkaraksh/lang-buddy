@@ -1,4 +1,6 @@
-import { isExtraLesson } from "@/lib/content/course-progress";
+import { isExtraLesson, isOptionalLesson } from "@/lib/content/course-progress";
+
+const isMainLesson = (id: string) => !isExtraLesson(id) && !isOptionalLesson(id);
 import { getCourse, getLesson } from "@/lib/content/load";
 
 /** What the Done screen offers after a lesson: the next main lesson, and the module checkpoint if this lesson ends a module. */
@@ -17,10 +19,10 @@ export function followingLesson(lessonId: string): FollowingLesson {
   const modules = getCourse().modules;
   const order = modules.flatMap((module) => module.lessonIds);
   const here = order.indexOf(lessonId);
-  const nextId = order.slice(here + 1).find((id) => !isExtraLesson(id)) ?? null;
+  const nextId = order.slice(here + 1).find(isMainLesson) ?? null;
   const nextLesson = nextId ? getLesson(nextId) : null;
   const ownModule = modules.find((module) => module.lessonIds.includes(lessonId));
-  const lastMainOfModule = ownModule ? ownModule.lessonIds.filter((id) => !isExtraLesson(id)).at(-1) : undefined;
+  const lastMainOfModule = ownModule ? ownModule.lessonIds.filter(isMainLesson).at(-1) : undefined;
   const nextModule = nextId ? modules.find((module) => module.lessonIds.includes(nextId)) : undefined;
   return {
     next: nextLesson

@@ -1,8 +1,8 @@
 import type { LessonView, ModuleView } from "@/lib/learn/course-view";
 
-/** The numbers the module list and the module card show: main lessons only, extras are optional and counted apart. */
+/** The numbers the module list and the module card show: main lessons only; extras and the optional lesson 0 are counted apart. */
 export function moduleCounts(module: ModuleView) {
-  const mains = module.lessons.filter((lesson) => !lesson.isExtra);
+  const mains = module.lessons.filter((lesson) => !lesson.isExtra && !lesson.isOptional);
   const extras = module.lessons.length - mains.length;
   return { mains: mains.length, extras, mainsDone: mains.filter((lesson) => lesson.status === "completed").length };
 }

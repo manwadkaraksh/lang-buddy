@@ -32,6 +32,11 @@ export const Word = z.object({
 export const Question = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('choice'), id: Id, q: z.string(), options: z.array(z.string()).min(2).max(4),
              answer: z.number().int().min(0), why: z.string() }),
+  // Listen and choose: the learner hears `audio` (the text stays hidden until they answer, or they can ask to see it) and picks
+  // what they heard, in German (`optionsAre: 'de'`) or as the English meaning (`'en'`). Scored like a choice question.
+  z.object({ kind: z.literal('listen'), id: Id, q: z.string(), audio: z.object({ text: z.string().min(1), who: CharId.default('narrator') }),
+             optionsAre: z.enum(['de', 'en']).default('de'), options: z.array(z.string()).min(2).max(4),
+             answer: z.number().int().min(0), why: z.string() }),
   z.object({ kind: z.literal('order'), id: Id, q: z.string(), tokens: z.array(z.string()).min(2),
              answer: z.array(z.number().int()), why: z.string() }),          // "Deutsch / lerne / ich"
   z.object({ kind: z.literal('typed'), id: Id, q: z.string(), accept: z.array(z.string()).min(1), why: z.string() }),
@@ -40,7 +45,8 @@ export const Question = z.discriminatedUnion('kind', [
 // Explore: "items" is the generic tap-to-reveal; the rest are special widgets in a small registry.
 export const ExploreBody = z.discriminatedUnion('widget', [
   z.object({ widget: z.literal('items'), items: z.array(z.object({ id: Id, label: z.string(), de: z.string(),
-             detail: z.string(), who: CharId.optional(), line: Line.optional() })) }),
+             detail: z.string(), who: CharId.optional(), line: Line.optional(),
+             listen: z.boolean().optional() })) }),   // listen: show a Listen button for `de` when the item is open
   z.object({ widget: z.literal('table'), columns: z.array(z.string()), rows: z.array(z.array(z.string())),
              deColumns: z.array(z.number().int()).default([0]) }),
   z.object({ widget: z.literal('timeSlider'), from: z.number(), to: z.number(),

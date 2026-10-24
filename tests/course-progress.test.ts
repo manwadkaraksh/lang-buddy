@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildCoursePath, isExtraLesson, resumeStepIndex, type LessonProgress } from "@/lib/content/course-progress";
+import { buildCoursePath, isExtraLesson, isOptionalLesson, resumeStepIndex, type LessonProgress } from "@/lib/content/course-progress";
 import { getCourse, getLesson } from "@/lib/content/load";
 import { initialPlayerState, playerReducer } from "@/lib/content/player-reducer";
 import { buildCourseView } from "@/lib/learn/course-view";
@@ -23,10 +23,11 @@ describe("the course map", () => {
     const path = buildCoursePath(course, []);
     expect(path.total).toBe(order.length);
     expect(path.completed).toBe(0);
-    expect(status(path, "a1-01")).toBe("available");
+    expect(status(path, "a1-00")).toBe("available");
+    expect(status(path, "a1-01")).toBe("available"); // lesson 0 is recommended, never required
     expect(status(path, "a1-02")).toBe("locked");
     expect(status(path, "a1-65")).toBe("locked");
-    expect(path.next?.lessonId).toBe("a1-01");
+    expect(path.next?.lessonId).toBe("a1-00");
     expect(path.modules[0].status).toBe("start-here");
     expect(path.modules[1].status).toBe("later");
   });
@@ -49,6 +50,23 @@ describe("the course map", () => {
     expect(status(path, "a1-e1")).toBe("available");
     expect(status(path, "a1-39")).toBe("available"); // E1 is skipped, 39 is still open
     expect(status(path, "a1-40")).toBe("locked");
+  });
+
+  it("treats lesson 0 as recommended but skippable", () => {
+    expect(isOptionalLesson("a1-00")).toBe(true);
+    expect(isOptionalLesson("a1-01")).toBe(false);
+    expect(isOptionalLesson("a1-e1")).toBe(false);
+    // Doing it first opens lesson 1 as usual, and the course moves on to lesson 1.
+    const after0 = buildCoursePath(course, [row("a1-00")]);
+    expect(after0.next?.lessonId).toBe("a1-01");
+    // Skipping it: starting lesson 1 means lesson 0 is no longer pushed as "next", and lesson 2 opens after lesson 1.
+    const skipped = buildCoursePath(course, [row("a1-01", "started")]);
+    expect(skipped.next?.lessonId).toBe("a1-01");
+    expect(status(skipped, "a1-00")).toBe("available");
+    expect(status(buildCoursePath(course, [row("a1-01")]), "a1-02")).toBe("available");
+    // The module is complete without it, and the counts leave it out.
+    const throughModuleOne = order.slice(order.indexOf("a1-01"), order.indexOf("a1-08") + 1).map((id) => row(id));
+    expect(buildCoursePath(course, throughModuleOne).modules[0].isComplete).toBe(true);
   });
 
   it("keeps a lesson the learner already started open, and offers it as the next one", () => {

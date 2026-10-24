@@ -19,7 +19,8 @@ export function normalizeTyped(text: string): string {
 }
 
 export function isCorrect(question: Question, given: Given): boolean {
-  if (question.kind === "choice" && given.kind === "choice") return given.index === question.answer;
+  // A listen question is a choice question with audio, so it is answered and scored the same way.
+  if ((question.kind === "choice" || question.kind === "listen") && given.kind === "choice") return given.index === question.answer;
   if (question.kind === "order" && given.kind === "order") {
     return given.order.length === question.answer.length && given.order.every((value, i) => value === question.answer[i]);
   }

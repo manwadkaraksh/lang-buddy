@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Check, CircleCheck, CircleX, X } from "lucide-react";
 import { German } from "@/components/learn/German";
+import { ListenButton } from "@/components/ListenButton";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { FOCUS_RING, LABEL, OPTION_IDLE, OPTION_LOCKED, OPTION_RIGHT, OPTION_WRONG } from "@/components/learn/styles";
@@ -20,10 +21,12 @@ function ChoiceOptions({
   given,
   onAnswer,
 }: {
-  question: Extract<Question, { kind: "choice" }>;
+  question: Extract<Question, { kind: "choice" | "listen" }>;
   given: Given | undefined;
   onAnswer: (given: Given) => void;
 }) {
+  // Options are German unless a listen question says they are the English meaning.
+  const Option = question.kind === "listen" && question.optionsAre === "en" ? "span" : German;
   const pickedIndex = given?.kind === "choice" ? given.index : null;
   const isDone = given !== undefined;
   return (
@@ -46,7 +49,7 @@ function ChoiceOptions({
                 isWrongPick && cn(OPTION_WRONG, "lb-wrong"),
               )}
             >
-              <German>{option}</German>
+              <Option>{option}</Option>
               {isRight && <Check size={18} aria-hidden />}
               {isWrongPick && <X size={18} aria-hidden className="text-wrong" />}
             </button>
@@ -54,6 +57,33 @@ function ChoiceOptions({
         );
       })}
     </ul>
+  );
+}
+
+/**
+ * The audio part of a listen question: a Play button and, for anyone who cannot listen right now, "Show the text instead".
+ * The German stays hidden until the learner answers (then it is shown with the feedback), so it is a real listening check.
+ */
+function ListenPrompt({ question, isDone }: { question: Extract<Question, { kind: "listen" }>; isDone: boolean }) {
+  const [isTextShown, setIsTextShown] = useState(false);
+  const request = { text: question.audio.text, who: question.audio.who };
+  return (
+    <div className="space-y-2">
+      <div className="flex flex-wrap items-center gap-3">
+        <ListenButton request={request} label="the sentence" appearance="text" className="min-h-11 border border-line px-4" />
+        {!isDone && !isTextShown && (
+          <button type="button" onClick={() => setIsTextShown(true)} className={cn("min-h-11 rounded-full px-2 text-sm font-semibold underline decoration-dotted underline-offset-4", FOCUS_RING)}>
+            Show the text instead
+          </button>
+        )}
+      </div>
+      {(isTextShown || isDone) && (
+        <p>
+          <span className={LABEL}>{isDone ? "You heard" : "The text"}</span>{" "}
+          <German className="text-german">{question.audio.text}</German>
+        </p>
+      )}
+    </div>
   );
 }
 
@@ -254,6 +284,12 @@ export function QuizStep({ step, ctx }: StepProps<"quiz">) {
 
         {/* Remounted for every question, so typed text and picked words never carry over. */}
         {question.kind === "choice" && <ChoiceOptions key={question.id} question={question} given={given} onAnswer={answer} />}
+        {question.kind === "listen" && (
+          <>
+            <ListenPrompt key={`${question.id}-audio`} question={question} isDone={given !== undefined} />
+            <ChoiceOptions key={question.id} question={question} given={given} onAnswer={answer} />
+          </>
+        )}
         {question.kind === "order" && <OrderTokens key={question.id} question={question} given={given} onAnswer={answer} />}
         {question.kind === "typed" && <TypedAnswer key={question.id} question={question} given={given} onAnswer={answer} />}
 

@@ -1,6 +1,7 @@
 import "server-only";
 import castJson from "@/content/a1/cast.json";
 import courseJson from "@/content/a1/course.json";
+import a100 from "@/content/a1/lessons/a1-00.json";
 import a101 from "@/content/a1/lessons/a1-01.json";
 import a102 from "@/content/a1/lessons/a1-02.json";
 import a103 from "@/content/a1/lessons/a1-03.json";
@@ -77,6 +78,7 @@ import { Lesson } from "./schema";
 // Every lesson file is imported here so Next bundles it at build time.
 // scripts/validate-content.ts fails if a file in content/a1/lessons/ is missing from this map.
 const LESSON_FILES: Record<string, unknown> = {
+  "a1-00": a100,
   "a1-01": a101,
   "a1-02": a102,
   "a1-03": a103,

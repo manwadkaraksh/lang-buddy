@@ -17,12 +17,22 @@ export function isExtraLesson(lessonId: string): boolean {
   return /-e\d+$/.test(lessonId);
 }
 
+/**
+ * Lesson 0 ("How German sounds", a1-00) is a recommended start, not a requirement: it never blocks Lesson 1 or the module's
+ * checkpoint, and it stops being offered as "next" once the learner has begun a later lesson.
+ */
+export function isOptionalLesson(lessonId: string): boolean {
+  return /-00$/.test(lessonId);
+}
+
 export type LessonEntry = {
   lessonId: string;
   moduleId: string;
   /** Position in the whole course, from 0. */
   index: number;
   isExtra: boolean;
+  /** Recommended but skippable (lesson 0). */
+  isOptional: boolean;
   status: LessonStatus;
   progress: LessonProgress | null;
 };
@@ -54,7 +64,7 @@ export type CoursePath = {
 /**
  * Works out the whole course map from `course.json` and the learner's progress rows.
  *
- * A main lesson opens when the previous main lesson is completed (the first lesson is always open). An extra opens when
+ * A main lesson opens when the previous main lesson is completed (the first lesson is always open; optional lesson 0 is skipped over). An extra opens when
  * the main lesson it follows is completed, but never blocks the next main lesson. A lesson the learner has already
  * started or completed is never shown as locked, even if the course order changed afterwards.
  */
@@ -67,18 +77,19 @@ export function buildCoursePath(course: Course, progress: LessonProgress[]): Cou
   const lessons: LessonEntry[] = ids.map(({ lessonId, moduleId }) => {
     const row = byLesson.get(lessonId) ?? null;
     const isExtra = isExtraLesson(lessonId);
+    const isOptional = isOptionalLesson(lessonId);
     let status: LessonStatus;
     if (row?.status === "completed") status = "completed";
     else if (row) status = "started";
     else status = lastMainCompleted ? "available" : "locked";
-    if (!isExtra) lastMainCompleted = row?.status === "completed";
-    return { lessonId, moduleId, index: index++, isExtra, status, progress: row };
+    if (!isExtra && !isOptional) lastMainCompleted = row?.status === "completed";
+    return { lessonId, moduleId, index: index++, isExtra, isOptional, status, progress: row };
   });
 
   const modules: ModuleEntry[] = course.modules.map((module, i) => {
     const entries = lessons.filter((lesson) => lesson.moduleId === module.id);
     const completed = entries.filter((lesson) => lesson.status === "completed").length;
-    const main = entries.filter((lesson) => !lesson.isExtra);
+    const main = entries.filter((lesson) => !lesson.isExtra && !lesson.isOptional);
     const isComplete = main.length > 0 && main.every((lesson) => lesson.status === "completed");
     const touched = entries.some((lesson) => lesson.status === "started" || lesson.status === "completed");
     const firstOpen = entries.some((lesson) => lesson.status === "available");
@@ -86,7 +97,12 @@ export function buildCoursePath(course: Course, progress: LessonProgress[]): Cou
     return { module, number: i + 1, lessons: entries, completed, total: entries.length, isComplete, status };
   });
 
-  const next = lessons.find((lesson) => lesson.status === "available" || lesson.status === "started") ?? null;
+  // An optional lesson is offered first, until the learner has started anything after it.
+  const hasBegunLater = (lesson: LessonEntry) => lessons.some((other) => other.index > lesson.index && (other.status === "started" || other.status === "completed"));
+  const next =
+    lessons.find(
+      (lesson) => (lesson.status === "available" || lesson.status === "started") && !(lesson.isOptional && lesson.status === "available" && hasBegunLater(lesson)),
+    ) ?? null;
   return { modules, lessons, completed: lessons.filter((l) => l.status === "completed").length, total: lessons.length, next };
 }
 

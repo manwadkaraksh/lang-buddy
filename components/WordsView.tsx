@@ -124,8 +124,8 @@ export function WordsView({ initialWords, switcher }: { initialWords: SavedWord[
         </div>
       ) : (
         <>
-          <div className="flex items-center gap-2 md:gap-3">
-            <div className="relative min-w-0 flex-1">
+          <div className="flex items-center gap-2 md:max-lg:flex-wrap md:gap-3">
+            <div className="relative min-w-0 flex-1 md:max-lg:basis-full">
               <Label htmlFor="word-search" className="sr-only">
                 Search your words
               </Label>

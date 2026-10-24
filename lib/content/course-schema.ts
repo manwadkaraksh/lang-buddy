@@ -23,6 +23,7 @@ export const Cast = z.object({
 export const CourseModule = z.object({
   id: Id, // "a1-m1"
   title: z.string(),
+  shortTitle: z.string(), // one or two words for the module dropdown: "Greetings"
   subtitle: z.string(),
   description: z.string(),
   task: z.string(), // the module's real-world task

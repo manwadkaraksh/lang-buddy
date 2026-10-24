@@ -11,7 +11,7 @@ export default async function Page() {
   const progress = await getLessonProgress(await createClient());
   const course = buildCourseView(getCourse(), getLesson, progress);
   return (
-    <PageContainer className="max-w-6xl">
+    <PageContainer className="flex max-w-6xl flex-col max-lg:min-h-0 max-lg:overflow-hidden max-lg:pb-0">
       <CourseView course={course} />
     </PageContainer>
   );

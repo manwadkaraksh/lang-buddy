@@ -151,8 +151,8 @@ export function NotesView({
         </div>
       </header>
 
-      <div className="flex items-center gap-2 md:gap-3">
-        <div className="relative min-w-0 flex-1">
+      <div className="flex items-center gap-2 md:max-lg:flex-wrap md:gap-3">
+        <div className="relative min-w-0 flex-1 md:max-lg:basis-full">
           <Label htmlFor="note-search" className="sr-only">
             Search notes
           </Label>

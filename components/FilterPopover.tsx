@@ -165,7 +165,7 @@ export function FilterPopover({ open, onOpenChange, activeCount, onReset, doneLa
           role="dialog"
           aria-label="Filters"
           tabIndex={-1}
-          className="absolute right-0 top-full z-30 mt-2 flex max-h-[min(36rem,calc(100dvh-12rem))] w-[23.75rem] max-w-[calc(100vw-2rem)] flex-col rounded-lg border bg-surface text-ink shadow-lg outline-none"
+          className="absolute left-0 top-full z-30 mt-2 flex lg:left-auto lg:right-0 max-h-[min(36rem,calc(100dvh-12rem))] w-[23.75rem] max-w-[calc(100vw-2rem)] flex-col rounded-lg border bg-surface text-ink shadow-lg outline-none"
         >
           <Panel {...panel} isSheet={false} />
         </div>

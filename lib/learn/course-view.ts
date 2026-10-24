@@ -28,6 +28,7 @@ export type ModuleView = {
   id: string;
   number: number;
   title: string;
+  shortTitle: string;
   subtitle: string;
   description: string;
   task: string;
@@ -69,6 +70,7 @@ export function buildCourseView(course: Course, getLesson: (id: string) => Lesso
     id: entry.module.id,
     number: entry.number,
     title: entry.module.title,
+    shortTitle: entry.module.shortTitle,
     subtitle: entry.module.subtitle,
     description: entry.module.description,
     task: entry.module.task,

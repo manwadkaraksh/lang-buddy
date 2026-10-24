@@ -50,6 +50,14 @@ export function parseConjugationTable(body: string): ConjugationTable | null {
   return null;
 }
 
+/**
+ * "Present of gehen" for a table whose header says only the tense. A header that already names the verb ("Past of sein",
+ * in a note about two verbs) is used as it is.
+ */
+function tenseLabel(tense: string, verb: string): string {
+  return / of /i.test(tense) ? tense : `${tense} of ${verb}`;
+}
+
 /** The verb a conjugation note is about, from its title ("Conjugation of gehen"), or the whole title. */
 export function verbOfNote(note: Note): string {
   return note.title.replace(/^conjugation of\s+/i, "").trim() || note.title;
@@ -92,10 +100,10 @@ export function tableQuestions(note: Note, count: number, random: Random = Math.
       noteId: note.id,
       noteTitle: note.title,
       sentence: `${cell.row.pronoun} ${BLANK_MARK}`,
-      hint: `${cell.tense} of ${verb}`,
+      hint: tenseLabel(cell.tense, verb),
       options: shuffle([cell.answer, ...wrong], random),
       answer: cell.answer,
-      explanation: `${cell.row.pronoun} ${cell.answer}: ${cell.tense.toLowerCase()} of ${verb}.`,
+      explanation: `${cell.row.pronoun} ${cell.answer}: ${tenseLabel(cell.tense, verb).toLowerCase()}.`,
     });
   }
   return questions;

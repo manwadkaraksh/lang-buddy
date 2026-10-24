@@ -1,5 +1,5 @@
 import { NoteTypeTag } from "@/components/NoteTypeTag";
-import { formatNoteDate, notePreview, topicLabel } from "@/lib/notes/browse";
+import { formatNoteDate, lessonTag, notePreview, topicLabel } from "@/lib/notes/browse";
 import type { Note } from "@/lib/notes/types";
 import { cn } from "@/lib/utils";
 
@@ -14,7 +14,7 @@ export function NoteCard({ note, onOpen }: { note: Note; onOpen: (note: Note, tr
       <button
         type="button"
         onClick={(event) => onOpen(note, event.currentTarget)}
-        aria-label={`${note.isSystem ? "Curated" : "Personal"} note: ${note.title}, ${date}`}
+        aria-label={`${note.isSystem ? "Curated" : "Personal"} note: ${note.title}${lessonTag(note) ? `, ${lessonTag(note)}` : ""}, ${date}`}
         className={cn(
           "relative flex h-full w-full flex-col overflow-hidden rounded-md border p-5 text-left transition-[transform,box-shadow] duration-200 max-md:p-3",
           "hover:shadow-md motion-safe:hover:-translate-y-0.5",
@@ -37,6 +37,7 @@ export function NoteCard({ note, onOpen }: { note: Note; onOpen: (note: Note, tr
         <span className="mt-4 block text-label uppercase text-ink-2 max-md:hidden">
           <span className="sr-only">Topic: </span>
           {topicLabel(note.topic)}
+          {note.lessonNumber !== null && <> · Lesson {note.lessonNumber}</>}
         </span>
         <span className="mt-2 block truncate text-base font-bold leading-snug md:mt-1 md:text-[1.0625rem]">{note.title}</span>
         <span className="mt-2 line-clamp-4 break-words text-[0.8125rem] leading-[1.55] text-ink-2 md:text-sm md:leading-[1.55]">

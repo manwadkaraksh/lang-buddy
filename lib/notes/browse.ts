@@ -14,11 +14,15 @@ export type NoteBrowse = {
   kind: NoteKind;
   /** "all" or one of the note topics. */
   topic: string;
+  /** "all" or a module number ("3"): only the curated notes of that module. */
+  module: string;
+  /** "all" or a lesson id ("a1-12"): only the note of that lesson. */
+  lesson: string;
   date: NoteDateRange;
   sort: NoteSort;
 };
 
-export const NO_NOTE_BROWSE: NoteBrowse = { query: "", kind: "all", topic: "all", date: "any", sort: "newest" };
+export const NO_NOTE_BROWSE: NoteBrowse = { query: "", kind: "all", topic: "all", module: "all", lesson: "all", date: "any", sort: "newest" };
 
 export const NOTE_SORT_OPTIONS: { value: NoteSort; label: string }[] = [
   { value: "newest", label: "Newest first" },
@@ -51,6 +55,8 @@ export function parseNoteBrowse(params: Record<string, string | undefined>): Not
     query: (params.q ?? "").slice(0, MAX_QUERY_CHARS),
     kind,
     topic: NOTE_TOPICS.find((topic) => topic === params.topic) ?? "all",
+    module: /^[1-9]$/.test(params.module ?? "") ? (params.module as string) : "all",
+    lesson: /^a1-(\d{2}|e\d)$/.test(params.lesson ?? "") ? (params.lesson as string) : "all",
     date: params.date === "7" || params.date === "30" ? params.date : "any",
     sort: params.sort === "oldest" || params.sort === "title" ? params.sort : "newest",
   };
@@ -62,6 +68,8 @@ export function noteBrowseParams(browse: NoteBrowse): Record<string, string> {
   if (browse.query.trim() !== "") params.q = browse.query;
   if (browse.kind !== "all") params.type = browse.kind;
   if (browse.topic !== "all") params.topic = browse.topic;
+  if (browse.module !== "all") params.module = browse.module;
+  if (browse.lesson !== "all") params.lesson = browse.lesson;
   if (browse.date !== "any") params.date = browse.date;
   if (browse.sort !== "newest") params.sort = browse.sort;
   return params;
@@ -80,6 +88,8 @@ export function browseNotes(notes: Note[], browse: NoteBrowse, now = Date.now())
     if (browse.kind === "curated" && !note.isSystem) return false;
     if (browse.kind === "personal" && note.isSystem) return false;
     if (browse.topic !== "all" && note.topic !== browse.topic) return false;
+    if (browse.module !== "all" && String(note.moduleNumber) !== browse.module) return false;
+    if (browse.lesson !== "all" && note.lessonKey !== browse.lesson) return false;
     if (since !== null && addedAt(note) < since) return false;
     if (needles.length === 0) return true;
     const haystack = normalizeForSearch(
@@ -89,6 +99,8 @@ export function browseNotes(notes: Note[], browse: NoteBrowse, now = Date.now())
         note.body,
         note.exceptions,
         topicLabel(note.topic),
+        lessonTag(note) ?? "",
+        ...note.tags,
         ...note.examples.map((e) => `${e.german} ${e.english}`),
       ].join(" "),
     );
@@ -112,11 +124,28 @@ export function noteTopics(notes: Note[]): { topic: NoteTopic; count: number }[]
   );
 }
 
+/** "Lesson 12 · Module 2" for a curated lesson note, or null for any other note. */
+export function lessonTag(note: Pick<Note, "lessonNumber" | "moduleNumber">): string | null {
+  if (note.lessonNumber === null || note.moduleNumber === null) return null;
+  return `Lesson ${note.lessonNumber} · Module ${note.moduleNumber}`;
+}
+
+/** The course as the Notes filters need it: modules with their lessons, from course.json. */
+export type CourseIndex = { number: number; title: string; shortTitle: string; lessons: { key: string; number: string; title: string }[] }[];
+
 /** One chip per active filter (the search is not a chip). */
-export function appliedNoteFilters(browse: NoteBrowse): AppliedFilter[] {
+export function appliedNoteFilters(browse: NoteBrowse, course: CourseIndex = []): AppliedFilter[] {
   const applied: AppliedFilter[] = [];
   if (browse.kind !== "all") applied.push({ key: "kind", label: KIND_LABELS[browse.kind] });
   if (browse.topic !== "all") applied.push({ key: "topic", label: topicLabel(browse.topic) });
+  if (browse.module !== "all") {
+    const entry = course.find((module) => String(module.number) === browse.module);
+    applied.push({ key: "module", label: entry ? `Module ${entry.number} · ${entry.shortTitle}` : `Module ${browse.module}` });
+  }
+  if (browse.lesson !== "all") {
+    const entry = course.flatMap((module) => module.lessons).find((lesson) => lesson.key === browse.lesson);
+    applied.push({ key: "lesson", label: entry ? `Lesson ${entry.number}` : "One lesson" });
+  }
   if (browse.date !== "any") applied.push({ key: "date", label: NOTE_DATE_LABELS[browse.date] });
   return applied;
 }
@@ -124,6 +153,8 @@ export function appliedNoteFilters(browse: NoteBrowse): AppliedFilter[] {
 export function withoutNoteFilter(browse: NoteBrowse, key: string): NoteBrowse {
   if (key === "kind") return { ...browse, kind: "all" };
   if (key === "topic") return { ...browse, topic: "all" };
+  if (key === "module") return { ...browse, module: "all", lesson: "all" };
+  if (key === "lesson") return { ...browse, lesson: "all" };
   if (key === "date") return { ...browse, date: "any" };
   return browse;
 }
@@ -133,6 +164,8 @@ export const clearNoteFilters = (browse: NoteBrowse): NoteBrowse => ({
   ...browse,
   kind: "all",
   topic: "all",
+  module: "all",
+  lesson: "all",
   date: "any",
 });
 
@@ -161,9 +194,17 @@ export function plainText(markdown: string): string {
     .trim();
 }
 
-/** The few lines shown on a card: the rule, then the start of the body. */
+/** The body without its tables: a table read as plain text is a jumble of cells, so a card leaves it out. */
+function withoutTables(markdown: string): string {
+  return markdown
+    .split(/\r?\n/)
+    .filter((line) => !line.includes("|"))
+    .join("\n");
+}
+
+/** The few lines shown on a card: the rule, then the start of the body (without tables). */
 export function notePreview(note: Note): string {
-  return [note.rule, plainText(note.body)].filter(Boolean).join(" ");
+  return [note.rule, plainText(withoutTables(note.body))].filter(Boolean).join(" ");
 }
 
 const WORDS_PER_MINUTE = 180;

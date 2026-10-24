@@ -1,0 +1,36 @@
+{
+  "key": "a1-38",
+  "lessonId": "a1-38",
+  "title": "Your daily routine: times of day and linking words",
+  "topic": "Phrases",
+  "tags": [
+    "daily routine",
+    "times of day",
+    "linking words"
+  ],
+  "rule": "Describe your day with a time first and the verb second (Um sieben stehe ich auf), and link steps with zuerst, dann and danach. morgens means every morning.",
+  "body": "**Parts of the day**\n\n| On a specific day | Every day (habit) |\n| --- | --- |\n| am Morgen | morgens |\n| am Vormittag | vormittags |\n| am Mittag | mittags |\n| am Nachmittag | nachmittags |\n| am Abend | abends |\n| in der Nacht | nachts |\n\n**Routine verbs**: aufwachen (wake up), aufstehen (get up), duschen, frühstücken (have breakfast), zur Arbeit fahren / gehen, Mittagspause machen, Feierabend haben (finish work for the day), nach Hause kommen, ins Bett gehen, schlafen.\n\n**Linking words**: *und*, *zuerst* (first), *dann* (then), *danach* (after that). After **dann** and **danach** the verb comes next: *Dann frühstücke ich.*\n\nPut your day together with time first and the verb second (Lesson 9), separable verbs (Lesson 37) and clock times (Lessons 22 and 23).",
+  "examples": [
+    {
+      "german": "Um Viertel vor sieben klingelt der Wecker.",
+      "english": "At quarter to seven the alarm clock rings."
+    },
+    {
+      "german": "Mittags esse ich mit Lena in der Kantine.",
+      "english": "At midday I eat with Lena in the canteen."
+    },
+    {
+      "german": "Zuerst dusche ich, dann frühstücke ich.",
+      "english": "First I shower, then I have breakfast."
+    },
+    {
+      "german": "Montags gehe ich schwimmen.",
+      "english": "On Mondays I go swimming."
+    },
+    {
+      "german": "Um elf gehe ich ins Bett.",
+      "english": "At eleven I go to bed."
+    }
+  ],
+  "exceptions": "nach Hause is going home and zu Hause is at home: Ich gehe nach Hause. Ich bin zu Hause. After dann and danach the verb comes next: Dann frühstücke ich, not Dann ich frühstücke. Feierabend is not a party evening: it is the end of the working day, and Schönen Feierabend! is what colleagues say when leaving."
+}

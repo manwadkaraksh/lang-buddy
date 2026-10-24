@@ -1,0 +1,36 @@
+{
+  "key": "a1-32",
+  "lessonId": "a1-32",
+  "title": "The dative: who receives it?",
+  "topic": "Cases",
+  "tags": [
+    "dative",
+    "prepositions",
+    "giving and helping"
+  ],
+  "rule": "The dative marks who receives or benefits: dem (masculine, neuter), der (feminine), den plus -n (plural). Always use it after aus, bei, mit, nach, seit, von and zu.",
+  "body": "| | Nominative | Accusative | Dative |\n| --- | --- | --- | --- |\n| masculine | der / ein | den / einen | **dem** / **einem** |\n| feminine | die / eine | die / eine | **der** / **einer** |\n| neuter | das / ein | das / ein | **dem** / **einem** |\n| plural | die / – | die / – | **den** / – (+ -n) |\n\n**Verbs that like the dative**: geben, schenken (give as a present), zeigen, helfen, danken, gehören (belong to).\n\n**Dative prepositions: always, no exceptions**\n\n| Preposition | Meaning | Example |\n| --- | --- | --- |\n| aus | from, out of | aus dem Haus |\n| bei | at (someone's place / work) | bei der Arbeit |\n| mit | with, by (transport) | mit dem Bus, mit der Bahn |\n| nach | after; to (cities, countries) | nach dem Essen |\n| seit | since, for (time) | seit einem Jahr |\n| von | from, of | von der Arbeit |\n| zu | to (people, places) | zum Arzt |\n\n**Contractions**: zu dem = **zum**, zu der = **zur**, bei dem = **beim**, von dem = **vom**.",
+  "examples": [
+    {
+      "german": "Ich schenke der Mutter Blumen.",
+      "english": "I give my mother flowers."
+    },
+    {
+      "german": "Er hilft dem Nachbarn beim Umzug.",
+      "english": "He helps the neighbour with the move."
+    },
+    {
+      "german": "Wir fahren mit dem Bus zum Bahnhof.",
+      "english": "We take the bus to the station."
+    },
+    {
+      "german": "Ich bringe einem Gast immer Schokolade mit.",
+      "english": "I always bring a guest chocolate."
+    },
+    {
+      "german": "Das Fahrrad gehört dem Mann.",
+      "english": "The bike belongs to the man."
+    }
+  ],
+  "exceptions": "helfen takes the dative: Ich helfe dir, never dich. The plural dative adds -n: mit den Freunden. mit takes the dative and the feminine dative is der: mit der U-Bahn. A memory chant: aus, bei, mit, nach, seit, von, zu."
+}

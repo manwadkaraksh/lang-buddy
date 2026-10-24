@@ -1,0 +1,32 @@
+{
+  "key": "a1-18",
+  "lessonId": "a1-18",
+  "title": "Introducing other people: Das ist ... and Das sind ...",
+  "topic": "Phrases",
+  "tags": [
+    "introductions",
+    "colleagues and friends",
+    "formal and informal"
+  ],
+  "rule": "Introduce one person with Das ist ... and several with Das sind ... . Reply Freut mich!, or formally Freut mich, Sie kennenzulernen.",
+  "body": "**About him and her**\n\n| About him | About her |\n| --- | --- |\n| Er heißt Jonas. | Sie heißt Lena. |\n| Er kommt aus Hamburg. | Sie kommt aus München. |\n| Er ist Student. | Sie ist Ingenieurin. |\n\n**Useful labels** (man / woman)\n\n- **mein Mitbewohner** / **meine Mitbewohnerin**: my flatmate\n- **mein Kollege** / **meine Kollegin**: my colleague\n- **mein Nachbar** / **meine Nachbarin**: my neighbour\n- **mein Chef** / **meine Chefin**: my boss\n- **mein Freund** / **meine Freundin**: my friend, or my boyfriend / girlfriend\n- **ein Freund von mir** / **eine Freundin von mir**: a friend of mine (clearly just a friend)\n\n**Formal introductions**\n\n| Situation | German |\n| --- | --- |\n| Introducing someone formally | Darf ich vorstellen? Das ist Frau Schulz. |\n| Reacting, casual | Freut mich! |\n| Reacting, formal | Freut mich, Sie kennenzulernen. / Sehr angenehm. |\n| Already met | Wir kennen uns schon. |",
+  "examples": [
+    {
+      "german": "Lena, das ist Jonas, mein Mitbewohner.",
+      "english": "Lena, this is Jonas, my flatmate."
+    },
+    {
+      "german": "Das sind meine Eltern.",
+      "english": "These are my parents."
+    },
+    {
+      "german": "Darf ich vorstellen? Das ist Frau Schulz.",
+      "english": "May I introduce you? This is Frau Schulz."
+    },
+    {
+      "german": "Wir kennen uns schon.",
+      "english": "We already know each other."
+    }
+  ],
+  "exceptions": "For two or more people say Das sind ...: Das sind Lena und Ali. meine Freundin usually means girlfriend, so say eine Freundin von mir for a friend. In formal situations say Freut mich, Sie kennenzulernen or Sehr angenehm, and shake hands. The person who knows both people makes the introduction."
+}

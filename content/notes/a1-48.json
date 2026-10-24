@@ -1,0 +1,36 @@
+{
+  "key": "a1-48",
+  "lessonId": "a1-48",
+  "title": "At the supermarket: quantities, containers and Pfand",
+  "topic": "Phrases",
+  "tags": [
+    "shopping",
+    "quantities",
+    "supermarket"
+  ],
+  "rule": "German puts the noun straight after the container or measure, with no 'of': eine Flasche Wasser, ein Kilo Kartoffeln. Measures stay singular (zwei Kilo); containers take a plural (zwei Flaschen).",
+  "body": "| German | English |\n| --- | --- |\n| ein Kilo Tomaten | a kilo of tomatoes |\n| 200 Gramm Käse | 200 grams of cheese |\n| ein Liter Milch | a litre of milk |\n| eine Flasche Wein | a bottle of wine |\n| eine Dose Tomaten | a tin of tomatoes |\n| eine Packung Nudeln | a packet of pasta |\n| ein Glas Honig | a jar of honey |\n| ein Becher Joghurt | a pot of yoghurt |\n| eine Tafel Schokolade | a bar of chocolate |\n| ein Stück Butter | a block of butter |\n\n**Where is what**: *Obst und Gemüse* (fruit and veg), *die Kühltheke* (chilled counter), *die Backwaren*, *die Getränke*, *die Tiefkühlware* (frozen food), *der Gang* (aisle), *die Kasse* (checkout).\n\n**Saying where things are**: location uses the dative: *im Regal*, *neben der Milch*, *hinter dem Brot*. Aisles use in: *In Gang drei.*\n\n**Supermarket survival**: *Wo finde ich ...?* · *Brauchen Sie eine Tüte?* · *Darf es ein bisschen mehr sein?* · *Mit Karte, bitte.* **Pfand** is a deposit on bottles and cans, paid back at the **Pfandautomat**.",
+  "examples": [
+    {
+      "german": "Wo finde ich die Eier?",
+      "english": "Where can I find the eggs?"
+    },
+    {
+      "german": "Ich brauche ein Kilo Kartoffeln, zwei Flaschen Wasser und eine Packung Nudeln.",
+      "english": "I need a kilo of potatoes, two bottles of water and a packet of pasta."
+    },
+    {
+      "german": "Ich hätte gern 100 Gramm Salami, bitte.",
+      "english": "I'd like 100 grams of salami, please."
+    },
+    {
+      "german": "Brauchen Sie eine Tüte?",
+      "english": "Do you need a bag?"
+    },
+    {
+      "german": "Wo ist der Pfandautomat?",
+      "english": "Where is the bottle return machine?"
+    }
+  ],
+  "exceptions": "There is no von: eine Flasche Wein, not eine Flasche von Wein. Containers take a plural (zwei Flaschen, drei Dosen) while measures do not (zwei Kilo, drei Liter). Ich hätte gern is the polite way to order. Most shops are closed on Sundays."
+}

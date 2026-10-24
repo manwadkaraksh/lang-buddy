@@ -1,0 +1,36 @@
+{
+  "key": "a1-52",
+  "lessonId": "a1-52",
+  "title": "Liking things: gefallen, mögen, gern and finden",
+  "topic": "Verbs",
+  "tags": [
+    "likes and dislikes",
+    "gefallen",
+    "mögen"
+  ],
+  "rule": "gefallen works back to front: the thing is the subject and the person is in the dative (Das Sofa gefällt mir). Use mögen for general likes, gern for activities and finden for opinions.",
+  "body": "**Four ways to like**\n\n1. **mögen**: general likes: *Ich mag Schokolade.*\n2. **gern** + verb: activities: *Ich schwimme gern.*\n3. **gefallen**: things you see or experience: *Das Kleid gefällt mir.*\n4. **finden** + adjective: your opinion: *Ich finde den Film toll.*\n\n**gefallen** agrees with the thing: *Das Bild gefällt mir. Die Bilder gefallen mir.* Other verbs that work this way: *Die Suppe schmeckt mir. Das passt mir.*\n\n| Person | Dative | Example |\n| --- | --- | --- |\n| I | mir | Das gefällt mir. |\n| you (du) | dir | Gefällt es dir? |\n| he | ihm | Berlin gefällt ihm. |\n| she | ihr | Die Musik gefällt ihr nicht. |\n| we | uns | Die Wohnung gefällt uns. |\n| you (Sie) | Ihnen | Wie gefällt Ihnen Deutschland? |\n\n| | Present of mögen (to like) |\n| --- | --- |\n| ich | mag |\n| du | magst |\n| er/sie/es | mag |\n| wir | mögen |\n| ihr | mögt |\n| sie/Sie | mögen |\n\n**gern, lieber, am liebsten**: *Ich trinke gern Tee. Ich trinke lieber Kaffee. Ich trinke am liebsten Wein.*",
+  "examples": [
+    {
+      "german": "Das Sofa gefällt mir sehr!",
+      "english": "I like the sofa a lot!"
+    },
+    {
+      "german": "Die Bilder gefallen mir.",
+      "english": "I like the pictures."
+    },
+    {
+      "german": "Ich mag Schokolade.",
+      "english": "I like chocolate."
+    },
+    {
+      "german": "Ich trinke lieber Kaffee.",
+      "english": "I prefer to drink coffee."
+    },
+    {
+      "german": "Ich finde die Pflanzen super.",
+      "english": "I think the plants are great."
+    }
+  ],
+  "exceptions": "Do not say Ich gefalle das Sofa: turn it round, Das Sofa gefällt mir. Er gefällt mir means I find him attractive; for simply liking a person say Ich mag ihn. Ich mag dich means I like you, while Ich liebe dich is a big statement. A plural thing takes gefallen: Die Schuhe gefallen mir nicht."
+}

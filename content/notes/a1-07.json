@@ -1,0 +1,32 @@
+{
+  "key": "a1-07",
+  "lessonId": "a1-07",
+  "title": "du or Sie? Asking questions politely",
+  "topic": "Phrases",
+  "tags": [
+    "du and Sie",
+    "formal and informal",
+    "questions"
+  ],
+  "rule": "Use du with friends, family and people your age, and Sie with strangers, officials and older people. The verb changes too: du kommst, Sie kommen.",
+  "body": "| | du (informal) | Sie (formal) |\n| --- | --- | --- |\n| Use with | friends, family, children, classmates, most colleagues in start-ups | strangers over about 25, officials, doctors, landlords, older neighbours, your boss |\n| Verb ending | -st: du kommst | -en: Sie kommen |\n| \"And you?\" | Und du? | Und Sie? |\n\n**The same questions, both ways**\n\n| English | du | Sie |\n| --- | --- | --- |\n| What's your name? | Wie heißt du? | Wie heißen Sie? |\n| Where are you from? | Woher kommst du? | Woher kommen Sie? |\n| Where do you live? | Wo wohnst du? | Wo wohnen Sie? |\n| What do you do for work? | Was machst du beruflich? | Was machen Sie beruflich? |\n| Do you speak English? | Sprichst du Englisch? | Sprechen Sie Englisch? |\n\nThe golden rule: when unsure, start with Sie. The older or more senior person usually offers du with **Wollen wir uns duzen?** The verbs are **duzen** (say du) and **siezen** (say Sie).",
+  "examples": [
+    {
+      "german": "Wie heißen Sie?",
+      "english": "What's your name? (formal)"
+    },
+    {
+      "german": "Woher kommst du?",
+      "english": "Where are you from? (informal)"
+    },
+    {
+      "german": "Was machen Sie beruflich?",
+      "english": "What do you do for work? (formal)"
+    },
+    {
+      "german": "Wollen wir uns duzen?",
+      "english": "Shall we switch to du?"
+    }
+  ],
+  "exceptions": "The verb must match the pronoun: du heißt but Sie heißen. Formal Sie is always written with a capital S; sie (she or they) is not. In many offices du with the boss is now normal."
+}

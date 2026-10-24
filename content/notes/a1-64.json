@@ -1,0 +1,36 @@
+{
+  "key": "a1-64",
+  "lessonId": "a1-64",
+  "title": "Flat hunting: reading ads and asking at a viewing",
+  "topic": "Phrases",
+  "tags": [
+    "housing",
+    "flat ads",
+    "viewing questions"
+  ],
+  "rule": "Flat ads use abbreviations: Zi., Whg., EBK, KM, NK, OG. Ask Wie hoch ist die Miete? and Ab wann ist die Wohnung frei? After sein an adjective has no ending: Die Wohnung ist hell.",
+  "body": "**Decoding the ad**\n\n| Short | Full word | English |\n| --- | --- | --- |\n| Zi. / Whg. | Zimmer / Wohnung | room / flat |\n| m² / qm | Quadratmeter | square metres |\n| OG / EG / DG | Ober- / Erd- / Dachgeschoss | upper / ground / attic floor |\n| EBK | Einbauküche | fitted kitchen |\n| KM / WM | Kaltmiete / Warmmiete | rent without / with charges |\n| NK | Nebenkosten | service charges |\n| Kaution | (security) deposit | up to 3 × KM |\n| NR | Nichtraucher | non-smoker |\n| WG | Wohngemeinschaft | flatshare |\n\n**Rooms**: das Wohnzimmer, das Schlafzimmer, die Küche, das Bad, der Flur, der Balkon, der Keller. A *2-Zimmer-Wohnung* does not count the kitchen or bathroom.\n\n**Viewing questions**\n\n- *Wie hoch ist die Miete / die Kaution?*\n- *Sind die Nebenkosten inklusive?*\n- *Ab wann ist die Wohnung frei?*\n- *Gibt es einen Aufzug / einen Keller?*\n- *Darf ich ein Haustier haben?*\n\n**Describing a flat**: *Die Wohnung ist hell. Das Zimmer ist klein.* A preview of A2: *Die Wohnung ist größer als meine.*",
+  "examples": [
+    {
+      "german": "Wie hoch ist die Miete?",
+      "english": "How high is the rent?"
+    },
+    {
+      "german": "Ab wann ist die Wohnung frei?",
+      "english": "From when is the flat available?"
+    },
+    {
+      "german": "Sind die Nebenkosten inklusive?",
+      "english": "Are the service charges included?"
+    },
+    {
+      "german": "Darf ich ein Haustier haben?",
+      "english": "May I have a pet?"
+    },
+    {
+      "german": "Die Wohnung ist sehr hell.",
+      "english": "The flat is very bright."
+    }
+  ],
+  "exceptions": "No ending after sein: Die Wohnung ist hell, not helle. Comparing uses als: größer als meine, not größer wie. The infinitive goes to the end: Darf ich ein Haustier haben? A fitted kitchen (EBK) is not guaranteed in a German flat."
+}

@@ -1,0 +1,36 @@
+{
+  "key": "a1-50",
+  "lessonId": "a1-50",
+  "title": "Making plans: suggest, accept, decline",
+  "topic": "Phrases",
+  "tags": [
+    "making plans",
+    "wollen",
+    "politeness"
+  ],
+  "rule": "Suggest with Hast du Lust, ... zu ...? or Wollen wir ...?, accept with Gern! or Abgemacht!, and decline with Da kann ich leider nicht plus a counter-offer.",
+  "body": "**Suggesting**: *Hast du Lust, ... zu ...?* (Do you fancy ...?) · *Hast du am Samstag Zeit?* · *Wie wäre es mit ...?* · *Wollen wir ...?* · *Lass uns ...!*\n\n**Accepting**: *Ja, gern!* · *Gute Idee!* · *Das passt gut.* · *Abgemacht!* (Deal!)\n\n**Declining (with a reason and a counter-offer)**: *Da kann ich leider nicht.* · *Da habe ich schon was vor.* · *Vielleicht ein anderes Mal?* · *Geht es auch am ...?*\n\n| | Present of wollen (want to) |\n| --- | --- |\n| ich | will |\n| du | willst |\n| er/sie/es | will |\n| wir | wollen |\n| ihr | wollt |\n| sie/Sie | wollen |\n\n**zu + infinitive** goes to the end: *Hast du Lust, ins Kino zu gehen?* With a separable verb zu slips in the middle: *Hast du Lust, mitzukommen?*\n\n**Time and place**: *am Freitag, um acht, im Juli.* Time comes before place: *Wir treffen uns um acht vor dem Kino.*\n\n**passen** and **gehen** mean \"suits\" and \"works\": *Passt dir Montag?* · *Montag geht nicht.*",
+  "examples": [
+    {
+      "german": "Hast du Lust, mal zusammen essen zu gehen?",
+      "english": "Do you fancy going out for a meal together?"
+    },
+    {
+      "german": "Wie wäre es mit Donnerstag?",
+      "english": "How about Thursday?"
+    },
+    {
+      "german": "Donnerstag kann ich leider nicht. Geht Freitag?",
+      "english": "I can't on Thursday, sadly. Does Friday work?"
+    },
+    {
+      "german": "Freitag passt!",
+      "english": "Friday suits me!"
+    },
+    {
+      "german": "Treffen wir uns vor dem Restaurant?",
+      "english": "Shall we meet in front of the restaurant?"
+    }
+  ],
+  "exceptions": "zu + infinitive goes at the end: Hast du Lust, ins Kino zu gehen? After a modal the infinitive is last: Wollen wir morgen schwimmen gehen? passen takes the dative: Passt dir Montag? Lust just means desire: Hast du Lust auf Pizza? is completely innocent. Be on time, or say Sorry, ich komme zehn Minuten später."
+}

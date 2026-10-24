@@ -1,0 +1,36 @@
+{
+  "key": "a1-21",
+  "lessonId": "a1-21",
+  "title": "kein or nicht: saying no",
+  "topic": "Articles",
+  "tags": [
+    "negation",
+    "kein",
+    "nicht"
+  ],
+  "rule": "Use kein for a noun with ein or with no article (kein Auto, keine Zeit); use nicht for verbs, adjectives, names and nouns with der/die/das.",
+  "body": "**kein is \"not a\" or \"no\"**\n\n| Gender | a | not a / no |\n| --- | --- | --- |\n| masculine | ein Tisch | kein Tisch |\n| feminine | eine Lampe | keine Lampe |\n| neuter | ein Sofa | kein Sofa |\n| plural | Tische | keine Tische |\n\n**The one-question test**\n\n| Situation | Use | Example |\n| --- | --- | --- |\n| Noun with ein / eine | kein | Ich habe kein Auto. |\n| Noun with no article | kein | Ich habe keine Zeit. |\n| Plural with no article | kein | Wir haben keine Kinder. |\n| Noun with der / die / das | nicht | Das ist nicht der Bus. |\n| Verb | nicht | Ich arbeite nicht. |\n| Adjective | nicht | Das ist nicht teuer. |\n| Name | nicht | Das ist nicht Jonas. |\n\n**Where nicht goes**: at the end for a verb (*Ich komme heute nicht.*), and before what it negates otherwise (*Das ist nicht gut.*).\n\n**Everyday expressions**: *Kein Problem!*, *Keine Ahnung.* (no idea), *Keine Zeit!*, *Ich habe keine Lust.* (I don't feel like it), *Kein Wunder.* (no wonder).",
+  "examples": [
+    {
+      "german": "Ich habe keine Zeit.",
+      "english": "I have no time."
+    },
+    {
+      "german": "Wir haben keine Kinder.",
+      "english": "We have no children."
+    },
+    {
+      "german": "Das ist nicht teuer.",
+      "english": "That is not expensive."
+    },
+    {
+      "german": "Ich arbeite heute nicht.",
+      "english": "I'm not working today."
+    },
+    {
+      "german": "Ich spreche kein Spanisch.",
+      "english": "I don't speak Spanish."
+    }
+  ],
+  "exceptions": "Do not say nicht Zeit or nicht ein Auto: say keine Zeit and kein Auto. With an adjective use nicht, never kein: Das Brot ist nicht frisch. kein changes like ein: kein Tisch, keine Lampe, kein Sofa, keine Tische."
+}

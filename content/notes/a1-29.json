@@ -1,0 +1,36 @@
+{
+  "key": "a1-29",
+  "lessonId": "a1-29",
+  "title": "Question words: wie viel, wie viele, wie lange and more",
+  "topic": "Phrases",
+  "tags": [
+    "question words",
+    "questions",
+    "wie combinations"
+  ],
+  "rule": "Wie viel? is for things you cannot count and wie viele? for things you can. Combine wie with an adjective: wie alt, wie lange, wie oft, wie groß.",
+  "body": "| Question | English | Example |\n| --- | --- | --- |\n| Wie viel? | How much? (uncountable) | Wie viel kostet das? Wie viel Zeit hast du? |\n| Wie viele? | How many? (countable) | Wie viele Kinder hast du? |\n| Wie alt? | How old? | Wie alt bist du? |\n| Wie lange? | How long? | Wie lange wohnst du schon hier? |\n| Wie oft? | How often? | Wie oft gehst du ins Fitnessstudio? |\n| Wie spät? | What time? | Wie spät ist es? |\n| Wie groß? | How big / tall? | Wie groß ist die Wohnung? |\n\n**Which? Whom? What?**\n\n- **welch-** works like der/die/das: *welcher Bus*, *welche Milch*, *welches Gleis*\n- **wer** (who) is the doer: *Wer ist das?* **wen** (whom) is the object: *Wen besuchst du?*\n- **was** asks about things: *Was kostet das?*\n\nThe word order never changes: question word, then the verb. *Wie oft fährt die U-Bahn?* To ask \"What's that called?\" say **Wie heißt das auf Deutsch?**",
+  "examples": [
+    {
+      "german": "Wie viele Kinder hast du?",
+      "english": "How many children do you have?"
+    },
+    {
+      "german": "Wie lange wohnst du schon hier?",
+      "english": "How long have you lived here?"
+    },
+    {
+      "german": "Wie oft gehst du ins Fitnessstudio?",
+      "english": "How often do you go to the gym?"
+    },
+    {
+      "german": "Welcher Bus fährt zum Bahnhof?",
+      "english": "Which bus goes to the station?"
+    },
+    {
+      "german": "Wen besuchst du?",
+      "english": "Whom are you visiting?"
+    }
+  ],
+  "exceptions": "Say Wie heißt du? rather than Was ist dein Name?. wie viel goes with uncountable things (Wie viel Geld?) and wie viele with plural, countable things (Wie viele Euro?). There is no Was Zeit: ask Wann? or Um wie viel Uhr?"
+}

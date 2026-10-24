@@ -1,0 +1,36 @@
+{
+  "key": "a1-34",
+  "lessonId": "a1-34",
+  "title": "When and how long: seit, vor, bis, ab",
+  "topic": "Numbers & time",
+  "tags": [
+    "time expressions",
+    "seit",
+    "ago"
+  ],
+  "rule": "Use seit plus the dative with the present tense for something still going on: Ich wohne seit drei Monaten hier. 'Ago' is vor plus the dative.",
+  "body": "| Question | English | Example answer |\n| --- | --- | --- |\n| Wann? | When? (um / am / im) | Um 8. Am Montag. Im Juli. |\n| Um wie viel Uhr? | At what time? | Um halb neun. |\n| Wie lange? | How long? | Zwei Stunden. Drei Tage. |\n| Seit wann? | Since when? (seit + dative) | Seit Montag. Seit einem Jahr. |\n| Ab wann? | From when? | Ab nächster Woche. |\n| Bis wann? | Until when? | Bis Freitag. Bis 18 Uhr. |\n| Wie oft? | How often? | Jeden Tag. Zweimal pro Woche. |\n\n**The big seit trick**: for something that started in the past and is still true, use the present tense: *Ich lerne seit einem Jahr Deutsch.* (I've been learning German for a year.)\n\n**\"Ago\" is vor + dative**: *vor zwei Tagen.* **\"In\" for the future**: *in einer Stunde.*\n\n**Time words**: heute / morgen / gestern · übermorgen (the day after tomorrow) / vorgestern (the day before yesterday) · diese / nächste / letzte Woche · jetzt / gleich / später · früher / bald.",
+  "examples": [
+    {
+      "german": "Seit wann wohnst du hier?",
+      "english": "Since when have you lived here?"
+    },
+    {
+      "german": "Ich wohne seit drei Monaten hier.",
+      "english": "I've lived here for three months."
+    },
+    {
+      "german": "Bis wann ist der Laden heute offen?",
+      "english": "Until when is the shop open today?"
+    },
+    {
+      "german": "Ich bin vor zwanzig Jahren nach Berlin gekommen.",
+      "english": "I came to Berlin twenty years ago."
+    },
+    {
+      "german": "Ich warte seit 20 Minuten!",
+      "english": "I've been waiting for 20 minutes!"
+    }
+  ],
+  "exceptions": "For something still true use the present tense: Ich wohne seit drei Monaten hier, not Ich habe ... gewohnt. 'Ago' goes first: vor zwei Tagen, not zwei Tage vor. Use seit, not für, for something still going on: Ich warte seit zwanzig Minuten. übermorgen and vorgestern are single words."
+}

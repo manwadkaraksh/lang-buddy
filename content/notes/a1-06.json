@@ -1,0 +1,36 @@
+{
+  "key": "a1-06",
+  "lessonId": "a1-06",
+  "title": "Introducing yourself in five sentences",
+  "topic": "Phrases",
+  "tags": [
+    "introductions",
+    "jobs",
+    "countries"
+  ],
+  "rule": "Five sentences introduce you: Ich heiße ..., Ich komme aus ..., Ich wohne in ..., Ich bin ... or Ich arbeite als ..., and Ich spreche ... .",
+  "body": "| You want to say | German |\n| --- | --- |\n| Your name | Ich heiße ... / Ich bin ... / Mein Name ist ... |\n| Where you are from | Ich komme aus ... |\n| Where you live | Ich wohne in ... |\n| Your job | Ich bin ... / Ich arbeite als ... |\n| Languages | Ich spreche ... |\n\n**Names**: *Ich bin Maya* is casual, *Ich heiße Maya* is neutral, *Mein Name ist Maya Brooks* is formal.\n\n**Jobs change for women**\n\n| Man | Woman |\n| --- | --- |\n| Lehrer | Lehrerin |\n| Student | Studentin |\n| Ingenieur | Ingenieurin |\n| Arzt | Ärztin |\n| Koch | Köchin |\n\nA few countries need an article: **aus den USA**, **aus der Türkei**, **aus der Schweiz**.",
+  "examples": [
+    {
+      "german": "Hallo zusammen! Ich heiße Maya.",
+      "english": "Hi everyone! My name is Maya."
+    },
+    {
+      "german": "Ich komme aus England, aus Leeds.",
+      "english": "I'm from England, from Leeds."
+    },
+    {
+      "german": "Ich wohne jetzt in Berlin, in Prenzlauer Berg.",
+      "english": "I live in Berlin now, in Prenzlauer Berg."
+    },
+    {
+      "german": "Ich bin Designerin.",
+      "english": "I'm a designer."
+    },
+    {
+      "german": "Ich spreche Englisch und ein bisschen Deutsch.",
+      "english": "I speak English and a little German."
+    }
+  ],
+  "exceptions": "Do not put ein or eine before a job: say Ich bin Designerin, not Ich bin eine Designerin. Languages start with a capital letter: Englisch, Deutsch."
+}

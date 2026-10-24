@@ -1,0 +1,32 @@
+{
+  "key": "a1-04",
+  "lessonId": "a1-04",
+  "title": "Numbers 21 to 100 and prices",
+  "topic": "Numbers & time",
+  "tags": [
+    "numbers",
+    "prices",
+    "shopping"
+  ],
+  "rule": "Say the small number first and join it with und: 21 is einundzwanzig. Prices put Euro first, then the cents, with no 'and'.",
+  "body": "**The tens**\n\n| Number | German |\n| --- | --- |\n| 20 | zwanzig |\n| 30 | dreißig |\n| 40 | vierzig |\n| 50 | fünfzig |\n| 60 | sechzig |\n| 70 | siebzig |\n| 80 | achtzig |\n| 90 | neunzig |\n| 100 | hundert |\n\n**Joining numbers**: 21 **einundzwanzig**, 35 **fünfunddreißig**, 99 **neunundneunzig**. Always one word, small number first.\n\n**Prices**\n\n| Written | Said |\n| --- | --- |\n| 2,40 € | zwei Euro vierzig |\n| 12,99 € | zwölf Euro neunundneunzig |\n| 45,00 € | fünfundvierzig Euro |\n| 0,80 € | achtzig Cent |\n\nAsk a price with **Was kostet ...?**",
+  "examples": [
+    {
+      "german": "Was kostet die Lampe?",
+      "english": "How much is the lamp?"
+    },
+    {
+      "german": "Fünfundzwanzig Euro.",
+      "english": "Twenty-five euros."
+    },
+    {
+      "german": "Dreiundzwanzig. Letztes Angebot!",
+      "english": "Twenty-three. Final offer!"
+    },
+    {
+      "german": "Nur achtzehn Euro!",
+      "english": "Only eighteen euros!"
+    }
+  ],
+  "exceptions": "dreißig is spelt with ß, never dreizig. sechzig and siebzig lose letters (not sechszig or siebenzig). Do not say zwanzigeins for 21: the small number comes first. In einundzwanzig the number is ein, not eins."
+}

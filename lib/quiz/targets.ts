@@ -5,8 +5,8 @@ import { MAX_TABLE_QUESTIONS_PER_NOTE, MIN_QUIZ_WORDS, MIN_TOPIC_QUESTIONS } fro
 import { parseConjugationTable } from "@/lib/quiz/note-questions";
 import type { SavedWord } from "@/lib/words/snapshot";
 
-/** The topics a learner can practise: two from their saved words, three from the examples and tables in their notes. */
-export const PRACTISE_TOPICS = ["Articles", "Plurals", "Verbs", "Cases", "Word order"] as const satisfies readonly NoteTopic[];
+/** The topics a learner can practise: two from their saved words, the rest from the examples and tables in their notes. */
+export const PRACTISE_TOPICS = ["Articles", "Plurals", "Verbs", "Cases", "Word order", "Phrases", "Numbers & time"] as const satisfies readonly NoteTopic[];
 export type PractiseTopic = (typeof PRACTISE_TOPICS)[number];
 
 export const isPractiseTopic = (value: unknown): value is PractiseTopic =>
@@ -58,5 +58,7 @@ export function topicAvailability(words: SavedWord[], notes: Note[]): Record<Pra
     Verbs: fromNotes("Verbs"),
     Cases: fromNotes("Cases"),
     "Word order": fromNotes("Word order"),
+    Phrases: fromNotes("Phrases"),
+    "Numbers & time": fromNotes("Numbers & time"),
   };
 }

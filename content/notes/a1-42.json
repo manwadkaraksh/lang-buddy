@@ -1,0 +1,36 @@
+{
+  "key": "a1-42",
+  "lessonId": "a1-42",
+  "title": "Inseparable verbs: bezahlen, verstehen, vergessen",
+  "topic": "Verbs",
+  "tags": [
+    "inseparable verbs",
+    "verb prefixes",
+    "word order"
+  ],
+  "rule": "Verbs that start with be-, ge-, er-, ver-, zer-, ent-, emp- or miss- never split: Ich bezahle die Rechnung. The stress is not on the prefix.",
+  "body": "The eight \"glue\" prefixes: **be-, ge-, er-, ver-, zer-, ent-, emp-, miss-**.\n\n| Verb | English | Example |\n| --- | --- | --- |\n| bezahlen | to pay | Ich bezahle die Rechnung. |\n| besuchen | to visit | Wir besuchen Oma. |\n| bekommen | to get, receive | Ich bekomme ein Paket. |\n| verstehen | to understand | Verstehst du das? |\n| vergessen | to forget | Ich vergesse alles! |\n| verkaufen | to sell | Er verkauft sein Fahrrad. |\n| erklären | to explain | Kannst du das erklären? |\n| erzählen | to tell (a story) | Erzähl mal! |\n| empfehlen | to recommend | Was empfehlen Sie? |\n| gefallen | to please (like) | Das gefällt mir. |\n| zerstören | to destroy | Der Hund zerstört das Sofa. |\n| entschuldigen | to excuse | Entschuldigen Sie! |\n\n**How to tell them apart**\n\n1. **Stress**: *AUFstehen* (separable) but *beZAHlen* (inseparable)\n2. The prefix stays put in every sentence: *Ich bezahle.*\n3. The imperative too: *Vergiss das nicht!*\n4. Same root, different meaning: *stehen → aufstehen → verstehen*\n\nIch verstehe nur Bahnhof means \"I don't understand a thing.\"",
+  "examples": [
+    {
+      "german": "Ich bezahle die Rechnung.",
+      "english": "I pay the bill."
+    },
+    {
+      "german": "Verstehst du das?",
+      "english": "Do you understand that?"
+    },
+    {
+      "german": "Ich empfehle dir den neuen Eistee.",
+      "english": "I recommend the new iced tea to you."
+    },
+    {
+      "german": "Ich vergesse immer mein Bargeld.",
+      "english": "I always forget my cash."
+    },
+    {
+      "german": "Was bekommen Sie?",
+      "english": "What can I get you?"
+    }
+  ],
+  "exceptions": "be- never separates: Ich bezahle die Rechnung, not Ich zahle die Rechnung be. vergessen and empfehlen change their vowel: du vergisst, er vergisst; du empfiehlst, er empfiehlt. bekommen means 'get', never 'become'."
+}

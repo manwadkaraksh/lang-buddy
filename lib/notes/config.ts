@@ -6,6 +6,8 @@ export const NOTE_TOPICS = [
   "Verbs",
   "Word order",
   "Plurals",
+  "Phrases",
+  "Numbers & time",
   "Pronunciation",
   "Other",
 ] as const;

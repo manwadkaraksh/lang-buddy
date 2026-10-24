@@ -88,6 +88,10 @@ describe("toNote and parseTopic", () => {
     examples: null,
     exceptions: "",
     topic: "Verbs",
+    tags: null,
+    lesson_key: null,
+    lesson_number: null,
+    module_number: null,
     created_at: "2026-10-01T00:00:00Z",
     updated_at: "2026-10-02T00:00:00Z",
   };
@@ -126,7 +130,7 @@ describe("the Grammar Guide files in content/notes", () => {
 
   it("covers the topics the app promises, and every note states its exceptions", () => {
     const data = parsed.flatMap((result) => (result.success ? [result.data] : []));
-    for (const topic of ["Articles", "Cases", "Verbs", "Word order", "Plurals", "Pronunciation"] as const) {
+    for (const topic of ["Articles", "Cases", "Verbs", "Word order", "Phrases", "Numbers & time", "Pronunciation"] as const) {
       expect(data.some((n) => n.topic === topic), topic).toBe(true);
     }
     expect(NOTE_TOPICS).toContain("Other");

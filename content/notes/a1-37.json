@@ -1,0 +1,36 @@
+{
+  "key": "a1-37",
+  "lessonId": "a1-37",
+  "title": "Separable verbs: aufstehen, anrufen, einkaufen",
+  "topic": "Verbs",
+  "tags": [
+    "separable verbs",
+    "word order",
+    "daily verbs"
+  ],
+  "rule": "A separable verb splits in a main clause: the verb takes chair 2 and the prefix goes to the end. Ich stehe um sieben auf. The stress is on the prefix.",
+  "body": "| Chair 1 | Chair 2 | Middle | End |\n| --- | --- | --- | --- |\n| Ich | stehe | um sieben Uhr | auf. |\n| Morgen | stehe | ich früh | auf. |\n| Wann | stehst | du | auf? |\n\n**Common separable prefixes**: ab-, an-, auf-, aus-, ein-, mit-, vor-, weg-, zu-, zurück-, fern-. They carry the stress: *AUF-stehen*, *AN-rufen*.\n\n| Verb | English | Example |\n| --- | --- | --- |\n| aufstehen | get up | Ich stehe um 7 auf. |\n| anrufen | call (phone) | Ich rufe dich morgen an. |\n| einkaufen | do the shopping | Wir kaufen am Samstag ein. |\n| mitkommen | come along | Kommst du mit? |\n| ankommen | arrive | Der Zug kommt um 9 an. |\n| abfahren | depart | Wann fährt der Bus ab? |\n| einsteigen / aussteigen | get on / off | Steigen Sie hier aus. |\n| umsteigen | change (trains) | Ich steige in Hamburg um. |\n| aufmachen / zumachen | open / close | Mach bitte das Fenster zu! |\n| anfangen | begin | Der Film fängt um 8 an. |\n| vorhaben | plan | Was hast du heute vor? |\n| einladen | invite | Ich lade dich ein. |\n| abholen | pick up | Ich hole dich ab. |\n| ausfüllen | fill in | Füllen Sie das Formular aus. |\n\nWith a modal verb they reunite: *Ich muss morgen früh aufstehen.*",
+  "examples": [
+    {
+      "german": "Ich stehe um sieben Uhr auf.",
+      "english": "I get up at seven o'clock."
+    },
+    {
+      "german": "Ruf mich vom Markt an.",
+      "english": "Call me from the market."
+    },
+    {
+      "german": "Wir kaufen heute ein!",
+      "english": "We're going shopping today!"
+    },
+    {
+      "german": "Kommst du mit?",
+      "english": "Are you coming along?"
+    },
+    {
+      "german": "Der Markt macht um acht auf.",
+      "english": "The market opens at eight."
+    }
+  ],
+  "exceptions": "Without the prefix the meaning changes or collapses: Ich stehe um zehn means 'I stand at ten'. In a long sentence the prefix comes last, so listen to the end. With a modal verb the verb stays whole at the end: Ich möchte heute einkaufen. Vowel-changing verbs still change: er fängt an, der Zug fährt ab, er sieht fern."
+}

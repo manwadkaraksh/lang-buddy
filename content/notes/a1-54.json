@@ -1,0 +1,36 @@
+{
+  "key": "a1-54",
+  "lessonId": "a1-54",
+  "title": "dies-: this one, these ones",
+  "topic": "Articles",
+  "tags": [
+    "dies-",
+    "pointing",
+    "flea market"
+  ],
+  "rule": "dies- (this) takes the same endings as welch-: dieser Spiegel, diesen Spiegel, dieses Bild, diese Lampe. Answer Welcher ...? with Dieser ...",
+  "body": "| Noun | Nominative | Accusative | Dative |\n| --- | --- | --- | --- |\n| der | dieser | diesen | diesem |\n| die | diese | diese | dieser |\n| das | dieses | dieses | diesem |\n| plural | diese | diese | diesen |\n\n**Question and answer**: *Welcher Bus?* → *Dieser Bus.* · *Welchen Mantel nimmst du?* → *Diesen Mantel.* · *Mit welchem Zug?* → *Mit diesem Zug.* You can drop the noun: *Welcher Schal?* → *Dieser (hier).*\n\n**Time expressions with dies-**\n\n| German | English |\n| --- | --- |\n| diese Woche | this week |\n| diesen Monat | this month |\n| dieses Jahr | this year |\n| diesen Sommer | this summer |\n| dieses Wochenende | this weekend |\n\n**The spoken shortcut**: *der / die / das hier*: *Was kostet die hier?*\n\nAt a flea market (**Flohmarkt**) haggling (**handeln**) is expected: *Geht da noch was?* (Can you do any better?) · *Abgemacht!* (Deal!)",
+  "examples": [
+    {
+      "german": "Was kostet diese Lampe?",
+      "english": "How much is this lamp?"
+    },
+    {
+      "german": "Ich nehme diesen Spiegel.",
+      "english": "I'll take this mirror."
+    },
+    {
+      "german": "Dieses Bild ist von meiner Oma.",
+      "english": "This picture is from my grandma."
+    },
+    {
+      "german": "Diese Woche habe ich zu viel Geld ausgegeben.",
+      "english": "This week I spent too much money."
+    },
+    {
+      "german": "In diesem Haus wohnt Frau Schulz.",
+      "english": "Frau Schulz lives in this house."
+    }
+  ],
+  "exceptions": "A time phrase in the accusative takes no preposition: diese Woche, not in diese Woche. For masculine objects den → diesen: Ich nehme diesen Spiegel, not dieser. The plural is diese for every gender: diese Schuhe."
+}

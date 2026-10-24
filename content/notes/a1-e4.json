@@ -1,0 +1,36 @@
+{
+  "key": "a1-e4",
+  "lessonId": "a1-e4",
+  "title": "Registering your address: reflexive verbs (sich anmelden)",
+  "topic": "Verbs",
+  "tags": [
+    "reflexive verbs",
+    "address registration",
+    "official German"
+  ],
+  "rule": "sich anmelden is reflexive: the pronoun follows the person (ich melde mich an, wir melden uns an), and only er/sie/es and Sie use sich. The Perfekt uses haben: Ich habe mich angemeldet.",
+  "body": "| Person | Reflexive | Example |\n| --- | --- | --- |\n| ich | mich | Ich melde mich an. |\n| du | dich | Meldest du dich an? |\n| er / sie / es | sich | Sie meldet sich an. |\n| wir | uns | Wir melden uns an. |\n| ihr | euch | Meldet ihr euch an? |\n| sie / Sie | sich | Sie müssen sich anmelden. |\n\n**Key words**: die **Anmeldung** (address registration), **sich anmelden / abmelden / ummelden** (register / deregister / change address), das **Bürgeramt**, der **Termin**, die **Wohnungsgeberbestätigung** (landlord's confirmation of move-in), die **Meldebescheinigung** (registration certificate), die **Steuer-ID**.\n\n**Booking the Termin**: book online (*Bürgeramt Termin* plus your city). Register within 14 days of moving in. Bring your passport (**Pass**), the **Wohnungsgeberbestätigung** and the filled-in **Anmeldeformular**.\n\n**More reflexive verbs**: sich freuen, sich setzen, sich ausruhen, sich vorstellen. In the Perfekt: *Ich habe mich angemeldet.* If you move: *Ich bin umgezogen. Ich muss mich ummelden.*",
+  "examples": [
+    {
+      "german": "Ich möchte mich anmelden.",
+      "english": "I'd like to register my address."
+    },
+    {
+      "german": "Haben Sie Ihren Pass und die Wohnungsgeberbestätigung?",
+      "english": "Do you have your passport and the landlord's confirmation?"
+    },
+    {
+      "german": "Seit wann wohnen Sie in der Kastanienallee?",
+      "english": "Since when have you lived in Kastanienallee?"
+    },
+    {
+      "german": "Wir melden uns an.",
+      "english": "We are registering."
+    },
+    {
+      "german": "Ich bin umgezogen.",
+      "english": "I have moved."
+    }
+  ],
+  "exceptions": "Say Ich möchte mich anmelden, not Ich möchte anmelden. Only er/sie/es and Sie use sich: Wir melden uns an, not Wir melden sich an. The Perfekt takes haben: Ich habe mich angemeldet, not Ich bin mich angemeldet."
+}

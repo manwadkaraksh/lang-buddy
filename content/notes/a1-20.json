@@ -1,0 +1,32 @@
+{
+  "key": "a1-20",
+  "lessonId": "a1-20",
+  "title": "ein and eine: saying 'a' or 'an'",
+  "topic": "Articles",
+  "tags": [
+    "articles",
+    "ein and eine",
+    "a and the"
+  ],
+  "rule": "ein goes with masculine and neuter nouns and eine with feminine ones; plurals have no 'a'. Use ein/eine for something new and der/die/das for something known.",
+  "body": "| Gender | the | a / an | Example |\n| --- | --- | --- | --- |\n| masculine | der | ein | ein Tisch |\n| feminine | die | eine | eine Lampe |\n| neuter | das | ein | ein Sofa |\n| plural | die | (none) | Tische, Lampen, Sofas |\n\n**\"A\" or \"the\"?**\n\n| Use | When | Example |\n| --- | --- | --- |\n| ein / eine | new, one of many, not specific | Ich suche eine Wohnung. (any flat) |\n| der / die / das | known, specific, already mentioned | Die Wohnung ist toll. (that flat) |\n\n**Naming things**: *Das ist ein Kugelschreiber.* The das at the start does not tell you the gender; look at the noun.\n\n**Jobs and nationalities** take no article: *Ich bin Lehrerin.*\n\nAfter **brauchen** (to need) the masculine ein becomes **einen**: *Ich brauche einen Tisch.* You will meet the reason in Module 4.",
+  "examples": [
+    {
+      "german": "Ich brauche ein Bett, einen Tisch und eine Lampe.",
+      "english": "I need a bed, a table and a lamp."
+    },
+    {
+      "german": "Schau mal, da ist ein Tisch!",
+      "english": "Look, there is a table!"
+    },
+    {
+      "german": "Gibt es hier eine Apotheke?",
+      "english": "Is there a pharmacy here?"
+    },
+    {
+      "german": "Ich suche eine Wohnung.",
+      "english": "I'm looking for a flat."
+    }
+  ],
+  "exceptions": "Plurals have no ein: Stühle, not eine Stühle. Jobs and nationalities take no article: Ich bin Designerin, not Ich bin eine Designerin. Lampe is die, so eine Lampe, whatever the Das at the start of Das ist eine Lampe says. ein also means 'one': Nur EIN Kaffee, bitte!"
+}

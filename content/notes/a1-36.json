@@ -1,0 +1,36 @@
+{
+  "key": "a1-36",
+  "lessonId": "a1-36",
+  "title": "Dative pronouns: mir, dir, ihm, ihr and everyday phrases",
+  "topic": "Cases",
+  "tags": [
+    "dative",
+    "pronouns",
+    "expressions"
+  ],
+  "rule": "The dative pronouns are mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen. Many everyday phrases use them: Mir ist kalt, Das gefällt mir, Das steht dir.",
+  "body": "| Subject | Accusative | Dative | English |\n| --- | --- | --- | --- |\n| ich | mich | mir | (to) me |\n| du | dich | dir | (to) you |\n| er | ihn | ihm | (to) him |\n| sie | sie | ihr | (to) her |\n| es | es | ihm | (to) it |\n| wir | uns | uns | (to) us |\n| ihr | euch | euch | (to) you all |\n| sie | sie | ihnen | (to) them |\n| Sie | Sie | Ihnen | (to) you (formal) |\n\n**German says \"to me it is cold\"**\n\n| German | English |\n| --- | --- |\n| Mir ist kalt / warm. | I'm cold / warm. |\n| Mir ist schlecht. | I feel sick. |\n| Mir ist langweilig. | I'm bored. |\n| Das ist mir egal. | I don't care. |\n| Wie geht es dir / Ihnen? | How are you? |\n| Das gefällt mir. | I like that. |\n| Das schmeckt mir. | I like the taste. |\n| Das gehört mir. | That's mine. |\n| Das steht dir. | That suits you. |\n| Das tut mir leid. | I'm sorry. |\n| Kann ich Ihnen helfen? | Can I help you? |\n\nWith two objects the person comes first: *Ich gebe dir den Schlüssel.*",
+  "examples": [
+    {
+      "german": "Mir ist kalt.",
+      "english": "I'm cold."
+    },
+    {
+      "german": "Kannst du mir deinen Pullover geben?",
+      "english": "Can you give me your jumper?"
+    },
+    {
+      "german": "Steht dir gut!",
+      "english": "It suits you!"
+    },
+    {
+      "german": "Wie geht es dir heute?",
+      "english": "How are you today?"
+    },
+    {
+      "german": "Kann ich Ihnen helfen?",
+      "english": "Can I help you?"
+    }
+  ],
+  "exceptions": "helfen, danken, gefallen, gehören and schmecken take the dative: Ich helfe dir, never dich. Ich bin langweilig means 'I am boring'; say Mir ist langweilig. ihn (accusative) and ihm (dative) differ by one letter: Das ist ihm egal. Das ist mir Wurst is a playful way to say I don't care."
+}

@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { LessonPlayer } from "@/components/learn/player/LessonPlayer";
 import { getAllLessonIds, getCast, getLesson } from "@/lib/content/load";
 import { followingLesson } from "@/lib/learn/following-lesson";
+import { getLessonNote } from "@/lib/learn/lesson-note";
 
 export const dynamicParams = false; // unknown ids are 404s
 
@@ -18,5 +19,5 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
   const { lessonId } = await params;
   const lesson = getLesson(lessonId); // zod-parsed JSON, read at build time
   if (!lesson) notFound();
-  return <LessonPlayer lesson={lesson} cast={getCast()} persist following={followingLesson(lessonId)} />;
+  return <LessonPlayer lesson={lesson} cast={getCast()} persist following={followingLesson(lessonId)} lessonNote={getLessonNote(lessonId)} />;
 }

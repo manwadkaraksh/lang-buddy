@@ -1,0 +1,36 @@
+{
+  "key": "a1-e2",
+  "lessonId": "a1-e2",
+  "title": "Small talk with neighbours and colleagues",
+  "topic": "Phrases",
+  "tags": [
+    "small talk",
+    "neighbours",
+    "wishes"
+  ],
+  "rule": "Small talk uses short openers (Na? Wie läuft's?), tag questions (..., oder?) and closing wishes: Schönes Wochenende! Reply Danke, gleichfalls!",
+  "body": "**Openers**\n\n| Casual | Polite / neighbours |\n| --- | --- |\n| Na? / Na, alles klar? | Guten Morgen! Wie geht es Ihnen? |\n| Wie läuft's? (How's it going?) | Schönes Wetter heute, oder? |\n| Was geht? (very casual) | Sind Sie gut nach Hause gekommen? |\n\n**Answers (be honest)**: *Super!* · *Gut, danke.* · *Geht so. / Na ja.* · *Nicht so gut.* · *Viel Stress gerade.*\n\n**The tag question**: add **oder?** (or **nicht?**, in the south **gell?**) to a statement: *Das Wetter ist schön, oder?*\n\n**Plans: vorhaben**: *Hast du am Wochenende was vor?* → *Ich habe nichts vor.*\n\n**Closers and wishes**\n\n| German | Reply |\n| --- | --- |\n| Schönes Wochenende! | Danke, gleichfalls! / Dir auch! |\n| Schönen Feierabend! | Danke, dir auch! |\n| Mahlzeit! | Mahlzeit! |\n| Bis Montag! | Bis Montag! |\n| Guten Appetit! | Danke, gleichfalls! |\n\n**Mahlzeit** (literally \"mealtime\") is the office greeting from about 11 am to 2 pm.",
+  "examples": [
+    {
+      "german": "Na, alles klar?",
+      "english": "Hi, all good?"
+    },
+    {
+      "german": "Hast du am Wochenende was vor?",
+      "english": "Do you have plans for the weekend?"
+    },
+    {
+      "german": "Schönes Wochenende!",
+      "english": "Have a nice weekend!"
+    },
+    {
+      "german": "Danke, gleichfalls!",
+      "english": "Thanks, you too!"
+    },
+    {
+      "german": "Wohnen Sie schon lange hier?",
+      "english": "Have you lived here long?"
+    }
+  ],
+  "exceptions": "Wishes take the accusative: Schönen Feierabend! (der Feierabend) but Schönes Wochenende! (das Wochenende). The prefix vor goes to the end: Hast du am Wochenende was vor? Use Sie with a neighbour you do not know well: Wohnen Sie schon lange hier?"
+}

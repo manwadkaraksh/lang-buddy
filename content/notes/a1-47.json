@@ -1,0 +1,36 @@
+{
+  "key": "a1-47",
+  "lessonId": "a1-47",
+  "title": "Telling a holiday story: the Perfekt with war and hatte",
+  "topic": "Verbs",
+  "tags": [
+    "holidays",
+    "storytelling",
+    "Perfekt"
+  ],
+  "rule": "Tell a story by mixing the Perfekt for actions with war and hatte for descriptions: Wir sind nach Palma gefahren. Das Wetter war perfekt.",
+  "body": "**The golden mix**: actions in the Perfekt (*Wir sind nach Italien geflogen.*), descriptions with **war** and **hatte** (*Ich hatte viel Spaß. Das Wetter war schön.*), not *Ich habe viel Spaß gehabt.*\n\n| Infinitive | Perfekt | Means |\n| --- | --- | --- |\n| fliegen | ist geflogen | flew |\n| fahren | ist gefahren | went, travelled |\n| schwimmen | ist geschwommen | swam |\n| wandern | ist gewandert | hiked |\n| besichtigen | hat besichtigt | visited (a sight) |\n| fotografieren | hat fotografiert | took photos |\n| sich ausruhen | hat sich ausgeruht | rested |\n\n**Holiday vocabulary**: der **Urlaub** (holiday from work), die **Ferien** (school and university holidays), die **Reise**, der **Strand**, das **Meer**, die **Berge**, das **Hotel**, der **Koffer**, die **Sehenswürdigkeit**.\n\n**Storytelling glue**: **zuerst** (first), **dann** (then), **danach** (after that), **am Abend** (in the evening), **zum Schluss** (finally). **und**, **aber** and **oder** do not count as a chair: *Wir haben gegessen und dann sind wir gegangen.*",
+  "examples": [
+    {
+      "german": "Wie war der Urlaub?",
+      "english": "How was the holiday?"
+    },
+    {
+      "german": "Ich bin mit meiner Freundin nach Mallorca geflogen.",
+      "english": "I flew to Mallorca with my friend."
+    },
+    {
+      "german": "Wir sind jeden Tag im Meer geschwommen.",
+      "english": "We swam in the sea every day."
+    },
+    {
+      "german": "Das Wetter war perfekt und wir hatten viel Spaß.",
+      "english": "The weather was perfect and we had a lot of fun."
+    },
+    {
+      "german": "Zuerst sind wir nach Palma gefahren.",
+      "english": "First we went to Palma."
+    }
+  ],
+  "exceptions": "Say nach Italien and nach Wien; countries with an article take in die: in die Türkei, in die Schweiz. Adults take Urlaub (Ich mache Urlaub), while schools and universities have Ferien. After und dann the verb comes next: und dann sind wir gegangen. Full-time workers get at least 20 legal holiday days."
+}

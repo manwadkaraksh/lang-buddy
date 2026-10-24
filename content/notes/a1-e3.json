@@ -1,0 +1,36 @@
+{
+  "key": "a1-e3",
+  "lessonId": "a1-e3",
+  "title": "At the pharmacy: asking for medicine",
+  "topic": "Phrases",
+  "tags": [
+    "pharmacy",
+    "medicine",
+    "accusative prepositions"
+  ],
+  "rule": "Ask for medicine with Ich brauche etwas gegen ...: gegen takes the accusative (gegen den Husten, gegen die Erkältung). Ask Ist das rezeptpflichtig? and Gibt es Nebenwirkungen?",
+  "body": "| German | English |\n| --- | --- |\n| Ich brauche etwas gegen ... | I need something for ... |\n| ... Kopfschmerzen / Husten / Schnupfen / Fieber | ... a headache / cough / cold / fever |\n| Haben Sie ein Mittel gegen ...? | Do you have a remedy for ...? |\n| Ist das rezeptpflichtig? | Do I need a prescription for it? |\n| Wie oft muss ich das nehmen? | How often do I have to take it? |\n| Gibt es Nebenwirkungen? | Are there any side effects? |\n\n**gegen + accusative**: *etwas gegen den Husten* (der), *gegen die Erkältung* (die), *gegen das Fieber* (das). Five prepositions always take the accusative: **für, um, durch, gegen, ohne**.\n\n**Reading the leaflet (die Packungsbeilage)**\n\n| German | English |\n| --- | --- |\n| Dosierung | dosage |\n| täglich | daily |\n| unzerkaut schlucken | swallow whole |\n| auf nüchternen Magen | on an empty stomach |\n| für Kinder unzugänglich aufbewahren | keep out of reach of children |\n\nMedicine is sold at the **Apotheke**, not the Drogerie. With a prescription (**Rezept**) you usually pay a small **Zuzahlung**.",
+  "examples": [
+    {
+      "german": "Ich habe ein Rezept von Dr. Wagner.",
+      "english": "I have a prescription from Dr Wagner."
+    },
+    {
+      "german": "Haben Sie etwas gegen Halsschmerzen?",
+      "english": "Do you have something for a sore throat?"
+    },
+    {
+      "german": "Nehmen Sie alle drei Stunden eine.",
+      "english": "Take one every three hours."
+    },
+    {
+      "german": "Gibt es Nebenwirkungen?",
+      "english": "Are there any side effects?"
+    },
+    {
+      "german": "Ist das rezeptpflichtig?",
+      "english": "Do I need a prescription for it?"
+    }
+  ],
+  "exceptions": "gegen always takes the accusative: gegen den Husten, not gegen dem Husten. Nebenwirkungen is always plural. für, um, durch, gegen and ohne are always followed by the accusative: Das ist für meinen Mitbewohner."
+}

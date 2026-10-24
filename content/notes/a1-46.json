@@ -1,0 +1,36 @@
+{
+  "key": "a1-46",
+  "lessonId": "a1-46",
+  "title": "The Perfekt, part 3: where does ge- go?",
+  "topic": "Verbs",
+  "tags": [
+    "Perfekt",
+    "separable verbs",
+    "inseparable verbs"
+  ],
+  "rule": "Separable verbs put ge- in the middle (eingekauft, aufgestanden); inseparable verbs and -ieren verbs have no ge- at all (bezahlt, verstanden, telefoniert).",
+  "body": "**Group 1: separable verbs, ge- in the middle**\n\n| Infinitive | Participle |\n| --- | --- |\n| einkaufen | eingekauft |\n| aufstehen | aufgestanden |\n| anrufen | angerufen |\n| aufräumen | aufgeräumt |\n| mitbringen | mitgebracht |\n| fernsehen | ferngesehen |\n\n**Group 2: inseparable verbs, no ge-**\n\n| Infinitive | Participle |\n| --- | --- |\n| bezahlen | bezahlt |\n| besuchen | besucht |\n| bekommen | bekommen |\n| verstehen | verstanden |\n| vergessen | vergessen |\n| erklären | erklärt |\n| gefallen | gefallen |\n\n**Group 3: -ieren verbs, no ge-, ending -t**: telefonieren → *telefoniert*, studieren → *studiert*, reparieren → *repariert*, fotografieren → *fotografiert*.\n\n**Why?** ge- needs a stressed first syllable (*MA-chen → gemacht*). Separable verbs are stressed on the prefix (*EIN-kaufen → eingekauft*); the others are not.\n\n| Verb type | Example | Participle |\n| --- | --- | --- |\n| regular | kaufen | gekauft |\n| strong | trinken | getrunken |\n| separable | einkaufen | eingekauft |\n| inseparable | bezahlen | bezahlt |\n| -ieren | telefonieren | telefoniert |",
+  "examples": [
+    {
+      "german": "Ich bin um sechs aufgestanden.",
+      "english": "I got up at six."
+    },
+    {
+      "german": "Ich habe die Miete bezahlt.",
+      "english": "I paid the rent."
+    },
+    {
+      "german": "Ich habe drei Stunden telefoniert.",
+      "english": "I was on the phone for three hours."
+    },
+    {
+      "german": "Ich habe das nicht verstanden.",
+      "english": "I didn't understand that."
+    },
+    {
+      "german": "Ich habe den Lehrer angerufen.",
+      "english": "I called the teacher."
+    }
+  ],
+  "exceptions": "Never put ge- before a glue prefix (not gebezahlt) or before a separable prefix (not geeinkauft: it is eingekauft). -ieren verbs have no ge- and end in -t. bekommen and gefallen look like their infinitives: Ich habe ein Paket bekommen."
+}

@@ -23,11 +23,15 @@ export type NoteRow = {
   examples: NoteExample[] | null;
   exceptions: string;
   topic: NoteTopic;
+  tags: string[] | null;
+  lesson_key: string | null;
+  lesson_number: string | null;
+  module_number: number | null;
   created_at: string;
   updated_at: string;
 };
 
-export const NOTE_SELECT = "id, owner_id, title, rule, body, examples, exceptions, topic, created_at, updated_at";
+export const NOTE_SELECT = "id, owner_id, title, rule, body, examples, exceptions, topic, tags, lesson_key, lesson_number, module_number, created_at, updated_at";
 
 /** `addedAt` is when the learner bookmarked a system note; for other notes it is when they were written. */
 export function toNote(row: NoteRow, addedAt?: string): Note {
@@ -39,6 +43,10 @@ export function toNote(row: NoteRow, addedAt?: string): Note {
     examples: row.examples ?? [],
     exceptions: row.exceptions,
     topic: row.topic,
+    tags: row.tags ?? [],
+    lessonKey: row.lesson_key,
+    lessonNumber: row.lesson_number,
+    moduleNumber: row.module_number,
     isSystem: row.owner_id === null,
     addedAt: addedAt ?? row.created_at,
     updatedAt: row.updated_at,

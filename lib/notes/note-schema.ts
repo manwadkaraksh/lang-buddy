@@ -33,6 +33,10 @@ export const personalNoteSchema = noteContentSchema.extend({ rule: z.string().tr
 /** A system note file in content/notes/. */
 export const seedNoteSchema = noteContentSchema.extend({
   key: z.string().regex(/^[a-z0-9-]+$/).max(60),
+  /** The lesson the note belongs to: "a1-05", or "a1-e1" for an extra. The seed script looks up its number and module. */
+  lessonId: z.string().regex(/^a1-(\d{2}|e\d)$/),
+  /** Finer themes than the topic ("greetings", "numbers"), searchable. */
+  tags: z.array(z.string().trim().min(1).max(30)).max(8).default([]),
 });
 
 export type NoteContent = z.infer<typeof noteContentSchema>;

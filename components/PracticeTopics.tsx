@@ -9,6 +9,8 @@ const TOPIC_DESCRIPTIONS: Record<PractiseTopic, string> = {
   Verbs: "Fill in verb forms from your notes, including conjugation tables.",
   Cases: "Fill in the right article or ending from your notes' examples.",
   "Word order": "Fill in words from your notes' example sentences.",
+  Phrases: "Fill in everyday phrases from your notes' examples.",
+  "Numbers & time": "Fill in numbers, times and dates from your notes' examples.",
 };
 
 const FROM_WORDS: readonly PractiseTopic[] = ["Articles", "Plurals"];

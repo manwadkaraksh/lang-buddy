@@ -23,6 +23,7 @@ import {
   noteBrowseParams,
   noteTopics,
   withoutNoteFilter,
+  type CourseIndex,
   type NoteBrowse,
   type NoteSort,
 } from "@/lib/notes/browse";
@@ -39,12 +40,15 @@ export function NotesView({
   initialNotes,
   initialBrowse,
   openNoteId,
+  course,
   switcher,
 }: {
   initialNotes: Note[];
   initialBrowse: NoteBrowse;
   /** A note to open as soon as the page loads (a link from the tutor chat). */
   openNoteId: string | null;
+  /** Modules and lessons for the Module and Lesson filters. */
+  course: CourseIndex;
   switcher: React.ReactNode;
 }) {
   const isDesktop = useMediaQuery("(min-width: 768px)");
@@ -59,7 +63,7 @@ export function NotesView({
   const returnFocusTo = useRef<HTMLElement | null>(null);
 
   const visible = useMemo(() => browseNotes(notes, browse), [notes, browse]);
-  const applied = appliedNoteFilters(browse);
+  const applied = appliedNoteFilters(browse, course);
   const topics = useMemo(() => noteTopics(notes), [notes]);
   const isFiltering = browse.query.trim() !== "" || applied.length > 0;
 
@@ -175,6 +179,7 @@ export function NotesView({
           onChange={setBrowse}
           onReset={() => setBrowse((prev) => clearNoteFilters(prev))}
           topics={topics}
+          course={course}
           total={notes.length}
           resultCount={visible.length}
         />

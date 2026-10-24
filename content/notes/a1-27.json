@@ -1,0 +1,36 @@
+{
+  "key": "a1-27",
+  "lessonId": "a1-27",
+  "title": "Possessives in the accusative: meinen, deinen, seinen",
+  "topic": "Cases",
+  "tags": [
+    "accusative",
+    "possessives",
+    "lost things"
+  ],
+  "rule": "In the accusative a masculine possessive takes -en: mein Schlüssel becomes meinen Schlüssel. Feminine, neuter and plural words do not change.",
+  "body": "| | Nominative | Accusative |\n| --- | --- | --- |\n| masculine | mein Schlüssel | **meinen** Schlüssel |\n| feminine | meine Brille | meine Brille |\n| neuter | mein Handy | mein Handy |\n| plural | meine Schuhe | meine Schuhe |\n\n**All the possessives, masculine accusative**\n\n| Owner | Accusative (masc.) | Example |\n| --- | --- | --- |\n| ich | meinen | Ich suche meinen Schlüssel. |\n| du | deinen | Hast du deinen Ausweis? |\n| er | seinen | Er ruft seinen Bruder an. |\n| sie | ihren | Sie liebt ihren Hund. |\n| wir | unseren | Wir besuchen unseren Opa. |\n| ihr | euren | Habt ihr euren Schlüssel? |\n| sie / Sie | ihren / Ihren | Haben Sie Ihren Pass, bitte? |\n\nUseful verbs for lost things: **suchen** (to look for), **vermissen** (to miss), **besuchen** (to visit), **verkaufen** (to sell). Most German homes have a **Schlüsselbrett**, a key board by the front door.",
+  "examples": [
+    {
+      "german": "Ich suche meinen Schlüssel!",
+      "english": "I'm looking for my key!"
+    },
+    {
+      "german": "Hast du meinen Ausweis gesehen?",
+      "english": "Have you seen my ID card?"
+    },
+    {
+      "german": "Wir besuchen unseren Opa.",
+      "english": "We're visiting our grandpa."
+    },
+    {
+      "german": "Ich vermisse meinen Vater.",
+      "english": "I miss my father."
+    },
+    {
+      "german": "Haben Sie Ihren Pass, bitte?",
+      "english": "Do you have your passport, please?"
+    }
+  ],
+  "exceptions": "Feminine words never change: meine Tasche, not meinen Tasche. Neuter words stay too: mein Handy. euer drops an e before an ending (euren Schlüssel), while unser keeps its -er and adds -en: unseren."
+}

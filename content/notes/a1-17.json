@@ -1,0 +1,32 @@
+{
+  "key": "a1-17",
+  "lessonId": "a1-17",
+  "title": "Describing things: adjectives in opposite pairs",
+  "topic": "Phrases",
+  "tags": [
+    "adjectives",
+    "describing things",
+    "opposites"
+  ],
+  "rule": "After sein an adjective takes no ending: Der Kaffee ist gut, die Pizza ist gut, die Brötchen sind gut. Learn adjectives in opposite pairs.",
+  "body": "| Pair | English | Example |\n| --- | --- | --- |\n| groß – klein | big – small | Die Wohnung ist klein. |\n| alt – neu | old – new | Das Handy ist neu. |\n| teuer – billig / günstig | expensive – cheap / affordable | Der Späti ist günstig. |\n| laut – leise / ruhig | loud – quiet / calm | Die Straße ist ruhig. |\n| hell – dunkel | bright – dark | Das Zimmer ist hell. |\n| schön – hässlich | beautiful, nice – ugly | Das Wetter ist schön. |\n| gut – schlecht | good – bad | Der Film ist schlecht. |\n| warm – kalt | warm – cold | Der Kaffee ist kalt! |\n| schnell – langsam | fast – slow | Das WLAN ist langsam. |\n| lang – kurz | long – short | Die Schlange ist lang. |\n| voll – leer | full – empty | Der Zug ist voll. |\n| einfach – schwierig | easy – difficult | Deutsch ist schwierig! |\n| nah – weit | near – far | Ist das weit? |\n| sauber – schmutzig | clean – dirty | Die Küche ist sauber. |\n\nAlso: **lecker** (tasty), **riesig** (huge), **frisch** (fresh).\n\n**Turn the volume up or down**: *ein bisschen teuer* (a bit), *ziemlich laut* (quite), *sehr schön* (very), *total lecker* (really, casual), *zu teuer* (too, a problem).",
+  "examples": [
+    {
+      "german": "Das Café ist schön, oder?",
+      "english": "The café is nice, isn't it?"
+    },
+    {
+      "german": "Der Kaffee ist lecker! Aber zu teuer.",
+      "english": "The coffee is tasty! But too expensive."
+    },
+    {
+      "german": "Der Kuchen ist riesig! Und frisch.",
+      "english": "The cake is huge! And fresh."
+    },
+    {
+      "german": "Die U-Bahn ist sauber und schnell.",
+      "english": "The underground is clean and fast."
+    }
+  ],
+  "exceptions": "No endings after sein: Die Wohnung ist klein, not kleine. billig can sound cheap and nasty, so use günstig for prices. zu teuer means too expensive for you, so you will not buy it; sehr teuer is only very expensive."
+}

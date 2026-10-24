@@ -1,0 +1,37 @@
+{
+  "key": "a1-33",
+  "lessonId": "a1-33",
+  "title": "Dates, ordinal numbers and floors",
+  "topic": "Numbers & time",
+  "tags": [
+    "dates",
+    "ordinals",
+    "floors",
+    "birthdays"
+  ],
+  "rule": "Ordinals add -te up to 19 and -ste from 20 (der sechzehnte, der zwanzigste); erste, dritte, siebte and achte are irregular. Answer Wann? with am ...ten.",
+  "body": "| Number | Ordinal | Number | Ordinal |\n| --- | --- | --- | --- |\n| 1. | erste | 11. | elfte |\n| 2. | zweite | 12. | zwölfte |\n| 3. | dritte | 19. | neunzehnte |\n| 4. | vierte | 20. | zwanzigste |\n| 5. | fünfte | 21. | einundzwanzigste |\n| 6. | sechste | 30. | dreißigste |\n| 7. | siebte | 31. | einunddreißigste |\n| 8. | achte | 100. | hundertste |\n\n**Saying dates**\n\n| Question | Answer pattern | Example |\n| --- | --- | --- |\n| Der Wievielte ist heute? | Heute ist der ...te | Heute ist der vierzehnte Oktober. |\n| Wann ...? | am ...ten | Am ersten Mai. Am dritten Oktober. |\n\n**Floors, German style**\n\n| German | British | American |\n| --- | --- | --- |\n| das Erdgeschoss (EG) | ground floor | first floor |\n| der erste Stock | first floor | second floor |\n| der Keller | basement | basement |\n| das Dachgeschoss (DG) | attic floor | top floor |\n\nWritten dates look like 14.10.2026.",
+  "examples": [
+    {
+      "german": "Wann hast du Geburtstag?",
+      "english": "When is your birthday?"
+    },
+    {
+      "german": "Am dritten November.",
+      "english": "On the third of November."
+    },
+    {
+      "german": "Heute ist der zwanzigste Oktober.",
+      "english": "Today is the twentieth of October."
+    },
+    {
+      "german": "Ich wohne im vierten Stock, ohne Aufzug.",
+      "english": "I live on the fourth floor, with no lift."
+    },
+    {
+      "german": "Am ersten Mai.",
+      "english": "On the first of May."
+    }
+  ],
+  "exceptions": "From 1 to 19 add -te (der sechzehnte), from 20 add -ste (der zwanzigste); erste, dritte, siebte and achte are irregular. The ground floor is das Erdgeschoss and the erste Stock is one floor up. der dritte means 'it is the third', but am dritten means 'on the third'. 3 October is German Unity Day and shops are closed."
+}

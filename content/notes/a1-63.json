@@ -1,0 +1,36 @@
+{
+  "key": "a1-63",
+  "lessonId": "a1-63",
+  "title": "At the bank: accounts, transfers and cash",
+  "topic": "Phrases",
+  "tags": [
+    "bank",
+    "money",
+    "transfers"
+  ],
+  "rule": "Open an account with Ich möchte ein Konto eröffnen. A transfer goes auf + accusative (auf mein Konto); money comes von + dative. Say 12,50 € as zwölf Euro fünfzig.",
+  "body": "| German | English |\n| --- | --- |\n| das Konto / Girokonto | account / current account |\n| ein Konto eröffnen / kündigen | open / close an account |\n| die Überweisung / überweisen | bank transfer / to transfer |\n| der Dauerauftrag | standing order |\n| die Lastschrift | direct debit |\n| Geld abheben / einzahlen | withdraw / deposit money |\n| der Geldautomat | cash machine |\n| der Kontoauszug | bank statement |\n| die Gebühr | fee |\n| das Bargeld | cash |\n\n**To and from with money**\n\n- **an** + accusative, the recipient: *Ich überweise an meinen Vermieter.*\n- **auf** + accusative, the destination: *Ich überweise das Geld auf mein Konto.*\n- **von** + dative, and abheben is separable: *Ich hebe Geld von meinem Konto ab.*\n- **mit** and **in**: *Ich zahle mit Karte / in bar.*\n\n**Numbers with money**: a comma for decimals and a dot for thousands: *12,50 € = zwölf Euro fünfzig.* An **IBAN** starts with DE for Germany. If your card is lost or stolen, call 116 116.\n\nUseful: *Wie überweise ich die Miete?* · *Kann ich hier mit Karte zahlen?* · *Ich habe meine PIN vergessen.* · *Meine Karte ist gesperrt.*",
+  "examples": [
+    {
+      "german": "Ich möchte ein Konto eröffnen.",
+      "english": "I'd like to open an account."
+    },
+    {
+      "german": "Ich möchte Geld abheben.",
+      "english": "I'd like to withdraw money."
+    },
+    {
+      "german": "Wie überweise ich die Miete?",
+      "english": "How do I transfer the rent?"
+    },
+    {
+      "german": "Wo ist der nächste Geldautomat?",
+      "english": "Where's the nearest cash machine?"
+    },
+    {
+      "german": "Kann ich hier mit Karte zahlen?",
+      "english": "Can I pay by card here?"
+    }
+  ],
+  "exceptions": "The destination takes auf + accusative: Ich überweise das Geld auf mein Konto, not in mein Konto. abheben takes von + dative: Ich hebe Geld von meinem Konto ab. 12,50 € is zwölf Euro fünfzig; the comma separates euros and cents. Germans still love cash (Nur Bares ist Wahres), and some places accept cards only above a minimum amount."
+}

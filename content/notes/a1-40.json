@@ -1,0 +1,36 @@
+{
+  "key": "a1-40",
+  "lessonId": "a1-40",
+  "title": "Asking the way and giving directions",
+  "topic": "Phrases",
+  "tags": [
+    "directions",
+    "zum and zur",
+    "getting around"
+  ],
+  "rule": "Ask Wie komme ich zum Bahnhof? (zum for der and das words, zur for die words). Answer with the Sie-imperative: Gehen Sie geradeaus, biegen Sie links ab.",
+  "body": "**Asking**\n\n| German | English |\n| --- | --- |\n| Wie komme ich zum Bahnhof? (der) | How do I get to the station? |\n| Wie komme ich zur Post? (die) | How do I get to the post office? |\n| Wo ist hier eine Apotheke? | Where is there a pharmacy around here? |\n| Ist das weit? / Ist das in der Nähe? | Is it far? / Is it nearby? |\n| Können Sie das bitte wiederholen? | Could you repeat that, please? |\n\n**zum / zur**: zu + dem = **zum** (der and das words), zu + der = **zur** (die words).\n\n**Answering**\n\n| German | English |\n| --- | --- |\n| geradeaus | straight on |\n| links / rechts abbiegen | turn left / right |\n| die erste / zweite / dritte Straße links | the first / second / third street on the left |\n| bis zur Ampel / bis zur Kreuzung | as far as the lights / the crossroads |\n| an der Ecke / um die Ecke | on the corner / around the corner |\n| gegenüber (von) / neben | opposite / next to |\n| zu Fuß / mit dem Bus | on foot / by bus |\n\nTo a stranger use **Sie**: *Gehen Sie geradeaus.* To a friend use **du**: *Geh geradeaus, bieg links ab.*",
+  "examples": [
+    {
+      "german": "Entschuldigung, wie komme ich zum Mauerpark?",
+      "english": "Excuse me, how do I get to Mauerpark?"
+    },
+    {
+      "german": "Gehen Sie geradeaus bis zur Ampel.",
+      "english": "Go straight on as far as the traffic lights."
+    },
+    {
+      "german": "Dann biegen Sie links ab.",
+      "english": "Then turn left."
+    },
+    {
+      "german": "Der Park ist gegenüber vom Supermarkt.",
+      "english": "The park is opposite the supermarket."
+    },
+    {
+      "german": "Ist das zu Fuß weit?",
+      "english": "Is it far on foot?"
+    }
+  ],
+  "exceptions": "Sie haben recht means 'you are right'; directions use rechts. zur is for die words (zur Apotheke); everything else gets zum (zum Bahnhof, zum Kino). To a stranger use the Sie-imperative (Gehen Sie ...), not the du form (Geh ...)."
+}

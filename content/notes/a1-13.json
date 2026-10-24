@@ -1,0 +1,36 @@
+{
+  "key": "a1-13",
+  "lessonId": "a1-13",
+  "title": "Conjugation of regular verbs (wohnen)",
+  "topic": "Verbs",
+  "tags": [
+    "regular verbs",
+    "present tense",
+    "verb endings"
+  ],
+  "rule": "A regular verb is a stem plus an ending: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. After a stem ending in -t or -d add an e: du arbeitest.",
+  "body": "Drop **-en** from the infinitive to find the stem (wohn-), then add the ending.\n\n| | Present |\n| --- | --- |\n| ich | wohne |\n| du | wohnst |\n| er/sie/es | wohnt |\n| wir | wohnen |\n| ihr | wohnt |\n| sie/Sie | wohnen |\n\nThe same endings work for machen (mache, machst, macht) and lernen (lerne, lernst, lernt).\n\n**Two sound-fixes**\n\n- Stem ends in **-t** or **-d**: add an extra e so you can say it: *arbeiten: du arbeitest, er arbeitet*\n- Stem ends in **-s**, **-ß** or **-z**: du just takes **-t**: *heißen: du heißt; tanzen: du tanzt*\n\n**Infinitives in real life**: signs use the infinitive: *Ziehen* (pull), *Drücken* (push), *Bitte nicht rauchen*, *Bitte Ticket entwerten*, *Nicht hinauslehnen*.",
+  "examples": [
+    {
+      "german": "Ich wohne in Berlin.",
+      "english": "I live in Berlin."
+    },
+    {
+      "german": "Du ziehst, ich lache.",
+      "english": "You pull, I laugh."
+    },
+    {
+      "german": "Du arbeitest jeden Tag!",
+      "english": "You work every day!"
+    },
+    {
+      "german": "Du heißt Lena, richtig?",
+      "english": "Your name is Lena, right?"
+    },
+    {
+      "german": "Wir lernen Deutsch.",
+      "english": "We are learning German."
+    }
+  ],
+  "exceptions": "Do not say du arbeitst or du heißst: add an e after -t or -d (du arbeitest), and after -s, -ß or -z the du ending is only -t (du heißt). Ziehen is pull and Drücken is push, so read the sign first."
+}

@@ -1,0 +1,36 @@
+{
+  "key": "a1-53",
+  "lessonId": "a1-53",
+  "title": "welch-: which one?",
+  "topic": "Articles",
+  "tags": [
+    "welch-",
+    "questions",
+    "endings"
+  ],
+  "rule": "welch- always has an ending that copies the definite article: der → welcher, den → welchen, dem → welchem. Use welch- to choose from a known set and was für ein to ask what kind.",
+  "body": "| Noun | Nominative | Accusative | Dative |\n| --- | --- | --- | --- |\n| der | welcher | welchen | welchem |\n| die | welche | welche | welcher |\n| das | welches | welches | welchem |\n| plural | welche | welche | welchen |\n\n**Pick the right one in three steps**\n\n1. What is the noun's gender? *der Schal* is masculine.\n2. What is its job in the sentence? *Welchen Schal findest du schöner?* (object)\n3. Take the article's ending: den → **welchen**.\n\n**welch- or was für ein?**\n\n- **welch-**: choose from a known set: *Welches Auto nimmst du?*\n- **was für ein**: ask about the type: *Was für ein Auto hast du?*\n\nMore: *Welcher Bus fährt zum Bahnhof?* · *Welche Sprachen sprichst du?* · *Welches Datum ist heute?* · *An welchem Tag hast du Geburtstag?* · *Welche Größe haben Sie?*",
+  "examples": [
+    {
+      "german": "Welche Farbe mag sie?",
+      "english": "Which colour does she like?"
+    },
+    {
+      "german": "Welchen Schal findest du schöner?",
+      "english": "Which scarf do you find nicer?"
+    },
+    {
+      "german": "Mit welchem Paket schicke ich ihn?",
+      "english": "In which parcel shall I send it?"
+    },
+    {
+      "german": "Welche Größe haben Sie?",
+      "english": "What size are you?"
+    },
+    {
+      "german": "Was für ein Auto hast du?",
+      "english": "What kind of car do you have?"
+    }
+  ],
+  "exceptions": "welch- always has an ending: welchen Schal, not welch Schal. Say Welche Farbe?, not Was Farbe?. The plural is welche in the nominative and the accusative, whatever the gender. The same endings work for dies- (this), jed- (every) and manch- (some)."
+}

@@ -1,0 +1,36 @@
+{
+  "key": "a1-30",
+  "lessonId": "a1-30",
+  "title": "Eating out: booking, ordering and paying",
+  "topic": "Phrases",
+  "tags": [
+    "restaurant",
+    "ordering",
+    "paying"
+  ],
+  "rule": "Order with Ich nehme ... or Für mich ..., ask for the bill with Die Rechnung, bitte., and answer Zusammen oder getrennt? Separate bills are normal.",
+  "body": "**Booking and arriving**\n\n- *Ich möchte einen Tisch für zwei Personen reservieren.*\n- *Heute Abend um 19 Uhr.*\n- *Ist hier noch frei?* (Is this seat free?)\n- *Wir haben reserviert, auf den Namen ...*\n\n**The menu (die Speisekarte)**: die **Vorspeise** (starter), das **Hauptgericht** (main course), die **Nachspeise** or der **Nachtisch** (dessert), die **Beilage** (side dish), das **Tagesgericht** (dish of the day).\n\n**Ordering**\n\n| German | English |\n| --- | --- |\n| Ich nehme ... / Für mich ... | I'll have ... / For me ... |\n| Ich hätte gern ... | I'd like ... |\n| Was empfehlen Sie? | What do you recommend? |\n| Ohne Zwiebeln, bitte. | Without onions, please. |\n| Ein Wasser mit / ohne Kohlensäure. | A sparkling / still water. |\n\n**During the meal**: *Guten Appetit!* · *Es schmeckt sehr gut!* · *Noch ein Bier, bitte.*\n\n**Paying**\n\n| German | English |\n| --- | --- |\n| Die Rechnung, bitte. / Wir möchten zahlen. | The bill, please. / We'd like to pay. |\n| Zusammen oder getrennt? | Together or separately? |\n| Kann ich mit Karte zahlen? | Can I pay by card? |\n| Stimmt so. / Machen Sie 20. | Keep the change. / Make it 20. |",
+  "examples": [
+    {
+      "german": "Haben Sie reserviert?",
+      "english": "Do you have a reservation?"
+    },
+    {
+      "german": "Ich nehme das Schnitzel mit Pommes.",
+      "english": "I'll have the schnitzel with chips."
+    },
+    {
+      "german": "Was empfehlen Sie?",
+      "english": "What do you recommend?"
+    },
+    {
+      "german": "Zusammen oder getrennt?",
+      "english": "Together or separately?"
+    },
+    {
+      "german": "Die Rechnung, bitte.",
+      "english": "The bill, please."
+    }
+  ],
+  "exceptions": "Waiters will not bring the bill until you ask: lingering is normal, not slow service. bekommen means 'get', not 'become': Ich bekomme ein Schnitzel is a common way to order. Ein Leitungswasser, bitte is correct but many places only serve bottled water."
+}

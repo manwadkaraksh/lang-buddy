@@ -1,0 +1,36 @@
+{
+  "key": "a1-45",
+  "lessonId": "a1-45",
+  "title": "The Perfekt, part 2: sein or haben, and strong participles",
+  "topic": "Verbs",
+  "tags": [
+    "Perfekt",
+    "sein or haben",
+    "irregular participles"
+  ],
+  "rule": "Verbs of movement and change of state use sein in the Perfekt (ich bin gegangen); most others use haben. Strong verbs have participles in -en, often with a changed vowel: getrunken.",
+  "body": "**haben or sein?**\n\n| Kind | Infinitive | Perfekt |\n| --- | --- | --- |\n| Movement | gehen | ist gegangen |\n| Movement | fahren | ist gefahren |\n| Movement | kommen | ist gekommen |\n| Movement | fliegen | ist geflogen |\n| Movement | laufen | ist gelaufen |\n| Change | einschlafen | ist eingeschlafen |\n| Change | aufwachen | ist aufgewacht |\n| Change | aufstehen | ist aufgestanden |\n| Change | werden | ist geworden |\n| Change | passieren | ist passiert |\n| Rebel | sein | ist gewesen |\n| Rebel | bleiben | ist geblieben |\n\n**Strong (irregular) participles**\n\n| Pattern | Infinitive | Participle |\n| --- | --- | --- |\n| same vowel | essen | gegessen |\n| same vowel | sehen | gesehen |\n| same vowel | lesen | gelesen |\n| i → u | trinken | getrunken |\n| i → u | finden | gefunden |\n| ei → ie | schreiben | geschrieben |\n| e → o | sprechen | gesprochen |\n| e → o | nehmen | genommen |\n| weird | gehen | gegangen |\n\nRegular verbs: ge- + stem + -t (gekauft). Strong verbs: ge- + changed stem + -en (getrunken). With movement or change, the helper is sein for either type.",
+  "examples": [
+    {
+      "german": "Wo bist du gewesen?",
+      "english": "Where have you been?"
+    },
+    {
+      "german": "Ich bin mit Ali ins Kino gegangen.",
+      "english": "I went to the cinema with Ali."
+    },
+    {
+      "german": "Wir haben getanzt und Döner gegessen.",
+      "english": "We danced and ate doner kebab."
+    },
+    {
+      "german": "Ich bin in der U-Bahn eingeschlafen.",
+      "english": "I fell asleep on the underground."
+    },
+    {
+      "german": "Wir haben zu viel Wein getrunken.",
+      "english": "We drank too much wine."
+    }
+  ],
+  "exceptions": "Say getrunken, not getrinkt: strong verbs end in -en. Movement from A to B uses sein (Ich bin nach Hause gegangen), but with an object it is haben (Ich habe das Auto gefahren). The two rebels are sein and bleiben: ist gewesen, ist geblieben."
+}

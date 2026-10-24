@@ -10,6 +10,7 @@ import { join, relative } from "node:path";
 import type { ZodType } from "zod";
 import { Cast, Course } from "../lib/content/course-schema";
 import { Lesson } from "../lib/content/schema";
+import { seedNoteSchema } from "../lib/notes/note-schema";
 
 const root = process.cwd();
 const courseDir = join(root, "content", "a1");
@@ -191,6 +192,24 @@ for (const { file, lesson } of lessons.values()) {
       });
     }
   });
+}
+
+// Curated notes: one per lesson, every one with example sentences (the quizzes from notes need them).
+const notesDir = join(root, "content", "notes");
+const noteOf = new Map<string, string>();
+for (const name of readdirSync(notesDir).filter((file) => file.endsWith(".json"))) {
+  const file = join(notesDir, name);
+  const note = parseWith(seedNoteSchema, file);
+  if (!note) continue;
+  if (note.key !== name.replace(/.json$/, "")) fail(file, "key", `must match the file name ("${name.replace(/.json$/, "")}")`);
+  if (!lessons.has(note.lessonId)) fail(file, "lessonId", `"${note.lessonId}" is not a lesson`);
+  if (noteOf.has(note.lessonId)) fail(file, "lessonId", `lesson ${note.lessonId} already has a note (${noteOf.get(note.lessonId)})`);
+  noteOf.set(note.lessonId, name);
+  if (note.examples.length < 3) fail(file, "examples", "needs at least 3 example sentences, so the note can be quizzed");
+  if (note.tags.length === 0) fail(file, "tags", "needs at least one tag");
+}
+for (const id of lessons.keys()) {
+  if (!noteOf.has(id)) fail(notesDir, "", `lesson ${id} has no note`);
 }
 
 if (errors.length > 0) {

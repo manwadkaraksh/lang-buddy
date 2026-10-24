@@ -20,6 +20,8 @@ Topics:
 - Verbs: conjugation, tenses, separable and modal verbs, auxiliary verbs, the perfect.
 - Word order: where the verb or other parts go in a sentence.
 - Plurals: how a noun forms its plural.
+- Phrases: fixed everyday expressions and polite phrases (greetings, ordering, asking the way, small talk).
+- Numbers & time: numbers, prices, dates, clock times and time expressions.
 - Pronunciation: sounds, stress, spelling-to-sound.
 - Other: a German-learning question that fits none of these, such as what a word means or which word to use.
 

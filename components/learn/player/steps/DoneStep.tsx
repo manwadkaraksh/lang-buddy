@@ -28,7 +28,7 @@ const PIECES = Array.from({ length: 16 }, (_, i) => ({
 
 /** The Done screen after the last step: score, what to revisit, the real-world task and what comes next. */
 export function DoneStep({ ctx }: { ctx: PlayerContext }) {
-  const { lesson, cast, state, dispatch, headingRef, persist, bestScore, following } = ctx;
+  const { lesson, cast, state, dispatch, headingRef, persist, bestScore, following, lessonNote } = ctx;
   const [words, setWords] = useState<{ status: "idle" | "saving" | "saved" | "error"; added: number; alreadySaved: number }>({ status: "idle", added: 0, alreadySaved: 0 });
   const wordCount = lessonWordRows(lesson).length;
   const saveWords = async () => {
@@ -121,6 +121,17 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
                 : "All of these words were already in your Collection.")}
             {words.status === "error" && "The words could not be saved just now. Please try again."}
           </p>
+        </section>
+      )}
+
+      {persist && lessonNote && (
+        <section className="space-y-2 rounded-lg border border-line bg-surface p-5">
+          <p className={LABEL}>This lesson&apos;s note</p>
+          <p className="font-bold">{lessonNote.title}</p>
+          <p className="text-ink-2">{lessonNote.rule}</p>
+          <Link href={`/collection?view=notes&open=${lesson.id}`} className={buttonVariants({ variant: "outline" })}>
+            Read the note
+          </Link>
         </section>
       )}
 

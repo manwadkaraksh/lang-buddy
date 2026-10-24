@@ -1,0 +1,36 @@
+{
+  "key": "a1-60",
+  "lessonId": "a1-60",
+  "title": "A formal email: booking a hotel",
+  "topic": "Phrases",
+  "tags": [
+    "formal email",
+    "hotel",
+    "polite requests"
+  ],
+  "rule": "A formal email has a subject (Betreff), the greeting Sehr geehrte Damen und Herren, a reason (Ich möchte ... reservieren), polite questions (Können Sie mir bitte ...?) and Mit freundlichen Grüßen.",
+  "body": "**The parts**\n\n1. **Betreff** (subject): *Zimmerreservierung*, *Anfrage*, *Terminänderung*\n2. **Greeting**: *Sehr geehrte Damen und Herren,*\n3. **Reason**: *Ich möchte ... reservieren.* / *Ich schreibe Ihnen, weil ...*\n4. **Questions and requests**: *Können Sie mir bitte ...? Haben Sie ...? Was kostet ...?*\n5. **Request for a reply**: *Bitte antworten Sie mir bald.* / *Ich freue mich auf Ihre Antwort.*\n6. **Closing**: *Mit freundlichen Grüßen*\n\n**Polite requests**\n\n| Too blunt | Polite |\n| --- | --- |\n| Schicken Sie mir Informationen. | Können Sie mir bitte Informationen schicken? |\n| Ich will ein Zimmer. | Ich möchte ein Zimmer reservieren. |\n| Antworten Sie! | Bitte antworten Sie mir bis Freitag. |\n\n**Dates in letters**: *vom 11. bis zum 13. Juli.*\n\n**Hotel vocabulary**: das **Einzelzimmer** / **Doppelzimmer**, **mit Dusche** / **mit Bad**, **mit Frühstück** / **Halbpension**, die **Übernachtung**, **pro Nacht** / **pro Person**, die **Anreise** / **Abreise**, **stornieren** (to cancel).",
+  "examples": [
+    {
+      "german": "Ich möchte vom 11. bis zum 13. Juli ein Doppelzimmer reservieren.",
+      "english": "I'd like to reserve a double room from 11 to 13 July."
+    },
+    {
+      "german": "Haben Sie noch ein Zimmer frei?",
+      "english": "Do you have a room free?"
+    },
+    {
+      "german": "Ist das Frühstück inbegriffen?",
+      "english": "Is breakfast included?"
+    },
+    {
+      "german": "Können Sie mir bitte Informationen schicken?",
+      "english": "Could you send me some information, please?"
+    },
+    {
+      "german": "Ich freue mich auf Ihre Antwort.",
+      "english": "I look forward to your reply."
+    }
+  ],
+  "exceptions": "Use möchten, not will: Ich möchte ein Zimmer reservieren. After the greeting comma the next line starts with a small letter. Dates are vom 11. bis zum 13. Juli (vom = von dem, zum = zu dem). Sie, Ihnen and Ihr are always capitalised in a formal letter. Keep it short: three short sentences are enough."
+}

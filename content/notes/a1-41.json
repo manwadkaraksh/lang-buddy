@@ -1,0 +1,36 @@
+{
+  "key": "a1-41",
+  "lessonId": "a1-41",
+  "title": "war and hatte: sein and haben in the past",
+  "topic": "Verbs",
+  "tags": [
+    "past tense",
+    "sein",
+    "haben"
+  ],
+  "rule": "war and hatte are the past of sein and haben: ich war, du warst, wir waren; ich hatte, du hattest, wir hatten. They are the everyday way to talk about the past.",
+  "body": "| | Past of sein | Past of haben |\n| --- | --- | --- |\n| ich | war | hatte |\n| du | warst | hattest |\n| er/sie/es | war | hatte |\n| wir | waren | hatten |\n| ihr | wart | hattet |\n| sie/Sie | waren | hatten |\n\n**The pattern**\n\n- **ich** and **er/sie/es** are identical: *ich war, er war; ich hatte, sie hatte*\n- **wir** and **sie/Sie** are identical: *wir waren, sie waren*\n- **du** adds -st and **ihr** adds -t: *warst, wart; hattest, hattet*\n- Word order does not change: *Gestern war ich krank.*\n\n**Time words for the past**: gestern (yesterday), vorgestern, letzte Woche, letztes Wochenende, letzten Monat, vor zwei Jahren, früher (in the past, used to).\n\n*Wie war's?* (How was it?) is the question after every holiday, party and date. Answer with *Es war super / toll / okay.*",
+  "examples": [
+    {
+      "german": "Wo warst du gestern?",
+      "english": "Where were you yesterday?"
+    },
+    {
+      "german": "Ich war krank. Ich hatte Fieber.",
+      "english": "I was ill. I had a fever."
+    },
+    {
+      "german": "Doch, wir waren da.",
+      "english": "Yes, we were there."
+    },
+    {
+      "german": "Ich hatte keine Zeit.",
+      "english": "I had no time."
+    },
+    {
+      "german": "Wie war der Film? Er war langweilig.",
+      "english": "How was the film? It was boring."
+    }
+  ],
+  "exceptions": "Where German uses haben, copy it: Ich hatte Angst, Ich hatte Hunger, Ich hatte Glück, not Ich war Angst. er/sie/es has no ending: er hatte, never er hattet (-et is the ihr ending). It is ich war, not ich ware."
+}

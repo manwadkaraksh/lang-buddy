@@ -1,0 +1,32 @@
+{
+  "key": "a1-02",
+  "lessonId": "a1-02",
+  "title": "Survival phrases and politeness",
+  "topic": "Phrases",
+  "tags": [
+    "survival phrases",
+    "politeness",
+    "asking for help"
+  ],
+  "rule": "A few fixed phrases keep a conversation alive: Wie bitte?, Noch einmal, bitte., Langsamer, bitte. and Ich verstehe das nicht.",
+  "body": "**When you do not understand**\n\n| German | English |\n| --- | --- |\n| Wie bitte? | Sorry? / Pardon? (the polite \"what?\") |\n| Noch einmal, bitte. | Once more, please. |\n| Langsamer, bitte. | Slower, please. |\n| Ich verstehe das nicht. | I don't understand (that). |\n| Was heißt ...? | What does ... mean? |\n| Wie sagt man ... auf Deutsch? | How do you say ... in German? |\n| Sprechen Sie Englisch? | Do you speak English? |\n| Ich lerne Deutsch. | I'm learning German. |\n\n**Politeness basics**\n\n- **Bitte** does three jobs: please, you're welcome, here you go\n- **Danke** and **Danke schön**: thanks, thank you very much\n- **Bitte schön** and **Gern geschehen**: you're welcome\n- **Entschuldigung**: excuse me, or a quick sorry\n- **Tut mir leid**: I'm sorry, for a real apology\n- **Ja**, **Nein**, **Vielleicht**, **Kein Problem**\n\nWhen someone sneezes, Germans say **Gesundheit!** (health!). The polite answer is **Danke!**",
+  "examples": [
+    {
+      "german": "Wie bitte? Langsamer, bitte.",
+      "english": "Sorry? Slower, please."
+    },
+    {
+      "german": "Was heißt \"Tüte\"?",
+      "english": "What does \"Tüte\" mean?"
+    },
+    {
+      "german": "Ich verstehe das nicht.",
+      "english": "I don't understand that."
+    },
+    {
+      "german": "Ich lerne Deutsch.",
+      "english": "I'm learning German."
+    }
+  ],
+  "exceptions": "Was? on its own sounds blunt to a stranger; say Wie bitte?. Entschuldigung gets attention or says sorry; Tut mir leid is for real apologies. Germans may switch to English when they hear an accent: smile and say Ich möchte Deutsch üben."
+}

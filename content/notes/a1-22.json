@@ -1,0 +1,36 @@
+{
+  "key": "a1-22",
+  "lessonId": "a1-22",
+  "title": "Clock times: Uhr, timetables and opening hours",
+  "topic": "Numbers & time",
+  "tags": [
+    "time",
+    "24-hour clock",
+    "opening hours"
+  ],
+  "rule": "Say official times as hour, Uhr, minutes on the 24-hour clock: 13:30 is dreizehn Uhr dreißig. Use um for a clock time and von ... bis for a span.",
+  "body": "| Written | Said | English |\n| --- | --- | --- |\n| 8:00 | acht Uhr | 8 am |\n| 9:15 | neun Uhr fünfzehn | 9:15 am |\n| 13:30 | dreizehn Uhr dreißig | 1:30 pm |\n| 18:45 | achtzehn Uhr fünfundvierzig | 6:45 pm |\n| 0:10 | null Uhr zehn | 12:10 am |\n\nAsk the time with **Wie spät ist es?** or **Wie viel Uhr ist es?**\n\n**Time prepositions**\n\n| German | English | Example |\n| --- | --- | --- |\n| um | at (a clock time) | Der Film beginnt um 20 Uhr. |\n| von ... bis | from ... to | Ich arbeite von 9 bis 17 Uhr. |\n| ab | from (onwards) | Ab 22 Uhr ist Ruhe. |\n| gegen | around | Ich komme gegen 19 Uhr. |\n\n**Reading signs**: *Mo–Fr 8–20 Uhr* (Monday to Friday, 8 am to 8 pm), *So geschlossen* (closed Sunday), *Geöffnet* / *Geschlossen* (open / closed), *Abfahrt* / *Ankunft* (departure / arrival).\n\n**Uhr or Stunde?** Uhr is the o'clock; **Stunde** is a length of time: *Der Film dauert zwei Stunden.*",
+  "examples": [
+    {
+      "german": "Wann öffnet das Bürgeramt?",
+      "english": "When does the citizens' office open?"
+    },
+    {
+      "german": "Um acht Uhr.",
+      "english": "At eight o'clock."
+    },
+    {
+      "german": "Der Bus fährt um acht Uhr zweiundvierzig.",
+      "english": "The bus leaves at 8:42."
+    },
+    {
+      "german": "Ich arbeite von zehn bis achtzehn Uhr.",
+      "english": "I work from ten to six."
+    },
+    {
+      "german": "Der Film dauert zwei Stunden.",
+      "english": "The film lasts two hours."
+    }
+  ],
+  "exceptions": "Do not say pm: it is zwanzig Uhr, not acht Uhr pm. Uhr goes between the hour and the minutes: neun Uhr fünfzehn, never neun fünfzehn Uhr. Most shops in Germany are closed on Sundays, so stock up on Saturday or use a bakery, a Späti or a station shop."
+}

@@ -1,0 +1,36 @@
+{
+  "key": "a1-26",
+  "lessonId": "a1-26",
+  "title": "The accusative: the direct object",
+  "topic": "Cases",
+  "tags": [
+    "accusative",
+    "direct object",
+    "ordering food"
+  ],
+  "rule": "The accusative marks the thing the verb acts on. Only masculine changes: der → den, ein → einen, kein → keinen.",
+  "body": "| | Nominative (the doer) | Accusative (the object) |\n| --- | --- | --- |\n| masculine | der / ein / kein Kaffee | **den** / **einen** / **keinen** Kaffee |\n| feminine | die / eine / keine Brezel | die / eine / keine Brezel |\n| neuter | das / ein / kein Croissant | das / ein / kein Croissant |\n| plural | die / – / keine Brötchen | die / – / keine Brötchen |\n\n**How to find the object**: ask *who or what* the verb acts on. In *Ich kaufe einen Kaffee* the coffee is the object. In *Der Kaffee ist heiß* the coffee is the doer (nominative).\n\n**Verbs that almost always want an accusative object**: haben, möchten, brauchen, kaufen, nehmen, essen, trinken, suchen, finden, sehen, and **es gibt** (there is).\n\n**At the bakery**\n\n- **Was darf's sein?** What can I get you?\n- **Ich hätte gern ...** I'd like ... (extra polite)\n- **Für hier oder zum Mitnehmen?** Eat in or take away?\n- **Das macht ...** That's ... (the total)",
+  "examples": [
+    {
+      "german": "Ich hätte gern einen Kaffee, eine Brezel und ein Croissant.",
+      "english": "I'd like a coffee, a pretzel and a croissant."
+    },
+    {
+      "german": "Dann nehme ich den Apfelkuchen.",
+      "english": "Then I'll take the apple cake."
+    },
+    {
+      "german": "Haben Sie einen Becher? Ich habe keinen.",
+      "english": "Do you have a cup? I don't have one."
+    },
+    {
+      "german": "Ich habe einen Bruder.",
+      "english": "I have a brother."
+    },
+    {
+      "german": "Es gibt einen Späti um die Ecke.",
+      "english": "There is a corner shop just around the corner."
+    }
+  ],
+  "exceptions": "Only masculine nouns change: das Croissant is neuter, so ein Croissant, and die Brezel stays eine Brezel. After ist and sind there is no accusative: Das ist ein Apfel, not einen Apfel."
+}

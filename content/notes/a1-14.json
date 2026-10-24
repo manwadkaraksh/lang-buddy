@@ -1,0 +1,36 @@
+{
+  "key": "a1-14",
+  "lessonId": "a1-14",
+  "title": "Everyday verbs and the present tense",
+  "topic": "Verbs",
+  "tags": [
+    "everyday verbs",
+    "present tense",
+    "daily life"
+  ],
+  "rule": "Fifteen everyday verbs cover most days. The German present tense means I cook, I'm cooking and I do cook, and it also works for near plans.",
+  "body": "| Verb | English | Example |\n| --- | --- | --- |\n| wohnen | to live (somewhere) | Ich wohne in Berlin. |\n| arbeiten | to work | Sie arbeitet im Büro. |\n| lernen | to learn / study | Wir lernen Deutsch. |\n| machen | to do / make | Was machst du? |\n| kaufen | to buy | Er kauft Brot. |\n| kochen | to cook | Ich koche heute. |\n| spielen | to play | Spielst du Gitarre? |\n| hören | to hear / listen to | Wir hören Musik. |\n| trinken | to drink | Trinkst du Kaffee? |\n| gehen | to go (on foot) | Ich gehe nach Hause. |\n| kommen | to come | Kommst du mit? |\n| brauchen | to need | Ich brauche Hilfe. |\n| suchen | to look for | Sie sucht eine Wohnung. |\n| bezahlen | to pay | Ich bezahle mit Karte. |\n| fragen | to ask | Frag doch Lena! |\n\n**One tense, three English meanings**: *Ich koche.* is \"I cook\", \"I'm cooking\" and \"I do cook\". *Ich koche morgen.* is \"I'm cooking tomorrow\".\n\nFor your address say **wohnen**; **leben** is for being alive.",
+  "examples": [
+    {
+      "german": "Ich arbeite von Montag bis Freitag.",
+      "english": "I work from Monday to Friday."
+    },
+    {
+      "german": "Abends lerne ich Deutsch.",
+      "english": "In the evenings I learn German."
+    },
+    {
+      "german": "Jonas kocht fast jeden Tag.",
+      "english": "Jonas cooks almost every day."
+    },
+    {
+      "german": "Ich bezahle mit Karte.",
+      "english": "I pay by card."
+    },
+    {
+      "german": "Was machst du so?",
+      "english": "What are you up to?"
+    }
+  ],
+  "exceptions": "German has no -ing form: say Ich koche, not Ich bin kochen. For near plans use the present: Morgen arbeite ich is lighter than Ich werde morgen arbeiten. For your address always use wohnen."
+}

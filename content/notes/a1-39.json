@@ -1,0 +1,36 @@
+{
+  "key": "a1-39",
+  "lessonId": "a1-39",
+  "title": "Commands: the imperative for Sie, du and ihr",
+  "topic": "Verbs",
+  "tags": [
+    "imperative",
+    "commands",
+    "politeness"
+  ],
+  "rule": "Build commands in three forms: Sie = infinitive + Sie (Kommen Sie!), du = the stem without -st (Komm!), ihr = the ihr form (Kommt!). sein is the rebel: Sei ruhig!",
+  "body": "| | kommen | nehmen | warten |\n| --- | --- | --- | --- |\n| Sie | Kommen Sie! | Nehmen Sie! | Warten Sie! |\n| du | Komm! | Nimm! | Warte! |\n| ihr | Kommt! | Nehmt! | Wartet! |\n\n**The du form step by step**\n\n- e → i verbs keep the change: *Nimm! Lies! Sprich!*\n- a → ä verbs do **not**: *Fahr! Schlaf!*\n- Stems in -t or -d add -e: *Warte! Arbeite! Finde!*\n- **sein** is the rebel: *Seien Sie ruhig! · Sei ruhig! · Seid ruhig!*\n- Separable verbs split as usual: *Steh auf! Ruf mich an! Kommen Sie mit!*\n\n**Make it softer**: **bitte** (please), **mal** (casual \"just\": *Schau mal!*), **doch** (encouraging: *Komm doch mit!*), **doch mal** (friendly nudge: *Ruf doch mal an!*).\n\n**Commands you will see and hear**: *Bitte warten!* · *Achtung!* · *Vorsicht!* · *Nehmen Sie Platz.* · *Lass das!* (stop that)",
+  "examples": [
+    {
+      "german": "Atmen Sie tief ein.",
+      "english": "Breathe in deeply."
+    },
+    {
+      "german": "Komm doch mit!",
+      "english": "Why don't you come along!"
+    },
+    {
+      "german": "Seid bitte leise, ihr zwei!",
+      "english": "Please be quiet, you two!"
+    },
+    {
+      "german": "Nimm den Bus!",
+      "english": "Take the bus!"
+    },
+    {
+      "german": "Fahr langsam!",
+      "english": "Drive slowly!"
+    }
+  ],
+  "exceptions": "Never use du-commands with strangers or officials: say Warten Sie, bitte. a → ä verbs lose the umlaut in the du-command (Fahr langsam!), but e → i verbs keep the change (Nimm! Lies!). sein is irregular: Sei ruhig! (du), Seid ruhig! (ihr), Seien Sie ruhig! (Sie)."
+}

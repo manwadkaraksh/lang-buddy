@@ -1,0 +1,36 @@
+{
+  "key": "a1-31",
+  "lessonId": "a1-31",
+  "title": "Accusative pronouns: mich, dich, ihn, sie, es",
+  "topic": "Cases",
+  "tags": [
+    "accusative",
+    "pronouns",
+    "him her it"
+  ],
+  "rule": "In the accusative the pronouns are mich, dich, ihn, sie, es, uns, euch, sie, Sie. Replace a noun with ihn (der), sie (die) or es (das).",
+  "body": "| Subject | Object | English |\n| --- | --- | --- |\n| ich | mich | me |\n| du | dich | you |\n| er | ihn | him / it (der words) |\n| sie | sie | her / it (die words) |\n| es | es | it (das words) |\n| wir | uns | us |\n| ihr | euch | you (all) |\n| sie | sie | them |\n| Sie | Sie | you (formal) |\n\n**\"It\" depends on gender (again)**\n\n| Noun | Pronoun | Example |\n| --- | --- | --- |\n| der Sessel | ihn | Ich finde ihn schön. |\n| die Lampe | sie | Ich nehme sie. |\n| das Buch | es | Ich lese es. |\n\nThe word order stays the same: *Ich finde ihn gut. Ich sehe dich morgen.* Phrases people really say: *Ich vermisse dich.* · *Ich rufe dich an.* · *Besucht uns mal!* · *Wie findest du es?*",
+  "examples": [
+    {
+      "german": "Ich nehme sie!",
+      "english": "I'll take it!"
+    },
+    {
+      "german": "Ich finde ihn schön, aber zu groß.",
+      "english": "I find it nice, but too big."
+    },
+    {
+      "german": "Ich rufe dich gleich an.",
+      "english": "I'll call you right away."
+    },
+    {
+      "german": "Kennst du ihn?",
+      "english": "Do you know him?"
+    },
+    {
+      "german": "Ich verstehe Sie nicht.",
+      "english": "I don't understand you."
+    }
+  ],
+  "exceptions": "Do not say es for every object: die Lampe takes sie. ihn (accusative) and ihm (dative) differ by one letter; the accusative has the n, like den. To someone you address with Sie, say Sie. Ich liebe dich is a big statement; friends and family hear Ich hab dich lieb."
+}

@@ -7,7 +7,7 @@ import { NoteModal, NoteModalTitle } from "@/components/NoteModal";
 import { NoteTypeTag } from "@/components/NoteTypeTag";
 import { TappableText } from "@/components/TappableText";
 import { Button } from "@/components/ui/button";
-import { formatNoteDate, readMinutes, topicLabel } from "@/lib/notes/browse";
+import { formatNoteDate, lessonTag, readMinutes, topicLabel } from "@/lib/notes/browse";
 import { isNoteQuizzable } from "@/lib/quiz/note-questions";
 import type { Note } from "@/lib/notes/types";
 
@@ -46,10 +46,14 @@ export function NoteDialog({
           <span className="sr-only">Topic: </span>
           {topicLabel(note.topic)}
         </span>
+        {lessonTag(note) && <span>{lessonTag(note)}</span>}
         <time dateTime={note.addedAt}>{date}</time>
         <span>· {minutes}</span>
       </p>
-      <p className="min-w-0 flex-1 text-sm text-ink-2 md:hidden">{minutes}</p>
+      <p className="min-w-0 flex-1 text-sm text-ink-2 md:hidden">
+        {lessonTag(note) ? `${lessonTag(note)} · ` : ""}
+        {minutes}
+      </p>
       <Button type="button" variant="ghost" size="icon" onClick={onClose} aria-label="Close note">
         <X aria-hidden />
       </Button>

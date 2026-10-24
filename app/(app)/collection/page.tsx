@@ -2,12 +2,26 @@ import { PageContainer } from "@/components/PageContainer";
 import { NotesView } from "@/components/NotesView";
 import { ViewSwitch } from "@/components/ViewSwitch";
 import { WordsView } from "@/components/WordsView";
-import { parseNoteBrowse } from "@/lib/notes/browse";
+import { getCourse, getLesson } from "@/lib/content/load";
+import { parseNoteBrowse, type CourseIndex } from "@/lib/notes/browse";
 import { getAllNotes } from "@/lib/notes/notes";
 import { createClient } from "@/lib/supabase/server";
 import { getSavedWords } from "@/lib/words/saved-words";
 
 export const metadata = { title: "Collection" };
+
+/** The modules and lessons for the Notes filters, from course.json and the lesson files. */
+function courseIndex(): CourseIndex {
+  return getCourse().modules.map((module, index) => ({
+    number: index + 1,
+    title: module.title,
+    shortTitle: module.shortTitle,
+    lessons: module.lessonIds.flatMap((id) => {
+      const lesson = getLesson(id);
+      return lesson ? [{ key: id, number: lesson.number, title: lesson.title }] : [];
+    }),
+  }));
+}
 
 const VIEWS = [
   { id: "words", label: "Words" },
@@ -22,6 +36,7 @@ export default async function Page({
   const params = await searchParams;
   const current = params.view === "notes" ? "notes" : "words";
   const supabase = await createClient();
+  const notes = current === "notes" ? await getAllNotes(supabase) : [];
   const switcher = <ViewSwitch label="Collection view" basePath="/collection" views={VIEWS} current={current} />;
 
   // Words and Notes are grids that use the whole width of the page.
@@ -31,9 +46,11 @@ export default async function Page({
         <WordsView initialWords={await getSavedWords(supabase)} switcher={switcher} />
       ) : (
         <NotesView
-          initialNotes={await getAllNotes(supabase)}
+          initialNotes={notes}
           initialBrowse={parseNoteBrowse(params)}
-          openNoteId={params.note ?? null}
+          // ?note=ID opens a note from the tutor chat; ?open=a1-05 opens the note of a lesson (from the Done screen).
+          openNoteId={params.note ?? notes.find((note) => params.open && note.lessonKey === params.open)?.id ?? null}
+          course={courseIndex()}
           switcher={switcher}
         />
       )}

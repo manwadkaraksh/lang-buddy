@@ -1,0 +1,32 @@
+{
+  "key": "a1-19",
+  "lessonId": "a1-19",
+  "title": "der, die, das: the three genders",
+  "topic": "Articles",
+  "tags": [
+    "articles",
+    "gender",
+    "noun endings"
+  ],
+  "rule": "Every noun is masculine (der), feminine (die) or neuter (das), and the plural is always die. Endings help you guess: -ung is die, -chen is das, -er for a job is der.",
+  "body": "| Gender | \"the\" | Example | Replace with |\n| --- | --- | --- | --- |\n| masculine | der | der Tisch (table) | er |\n| feminine | die | die Lampe (lamp) | sie |\n| neuter | das | das Bett (bed) | es |\n| plural (all genders) | die | die Tische, die Lampen | sie |\n\n**Endings tell you the gender**\n\n| Ending | Gender | Examples |\n| --- | --- | --- |\n| -ung, -heit, -keit, -schaft | die | die Wohnung, die Möglichkeit, die Freundschaft |\n| -ion, -tät, -ik, -ei | die | die Station, die Universität, die Musik, die Bäckerei |\n| -e | die | die Tasche, die Straße, die Lampe |\n| -chen, -lein | das | das Brötchen, das Mädchen |\n| -ment, -um | das | das Dokument, das Zentrum |\n| -er (people doing a job) | der | der Lehrer, der Fahrer |\n| -ling, -ismus | der | der Frühling, der Tourismus |\n\n**Meaning groups**: days, months and seasons are **der** (der Montag, der Mai, der Sommer).\n\n**Compound nouns**: the last word is the boss: *die Haustür* (die Tür), *der Küchentisch* (der Tisch).",
+  "examples": [
+    {
+      "german": "Der Kühlschrank, die Kaffeemaschine, das Fenster.",
+      "english": "The fridge, the coffee machine, the window."
+    },
+    {
+      "german": "Der Löffel, das Messer, die Gabel.",
+      "english": "The spoon, the knife, the fork."
+    },
+    {
+      "german": "Die Zeitung ist alt.",
+      "english": "The newspaper is old."
+    },
+    {
+      "german": "Der Name ist kurz.",
+      "english": "The name is short."
+    }
+  ],
+  "exceptions": "Do not guess from English or from real life: das Mädchen (girl) is neuter because of -chen. About 10% of -e words are not die: der Name, der Kunde, das Ende. Never learn a noun without its article: der Tisch, not Tisch."
+}

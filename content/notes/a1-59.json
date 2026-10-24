@@ -1,0 +1,36 @@
+{
+  "key": "a1-59",
+  "lessonId": "a1-59",
+  "title": "At the doctor's: appointments, symptoms and modal verbs",
+  "topic": "Verbs",
+  "tags": [
+    "doctor",
+    "modal verbs",
+    "symptoms"
+  ],
+  "rule": "sollen is advice, dürfen is permission and müssen is necessity: Sie sollen viel trinken, Sie dürfen nicht rauchen, Sie müssen nicht kommen. The main verb goes to the end.",
+  "body": "**Making the appointment**: *Ich möchte einen Termin (vereinbaren).* · *Haben Sie heute noch einen Termin frei?* · *Es ist dringend.* Bring your **Versichertenkarte** (health insurance card).\n\n**Symptoms**: *Mir ist schwindelig.* (dizzy) · *Mir ist schlecht.* (sick) · *Ich habe Durchfall.* · *Ich kann nicht schlafen.* · *Ich bin allergisch gegen ...* · *Seit wann haben Sie die Schmerzen?*\n\n**The doctor's modal verbs**\n\n| Modal | Meaning | Example |\n| --- | --- | --- |\n| sollen | should (someone else's advice) | Sie sollen viel trinken. |\n| dürfen | may, be allowed to | Sie dürfen keinen Sport machen. |\n| müssen | must, have to | Sie müssen im Bett bleiben. |\n\n**The big trap**: **nicht dürfen** means forbidden (*Sie dürfen nicht rauchen*), but **nicht müssen** only means not necessary (*Sie müssen nicht kommen*).\n\n**Medicine instructions**: *dreimal täglich* (three times a day), *vor / nach dem Essen* (before / after meals), *eine Tablette*, *Tropfen*, *Salbe*. A **Rezept** is a prescription.\n\nAt the exam: *Machen Sie bitte den Mund auf.* · *Atmen Sie tief ein.* · *Gute Besserung!*",
+  "examples": [
+    {
+      "german": "Ich möchte einen Termin, bitte.",
+      "english": "I'd like an appointment, please."
+    },
+    {
+      "german": "Was fehlt Ihnen?",
+      "english": "What's wrong?"
+    },
+    {
+      "german": "Mir ist schwindelig.",
+      "english": "I feel dizzy."
+    },
+    {
+      "german": "Sie sollen sich ausruhen.",
+      "english": "You should rest."
+    },
+    {
+      "german": "Nehmen Sie diese Tabletten dreimal täglich nach dem Essen.",
+      "english": "Take these tablets three times a day after eating."
+    }
+  ],
+  "exceptions": "nicht dürfen means forbidden and nicht müssen means not necessary, unlike English 'mustn't': Ich darf nicht rauchen, Ich muss nicht rauchen. The main verb is an infinitive at the end: Ich muss zum Arzt gehen. Feelings use the dative with ist: Mir ist schwindelig, not Ich habe schwindelig."
+}

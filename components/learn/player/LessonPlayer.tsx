@@ -14,6 +14,7 @@ import type { Lesson, Line, Step } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
 import { continueLabel, stepHint } from "./player-copy";
 import type { FollowingLesson } from "@/lib/learn/following-lesson";
+import type { LessonNote } from "@/lib/learn/lesson-note";
 import type { PlayerContext } from "./player-types";
 import { StepProgress } from "./StepProgress";
 import { STEP_COMPONENTS } from "./step-components";
@@ -25,7 +26,7 @@ import { DoneStep } from "./steps/DoneStep";
  * progress (step, answers, task ticks, completion) and resumes where they left off; the lesson page turns it on and the
  * dev pages leave it off.
  */
-export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, persist = false, following = null }: { lesson: Lesson; cast: Cast; devTools?: boolean; initialStep?: number; persist?: boolean; following?: FollowingLesson | null }) {
+export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, persist = false, following = null, lessonNote = null }: { lesson: Lesson; cast: Cast; devTools?: boolean; initialStep?: number; persist?: boolean; following?: FollowingLesson | null; lessonNote?: LessonNote | null }) {
   const [state, dispatch] = useReducer((s: PlayerState, a: PlayerAction) => playerReducer(s, a, lesson), undefined, () => initialPlayerState(lesson, initialStep));
   const [announcement, setAnnouncement] = useState({ text: "", n: 0 });
   // With `persist`, the saved lesson is fetched first; nothing is saved until it has been.
@@ -149,7 +150,7 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
 
   const step = lesson.steps[state.stepIndex];
   const isDone = !step;
-  const ctx: PlayerContext = { lesson, cast, state, dispatch, headingRef, announce, speakerLabel, persist, bestScore, following };
+  const ctx: PlayerContext = { lesson, cast, state, dispatch, headingRef, announce, speakerLabel, persist, bestScore, following, lessonNote };
   const Component = step ? (STEP_COMPONENTS[step.type] as ComponentType<{ step: Step; ctx: PlayerContext }>) : null;
 
   const subStepBack =

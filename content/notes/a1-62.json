@@ -1,0 +1,36 @@
+{
+  "key": "a1-62",
+  "lessonId": "a1-62",
+  "title": "At the post office: two objects (dative and accusative)",
+  "topic": "Cases",
+  "tags": [
+    "post office",
+    "dative and accusative",
+    "addresses"
+  ],
+  "rule": "Verbs like schicken and geben take two objects: the person first (dative), then the thing (accusative): Ich schicke meiner Mutter einen Brief. A pronoun jumps forward: Ich schicke es meiner Schwester.",
+  "body": "**Things to send**\n\n| German | English |\n| --- | --- |\n| der Brief | letter |\n| die Postkarte | postcard |\n| das Päckchen / das Paket | small parcel / parcel |\n| die Briefmarke | stamp |\n| der Briefumschlag | envelope |\n| der Absender / der Empfänger | sender / recipient |\n| per Einschreiben | registered mail |\n\n**Verbs with two objects**\n\n- A person (dative) and a thing (accusative): *Ich schicke meiner Mutter einen Brief.*\n- The person comes before the thing: *Ich schicke meiner Schwester ein Paket.*\n- A pronoun jumps forward: *Ich schicke es meiner Schwester.*\n- More pairs: *Ich schicke dir ein Foto. Kannst du mir das Paket bringen?*\n\n**Writing a German address**\n\n| Line | Example |\n| --- | --- |\n| 1. Title | Frau |\n| 2. Name | Sophie Brooks |\n| 3. Street + number | Kastanienallee 12 |\n| 4. Postcode + town | 10435 Berlin |\n\nIf you were not home, a yellow card in the **Briefkasten** says where your parcel is: at the post office, in a **Packstation**, or with a neighbour. Bring your **Ausweis**.",
+  "examples": [
+    {
+      "german": "Ich möchte ein Paket abholen.",
+      "english": "I'd like to collect a parcel."
+    },
+    {
+      "german": "Zehn Briefmarken, bitte.",
+      "english": "Ten stamps, please."
+    },
+    {
+      "german": "Normal oder per Einschreiben?",
+      "english": "Standard or registered?"
+    },
+    {
+      "german": "Ich schicke meiner Mutter einen Brief.",
+      "english": "I'm sending my mother a letter."
+    },
+    {
+      "german": "Ich schicke dir ein Foto.",
+      "english": "I'm sending you a photo."
+    }
+  ],
+  "exceptions": "The person comes first: Ich schicke dir ein Foto, not Ich schicke ein Foto dir. The feminine dative is meiner: Ich schicke meiner Mutter einen Brief, not meine Mutter. In an address the number comes after the street: Kastanienallee 12."
+}

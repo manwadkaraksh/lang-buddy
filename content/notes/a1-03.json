@@ -1,0 +1,31 @@
+{
+  "key": "a1-03",
+  "lessonId": "a1-03",
+  "title": "Numbers 0 to 20 and phone numbers",
+  "topic": "Numbers & time",
+  "tags": [
+    "numbers",
+    "phone numbers"
+  ],
+  "rule": "Learn 0 to 20 first: 13 to 19 are the small number plus -zehn, while elf and zwölf are their own words.",
+  "body": "| Number | German | Number | German |\n| --- | --- | --- | --- |\n| 0 | null | 11 | elf |\n| 1 | eins | 12 | zwölf |\n| 2 | zwei (zwo on the phone) | 13 | dreizehn |\n| 3 | drei | 14 | vierzehn |\n| 4 | vier | 15 | fünfzehn |\n| 5 | fünf | 16 | sechzehn |\n| 6 | sechs | 17 | siebzehn |\n| 7 | sieben | 18 | achtzehn |\n| 8 | acht | 19 | neunzehn |\n| 9 | neun | 20 | zwanzig |\n| 10 | zehn | | |\n\n**Patterns**\n\n- 13 to 19 are the small number plus **-zehn**: dreizehn, vierzehn, fünfzehn\n- **eins** is the counting form; before a noun it becomes **ein** (ein Euro)\n- Say a phone number digit by digit. On the phone, 2 is **zwo**, so it cannot be mistaken for drei.\n- German mobile numbers start with 015, 016 or 017; a number starting with 030 is a Berlin landline.\n\n**Sounds**: zwei is \"tsvy\", vier sounds like \"fear\", sechs is \"zex\", neun is \"noyn\".",
+  "examples": [
+    {
+      "german": "Was ist deine Handynummer?",
+      "english": "What is your mobile number?"
+    },
+    {
+      "german": "Null, eins, sieben, sechs ...",
+      "english": "Zero, one, seven, six ..."
+    },
+    {
+      "german": "Langsam! Null, eins, sieben, sechs ...",
+      "english": "Slowly! Zero, one, seven, six ..."
+    },
+    {
+      "german": "Elf? Eins, eins?",
+      "english": "Eleven? One, one?"
+    }
+  ],
+  "exceptions": "Do not say sechszehn or siebenzehn: sechzehn drops the s and siebzehn drops the en. On the phone, zwei and drei sound alike, so say zwo for 2."
+}

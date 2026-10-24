@@ -1,0 +1,36 @@
+{
+  "key": "a1-11",
+  "lessonId": "a1-11",
+  "title": "Pronouns: ich, du, er, sie, es, wir, ihr, sie, Sie",
+  "topic": "Verbs",
+  "tags": [
+    "pronouns",
+    "du and ihr",
+    "gender"
+  ],
+  "rule": "German has nine pronouns. Use ihr for several friends, Sie for formal you, and er, sie or es for things, depending on the noun's gender.",
+  "body": "| German | English | Example |\n| --- | --- | --- |\n| ich | I | Ich lerne Deutsch. |\n| du | you (one person, casual) | Du bist lustig. |\n| er | he / it | Er kommt aus Hamburg. |\n| sie | she / it | Sie ist Lehrerin. |\n| es | it | Es regnet. |\n| wir | we | Wir gehen ins Kino. |\n| ihr | you (several people, casual) | Ihr seid super! |\n| sie | they | Sie wohnen in Köln. |\n| Sie | you (formal, one or many) | Sie sind sehr freundlich. |\n\n**Three words that look like sie**: *sie ist* is \"she\" (singular verb), *sie sind* is \"they\" (plural verb), and *Sie sind* with a capital S is the formal \"you\".\n\n**Things are he, she and it too**: the pronoun follows the noun's article.\n\n- der Tisch → **er**: *Der Tisch ist alt. Er ist alt.*\n- die Lampe → **sie**: *Die Lampe ist neu. Sie ist neu.*\n- das Sofa → **es**: *Das Sofa ist bequem. Es ist bequem.*",
+  "examples": [
+    {
+      "german": "Wir kochen gut!",
+      "english": "We cook well!"
+    },
+    {
+      "german": "Was macht ihr heute?",
+      "english": "What are you (all) doing today?"
+    },
+    {
+      "german": "Frau Schulz wohnt unten. Sie ist 78 und sehr aktiv!",
+      "english": "Frau Schulz lives downstairs. She is 78 and very active!"
+    },
+    {
+      "german": "Der Tisch ist alt. Er ist alt.",
+      "english": "The table is old. It is old."
+    },
+    {
+      "german": "Wir vermissen dich!",
+      "english": "We miss you!"
+    }
+  ],
+  "exceptions": "du is for one person; for two or more friends use ihr. Check the article: der Tisch is masculine, so it is er, not es. ich has a small i unless it starts a sentence. A girl is das Mädchen (words ending in -chen are das), so grammatically she is es, though people often say sie."
+}

@@ -1,0 +1,32 @@
+{
+  "key": "a1-05",
+  "lessonId": "a1-05",
+  "title": "The German alphabet and spelling your name",
+  "topic": "Pronunciation",
+  "tags": [
+    "alphabet",
+    "spelling",
+    "email"
+  ],
+  "rule": "German letters sound different from English: E is 'ay', I is 'ee', J is 'yot', V is 'fow' and W is 'vay'. Use B wie Berta to avoid mix-ups.",
+  "body": "**The five letters English speakers get wrong**\n\n| Letter | You want to say | Germans say |\n| --- | --- | --- |\n| E | \"ee\" | \"ay\" |\n| I | \"eye\" | \"ee\" |\n| J | \"jay\" | \"yot\" |\n| V | \"vee\" | \"fow\" (rhymes with cow) |\n| W | \"double-u\" | \"vay\" |\n\n**Useful spelling words**\n\n- **Doppel-L**, **Doppel-O**: double letters\n- **groß** and **klein**: capital and lower case\n- **Bindestrich**, **Punkt**, **ät**, **Unterstrich**: hyphen, dot, @, underscore\n- **B wie Berta**: a spelling alphabet, a name for each letter\n\nY is \"üpsilon\" and Z is \"tset\". An email address is read out letter by letter: *maya.brooks ät gmail Punkt com*.\n\nWithout a keyboard for umlauts, write **ae**, **oe**, **ue** and **ss**: Müller becomes Mueller.",
+  "examples": [
+    {
+      "german": "Wie ist Ihr Name, bitte?",
+      "english": "What's your name, please?"
+    },
+    {
+      "german": "Wie schreibt man das?",
+      "english": "How do you spell that?"
+    },
+    {
+      "german": "B wie Berta?",
+      "english": "B as in Berta?"
+    },
+    {
+      "german": "Mit Doppel-O?",
+      "english": "With a double O?"
+    }
+  ],
+  "exceptions": "Mixing up E and I turns one name into another, so practise them until they are automatic. ß has no capital letter in normal use: STRASSE is written with SS in capitals."
+}

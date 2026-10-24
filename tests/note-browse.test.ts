@@ -24,6 +24,10 @@ const note = (overrides: Partial<Note> = {}): Note => ({
   examples: [{ german: "Ich fahre mit dem Bus.", english: "I go by bus." }],
   exceptions: "Nouns add -n.",
   topic: "Cases",
+  tags: [],
+  lessonKey: null,
+  lessonNumber: null,
+  moduleNumber: null,
   isSystem: true,
   addedAt: "2026-10-10T10:00:00Z",
   updatedAt: "2026-10-10T10:00:00Z",
@@ -91,10 +95,19 @@ describe("URL choices", () => {
       query: "dative",
       kind: "personal",
       topic: "Cases",
+      module: "all",
+      lesson: "all",
       date: "7",
       sort: "title",
     });
     expect(parseNoteBrowse({ type: "x", topic: "Food", date: "99", sort: "up" })).toEqual(NO_NOTE_BROWSE);
+  });
+
+  it("reads module and lesson choices and ignores bad ones", () => {
+    const browse = parseNoteBrowse({ module: "3", lesson: "a1-e1" });
+    expect(browse).toMatchObject({ module: "3", lesson: "a1-e1" });
+    expect(noteBrowseParams(browse)).toMatchObject({ module: "3", lesson: "a1-e1" });
+    expect(parseNoteBrowse({ module: "12", lesson: "a2-01" })).toMatchObject({ module: "all", lesson: "all" });
   });
 
   it("opens the personal notes for an old My notes link", () => {

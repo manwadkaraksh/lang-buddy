@@ -1,0 +1,36 @@
+{
+  "key": "a1-28",
+  "lessonId": "a1-28",
+  "title": "Conjugation of möchten (would like to)",
+  "topic": "Verbs",
+  "tags": [
+    "möchten",
+    "modal verbs",
+    "politeness"
+  ],
+  "rule": "möchten is a modal verb: ich möchte, du möchtest, er möchte. With an action, the second verb goes to the end: Ich möchte einen Kaffee trinken.",
+  "body": "| | Present |\n| --- | --- |\n| ich | möchte |\n| du | möchtest |\n| er/sie/es | möchte |\n| wir | möchten |\n| ihr | möchtet |\n| sie/Sie | möchten |\n\n**Two ways to use it**\n\n1. With a thing (accusative): *Ich möchte einen Tee.*\n2. With an action: the second verb goes to the **end**, in the infinitive: *Ich möchte einen Kaffee trinken.*\n\n| Chair 1 | Chair 2 | Middle | End |\n| --- | --- | --- | --- |\n| Ich | möchte | einen Kaffee | trinken. |\n| Wir | möchten | morgen ins Kino | gehen. |\n\n**Three levels of wanting**\n\n- **Ich will einen Kaffee.** Direct, can sound demanding: fine with friends\n- **Ich möchte einen Kaffee.** Polite: shops, restaurants, everywhere\n- **Ich hätte gern einen Kaffee.** Extra polite: cafés and bakeries\n\nSuper-useful: *Ich möchte zahlen.* (I'd like to pay) · *Ich möchte einen Termin machen.* · *Ich möchte das zurückgeben.* · *Möchten Sie etwas trinken?*",
+  "examples": [
+    {
+      "german": "Ich möchte zwei Kugeln, bitte.",
+      "english": "I'd like two scoops, please."
+    },
+    {
+      "german": "Was möchtest du?",
+      "english": "What would you like?"
+    },
+    {
+      "german": "Ich möchte nur einen Kaffee trinken.",
+      "english": "I only want to drink a coffee."
+    },
+    {
+      "german": "Möchten Sie etwas trinken?",
+      "english": "Would you like something to drink?"
+    },
+    {
+      "german": "Ich möchte zahlen.",
+      "english": "I'd like to pay."
+    }
+  ],
+  "exceptions": "er möchte has no -t; er möchtet does not exist. The second verb goes to the end: Ich möchte einen Kaffee trinken, not Ich möchte trinken einen Kaffee. Ich will is fine among friends but sounds like a toddler to a waiter: say Ich möchte or Ich hätte gern."
+}

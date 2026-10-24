@@ -1,0 +1,36 @@
+{
+  "key": "a1-43",
+  "lessonId": "a1-43",
+  "title": "Calling in sick: body, illness and können",
+  "topic": "Verbs",
+  "tags": [
+    "health",
+    "body parts",
+    "können"
+  ],
+  "rule": "Say what hurts with Ich habe Kopfschmerzen or Mein Kopf tut weh, and use können: Ich kann heute nicht kommen. krank goes with sein: Ich bin krank.",
+  "body": "**The body (with articles!)**\n\n| der | die | das |\n| --- | --- | --- |\n| der Kopf (head) | die Hand (hand) | das Auge (eye) |\n| der Hals (throat, neck) | die Nase (nose) | das Ohr (ear) |\n| der Bauch (belly) | die Schulter (shoulder) | das Bein (leg) |\n| der Rücken (back) | | das Knie (knee) |\n| der Zahn (tooth) | | |\n\n**Three ways to say what is wrong**\n\n1. A -schmerzen compound: *Ich habe Kopfschmerzen.*\n2. **wehtun**: *Mein Kopf tut weh. Meine Beine tun weh.*\n3. haben + illness: *Ich habe Fieber / Husten / Schnupfen.*\n\n| | Present of können (can) |\n| --- | --- |\n| ich | kann |\n| du | kannst |\n| er/sie/es | kann |\n| wir | können |\n| ihr | könnt |\n| sie/Sie | können |\n\nWith a modal verb the main verb goes to the end: *Ich kann heute nicht kommen.*\n\n**Sick leave in Germany**: call or message before work starts. From day 4 you usually need a doctor's note (**die Krankmeldung**), which since 2023 usually goes in electronically. Sick days are not holiday days. Wish someone **Gute Besserung!**",
+  "examples": [
+    {
+      "german": "Ich bin krank.",
+      "english": "I'm ill."
+    },
+    {
+      "german": "Ich habe Fieber und Halsschmerzen.",
+      "english": "I have a fever and a sore throat."
+    },
+    {
+      "german": "Mein Kopf tut weh.",
+      "english": "My head hurts."
+    },
+    {
+      "german": "Ich kann heute nicht zur Arbeit kommen.",
+      "english": "I can't come to work today."
+    },
+    {
+      "german": "Gute Besserung!",
+      "english": "Get well soon!"
+    }
+  ],
+  "exceptions": "krank is an adjective, so it goes with sein: Ich bin krank, not Ich habe krank. Mir ist schlecht means you feel sick; Ich bin schlecht does not. Say Kopfschmerzen, in the plural, not Kopfschmerz. With a modal verb the main verb goes to the end."
+}

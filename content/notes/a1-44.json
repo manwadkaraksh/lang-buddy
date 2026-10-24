@@ -1,0 +1,36 @@
+{
+  "key": "a1-44",
+  "lessonId": "a1-44",
+  "title": "The Perfekt, part 1: haben + participle",
+  "topic": "Verbs",
+  "tags": [
+    "Perfekt",
+    "past tense",
+    "regular verbs"
+  ],
+  "rule": "The Perfekt is the spoken past: haben in position 2 and a participle at the end. Regular participles are ge- + stem + -t: Ich habe Pizza gekocht.",
+  "body": "| Person | Helper | Example |\n| --- | --- | --- |\n| ich | habe | Ich habe Pizza gekocht. |\n| du | hast | Du hast lange geschlafen. |\n| er / sie / es | hat | Jonas hat Bier gekauft. |\n| wir | haben | Wir haben Karten gespielt. |\n| ihr | habt | Ihr habt Deutsch gelernt. |\n| sie / Sie | haben | Sie haben viel gearbeitet. |\n\n**The sentence bracket**: the helper is the verb in position 2 and the participle goes to the end. In questions the helper moves: *Hast du Brot gekauft? Was hast du gekauft?* After a time word the helper is still second: *Gestern habe ich Brot gekauft.*\n\n**Regular participles: ge- + stem + -t**\n\n| Infinitive | Stem | Participle |\n| --- | --- | --- |\n| machen | mach | gemacht |\n| kaufen | kauf | gekauft |\n| spielen | spiel | gespielt |\n| hören | hör | gehört |\n| kochen | koch | gekocht |\n| lernen | lern | gelernt |\n| wohnen | wohn | gewohnt |\n\nStems ending in -t or -d add an e: **arbeiten → gearbeitet**. Some participles end in -en (*Hast du schon gegessen?*): you meet them in the next lesson.",
+  "examples": [
+    {
+      "german": "Was hast du am Wochenende gemacht?",
+      "english": "What did you do at the weekend?"
+    },
+    {
+      "german": "Ich habe Pizza gekocht.",
+      "english": "I cooked pizza."
+    },
+    {
+      "german": "Wir haben Musik gehört und Karten gespielt.",
+      "english": "We listened to music and played cards."
+    },
+    {
+      "german": "Jonas hat natürlich gewonnen.",
+      "english": "Jonas won, of course."
+    },
+    {
+      "german": "Gestern habe ich Brot gekauft.",
+      "english": "Yesterday I bought bread."
+    }
+  ],
+  "exceptions": "The participle goes to the end: Ich habe Brot gekauft, not Ich habe gekauft Brot. The helper stays in position 2 even after a time word: Gestern habe ich Brot gekauft, not Gestern ich habe. Stems ending in -t or -d add an e: gearbeitet. In southern Germany, Austria and Switzerland the Perfekt is used even more than in the north."
+}

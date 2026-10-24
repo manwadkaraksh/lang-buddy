@@ -1,0 +1,36 @@
+{
+  "key": "a1-24",
+  "lessonId": "a1-24",
+  "title": "Possessives: mein, dein, sein, ihr, unser, euer",
+  "topic": "Articles",
+  "tags": [
+    "possessives",
+    "my and your",
+    "articles"
+  ],
+  "rule": "The owner decides the word (mein, dein, sein, ihr ...) and the thing decides the ending, just like ein: no ending for der- and das-nouns, -e for die-nouns and plurals.",
+  "body": "| Person | Possessive | English |\n| --- | --- | --- |\n| ich | mein | my |\n| du | dein | your (casual) |\n| er / es | sein | his / its |\n| sie | ihr | her |\n| wir | unser | our |\n| ihr | euer | your (plural, casual) |\n| sie | ihr | their |\n| Sie | Ihr | your (formal) |\n\n**The ending rule**\n\n| | der / das | die / plural |\n| --- | --- | --- |\n| ein / kein | ein Schlüssel, ein Handy | eine Tasche, keine Schuhe |\n| my | mein Schlüssel, mein Handy | meine Tasche, meine Schuhe |\n| your | dein Schlüssel, dein Handy | deine Tasche, deine Schuhe |\n| his | sein Schlüssel, sein Handy | seine Tasche, seine Schuhe |\n| her | ihr Schlüssel, ihr Handy | ihre Tasche, ihre Schuhe |\n| our | unser Schlüssel, unser Handy | unsere Tasche, unsere Schuhe |\n\n**Possession with -s**: Germans add -s with no apostrophe: *Lenas Jacke*. Names ending in s take only an apostrophe: *Jonas' Handy*.",
+  "examples": [
+    {
+      "german": "Ist das dein Handy?",
+      "english": "Is that your phone?"
+    },
+    {
+      "german": "Nein, das ist sein Handy. Alis Handy.",
+      "english": "No, that's his phone. Ali's phone."
+    },
+    {
+      "german": "Ist das deine Jacke?",
+      "english": "Is that your jacket?"
+    },
+    {
+      "german": "Das sind unsere Pizzakartons.",
+      "english": "Those are our pizza boxes."
+    },
+    {
+      "german": "Wo ist meine Brille?",
+      "english": "Where are my glasses?"
+    }
+  ],
+  "exceptions": "The ending depends on the thing, not the owner: Jacke is die, so seine Jacke whoever owns it. Look at the owner for sein or ihr: a man owns it, sein Fahrrad; a woman owns it, ihr Fahrrad. euer drops an e before an ending: euer Auto, but eure Wohnung. Formal Ihr is written with a capital I."
+}

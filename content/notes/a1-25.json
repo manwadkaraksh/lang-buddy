@@ -1,0 +1,36 @@
+{
+  "key": "a1-25",
+  "lessonId": "a1-25",
+  "title": "Family words and talking about your family",
+  "topic": "Phrases",
+  "tags": [
+    "family",
+    "vocabulary",
+    "plurals"
+  ],
+  "rule": "Learn family words with their article and plural: der Bruder – die Brüder, die Schwester – die Schwestern. Eltern and Geschwister are always plural.",
+  "body": "| Male | Female | Group |\n| --- | --- | --- |\n| der Vater (Papa) | die Mutter (Mama) | die Eltern |\n| der Bruder | die Schwester | die Geschwister |\n| der Sohn | die Tochter | die Kinder |\n| der Opa | die Oma | die Großeltern |\n| der Enkel | die Enkelin | die Enkelkinder |\n| der Onkel | die Tante | |\n| der Cousin | die Cousine | |\n| der Mann | die Frau | |\n| der Partner | die Partnerin | |\n\n**Handy patterns**\n\n- *Ich habe einen Bruder / eine Schwester.* (I have a brother / sister)\n- *Ich habe zwei Brüder.* (two brothers)\n- *Ich bin Einzelkind.* (I'm an only child)\n- *Ich bin verheiratet / ledig.* (I'm married / single)\n- *Meine Eltern sind geschieden.* (My parents are divorced)\n\nPlurals to know: **Brüder**, **Schwestern**, **Söhne**, **Töchter**, **Kinder**. Parents-in-law are **Schwiegereltern**, and you can stack the word: Schwiegermutter, Schwiegersohn, Schwiegertochter.",
+  "examples": [
+    {
+      "german": "Ich habe eine Schwester.",
+      "english": "I have a sister."
+    },
+    {
+      "german": "Meine Eltern wohnen in Leeds.",
+      "english": "My parents live in Leeds."
+    },
+    {
+      "german": "Mein Vater ist Lehrer, meine Mutter ist Ärztin.",
+      "english": "My father is a teacher, my mother is a doctor."
+    },
+    {
+      "german": "Haben Sie Geschwister?",
+      "english": "Do you have siblings? (formal)"
+    },
+    {
+      "german": "Ich bin Einzelkind.",
+      "english": "I'm an only child."
+    }
+  ],
+  "exceptions": "Eltern is always plural: Meine Eltern sind in Leeds, never ist. Geschwister has no everyday singular: say eine Schwester or einen Bruder. meine Frau means my wife, so introduce a neighbour as Das ist Frau Schulz."
+}

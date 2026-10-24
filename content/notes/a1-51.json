@@ -1,0 +1,36 @@
+{
+  "key": "a1-51",
+  "lessonId": "a1-51",
+  "title": "Writing an invitation and answering it",
+  "topic": "Phrases",
+  "tags": [
+    "invitations",
+    "letters",
+    "formal and informal"
+  ],
+  "rule": "A short A1 letter has four parts: greeting (Liebe Lena, / Sehr geehrte Frau Schulz,), reason, details (when, where, what) and closing (Liebe Grüße / Mit freundlichen Grüßen).",
+  "body": "**The four parts**\n\n1. **Greeting**: *Liebe Lena,* (informal) · *Sehr geehrte Frau Schulz,* (formal)\n2. **Reason**: *Ich feiere ...*\n3. **Details**: when, where, what?\n4. **Closing**: *Liebe Grüße* (informal) · *Mit freundlichen Grüßen* (formal)\n\n**The questions every invitation answers**\n\n| Question | Example |\n| --- | --- |\n| Was? | eine Party, ein Grillfest, mein Geburtstag |\n| Wann? | am Samstag, den 14. Juni, um 19 Uhr |\n| Wo? | bei uns, in der Kastanienallee 12 |\n| Was mitbringen? | Bring bitte einen Salat mit. |\n| Antwort bis? | Bitte antworte bis Mittwoch. / Bitte antworten Sie bis ... |\n\n**Answering yes**: *Vielen Dank für die Einladung! Ich komme gern.* · *Soll ich etwas mitbringen?* · *Ich freue mich!*\n\n**Answering no**: *Vielen Dank für die Einladung, aber ich kann leider nicht kommen.* · *Ich habe am Samstag schon einen Termin.* · *Ich wünsche euch viel Spaß!*",
+  "examples": [
+    {
+      "german": "Liebe Lena, am Samstag machen Jonas und ich eine Einweihungsparty.",
+      "english": "Dear Lena, on Saturday Jonas and I are having a housewarming party."
+    },
+    {
+      "german": "Hast du Lust zu kommen?",
+      "english": "Do you feel like coming?"
+    },
+    {
+      "german": "Bitte antworte bis Mittwoch.",
+      "english": "Please reply by Wednesday."
+    },
+    {
+      "german": "Vielen Dank für die Einladung! Ich komme gern.",
+      "english": "Thank you for the invitation! I'd love to come."
+    },
+    {
+      "german": "Ich lade dich zu meinem Geburtstag ein.",
+      "english": "I'm inviting you to my birthday."
+    }
+  ],
+  "exceptions": "Match the greeting to the person: Liebe Lena, Lieber Jonas, Sehr geehrte Frau Schulz, Sehr geehrter Herr Becker. After the comma the next line starts with a small letter (Liebe Lena, am Samstag ...) unless it is a noun or Sie. Write dates as den 14. Juni: the dot makes it an ordinal (der vierzehnte). Never wish someone a happy birthday before the day: it is considered bad luck."
+}

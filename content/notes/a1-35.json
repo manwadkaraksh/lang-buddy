@@ -1,0 +1,36 @@
+{
+  "key": "a1-35",
+  "lessonId": "a1-35",
+  "title": "Possessives in the dative: meinem, meiner, meinen",
+  "topic": "Cases",
+  "tags": [
+    "dative",
+    "possessives",
+    "with and at"
+  ],
+  "rule": "In the dative a possessive ends in -em for der- and das-nouns, -er for die-nouns and -en for plurals (with -n on the noun): mit meinem Freund, bei meiner Tante.",
+  "body": "| | Nominative | Dative |\n| --- | --- | --- |\n| masculine | mein Bruder | meinem Bruder |\n| feminine | meine Mutter | meiner Mutter |\n| neuter | mein Kind | meinem Kind |\n| plural | meine Freunde | meinen Freunden |\n\n**Every possessive, same endings**\n\n| | masc. / neut. | fem. | plural |\n| --- | --- | --- | --- |\n| my | meinem | meiner | meinen |\n| your | deinem | deiner | deinen |\n| his | seinem | seiner | seinen |\n| her | ihrem | ihrer | ihren |\n| our | unserem | unserer | unseren |\n| your (pl.) | eurem | eurer | euren |\n| your (formal) | Ihrem | Ihrer | Ihren |\n\n**When you need it**: who with (*mit meinem Freund*), at whose place (*bei meiner Tante*), from whom (*von meinen Eltern*), to whom (*Ich schreibe meiner Schwester eine Nachricht.*), helping (*Er hilft seinem Vater.*)",
+  "examples": [
+    {
+      "german": "Ich war mit meiner Freundin im Museum.",
+      "english": "I was at the museum with my friend."
+    },
+    {
+      "german": "Ich war bei meinen Eltern in München.",
+      "english": "I was at my parents' in Munich."
+    },
+    {
+      "german": "Ich habe meiner Mutter beim Umzug geholfen.",
+      "english": "I helped my mother with the move."
+    },
+    {
+      "german": "Das Paket ist von meinen Eltern.",
+      "english": "The parcel is from my parents."
+    },
+    {
+      "german": "Er hilft seinem Vater.",
+      "english": "He helps his father."
+    }
+  ],
+  "exceptions": "mit always takes the dative: mit meinem Freund, mit meiner Freundin. Plural dative nouns add -n unless they already end in -n or -s: mit meinen Freunden. bei plus a person means at their place (bei meiner Oma), while zu means going to them (Ich fahre zu meiner Oma). bei uns means where we live, or in our country."
+}

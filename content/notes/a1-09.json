@@ -1,0 +1,36 @@
+{
+  "key": "a1-09",
+  "lessonId": "a1-09",
+  "title": "Word order: the verb comes second",
+  "topic": "Word order",
+  "tags": [
+    "word order",
+    "statements",
+    "conjunctions"
+  ],
+  "rule": "In a German statement the verb is always the second idea. Whatever starts the sentence, the verb comes next: Heute gehe ich ins Kino.",
+  "body": "Think of the sentence as chairs: the verb always sits in **chair 2**. Chair 1 can be anything.\n\n| Chair 1 | Chair 2 (verb) | The rest |\n| --- | --- | --- |\n| Ich | gehe | heute ins Kino. |\n| Heute | gehe | ich ins Kino. |\n| Ins Kino | gehe | ich heute. |\n\n**What can go in chair 1?**\n\n- The subject: *Maya wohnt in Berlin.*\n- A time: *Am Montag arbeite ich.*\n- A place: *In Berlin gibt es viele Spätis.*\n- An object: *Pizza esse ich gern.*\n\nChair 1 is one **idea**, not one word: *Am Sonntagmorgen um zehn Uhr gehe ich laufen.* Germans love to put the time first.\n\n**Free words**: **und**, **aber**, **oder**, **denn** and **sondern** sit in \"chair zero\" and do not count.",
+  "examples": [
+    {
+      "german": "Heute koche ich Pasta.",
+      "english": "Today I'm cooking pasta."
+    },
+    {
+      "german": "Morgen gehe ich ins Museum.",
+      "english": "Tomorrow I'm going to the museum."
+    },
+    {
+      "german": "Am Montag arbeite ich.",
+      "english": "On Monday I work."
+    },
+    {
+      "german": "Pizza esse ich gern.",
+      "english": "I like eating pizza."
+    },
+    {
+      "german": "Ich bin müde, aber ich gehe zur Party.",
+      "english": "I'm tired, but I'm going to the party."
+    }
+  ],
+  "exceptions": "Do not say Heute ich gehe: after a time word the verb comes next and the subject moves behind it. After aber, und, oder, denn and sondern the order does not change: aber ich gehe zur Party, not aber gehe ich."
+}

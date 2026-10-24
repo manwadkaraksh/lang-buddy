@@ -1,0 +1,32 @@
+{
+  "key": "a1-23",
+  "lessonId": "a1-23",
+  "title": "Everyday time: halb, Viertel and the halb trap",
+  "topic": "Numbers & time",
+  "tags": [
+    "time",
+    "halb",
+    "punctuality"
+  ],
+  "rule": "halb looks forward to the next hour: halb acht is 7:30, not 8:30. Viertel nach is quarter past and Viertel vor is quarter to.",
+  "body": "| Time | German |\n| --- | --- |\n| 3:00 | drei (Uhr) |\n| 3:05 | fünf nach drei |\n| 3:10 | zehn nach drei |\n| 3:15 | Viertel nach drei |\n| 3:20 | zwanzig nach drei |\n| 3:25 | fünf vor halb vier |\n| 3:30 | halb vier |\n| 3:35 | fünf nach halb vier |\n| 3:40 | zwanzig vor vier |\n| 3:45 | Viertel vor vier |\n| 3:55 | fünf vor vier |\n\n**The halb rule**: halb means \"half on the way to\" the next hour. Picture a glass half full of the hour that is coming: *halb vier* is 3:30.\n\n**Friendly extras**\n\n- **kurz nach drei** (just after three), **kurz vor vier** (just before four)\n- **gleich** (in a moment), **pünktlich** (on time), **zu spät** (too late)\n- **morgens**, **mittags**, **nachmittags**, **abends**, **nachts**: in the morning, at midday, in the afternoon, in the evening, at night\n\nMake plans with **Treffen wir uns ...?** (Shall we meet ...?)",
+  "examples": [
+    {
+      "german": "Treffen wir uns morgen um halb acht am Kino?",
+      "english": "Shall we meet at the cinema tomorrow at half past seven?"
+    },
+    {
+      "german": "Halb acht ist sieben Uhr dreißig!",
+      "english": "Halb acht is 7:30!"
+    },
+    {
+      "german": "Ich komme um halb sechs.",
+      "english": "I'll come at half past five."
+    },
+    {
+      "german": "Es ist fast halb neun!",
+      "english": "It's almost half past eight!"
+    }
+  ],
+  "exceptions": "halb acht is 7:30, never 8:30. fünf vor halb vier is 3:25, but fünf vor vier is 3:55. Germans value Pünktlichkeit: five minutes late is fine to text about, fifteen needs an apology (Entschuldigung, ich bin zu spät). At university a lecture listed as 10 c.t. really starts at 10:15."
+}

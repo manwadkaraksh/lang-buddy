@@ -1,0 +1,36 @@
+{
+  "key": "a1-65",
+  "lessonId": "a1-65",
+  "title": "Train tickets, platforms and delays",
+  "topic": "Phrases",
+  "tags": [
+    "trains",
+    "tickets",
+    "delays"
+  ],
+  "rule": "Buy a ticket with Zweimal nach München, bitte. and answer Einfach oder hin und zurück? Travel verbs are separable: Der Zug fährt um 9 Uhr ab, Wir kommen um 13 Uhr an.",
+  "body": "**At the ticket counter or machine**\n\n| German | English |\n| --- | --- |\n| eine Fahrkarte / ein Ticket nach ... | a ticket to ... |\n| einfach / hin und zurück | single / return |\n| erste / zweite Klasse | first / second class |\n| die Sitzplatzreservierung | seat reservation |\n| am Fenster / am Gang | by the window / on the aisle |\n| die BahnCard | railcard (discount card) |\n| das Deutschlandticket | monthly ticket for local and regional transport |\n\n**At the station**: der **Hauptbahnhof** (Hbf), das **Gleis** (platform), die **Abfahrt** / **Ankunft**, die **Verspätung** (delay), **fällt aus** (is cancelled), **Gleiswechsel** (platform change), der **Wagen** (carriage).\n\n**Separable travel verbs**: *abfahren* (Der Zug fährt um 9 Uhr ab.), *ankommen* (Wir kommen um 13 Uhr an.), *umsteigen* (Sie steigen in Kassel um.), *einsteigen* (Wir steigen in Wagen 7 ein.), *aussteigen* (Ich steige in München aus.), and the command *Bitte einsteigen!*\n\n**um, ab and von ... nach**: *um 9:04* (at), *von Gleis 12* (from), *von Berlin nach München*, *ab Montag* (from Monday on).",
+  "examples": [
+    {
+      "german": "Zweimal nach München, bitte.",
+      "english": "Two to Munich, please."
+    },
+    {
+      "german": "Einfach oder hin und zurück?",
+      "english": "Single or return?"
+    },
+    {
+      "german": "Muss ich umsteigen?",
+      "english": "Do I have to change?"
+    },
+    {
+      "german": "Von welchem Gleis fährt der Zug ab?",
+      "english": "Which platform does the train leave from?"
+    },
+    {
+      "german": "Ich habe meinen Anschluss verpasst.",
+      "english": "I've missed my connection."
+    }
+  ],
+  "exceptions": "A separable prefix goes to the end: Wir kommen um 13 Uhr an, not Wir ankommen. Movement verbs use sein in the Perfekt: Der Zug ist abgefahren, not hat abgefahren. von takes the dative, so say von welchem Gleis. Delays can mean compensation (Fahrgastrechte)."
+}

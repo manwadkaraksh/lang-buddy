@@ -1,0 +1,36 @@
+{
+  "key": "a1-58",
+  "lessonId": "a1-58",
+  "title": "Phone calls: answering, spelling and leaving a message",
+  "topic": "Phrases",
+  "tags": [
+    "phone",
+    "spelling alphabet",
+    "messages"
+  ],
+  "rule": "Answer with your surname or Hier spricht ..., spell your name with the spelling alphabet (B wie Berta) and say goodbye with Auf Wiederhören. anrufen takes the accusative.",
+  "body": "**Starting a call**\n\n| German | English |\n| --- | --- |\n| Schulz. / Hier ist ... / ... am Apparat | ... speaking |\n| Hier spricht Maya Brooks. | This is Maya Brooks speaking. |\n| Ich rufe an wegen ... | I'm calling about ... |\n| Kann ich bitte mit Frau ... sprechen? | Can I speak to Ms ..., please? |\n\n**When things go wrong**: *Wie bitte?* · *Können Sie das bitte wiederholen?* · *Können Sie bitte langsamer sprechen?* · *Die Verbindung ist schlecht.* · *Ich habe mich verwählt.* · *Sie ist gerade nicht da.*\n\n**Messages**: *Kann ich eine Nachricht hinterlassen?* · *Kann sie mich zurückrufen?* · *Meine Nummer ist ...* · *Einen Moment, bitte. Bleiben Sie dran.*\n\n**anrufen** takes the accusative, with no preposition: *Ich rufe dich morgen an. Ruf mich an!* The Perfekt has ge- in the middle: *Ich habe Herrn Becker angerufen.*\n\n**The spelling alphabet**\n\n| Letter | Name | Letter | Name |\n| --- | --- | --- | --- |\n| A | Anton | N | Nordpol |\n| B | Berta | O | Otto |\n| C | Cäsar | P | Paula |\n| D | Dora | Q | Quelle |\n| E | Emil | R | Richard |\n| F | Friedrich | S | Samuel |\n| G | Gustav | T | Theodor |\n| H | Heinrich | U | Ulrich |\n| I | Ida | V | Viktor |\n| J | Julius | W | Wilhelm |\n| K | Kaufmann | X | Xanthippe |\n| L | Ludwig | Y | Ypsilon |\n| M | Martha | Z | Zacharias |",
+  "examples": [
+    {
+      "german": "Hier spricht Maya Brooks.",
+      "english": "This is Maya Brooks speaking."
+    },
+    {
+      "german": "Mein Internet funktioniert nicht.",
+      "english": "My internet doesn't work."
+    },
+    {
+      "german": "Können Sie das bitte wiederholen? Etwas langsamer?",
+      "english": "Could you repeat that, please? A bit slower?"
+    },
+    {
+      "german": "Kann ich eine Nachricht hinterlassen?",
+      "english": "Can I leave a message?"
+    },
+    {
+      "german": "Ich rufe dich morgen an.",
+      "english": "I'll call you tomorrow."
+    }
+  ],
+  "exceptions": "On the phone say Auf Wiederhören, not Auf Wiedersehen: you hear each other again, you do not see each other. anrufen takes the accusative: Ich rufe dich an, not Ich rufe dir an. Germans answer with their surname, so a crisp 'Schulz.' is not a telling-off."
+}

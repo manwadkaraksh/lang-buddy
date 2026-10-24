@@ -1,0 +1,32 @@
+{
+  "key": "a1-01",
+  "lessonId": "a1-01",
+  "title": "Greetings and goodbyes: Moin, Guten Tag, Servus",
+  "topic": "Phrases",
+  "tags": [
+    "greetings",
+    "goodbyes",
+    "regional German"
+  ],
+  "rule": "Pick a greeting by time of day and place: Guten Morgen, Guten Tag, Guten Abend, or Moin and Servus by region. Gute Nacht is only a goodbye.",
+  "body": "**By time of day**\n\n- **Guten Morgen**: until about 11 am (often shortened to *Morgen!*)\n- **Guten Tag**: about 11 am to 6 pm; a little formal, for shops, offices and phone calls\n- **Guten Abend**: from about 6 pm, when you arrive somewhere\n- **Hallo**: safe everywhere, at any time\n\n**By region**\n\n- **Moin**: north Germany, at any hour (even midnight)\n- **Servus** and **Grüß Gott**: south Germany and Austria\n- **Grüezi**: Switzerland\n\n**Saying goodbye**\n\n- **Auf Wiedersehen**: strangers, shops, offices\n- **Auf Wiederhören**: on the phone (you hear them again, not see them)\n- **Tschüss**: the everyday goodbye\n- **Ciao**: friends\n- **Bis später**, **Bis morgen**, **Bis bald**: see you later, tomorrow, soon\n- **Schönen Tag noch** and **Schönen Abend noch**: when leaving a shop or a friend",
+  "examples": [
+    {
+      "german": "Moin! Gut geschlafen?",
+      "english": "Hi! Did you sleep well?"
+    },
+    {
+      "german": "Servus, Maya!",
+      "english": "Hi, Maya!"
+    },
+    {
+      "german": "Tschüss, bis morgen!",
+      "english": "Bye, see you tomorrow!"
+    },
+    {
+      "german": "Schönen Abend noch!",
+      "english": "Have a nice evening!"
+    }
+  ],
+  "exceptions": "Gute Nacht is only for when someone is going to bed. It is a goodbye, never a hello. Guten Morgen at 4 pm sounds odd, so switch to Hallo or Guten Tag if you are unsure."
+}

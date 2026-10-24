@@ -1,0 +1,36 @@
+{
+  "key": "a1-61",
+  "lessonId": "a1-61",
+  "title": "Filling in a form: fields and compound nouns",
+  "topic": "Phrases",
+  "tags": [
+    "forms",
+    "compound nouns",
+    "personal details"
+  ],
+  "rule": "Read compound nouns from the end: Geburtsdatum is a kind of Datum, so it is das Geburtsdatum. German dates go day.month.year: 03.11.1998.",
+  "body": "| Field | Means | Maya writes |\n| --- | --- | --- |\n| Nachname | surname | Brooks |\n| Vorname | first name | Maya |\n| Geburtsdatum | date of birth | 03.11.1998 |\n| Geburtsort | place of birth | Leeds |\n| Staatsangehörigkeit | nationality | britisch |\n| Straße, Hausnummer | street, number | Kastanienallee 12 |\n| PLZ, Wohnort | postcode, town | 10435 Berlin |\n| Familienstand | marital status | ledig |\n| Beruf | job | Designerin |\n| Unterschrift | signature | Maya Brooks |\n\n**Familienstand**: **ledig** (single), **verheiratet** (married), **geschieden** (divorced), **verwitwet** (widowed), **in einer Partnerschaft**.\n\n**Compound nouns**: *Geburts + datum*, *Post + leit + zahl*, *Familien + stand*. The gender comes from the last word: *das Datum → das Geburtsdatum*.\n\n**Form instructions**: *Bitte in Druckbuchstaben ausfüllen.* · *Zutreffendes ankreuzen.* · *Pflichtfeld (*)* · *Ort, Datum, Unterschrift.*",
+  "examples": [
+    {
+      "german": "Füllen Sie bitte das Formular aus.",
+      "english": "Please fill in the form."
+    },
+    {
+      "german": "Wo muss ich unterschreiben?",
+      "english": "Where do I have to sign?"
+    },
+    {
+      "german": "Nachname: Brooks. Vorname: Maya.",
+      "english": "Surname: Brooks. First name: Maya."
+    },
+    {
+      "german": "Familienstand: ledig.",
+      "english": "Marital status: single."
+    },
+    {
+      "german": "Was bedeutet \"Staatsangehörigkeit\"?",
+      "english": "What does \"Staatsangehörigkeit\" mean?"
+    }
+  ],
+  "exceptions": "On forms Name means surname; your first name goes under Vorname. German dates start with the day: 03.11.1998, not 1998.11.03. The last word of a compound decides the article: das Geburtsdatum, because it is das Datum. Nationality is an adjective: britisch, deutsch, indisch, amerikanisch."
+}

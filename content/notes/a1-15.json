@@ -1,0 +1,36 @@
+{
+  "key": "a1-15",
+  "lessonId": "a1-15",
+  "title": "Conjugation of fahren (verbs that change their vowel)",
+  "topic": "Verbs",
+  "tags": [
+    "stem-changing verbs",
+    "irregular verbs",
+    "present tense"
+  ],
+  "rule": "Some very common verbs change their vowel for du and er/sie/es: fahren fährt, sprechen spricht, lesen liest. Wir, ihr and sie/Sie stay regular.",
+  "body": "**Group 1: a → ä**\n\n| | Present |\n| --- | --- |\n| ich | fahre |\n| du | fährst |\n| er/sie/es | fährt |\n| wir | fahren |\n| ihr | fahrt |\n| sie/Sie | fahren |\n\nAlso **schlafen** (du schläfst) and **tragen**, **waschen**, **laufen**.\n\n**Group 2: e → i**: *sprechen* (du sprichst, er spricht), *essen* (du isst, er isst), *nehmen* (du nimmst, er nimmt), *helfen*, *geben*, *treffen*, *vergessen*.\n\n**Group 3: e → ie**: *lesen* (du liest, er liest), *sehen* (du siehst, er sieht).\n\n**The odd one out: wissen** (to know a fact): ich weiß, du weißt, er/sie/es weiß, wir wissen, ihr wisst, sie/Sie wissen. *Ich weiß nicht.* means \"I don't know.\"\n\nIf wheels or rails are involved, Germans **fahren**.",
+  "examples": [
+    {
+      "german": "Was nimmst du?",
+      "english": "What are you having?"
+    },
+    {
+      "german": "Ich nehme einen Döner.",
+      "english": "I'll have a doner kebab."
+    },
+    {
+      "german": "Lena isst nie Fleisch.",
+      "english": "Lena never eats meat."
+    },
+    {
+      "german": "Herr Öztürk spricht Türkisch, Deutsch und Kurdisch!",
+      "english": "Herr Öztürk speaks Turkish, German and Kurdish!"
+    },
+    {
+      "german": "Er fährt jeden Tag mit dem Fahrrad zur Arbeit.",
+      "english": "He rides his bike to work every day."
+    }
+  ],
+  "exceptions": "Only du and er/sie/es change: wir fahren is correct (Fähren are boats). It is du isst, with a double s. nehmen also changes its consonants: du nimmst, er nimmt. wissen has no ending for ich and er: ich weiß, er weiß."
+}

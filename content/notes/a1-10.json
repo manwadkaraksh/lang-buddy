@@ -1,0 +1,36 @@
+{
+  "key": "a1-10",
+  "lessonId": "a1-10",
+  "title": "Questions: yes/no and W-questions",
+  "topic": "Word order",
+  "tags": [
+    "questions",
+    "question words",
+    "word order"
+  ],
+  "rule": "For a yes/no question put the verb first: Wohnst du allein? For a W-question put the question word first and the verb second: Wo wohnst du?",
+  "body": "**Yes/no questions**: the verb jumps to the front.\n\n| Statement | Question |\n| --- | --- |\n| Du wohnst allein. | Wohnst du allein? |\n| Sie sprechen Englisch. | Sprechen Sie Englisch? |\n| Jonas kocht heute. | Kocht Jonas heute? |\n\n**W-questions**: question word first, verb second.\n\n| W-word | English | Example |\n| --- | --- | --- |\n| Wer? | Who? | Wer ist das? |\n| Was? | What? | Was machst du? |\n| Wo? | Where (at)? | Wo wohnst du? |\n| Woher? | Where from? | Woher kommst du? |\n| Wohin? | Where to? | Wohin gehst du? |\n| Wann? | When? | Wann kommst du? |\n| Wie? | How? | Wie heißt du? |\n| Warum? | Why? | Warum lernst du Deutsch? |\n| Wie viel? | How much? | Wie viel kostet das? |\n\nYour voice goes up at the end of a yes/no question. Add **oder?** to a statement, like English \"right?\": *Du kommst aus England, oder?*",
+  "examples": [
+    {
+      "german": "Wohnst du allein?",
+      "english": "Do you live alone?"
+    },
+    {
+      "german": "Wo wohnst du?",
+      "english": "Where do you live?"
+    },
+    {
+      "german": "Wohin gehst du heute Abend?",
+      "english": "Where are you going tonight?"
+    },
+    {
+      "german": "Wann fährt der Bus?",
+      "english": "When does the bus leave?"
+    },
+    {
+      "german": "Du kommst aus England, oder?",
+      "english": "You're from England, right?"
+    }
+  ],
+  "exceptions": "There is no German 'do': say Sprichst du Deutsch?, not Machst du sprechen Deutsch?. Wer is 'who', not 'where': Wo ist der Bahnhof? Wo is where you are; if you are moving somewhere, use wohin."
+}

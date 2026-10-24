@@ -1,0 +1,36 @@
+{
+  "key": "a1-57",
+  "lessonId": "a1-57",
+  "title": "How often: immer, oft, nie and where they go",
+  "topic": "Word order",
+  "tags": [
+    "frequency",
+    "adverbs",
+    "word order"
+  ],
+  "rule": "Frequency words go after the verb in a normal sentence (Ich trinke oft Kaffee), or in position 1 for emphasis (Manchmal trinke ich Tee). Time comes before place.",
+  "body": "**The frequency ladder**\n\n| German | English | About |\n| --- | --- | --- |\n| immer | always | 100% |\n| fast immer | almost always | 90% |\n| meistens | usually | 80% |\n| oft | often | 70% |\n| manchmal | sometimes | 40% |\n| selten | rarely | 15% |\n| fast nie | hardly ever | 5% |\n| nie | never | 0% |\n\n**Repetition phrases**: *jeden Tag / Morgen / Abend*, *jede Woche*, *jedes Jahr*, *einmal / zweimal pro Woche*, *montags, abends, morgens*.\n\n**Where does the time word go?**\n\n1. After the verb, the normal place: *Ich trinke oft Kaffee. Er kommt nie pünktlich.*\n2. In position 1 for emphasis: *Manchmal trinke ich Tee.*\n3. Time before place: *Ich gehe jeden Tag ins Büro.*\n4. In the Perfekt or with a modal the time word stays inside the bracket: *Ich habe gestern viel gearbeitet. Ich kann heute nicht kommen.*\n\n**Sequence words**: zuerst, dann / danach, später, sofort / gleich, **schon** (already), **noch nicht** (not yet), bald, jetzt.",
+  "examples": [
+    {
+      "german": "Du räumst nie die Küche auf!",
+      "english": "You never tidy the kitchen!"
+    },
+    {
+      "german": "Ich räume manchmal auf.",
+      "english": "I sometimes tidy up."
+    },
+    {
+      "german": "Ich gehe zweimal pro Woche ins Fitnessstudio.",
+      "english": "I go to the gym twice a week."
+    },
+    {
+      "german": "Montags habe ich Deutschkurs.",
+      "english": "On Mondays I have German class."
+    },
+    {
+      "german": "Bist du schon fertig? Nein, noch nicht.",
+      "english": "Are you finished already? No, not yet."
+    }
+  ],
+  "exceptions": "With the time word in position 1 the verb is second and the subject follows: Manchmal trinke ich Tee, not Manchmal ich trinke Tee. jeden Tag takes -en (the accusative): jeden Tag, jede Woche, jedes Jahr. Say montags (every Monday) or am Montag (this Monday), never am montags."
+}

@@ -1,0 +1,37 @@
+{
+  "key": "a1-12",
+  "lessonId": "a1-12",
+  "title": "sein (to be) and haben (to have)",
+  "topic": "Verbs",
+  "tags": [
+    "sein",
+    "haben",
+    "irregular verbs",
+    "present tense"
+  ],
+  "rule": "sein and haben are irregular, so learn all their forms. German says 'I have hunger' where English says 'I am hungry'.",
+  "body": "| | Present of sein (to be) | Present of haben (to have) |\n| --- | --- | --- |\n| ich | bin | habe |\n| du | bist | hast |\n| er/sie/es | ist | hat |\n| wir | sind | haben |\n| ihr | seid | habt |\n| sie/Sie | sind | haben |\n\n**Where German HAS and English IS**\n\n- Ich habe **Hunger** (I'm hungry), **Durst** (thirsty), **Angst** (scared)\n- Ich habe **es eilig** (I'm in a hurry), **recht** (right), **Geburtstag** (it's my birthday)\n\nFeelings use sein: *Ich bin müde.* So does age: *Ich bin 28.* For cold, German says *Mir ist kalt.*",
+  "examples": [
+    {
+      "german": "Ich bin müde. Und ich habe Hunger.",
+      "english": "I'm tired. And I'm hungry."
+    },
+    {
+      "german": "Du bist ein Engel.",
+      "english": "You're an angel."
+    },
+    {
+      "german": "Hast du heute Abend Zeit?",
+      "english": "Do you have time tonight?"
+    },
+    {
+      "german": "Ich habe Angst.",
+      "english": "I'm scared."
+    },
+    {
+      "german": "Mir ist kalt.",
+      "english": "I'm cold."
+    }
+  ],
+  "exceptions": "Age uses sein: Ich bin 28, not Ich habe 28 Jahre. Ich bin kalt means you are an unfriendly person; say Mir ist kalt. German HAS hunger: Ich habe Hunger, not Ich bin Hunger."
+}

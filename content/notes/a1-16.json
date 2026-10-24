@@ -1,0 +1,33 @@
+{
+  "key": "a1-16",
+  "lessonId": "a1-16",
+  "title": "Big numbers, years, rent and postcodes",
+  "topic": "Numbers & time",
+  "tags": [
+    "numbers",
+    "years",
+    "rent",
+    "postcodes"
+  ],
+  "rule": "Build big numbers in order: hundreds, thousands, then tens: 345 is dreihundertfünfundvierzig. Years up to 1999 are said in hundreds, from 2000 in thousands.",
+  "body": "| Number | German |\n| --- | --- |\n| 100 | (ein)hundert |\n| 120 | hundertzwanzig |\n| 345 | dreihundertfünfundvierzig |\n| 999 | neunhundertneunundneunzig |\n| 1.000 | (ein)tausend |\n| 1.250 | tausendzweihundertfünfzig |\n| 10.000 | zehntausend |\n| 1.000.000 | eine Million |\n\n**Years**\n\n| Year | Said |\n| --- | --- |\n| 1905 | neunzehnhundertfünf |\n| 1989 | neunzehnhundertneunundachtzig |\n| 2010 | zweitausendzehn |\n| 2026 | zweitausendsechsundzwanzig |\n\n**Dot and comma are swapped**: the dot separates thousands (1.250) and the comma is the decimal point (2,50 € is zwei Euro fünfzig).\n\n**Postcodes** are read digit by digit: 10437 is eins, null, vier, drei, sieben.\n\n**Rent words**: **Kaltmiete** is rent without bills, **Warmmiete** is rent with heating and service costs. **Baujahr** is the year built, and an **Altbau** is an old building.",
+  "examples": [
+    {
+      "german": "Zwei Zimmer, Kreuzberg, neunhundertfünfzig Euro kalt.",
+      "english": "Two rooms, Kreuzberg, 950 euros cold."
+    },
+    {
+      "german": "Und warm? Tausendzweihundert Euro.",
+      "english": "And with bills? 1,200 euros."
+    },
+    {
+      "german": "Baujahr? Neunzehnhundertfünf.",
+      "english": "Year built? 1905."
+    },
+    {
+      "german": "Das Fahrrad kostet dreihundertneunzig Euro.",
+      "english": "The bike costs 390 euros."
+    }
+  ],
+  "exceptions": "1.000 is tausend, not 'one point zero zero zero', and 2,50 € is zwei Euro fünfzig, not two thousand five hundred. Do not say a year as in English: 1989 is neunzehnhundertneunundachtzig. Germans write a 7 with a line through it so it is not mixed up with a 1."
+}

@@ -1,0 +1,36 @@
+{
+  "key": "a1-08",
+  "lessonId": "a1-08",
+  "title": "How are you? Asking and answering",
+  "topic": "Phrases",
+  "tags": [
+    "small talk",
+    "feelings",
+    "greetings"
+  ],
+  "rule": "Ask Wie geht's? of people you know a little, answer from Sehr gut! to Schlecht., and ask back with Und dir? (informal) or Und Ihnen? (formal).",
+  "body": "**Asking**\n\n| Mood | German | Ask back |\n| --- | --- | --- |\n| Casual | Wie geht's? / Wie geht's dir? | Und dir? |\n| Formal | Wie geht es Ihnen? | Und Ihnen? |\n| Very casual | Na? / Na, alles gut? / Alles klar? | Ja, alles gut. Und bei dir? |\n\n**Answering, from great to awful**\n\n- **Sehr gut!**, **Super!**, **Bestens!**: very good, great\n- **Gut, danke.**: good, thanks\n- **Ganz gut.**: pretty good\n- **Es geht.**, **Geht so.**: so-so\n- **Nicht so gut.**: not so good\n- **Schlecht.**: bad\n- **Ich bin müde.**, **Ich bin krank.**: I'm tired, I'm ill\n\nIf someone answers badly, a kind reply is **Was ist los?** (What's up?). **dir** and **Ihnen** are the \"to you\" forms of du and Sie.",
+  "examples": [
+    {
+      "german": "Na, alles gut?",
+      "english": "Well, all good?"
+    },
+    {
+      "german": "Gut, danke! Und dir?",
+      "english": "Good, thanks! And you?"
+    },
+    {
+      "german": "Wie geht es Ihnen?",
+      "english": "How are you? (formal)"
+    },
+    {
+      "german": "Ach, geht so.",
+      "english": "Oh, so-so."
+    },
+    {
+      "german": "Was ist los?",
+      "english": "What's up?"
+    }
+  ],
+  "exceptions": "Do not use Wie geht's? as a hello to a shop cashier; it is for people you know at least a little. Match formal and informal: Wie geht es Ihnen? is answered with Und Ihnen?, never Und dir?. In the north, Muss ja means not great, not terrible, life goes on."
+}

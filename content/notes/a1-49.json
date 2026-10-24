@@ -1,0 +1,36 @@
+{
+  "key": "a1-49",
+  "lessonId": "a1-49",
+  "title": "Talking about the weather",
+  "topic": "Phrases",
+  "tags": [
+    "weather",
+    "seasons",
+    "small talk"
+  ],
+  "rule": "Weather sentences use es: es regnet, es ist kalt, es gibt ein Gewitter. Use Mir ist kalt for how you feel, and haben in the Perfekt for past weather: Es hat geregnet.",
+  "body": "| Pattern | Examples |\n| --- | --- |\n| es + weather verb | es regnet, es schneit, es donnert, es blitzt, es hagelt |\n| es ist + adjective | es ist sonnig / warm / heiß / kalt / windig / bewölkt / neblig |\n| es gibt + accusative | es gibt ein Gewitter, es gibt einen Sturm |\n| the sun | die Sonne scheint |\n\n**Noun, adjective, verb**\n\n| Noun | Adjective | Verb |\n| --- | --- | --- |\n| die Sonne | sonnig | scheinen |\n| der Regen | regnerisch | regnen |\n| der Wind | windig | wehen |\n| der Schnee | verschneit | schneien |\n| die Wolke | bewölkt / wolkig | |\n| der Nebel | neblig | |\n\n**Degrees and seasons**: *Es sind 20 Grad. Es ist minus fünf Grad.* The seasons are **der**: *im Winter, im Sommer, im Mai.* es never disappears: *Heute regnet es.*\n\n**Asking**: *Wie ist das Wetter?* · *Was für ein Wetter!* · For you: *Mir ist kalt. Mir ist heiß.*",
+  "examples": [
+    {
+      "german": "Was für ein Wetter!",
+      "english": "What weather!"
+    },
+    {
+      "german": "Es regnet schon wieder.",
+      "english": "It's raining again."
+    },
+    {
+      "german": "Nur zehn Grad! Im Mai!",
+      "english": "Only ten degrees! In May!"
+    },
+    {
+      "german": "Gestern hat es geschneit.",
+      "english": "It snowed yesterday."
+    },
+    {
+      "german": "Morgen soll es Gewitter geben.",
+      "english": "There's supposed to be a thunderstorm tomorrow."
+    }
+  ],
+  "exceptions": "Past weather takes haben: Es hat geregnet, Die Sonne hat geschienen, not es ist geregnet. For how you feel use the dative: Mir ist heiß, because Ich bin heiß means something else. das Wetter and das Gewitter are both neuter. Germans say: Es gibt kein schlechtes Wetter, nur schlechte Kleidung."
+}

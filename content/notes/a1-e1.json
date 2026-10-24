@@ -1,0 +1,36 @@
+{
+  "key": "a1-e1",
+  "lessonId": "a1-e1",
+  "title": "Public transport: tickets, announcements and delays",
+  "topic": "Phrases",
+  "tags": [
+    "public transport",
+    "tickets",
+    "announcements"
+  ],
+  "rule": "Say mit dem Bus and mit der U-Bahn (mit takes the dative) but zu Fuß for on foot. Stamp a paper ticket (entwerten) before you ride.",
+  "body": "**Transport with mit + dative**\n\n| Transport | With mit |\n| --- | --- |\n| der Bus | mit dem Bus |\n| die U-Bahn (underground) | mit der U-Bahn |\n| die S-Bahn (city train) | mit der S-Bahn |\n| die Tram / Straßenbahn | mit der Tram |\n| der Zug | mit dem Zug |\n| das Fahrrad | mit dem Fahrrad |\n| zu Fuß | on foot (no mit!) |\n\n**Tickets**: die **Fahrkarte**, der **Einzelfahrschein** (single), die **Tageskarte** (day), die **Monatskarte** (monthly), das **Deutschlandticket** (monthly subscription for local transport across Germany), der **Automat** (ticket machine), **entwerten** (to stamp a paper ticket), **schwarzfahren** (to ride without a ticket).\n\n**Announcements you will hear**\n\n| Announcement | Meaning |\n| --- | --- |\n| Nächste Station / Nächster Halt: ... | Next stop: ... |\n| Ausstieg links / rechts | Exit on the left / right |\n| Zurückbleiben, bitte! | Stand back, please! |\n| Der Zug hat zehn Minuten Verspätung. | The train is ten minutes late. |\n| Der Zug fällt heute aus. | The train is cancelled today. |\n| Gleiswechsel: Abfahrt heute von Gleis 5. | Platform change: departs from platform 5. |\n| Schienenersatzverkehr (SEV) | Replacement bus service |",
+  "examples": [
+    {
+      "german": "Hier, mein Deutschlandticket.",
+      "english": "Here, my Deutschlandticket."
+    },
+    {
+      "german": "Wo muss ich in die U2 umsteigen?",
+      "english": "Where do I have to change to the U2?"
+    },
+    {
+      "german": "Nächste Station: Alexanderplatz. Ausstieg links.",
+      "english": "Next stop: Alexanderplatz. Exit on the left."
+    },
+    {
+      "german": "Der Zug hat zehn Minuten Verspätung.",
+      "english": "The train is ten minutes late."
+    },
+    {
+      "german": "Welche Linie fährt zum Hauptbahnhof?",
+      "english": "Which line goes to the main station?"
+    }
+  ],
+  "exceptions": "In many cities a paper single ticket must be stamped (entwerten) before you ride; an unstamped ticket counts as no ticket. Riding without a valid ticket (schwarzfahren) usually costs a fine of around 60 euros. zu Fuß means on foot with no mit: Ich gehe zu Fuß zur Arbeit, not mit dem Fuß."
+}

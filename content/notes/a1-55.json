@@ -1,0 +1,36 @@
+{
+  "key": "a1-55",
+  "lessonId": "a1-55",
+  "title": "Shopping for clothes: sizes, colours and fit",
+  "topic": "Phrases",
+  "tags": [
+    "clothes",
+    "shopping",
+    "sizes"
+  ],
+  "rule": "Ask Welche Größe haben Sie? and try things on with Kann ich ihn anprobieren? The pronoun follows the noun's gender. passen is the size, stehen the look, gefallen the taste.",
+  "body": "| German | English |\n| --- | --- |\n| der Mantel | coat |\n| der Pullover | jumper |\n| der Rock | skirt |\n| der Schal | scarf |\n| die Hose | trousers |\n| die Jacke | jacket |\n| die Bluse | blouse |\n| die Mütze | woolly hat |\n| das Hemd | shirt |\n| das Kleid | dress |\n| das T-Shirt | T-shirt |\n| die Schuhe / Socken / Stiefel | shoes / socks / boots |\n\n**Pronouns follow the noun's gender**\n\n| Noun | Nominative | Accusative |\n| --- | --- | --- |\n| der Mantel | er ist zu groß | ich nehme ihn |\n| die Jacke | sie ist schön | ich probiere sie an |\n| das Kleid | es passt | ich kaufe es |\n| die Schuhe | sie sind bequem | ich nehme sie |\n\n**Three verbs for fit and suit**\n\n- **passen**: the size fits: *Die Hose passt mir nicht.*\n- **stehen**: it looks good on you: *Rot steht dir!*\n- **gefallen**: you like it: *Der Mantel gefällt mir.*\n\n**In the shop**: *Ich suche ...* · *Ich schaue nur.* · *Kann ich Ihnen helfen?* · *Zu groß, zu klein, zu lang, zu kurz.* · *Kann ich das umtauschen?*",
+  "examples": [
+    {
+      "german": "Ich suche einen Wintermantel.",
+      "english": "I'm looking for a winter coat."
+    },
+    {
+      "german": "Welche Größe haben Sie?",
+      "english": "What size are you?"
+    },
+    {
+      "german": "Kann ich ihn anprobieren?",
+      "english": "Can I try it on?"
+    },
+    {
+      "german": "Der passt perfekt!",
+      "english": "It fits perfectly!"
+    },
+    {
+      "german": "Ich schaue nur, danke.",
+      "english": "I'm just looking, thanks."
+    }
+  ],
+  "exceptions": "One pair of trousers is singular: Die Hose passt mir nicht. Rot steht mir (it suits me); passen is for the size. Say ich nehme ihn for der Mantel, not ich nehme es. German sizes differ from UK and US sizes (Größe 38)."
+}

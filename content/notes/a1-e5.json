@@ -1,0 +1,36 @@
+{
+  "key": "a1-e5",
+  "lessonId": "a1-e5",
+  "title": "House rules (Hausordnung): man muss, man darf",
+  "topic": "Verbs",
+  "tags": [
+    "house rules",
+    "modal verbs",
+    "recycling"
+  ],
+  "rule": "Rules use man plus a modal verb in the er/sie/es form: Man muss den Müll trennen, Man darf sonntags nicht bohren. Written rules use the infinitive: Bitte nicht rauchen!",
+  "body": "**The bins (die Mülltonnen)**\n\n| Bin | What goes in |\n| --- | --- |\n| die gelbe Tonne / der gelbe Sack | packaging: plastic, cans, cartons |\n| die blaue Tonne | paper and cardboard |\n| die braune Tonne (Biotonne) | food scraps, garden waste |\n| die schwarze / graue Tonne (Restmüll) | everything else |\n| der Glascontainer | glass (white, green and brown separately) |\n| Pfand | deposit bottles go back to the shop |\n\n**Rules with man + modal**\n\n| German | English |\n| --- | --- |\n| Man muss den Müll trennen. | You have to separate the rubbish. |\n| Man darf sonntags nicht bohren. | You mustn't drill on Sundays. |\n| Man soll leise sein. | You're supposed to be quiet. |\n| Hier darf man nicht rauchen. | You can't smoke here. |\n\n**How the rules work**: man always takes the er/sie/es form (*man muss, man darf*). Written rules use the infinitive as a command: *Bitte nicht rauchen! Tür schließen!* Where things go uses the accusative: *in die gelbe Tonne, in den Glascontainer.*\n\n**Ruhezeiten** (quiet hours) are taken seriously: usually 22:00 to 6:00 or 7:00 on weekdays and Saturdays, and all day Sunday. Ask politely: *Können Sie bitte leiser sein?*",
+  "examples": [
+    {
+      "german": "Man muss den Müll trennen.",
+      "english": "You have to separate the rubbish."
+    },
+    {
+      "german": "Man darf sonntags nicht bohren.",
+      "english": "You mustn't drill on Sundays."
+    },
+    {
+      "german": "Glas kommt in den Glascontainer.",
+      "english": "Glass goes in the bottle bank."
+    },
+    {
+      "german": "Papier kommt in die blaue Tonne.",
+      "english": "Paper goes in the blue bin."
+    },
+    {
+      "german": "Können Sie bitte leiser sein?",
+      "english": "Could you be quieter, please?"
+    }
+  ],
+  "exceptions": "man always takes the er/sie/es form: Man muss, not Man müssen. For movement into something use the accusative: in den Glascontainer, not in dem. nicht comes before the infinitive at the end: Man darf sonntags nicht bohren. Glass does not go in the yellow bin."
+}

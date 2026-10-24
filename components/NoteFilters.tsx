@@ -8,6 +8,7 @@ import {
   NOTE_DATE_LABELS,
   NOTE_SORT_OPTIONS,
   topicLabel,
+  type CourseIndex,
   type NoteBrowse,
   type NoteDateRange,
   type NoteKind,
@@ -22,7 +23,7 @@ const KIND_OPTIONS: { value: NoteKind; label: string }[] = [
   { value: "personal", label: "Personal" },
 ];
 
-/** The Notes filters: note type, topic, sort (phones) and date, inside the shared Filters panel. */
+/** The Notes filters: note type, topic, module, lesson, sort (phones) and date, inside the shared Filters panel. */
 export function NoteFilters({
   open,
   onOpenChange,
@@ -31,6 +32,7 @@ export function NoteFilters({
   onChange,
   onReset,
   topics,
+  course,
   total,
   resultCount,
 }: {
@@ -41,10 +43,16 @@ export function NoteFilters({
   onChange: (browse: NoteBrowse) => void;
   onReset: () => void;
   topics: { topic: NoteTopic; count: number }[];
+  course: CourseIndex;
   total: number;
   resultCount: number;
 }) {
   const sortId = useId();
+  const moduleId = useId();
+  const lessonId = useId();
+  const moduleOptions = [{ value: "all", label: "All modules" }, ...course.map((module) => ({ value: String(module.number), label: `${module.number}. ${module.shortTitle}` }))];
+  const lessonsInScope = (browse.module === "all" ? course : course.filter((module) => String(module.number) === browse.module)).flatMap((module) => module.lessons);
+  const lessonOptions = [{ value: "all", label: "All lessons" }, ...lessonsInScope.map((lesson) => ({ value: lesson.key, label: `${lesson.number}. ${lesson.title}` }))];
 
   return (
     <FilterPopover
@@ -88,6 +96,31 @@ export function NoteFilters({
               ))}
             </div>
           </fieldset>
+
+          {course.length > 0 && (
+            <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-1">
+              <div className="space-y-2">
+                <label htmlFor={moduleId} className={`${sectionLabel} block`}>
+                  Module
+                </label>
+                <Select
+                  id={moduleId}
+                  value={browse.module}
+                  options={moduleOptions}
+                  onValueChange={(value) => {
+                    const stillInside = value === "all" || course.find((module) => String(module.number) === value)?.lessons.some((lesson) => lesson.key === browse.lesson);
+                    onChange({ ...browse, module: value, lesson: stillInside ? browse.lesson : "all" });
+                  }}
+                />
+              </div>
+              <div className="space-y-2">
+                <label htmlFor={lessonId} className={`${sectionLabel} block`}>
+                  Lesson
+                </label>
+                <Select id={lessonId} value={browse.lesson} options={lessonOptions} onValueChange={(value) => onChange({ ...browse, lesson: value })} />
+              </div>
+            </div>
+          )}
 
           {/* On desktop Sort sits beside the Filters button, so the panel only has it on phones. */}
           {isSheet && (

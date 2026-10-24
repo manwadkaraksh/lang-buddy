@@ -48,6 +48,21 @@
     --sticky-border: 45 62% 76%;
     --sticky-tag-bg: 46 89% 80%;
     --sticky-tag-text: 40 100% 18%;
+    /* The clock step: the sky behind the sun and moon changes with the time of day. Warm and violet, never blue or red. */
+    --sky-dawn: 30 80% 91%;
+    --sky-day: 50 85% 89%;
+    --sky-dusk: 270 40% 91%;
+    --sky-night: 258 30% 86%;
+    --sky-sun: 36 92% 46%;
+    --sky-moon: 45 60% 56%;
+    /* The map step: land and four region colours (the printed name carries the meaning, the colour only helps). */
+    --map-land: 40 30% 91%;
+    --map-land-2: 40 25% 86%;
+    --map-line: 40 22% 72%;
+    --pin-1: 22 85% 46%;
+    --pin-2: 40 90% 38%;
+    --pin-3: 262 45% 52%;
+    --pin-4: 330 55% 50%;
   }
   .dark {
     --background: 160 10% 6%;
@@ -89,6 +104,19 @@
     --sticky-border: 44 32% 29%;
     --sticky-tag-bg: 44 38% 24%;
     --sticky-tag-text: 46 85% 72%;
+    --sky-dawn: 30 30% 17%;
+    --sky-day: 48 28% 16%;
+    --sky-dusk: 268 25% 19%;
+    --sky-night: 255 28% 13%;
+    --sky-sun: 42 100% 62%;
+    --sky-moon: 48 70% 82%;
+    --map-land: 150 6% 21%;
+    --map-land-2: 150 6% 17%;
+    --map-line: 150 6% 32%;
+    --pin-1: 22 90% 60%;
+    --pin-2: 42 90% 56%;
+    --pin-3: 262 60% 72%;
+    --pin-4: 330 65% 70%;
   }
 }
 

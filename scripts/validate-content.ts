@@ -165,6 +165,12 @@ for (const { file, lesson } of lessons.values()) {
           if (item.who) checkSpeaker(item.who, `${at}.body.items[${i}].who`);
           if (item.line) checkSpeaker(item.line.who, `${at}.body.items[${i}].line.who`, item.line);
         });
+      } else if (step.body.widget === "timeSlider") {
+        const slider = step.body;
+        if (slider.who) checkSpeaker(slider.who, `${at}.body.who`);
+        slider.presets?.forEach((preset, i) => {
+          if (preset.hour < slider.from || preset.hour > slider.to) fail(file, `${at}.body.presets[${i}].hour`, `hour ${preset.hour} is outside the slider (${slider.from} to ${slider.to})`);
+        });
       } else if (step.body.widget === "map") {
         step.body.pins.forEach((pin, i) => {
           if (pin.line) checkSpeaker(pin.line.who, `${at}.body.pins[${i}].line.who`, pin.line);

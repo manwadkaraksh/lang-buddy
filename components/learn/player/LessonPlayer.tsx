@@ -13,6 +13,7 @@ import { canContinue, initialPlayerState, playerReducer, stepFraction, type Play
 import type { Lesson, Line, Step } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
 import { continueLabel, stepHint } from "./player-copy";
+import { WIDE_WIDGETS } from "./explore-widgets";
 import type { FollowingLesson } from "@/lib/learn/following-lesson";
 import type { LessonNote } from "@/lib/learn/lesson-note";
 import type { PlayerContext } from "./player-types";
@@ -150,6 +151,8 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
 
   const step = lesson.steps[state.stepIndex];
   const isDone = !step;
+  // The slider and the map sit in two columns, so they get a wider step than a reading column.
+  const isWide = step?.type === "explore" && WIDE_WIDGETS.includes(step.body.widget);
   const ctx: PlayerContext = { lesson, cast, state, dispatch, headingRef, announce, speakerLabel, persist, bestScore, following, lessonNote };
   const Component = step ? (STEP_COMPONENTS[step.type] as ComponentType<{ step: Step; ctx: PlayerContext }>) : null;
 
@@ -218,7 +221,7 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
         {!ready ? (
           <p className="mx-auto w-full max-w-3xl px-4 py-8 text-ink-2 sm:px-6">Opening your lesson ...</p>
         ) : (
-          <div key={state.stepIndex} className="lb-step mx-auto w-full max-w-3xl px-4 py-8 sm:px-6">
+          <div key={state.stepIndex} className={cn("lb-step mx-auto w-full px-4 py-8 sm:px-6", isWide ? "max-w-5xl" : "max-w-3xl")}>
             {Component && step ? <Component step={step} ctx={ctx} /> : <DoneStep ctx={ctx} />}
           </div>
         )}

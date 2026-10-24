@@ -21,6 +21,8 @@ export function lessonSpeakers(lesson: Lesson): CastSpeaker[] {
         add(item.who);
         add(item.line?.who);
       });
+    } else if (step.type === "explore" && step.body.widget === "timeSlider") {
+      add(step.body.who);
     } else if (step.type === "explore" && step.body.widget === "map") {
       step.body.pins.forEach((pin) => add(pin.line?.who));
     }

@@ -55,6 +55,16 @@ export default {
         die: { DEFAULT: "hsl(var(--die))", wash: "hsl(var(--die-wash))" },
         wrong: { DEFAULT: "hsl(var(--wrong))", wash: "hsl(var(--wrong-wash))" },
         das: { DEFAULT: "hsl(var(--das))", wash: "hsl(var(--das-wash))" },
+        sky: {
+          dawn: "hsl(var(--sky-dawn))",
+          day: "hsl(var(--sky-day))",
+          dusk: "hsl(var(--sky-dusk))",
+          night: "hsl(var(--sky-night))",
+          sun: "hsl(var(--sky-sun))",
+          moon: "hsl(var(--sky-moon))",
+        },
+        map: { land: "hsl(var(--map-land))", "land-2": "hsl(var(--map-land-2))", line: "hsl(var(--map-line))" },
+        pin: { 1: "hsl(var(--pin-1))", 2: "hsl(var(--pin-2))", 3: "hsl(var(--pin-3))", 4: "hsl(var(--pin-4))" },
         sticky: {
           bg: "hsl(var(--sticky-bg))",
           border: "hsl(var(--sticky-border))",

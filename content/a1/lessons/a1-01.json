@@ -92,6 +92,12 @@
         "widget": "timeSlider",
         "from": 5,
         "to": 23,
+        "who": "schulz",
+        "presets": [
+          { "hour": 8, "label": "Bakery" },
+          { "hour": 15, "label": "Doctor's office" },
+          { "hour": 20, "label": "Dinner party" }
+        ],
         "bands": [
           { "until": 11, "de": "Guten Morgen", "when": "Until about 11 am", "note": "Often shortened to Morgen!" },
           { "until": 18, "de": "Guten Tag", "when": "About 11 am to 6 pm", "note": "Formal; shops, offices, phone calls" },

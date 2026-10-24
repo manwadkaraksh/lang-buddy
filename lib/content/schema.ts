@@ -44,7 +44,8 @@ export const ExploreBody = z.discriminatedUnion('widget', [
   z.object({ widget: z.literal('table'), columns: z.array(z.string()), rows: z.array(z.array(z.string())),
              deColumns: z.array(z.number().int()).default([0]) }),
   z.object({ widget: z.literal('timeSlider'), from: z.number(), to: z.number(),
-             bands: z.array(z.object({ until: z.number(), de: z.string(), when: z.string(), note: z.string() })) }),
+             bands: z.array(z.object({ until: z.number(), de: z.string(), when: z.string(), note: z.string() })),
+             who: CharId.optional(), presets: z.array(z.object({ hour: z.number(), label: z.string() })).optional() }),
   z.object({ widget: z.literal('map'), pins: z.array(z.object({ id: Id, label: z.string(), places: z.string(),
              hello: z.string(), detail: z.string(), x: z.number(), y: z.number(), line: Line.optional() })) }),
 ]);

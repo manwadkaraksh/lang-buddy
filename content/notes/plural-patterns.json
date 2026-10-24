@@ -1,0 +1,31 @@
+{
+  "key": "plural-patterns",
+  "title": "Plural patterns: Tisch, Tische, Frauen, Kinder",
+  "topic": "Plurals",
+  "tags": ["plurals", "noun endings", "umlaut"],
+  "rule": "German forms plurals in several ways (-e, -en/-n, -er, -s, an umlaut or no change), so learn the plural with every noun. The plural article is always die.",
+  "body": "| Pattern | Singular | Plural |\n| --- | --- | --- |\n| -e | der Tisch | die Tische |\n| -e + umlaut | der Bahnhof | die Bahnhöfe |\n| -en or -n | die Lampe | die Lampen |\n| -en or -n | die Frau | die Frauen |\n| -nen (words ending in -in) | die Lehrerin | die Lehrerinnen |\n| -er (often + umlaut) | das Kind | die Kinder |\n| -er + umlaut | das Haus | die Häuser |\n| umlaut only | der Bruder | die Brüder |\n| no change | das Fenster | die Fenster |\n| -s | das Handy | die Handys |\n\n**Helpful tendencies**\n\n- Most **feminine** nouns add **-n** or **-en**: *die Wohnung → die Wohnungen*, *die Tasche → die Taschen*\n- Nouns ending in **-er**, **-el** and **-en** (masculine and neuter) usually do not change: *der Lehrer*, *das Brötchen*\n- **-chen** and **-lein** words do not change: *das Mädchen → die Mädchen*\n- Words that came from other languages often add **-s**: *das Foto → die Fotos*, *das Hotel → die Hotels*\n\n**Always write the plural in your word list**: *der Tisch, die Tische.* After mit, bei, von and the other dative prepositions a plural noun adds **-n**: *mit den Kindern*.",
+  "examples": [
+    {
+      "german": "Die Tische sind alt.",
+      "english": "The tables are old."
+    },
+    {
+      "german": "Wir haben zwei Brüder.",
+      "english": "We have two brothers."
+    },
+    {
+      "german": "Ich habe zwei Kinder.",
+      "english": "I have two children."
+    },
+    {
+      "german": "Die Handys sind neu.",
+      "english": "The phones are new."
+    },
+    {
+      "german": "Die Lampen sind günstig.",
+      "english": "The lamps are cheap."
+    }
+  ],
+  "exceptions": "No pattern is fully reliable at A1, so learn the plural together with the noun and its article. The plural article is die for every gender. In the dative the plural adds -n unless it already ends in -n or -s: mit den Kindern, but mit den Autos."
+}

@@ -2,12 +2,20 @@
 
 export const NOTE_TOPICS = [
   "Articles",
+  "Pronouns",
   "Cases",
+  "Prepositions",
   "Verbs",
+  "Modal verbs",
+  "Separable verbs",
+  "Perfekt",
   "Word order",
+  "Questions",
+  "Adjectives",
   "Plurals",
-  "Phrases",
   "Numbers & time",
+  "Greetings & wishes",
+  "Phrases",
   "Pronunciation",
   "Other",
 ] as const;

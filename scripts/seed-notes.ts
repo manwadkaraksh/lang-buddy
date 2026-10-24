@@ -36,8 +36,8 @@ const rows = files.map((name) => {
     process.exit(1);
   }
   const { key, lessonId, ...content } = parsed.data;
-  const moduleNumber = moduleOf.get(lessonId);
-  if (!moduleNumber) {
+  const moduleNumber = lessonId ? moduleOf.get(lessonId) : null;
+  if (lessonId && !moduleNumber) {
     process.stderr.write(`${name}: lesson ${lessonId} is not in course.json.\n`);
     process.exit(1);
   }
@@ -47,9 +47,9 @@ const rows = files.map((name) => {
     owner_id: null,
     source: "system",
     level: "A1",
-    lesson_key: lessonId,
-    lesson_number: lessonNumber(lessonId),
-    module_number: moduleNumber,
+    lesson_key: lessonId ?? null,
+    lesson_number: lessonId ? lessonNumber(lessonId) : null,
+    module_number: moduleNumber ?? null,
     updated_at: new Date().toISOString(),
   };
 });

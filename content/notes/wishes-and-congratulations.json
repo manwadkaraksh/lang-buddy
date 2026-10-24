@@ -1,0 +1,31 @@
+{
+  "key": "wishes-and-congratulations",
+  "title": "Wishes and congratulations: Herzlichen Glückwunsch!",
+  "topic": "Greetings & wishes",
+  "tags": ["congratulations", "birthday", "good wishes", "festivals"],
+  "rule": "Congratulate with Herzlichen Glückwunsch! and wish well with Alles Gute!, Viel Glück!, Viel Erfolg! Add zu + dative for the occasion: zum Geburtstag, zur Hochzeit.",
+  "body": "**Congratulating**\n\n| German | English |\n| --- | --- |\n| Herzlichen Glückwunsch! | Congratulations! |\n| Herzlichen Glückwunsch zum Geburtstag! | Happy birthday! |\n| Alles Gute zum Geburtstag! | All the best for your birthday! |\n| Herzlichen Glückwunsch zur Hochzeit! | Congratulations on your wedding! |\n| Herzlichen Glückwunsch zur bestandenen Prüfung! | Congratulations on passing your exam! |\n\n**Good wishes**\n\n- **Alles Gute!**: all the best\n- **Viel Glück!**: good luck\n- **Viel Erfolg!**: good luck, success (before an exam or a job)\n- **Viel Spaß!**: have fun\n- **Gute Besserung!**: get well soon\n- **Schönes Wochenende!** and **Schönen Feierabend!**: have a nice weekend, have a nice evening off\n- **Gesundheit!**: bless you (when someone sneezes)\n\n**Festivals**\n\n- **Frohe Weihnachten!**: Merry Christmas\n- **Frohe Ostern!**: Happy Easter\n- **Guten Rutsch!** (ins neue Jahr): have a good start to the new year, said before New Year's Eve\n- **Frohes neues Jahr!**: happy new year\n\n**Answering**: *Danke!* or *Danke, gleichfalls!* (thanks, you too).",
+  "examples": [
+    {
+      "german": "Herzlichen Glückwunsch zum Geburtstag!",
+      "english": "Happy birthday!"
+    },
+    {
+      "german": "Alles Gute zum Geburtstag!",
+      "english": "All the best for your birthday!"
+    },
+    {
+      "german": "Viel Glück bei der Prüfung!",
+      "english": "Good luck with the exam!"
+    },
+    {
+      "german": "Frohes neues Jahr!",
+      "english": "Happy new year!"
+    },
+    {
+      "german": "Danke, gleichfalls!",
+      "english": "Thanks, you too!"
+    }
+  ],
+  "exceptions": "Wish someone a happy birthday on the day itself, never before: it is considered bad luck. Herzlichen Glückwunsch is for something that happened or is happening (a birthday, a wedding, an exam); Alles Gute is for the future. The occasion takes zu + dative: zum Geburtstag (zu dem), zur Hochzeit (zu der)."
+}

@@ -6,7 +6,23 @@ import { parseConjugationTable } from "@/lib/quiz/note-questions";
 import type { SavedWord } from "@/lib/words/snapshot";
 
 /** The topics a learner can practise: two from their saved words, the rest from the examples and tables in their notes. */
-export const PRACTISE_TOPICS = ["Articles", "Plurals", "Verbs", "Cases", "Word order", "Phrases", "Numbers & time"] as const satisfies readonly NoteTopic[];
+export const PRACTISE_TOPICS = [
+  "Articles",
+  "Plurals",
+  "Pronouns",
+  "Cases",
+  "Prepositions",
+  "Verbs",
+  "Modal verbs",
+  "Separable verbs",
+  "Perfekt",
+  "Word order",
+  "Questions",
+  "Adjectives",
+  "Numbers & time",
+  "Greetings & wishes",
+  "Phrases",
+] as const satisfies readonly NoteTopic[];
 export type PractiseTopic = (typeof PRACTISE_TOPICS)[number];
 
 export const isPractiseTopic = (value: unknown): value is PractiseTopic =>
@@ -37,7 +53,7 @@ export function noteQuestionSupply(notes: Note[]): number {
 
 /**
  * Which topics the learner can practise now, and why not when they cannot. Articles and Plurals need saved nouns;
- * Verbs, Cases and Word order need notes of that topic with example sentences (or, for verbs, a conjugation table).
+ * every other topic needs notes of that topic with example sentences (or, for verbs, a conjugation table).
  */
 export function topicAvailability(words: SavedWord[], notes: Note[]): Record<PractiseTopic, TopicAvailability> {
   const nouns = words.filter((word) => word.article).length;
@@ -52,13 +68,10 @@ export function topicAvailability(words: SavedWord[], notes: Note[]): Record<Pra
       ? { available: true, reason: null }
       : { available: false, reason: `Needs notes about ${topic.toLowerCase()} with example sentences.` };
 
-  return {
-    Articles: fromWords(nouns, "nouns"),
-    Plurals: fromWords(withPlural, "nouns with a plural"),
-    Verbs: fromNotes("Verbs"),
-    Cases: fromNotes("Cases"),
-    "Word order": fromNotes("Word order"),
-    Phrases: fromNotes("Phrases"),
-    "Numbers & time": fromNotes("Numbers & time"),
-  };
+  return Object.fromEntries(
+    PRACTISE_TOPICS.map((topic) => [
+      topic,
+      topic === "Articles" ? fromWords(nouns, "nouns") : topic === "Plurals" ? fromWords(withPlural, "nouns with a plural") : fromNotes(topic),
+    ]),
+  ) as Record<PractiseTopic, TopicAvailability>;
 }

@@ -15,13 +15,21 @@ export function buildTopicTagPrompt(level: string): string {
 You get one message inside <message> tags. Return the single topic it is mainly about, or null.
 
 Topics:
-- Articles: der, die, das; which article a noun takes; ein/kein.
-- Cases: nominative, accusative, dative, genitive; which case follows a verb or preposition.
-- Verbs: conjugation, tenses, separable and modal verbs, auxiliary verbs, the perfect.
+- Articles: der, die, das; which article a noun takes; ein/kein; mein, dein, welch-, dies-.
+- Pronouns: ich, du, er, sie, es, wir, ihr; mich, dich, mir, dir; which pronoun replaces a noun.
+- Cases: nominative, accusative, dative, genitive; which case an object or a verb takes.
+- Prepositions: mit, bei, nach, seit, von, zu, für, gegen, an, auf and what case they take.
+- Verbs: conjugation, present tense, imperative, sein and haben, reflexive verbs.
+- Modal verbs: können, müssen, dürfen, sollen, wollen, möchten.
+- Separable verbs: verbs with a prefix that splits off (aufstehen) or stays (verstehen).
+- Perfekt: the spoken past tense, participles, haben or sein as helper.
 - Word order: where the verb or other parts go in a sentence.
+- Questions: question words and how to ask yes/no and W-questions.
+- Adjectives: describing words and their endings.
 - Plurals: how a noun forms its plural.
-- Phrases: fixed everyday expressions and polite phrases (greetings, ordering, asking the way, small talk).
-- Numbers & time: numbers, prices, dates, clock times and time expressions.
+- Numbers & time: numbers, prices, dates, days, months, clock times and time expressions.
+- Greetings & wishes: greetings, goodbyes, small talk, congratulations and good wishes.
+- Phrases: other fixed everyday expressions (ordering, asking the way, phone calls, forms, shopping).
 - Pronunciation: sounds, stress, spelling-to-sound.
 - Other: a German-learning question that fits none of these, such as what a word means or which word to use.
 

@@ -20,9 +20,9 @@ const asNote = (seed: (typeof notes)[number], index: number): Note => ({
   exceptions: seed.exceptions,
   topic: seed.topic,
   tags: seed.tags,
-  lessonKey: seed.lessonId,
-  lessonNumber: seed.lessonId.replace(/^a1-/, "").replace(/^0/, "").toUpperCase(),
-  moduleNumber: getCourse().modules.findIndex((m) => m.lessonIds.includes(seed.lessonId)) + 1,
+  lessonKey: seed.lessonId ?? null,
+  lessonNumber: seed.lessonId ? seed.lessonId.replace(/^a1-/, "").replace(/^0/, "").toUpperCase() : null,
+  moduleNumber: seed.lessonId ? getCourse().modules.findIndex((m) => m.lessonIds.includes(seed.lessonId as string)) + 1 : null,
   isSystem: true,
   addedAt: "2026-10-01T00:00:00Z",
   updatedAt: "2026-10-01T00:00:00Z",
@@ -30,8 +30,23 @@ const asNote = (seed: (typeof notes)[number], index: number): Note => ({
 
 describe("the lesson notes", () => {
   it("has exactly one note per lesson, keyed by the lesson id", () => {
-    expect(notes.map((n) => n.lessonId).sort()).toEqual([...getAllLessonIds()].sort());
-    notes.forEach((n) => expect(n.key).toBe(n.lessonId));
+    const lessonNotes = notes.filter((n) => n.lessonId);
+    expect(lessonNotes.map((n) => n.lessonId).sort()).toEqual([...getAllLessonIds()].sort());
+    lessonNotes.forEach((n) => expect(n.key).toBe(n.lessonId));
+  });
+
+  it("has general notes that belong to no lesson", () => {
+    const general = notes.filter((n) => !n.lessonId).map((n) => n.key).sort();
+    expect(general).toEqual(["days-months-seasons", "plural-patterns", "wishes-and-congratulations"]);
+    const asNotes = notes.filter((n) => !n.lessonId).map(asNote);
+    asNotes.forEach((n) => expect(lessonTag(n)).toBeNull());
+  });
+
+  it("fills every grammar topic that can be practised from notes", () => {
+    const topics = new Set(notes.map((n) => n.topic));
+    for (const topic of ["Pronouns", "Cases", "Prepositions", "Verbs", "Modal verbs", "Separable verbs", "Perfekt", "Word order", "Questions", "Adjectives", "Numbers & time", "Greetings & wishes", "Phrases"]) {
+      expect(topics.has(topic as never), topic).toBe(true);
+    }
   });
 
   it("can be quizzed: every note has example sentences and a tag", () => {

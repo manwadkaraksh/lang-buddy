@@ -201,10 +201,13 @@ for (const name of readdirSync(notesDir).filter((file) => file.endsWith(".json")
   const file = join(notesDir, name);
   const note = parseWith(seedNoteSchema, file);
   if (!note) continue;
-  if (note.key !== name.replace(/.json$/, "")) fail(file, "key", `must match the file name ("${name.replace(/.json$/, "")}")`);
-  if (!lessons.has(note.lessonId)) fail(file, "lessonId", `"${note.lessonId}" is not a lesson`);
-  if (noteOf.has(note.lessonId)) fail(file, "lessonId", `lesson ${note.lessonId} already has a note (${noteOf.get(note.lessonId)})`);
-  noteOf.set(note.lessonId, name);
+  if (note.key !== name.replace(/\.json$/, "")) fail(file, "key", `must match the file name ("${name.replace(/\.json$/, "")}")`);
+  // A general note (no lessonId) belongs to no lesson; every lesson still has exactly one note of its own.
+  if (note.lessonId) {
+    if (!lessons.has(note.lessonId)) fail(file, "lessonId", `"${note.lessonId}" is not a lesson`);
+    if (noteOf.has(note.lessonId)) fail(file, "lessonId", `lesson ${note.lessonId} already has a note (${noteOf.get(note.lessonId)})`);
+    noteOf.set(note.lessonId, name);
+  }
   if (note.examples.length < 3) fail(file, "examples", "needs at least 3 example sentences, so the note can be quizzed");
   if (note.tags.length === 0) fail(file, "tags", "needs at least one tag");
 }

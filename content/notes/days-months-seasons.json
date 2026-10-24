@@ -1,0 +1,31 @@
+{
+  "key": "days-months-seasons",
+  "title": "Days, months and seasons",
+  "topic": "Numbers & time",
+  "tags": ["days", "months", "seasons", "dates"],
+  "rule": "Days, months and seasons are all der. Use am for days and dates (am Montag, am 3. Oktober) and im for months and seasons (im Juli, im Winter).",
+  "body": "**The days (die Wochentage)**\n\n| German | Short | English |\n| --- | --- | --- |\n| der Montag | Mo | Monday |\n| der Dienstag | Di | Tuesday |\n| der Mittwoch | Mi | Wednesday |\n| der Donnerstag | Do | Thursday |\n| der Freitag | Fr | Friday |\n| der Samstag | Sa | Saturday |\n| der Sonntag | So | Sunday |\n\nThe weekend is **das Wochenende**.\n\n**The months (die Monate)**: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember.\n\n**The seasons (die Jahreszeiten)**: der Frühling (spring), der Sommer (summer), der Herbst (autumn), der Winter (winter).\n\n**Using them**\n\n- A day: **am** Montag. Every Monday: **montags** (small letter, with -s)\n- A date: **am** 3. Oktober (*am dritten Oktober*)\n- A month or a season: **im** Juli, **im** Sommer\n- Ask the date with **Der Wievielte ist heute?**",
+  "examples": [
+    {
+      "german": "Am Montag arbeite ich.",
+      "english": "On Monday I work."
+    },
+    {
+      "german": "Mein Geburtstag ist im Oktober.",
+      "english": "My birthday is in October."
+    },
+    {
+      "german": "Im Sommer ist es warm.",
+      "english": "In summer it is warm."
+    },
+    {
+      "german": "Samstags gehe ich einkaufen.",
+      "english": "On Saturdays I go shopping."
+    },
+    {
+      "german": "Der Wievielte ist heute?",
+      "english": "What is the date today?"
+    }
+  ],
+  "exceptions": "All days, months and seasons are der: der Montag, der Juli, der Sommer. Say am Montag (this Monday) or montags (every Monday), never am montags. Saturday is Samstag in most places and Sonnabend in parts of the north and east."
+}

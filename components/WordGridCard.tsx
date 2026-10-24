@@ -2,7 +2,7 @@ import { Trash2, Volume2 } from "lucide-react";
 import { ArticlePill } from "@/components/ArticlePill";
 import { TappableText } from "@/components/TappableText";
 import { Button } from "@/components/ui/button";
-import { SOURCE_LABELS } from "@/lib/words/list";
+import { wordSourceLabel } from "@/lib/words/list";
 import type { SavedWord } from "@/lib/words/snapshot";
 
 /** One saved word as a card in the Words grid. The base form is tappable and opens the usual word card. */
@@ -14,17 +14,24 @@ export function WordGridCard({ word, onDelete }: { word: SavedWord; onDelete: (w
         <TappableText text={word.lemma} context={word.example ?? word.lemma} source={word.source} showSavedMark={false} />
       </p>
       <p className="break-words text-ink-2">{word.english}</p>
-      <div className="mt-auto flex flex-wrap items-center justify-between gap-x-2 pt-3">
-        <p className="text-label uppercase text-ink-2">
-          <span className="sr-only">Word type: </span>
-          {word.partOfSpeech}
-          <span className="max-md:hidden">
-            {" · "}
+      {/*
+        The footer never wraps, so every card has the same shape: from tablet width the type and the source sit on two short
+        lines beside the two buttons (a long pair such as PREPOSITION · TRANSLATE no longer pushes the buttons down); on a
+        phone the same two lines sit above the buttons, which are at the right.
+      */}
+      <div className="mt-auto flex flex-col pt-3 md:flex-row md:items-center md:justify-between md:gap-2">
+        <p className="min-w-0 text-label uppercase leading-snug text-ink-2">
+          <span className="block truncate">
+            <span className="sr-only">Word type: </span>
+            {word.partOfSpeech}
+          </span>
+          {/* The type is a bold label; where the word came from is plain text below it. Italics are avoided: the font has none, so the browser would slant the letters and make them blurry. */}
+          <span className="block truncate text-xs font-normal normal-case tracking-normal">
             <span className="sr-only">Saved from: </span>
-            {SOURCE_LABELS[word.source]}
+            {wordSourceLabel(word)}
           </span>
         </p>
-        <div className="-mr-2 ml-auto flex">
+        <div className="-mr-2 flex shrink-0 self-end md:self-auto">
           {/* Audio arrives in Milestone 5 (8.10). */}
           <Button
             type="button"

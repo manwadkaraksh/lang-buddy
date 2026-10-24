@@ -40,6 +40,11 @@ export const SOURCE_LABELS: Record<Source, string> = {
   lesson: "Lessons",
 };
 
+/** Where a word came from, as short as it can be: "Lesson 12" for a lesson word, otherwise the source's name. */
+export function wordSourceLabel(word: Pick<SavedWord, "source" | "lessonNumber">): string {
+  return word.source === "lesson" && word.lessonNumber ? `Lesson ${word.lessonNumber}` : SOURCE_LABELS[word.source];
+}
+
 export const SAVED_LABELS: Record<Exclude<SavedPeriod, "any">, string> = {
   week: "This week",
   month: "This month",

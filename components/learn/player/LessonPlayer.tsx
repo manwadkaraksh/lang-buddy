@@ -6,6 +6,7 @@ import { Film, X } from "lucide-react";
 import { completeLesson, openLessonProgress, saveAnswer, saveStep, saveTasks } from "@/app/learn/actions";
 import "@/components/learn/learn.css";
 import { Button } from "@/components/ui/button";
+import { GlossaryProvider } from "@/components/learn/GlossaryText";
 import { FOCUS_RING } from "@/components/learn/styles";
 import { stopSpeaking } from "@/hooks/use-speak";
 import type { Cast } from "@/lib/content/course-schema";
@@ -226,7 +227,13 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
           <p className="mx-auto w-full max-w-3xl px-4 py-8 text-ink-2 sm:px-6">Opening your lesson ...</p>
         ) : (
           <div key={state.stepIndex} className={cn("lb-step mx-auto w-full px-4 py-8 sm:px-6", isWide ? "max-w-5xl" : "max-w-3xl")}>
-            {Component && step ? <Component step={step} ctx={ctx} /> : <DoneStep ctx={ctx} />}
+            {Component && step ? (
+              <GlossaryProvider key={step.id} step={step}>
+                <Component step={step} ctx={ctx} />
+              </GlossaryProvider>
+            ) : (
+              <DoneStep ctx={ctx} />
+            )}
           </div>
         )}
       </main>

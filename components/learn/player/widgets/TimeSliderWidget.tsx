@@ -4,6 +4,7 @@ import { useId, useState } from "react";
 import { Moon } from "lucide-react";
 import { Avatar } from "@/components/learn/Avatar";
 import { German } from "@/components/learn/German";
+import { Gloss } from "@/components/learn/GlossaryText";
 import { ListenButton } from "@/components/ListenButton";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
 import { cn } from "@/lib/utils";
@@ -127,7 +128,9 @@ export function TimeSliderWidget({ body, stepId, ctx, fact }: WidgetProps<"timeS
             <Moon size={18} aria-hidden className="mt-0.5 shrink-0 text-brand-ink" />
             <div className="space-y-1">
               <p className={LABEL}>Good to know</p>
-              <p>{fact}</p>
+              <p>
+                <Gloss id="fact" text={fact} />
+              </p>
             </div>
           </aside>
         )}

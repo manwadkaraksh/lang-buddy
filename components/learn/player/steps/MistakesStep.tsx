@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { Bubble } from "@/components/learn/Bubble";
+import { Gloss } from "@/components/learn/GlossaryText";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
 import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
@@ -48,7 +49,9 @@ export function MistakesStep({ step, ctx }: StepProps<"mistakes">) {
                   </ul>
                   <div className="lb-fix space-y-1 rounded-md bg-brand-wash p-4">
                     <p className={LABEL}>The fix</p>
-                    <p>{item.fix}</p>
+                    <p>
+                    <Gloss id={`fix:${item.id}`} text={item.fix} />
+                  </p>
                   </div>
                 </div>
               )}

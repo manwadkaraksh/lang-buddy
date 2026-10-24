@@ -1,6 +1,7 @@
 "use client";
 
 import type { ComponentType } from "react";
+import { Gloss } from "@/components/learn/GlossaryText";
 import { LABEL } from "@/components/learn/styles";
 import { StepHeader } from "../StepHeader";
 import { EXPLORE_WIDGETS, WIDGETS_WITH_OWN_FACT, type ExploreBodyData, type WidgetProps } from "../explore-widgets";
@@ -13,13 +14,19 @@ export function ExploreStep({ step, ctx }: StepProps<"explore">) {
   return (
     <div className="space-y-6">
       <StepHeader eyebrow="The language" title={step.title} headingRef={ctx.headingRef}>
-        {step.intro && <p className="text-ink-2">{step.intro}</p>}
+        {step.intro && (
+          <p className="text-ink-2">
+            <Gloss id="intro" text={step.intro} />
+          </p>
+        )}
       </StepHeader>
       <Widget body={step.body} stepId={step.id} ctx={ctx} fact={ownsFact ? step.fact : undefined} />
       {step.fact && !ownsFact && (
         <aside className="space-y-1 rounded-md bg-brand-wash p-4">
           <p className={LABEL}>Good to know</p>
-          <p>{step.fact}</p>
+          <p>
+            <Gloss id="fact" text={step.fact} />
+          </p>
         </aside>
       )}
     </div>

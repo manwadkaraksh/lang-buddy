@@ -1,0 +1,138 @@
+{
+  "terms": [
+    {
+      "id": "article",
+      "label": "Article",
+      "matches": ["article", "articles"],
+      "meaning": "A small word before a noun: the (der, die, das) or a/an (ein, eine). In German it also shows the noun's gender.",
+      "example": { "de": "der Tisch, ein Tisch", "en": "the table, a table" }
+    },
+    {
+      "id": "gender",
+      "label": "Grammatical gender",
+      "matches": ["grammatical gender"],
+      "meaning": "Every German noun is masculine, feminine or neuter. It is a grammar label, not about people: a fork is die Gabel.",
+      "example": { "de": "der Tisch, die Lampe, das Bett", "en": "table (m), lamp (f), bed (n)" }
+    },
+    {
+      "id": "plural",
+      "label": "Plural",
+      "matches": ["plural", "plurals"],
+      "meaning": "More than one. Nouns change in different ways, but the article for every plural is die.",
+      "example": { "de": "das Buch, die Bücher", "en": "the book, the books" }
+    },
+    {
+      "id": "nominative",
+      "label": "Nominative",
+      "matches": ["nominative"],
+      "meaning": "The form of a noun when it is the doer of the action (the subject). It is also the form you find in a dictionary.",
+      "example": { "de": "Der Hund sieht den Mann.", "en": "The dog sees the man. (der Hund is the doer)" }
+    },
+    {
+      "id": "accusative",
+      "label": "Accusative",
+      "matches": ["accusative"],
+      "meaning": "The form for the thing the action is done to (the object). Only masculine changes: der becomes den, ein becomes einen.",
+      "example": { "de": "Ich kaufe einen Kaffee.", "en": "I buy a coffee." }
+    },
+    {
+      "id": "dative",
+      "label": "Dative",
+      "matches": ["dative"],
+      "meaning": "The form for the person who receives something, and the form after words like mit, bei and zu. dem or einem (masculine and neuter), der or einer (feminine), den plus -n (plural).",
+      "example": { "de": "Ich gebe dem Mann das Buch.", "en": "I give the man the book." }
+    },
+    {
+      "id": "preposition",
+      "label": "Preposition",
+      "matches": ["preposition", "prepositions"],
+      "meaning": "A small word that links a noun to the rest of the sentence: in, mit, nach, zu, bei. Each one decides which case follows.",
+      "example": { "de": "mit dem Bus", "en": "by bus" }
+    },
+    {
+      "id": "infinitive",
+      "label": "Infinitive",
+      "matches": ["infinitive", "infinitives"],
+      "meaning": "The dictionary form of a verb, before any ending. It usually ends in -en.",
+      "example": { "de": "wohnen, machen", "en": "to live, to do" }
+    },
+    {
+      "id": "conjugate",
+      "label": "Conjugate",
+      "matches": ["conjugate", "conjugated", "conjugation", "conjugating"],
+      "meaning": "To change a verb's ending to match who is doing it.",
+      "example": { "de": "ich wohne, du wohnst, er wohnt", "en": "I live, you live, he lives" }
+    },
+    {
+      "id": "stem",
+      "label": "Verb stem",
+      "matches": ["stem", "verb stem"],
+      "meaning": "What is left of the infinitive when you remove -en. You add the endings to it.",
+      "example": { "de": "wohnen, wohn-", "en": "to live, the stem" }
+    },
+    {
+      "id": "participle",
+      "label": "Participle",
+      "matches": ["past participle", "participle", "participles"],
+      "meaning": "The verb form used with haben or sein to talk about the past. It goes to the end of the sentence.",
+      "example": { "de": "gemacht, gekauft, gegangen", "en": "made, bought, gone" }
+    },
+    {
+      "id": "perfekt",
+      "label": "Perfekt",
+      "caseSensitive": true,
+      "matches": ["Perfekt"],
+      "meaning": "The spoken past tense: haben or sein plus a participle at the end of the sentence.",
+      "example": { "de": "Ich habe gearbeitet.", "en": "I worked. / I have worked." }
+    },
+    {
+      "id": "modal",
+      "label": "Modal verb",
+      "matches": ["modal verb", "modal verbs"],
+      "meaning": "A helper verb meaning can, must, want or may: können, müssen, wollen, dürfen, möchten. The other verb goes to the end as an infinitive.",
+      "example": { "de": "Ich kann schwimmen.", "en": "I can swim." }
+    },
+    {
+      "id": "separable",
+      "label": "Separable verb",
+      "matches": ["separable verb", "separable verbs", "separable"],
+      "meaning": "A verb that splits: the first part goes to the end of the sentence.",
+      "example": { "de": "aufstehen: Ich stehe um sieben auf.", "en": "to get up: I get up at seven." }
+    },
+    {
+      "id": "possessive",
+      "label": "Possessive",
+      "matches": ["possessive", "possessives"],
+      "meaning": "Words like mein, dein and unser (my, your, our). They take the same endings as ein.",
+      "example": { "de": "meine Mutter", "en": "my mother" }
+    },
+    {
+      "id": "imperative",
+      "label": "Imperative",
+      "matches": ["imperative"],
+      "meaning": "The command form of a verb.",
+      "example": { "de": "Komm mit!", "en": "Come along!" }
+    },
+    {
+      "id": "pronoun",
+      "label": "Pronoun",
+      "matches": ["pronoun", "pronouns"],
+      "meaning": "A word that stands in for a noun: ich, du, er, sie, es, wir, ihr.",
+      "example": { "de": "Die Lampe ist neu. Sie ist neu.", "en": "The lamp is new. It is new." }
+    },
+    {
+      "id": "reflexive",
+      "label": "Reflexive",
+      "matches": ["reflexive"],
+      "meaning": "A verb where the action comes back to the person doing it.",
+      "example": { "de": "Ich wasche mich.", "en": "I wash myself." }
+    },
+    {
+      "id": "umlaut",
+      "label": "Umlaut",
+      "matches": ["umlaut", "umlauts"],
+      "meaning": "The two dots on ä, ö and ü. They change the sound, and often the word.",
+      "example": { "de": "schon, schön", "en": "already, nice" }
+    }
+  ]
+}

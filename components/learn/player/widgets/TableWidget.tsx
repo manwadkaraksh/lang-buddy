@@ -1,3 +1,4 @@
+import { Gloss } from "@/components/learn/GlossaryText";
 import { German } from "@/components/learn/German";
 import type { WidgetProps } from "../explore-widgets";
 
@@ -20,7 +21,7 @@ export function TableWidget({ body }: WidgetProps<"table">) {
             <tr key={r} className="border-b border-line last:border-b-0">
               {row.map((cell, c) => (
                 <td key={c} className="px-3 py-3 align-top sm:px-4">
-                  {body.deColumns.includes(c) ? <German className="hyphens-auto text-german">{cell}</German> : cell}
+                  {body.deColumns.includes(c) ? <German className="hyphens-auto text-german">{cell}</German> : <Gloss id={`cell:${r}:${c}`} text={cell} />}
                 </td>
               ))}
             </tr>

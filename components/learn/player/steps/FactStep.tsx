@@ -1,3 +1,4 @@
+import { Gloss } from "@/components/learn/GlossaryText";
 import { StepHeader } from "../StepHeader";
 import type { StepProps } from "../player-types";
 
@@ -6,7 +7,7 @@ export function FactStep({ step, ctx }: StepProps<"fact">) {
   return (
     <div className="space-y-6">
       <StepHeader eyebrow="Fun fact" title={step.title} headingRef={ctx.headingRef} />
-      <p className="rounded-lg bg-brand-wash p-5 text-german">{step.text}</p>
+      <p className="rounded-lg bg-brand-wash p-5 text-german"><Gloss id="text" text={step.text} /></p>
     </div>
   );
 }

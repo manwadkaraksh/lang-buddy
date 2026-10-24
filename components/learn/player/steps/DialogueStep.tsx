@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { Check, Square, Volume2 } from "lucide-react";
 import { isAvatarWho } from "@/components/learn/avatar/avatar-types";
+import { Gloss } from "@/components/learn/GlossaryText";
 import { Bubble } from "@/components/learn/Bubble";
 import { SceneStage, type StageSpeaker } from "@/components/learn/SceneStage";
 import { German } from "@/components/learn/German";
@@ -130,7 +131,7 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
         </ol>
       </div>
 
-      {isLast && step.caption && <p className="rounded-md bg-brand-wash p-4 font-semibold">{step.caption}</p>}
+      {isLast && step.caption && <p className="rounded-md bg-brand-wash p-4 font-semibold"><Gloss id="caption" text={step.caption} /></p>}
 
       {chipIds.length > 0 && (
         <section aria-label="Phrases collected" className="flex flex-wrap items-center gap-2 rounded-lg border border-line bg-surface p-4">

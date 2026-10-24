@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { saveLessonWords } from "@/app/learn/actions";
 import { Avatar } from "@/components/learn/Avatar";
 import { German } from "@/components/learn/German";
@@ -27,7 +28,7 @@ const PIECES = Array.from({ length: 16 }, (_, i) => ({
 
 /** The Done screen after the last step: score, what to revisit, the real-world task and what comes next. */
 export function DoneStep({ ctx }: { ctx: PlayerContext }) {
-  const { lesson, cast, state, dispatch, headingRef, persist, bestScore } = ctx;
+  const { lesson, cast, state, dispatch, headingRef, persist, bestScore, following } = ctx;
   const [words, setWords] = useState<{ status: "idle" | "saving" | "saved" | "error"; added: number; alreadySaved: number }>({ status: "idle", added: 0, alreadySaved: 0 });
   const wordCount = lessonWordRows(lesson).length;
   const saveWords = async () => {
@@ -76,11 +77,16 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
           <p className="font-semibold">{tone.message}</p>
           {persist && bestScore !== null && bestScore > score && <p className="text-sm text-ink-2">Your best so far: {bestScore} of {questions.length}.</p>}
           <p className="text-ink-2">{band.text}</p>
-          {revisit >= 0 && (
-            <Button type="button" variant="outline" onClick={() => dispatch({ type: "goToStep", index: revisit })}>
-              Revisit: {lesson.steps[revisit].title}
+          <div className="flex flex-wrap gap-3 pt-1">
+            {revisit >= 0 && (
+              <Button type="button" variant="outline" onClick={() => dispatch({ type: "goToStep", index: revisit })}>
+                Revisit: {lesson.steps[revisit].title}
+              </Button>
+            )}
+            <Button type="button" variant="outline" onClick={() => dispatch({ type: "retakeQuiz" })}>
+              Retake the quiz
             </Button>
-          )}
+          </div>
         </section>
       )}
 
@@ -125,16 +131,34 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
         </section>
       )}
 
-      <div className="flex flex-wrap gap-3">
-        <Link href="/learn" className={cn(buttonVariants({ size: "lg" }), "w-full sm:w-auto")}>
-          Back to course
-        </Link>
-        <Button type="button" variant="outline" size="lg" onClick={() => dispatch({ type: "retakeQuiz" })}>
-          Retake the quiz
-        </Button>
-        <Button type="button" variant="outline" size="lg" onClick={() => dispatch({ type: "replayScene" })}>
-          Replay the scene
-        </Button>
+      {following?.finishedModule && (
+        <section className="space-y-1 rounded-md bg-brand-wash p-4">
+          <p className={LABEL}>Module checkpoint</p>
+          <p className="font-semibold">You have finished every lesson in {following.finishedModule.title}.</p>
+          <p>{following.finishedModule.task}</p>
+        </section>
+      )}
+      {following && !following.next && <p className="rounded-md bg-brand-wash p-4 font-semibold">That was the last lesson of the A1 course. Well done!</p>}
+      <div className="space-y-3 sm:text-center">
+        {following?.next && (
+          <p className="text-ink-2">
+            {following.next.startsModule ? `Next module: ${following.next.startsModule}. ` : ""}Up next: Lesson {following.next.number}, <German>{following.next.title}</German>
+          </p>
+        )}
+        <div className="flex flex-wrap gap-3 sm:justify-center">
+          {following?.next && (
+            <Link href={`/learn/${following.next.id}`} className={cn(buttonVariants({ size: "lg" }), "w-full sm:w-auto")}>
+              {following.next.startsModule ? "Start next module" : "Next lesson"}
+              <ArrowRight aria-hidden />
+            </Link>
+          )}
+          <Link href="/learn" className={cn(buttonVariants({ size: "lg", variant: following?.next ? "outline" : "default" }), "w-full sm:w-auto")}>
+            Back to course
+          </Link>
+          <Button type="button" variant="outline" size="lg" className="w-full sm:w-auto" onClick={() => dispatch({ type: "replayScene" })}>
+            Replay the scene
+          </Button>
+        </div>
       </div>
     </div>
   );

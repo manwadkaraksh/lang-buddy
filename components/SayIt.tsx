@@ -1,6 +1,7 @@
 "use client";
 
 import { Check, CircleAlert, CircleMinus, Loader2, Mic, Plus, RotateCcw, Square, X } from "lucide-react";
+import { BetaTag, SPEAKING_BETA_NOTE } from "@/components/BetaTag";
 import { ListenButton } from "@/components/ListenButton";
 import { Button } from "@/components/ui/button";
 import type { SayIt } from "@/hooks/use-say-it";
@@ -8,10 +9,20 @@ import { MAX_RECORDING_SECONDS } from "@/lib/speech/config";
 import { speechMessage, wordsToWorkOn, type SpeechResult, type WordResult, type WordStatus } from "@/lib/speech/result";
 import { cn } from "@/lib/utils";
 
-/** The microphone button. It is left out when the browser cannot record, since speaking practice is optional everywhere. */
-export function SayItButton({ sayIt, label, className }: { sayIt: SayIt; label: string; className?: string }) {
+/**
+ * The microphone button, left out when the browser cannot record (speaking practice is optional everywhere). "icon" sits beside
+ * Listen; "big" is the main button of the Practice session.
+ */
+export function SayItButton({ sayIt, label, variant = "icon", className }: { sayIt: SayIt; label: string; variant?: "icon" | "big"; className?: string }) {
   if (!sayIt.canRecord) return null;
   const isBusy = sayIt.phase === "recording" || sayIt.phase === "checking";
+  if (variant === "big") {
+    return (
+      <Button type="button" variant="outline" size="lg" disabled={isBusy} onClick={sayIt.start} aria-label={`Say it (beta): ${label}`} className={className}>
+        <Mic aria-hidden /> Say it
+      </Button>
+    );
+  }
   return (
     <Button
       type="button"
@@ -19,7 +30,7 @@ export function SayItButton({ sayIt, label, className }: { sayIt: SayIt; label: 
       size="icon"
       disabled={isBusy}
       onClick={sayIt.start}
-      aria-label={`Say it: ${label}`}
+      aria-label={`Say it (beta): ${label}`}
       aria-expanded={sayIt.phase !== "idle"}
       className={className}
     >
@@ -128,6 +139,11 @@ export function SayItPanel({ sayIt, text }: { sayIt: SayIt; text: string }) {
       <div aria-live="polite" className="sr-only">
         {announcement}
       </div>
+
+      <p className="flex items-start gap-2 text-sm text-ink-2">
+        <BetaTag className="mt-0.5" />
+        <span>{SPEAKING_BETA_NOTE}</span>
+      </p>
 
       {sayIt.phase === "recording" && (
         <div className="flex flex-wrap items-center gap-3">

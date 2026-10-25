@@ -44,7 +44,7 @@ export function MistakesStep({ step, ctx }: StepProps<"mistakes">) {
               {isOpen && (
                 <div id={`${item.id}-detail`} className="space-y-4 px-5 pb-5">
                   <ul className="space-y-3">
-                    <Bubble line={item.said} speaker={speakerLabel(item.said)} side="right" showEnglish={state.showEnglish} showAvatar />
+                    <Bubble line={item.said} speaker={speakerLabel(item.said)} side="right" showEnglish={state.showEnglish} showAvatar isMistake />
                     <Bubble line={item.reply} speaker={speakerLabel(item.reply)} side="left" showEnglish={state.showEnglish} showAvatar className="lb-reply" />
                   </ul>
                   <div className="lb-fix space-y-1 rounded-md bg-brand-wash p-4">

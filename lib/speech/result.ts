@@ -33,13 +33,15 @@ export function wordStatus(errorType: string | undefined, score: number, isName:
   return score >= WORD_GOOD_FROM ? "good" : "almost";
 }
 
-/** Returns null when Azure heard nothing it could score (no speech, or only silence, which comes back as zeros for every word). */
+/**
+ * Returns null when Azure heard no speech at all. Silence comes back as a success whose recognised text is only a full stop
+ * (and zero for every word); a wrong sentence comes back as real words, so it still gets a score.
+ */
 export function toSpeechResult(azure: AzureAssessment): SpeechResult | null {
   const best = azure.NBest?.[0];
   if (azure.RecognitionStatus !== "Success" || !best) return null;
   const round = (value: number | undefined) => Math.round(value ?? 0);
-  const heardNothing = (best.Display ?? best.Lexical ?? "").trim() === "" || ((best.AccuracyScore ?? 0) === 0 && (best.CompletenessScore ?? 0) === 0);
-  if (heardNothing) return null;
+  if (!/\p{L}/u.test(best.Display ?? best.Lexical ?? "")) return null;
   const words = (best.Words ?? []).map((word): WordResult => {
     const text = word.Word ?? "";
     const score = round(word.AccuracyScore);
@@ -65,14 +67,22 @@ const MESSAGES: Record<SpeechTone, Omit<SpeechMessage, "tone">> = {
   again: { heading: "Noch einmal?", message: "Listen first, then say it slowly. Every try helps, and a score at this stage is normal." },
 };
 
+/** The one number shown as the score: the overall score, or the accuracy for a single word, where fluency means nothing. */
+export function overallScore(result: SpeechResult): number {
+  return result.words.length <= 1 ? result.accuracy : result.pron;
+}
+
 /**
- * The heading above the numbers. It follows the overall score (or the accuracy, for a single word, where fluency means nothing).
- * The bands are set low on purpose: a beginner's first tries rarely reach 80, and the numbers are for them to watch over time.
+ * The heading above the numbers. The bands are set low on purpose: a beginner's first tries rarely reach 80, and the numbers
+ * are for them to watch over time.
  */
-export function speechMessage(result: SpeechResult): SpeechMessage {
-  const score = result.words.length <= 1 ? result.accuracy : result.pron;
+export function speechMessageForScore(score: number): SpeechMessage {
   const tone: SpeechTone = score >= 75 ? "good" : score >= 50 ? "almost" : "again";
   return { tone, ...MESSAGES[tone] };
+}
+
+export function speechMessage(result: SpeechResult): SpeechMessage {
+  return speechMessageForScore(overallScore(result));
 }
 
 /** The words worth another try (not good, not a name). */

@@ -101,9 +101,13 @@ describe("Azure's answer for German", () => {
     expect(toSpeechResult({ RecognitionStatus: "InitialSilenceTimeout" })).toBeNull();
     expect(toSpeechResult({ RecognitionStatus: "NoMatch" })).toBeNull();
     expect(toSpeechResult({ RecognitionStatus: "Success", NBest: [] })).toBeNull();
-    // Silence comes back as a success with nothing heard and zero for every word: say "I heard nothing", never "needs work".
-    const silence: AzureAssessment = { RecognitionStatus: "Success", NBest: [{ Display: "", AccuracyScore: 0, FluencyScore: 0, CompletenessScore: 0, PronScore: 0, Words: [{ Word: "Moin", AccuracyScore: 0, ErrorType: "Omission" }] }] };
+    // Real silence, as Azure sends it: a success whose text is only a full stop. Say "I heard nothing", never "needs work".
+    const silence: AzureAssessment = { RecognitionStatus: "Success", NBest: [{ Display: ".", Lexical: ".", AccuracyScore: 0, FluencyScore: 0, CompletenessScore: 0, PronScore: 0, Words: [{ Word: "Moin", AccuracyScore: 0, ErrorType: "Omission" }] }] };
     expect(toSpeechResult(silence)).toBeNull();
+    // A wrong sentence is real speech and still gets a score (Azure's answer when "Moin! Gut geschlafen?" was said for "Danke, gut. Und dir?").
+    const wrong: AzureAssessment = { RecognitionStatus: "Success", NBest: [{ Display: "Und gut, gut.", AccuracyScore: 22, FluencyScore: 0, CompletenessScore: 25, PronScore: 9.4, Words: [{ Word: "Und", AccuracyScore: 12, ErrorType: "Insertion" }, { Word: "Danke", AccuracyScore: 0, ErrorType: "Omission" }] }] };
+    expect(toSpeechResult(wrong)?.pron).toBe(9);
+    expect(toSpeechResult(wrong)?.words.map((w) => w.status)).toEqual(["extra", "missing"]);
   });
 });
 

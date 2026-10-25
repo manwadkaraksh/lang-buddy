@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { startQuiz, type StartQuizResult } from "@/app/(app)/practice/actions";
+import { BetaTag, SPEAKING_BETA_NOTE } from "@/components/BetaTag";
 import { FocusNext, type WeakTopicRow } from "@/components/FocusNext";
 import { FormError } from "@/components/form-error";
 import { PageContainer } from "@/components/PageContainer";
@@ -54,12 +55,15 @@ export function QuizView({
   wordCount,
   dueCount,
   linked,
+  sayLessonCount,
   weakTopics,
   availability,
 }: {
   wordCount: number;
   dueCount: number;
   linked: LinkedTarget | null;
+  /** How many lessons are finished: "Say it" needs at least one, since it uses their sentences. */
+  sayLessonCount: number;
   weakTopics: WeakTopicRow[];
   availability: Record<PractiseTopic, TopicAvailability>;
 }) {
@@ -86,7 +90,7 @@ export function QuizView({
   const linkedTopic = linked?.target.kind === "topic" ? linked.target.topic : null;
   const linkedBlocked = linkedTopic ? !availability[linkedTopic].available : false;
   const hasFilledLinked = offerLinked && linked !== null;
-  const hasFocus = weakTopics.some(({ topic }) => isPractiseTopic(topic));
+  const hasFocus = weakTopics.some(({ topic }) => isPractiseTopic(topic) || (topic === "Pronunciation" && sayLessonCount > 0));
 
   return (
     // The start screen is wide (two columns); the quiz, its loading state and the results are one narrow centred column,
@@ -204,14 +208,34 @@ export function QuizView({
               )}
             </section>
 
+            <section aria-labelledby="say-it" className={`${CARD} lg:col-start-1`}>
+              <h2 id="say-it" className={`${LABEL} flex items-center gap-2`}>
+                Say it <BetaTag />
+              </h2>
+              <p className="text-title">Say sentences from your lessons.</p>
+              <p className="text-ink-2">
+                {sayLessonCount > 0
+                  ? "Five sentences from lessons you have finished. Say each one and see which words need another try."
+                  : "Finish a lesson first, and its sentences will be here to say out loud."}
+              </p>
+              {sayLessonCount > 0 && <p className="text-sm text-ink-2">{SPEAKING_BETA_NOTE}</p>}
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+                <Button asChild variant="outline">
+                  <Link href={sayLessonCount > 0 ? "/practice/say" : "/learn"}>{sayLessonCount > 0 ? "Say it" : "Go to Learn"}</Link>
+                </Button>
+                {sayLessonCount > 0 && <span className="text-sm text-ink-2">Optional. Uses your microphone.</span>}
+              </div>
+            </section>
+
             <aside
               aria-label="Suggestions"
-              className={`lg:col-start-2 lg:row-start-1 ${hasFilledLinked ? "lg:row-span-3" : "lg:row-span-2"}`}
+              className={`lg:col-start-2 lg:row-start-1 ${hasFilledLinked ? "lg:row-span-4" : "lg:row-span-3"}`}
             >
               {hasFocus ? (
                 <FocusNext
                   weakTopics={weakTopics}
                   availability={availability}
+                  speakingHref={sayLessonCount > 0 ? "/practice/say" : undefined}
                   action={(topic) => (
                     <Button type="button" variant="outline" size="sm" onClick={() => start({ kind: "topic", topic })}>
                       Practise<span className="sr-only"> {topic}</span>

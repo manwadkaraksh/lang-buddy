@@ -40,7 +40,7 @@ function messageFor(error: unknown): string {
 /**
  * One "Say it" for one sentence: ask for the microphone, record up to 15 seconds, send the recording to /api/speech/assess and
  * hold the result. Only one recording at a time; starting one also stops any audio that is playing, so the microphone never
- * hears the speaker.
+ * hears the speaker. The recording itself is never kept.
  */
 export function useSayIt(text: string, lessonId?: string): SayIt {
   const [phase, setPhase] = useState<SayItPhase>("idle");

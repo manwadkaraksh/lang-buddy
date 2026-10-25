@@ -71,7 +71,7 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
           variant="outline"
           size="sm"
           className="min-h-11"
-          onClick={() => (isSceneSpeaking ? stopSpeaking() : void speakAll(moment.lines.map((line) => ({ text: line.de, ...speakerOfLine(line) }))))}
+          onClick={() => (isSceneSpeaking ? stopSpeaking() : void speakAll(moment.lines.filter((line) => !line.mistake).map((line) => ({ text: line.de, ...speakerOfLine(line) }))))}
         >
           {isSceneSpeaking ? <Square aria-hidden className="fill-current" /> : <Volume2 aria-hidden />}
           {isSceneSpeaking ? "Stop the scene" : "Play the scene"}

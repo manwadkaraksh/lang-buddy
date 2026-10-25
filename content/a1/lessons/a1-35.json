@@ -154,7 +154,8 @@
               "who": "maya",
               "mood": "happy",
               "de": "Da war ich bei meinem Nachbarn. Sie hat Kuchen gebacken.",
-              "en": "Then I was at my neighbour's. She baked cake."
+              "en": "Then I was at my neighbour's. She baked cake.",
+              "mistake": true
             },
             {
               "id": "a1-35.scene.m2.2",

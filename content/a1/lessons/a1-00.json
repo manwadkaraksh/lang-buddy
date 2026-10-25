@@ -70,8 +70,8 @@
           "time": "evening",
           "place": "Kitchen · 19:00",
           "lines": [
-            { "id": "a1-00.scene.m1.1", "who": "maya", "mood": "confused", "de": "Ent... schul... digung? Ist das richtig?", "en": "Ent... schul... digung? Is that right?" },
-            { "id": "a1-00.scene.m1.2", "who": "jonas", "mood": "happy", "de": "Fast! Noch einmal: Ent-schul-di-gung.", "en": "Almost! Once more: Ent-schul-di-gung." },
+            { "id": "a1-00.scene.m1.1", "who": "maya", "mood": "confused", "de": "Entschuldikung? Ist das richtig?", "en": "Excuse me? Is that right?", "mistake": true },
+            { "id": "a1-00.scene.m1.2", "who": "jonas", "mood": "happy", "de": "Fast! Noch einmal: Entschuldigung.", "en": "Almost! Once more: Entschuldigung." },
             { "id": "a1-00.scene.m1.3", "who": "maya", "mood": "happy", "de": "Entschuldigung!", "en": "Excuse me!" },
             { "id": "a1-00.scene.m1.4", "who": "jonas", "mood": "happy", "de": "Super! Das klingt schon gut.", "en": "Great! That already sounds good." }
           ],

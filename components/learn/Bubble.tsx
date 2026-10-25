@@ -20,6 +20,7 @@ export function Bubble({
   side,
   showEnglish,
   showAvatar = false,
+  isMistake = false,
   className,
   style,
 }: {
@@ -28,10 +29,13 @@ export function Bubble({
   side: "left" | "right";
   showEnglish: boolean;
   showAvatar?: boolean;
+  /** A slip (the "said" line of a Watch out, or a scene line marked `mistake`): shown, but never voiced or offered for Say it, so nobody learns it by ear. */
+  isMistake?: boolean;
   className?: string;
   style?: React.CSSProperties;
 }) {
   const sayIt = useSayIt(line.de, lessonIdFromItemId(line.id));
+  const isSilent = isMistake || line.mistake === true;
   return (
     <li style={style} className={cn("flex items-end gap-2", side === "right" && "flex-row-reverse", className)}>
       {showAvatar && isAvatarWho(line.who) && <Avatar who={line.who} mood={line.mood} size={40} decorative />}
@@ -47,9 +51,10 @@ export function Bubble({
           {line.stage && <p className="text-sm italic text-ink-2">{line.stage}</p>}
           <div className="flex items-center gap-1">
             <German className="text-german">{line.de}</German>
-            <ListenButton request={{ text: line.de, ...speakerOfLine(line) }} label={line.de} className="text-ink-2" />
-            <SayItButton sayIt={sayIt} label={line.de} className="text-ink-2" />
+            {!isSilent && <ListenButton request={{ text: line.de, ...speakerOfLine(line) }} label={line.de} className="text-ink-2" />}
+            {!isSilent && <SayItButton sayIt={sayIt} label={line.de} className="text-ink-2" />}
           </div>
+          {line.mistake === true && <p className="text-sm font-semibold text-ink-2">A slip: not a sentence to copy.</p>}
           {showEnglish && <p className="text-sm text-ink-2">{line.en}</p>}
         </div>
         <div className="w-[min(100%,26rem)]">

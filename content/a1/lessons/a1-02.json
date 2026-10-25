@@ -142,7 +142,7 @@
           "setup": "Maya squeezes past a passenger and says sorry in English.",
           "said": { "id": "a1-02.mistake.2.said", "who": "maya", "mood": "neutral", "de": "Sorry!", "en": "Sorry!" },
           "reply": { "id": "a1-02.mistake.2.reply", "who": "extra", "name": "Passenger", "look": 3, "mood": "neutral", "de": "Entschuldigung!", "en": "Excuse me!" },
-          "fix": "Entschuldigung is long but worth it; say it in chunks: Ent-schul-di-gung."
+          "fix": "Entschuldigung is long but worth it; say it slowly, one part at a time."
         },
         {
           "id": "a1-02.mistake.3",

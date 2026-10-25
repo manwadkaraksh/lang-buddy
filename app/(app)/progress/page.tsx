@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { AccuracyByTopic } from "@/components/AccuracyByTopic";
+import { SpeakingProgress } from "@/components/SpeakingProgress";
 import { FocusNext } from "@/components/FocusNext";
 import { LessonRings } from "@/components/LessonRings";
 import { FormError } from "@/components/form-error";
@@ -18,6 +19,7 @@ import { CALENDAR_WEEKS } from "@/lib/progress/config";
 import { weakTopicInsight } from "@/lib/progress/insight";
 import { loadProgress, type Progress } from "@/lib/progress/load-progress";
 import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
+import { loadSpeakingRows, summariseSpeaking } from "@/lib/progress/speaking";
 import { topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
 import { getTimeZone } from "@/lib/time/timezone";
@@ -50,7 +52,7 @@ export default async function Page() {
     );
   }
 
-  const [words, notes, weak, lessonProgress] = await Promise.all([
+  const [words, notes, weak, lessonProgress, speakingRows] = await Promise.all([
     getSavedWords(supabase),
     getAllNotes(supabase),
     // Without the ranking the page just has no Focus next card.
@@ -59,7 +61,13 @@ export default async function Page() {
       return [];
     }),
     getLessonProgress(supabase),
+    // Without the history (or before migration 0022) the card just says where to start.
+    loadSpeakingRows(supabase, progress.today).catch((error) => {
+      logger.error("speaking history failed", { type: String(error) });
+      return [];
+    }),
   ]);
+  const speaking = summariseSpeaking(speakingRows, timeZone, progress.today);
   const coursePath = buildCoursePath(getCourse(), lessonProgress);
 
   return (
@@ -93,6 +101,7 @@ export default async function Page() {
           <FocusNext
             weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
             availability={topicAvailability(words, notes)}
+            speakingHref="/practice/say"
             action={(topic) => (
               <Button asChild variant="outline" size="sm">
                 <Link href={`/practice?topic=${encodeURIComponent(topic)}`}>
@@ -107,6 +116,7 @@ export default async function Page() {
           <ProgressCalendar weeks={buildCalendar(progress.activeDays, progress.today, CALENDAR_WEEKS)} />
           <LessonRings modules={coursePath.modules} />
           <AccuracyByTopic accuracy={progress.accuracy} />
+          <SpeakingProgress summary={speaking} />
         </div>
 
         <section aria-labelledby="words" className={`${CARD} space-y-3 lg:col-start-2 lg:row-start-2`}>

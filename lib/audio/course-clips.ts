@@ -28,7 +28,7 @@ export function collectCourseClips(lessons: LessonData[], noteExamples: string[]
   for (const lesson of lessons) {
     for (const word of lesson.words) add(word.de, { who: "narrator" });
     for (const step of lesson.steps) {
-      if (step.type === "dialogue") step.moments.forEach((moment) => moment.lines.forEach(line));
+      if (step.type === "dialogue") step.moments.forEach((moment) => moment.lines.forEach((item) => !item.mistake && line(item)));
       if (step.type === "walkthrough") add(step.finish.de, { who: step.finish.who });
       if (step.type === "quiz") {
         step.questions.forEach((question) => {
@@ -37,7 +37,7 @@ export function collectCourseClips(lessons: LessonData[], noteExamples: string[]
       }
       if (step.type === "mistakes") {
         step.items.forEach((item) => {
-          line(item.said);
+          // The slip (said) is shown in the lesson but never voiced; only the reply is.
           line(item.reply);
         });
       }

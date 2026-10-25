@@ -14,6 +14,7 @@ export const Line = z.object({
   de: z.string().min(1),
   en: z.string().min(1),
   stage: z.string().optional(),            // "(holds up a plastic bag)"
+  mistake: z.boolean().optional(),         // a deliberate slip by the learner: shown, but never voiced, played or offered for Say it
   voice: z.string().optional(),            // one-off override, e.g. de-CH for "Grüezi mitenand!"
   name: z.string().optional(),             // walk-ons (who: "extra") are named per line: "Seller", "Herr Becker"
   look: z.number().int().min(0).max(3).optional(), // which of the 4 generic avatars a walk-on uses; a recurring one keeps its number

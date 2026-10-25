@@ -7,6 +7,7 @@ import { isNoteQuizzable } from "@/lib/quiz/note-questions";
 import { countDueWords } from "@/lib/quiz/select-words";
 import { isPractiseTopic, topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
+import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { getSavedWords } from "@/lib/words/saved-words";
 
 export const metadata = { title: "Practice" };
@@ -14,7 +15,7 @@ export const metadata = { title: "Practice" };
 export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const params = await searchParams;
   const supabase = await createClient();
-  const [words, notes, weak] = await Promise.all([
+  const [words, notes, weak, progress] = await Promise.all([
     getSavedWords(supabase),
     getAllNotes(supabase),
     // Without the ranking the page just has no Focus next card.
@@ -22,6 +23,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
       logger.error("weak topics failed", { type: String(error) });
       return [];
     }),
+    getLessonProgress(supabase),
   ]);
 
   // A topic or note named in the link is offered first, never started on its own.
@@ -38,6 +40,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
       wordCount={words.length}
       dueCount={countDueWords(words)}
       linked={linked}
+      sayLessonCount={progress.filter((row) => row.status === "completed").length}
       weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
       availability={topicAvailability(words, notes)}
     />

@@ -15,7 +15,7 @@ import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
 import { requireProfile } from "@/lib/profile/queries";
 import { nextStep } from "@/lib/quiz/next-step";
 import { countDueWords } from "@/lib/quiz/select-words";
-import { isPractiseTopic, topicAvailability } from "@/lib/quiz/targets";
+import { isPracticeTopic, topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
 import { getTimeZone } from "@/lib/time/timezone";
 import { getSavedWords } from "@/lib/words/saved-words";
@@ -47,9 +47,9 @@ export default async function TodayPage() {
   ]);
   const nextLesson = nextLessonFor(lessonProgress);
 
-  // The most important weak topic that can be practised today.
+  // The most important weak topic that can be practiced today.
   const availability = topicAvailability(words, notes);
-  const focus = weak.find((entry) => isPractiseTopic(entry.topic) && availability[entry.topic].available);
+  const focus = weak.find((entry) => isPracticeTopic(entry.topic) && availability[entry.topic].available);
 
   return (
     <PageContainer className="max-w-6xl space-y-6">
@@ -74,7 +74,7 @@ export default async function TodayPage() {
               <p className="text-title">{weakTopicInsight(focus)}</p>
               <Button asChild variant="outline">
                 <Link href={`/practice?topic=${encodeURIComponent(focus.topic)}`}>
-                  Practise {focus.topic.toLowerCase()}
+                  Practice {focus.topic.toLowerCase()}
                 </Link>
               </Button>
             </section>

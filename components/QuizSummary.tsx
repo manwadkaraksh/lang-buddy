@@ -3,8 +3,8 @@ import { Check, X } from "lucide-react";
 import { ArticlePill } from "@/components/ArticlePill";
 import { Button } from "@/components/ui/button";
 import type { QuizResult } from "@/components/QuizSession";
-import { groupMissed, practisableTopic, questionKey, quizTopicLabel } from "@/lib/quiz/summary";
-import type { PractiseTopic, TopicAvailability } from "@/lib/quiz/targets";
+import { groupMissed, practicableTopic, questionKey, quizTopicLabel } from "@/lib/quiz/summary";
+import type { PracticeTopic, TopicAvailability } from "@/lib/quiz/targets";
 import { BLANK_MARK } from "@/lib/quiz/types";
 import { cn } from "@/lib/utils";
 
@@ -71,14 +71,14 @@ export function QuizSummary({
   results,
   unsavedCount,
   availability,
-  onPractise,
+  onPractice,
   onAgain,
   onBack,
 }: {
   results: QuizResult[];
   unsavedCount: number;
-  availability: Record<PractiseTopic, TopicAvailability>;
-  onPractise: (topic: PractiseTopic) => void;
+  availability: Record<PracticeTopic, TopicAvailability>;
+  onPractice: (topic: PracticeTopic) => void;
   onAgain: () => void;
   onBack: () => void;
 }) {
@@ -139,14 +139,14 @@ export function QuizSummary({
           <h3 className={LABEL}>To look at again</h3>
           <div className="mt-3 divide-y divide-line">
             {missed.map(({ topic, questions }) => {
-              const practise = practisableTopic(topic, availability);
+              const practice = practicableTopic(topic, availability);
               return (
                 <section key={topic} aria-label={quizTopicLabel(topic)} className="py-3 first:pt-0 last:pb-0">
                   <div className="flex items-center justify-between gap-3">
                     <h4 className="font-semibold">{quizTopicLabel(topic)}</h4>
-                    {practise && (
-                      <Button type="button" variant="outline" size="sm" onClick={() => onPractise(practise)}>
-                        Practise {practise.toLowerCase()}
+                    {practice && (
+                      <Button type="button" variant="outline" size="sm" onClick={() => onPractice(practice)}>
+                        Practice {practice.toLowerCase()}
                       </Button>
                     )}
                   </div>

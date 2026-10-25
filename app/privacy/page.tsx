@@ -35,7 +35,7 @@ export default function Page() {
           <li>
             <strong>Tutor chat:</strong> your messages and the tutor&apos;s replies are deleted automatically after 30
             days. For each question you ask we also keep only its topic (for example &ldquo;Cases&rdquo;) and the time,
-            with none of your words, for 60 days. We use this to suggest what to practise.
+            with none of your words, for 60 days. We use this to suggest what to practice.
           </li>
           <li>
             <strong>Counters:</strong> to keep costs under control we count how many translations and quizzes you

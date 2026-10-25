@@ -9,8 +9,8 @@ export function TableWidget({ body }: WidgetProps<"table">) {
       <table className="w-full border-collapse text-left">
         <thead>
           <tr className="border-b border-line">
-            {body.columns.map((column) => (
-              <th key={column} scope="col" className="px-3 py-3 text-label uppercase text-ink-2 sm:px-4">
+            {body.columns.map((column, index) => (
+              <th key={`${index}-${column}`} scope="col" className="px-3 py-3 text-label uppercase text-ink-2 sm:px-4">
                 {column}
               </th>
             ))}

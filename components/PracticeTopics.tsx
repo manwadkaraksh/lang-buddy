@@ -1,9 +1,9 @@
 "use client";
 
 import { QuizTopicCard } from "@/components/QuizTopicCard";
-import { PRACTISE_TOPICS, type PractiseTopic, type TopicAvailability } from "@/lib/quiz/targets";
+import { PRACTICE_TOPICS, type PracticeTopic, type TopicAvailability } from "@/lib/quiz/targets";
 
-const TOPIC_DESCRIPTIONS: Record<PractiseTopic, string> = {
+const TOPIC_DESCRIPTIONS: Record<PracticeTopic, string> = {
   Articles: "Pick der, die or das for your saved nouns.",
   Plurals: "Type the plural of your saved nouns.",
   Pronouns: "Fill in ich, mir, ihn and the others from your notes' examples.",
@@ -22,28 +22,28 @@ const TOPIC_DESCRIPTIONS: Record<PractiseTopic, string> = {
 };
 
 // Two groups so fifteen cards stay easy to scan.
-const GROUPS: { id: string; label: string; topics: readonly PractiseTopic[] }[] = [
-  { id: "grammar", label: "Grammar", topics: PRACTISE_TOPICS.slice(0, 12) },
-  { id: "everyday", label: "Everyday language", topics: PRACTISE_TOPICS.slice(12) },
+const GROUPS: { id: string; label: string; topics: readonly PracticeTopic[] }[] = [
+  { id: "grammar", label: "Grammar", topics: PRACTICE_TOPICS.slice(0, 12) },
+  { id: "everyday", label: "Everyday language", topics: PRACTICE_TOPICS.slice(12) },
 ];
 
-const FROM_WORDS: readonly PractiseTopic[] = ["Articles", "Plurals"];
+const FROM_WORDS: readonly PracticeTopic[] = ["Articles", "Plurals"];
 
 // Joined as a plain string: twMerge (inside cn) would drop the custom text-label size when a colour follows it.
 const LABEL = "text-label uppercase text-ink-2";
 
-/** Every topic the learner can practise, as a grid of cards. */
+/** Every topic the learner can practice, as a grid of cards. */
 export function PracticeTopics({
   availability,
-  onPractise,
+  onPractice,
 }: {
-  availability: Record<PractiseTopic, TopicAvailability>;
-  onPractise: (topic: PractiseTopic) => void;
+  availability: Record<PracticeTopic, TopicAvailability>;
+  onPractice: (topic: PracticeTopic) => void;
 }) {
   return (
-    <section aria-labelledby="practise-topic" className="rounded-lg border border-line bg-surface p-5 md:p-6">
-      <h2 id="practise-topic" className={LABEL}>
-        Practise a topic
+    <section aria-labelledby="practice-topic" className="rounded-lg border border-line bg-surface p-5 md:p-6">
+      <h2 id="practice-topic" className={LABEL}>
+        Practice a topic
       </h2>
       {GROUPS.map((group) => (
         <div key={group.id} className="mt-4 first:mt-3">
@@ -58,7 +58,7 @@ export function PracticeTopics({
                 availability={availability[topic]}
                 // An odd last card fills the row instead of leaving a hole.
                 className="sm:last:odd:col-span-2"
-                onPractise={() => onPractise(topic)}
+                onPractice={() => onPractice(topic)}
               />
             ))}
           </ul>

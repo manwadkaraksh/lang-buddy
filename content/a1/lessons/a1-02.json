@@ -150,7 +150,7 @@
           "setup": "The waiter hears Maya's accent and switches to English.",
           "said": { "id": "a1-02.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Ein Wasser, bitte.", "en": "A water, please." },
           "reply": { "id": "a1-02.mistake.3.reply", "who": "extra", "name": "Waiter", "look": 2, "mood": "happy", "de": "Ein Wasser? Sure!", "en": "A water? Sure!" },
-          "fix": "Germans may switch to English when they hear an accent. Smile and say Ich möchte Deutsch üben (I'd like to practise German)."
+          "fix": "Germans may switch to English when they hear an accent. Smile and say Ich möchte Deutsch üben (I'd like to practice German)."
         }
       ]
     },
@@ -250,7 +250,7 @@
   "scoreBands": [
     {
       "min": 0,
-      "text": "Make a flashcard for each line of the first table and practise five a day.",
+      "text": "Make a flashcard for each line of the first table and practice five a day.",
       "revisit": "a1-02.s.kit"
     },
     {

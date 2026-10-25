@@ -5,7 +5,7 @@ import { weakTopicInsight } from "@/lib/progress/insight";
 import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
 import { isNoteQuizzable } from "@/lib/quiz/note-questions";
 import { countDueWords } from "@/lib/quiz/select-words";
-import { isPractiseTopic, topicAvailability } from "@/lib/quiz/targets";
+import { isPracticeTopic, topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { getSavedWords } from "@/lib/words/saved-words";
@@ -28,7 +28,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
 
   // A topic or note named in the link is offered first, never started on its own.
   let linked: LinkedTarget | null = null;
-  if (isPractiseTopic(params.topic)) {
+  if (isPracticeTopic(params.topic)) {
     linked = { target: { kind: "topic", topic: params.topic }, title: params.topic };
   } else if (params.note) {
     const note = notes.find((candidate) => candidate.id === params.note);

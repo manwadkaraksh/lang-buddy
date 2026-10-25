@@ -161,7 +161,7 @@ export function filterWords(words: SavedWord[], filters: WordFilters, now = Date
  * "az": by base form, ignoring case and accents.
  * "needs-practice": most lapses first, then the card that has been due longest, then newest.
  * Before any quiz every card has no lapses and is due from the day it was saved, so this
- * starts with the words saved longest ago and never practised.
+ * starts with the words saved longest ago and never practiced.
  */
 export function sortWords(words: SavedWord[], mode: SortMode): SavedWord[] {
   const byNewest = (a: SavedWord, b: SavedWord) => Date.parse(b.createdAt) - Date.parse(a.createdAt);

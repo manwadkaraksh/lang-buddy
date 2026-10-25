@@ -33,7 +33,7 @@ const utcDay = (iso: string) => iso.slice(0, 10);
  * - Chat: a topic is a signal after questions on at least 3 separate days (UTC) in the last 14; many questions on one day count once.
  * - Ranking: mistakes, plus one point for a chat signal. Ties go to the higher error rate, then the latest mistake.
  * - A chat signal alone never outranks quiz mistakes: such topics only fill the list while fewer than three topics are weak from quizzes.
- * - "Other" is never ranked: it is not a topic a learner can practise.
+ * - "Other" is never ranked: it is not a topic a learner can practice.
  */
 export function rankWeakTopics(params: {
   attempts: QuizAttemptRow[];

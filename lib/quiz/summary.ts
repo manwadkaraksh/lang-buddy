@@ -1,5 +1,5 @@
 import type { NoteTopic } from "@/lib/notes/config";
-import { isPractiseTopic, type PractiseTopic, type TopicAvailability } from "@/lib/quiz/targets";
+import { isPracticeTopic, type PracticeTopic, type TopicAvailability } from "@/lib/quiz/targets";
 import type { QuizQuestion } from "@/lib/quiz/types";
 
 type Answered = { question: QuizQuestion; correct: boolean };
@@ -26,9 +26,9 @@ export function groupMissed(results: Answered[]): MissedGroup[] {
 }
 
 /** The topic when a round on it can be started now, otherwise null (no button is shown). */
-export function practisableTopic(
+export function practicableTopic(
   topic: NoteTopic,
-  availability: Record<PractiseTopic, TopicAvailability>,
-): PractiseTopic | null {
-  return isPractiseTopic(topic) && availability[topic].available ? topic : null;
+  availability: Record<PracticeTopic, TopicAvailability>,
+): PracticeTopic | null {
+  return isPracticeTopic(topic) && availability[topic].available ? topic : null;
 }

@@ -221,7 +221,7 @@ describe("buildNoteQuiz", () => {
 });
 
 describe("topicAvailability", () => {
-  it("says why a topic cannot be practised", () => {
+  it("says why a topic cannot be practiced", () => {
     const result = topicAvailability([], []);
     expect(result.Articles).toEqual({ available: false, reason: "Needs at least 4 saved nouns. You have 0." });
     expect(result.Cases.available).toBe(false);

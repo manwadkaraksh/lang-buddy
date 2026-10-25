@@ -109,7 +109,7 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
         <section className="space-y-3 rounded-lg border border-line bg-surface p-5">
           <p className={LABEL}>Words from this lesson</p>
           <p className="text-ink-2">
-            Keep the {wordCount} words and phrases from this lesson in your Collection, so you can practise them later.
+            Keep the {wordCount} words and phrases from this lesson in your Collection, so you can practice them later.
           </p>
           <Button type="button" variant="outline" disabled={words.status === "saving" || words.status === "saved"} onClick={saveWords}>
             {words.status === "saving" ? "Saving ..." : words.status === "saved" ? "Saved" : "Save these words"}

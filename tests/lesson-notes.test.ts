@@ -43,7 +43,7 @@ describe("the lesson notes", () => {
     asNotes.forEach((n) => expect(lessonTag(n)).toBeNull());
   });
 
-  it("fills every grammar topic that can be practised from notes", () => {
+  it("fills every grammar topic that can be practiced from notes", () => {
     const topics = new Set(notes.map((n) => n.topic));
     for (const topic of ["Pronouns", "Cases", "Prepositions", "Verbs", "Modal verbs", "Separable verbs", "Perfekt", "Word order", "Questions", "Adjectives", "Numbers & time", "Greetings & wishes", "Phrases"]) {
       expect(topics.has(topic as never), topic).toBe(true);

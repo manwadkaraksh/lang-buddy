@@ -114,7 +114,7 @@ export function WordsView({ initialWords, course, switcher }: { initialWords: Sa
           <div>
             <h1 className="font-german text-title-lg">Words</h1>
             <p className="hidden text-ink-2 md:block">
-              <span lang="de">Wortschatz</span> · every word you have saved, ready to practise
+              <span lang="de">Wortschatz</span> · every word you have saved, ready to practice
             </p>
           </div>
           {words.length > 0 && (

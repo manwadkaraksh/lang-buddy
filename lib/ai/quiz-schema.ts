@@ -15,7 +15,7 @@ export const quizQuestionSchema = z.object({
   answer: z.string().nullable(),
   wrongOptions: z.array(z.string()),
   explanation: z.string(),
-  /** Blank questions only: the grammar topic the sentence practises; null for meaning questions. */
+  /** Blank questions only: the grammar topic the sentence practices; null for meaning questions. */
   topic: z.enum(NOTE_TOPICS).nullable(),
 });
 

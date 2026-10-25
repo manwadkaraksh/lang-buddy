@@ -20,7 +20,7 @@ describe("audio never teaches a mistake", () => {
     for (const l of lessons) for (const line of scene(l)) expect(hasSyllableHyphens(line.de), line.id).toBe(false);
   });
 
-  it("marks the slips in scenes (Lesson 0 and Lesson 35) and does not voice or practise them", () => {
+  it("marks the slips in scenes (Lesson 0 and Lesson 35) and does not voice or practice them", () => {
     const slips = [...scene(lesson("a1-00")), ...scene(lesson("a1-35"))].filter((line) => line.mistake);
     expect(slips.map((line) => line.id)).toEqual(["a1-00.scene.m1.1", "a1-35.scene.m2.1"]);
     for (const slip of slips) {

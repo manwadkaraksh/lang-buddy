@@ -137,7 +137,7 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-00.cons.ch1", "label": "ch (soft)", "de": "ich", "listen": true, "detail": "After e, i, ä, ö, ü and ei, ch is a soft hiss, like the 'h' in 'huge'. ich (I) is the word to practise." },
+          { "id": "a1-00.cons.ch1", "label": "ch (soft)", "de": "ich", "listen": true, "detail": "After e, i, ä, ö, ü and ei, ch is a soft hiss, like the 'h' in 'huge'. ich (I) is the word to practice." },
           { "id": "a1-00.cons.ch2", "label": "ch (back of the throat)", "de": "Buch", "listen": true, "detail": "After a, o, u and au, ch is made further back in the throat, like gently clearing it: Buch (book), auch (also)." },
           { "id": "a1-00.cons.sch", "label": "sch", "de": "Schule", "listen": true, "detail": "sch is 'sh'. Schule (school) is 'SHOO-luh'." },
           { "id": "a1-00.cons.st", "label": "st, sp", "de": "Stadt", "listen": true, "detail": "At the start of a word, st is 'sht' and sp is 'shp'. Stadt (city) is 'shtat'." },

@@ -39,7 +39,7 @@ export function NextStepCard({ step, quiet = false }: { step: NextStep; quiet?: 
           <p className="text-title">
             {step.kind === "review"
               ? `${plural(step.dueCount, "word is", "words are")} due for review.`
-              : "Nothing is due right now, but you can still practise."}
+              : "Nothing is due right now, but you can still practice."}
           </p>
           <p className="text-ink-2">
             {step.kind === "review"

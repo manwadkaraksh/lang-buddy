@@ -183,7 +183,7 @@ describe("sortWords", () => {
     expect(sortWords([easy, hard], "needs-practice").map((w) => w.lemma)).toEqual(["schwer", "leicht"]);
   });
 
-  it("needs-practice: then the card due longest, so unpractised old words come first", () => {
+  it("needs-practice: then the card due longest, so unpracticed old words come first", () => {
     const oldWord = word({ lemma: "alt", createdAt: "2026-09-01T10:00:00+00:00", review: review("2026-09-01T10:00:00+00:00") });
     const newWord = word({ lemma: "neu", createdAt: "2026-10-09T10:00:00+00:00", review: review("2026-10-09T10:00:00+00:00") });
     expect(sortWords([newWord, oldWord], "needs-practice").map((w) => w.lemma)).toEqual(["alt", "neu"]);

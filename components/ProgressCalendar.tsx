@@ -25,7 +25,7 @@ export function ProgressCalendar({ weeks }: { weeks: CalendarDay[][] }) {
   return (
     <section aria-labelledby="calendar" className="rounded-lg border border-line bg-surface p-5 md:p-6">
       <h2 id="calendar" className={LABEL}>
-        Days you practised
+        Days you practiced
       </h2>
       <div className="mt-4 grid grid-cols-7 gap-y-2 text-center">
         {WEEKDAYS.map((weekday) => (
@@ -39,7 +39,7 @@ export function ProgressCalendar({ weeks }: { weeks: CalendarDay[][] }) {
           <li key={day.date} className="flex justify-center">
             <span className="sr-only">
               {longDate(day.date)}
-              {day.isToday ? ", today" : ""}: {day.isFuture ? "not yet" : day.isActive ? "you practised" : "no practice"}
+              {day.isToday ? ", today" : ""}: {day.isFuture ? "not yet" : day.isActive ? "you practiced" : "no practice"}
             </span>
             <span
               aria-hidden

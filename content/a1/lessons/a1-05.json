@@ -144,7 +144,7 @@
           "setup": "Maya spells Jonas's name for a form and says the J the English way.",
           "said": { "id": "a1-05.mistake.1.said", "who": "maya", "mood": "neutral", "stage": "(says J like English \"jay\")", "de": "Jay, O, N, A, S.", "en": "J, O, N, A, S." },
           "reply": { "id": "a1-05.mistake.1.reply", "who": "extra", "name": "Receptionist", "look": 1, "mood": "confused", "de": "Wie bitte? Noch einmal, bitte.", "en": "Pardon? Once more, please." },
-          "fix": "Practise E and I until they're automatic. Mixing them up turns Smith into a different name. J is \"yot\", W is \"vay\"."
+          "fix": "Practice E and I until they're automatic. Mixing them up turns Smith into a different name. J is \"yot\", W is \"vay\"."
         },
         {
           "id": "a1-05.mistake.2",

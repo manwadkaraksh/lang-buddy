@@ -60,7 +60,7 @@ export function ItemsWidget({ body, stepId, ctx }: WidgetProps<"items">) {
   );
 }
 
-/** Listen, then say it yourself: the two buttons under an item that has a word or phrase to practise. */
+/** Listen, then say it yourself: the two buttons under an item that has a word or phrase to practice. */
 function ListenAndSay({ text, who, lessonId }: { text: string; who: string; lessonId?: string }) {
   const sayIt = useSayIt(text, lessonId);
   return (

@@ -13,7 +13,7 @@ import { QuizSession, type QuizResult } from "@/components/QuizSession";
 import { QuizSummary } from "@/components/QuizSummary";
 import { Button } from "@/components/ui/button";
 import { MIN_QUIZ_WORDS, QUIZ_LENGTH } from "@/lib/quiz/config";
-import { isPractiseTopic, MIXED_TARGET, type PractiseTopic, type QuizTarget, type TopicAvailability } from "@/lib/quiz/targets";
+import { isPracticeTopic, MIXED_TARGET, type PracticeTopic, type QuizTarget, type TopicAvailability } from "@/lib/quiz/targets";
 import type { QuizQuestion } from "@/lib/quiz/types";
 
 type Failure = Extract<StartQuizResult, { ok: false }>["reason"];
@@ -65,7 +65,7 @@ export function QuizView({
   /** How many lessons are finished: "Say it" needs at least one, since it uses their sentences. */
   sayLessonCount: number;
   weakTopics: WeakTopicRow[];
-  availability: Record<PractiseTopic, TopicAvailability>;
+  availability: Record<PracticeTopic, TopicAvailability>;
 }) {
   const router = useRouter();
   const [stage, setStage] = useState<Stage>({ name: "idle", error: null });
@@ -90,7 +90,7 @@ export function QuizView({
   const linkedTopic = linked?.target.kind === "topic" ? linked.target.topic : null;
   const linkedBlocked = linkedTopic ? !availability[linkedTopic].available : false;
   const hasFilledLinked = offerLinked && linked !== null;
-  const hasFocus = weakTopics.some(({ topic }) => isPractiseTopic(topic) || (topic === "Pronunciation" && sayLessonCount > 0));
+  const hasFocus = weakTopics.some(({ topic }) => isPracticeTopic(topic) || (topic === "Pronunciation" && sayLessonCount > 0));
 
   return (
     // The start screen is wide (two columns); the quiz, its loading state and the results are one narrow centred column,
@@ -120,7 +120,7 @@ export function QuizView({
           results={stage.results}
           unsavedCount={stage.unsavedCount}
           availability={availability}
-          onPractise={(topic) => start({ kind: "topic", topic })}
+          onPractice={(topic) => start({ kind: "topic", topic })}
           onAgain={() => start(lastTarget)}
           onBack={backToStart}
         />
@@ -157,7 +157,7 @@ export function QuizView({
                       A quiz on <span lang="de">{linked.title}</span>
                     </>
                   ) : (
-                    `Practise ${linked.title}`
+                    `Practice ${linked.title}`
                   )}
                 </h2>
                 <p className="text-ink-2">
@@ -192,7 +192,7 @@ export function QuizView({
                   <p className="text-title">
                     {dueCount > 0
                       ? `${plural(dueCount, "word is", "words are")} due for review.`
-                      : "Nothing is due right now, but you can still practise."}
+                      : "Nothing is due right now, but you can still practice."}
                   </p>
                   <p className="text-ink-2">
                     This quiz covers {Math.min(QUIZ_LENGTH, wordCount)} of your {plural(wordCount, "saved word", "saved words")}.
@@ -238,7 +238,7 @@ export function QuizView({
                   speakingHref={sayLessonCount > 0 ? "/practice/say" : undefined}
                   action={(topic) => (
                     <Button type="button" variant="outline" size="sm" onClick={() => start({ kind: "topic", topic })}>
-                      Practise<span className="sr-only"> {topic}</span>
+                      Practice<span className="sr-only"> {topic}</span>
                     </Button>
                   )}
                   footer={<Link href="/progress" className={LINK}>See your progress</Link>}
@@ -259,7 +259,7 @@ export function QuizView({
             </aside>
 
             <div className="lg:col-start-1">
-              <PracticeTopics availability={availability} onPractise={(topic) => start({ kind: "topic", topic })} />
+              <PracticeTopics availability={availability} onPractice={(topic) => start({ kind: "topic", topic })} />
             </div>
           </div>
         </>

@@ -22,7 +22,7 @@ export function FlipCardsStep({ step, ctx }: StepProps<"flipCards">) {
 
   return (
     <div className="space-y-6">
-      <StepHeader eyebrow="Practise" title={step.title} headingRef={ctx.headingRef}>
+      <StepHeader eyebrow="Practice" title={step.title} headingRef={ctx.headingRef}>
         <p className="text-ink-2">{step.prompt}</p>
       </StepHeader>
 

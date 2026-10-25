@@ -129,7 +129,7 @@ export function DictionaryEntryCard({ entry }: { entry: WordEntry }) {
           </Button>
         )}
         <p className="text-sm text-ink-2">
-          {isSaved ? "This word is in your Collection." : "Saves the word to your Collection to practise."}
+          {isSaved ? "This word is in your Collection." : "Saves the word to your Collection to practice."}
         </p>
         {saveFailed && (
           <p role="alert" className="basis-full">

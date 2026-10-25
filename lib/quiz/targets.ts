@@ -5,8 +5,8 @@ import { MAX_TABLE_QUESTIONS_PER_NOTE, MIN_QUIZ_WORDS, MIN_TOPIC_QUESTIONS } fro
 import { parseConjugationTable } from "@/lib/quiz/note-questions";
 import type { SavedWord } from "@/lib/words/snapshot";
 
-/** The topics a learner can practise: two from their saved words, the rest from the examples and tables in their notes. */
-export const PRACTISE_TOPICS = [
+/** The topics a learner can practice: two from their saved words, the rest from the examples and tables in their notes. */
+export const PRACTICE_TOPICS = [
   "Articles",
   "Plurals",
   "Pronouns",
@@ -23,15 +23,15 @@ export const PRACTISE_TOPICS = [
   "Greetings & wishes",
   "Phrases",
 ] as const satisfies readonly NoteTopic[];
-export type PractiseTopic = (typeof PRACTISE_TOPICS)[number];
+export type PracticeTopic = (typeof PRACTICE_TOPICS)[number];
 
-export const isPractiseTopic = (value: unknown): value is PractiseTopic =>
-  PRACTISE_TOPICS.some((topic) => topic === value);
+export const isPracticeTopic = (value: unknown): value is PracticeTopic =>
+  PRACTICE_TOPICS.some((topic) => topic === value);
 
 /** What a quiz is made from: a mix of the learner's words (Quiz me), one topic, or one note. */
 export const quizTargetSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("mixed") }),
-  z.object({ kind: z.literal("topic"), topic: z.enum(PRACTISE_TOPICS) }),
+  z.object({ kind: z.literal("topic"), topic: z.enum(PRACTICE_TOPICS) }),
   z.object({ kind: z.literal("note"), noteId: z.string().uuid() }),
 ]);
 export type QuizTarget = z.infer<typeof quizTargetSchema>;
@@ -52,10 +52,10 @@ export function noteQuestionSupply(notes: Note[]): number {
 }
 
 /**
- * Which topics the learner can practise now, and why not when they cannot. Articles and Plurals need saved nouns;
+ * Which topics the learner can practice now, and why not when they cannot. Articles and Plurals need saved nouns;
  * every other topic needs notes of that topic with example sentences (or, for verbs, a conjugation table).
  */
-export function topicAvailability(words: SavedWord[], notes: Note[]): Record<PractiseTopic, TopicAvailability> {
+export function topicAvailability(words: SavedWord[], notes: Note[]): Record<PracticeTopic, TopicAvailability> {
   const nouns = words.filter((word) => word.article).length;
   const withPlural = words.filter((word) => word.article && word.plural && word.plural.trim() !== "-").length;
 
@@ -69,9 +69,9 @@ export function topicAvailability(words: SavedWord[], notes: Note[]): Record<Pra
       : { available: false, reason: `Needs notes about ${topic.toLowerCase()} with example sentences.` };
 
   return Object.fromEntries(
-    PRACTISE_TOPICS.map((topic) => [
+    PRACTICE_TOPICS.map((topic) => [
       topic,
       topic === "Articles" ? fromWords(nouns, "nouns") : topic === "Plurals" ? fromWords(withPlural, "nouns with a plural") : fromNotes(topic),
     ]),
-  ) as Record<PractiseTopic, TopicAvailability>;
+  ) as Record<PracticeTopic, TopicAvailability>;
 }

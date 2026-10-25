@@ -105,7 +105,7 @@ export default async function Page() {
             action={(topic) => (
               <Button asChild variant="outline" size="sm">
                 <Link href={`/practice?topic=${encodeURIComponent(topic)}`}>
-                  Practise<span className="sr-only"> {topic}</span>
+                  Practice<span className="sr-only"> {topic}</span>
                 </Link>
               </Button>
             )}

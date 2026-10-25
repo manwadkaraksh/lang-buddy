@@ -1,43 +1,61 @@
-import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
 import type { TopicAvailability } from "@/lib/quiz/targets";
 import { cn } from "@/lib/utils";
 
-/** One topic in the Practice grid. A topic that cannot be practised yet says why, in words. */
+/**
+ * One topic in the Practice grid, and the whole card is the button: it gets a green edge and tint on hover and the arrow moves,
+ * so it is clear it can be pressed. A topic that cannot be practiced yet is a plain muted card that says why, in words.
+ */
 export function QuizTopicCard({
   topic,
   description,
   source,
   availability,
   className,
-  onPractise,
+  onPractice,
 }: {
   topic: string;
   description: string;
   source: "From your words" | "From notes";
   availability: TopicAvailability;
   className?: string;
-  onPractise: () => void;
+  onPractice: () => void;
 }) {
-  const describedBy = `topic-${topic.replace(/\s/g, "-")}`;
-  return (
-    <li className={cn("flex flex-col gap-3 rounded-md border border-line p-4", className)}>
-      <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-        <h3 className="font-semibold">{topic}</h3>
+  const body = (
+    <>
+      <span className="flex flex-wrap items-baseline justify-between gap-x-3">
+        <span className="font-semibold">{topic}</span>
         <span className="text-sm text-ink-2">{source}</span>
-      </div>
-      <p id={describedBy} className="flex-1 text-ink-2">
-        {availability.available ? description : availability.reason}
-      </p>
-      <Button
+      </span>
+      <span className="block flex-1 text-ink-2">{availability.available ? description : availability.reason}</span>
+    </>
+  );
+
+  if (!availability.available) {
+    return (
+      <li className={cn("flex", className)}>
+        <div className="flex w-full flex-col gap-3 rounded-md border border-line bg-secondary/30 p-4 text-left">
+          <span className="sr-only">Not available yet: </span>
+          {body}
+        </div>
+      </li>
+    );
+  }
+
+  return (
+    <li className={cn("flex", className)}>
+      <button
         type="button"
-        variant="outline"
-        className="w-full"
-        disabled={!availability.available}
-        aria-describedby={describedBy}
-        onClick={onPractise}
+        onClick={onPractice}
+        aria-label={`Practice ${topic}. ${source}. ${description}`}
+        className="group flex min-h-11 w-full cursor-pointer flex-col gap-3 rounded-md border border-line bg-surface p-4 text-left transition-[border-color,background-color,box-shadow] duration-200 ease-out hover:border-brand hover:bg-brand-wash hover:shadow-sm focus-visible:border-ring focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring motion-reduce:transition-none"
       >
-        Practise<span className="sr-only"> {topic}</span>
-      </Button>
+        {body}
+        <span aria-hidden className="flex items-center gap-1 text-sm font-semibold text-brand-ink">
+          Practice
+          <ArrowRight size={16} className="transition-transform duration-200 ease-out group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0" />
+        </span>
+      </button>
     </li>
   );
 }

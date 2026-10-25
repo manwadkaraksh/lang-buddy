@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { describeAccuracy } from "@/lib/progress/accuracy";
 import { nextStep } from "@/lib/quiz/next-step";
-import { groupMissed, practisableTopic, quizTopicLabel } from "@/lib/quiz/summary";
-import type { PractiseTopic, TopicAvailability } from "@/lib/quiz/targets";
+import { groupMissed, practicableTopic, quizTopicLabel } from "@/lib/quiz/summary";
+import type { PracticeTopic, TopicAvailability } from "@/lib/quiz/targets";
 import type { QuizQuestion } from "@/lib/quiz/types";
 
 function wordQuestion(wordId: string, topic: QuizQuestion["topic"]): QuizQuestion {
@@ -47,7 +47,7 @@ describe("nextStep", () => {
   });
 
   it("offers practice when nothing is due", () => {
-    expect(nextStep(8, 0)).toEqual({ kind: "practise", quizLength: 8 });
+    expect(nextStep(8, 0)).toEqual({ kind: "practice", quizLength: 8 });
   });
 });
 
@@ -75,18 +75,18 @@ describe("groupMissed", () => {
   });
 });
 
-describe("practisableTopic", () => {
+describe("practicableTopic", () => {
   const availability = Object.fromEntries(
     (["Articles", "Plurals", "Verbs", "Cases", "Word order"] as const).map((topic) => [
       topic,
       { available: topic !== "Cases", reason: null },
     ]),
-  ) as Record<PractiseTopic, TopicAvailability>;
+  ) as Record<PracticeTopic, TopicAvailability>;
 
-  it("returns the topic only when it can be practised now", () => {
-    expect(practisableTopic("Verbs", availability)).toBe("Verbs");
-    expect(practisableTopic("Cases", availability)).toBeNull();
-    expect(practisableTopic("Other", availability)).toBeNull();
+  it("returns the topic only when it can be practiced now", () => {
+    expect(practicableTopic("Verbs", availability)).toBe("Verbs");
+    expect(practicableTopic("Cases", availability)).toBeNull();
+    expect(practicableTopic("Other", availability)).toBeNull();
   });
 });
 

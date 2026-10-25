@@ -1,21 +1,64 @@
 <!-- Paste into Supabase → Authentication → Emails → Magic Link.
      Subject: Your Lang Buddy sign-in link
-     Uses token_hash so the link also works on a different device. -->
-<div style="background:#F3F3EF;padding:32px 16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1B1B19">
-  <div style="max-width:440px;margin:0 auto;background:#FFFFFF;border-radius:14px;padding:32px">
-    <p style="margin:0 0 24px;font-family:Georgia,serif;font-size:22px;font-weight:600">
-      <span style="display:inline-block;width:22px;height:22px;border-radius:6px;background:#E9B633;vertical-align:-3px;margin-right:8px"></span>Lang Buddy
-    </p>
-    <p style="margin:0 0 8px;font-family:Georgia,serif;font-size:24px;font-weight:600">Willkommen!</p>
-    <p style="margin:0 0 24px;font-size:16px;line-height:1.5">Tap the button to sign in. The link works once and is valid for 1 hour.</p>
-    <a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email"
-       style="display:inline-block;background:#E9B633;color:#1B1B19;text-decoration:none;font-weight:600;font-size:16px;padding:14px 24px;border-radius:12px">
-      Sign in to Lang Buddy
-    </a>
-    <p style="margin:24px 0 0;font-size:13px;line-height:1.5;color:#5E5C57">
-      Button not working? Copy this link into your browser:<br>
-      <span style="word-break:break-all">{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email</span>
-    </p>
-    <p style="margin:16px 0 0;font-size:13px;color:#5E5C57">If you didn't ask for this, you can ignore this email.</p>
-  </div>
+     Uses token_hash so the link also works on a different device (app/auth/confirm handles it).
+     Email clients ignore most CSS, so everything that matters is inline and laid out with tables. The colours are the app's tokens
+     (brand #2B7A55, ink #101110, ink-2 #55574F, line #E9EAE5, wash #E3F1E9, brand-ink #1F6B49). The dark-mode block is a bonus for the
+     clients that read it (Apple Mail and some others). The round mark is the app's own icon from the live site, and the wordmark next
+     to it is text, so the email still reads well when images are blocked. -->
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<style>
+  @media (prefers-color-scheme: dark) {
+    .lb-page { background: #0E1110 !important; }
+    .lb-card { background: #181C1A !important; border-color: #262B28 !important; }
+    .lb-ink { color: #F2F4F0 !important; }
+    .lb-muted { color: #A9AFA8 !important; }
+    .lb-link { color: #6FCB9C !important; }
+    .lb-note { background: #17281F !important; }
+  }
+</style>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;color:#FBFBF9">
+  Your sign-in link works once and is valid for 1 hour.
 </div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="lb-page" style="background:#FBFBF9">
+  <tr>
+    <td align="center" style="padding:32px 16px">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="lb-card" style="max-width:480px;background:#FFFFFF;border:1px solid #E9EAE5;border-radius:28px">
+        <tr>
+          <td style="padding:32px;font-family:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#101110">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 28px">
+              <tr>
+                <td style="padding:0 10px 0 0;vertical-align:middle">
+                  <img src="{{ .SiteURL }}/apple-icon" width="36" height="36" alt="" style="display:block;width:36px;height:36px;border-radius:18px;background:#2B7A55">
+                </td>
+                <td class="lb-ink" style="vertical-align:middle;font-size:22px;line-height:1;font-weight:800;letter-spacing:-0.04em;color:#101110">langbuddy</td>
+              </tr>
+            </table>
+
+            <p lang="de" class="lb-ink" style="margin:0 0 8px;font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-0.02em;color:#101110">Willkommen!</p>
+            <p class="lb-muted" style="margin:0 0 28px;font-size:16px;line-height:1.5;color:#55574F">Tap the button to sign in. The link works once and is valid for 1 hour.</p>
+
+            <a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email"
+               style="display:inline-block;background:#2B7A55;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:16px;line-height:1.25;padding:14px 28px;border-radius:999px">
+              Sign in to Lang Buddy
+            </a>
+
+            <p class="lb-muted" style="margin:28px 0 6px;font-size:14px;line-height:1.5;color:#55574F">Button not working? Copy this link into your browser:</p>
+            <p style="margin:0;font-size:14px;line-height:1.5;word-break:break-all">
+              <a class="lb-link" href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email" style="color:#1F6B49;text-decoration:underline">{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email</a>
+            </p>
+
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:28px 0 0">
+              <tr>
+                <td class="lb-note lb-muted" style="background:#E3F1E9;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.5;color:#55574F">
+                  If you didn't ask for this email, you can ignore it. Nobody can sign in without this link.
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      <p class="lb-muted" style="margin:16px 0 0;font-family:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:1.5;color:#55574F">Lang Buddy &middot; Learn German from A1</p>
+    </td>
+  </tr>
+</table>

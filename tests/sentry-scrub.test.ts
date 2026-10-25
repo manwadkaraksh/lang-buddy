@@ -95,6 +95,7 @@ describe("helpers and settings", () => {
     const off = sentryOptions();
     expect(off.enabled).toBe(Boolean(process.env.NEXT_PUBLIC_SENTRY_DSN));
     expect(off.tracesSampleRate).toBe(0);
+    expect(off.attachStacktrace).toBe(true);
     expect(off.dataCollection).toMatchObject({
       userInfo: false,
       cookies: false,

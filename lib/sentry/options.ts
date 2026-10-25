@@ -30,6 +30,9 @@ export function sentryOptions(): BrowserOptions {
     // No performance tracing: only errors count against the quota.
     tracesSampleRate: 0,
     maxBreadcrumbs: 20,
+    // A logged error (logger.error) is a message, not a thrown error, so it would have no stack trace. This adds one showing where
+    // in our code it was logged. The stack holds file names and line numbers only: variable values are off (see dataCollection).
+    attachStacktrace: true,
     beforeSend: (event) => scrubEvent(event),
     beforeBreadcrumb: (breadcrumb) => scrubBreadcrumb(breadcrumb),
     // Things that are not bugs: the browser dropping a request, a navigation cancelled halfway, Next's own redirect signals, and

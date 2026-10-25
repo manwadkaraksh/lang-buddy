@@ -33,7 +33,6 @@ export default function GlobalError({ error, reset }: { error: Error & { digest?
                 Try again
               </button>
               {/* A plain link on purpose: it reloads the whole page, which is what a failed layout needs. */}
-              {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
               <a
                 href="/today"
                 className="inline-flex min-h-11 items-center justify-center rounded-full border border-line bg-surface px-5 py-2 text-base font-semibold focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"

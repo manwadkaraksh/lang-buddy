@@ -56,6 +56,14 @@ export const ExploreBody = z.discriminatedUnion('widget', [
              hello: z.string(), detail: z.string(), x: z.number(), y: z.number(), line: Line.optional() })) }),
 ]);
 
+// "Think it through": one sentence built a move at a time. In a 'step' move the learner reads a question, its answer and why;
+// in a 'try' move they pick the answer first. `build` is the German so far, with the part this move added in **bold**.
+const WalkMove = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('step'), id: Id, ask: z.string(), answer: z.string(), why: z.string().optional(), build: z.string().optional() }),
+  z.object({ kind: z.literal('try'), id: Id, prompt: z.string(), options: z.array(z.string()).min(2).max(3), answer: z.number().int().min(0),
+             explain: z.string(), build: z.string().optional() }),
+]);
+
 const base = { id: Id, title: z.string() };
 export const Step = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('cast') }),
@@ -69,6 +77,8 @@ export const Step = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('mistakes'),
              items: z.array(z.object({ id: Id, when: z.string(), setup: z.string(), said: Line, reply: Line, fix: z.string() })) }),
   z.object({ ...base, type: z.literal('fact'), text: z.string() }),
+  z.object({ ...base, type: z.literal('walkthrough'), goal: z.string(), moves: z.array(WalkMove).min(5).max(12),
+             finish: z.object({ de: z.string(), who: CharId.default('narrator') }) }),
   z.object({ ...base, type: z.literal('quiz'), questions: z.array(Question).min(4).max(10) }),
 ]);
 

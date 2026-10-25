@@ -4,7 +4,7 @@
   "module": "a1-m3",
   "title": "Not any",
   "goal": "Say no properly, and finally understand kein versus nicht.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Maya bought furniture at the flea market.",
@@ -133,6 +133,59 @@
         "items": [
           { "id": "a1-21.know.more", "label": "More examples", "de": "Ich spreche kein Spanisch.", "detail": "Ich spreche kein Spanisch. (I don't speak Spanish. Languages without an article take kein.) Das ist kein Kaffee, das ist Tee! (That's not coffee, that's tea!) Der Zug kommt nicht. (The train isn't coming.)" }
         ]
+      }
+    },
+    {
+      "id": "a1-21.s.think",
+      "type": "walkthrough",
+      "title": "Build: Ich habe keine Zeit",
+      "goal": "You have no time.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-21.think.1",
+          "ask": "Which verb do you need?",
+          "answer": "\"Have\": haben. With ich it is habe.",
+          "why": "You know this verb from Lesson 12.",
+          "build": "**Ich habe**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-21.think.2",
+          "ask": "What is the noun?",
+          "answer": "\"Time\": die Zeit. There is no ein or der in front of it, because in English you just say \"time\".",
+          "why": "Nouns without an article are the ones that need a closer look when you say no."
+        },
+        {
+          "kind": "step",
+          "id": "a1-21.think.3",
+          "ask": "Which word means \"no\" here: kein or nicht?",
+          "answer": "Ask the one-question test: is there a noun with ein, or with no article at all? Yes, so you use kein.",
+          "why": "kein goes with a noun. For everything else, you use nicht."
+        },
+        {
+          "kind": "try",
+          "id": "a1-21.think.4",
+          "prompt": "Choose the word: Ich habe ___ Zeit.",
+          "options": [
+            "kein",
+            "keine",
+            "nicht"
+          ],
+          "answer": 1,
+          "explain": "keine. Zeit is feminine (die Zeit), and kein works like ein: it takes an -e for feminine words.",
+          "build": "Ich habe **keine** Zeit."
+        },
+        {
+          "kind": "step",
+          "id": "a1-21.think.5",
+          "ask": "What about a sentence with no noun, like \"I'm not working\"?",
+          "answer": "There is no noun, so you use nicht: Ich arbeite nicht.",
+          "why": "kein replaces ein (or nothing) before a noun. For verbs, adjectives and names, it is nicht."
+        }
+      ],
+      "finish": {
+        "de": "Ich habe keine Zeit."
       }
     },
     {

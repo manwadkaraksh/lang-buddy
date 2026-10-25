@@ -4,7 +4,7 @@
   "module": "a1-m3",
   "title": "der, die, das",
   "goal": "Understand why German has three words for \"the\", and learn tricks to guess the right one.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Maya introduced Lena to Jonas.",
@@ -386,6 +386,67 @@
             "detail": "Der Zug ist spät. Die U-Bahn ist pünktlich. Das Taxi ist teuer. Die Zeitung ist alt. (The newspaper is old; -ung = die.) Das Häuschen ist süß. (The little house is cute; -chen = das.)"
           }
         ]
+      }
+    },
+    {
+      "id": "a1-19.s.think",
+      "type": "walkthrough",
+      "title": "Build: Die Zeitung ist alt",
+      "goal": "The newspaper is old.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-19.think.1",
+          "ask": "What is the noun?",
+          "answer": "\"Newspaper\": Zeitung. You never learn a noun without its article, so you need to find out whether it is der, die or das.",
+          "why": "In German the article is part of the word."
+        },
+        {
+          "kind": "step",
+          "id": "a1-19.think.2",
+          "ask": "Look at the ending. What do you see?",
+          "answer": "-ung.",
+          "why": "A few endings give the gender away, and -ung is one of the completely reliable ones."
+        },
+        {
+          "kind": "try",
+          "id": "a1-19.think.3",
+          "prompt": "Which article do words ending in -ung take?",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 1,
+          "explain": "die. Every -ung word is die: die Zeitung, die Wohnung.",
+          "build": "**Die** Zeitung"
+        },
+        {
+          "kind": "step",
+          "id": "a1-19.think.4",
+          "ask": "Now add the verb.",
+          "answer": "ist. With one thing, \"is\" is ist.",
+          "why": "You know it from Lesson 12: sein, es ist.",
+          "build": "Die Zeitung **ist**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-19.think.5",
+          "ask": "Say what you think of it.",
+          "answer": "alt, old.",
+          "why": "A describing word after ist does not change.",
+          "build": "Die Zeitung ist **alt.**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-19.think.6",
+          "ask": "Check it: what would you say instead of the noun?",
+          "answer": "A die word is replaced by sie: Sie ist alt. The article and the pronoun go together: der goes with er, die with sie, das with es.",
+          "why": "This is why the gender matters: it shows up again in the next sentence."
+        }
+      ],
+      "finish": {
+        "de": "Die Zeitung ist alt."
       }
     },
     {

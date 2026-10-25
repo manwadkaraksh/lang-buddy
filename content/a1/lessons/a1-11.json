@@ -4,7 +4,7 @@
   "module": "a1-m2",
   "title": "I, you, we",
   "goal": "Talk about yourself and everyone around you.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Lena quizzed Maya at lunch.",
@@ -311,6 +311,67 @@
             "detail": "ich has a small i unless it starts a sentence, unlike English \"I\"."
           }
         ]
+      }
+    },
+    {
+      "id": "a1-11.s.think",
+      "type": "walkthrough",
+      "title": "Build: Wir gehen ins Kino",
+      "goal": "You and Maya are going to the cinema.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-11.think.1",
+          "ask": "Who is doing it?",
+          "answer": "You and Maya together. Counting you, that is more than one person, and you are one of them: it is \"we\".",
+          "why": "Before you choose a German word, decide who the doer is."
+        },
+        {
+          "kind": "step",
+          "id": "a1-11.think.2",
+          "ask": "Which German word is \"we\"?",
+          "answer": "wir.",
+          "why": "There is one word for each doer: ich, du, er, sie, es, wir, ihr, sie.",
+          "build": "**Wir**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-11.think.3",
+          "ask": "What is the action?",
+          "answer": "\"Going\": gehen. That is the infinitive, the form you find in a dictionary.",
+          "why": "You start from the infinitive and fit it to the doer."
+        },
+        {
+          "kind": "try",
+          "id": "a1-11.think.4",
+          "prompt": "Which ending does wir take?",
+          "options": [
+            "-e",
+            "-en",
+            "-st"
+          ],
+          "answer": 1,
+          "explain": "-en. With wir the verb looks exactly like the infinitive: wir gehen.",
+          "build": "Wir **gehen**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-11.think.5",
+          "ask": "And if the doer were Jonas?",
+          "answer": "Jonas is \"he\": er. Then the ending changes to -t: er geht.",
+          "why": "Each doer picks its own ending. wir and sie (they) always look like the infinitive."
+        },
+        {
+          "kind": "step",
+          "id": "a1-11.think.6",
+          "ask": "What is left?",
+          "answer": "Where you are going: ins Kino.",
+          "why": "Everything else follows the verb.",
+          "build": "Wir gehen **ins Kino.**"
+        }
+      ],
+      "finish": {
+        "de": "Wir gehen ins Kino."
       }
     },
     {

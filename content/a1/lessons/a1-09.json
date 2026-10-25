@@ -4,7 +4,7 @@
   "module": "a1-m2",
   "title": "The verb comes second",
   "goal": "Build correct German statements using the single most important word-order rule.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Maya answered how she is.",
@@ -100,6 +100,75 @@
           { "id": "a1-09.know.free", "label": "Free words: und, aber, oder, denn, sondern", "de": "Ich bin müde, aber ich gehe zur Party.", "detail": "These connectors sit in \"chair zero\". They don't count, so the next word is still chair 1. Ich koche, und Jonas kauft ein. Ich bin müde, aber ich gehe zur Party." },
           { "id": "a1-09.know.more", "label": "More examples", "de": "Jetzt habe ich Hunger.", "detail": "Jetzt habe ich Hunger: now I'm hungry. Im Sommer fahren wir nach Italien: in summer we're going to Italy. Kaffee trinke ich nur morgens: coffee I only drink in the morning." }
         ]
+      }
+    },
+    {
+      "id": "a1-09.s.think",
+      "type": "walkthrough",
+      "title": "Build: Morgen gehe ich ins Kino",
+      "goal": "Tomorrow I'm going to the cinema.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-09.think.1",
+          "ask": "What are the pieces of your English sentence?",
+          "answer": "Tomorrow / I / am going / to the cinema. Each piece becomes a block in German.",
+          "why": "German builds sentences from blocks. The one fixed rule is where the verb goes."
+        },
+        {
+          "kind": "step",
+          "id": "a1-09.think.2",
+          "ask": "Which block is the verb?",
+          "answer": "\"Am going\": in German gehen. With ich it becomes gehe.",
+          "why": "The verb is the block that says what happens."
+        },
+        {
+          "kind": "step",
+          "id": "a1-09.think.3",
+          "ask": "What goes in chair 1?",
+          "answer": "Any block can. German likes the time first, so you start with Morgen.",
+          "why": "Chair 1 is the first place in the sentence. Whatever sits there, the verb does not move.",
+          "build": "**Morgen**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-09.think.4",
+          "ask": "What goes in chair 2?",
+          "answer": "The verb, straight away: gehe.",
+          "why": "The verb always takes chair 2, whatever stands in chair 1.",
+          "build": "Morgen **gehe**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-09.think.5",
+          "ask": "Where does ich go?",
+          "answer": "Behind the verb. In English that sounds like \"Tomorrow go I\", but in German it is normal.",
+          "why": "When something else takes chair 1, the subject steps back behind the verb.",
+          "build": "Morgen gehe **ich**"
+        },
+        {
+          "kind": "try",
+          "id": "a1-09.think.6",
+          "prompt": "Start the same sentence with Ich instead. Which word is in chair 2 now?",
+          "options": [
+            "Ich",
+            "gehe",
+            "morgen"
+          ],
+          "answer": 1,
+          "explain": "gehe. Ich gehe morgen ins Kino. Chair 2 is always the verb, whatever you start with."
+        },
+        {
+          "kind": "step",
+          "id": "a1-09.think.7",
+          "ask": "What is left?",
+          "answer": "Where you are going: ins Kino. It fills the rest of the sentence.",
+          "why": "Everything after the verb and the subject follows in a natural order.",
+          "build": "Morgen gehe ich **ins Kino.**"
+        }
+      ],
+      "finish": {
+        "de": "Morgen gehe ich ins Kino."
       }
     },
     {

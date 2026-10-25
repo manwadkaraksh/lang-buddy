@@ -4,7 +4,7 @@
   "module": "a1-m6",
   "title": "Yesterday I was...",
   "goal": "Talk about the past with the two most important past forms in everyday German.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Maya gave directions.",
@@ -126,6 +126,67 @@
           { "id": "a1-41.more.luck", "label": "Luck", "de": "Hattest du Glück?", "detail": "Were you lucky? (literally: did you have luck?)" },
           { "id": "a1-41.more.travel", "label": "Where we were", "de": "Letztes Jahr waren wir in Wien.", "detail": "Last year we were in Vienna. Früher hatte ich einen Hund. (I used to have a dog.) Wart ihr schon mal in Hamburg? (Have you all ever been to Hamburg?)" }
         ]
+      }
+    },
+    {
+      "id": "a1-41.s.think",
+      "type": "walkthrough",
+      "title": "Build: Gestern war ich krank",
+      "goal": "Yesterday I was ill.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-41.think.1",
+          "ask": "Which verb do you need?",
+          "answer": "\"Was\": the past of sein (to be). For this verb German uses a short past, war, and not the longer Perfekt.",
+          "why": "For sein and haben, Germans nearly always use the short form."
+        },
+        {
+          "kind": "step",
+          "id": "a1-41.think.2",
+          "ask": "Which form fits ich?",
+          "answer": "war. (er, sie and es use war too.)",
+          "why": "ich and er / sie / es look identical in the past: there is no -t ending."
+        },
+        {
+          "kind": "try",
+          "id": "a1-41.think.3",
+          "prompt": "What is the past of du bist?",
+          "options": [
+            "warst",
+            "wart",
+            "waren"
+          ],
+          "answer": 0,
+          "explain": "warst. du adds -st: du warst. (ihr adds -t: ihr wart.)"
+        },
+        {
+          "kind": "step",
+          "id": "a1-41.think.4",
+          "ask": "Start the sentence.",
+          "answer": "Gestern takes chair 1, and war takes chair 2 straight away.",
+          "why": "The verb stays in chair 2, as always.",
+          "build": "**Gestern war**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-41.think.5",
+          "ask": "Where does ich go?",
+          "answer": "Behind the verb.",
+          "why": "When something else takes chair 1, the doer steps back.",
+          "build": "Gestern war **ich**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-41.think.6",
+          "ask": "How were you?",
+          "answer": "krank, ill.",
+          "why": "A describing word after war does not change.",
+          "build": "Gestern war ich **krank.**"
+        }
+      ],
+      "finish": {
+        "de": "Gestern war ich krank."
       }
     },
     {

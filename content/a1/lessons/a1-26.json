@@ -4,7 +4,7 @@
   "module": "a1-m4",
   "title": "One coffee, one pretzel",
   "goal": "Understand the accusative, the most important grammar idea at A1, and use it at the bakery.",
-  "minutes": 15,
+  "minutes": 18,
   "dependsOn": [],
   "story": {
     "previously": "Maya met Frau Schulz's family photos.",
@@ -123,6 +123,75 @@
         "items": [
           { "id": "a1-26.know.more", "label": "More examples", "de": "Hast du einen Stift?", "detail": "Hast du einen Stift? (Do you have a pen?) Ich nehme den Salat. (I'll have the salad.) Wir haben keinen Zucker mehr. (We're out of sugar.) Es gibt keinen Parkplatz. (There's no parking space.)" }
         ]
+      }
+    },
+    {
+      "id": "a1-26.s.think",
+      "type": "walkthrough",
+      "title": "Build: Ich kaufe einen Kaffee",
+      "goal": "I'm buying a coffee.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-26.think.1",
+          "ask": "Who is doing it?",
+          "answer": "You are: \"I\", ich.",
+          "why": "The one who does the action is called the subject.",
+          "build": "**Ich**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-26.think.2",
+          "ask": "What is the action?",
+          "answer": "\"Buying\": kaufen. That is the infinitive, the dictionary form.",
+          "why": "You start from the infinitive and fit it to the doer."
+        },
+        {
+          "kind": "step",
+          "id": "a1-26.think.3",
+          "ask": "How does the verb fit ich?",
+          "answer": "Take off -en to get the stem kauf, then add -e: kaufe.",
+          "why": "You learned in Lesson 13 that every doer has its own ending, and ich always takes -e.",
+          "build": "Ich **kaufe**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-26.think.4",
+          "ask": "What is being bought?",
+          "answer": "A coffee: der Kaffee. The der tells you it is masculine.",
+          "why": "In the accusative only masculine words change, so you always check the gender first."
+        },
+        {
+          "kind": "step",
+          "id": "a1-26.think.5",
+          "ask": "Is the coffee the doer?",
+          "answer": "No. Ask \"I buy what?\": a coffee. Something is done to the coffee, so it is the object, and the object takes the accusative.",
+          "why": "The thing something is done to is the object.",
+          "build": "Ich kaufe … **Kaffee**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-26.think.6",
+          "ask": "Which article do you use?",
+          "answer": "On its own it would be ein Kaffee. In the accusative a masculine ein gets -en: einen. (der becomes den, and kein becomes keinen.)",
+          "why": "Every masculine accusative article ends in -n: den, einen, keinen.",
+          "build": "Ich kaufe **einen** Kaffee."
+        },
+        {
+          "kind": "try",
+          "id": "a1-26.think.7",
+          "prompt": "Now you buy a pretzel. Ich kaufe ___ Brezel.",
+          "options": [
+            "ein",
+            "eine",
+            "einen"
+          ],
+          "answer": 1,
+          "explain": "eine. Die Brezel is feminine, and feminine words do not change in the accusative."
+        }
+      ],
+      "finish": {
+        "de": "Ich kaufe einen Kaffee."
       }
     },
     {

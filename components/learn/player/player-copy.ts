@@ -33,6 +33,8 @@ export function stepHint(lesson: Lesson, state: PlayerState): string {
       return "Tap each scene";
     case "fact":
       return "";
+    case "walkthrough":
+      return "Take it one move at a time";
     case "quiz":
       return state.answers[step.questions[state.quizIndex].id] ? "" : "Pick an answer to go on";
   }

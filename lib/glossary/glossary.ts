@@ -85,6 +85,14 @@ export function stepTextBlocks(step: Step): TextBlock[] {
   };
   if (step.type === "dialogue") add("caption", step.caption);
   if (step.type === "fact") add("text", step.text);
+  if (step.type === "walkthrough") {
+    step.moves.forEach((move) => {
+      if (move.kind === "step") {
+        add(`move:${move.id}:answer`, move.answer);
+        add(`move:${move.id}:why`, move.why);
+      } else add(`move:${move.id}:explain`, move.explain);
+    });
+  }
   if (step.type === "mistakes") step.items.forEach((item) => add(`fix:${item.id}`, item.fix));
   if (step.type === "explore") {
     add("intro", step.intro);

@@ -1,0 +1,187 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { Check, CircleCheck, CircleX, X } from "lucide-react";
+import { Gloss } from "@/components/learn/GlossaryText";
+import { German } from "@/components/learn/German";
+import { ListenButton } from "@/components/ListenButton";
+import { Button } from "@/components/ui/button";
+import { FOCUS_RING, LABEL, OPTION_IDLE, OPTION_LOCKED, OPTION_RIGHT, OPTION_WRONG } from "@/components/learn/styles";
+import { cn } from "@/lib/utils";
+import { StepHeader } from "../StepHeader";
+import type { StepProps } from "../player-types";
+
+/** "Ich kaufe **einen** Kaffee": the part in ** ** is what this move just added. */
+function Built({ text }: { text: string }) {
+  return (
+    <>
+      {text.split("**").map((part, index) =>
+        index % 2 === 1 ? (
+          <strong key={index} className="font-extrabold text-brand-ink">
+            {part}
+          </strong>
+        ) : (
+          part
+        ),
+      )}
+    </>
+  );
+}
+
+/**
+ * "Think it through": one German sentence built a small move at a time. Each move asks a question, answers it and says why,
+ * and a "Try it yourself" move lets the learner pick the answer before it is shown. The sentence so far grows in one place.
+ * Nothing here is scored or saved: it is a warm-up, not a test.
+ */
+export function WalkthroughStep({ step, ctx }: StepProps<"walkthrough">) {
+  const [shown, setShown] = useState(1);
+  const [picked, setPicked] = useState<Record<string, number>>({});
+  const newest = useRef<HTMLLIElement>(null);
+  const isFirstRender = useRef(true);
+  const visible = step.moves.slice(0, shown);
+
+  // A new move or answer scrolls into view, so the learner never has to hunt for what just appeared.
+  useEffect(() => {
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+      return;
+    }
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    newest.current?.scrollIntoView({
+      block: "nearest",
+      behavior: reduce ? "auto" : "smooth",
+    });
+  }, [shown, picked]);
+  const last = visible[visible.length - 1];
+  const isWaitingForPick = last.kind === "try" && picked[last.id] === undefined;
+  const isFinished = shown === step.moves.length && !isWaitingForPick;
+  // The sentence so far: the latest move that adds something (a "try" move adds its part once it is answered).
+  const sentence = [...visible].reverse().find((move) => move.build && (move.kind === "step" || picked[move.id] !== undefined))?.build;
+
+  function next() {
+    const move = step.moves[shown];
+    setShown(shown + 1);
+    ctx.announce(move.kind === "step" ? `Move ${shown + 1}. ${move.ask} ${move.answer}` : `Move ${shown + 1}. Try it yourself. ${move.prompt}`);
+  }
+
+  return (
+    <div className="space-y-6">
+      <StepHeader eyebrow="Think it through" title={step.title} headingRef={ctx.headingRef}>
+        <p className="rounded-md bg-brand-wash p-4 font-semibold">
+          You want to say: <span className="font-normal">{step.goal}</span>
+        </p>
+      </StepHeader>
+
+      {/* Pinned while the moves scroll, on a strip of the page colour so nothing shows above it. */}
+      <div className="sticky top-0 z-10 -mx-4 bg-background px-4 pb-2 pt-2 sm:-mx-6 sm:px-6">
+        <section aria-label="The sentence so far" className="rounded-lg border border-line bg-surface p-5 shadow-sm">
+          <p className={LABEL}>The sentence so far</p>
+          <p className="mt-1 min-h-9 text-title-lg">
+            {sentence ? (
+              <German>
+                <Built text={sentence} />
+              </German>
+            ) : (
+              <span className="text-ink-2">…</span>
+            )}
+          </p>
+        </section>
+      </div>
+
+      <ol className="space-y-4">
+        {visible.map((move, index) => {
+          const given = move.kind === "try" ? picked[move.id] : undefined;
+          return (
+            <li
+              key={move.id}
+              ref={index === visible.length - 1 ? newest : undefined}
+              className="lb-reply space-y-3 rounded-lg border border-line bg-surface p-5"
+            >
+              <p className={LABEL}>
+                Move {index + 1}
+                {move.kind === "try" && " · Try it yourself"}
+              </p>
+              {move.kind === "step" ? (
+                <>
+                  <p className="text-title">{move.ask}</p>
+                  <p>
+                    <Gloss id={`move:${move.id}:answer`} text={move.answer} />
+                  </p>
+                  {move.why && (
+                    <p className="text-sm text-ink-2">
+                      <span className="font-semibold">Why: </span>
+                      <Gloss id={`move:${move.id}:why`} text={move.why} />
+                    </p>
+                  )}
+                </>
+              ) : (
+                <>
+                  <p className="text-title">{move.prompt}</p>
+                  <ul className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+                    {move.options.map((option, optionIndex) => {
+                      const isDone = given !== undefined;
+                      const isRight = isDone && optionIndex === move.answer;
+                      const isWrongPick = isDone && optionIndex === given && optionIndex !== move.answer;
+                      return (
+                        <li key={option}>
+                          <button
+                            type="button"
+                            disabled={isDone}
+                            onClick={() => {
+                              setPicked({ ...picked, [move.id]: optionIndex });
+                              ctx.announce(`${optionIndex === move.answer ? "Richtig!" : "Falsch."} ${move.explain}`);
+                            }}
+                            className={cn(
+                              "flex min-h-11 w-full items-center justify-between gap-3 rounded-md border px-4 py-3 text-left text-base font-semibold transition-colors duration-200 ease-out motion-reduce:transition-none",
+                              FOCUS_RING,
+                              !isDone && OPTION_IDLE,
+                              isDone && OPTION_LOCKED,
+                              isRight && OPTION_RIGHT,
+                              isWrongPick && cn(OPTION_WRONG, "lb-wrong"),
+                            )}
+                          >
+                            <German>{option}</German>
+                            {isRight && <Check size={18} aria-hidden />}
+                            {isWrongPick && <X size={18} aria-hidden className="text-wrong" />}
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  {given !== undefined && (
+                    <div className="space-y-2 rounded-md border border-line p-4">
+                      <p className={cn("flex items-center gap-2 text-title", given === move.answer ? "text-brand-ink" : "text-wrong")}>
+                        {given === move.answer ? <CircleCheck size={22} aria-hidden /> : <CircleX size={22} aria-hidden />}
+                        <German>{given === move.answer ? "Richtig!" : "Falsch"}</German>
+                      </p>
+                      <p>
+                        <Gloss id={`move:${move.id}:explain`} text={move.explain} />
+                      </p>
+                    </div>
+                  )}
+                </>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+
+      {isFinished ? (
+        <section
+          aria-label="The finished sentence"
+          className="lb-reply flex items-center justify-between gap-3 rounded-lg border border-brand bg-brand-wash p-5"
+        >
+          <div className="min-w-0">
+            <p className={LABEL}>Say it out loud</p>
+            <German className="text-title-lg">{step.finish.de}</German>
+          </div>
+          <ListenButton request={{ text: step.finish.de, who: step.finish.who }} label={step.finish.de} className="shrink-0" />
+        </section>
+      ) : (
+        <Button type="button" variant="outline" disabled={isWaitingForPick} onClick={next}>
+          {isWaitingForPick ? "Pick an answer to go on" : "Next move"}
+        </Button>
+      )}
+    </div>
+  );
+}

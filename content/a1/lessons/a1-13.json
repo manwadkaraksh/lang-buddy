@@ -4,7 +4,7 @@
   "module": "a1-m2",
   "title": "Verb stem and ending",
   "goal": "Understand how German verbs are built, so you can use any new verb straight away.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Maya said how she felt.",
@@ -302,6 +302,67 @@
             "detail": "You think that's good? She thinks that's silly. The stem find ends in -d, so it gets the extra e."
           }
         ]
+      }
+    },
+    {
+      "id": "a1-13.s.think",
+      "type": "walkthrough",
+      "title": "Build: Du wohnst in Berlin",
+      "goal": "You live in Berlin.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-13.think.1",
+          "ask": "Which verb do you need?",
+          "answer": "\"Live\": wohnen. Every German verb in the dictionary ends in -en.",
+          "why": "That -en is the infinitive ending. You swap it for the ending that fits the doer."
+        },
+        {
+          "kind": "step",
+          "id": "a1-13.think.2",
+          "ask": "Cut off the infinitive ending. What is left?",
+          "answer": "wohn. That is the stem.",
+          "why": "The stem never changes. Only the ending after it does."
+        },
+        {
+          "kind": "step",
+          "id": "a1-13.think.3",
+          "ask": "Who is the doer?",
+          "answer": "You: du, the casual word for one person.",
+          "why": "You say du to a friend, a flatmate or a child.",
+          "build": "**Du**"
+        },
+        {
+          "kind": "try",
+          "id": "a1-13.think.4",
+          "prompt": "Which ending belongs to du?",
+          "options": [
+            "-e",
+            "-st",
+            "-t"
+          ],
+          "answer": 1,
+          "explain": "-st. The rhythm is e, st, t, en, t, en: ich -e, du -st, er -t.",
+          "build": "Du **wohnst**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-13.think.5",
+          "ask": "Where do you live?",
+          "answer": "In Berlin: in Berlin.",
+          "why": "Places follow the verb, just like in English.",
+          "build": "Du wohnst **in Berlin.**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-13.think.6",
+          "ask": "What if the stem ends in -t, like arbeiten (to work)?",
+          "answer": "You cannot say \"du arbeitst\": it is too hard to pronounce. German adds an extra e: du arbeitest.",
+          "why": "The -e- only helps you say it. The ending is still -st."
+        }
+      ],
+      "finish": {
+        "de": "Du wohnst in Berlin."
       }
     },
     {

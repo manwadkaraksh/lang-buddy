@@ -185,6 +185,10 @@ for (const { file, lesson } of lessons.values()) {
         checkSpeaker(item.said.who, `${at}.items[${i}].said.who`, item.said);
         checkSpeaker(item.reply.who, `${at}.items[${i}].reply.who`, item.reply);
       });
+    } else if (step.type === "walkthrough") {
+      step.moves.forEach((move, m) => {
+        if (move.kind === "try" && move.answer >= move.options.length) fail(file, `${at}.moves[${m}].answer`, `answer ${move.answer} is outside the ${move.options.length} options`);
+      });
     } else if (step.type === "quiz") {
       step.questions.forEach((question, q) => {
         const qAt = `${at}.questions[${q}]`;

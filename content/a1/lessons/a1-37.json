@@ -4,7 +4,7 @@
   "module": "a1-m6",
   "title": "Get up, shop, call",
   "goal": "Use the verbs that split in two, one of German's most distinctive features.",
-  "minutes": 15,
+  "minutes": 18,
   "dependsOn": [],
   "story": {
     "previously": "Maya borrowed Lena's jumper.",
@@ -152,6 +152,60 @@
           { "id": "a1-37.know.modal", "label": "With a modal verb, they reunite", "de": "Ich muss morgen früh aufstehen.", "detail": "At the end the verb is whole again: Ich muss morgen früh aufstehen. Ich möchte heute einkaufen." },
           { "id": "a1-37.know.vowel", "label": "Vowel-changing ones still change", "de": "er fängt an · der Zug fährt ab · er sieht fern", "detail": "anfangen → er fängt an, abfahren → der Zug fährt ab, fernsehen → er sieht fern." }
         ]
+      }
+    },
+    {
+      "id": "a1-37.s.think",
+      "type": "walkthrough",
+      "title": "Build: Ich stehe um sieben auf",
+      "goal": "I get up at seven.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-37.think.1",
+          "ask": "Which verb do you need?",
+          "answer": "\"Get up\": aufstehen. It is made of auf (up) and stehen (to stand).",
+          "why": "Some verbs have a prefix that can come off. They are called separable verbs."
+        },
+        {
+          "kind": "step",
+          "id": "a1-37.think.2",
+          "ask": "Which part stays with the doer?",
+          "answer": "The main part, stehen. It fits ich as usual: stehe, and it takes chair 2.",
+          "why": "The verb that changes for the doer always takes chair 2.",
+          "build": "Ich **stehe**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-37.think.3",
+          "ask": "What happens to auf?",
+          "answer": "It jumps to the very end of the sentence.",
+          "why": "The verb and its prefix hug the rest of the sentence, like the bracket you know from möchten."
+        },
+        {
+          "kind": "step",
+          "id": "a1-37.think.4",
+          "ask": "What goes in the middle?",
+          "answer": "The time: um sieben.",
+          "why": "Everything else sits between the two halves.",
+          "build": "Ich stehe **um sieben**"
+        },
+        {
+          "kind": "try",
+          "id": "a1-37.think.5",
+          "prompt": "Where does auf go?",
+          "options": [
+            "Right after stehe",
+            "At the very end",
+            "Before Ich"
+          ],
+          "answer": 1,
+          "explain": "At the very end: Ich stehe um sieben auf.",
+          "build": "Ich stehe um sieben **auf.**"
+        }
+      ],
+      "finish": {
+        "de": "Ich stehe um sieben auf."
       }
     },
     {

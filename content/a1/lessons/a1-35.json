@@ -4,7 +4,7 @@
   "module": "a1-m5",
   "title": "With my friend",
   "goal": "Say who you spend time with, where you stay, and who you give things to.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Maya answered Öztürk's questions.",
@@ -348,6 +348,68 @@
         "deColumns": [
           1
         ]
+      }
+    },
+    {
+      "id": "a1-35.s.think",
+      "type": "walkthrough",
+      "title": "Build: Ich gehe mit meinem Freund ins Kino",
+      "goal": "I'm going to the cinema with my friend.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-35.think.1",
+          "ask": "Start with the doer and the verb.",
+          "answer": "You: ich. The verb is gehen, and with ich it is gehe.",
+          "why": "This is the same start as in the sentences you already know.",
+          "build": "**Ich gehe**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-35.think.2",
+          "ask": "Who are you going with?",
+          "answer": "Your friend: mein Freund. Der Freund is masculine.",
+          "why": "You always check the gender first."
+        },
+        {
+          "kind": "step",
+          "id": "a1-35.think.3",
+          "ask": "Which little word links you and your friend?",
+          "answer": "mit, which means \"with\". It is a preposition.",
+          "why": "A preposition links a noun to the rest of the sentence.",
+          "build": "Ich gehe **mit**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-35.think.4",
+          "ask": "Does mit change the noun?",
+          "answer": "Yes. mit always takes the dative.",
+          "why": "Some words always make the next noun change. mit, bei, zu, nach, von, aus and seit are the ones to know."
+        },
+        {
+          "kind": "try",
+          "id": "a1-35.think.5",
+          "prompt": "What does masculine mein become in the dative?",
+          "options": [
+            "meinen",
+            "meinem",
+            "meiner"
+          ],
+          "answer": 1,
+          "explain": "meinem. Masculine and neuter words take -em in the dative. (Feminine takes -er: mit meiner Freundin.)",
+          "build": "Ich gehe mit **meinem Freund**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-35.think.6",
+          "ask": "Where does the cinema go?",
+          "answer": "After the rest: ins Kino, where you are going.",
+          "why": "Everything else follows the verb and the people.",
+          "build": "Ich gehe mit meinem Freund **ins Kino.**"
+        }
+      ],
+      "finish": {
+        "de": "Ich gehe mit meinem Freund ins Kino."
       }
     },
     {

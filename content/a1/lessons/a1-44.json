@@ -4,7 +4,7 @@
   "module": "a1-m7",
   "title": "What did you do? (Perfekt, part 1)",
   "goal": "Talk about what you did, using the past tense Germans actually speak, starting with regular verbs.",
-  "minutes": 15,
+  "minutes": 18,
   "dependsOn": [],
   "story": {
     "previously": "Maya called in sick.",
@@ -391,6 +391,88 @@
             "detail": "gegessen, gebacken and gewonnen are irregular and end in -en. That is Lesson 45. Others have no ge- at all: Ich habe dich vermisst (Lesson 46). More examples: Gestern habe ich drei Stunden Netflix geguckt. Was habt ihr gemacht? Frau Schulz hat einen Kuchen gebacken."
           }
         ]
+      }
+    },
+    {
+      "id": "a1-44.s.think",
+      "type": "walkthrough",
+      "title": "Build: Gestern habe ich Karten gespielt",
+      "goal": "Yesterday I played cards.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-44.think.1",
+          "ask": "What is different about the German past?",
+          "answer": "English says \"played\", one word. German uses two parts: a helper (haben) and a participle. They sit at the two ends of the sentence, like a bracket.",
+          "why": "This is the spoken past tense, the Perfekt."
+        },
+        {
+          "kind": "step",
+          "id": "a1-44.think.2",
+          "ask": "Who and when?",
+          "answer": "The doer is \"I\": ich. The time is \"yesterday\": gestern.",
+          "why": "You choose the words that are easy first."
+        },
+        {
+          "kind": "step",
+          "id": "a1-44.think.3",
+          "ask": "Which helper do you use?",
+          "answer": "For most verbs it is haben. With ich it is habe.",
+          "why": "It is the same idea as the endings in Lesson 13, now for haben."
+        },
+        {
+          "kind": "step",
+          "id": "a1-44.think.4",
+          "ask": "Which verb says what you did?",
+          "answer": "\"Play\": spielen.",
+          "why": "This is the verb that will become the participle."
+        },
+        {
+          "kind": "step",
+          "id": "a1-44.think.5",
+          "ask": "Build the participle, and keep it aside.",
+          "answer": "Take the stem spiel, add ge- in front and -t at the end: gespielt. You will use it last.",
+          "why": "Regular verbs follow one formula: ge- + stem + -t."
+        },
+        {
+          "kind": "step",
+          "id": "a1-44.think.6",
+          "ask": "Start the sentence.",
+          "answer": "Gestern is chair 1, and habe is chair 2 straight away.",
+          "why": "The helper is the verb that takes chair 2.",
+          "build": "**Gestern habe**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-44.think.7",
+          "ask": "Add the doer and the middle.",
+          "answer": "ich goes behind the helper, then what you played: Karten.",
+          "why": "The middle of the bracket holds everything else.",
+          "build": "Gestern habe **ich Karten**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-44.think.8",
+          "ask": "Close the bracket.",
+          "answer": "The participle goes to the very end.",
+          "why": "The helper and the participle hug the rest of the sentence.",
+          "build": "Gestern habe ich Karten **gespielt.**"
+        },
+        {
+          "kind": "try",
+          "id": "a1-44.think.9",
+          "prompt": "Say \"Yesterday I worked\": Gestern habe ich ___.",
+          "options": [
+            "gearbeitet",
+            "gearbeit",
+            "arbeitet"
+          ],
+          "answer": 0,
+          "explain": "gearbeitet. The stem ends in -t, so an -e- is added before the final -t."
+        }
+      ],
+      "finish": {
+        "de": "Gestern habe ich Karten gespielt."
       }
     },
     {

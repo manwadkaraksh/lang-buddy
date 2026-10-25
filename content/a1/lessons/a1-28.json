@@ -4,7 +4,7 @@
   "module": "a1-m4",
   "title": "I'd like...",
   "goal": "Ask for things politely, and meet your first modal verb.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Maya found her keys.",
@@ -133,6 +133,60 @@
         "items": [
           { "id": "a1-28.know.phrases", "label": "Super-useful möchten phrases", "de": "Ich möchte zahlen.", "detail": "Ich möchte bezahlen / zahlen. (I'd like to pay.) Ich möchte einen Termin machen. (I'd like to make an appointment.) Ich möchte das zurückgeben. (I'd like to return this.) Möchten Sie etwas trinken? (Would you like something to drink?)" }
         ]
+      }
+    },
+    {
+      "id": "a1-28.s.think",
+      "type": "walkthrough",
+      "title": "Build: Ich möchte einen Kaffee trinken",
+      "goal": "I'd like to drink a coffee.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-28.think.1",
+          "ask": "What do you want to say?",
+          "answer": "\"I'd like to drink a coffee.\" In German that has two verbs: möchten (would like) and trinken (to drink).",
+          "why": "A modal verb like möchten always needs a second verb to say what you would like to do."
+        },
+        {
+          "kind": "step",
+          "id": "a1-28.think.2",
+          "ask": "Who is the doer, and which form of möchten?",
+          "answer": "You: ich. With ich the form is möchte. (er, sie and es use möchte too, with no -t.)",
+          "why": "Modal verbs are special: ich and er / sie / es look identical.",
+          "build": "**Ich möchte**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-28.think.3",
+          "ask": "What do you want?",
+          "answer": "A coffee: der Kaffee. It is the thing you want, so it is the object, and a masculine object takes einen.",
+          "why": "This is the accusative from Lesson 26.",
+          "build": "Ich möchte **einen Kaffee**"
+        },
+        {
+          "kind": "try",
+          "id": "a1-28.think.4",
+          "prompt": "Where does trinken go?",
+          "options": [
+            "Straight after möchte",
+            "At the very end",
+            "Before ich"
+          ],
+          "answer": 1,
+          "explain": "At the very end, as an infinitive. Möchte is in chair 2, and the second verb goes to the end of the sentence.",
+          "build": "Ich möchte einen Kaffee **trinken.**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-28.think.5",
+          "ask": "Look at the whole sentence.",
+          "answer": "The verb möchte and the verb trinken hug the rest of the sentence, like a bracket. You will see the same shape with every modal verb.",
+          "why": "This sentence bracket is the same idea you will use again with the Perfekt."
+        }
+      ],
+      "finish": {
+        "de": "Ich möchte einen Kaffee trinken."
       }
     },
     {

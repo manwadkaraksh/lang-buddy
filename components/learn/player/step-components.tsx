@@ -8,6 +8,7 @@ import { FactStep } from "./steps/FactStep";
 import { FlipCardsStep } from "./steps/FlipCardsStep";
 import { MistakesStep } from "./steps/MistakesStep";
 import { QuizStep } from "./steps/QuizStep";
+import { WalkthroughStep } from "./steps/WalkthroughStep";
 
 // Adding a step type to the schema without a component is a type error.
 export const STEP_COMPONENTS: { [K in Step["type"]]: ComponentType<StepProps<K>> } = {
@@ -18,4 +19,5 @@ export const STEP_COMPONENTS: { [K in Step["type"]]: ComponentType<StepProps<K>>
   mistakes: MistakesStep,
   fact: FactStep,
   quiz: QuizStep,
+  walkthrough: WalkthroughStep,
 };

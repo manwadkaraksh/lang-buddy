@@ -29,6 +29,7 @@ export function collectCourseClips(lessons: LessonData[], noteExamples: string[]
     for (const word of lesson.words) add(word.de, { who: "narrator" });
     for (const step of lesson.steps) {
       if (step.type === "dialogue") step.moments.forEach((moment) => moment.lines.forEach(line));
+      if (step.type === "walkthrough") add(step.finish.de, { who: step.finish.who });
       if (step.type === "quiz") {
         step.questions.forEach((question) => {
           if (question.kind === "listen") add(question.audio.text, { who: question.audio.who });

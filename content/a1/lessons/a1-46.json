@@ -4,7 +4,7 @@
   "module": "a1-m7",
   "title": "Where does ge- go? (Perfekt, part 3)",
   "goal": "Build participles for separable, inseparable and -ieren verbs, the three groups that break the ge- rule.",
-  "minutes": 15,
+  "minutes": 18,
   "dependsOn": [],
   "story": {
     "previously": "Jonas explained his 4 am.",
@@ -564,6 +564,66 @@
             "detail": "The participle looks the same as the infinitive. Context tells you it's past."
           }
         ]
+      }
+    },
+    {
+      "id": "a1-46.s.think",
+      "type": "walkthrough",
+      "title": "Build: Gestern habe ich eingekauft",
+      "goal": "Yesterday I did the shopping.",
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-46.think.1",
+          "ask": "Which verb do you need?",
+          "answer": "\"Do the shopping\": einkaufen. It is made of ein + kaufen, so it is a separable verb.",
+          "why": "A separable verb's prefix carries the stress: EIN-kaufen."
+        },
+        {
+          "kind": "step",
+          "id": "a1-46.think.2",
+          "ask": "Start the sentence with the helper.",
+          "answer": "Gestern is chair 1, habe is chair 2, and ich goes behind it.",
+          "why": "You know this part from the Perfekt: the helper takes chair 2.",
+          "build": "**Gestern habe ich**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-46.think.3",
+          "ask": "Where does ge- go?",
+          "answer": "Between the prefix and the verb: ein + ge + kauft. Think of ge- as the filling of a sandwich.",
+          "why": "The stressed prefix stays at the front, so ge- goes right after it."
+        },
+        {
+          "kind": "step",
+          "id": "a1-46.think.4",
+          "ask": "Put the participle together.",
+          "answer": "The verb part kaufen is regular: kauf + t. With the prefix and the ge- in the middle it is eingekauft. It goes to the very end.",
+          "why": "The same bracket as before: helper in chair 2, participle at the end.",
+          "build": "Gestern habe ich **eingekauft.**"
+        },
+        {
+          "kind": "try",
+          "id": "a1-46.think.5",
+          "prompt": "What is the participle of anrufen (to call)?",
+          "options": [
+            "geanrufen",
+            "angerufen",
+            "angeruft"
+          ],
+          "answer": 1,
+          "explain": "angerufen. The prefix an- stays in front, ge- goes in the middle, and rufen is a strong verb, so it ends in -en."
+        },
+        {
+          "kind": "step",
+          "id": "a1-46.think.6",
+          "ask": "What about a verb with a glue prefix, like bezahlen?",
+          "answer": "There is no ge- at all: bezahlt. be- is a glue prefix, and it never separates.",
+          "why": "Only verbs whose first syllable is stressed get a ge-."
+        }
+      ],
+      "finish": {
+        "de": "Gestern habe ich eingekauft."
       }
     },
     {

@@ -33,7 +33,7 @@ export async function translateText(params: {
     messages: [{ role: "user", content: `<text>${params.text}</text>` }],
     output_config: { effort: "low", format: zodOutputFormat(translationSchema) },
   });
-  logClaudeUsage("translate", message.model, message.usage);
+  await logClaudeUsage("translate", message.model, message.usage);
 
   if (message.stop_reason === "refusal" || !message.parsed_output) {
     throw new TranslationFailedError(`translation failed (stop reason: ${message.stop_reason})`);

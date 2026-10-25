@@ -44,7 +44,7 @@ export async function writeNoteQuiz(params: {
     messages: [{ role: "user", content: `<sentences>${JSON.stringify(items)}</sentences>` }],
     output_config: { effort: "low", format: zodOutputFormat(noteQuizBatchSchema) },
   });
-  logClaudeUsage("note-quiz", message.model, message.usage);
+  await logClaudeUsage("note-quiz", message.model, message.usage);
 
   if (message.stop_reason === "refusal" || !message.parsed_output) {
     throw new NoteQuizWritingFailedError(`note quiz writing failed (stop reason: ${message.stop_reason})`);

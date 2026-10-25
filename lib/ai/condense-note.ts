@@ -27,7 +27,7 @@ export async function condenseNoteBody(markdown: string, maxChars: number): Prom
     messages: [{ role: "user", content: `<reply>\n${markdown}\n</reply>` }],
     output_config: { effort: "low" },
   });
-  logClaudeUsage("condense-note", message.model, message.usage);
+  await logClaudeUsage("condense-note", message.model, message.usage);
   if (message.stop_reason === "refusal") return "";
   return message.content.map((block) => (block.type === "text" ? block.text : "")).join("").trim();
 }

@@ -1,3 +1,4 @@
+import { RESTING_COPY } from "@/lib/ai/resting-copy";
 /** One meaning of a word: what it means, when it is used, and an example sentence. */
 export type WordSense = {
   meaning: string;
@@ -34,7 +35,7 @@ export type WordEntry = {
   inflections: Inflection[];
 };
 
-export type LookupErrorKind = "unauthorized" | "invalid" | "rate_limited" | "busy";
+export type LookupErrorKind = "unauthorized" | "invalid" | "rate_limited" | "resting" | "busy";
 
 /**
  * What /api/words/lookup returns: one entry for a word in a sentence, or every entry
@@ -50,5 +51,6 @@ export const LOOKUP_ERROR_COPY: Record<LookupErrorKind, string> = {
   unauthorized: "Your session has ended. Please sign in again.",
   invalid: "We couldn't read that word. Try tapping it again.",
   rate_limited: "You've looked up a lot of new words this hour. Take a short break and try again.",
+  resting: RESTING_COPY,
   busy: "We couldn't look that word up. Try again.",
 };

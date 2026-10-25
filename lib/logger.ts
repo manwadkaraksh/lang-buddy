@@ -17,11 +17,15 @@ export const logger = {
   },
 };
 
-/** Development-only cost log: token counts per Claude call (PRD section 10). */
-export function logClaudeUsage(
+/**
+ * Called after every Claude call. Logs token counts in development (PRD section 10) and, everywhere, records the cost for the
+ * spending guard (lib/ai/budget.ts). It never throws, so a failed write cannot break the learner's request. The budget module
+ * is loaded on demand because it logs through this file.
+ */
+export async function logClaudeUsage(
   job: string,
   model: string,
-  usage: { input_tokens: number; output_tokens: number; cache_read_input_tokens?: number | null },
+  usage: { input_tokens: number; output_tokens: number; cache_read_input_tokens?: number | null; cache_creation_input_tokens?: number | null },
 ) {
   logger.info(`claude ${job}`, {
     model,
@@ -29,4 +33,10 @@ export function logClaudeUsage(
     outputTokens: usage.output_tokens,
     cacheReadTokens: usage.cache_read_input_tokens ?? 0,
   });
+  try {
+    const { recordClaudeUsage } = await import("@/lib/ai/budget");
+    await recordClaudeUsage(job, model, usage);
+  } catch (error) {
+    logger.warn("claude usage could not be recorded", { type: String(error) });
+  }
 }

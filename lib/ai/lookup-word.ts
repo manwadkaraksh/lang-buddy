@@ -66,7 +66,7 @@ export async function lookupWord(params: { word: string; sentence: string; level
     ],
     output_config: { effort: "low", format: zodOutputFormat(lookupResultSchema) },
   });
-  logClaudeUsage("lookup", message.model, message.usage);
+  await logClaudeUsage("lookup", message.model, message.usage);
 
   if (message.stop_reason === "refusal" || !message.parsed_output) {
     throw new LookupFailedError(`lookup failed (stop reason: ${message.stop_reason})`);
@@ -108,7 +108,7 @@ export async function lookupWordEntries(params: { word: string; level: string })
     messages: [{ role: "user", content: `<word>${params.word}</word>` }],
     output_config: { effort: "low", format: zodOutputFormat(lookupListSchema) },
   });
-  logClaudeUsage("dictionary", message.model, message.usage);
+  await logClaudeUsage("dictionary", message.model, message.usage);
 
   if (message.stop_reason === "refusal" || !message.parsed_output) {
     throw new LookupFailedError(`dictionary search failed (stop reason: ${message.stop_reason})`);

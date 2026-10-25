@@ -1,6 +1,7 @@
 "use server";
 
 import { z } from "zod";
+import { checkClaudeBudget } from "@/lib/ai/budget";
 import { writeNoteQuiz } from "@/lib/ai/write-note-quiz";
 import { writeQuiz } from "@/lib/ai/write-quiz";
 import { logger } from "@/lib/logger";
@@ -26,7 +27,7 @@ import { getSavedWords, SAVED_WORD_SELECT, toSavedWord, type SavedWordRow } from
 
 export type StartQuizResult =
   | { ok: true; questions: QuizQuestion[] }
-  | { ok: false; reason: "unauthorized" | "not_enough_words" | "nothing_to_quiz" | "rate_limited" | "busy" };
+  | { ok: false; reason: "unauthorized" | "not_enough_words" | "nothing_to_quiz" | "rate_limited" | "resting" | "busy" };
 
 type Supabase = Awaited<ReturnType<typeof createClient>>;
 
@@ -87,6 +88,8 @@ export async function startQuiz(input: unknown = MIXED_TARGET): Promise<StartQui
         notes = notesForTopic(await getAllNotes(supabase), target.data.topic as NoteTopic);
       }
 
+      // Example-sentence quizzes need Claude; while it rests, say so rather than fail quietly.
+      if ((await checkClaudeBudget()) !== "ok") return { ok: false, reason: "resting" };
       const quiz = await buildNoteQuiz({
         notes,
         count: QUIZ_LENGTH,
@@ -123,12 +126,16 @@ export async function startQuiz(input: unknown = MIXED_TARGET): Promise<StartQui
       return { ok: true, questions: buildQuestions(plan, words, null) };
     }
 
-    await spendQuizAllowance(supabase, user.id);
     const plan = planQuestions(chosen);
     let written: ClaudeQuestion[] | null = null;
     try {
-      written = await writeQuiz({ plan, level });
+      // While Claude rests the quiz is built from the learner's words alone, and no quiz allowance is used.
+      if ((await checkClaudeBudget()) === "ok") {
+        await spendQuizAllowance(supabase, user.id);
+        written = await writeQuiz({ plan, level });
+      }
     } catch (error) {
+      if (error instanceof QuizRateLimitedError) throw error;
       // The quiz goes on with questions built from the learner's other words.
       logger.error("quiz writing failed", { type: String(error) });
     }

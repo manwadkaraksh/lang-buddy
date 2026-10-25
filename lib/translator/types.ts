@@ -1,6 +1,7 @@
+import { RESTING_COPY } from "@/lib/ai/resting-copy";
 import type { WordEntry } from "@/lib/words/types";
 
-export type TranslateErrorKind = "unauthorized" | "invalid" | "rate_limited" | "busy";
+export type TranslateErrorKind = "unauthorized" | "invalid" | "rate_limited" | "resting" | "busy";
 
 /** A word of the German sentence worth learning, as Claude described it and after cleaning. */
 export type TranslatedWordInfo = {
@@ -25,5 +26,6 @@ export const TRANSLATE_ERROR_COPY: Record<TranslateErrorKind, string> = {
   unauthorized: "Your session has ended. Please sign in again.",
   invalid: "We couldn't read that text. Check it is between 1 and 500 characters.",
   rate_limited: "You've translated a lot this hour. Take a short break and try again.",
+  resting: RESTING_COPY,
   busy: "We couldn't translate that. Try again.",
 };

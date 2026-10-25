@@ -12,6 +12,7 @@ import { PracticeTopics } from "@/components/PracticeTopics";
 import { QuizSession, type QuizResult } from "@/components/QuizSession";
 import { QuizSummary } from "@/components/QuizSummary";
 import { Button } from "@/components/ui/button";
+import { RESTING_COPY } from "@/lib/ai/resting-copy";
 import { MIN_QUIZ_WORDS, QUIZ_LENGTH } from "@/lib/quiz/config";
 import { isPracticeTopic, MIXED_TARGET, type PracticeTopic, type QuizTarget, type TopicAvailability } from "@/lib/quiz/targets";
 import type { QuizQuestion } from "@/lib/quiz/types";
@@ -23,6 +24,7 @@ const FAILURE_COPY: Record<Failure, string> = {
   not_enough_words: `A quiz needs at least ${MIN_QUIZ_WORDS} matching saved words.`,
   nothing_to_quiz: "There is nothing to quiz in there yet. Notes need example sentences or a conjugation table.",
   rate_limited: "You've started a lot of quizzes this hour. Take a short break and try again.",
+  resting: RESTING_COPY,
   busy: "We couldn't build your quiz. Try again.",
 };
 

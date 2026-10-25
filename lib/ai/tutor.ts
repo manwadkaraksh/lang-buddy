@@ -52,7 +52,7 @@ export async function* streamTutorReply(params: {
   }
 
   const final = await stream.finalMessage();
-  logClaudeUsage("tutor", final.model, final.usage);
+  await logClaudeUsage("tutor", final.model, final.usage);
   const call = final.content.find((block) => block.type === "tool_use" && block.name === SUGGEST_NOTE_TOOL.name);
   if (call?.type === "tool_use") yield { type: "suggestion", input: call.input };
   yield { type: "end", stopReason: final.stop_reason };

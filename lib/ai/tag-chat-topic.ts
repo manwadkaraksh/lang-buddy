@@ -53,7 +53,7 @@ export async function tagChatTopic(params: { message: string; level: string }): 
     messages: [{ role: "user", content: `<message>${params.message}</message>` }],
     output_config: { effort: "low", format: zodOutputFormat(topicTagSchema) },
   });
-  logClaudeUsage("topic-tag", result.model, result.usage);
+  await logClaudeUsage("topic-tag", result.model, result.usage);
 
   if (result.stop_reason === "refusal" || !result.parsed_output) {
     throw new TopicTaggingFailedError(`topic tagging failed (stop reason: ${result.stop_reason})`);

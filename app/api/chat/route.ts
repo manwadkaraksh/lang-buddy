@@ -5,6 +5,7 @@ import { createClient } from "@/lib/supabase/server";
 import { MAX_MESSAGE_CHARS } from "@/lib/ai/chat-config";
 import type { ChatErrorKind, ChatStreamEvent } from "@/lib/ai/chat-errors";
 import { selectHistory, type StoredMessage } from "@/lib/ai/history";
+import { checkClaudeBudget } from "@/lib/ai/budget";
 import { createOffTopicGate } from "@/lib/ai/off-topic-gate";
 import { OFF_TOPIC_REPLY } from "@/lib/ai/prompts";
 import { countMessagesLastHour, isOverHourlyLimit } from "@/lib/ai/rate-limit";
@@ -49,6 +50,9 @@ export async function POST(request: Request) {
     logger.error("chat rate-limit check failed", { error: String(error) });
     return errorResponse("busy", 503);
   }
+
+  // The spending guard: when the monthly or daily budget is used up (or Claude is switched off) the tutor rests.
+  if ((await checkClaudeBudget()) !== "ok") return errorResponse("resting", 503);
 
   const { data: profile } = await supabase.from("profiles").select("level").eq("id", user.id).maybeSingle();
   const level = profile?.level ?? "A1";
@@ -98,6 +102,7 @@ export async function POST(request: Request) {
   after(async () => {
     if (!(await taggingDecision)) return;
     try {
+      if ((await checkClaudeBudget()) !== "ok") return;
       const topic = await tagChatTopic({ message, level });
       if (!topic) return;
       const { error } = await supabase.from("chat_topic_events").insert({ user_id: user.id, topic });

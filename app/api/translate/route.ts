@@ -1,5 +1,6 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
+import { checkClaudeBudget } from "@/lib/ai/budget";
 import { isOverHourlyLimit } from "@/lib/ai/rate-limit";
 import { TranslationFailedError, translateText } from "@/lib/ai/translate";
 import { logger } from "@/lib/logger";
@@ -38,6 +39,8 @@ export async function POST(request: Request) {
   const parsed = bodySchema.safeParse(await request.json().catch(() => null));
   if (!parsed.success) return fail("invalid", 400);
   const { text, direction } = parsed.data;
+
+  if ((await checkClaudeBudget()) !== "ok") return fail("resting", 503);
 
   let requestId: string | null = null;
   try {

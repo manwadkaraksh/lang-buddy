@@ -1,5 +1,6 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { z } from "zod";
+import { ClaudeRestingError, assertClaudeAvailable } from "@/lib/ai/budget";
 import { LookupFailedError, lookupWord, lookupWordEntries } from "@/lib/ai/lookup-word";
 import { createClient } from "@/lib/supabase/server";
 import { logger } from "@/lib/logger";
@@ -48,6 +49,7 @@ export async function POST(request: Request) {
 
   // Only a real Claude call counts towards the hourly limit.
   async function assertUnderLimit(userId: string) {
+    await assertClaudeAvailable();
     if ((await countLookupsLastHour(userId)) >= LOOKUPS_PER_HOUR) throw new RateLimitedError();
   }
 
@@ -79,6 +81,7 @@ export async function POST(request: Request) {
     return "notGerman" in resolved ? respond({ notGerman: true }) : respond({ entry: resolved.entry });
   } catch (error) {
     if (error instanceof RateLimitedError) return fail("rate_limited", 429);
+    if (error instanceof ClaudeRestingError) return fail("resting", 503);
     logger.error(
       "word lookup failed",
       error instanceof Anthropic.APIError

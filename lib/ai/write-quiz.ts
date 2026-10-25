@@ -64,7 +64,7 @@ export async function writeQuiz(params: { plan: PlannedQuestion[]; level: string
     messages: [{ role: "user", content: `<words>${JSON.stringify(items)}</words>` }],
     output_config: { effort: "low", format: zodOutputFormat(quizBatchSchema) },
   });
-  logClaudeUsage("quiz", message.model, message.usage);
+  await logClaudeUsage("quiz", message.model, message.usage);
 
   if (message.stop_reason === "refusal" || !message.parsed_output) {
     throw new QuizWritingFailedError(`quiz writing failed (stop reason: ${message.stop_reason})`);

@@ -13,7 +13,10 @@ import { FormError } from "@/components/form-error";
 
 const STEPS = 3;
 
-export function OnboardingForm() {
+/** The lesson the last step offers (Lesson 0, a short warm-up). Null only if its file is missing, and then the button goes to the course map. */
+export type FirstLesson = { id: string; number: string; title: string; minutes: number };
+
+export function OnboardingForm({ firstLesson }: { firstLesson: FirstLesson | null }) {
   const [stepState, setStep] = useState(1);
   const [name, setName] = useState("");
   const [goal, setGoal] = useState<number>(DEFAULT_DAILY_GOAL);
@@ -134,15 +137,17 @@ export function OnboardingForm() {
               <span lang="de">Hallo</span>, {name.trim()}!
             </h1>
             <p className="text-ink-2">
-              You start at level A1. Your first lesson is ready: Maya has just arrived in Berlin.
+              You start at level A1. Your first lesson is a short warm-up, and you can skip it.
             </p>
           </div>
           <div className="rounded-lg border bg-surface p-4">
-            <p className="text-label uppercase text-ink-2">Module 1 · Lesson 1</p>
-            <p className="font-german text-xl">Hello, Moin, Servus</p>
+            <p className="text-label uppercase text-ink-2">
+              {firstLesson ? `Lesson ${firstLesson.number} · About ${firstLesson.minutes} minutes` : "Your course"}
+            </p>
+            <p className="font-german text-xl">{firstLesson ? firstLesson.title : "Start with the course map"}</p>
           </div>
           <Button asChild size="lg" className="w-full">
-            <Link href="/learn/module-1/lesson-1">Start Lesson 1</Link>
+            <Link href={firstLesson ? `/learn/${firstLesson.id}` : "/learn"}>{firstLesson ? `Start Lesson ${firstLesson.number}` : "Open the course"}</Link>
           </Button>
         </div>
       )}

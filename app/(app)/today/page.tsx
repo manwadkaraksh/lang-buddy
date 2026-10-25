@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FirstWeekCard } from "@/components/FirstWeekCard";
 import { NextLessonCard } from "@/components/NextLessonCard";
 import { NextStepCard } from "@/components/NextStepCard";
 import { PageContainer } from "@/components/PageContainer";
@@ -9,6 +10,7 @@ import { nextLessonFor } from "@/lib/learn/next-lesson";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
+import { buildFirstWeekItems, isWithinFirstWeek, loadFirstWeekActivity, shouldShowFirstWeek } from "@/lib/onboarding/first-week";
 import { weakTopicInsight } from "@/lib/progress/insight";
 import { loadActivity, type Activity } from "@/lib/progress/load-progress";
 import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
@@ -26,12 +28,14 @@ const LABEL = "text-label uppercase text-ink-2";
 const RECENT_WORDS = 4;
 
 export default async function TodayPage() {
-  const { profile } = await requireProfile();
+  const { user, profile } = await requireProfile();
   const supabase = await createClient();
   const timeZone = await getTimeZone();
 
   // Either piece can fail without taking the page down: it just leaves that card out.
-  const [activity, weak, counts, recentWords, notes, lessonProgress] = await Promise.all([
+  // The first-week card only asks its two extra questions while the account is young.
+  const isNewLearner = isWithinFirstWeek(user.created_at);
+  const [activity, weak, counts, recentWords, notes, lessonProgress, firstWeekActivity] = await Promise.all([
     loadActivity(supabase, timeZone).catch((error): Activity | null => {
       logger.error("activity failed", { type: String(error) });
       return null;
@@ -44,8 +48,12 @@ export default async function TodayPage() {
     getRecentWords(supabase, RECENT_WORDS),
     getAllNotes(supabase),
     getLessonProgress(supabase),
+    isNewLearner ? loadFirstWeekActivity(supabase) : null,
   ]);
   const nextLesson = nextLessonFor(lessonProgress);
+  const firstWeekItems = firstWeekActivity
+    ? buildFirstWeekItems({ ...firstWeekActivity, hasStartedLesson: lessonProgress.length > 0, savedWords: counts.total }, nextLesson?.id ?? null)
+    : [];
 
   // The most important weak topic that can be practiced today.
   const availability = topicAvailability(counts, notes);
@@ -64,6 +72,8 @@ export default async function TodayPage() {
       <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="space-y-6">
           {nextLesson && <NextLessonCard lesson={nextLesson} />}
+          {/* New learners see the first-week checklist right under the lesson, before the next-step card. */}
+          {shouldShowFirstWeek(firstWeekItems) && <FirstWeekCard items={firstWeekItems} userId={user.id} />}
           <NextStepCard step={nextStep(counts.total, counts.due)} quiet={Boolean(nextLesson)} />
 
           {focus && (

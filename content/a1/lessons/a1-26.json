@@ -75,7 +75,7 @@
         ],
         "deColumns": [1, 2]
       },
-      "fact": "Memory hook: \"The masculine man gets an N.\" der → den, ein → einen, kein → keinen. Nothing else moves."
+      "fact": "Memory hook: the masculine word gets an -n ending. der → den, ein → einen, kein → keinen. Nothing else moves."
     },
     {
       "id": "a1-26.s.find-object",

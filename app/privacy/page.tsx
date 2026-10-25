@@ -38,8 +38,13 @@ export default function Page() {
             with none of your words, for 60 days. We use this to suggest what to practice.
           </li>
           <li>
+            <strong>Feedback you send:</strong> when you use Send feedback we keep your message, the kind you chose, the
+            page you were on, your browser and window size, and whether you use light or dark. It is linked to your account, is read
+            only by us, and is deleted with your account. Please do not put passwords or personal details in it.
+          </li>
+          <li>
             <strong>Counters:</strong> to keep costs under control we count how many translations and quizzes you
-            start each hour. These counters hold no text and are deleted after a day.
+            start each hour. These counters hold no text and are deleted after a day. We also keep a cost counter for the tutor (which feature ran, how many tokens it used and what it cost, with no account and no text), so we can keep spending under a fixed limit; it is deleted after 40 days.
           </li>
           <li>
             <strong>Shared dictionary:</strong> when you look up a new word, its dictionary entry is saved for everyone.

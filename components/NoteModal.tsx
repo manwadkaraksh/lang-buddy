@@ -28,6 +28,7 @@ export function NoteModalTitle({ className, children }: { className?: string; ch
 export function NoteModal({
   tone,
   mobile,
+  size = "wide",
   onClose,
   header,
   footer,
@@ -37,6 +38,8 @@ export function NoteModal({
   /** "personal" notes sit on the sticky-note colour. */
   tone: "curated" | "personal";
   mobile: "sheet" | "screen";
+  /** "narrow" (32.5rem) is for short forms such as Send feedback; notes use the default. */
+  size?: "wide" | "narrow";
   onClose: () => void;
   header: React.ReactNode;
   footer?: React.ReactNode;
@@ -83,7 +86,8 @@ export function NoteModal({
             "fixed z-50 flex flex-col overflow-hidden text-ink outline-none",
             background,
             "max-md:inset-0",
-            "md:left-1/2 md:top-1/2 md:max-h-[calc(100dvh-6rem)] md:w-[calc(100%-2rem)] md:max-w-[47.5rem] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-lg md:border md:shadow-lg",
+            "md:left-1/2 md:top-1/2 md:max-h-[calc(100dvh-6rem)] md:w-[calc(100%-2rem)] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-lg md:border md:shadow-lg",
+            size === "narrow" ? "md:max-w-[32.5rem]" : "md:max-w-[47.5rem]",
             tone === "personal" && "md:border-sticky-border",
           )}
         >

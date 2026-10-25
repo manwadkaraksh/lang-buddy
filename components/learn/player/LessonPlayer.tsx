@@ -2,9 +2,11 @@
 
 import { useCallback, useEffect, useReducer, useRef, useState, type ComponentType } from "react";
 import Link from "next/link";
-import { Film, X } from "lucide-react";
+import { Film, MessageSquare, X } from "lucide-react";
 import { completeLesson, openLessonProgress, saveAnswer, saveStep, saveTasks } from "@/app/learn/actions";
 import "@/components/learn/learn.css";
+import { AppToaster } from "@/components/AppToaster";
+import { FeedbackDialog } from "@/components/FeedbackDialog";
 import { Button } from "@/components/ui/button";
 import { GlossaryProvider } from "@/components/learn/GlossaryText";
 import { FOCUS_RING } from "@/components/learn/styles";
@@ -36,6 +38,8 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
   const [ready, setReady] = useState(!persist);
   const [bestScore, setBestScore] = useState<number | null>(null);
   const [saveProblem, setSaveProblem] = useState(false);
+  const [isFeedbackOpen, setFeedbackOpen] = useState(false);
+  const feedbackButton = useRef<HTMLButtonElement>(null);
   const stateRef = useRef(state);
   useEffect(() => {
     stateRef.current = state;
@@ -167,6 +171,17 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
 
   return (
     <div className="lb-player flex h-dvh flex-col bg-background text-foreground" data-motion={state.motion}>
+      {/* Lessons sit outside the app shell, so a signed-in lesson brings its own toast area and feedback entry (PRD 8.14). */}
+      {persist && <AppToaster />}
+      {persist && isFeedbackOpen && (
+        <FeedbackDialog
+          lesson={{ label: `Lesson ${lesson.number} · ${lesson.title}` }}
+          onClose={() => {
+            setFeedbackOpen(false);
+            setTimeout(() => feedbackButton.current?.focus(), 50);
+          }}
+        />
+      )}
       <header className="shrink-0 border-b border-line bg-surface">
         <div className="mx-auto flex w-full max-w-5xl items-center gap-3 px-4 pb-2 pt-3 sm:px-6">
           <Link
@@ -184,6 +199,17 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
               {isDone ? "Done" : `Step ${state.stepIndex + 1} of ${lesson.steps.length} · ${step.title}`}
             </p>
           </div>
+          {persist && (
+            <button
+              ref={feedbackButton}
+              type="button"
+              aria-label="Send feedback about this lesson"
+              onClick={() => setFeedbackOpen(true)}
+              className={cn("grid size-11 shrink-0 place-items-center rounded-full text-ink-2 hover:bg-secondary/50", FOCUS_RING)}
+            >
+              <MessageSquare size={18} aria-hidden />
+            </button>
+          )}
           <button
             type="button"
             aria-pressed={state.motion === "off"}

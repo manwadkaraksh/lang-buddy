@@ -1,9 +1,10 @@
 import { z } from "zod";
 import { isSpeechConfigured, synthesize } from "@/lib/audio/azure";
-import { MAX_CLIP_CHARS, NEW_CLIPS_PER_HOUR } from "@/lib/audio/config";
+import { MAX_CLIP_CHARS, MONTHLY_CHARACTER_CEILING, NEW_CLIPS_PER_HOUR } from "@/lib/audio/config";
 import { createAudioAdmin, signedClipUrl, supabaseClipStore } from "@/lib/audio/clip-store";
 import { ensureClip } from "@/lib/audio/clips";
-import { countNewClipsLastHour, recordNewClip, removeNewClip } from "@/lib/audio/rate-limit";
+import { charactersThisMonth, countNewClipsLastHour, recordNewClip, removeNewClip } from "@/lib/audio/rate-limit";
+import { monthStartIso } from "@/lib/speech/limits";
 import { logger } from "@/lib/logger";
 import { createClient } from "@/lib/supabase/server";
 
@@ -15,7 +16,7 @@ const bodySchema = z.object({
   locale: z.literal("de-CH").optional(),
 });
 
-type TtsError = "unauthorized" | "invalid" | "rate_limited" | "unavailable";
+type TtsError = "unauthorized" | "invalid" | "rate_limited" | "resting" | "unavailable";
 
 function fail(error: TtsError, status: number) {
   return Response.json({ error }, { status });
@@ -49,6 +50,12 @@ export async function POST(request: Request) {
         return synthesize(clipText, voice, delivery);
       },
       async () => {
+        // If the counting function is not in the database yet (migration 0022), new clips still work and the log says so.
+        const usedThisMonth = await charactersThisMonth(supabase, monthStartIso()).catch((error) => {
+          logger.warn("monthly character ceiling could not be checked", { type: String(error) });
+          return 0;
+        });
+        if (usedThisMonth + text.length > MONTHLY_CHARACTER_CEILING) throw new Resting();
         if ((await countNewClipsLastHour(supabase, user.id)) >= NEW_CLIPS_PER_HOUR) throw new RateLimited();
         requestId = await recordNewClip(supabase, user.id);
       },
@@ -57,6 +64,7 @@ export async function POST(request: Request) {
     return Response.json({ url: await signedClipUrl(admin, clip.hash) });
   } catch (error) {
     if (error instanceof RateLimited) return fail("rate_limited", 429);
+    if (error instanceof Resting) return fail("resting", 503);
     // A failed clip should not use up the learner's allowance.
     if (requestId) await removeNewClip(supabase, requestId).catch(() => undefined);
     logger.error("audio clip failed", { type: error instanceof Error ? error.message : String(error) });
@@ -65,3 +73,5 @@ export async function POST(request: Request) {
 }
 
 class RateLimited extends Error {}
+/** The monthly ceiling for all learners is reached: new clips rest until next month. */
+class Resting extends Error {}

@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { Trash2, X } from "lucide-react";
 import { ListenButton } from "@/components/ListenButton";
+import { SayItButton, SayItPanel } from "@/components/SayIt";
+import { useSayIt } from "@/hooks/use-say-it";
 import { NoteBody } from "@/components/NoteBody";
 import { NoteModal, NoteModalTitle } from "@/components/NoteModal";
 import { NoteTypeTag } from "@/components/NoteTypeTag";
@@ -119,15 +121,7 @@ export function NoteDialog({
             <h3 className="text-label uppercase text-ink-2">Examples</h3>
             <ul className="divide-y divide-line">
               {note.examples.map((example, index) => (
-                <li key={index} className="flex items-start justify-between gap-2 py-2">
-                  <div className="min-w-0">
-                    <p className="text-german break-words">
-                      <TappableText text={example.german} source="lesson" />
-                    </p>
-                    {example.english && <p className="text-ink-2">{example.english}</p>}
-                  </div>
-                  <ListenButton request={{ text: example.german }} label={example.german} className="-mr-2 shrink-0 text-ink-2" />
-                </li>
+                <NoteExample key={index} german={example.german} english={example.english} lessonId={note.lessonKey ?? undefined} />
               ))}
             </ul>
           </section>
@@ -141,5 +135,27 @@ export function NoteDialog({
         )}
       </div>
     </NoteModal>
+  );
+}
+
+/** One example sentence in a note: the German (tappable), the English, and Listen and Say it. */
+function NoteExample({ german, english, lessonId }: { german: string; english?: string | null; lessonId?: string }) {
+  const sayIt = useSayIt(german, lessonId);
+  return (
+    <li className="py-2">
+      <div className="flex items-start justify-between gap-2">
+        <div className="min-w-0">
+          <p className="text-german break-words">
+            <TappableText text={german} source="lesson" />
+          </p>
+          {english && <p className="text-ink-2">{english}</p>}
+        </div>
+        <span className="-mr-2 flex shrink-0">
+          <ListenButton request={{ text: german }} label={german} className="text-ink-2" />
+          <SayItButton sayIt={sayIt} label={german} className="text-ink-2" />
+        </span>
+      </div>
+      <SayItPanel sayIt={sayIt} text={german} />
+    </li>
   );
 }

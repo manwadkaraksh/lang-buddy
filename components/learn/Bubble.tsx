@@ -5,6 +5,9 @@ import { isAvatarWho } from "./avatar/avatar-types";
 import { German } from "./German";
 import { speakerOfLine } from "@/lib/audio/speaker";
 import { ListenButton } from "@/components/ListenButton";
+import { SayItButton, SayItPanel } from "@/components/SayIt";
+import { useSayIt } from "@/hooks/use-say-it";
+import { lessonIdFromItemId } from "@/lib/content/lesson-id";
 
 /**
  * One spoken line as a chat bubble: speaker, German, a listen button and (optionally) the English underneath.
@@ -28,6 +31,7 @@ export function Bubble({
   className?: string;
   style?: React.CSSProperties;
 }) {
+  const sayIt = useSayIt(line.de, lessonIdFromItemId(line.id));
   return (
     <li style={style} className={cn("flex items-end gap-2", side === "right" && "flex-row-reverse", className)}>
       {showAvatar && isAvatarWho(line.who) && <Avatar who={line.who} mood={line.mood} size={40} decorative />}
@@ -44,8 +48,12 @@ export function Bubble({
           <div className="flex items-center gap-1">
             <German className="text-german">{line.de}</German>
             <ListenButton request={{ text: line.de, ...speakerOfLine(line) }} label={line.de} className="text-ink-2" />
+            <SayItButton sayIt={sayIt} label={line.de} className="text-ink-2" />
           </div>
           {showEnglish && <p className="text-sm text-ink-2">{line.en}</p>}
+        </div>
+        <div className="w-[min(100%,26rem)]">
+          <SayItPanel sayIt={sayIt} text={line.de} />
         </div>
       </div>
     </li>

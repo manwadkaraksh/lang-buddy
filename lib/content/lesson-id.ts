@@ -5,3 +5,9 @@
 export const LESSON_ID_PATTERN = /^[a-z]\d-(\d{2}|e\d)$/;
 
 export const isLessonId = (value: unknown): value is string => typeof value === "string" && LESSON_ID_PATTERN.test(value);
+
+/** The lesson an item belongs to, from its id ("a1-01.scene.m1.1" gives "a1-01"), or undefined when the id does not start with one. */
+export function lessonIdFromItemId(itemId: string): string | undefined {
+  const first = itemId.split(".")[0];
+  return isLessonId(first) ? first : undefined;
+}

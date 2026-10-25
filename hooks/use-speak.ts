@@ -47,6 +47,7 @@ async function linkFor(request: SpeakRequest, key: string): Promise<string> {
     body: JSON.stringify({ text: request.text, who: request.who ?? "narrator", look: request.look, locale: request.locale }),
   });
   if (response.status === 429) throw new Error("rate_limited");
+  if (response.status === 503 && ((await response.clone().json().catch(() => null)) as { error?: string } | null)?.error === "resting") throw new Error("resting");
   if (!response.ok) throw new Error("unavailable");
   const { url } = (await response.json()) as { url: string };
   links.set(key, { url, until: Date.now() + URL_KEPT_MS });
@@ -54,10 +55,13 @@ async function linkFor(request: SpeakRequest, key: string): Promise<string> {
 }
 
 function sayProblem(error: unknown) {
+  const kind = error instanceof Error ? error.message : "";
   toast(
-    error instanceof Error && error.message === "rate_limited"
+    kind === "rate_limited"
       ? "You've heard a lot of new sentences this hour. Try again in a little while."
-      : "Audio isn't available right now.",
+      : kind === "resting"
+        ? "New audio is resting until next month. The lesson audio still plays."
+        : "Audio isn't available right now.",
   );
 }
 

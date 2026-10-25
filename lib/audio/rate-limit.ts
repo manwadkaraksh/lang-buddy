@@ -14,6 +14,13 @@ export async function countNewClipsLastHour(supabase: SupabaseClient, userId: st
   return count ?? 0;
 }
 
+/** The characters Azure has been asked to speak this calendar month (UTC), for all learners. */
+export async function charactersThisMonth(supabase: SupabaseClient, monthStartIso: string): Promise<number> {
+  const { data, error } = await supabase.rpc("audio_characters_since", { since: monthStartIso });
+  if (error) throw error;
+  return Number(data ?? 0);
+}
+
 /** Records one new clip and returns its id, so a failed clip can take it back. */
 export async function recordNewClip(supabase: SupabaseClient, userId: string): Promise<string> {
   const { data, error } = await supabase.from("audio_requests").insert({ user_id: userId }).select("id").single();

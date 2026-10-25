@@ -63,7 +63,9 @@ export default function Page() {
           <li>
             <strong>Microsoft Azure (Speech)</strong> turns German text into audio when you press Listen. We send only
             the German words or sentence to be read, never your email address or name. Each recording is stored once and
-            shared, so it holds nothing about you.
+            shared, so it holds nothing about you. When you use <strong>Say it</strong>, your voice is sent through our
+            server to Azure to be scored, and is not kept by us: we keep only the scores, the sentence and the words to
+            work on. Please read Microsoft&apos;s own terms for how it handles audio.
           </li>
           <li>
             <strong>Supabase</strong> stores your account and data and handles signing you in.

@@ -14,6 +14,7 @@ export function ListenButton({
   request,
   label,
   appearance = "icon",
+  visibleLabel,
   className,
 }: {
   request: SpeakRequest;
@@ -21,6 +22,8 @@ export function ListenButton({
   label: string;
   /** "icon": icon only; "text": icon with the word Listen. */
   appearance?: "icon" | "text";
+  /** In the "text" look, what to print beside the icon instead of "Listen" (a German word, say). */
+  visibleLabel?: string;
   className?: string;
 }) {
   const { status, toggle } = useSpeak(request);
@@ -32,7 +35,16 @@ export function ListenButton({
   if (appearance === "text") {
     return (
       <Button type="button" variant="ghost" size="sm" onClick={toggle} aria-label={name} className={className}>
-        {icon} {isBusy ? "Stop" : "Listen"}
+        {icon}{" "}
+        {isBusy ? (
+          "Stop"
+        ) : visibleLabel ? (
+          <span lang="de" className="font-german text-german">
+            {visibleLabel}
+          </span>
+        ) : (
+          "Listen"
+        )}
       </Button>
     );
   }

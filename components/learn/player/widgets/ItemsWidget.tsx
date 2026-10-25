@@ -5,6 +5,9 @@ import { ChevronDown } from "lucide-react";
 import { Gloss } from "@/components/learn/GlossaryText";
 import { Bubble } from "@/components/learn/Bubble";
 import { ListenButton } from "@/components/ListenButton";
+import { SayItButton, SayItPanel } from "@/components/SayIt";
+import { useSayIt } from "@/hooks/use-say-it";
+import { lessonIdFromItemId } from "@/lib/content/lesson-id";
 import { German } from "@/components/learn/German";
 import { FOCUS_RING } from "@/components/learn/styles";
 import { cn } from "@/lib/utils";
@@ -42,7 +45,7 @@ export function ItemsWidget({ body, stepId, ctx }: WidgetProps<"items">) {
                 <p>
                   <Gloss id={`item:${item.id}`} text={item.detail} />
                 </p>
-                {item.listen && <ListenButton request={{ text: item.de, who: item.who ?? "narrator" }} label={item.de} appearance="text" className="min-h-11 border border-line px-4" />}
+                {item.listen && <ListenAndSay text={item.de} who={item.who ?? "narrator"} lessonId={lessonIdFromItemId(item.id)} />}
                 {item.line && (
                   <ul>
                     <Bubble line={item.line} speaker={speakerLabel(item.line)} side="left" showEnglish={state.showEnglish} showAvatar />
@@ -54,5 +57,19 @@ export function ItemsWidget({ body, stepId, ctx }: WidgetProps<"items">) {
         );
       })}
     </ul>
+  );
+}
+
+/** Listen, then say it yourself: the two buttons under an item that has a word or phrase to practise. */
+function ListenAndSay({ text, who, lessonId }: { text: string; who: string; lessonId?: string }) {
+  const sayIt = useSayIt(text, lessonId);
+  return (
+    <div className="space-y-2">
+      <div className="flex flex-wrap items-center gap-2">
+        <ListenButton request={{ text, who }} label={text} appearance="text" className="min-h-11 border border-line px-4" />
+        <SayItButton sayIt={sayIt} label={text} className="border border-line" />
+      </div>
+      <SayItPanel sayIt={sayIt} text={text} />
+    </div>
   );
 }

@@ -5,6 +5,9 @@ import { Check, CircleCheck, CircleX, X } from "lucide-react";
 import { Gloss } from "@/components/learn/GlossaryText";
 import { German } from "@/components/learn/German";
 import { ListenButton } from "@/components/ListenButton";
+import { SayItButton, SayItPanel } from "@/components/SayIt";
+import { useSayIt } from "@/hooks/use-say-it";
+import { lessonIdFromItemId } from "@/lib/content/lesson-id";
 import { Button } from "@/components/ui/button";
 import { FOCUS_RING, LABEL, OPTION_IDLE, OPTION_LOCKED, OPTION_RIGHT, OPTION_WRONG } from "@/components/learn/styles";
 import { cn } from "@/lib/utils";
@@ -36,6 +39,7 @@ function Built({ text }: { text: string }) {
 export function WalkthroughStep({ step, ctx }: StepProps<"walkthrough">) {
   const [shown, setShown] = useState(1);
   const [picked, setPicked] = useState<Record<string, number>>({});
+  const sayIt = useSayIt(step.finish.de, lessonIdFromItemId(step.id));
   const newest = useRef<HTMLLIElement>(null);
   const isFirstRender = useRef(true);
   const visible = step.moves.slice(0, shown);
@@ -167,6 +171,7 @@ export function WalkthroughStep({ step, ctx }: StepProps<"walkthrough">) {
       </ol>
 
       {isFinished ? (
+        <div className="space-y-2">
         <section
           aria-label="The finished sentence"
           className="lb-reply flex items-center justify-between gap-3 rounded-lg border border-brand bg-brand-wash p-5"
@@ -175,8 +180,13 @@ export function WalkthroughStep({ step, ctx }: StepProps<"walkthrough">) {
             <p className={LABEL}>Say it out loud</p>
             <German className="text-title-lg">{step.finish.de}</German>
           </div>
-          <ListenButton request={{ text: step.finish.de, who: step.finish.who }} label={step.finish.de} className="shrink-0" />
+          <span className="flex shrink-0">
+            <ListenButton request={{ text: step.finish.de, who: step.finish.who }} label={step.finish.de} />
+            <SayItButton sayIt={sayIt} label={step.finish.de} />
+          </span>
         </section>
+        <SayItPanel sayIt={sayIt} text={step.finish.de} />
+        </div>
       ) : (
         <Button type="button" variant="outline" disabled={isWaitingForPick} onClick={next}>
           {isWaitingForPick ? "Pick an answer to go on" : "Next move"}

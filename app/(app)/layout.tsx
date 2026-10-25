@@ -11,12 +11,13 @@ import { TimezoneSync } from "@/components/TimezoneSync";
 import { WordCardHost } from "@/components/WordCardHost";
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
-  const { user, profile } = await requireProfile();
+  const supabase = await createClient();
+  // The profile and the saved-word marks do not depend on each other, so they are fetched together, not one after the other.
+  const [{ user, profile }, savedMarks] = await Promise.all([requireProfile(), getSavedMarks(supabase)]);
   // Errors on the server and in the browser are tagged with the account id only, never an email or a name.
   Sentry.setUser({ id: user.id });
   // No name yet means onboarding is not finished.
   if (!profile?.display_name) redirect("/onboarding");
-  const savedMarks = await getSavedMarks(await createClient());
 
   return (
     <SavedWordsProvider initialForms={savedMarks.forms} initialEntryIds={savedMarks.entryIds}>

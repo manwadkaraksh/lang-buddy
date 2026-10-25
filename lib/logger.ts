@@ -3,7 +3,26 @@
  * Never pass keys, magic-link tokens, emails or full user messages to it.
  */
 
+import * as Sentry from "@sentry/nextjs";
+
 const isDev = process.env.NODE_ENV === "development";
+
+// Errors that were caught and logged are also reported to error tracking (which scrubs them), at most this many a minute, so one bad
+// minute cannot use up the monthly quota.
+const REPORTS_PER_MINUTE = 20;
+let reportWindowStart = 0;
+let reportsInWindow = 0;
+
+function report(level: "error" | "warning", message: string, data?: Record<string, unknown>) {
+  const now = Date.now();
+  if (now - reportWindowStart > 60_000) {
+    reportWindowStart = now;
+    reportsInWindow = 0;
+  }
+  if (reportsInWindow >= REPORTS_PER_MINUTE) return;
+  reportsInWindow += 1;
+  Sentry.captureMessage(message, { level, extra: data });
+}
 
 export const logger = {
   info(message: string, data?: Record<string, unknown>) {
@@ -14,6 +33,7 @@ export const logger = {
   },
   error(message: string, data?: Record<string, unknown>) {
     console.error(`[lang-buddy] ${message}`, data ?? "");
+    report("error", message, data);
   },
 };
 

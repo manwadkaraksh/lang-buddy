@@ -1,3 +1,4 @@
+import * as Sentry from "@sentry/nextjs";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { logger } from "@/lib/logger";
 import { RESTING_COPY } from "@/lib/ai/resting-copy";
@@ -85,10 +86,9 @@ export async function checkClaudeBudget(now = new Date()): Promise<BudgetDecisio
     const monthKey = now.toISOString().slice(0, 7);
     if (isOverWarning(monthMicros, monthlyBudgetEur) && warnedMonth !== monthKey) {
       warnedMonth = monthKey;
-      logger.warn("claude spending has passed 80% of the monthly budget", {
-        spentEur: Math.round(monthMicros / 10_000) / 100,
-        budgetEur: monthlyBudgetEur,
-      });
+      const spend = { spentEur: Math.round(monthMicros / 10_000) / 100, budgetEur: monthlyBudgetEur };
+      logger.warn("claude spending has passed 80% of the monthly budget", spend);
+      Sentry.captureMessage("Claude spending has passed 80% of the monthly budget", { level: "warning", extra: spend });
     }
     cached = { at: now.getTime(), decision };
     return decision;

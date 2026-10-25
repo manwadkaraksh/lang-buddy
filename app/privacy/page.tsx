@@ -78,6 +78,11 @@ export default function Page() {
           <li>
             <strong>Vercel</strong> hosts the website.
           </li>
+          <li>
+            <strong>Sentry</strong> receives error reports when something breaks, stored in the EU (Germany). A report holds the error, the
+            page address without anything after a question mark, your browser and an anonymous account number. It never holds what you
+            typed, your email address, your name or cookies.
+          </li>
         </ul>
         <p className="text-ink-2">
           We do not use advertising or analytics tools, and we do not sell your data.

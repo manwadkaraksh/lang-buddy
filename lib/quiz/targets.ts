@@ -3,7 +3,7 @@ import type { NoteTopic } from "@/lib/notes/config";
 import type { Note } from "@/lib/notes/types";
 import { MAX_TABLE_QUESTIONS_PER_NOTE, MIN_QUIZ_WORDS, MIN_TOPIC_QUESTIONS } from "@/lib/quiz/config";
 import { parseConjugationTable } from "@/lib/quiz/note-questions";
-import type { SavedWord } from "@/lib/words/snapshot";
+import type { WordCounts } from "@/lib/words/word-counts";
 
 /** The topics a learner can practice: two from their saved words, the rest from the examples and tables in their notes. */
 export const PRACTICE_TOPICS = [
@@ -55,9 +55,8 @@ export function noteQuestionSupply(notes: Note[]): number {
  * Which topics the learner can practice now, and why not when they cannot. Articles and Plurals need saved nouns;
  * every other topic needs notes of that topic with example sentences (or, for verbs, a conjugation table).
  */
-export function topicAvailability(words: SavedWord[], notes: Note[]): Record<PracticeTopic, TopicAvailability> {
-  const nouns = words.filter((word) => word.article).length;
-  const withPlural = words.filter((word) => word.article && word.plural && word.plural.trim() !== "-").length;
+export function topicAvailability(counts: Pick<WordCounts, "nouns" | "nounsWithPlural">, notes: Note[]): Record<PracticeTopic, TopicAvailability> {
+  const { nouns, nounsWithPlural: withPlural } = counts;
 
   const fromWords = (count: number, what: string): TopicAvailability =>
     count >= MIN_QUIZ_WORDS

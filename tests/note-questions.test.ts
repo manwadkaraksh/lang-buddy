@@ -222,14 +222,14 @@ describe("buildNoteQuiz", () => {
 
 describe("topicAvailability", () => {
   it("says why a topic cannot be practiced", () => {
-    const result = topicAvailability([], []);
+    const result = topicAvailability({ nouns: 0, nounsWithPlural: 0 }, []);
     expect(result.Articles).toEqual({ available: false, reason: "Needs at least 4 saved nouns. You have 0." });
     expect(result.Cases.available).toBe(false);
     expect(result.Cases.reason).toContain("cases");
   });
 
   it("counts example sentences and a conjugation table", () => {
-    const result = topicAvailability([], [accusative(), accusative(), conjugation()]);
+    const result = topicAvailability({ nouns: 0, nounsWithPlural: 0 }, [accusative(), accusative(), conjugation()]);
     expect(result.Cases.available).toBe(true);
     expect(result.Verbs.available).toBe(true);
     expect(result["Word order"].available).toBe(false);

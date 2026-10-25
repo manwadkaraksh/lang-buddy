@@ -23,7 +23,7 @@ import { loadSpeakingRows, summariseSpeaking } from "@/lib/progress/speaking";
 import { topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
 import { getTimeZone } from "@/lib/time/timezone";
-import { getSavedWords } from "@/lib/words/saved-words";
+import { getWordCounts } from "@/lib/words/word-counts";
 
 export const metadata = { title: "Progress" };
 
@@ -52,8 +52,8 @@ export default async function Page() {
     );
   }
 
-  const [words, notes, weak, lessonProgress, speakingRows] = await Promise.all([
-    getSavedWords(supabase),
+  const [counts, notes, weak, lessonProgress, speakingRows] = await Promise.all([
+    getWordCounts(supabase),
     getAllNotes(supabase),
     // Without the ranking the page just has no Focus next card.
     loadWeakTopics(supabase).catch((error) => {
@@ -100,7 +100,7 @@ export default async function Page() {
 
           <FocusNext
             weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
-            availability={topicAvailability(words, notes)}
+            availability={topicAvailability(counts, notes)}
             speakingHref="/practice/say"
             action={(topic) => (
               <Button asChild variant="outline" size="sm">

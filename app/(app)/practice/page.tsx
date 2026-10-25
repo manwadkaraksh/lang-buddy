@@ -4,19 +4,18 @@ import { getAllNotes } from "@/lib/notes/notes";
 import { weakTopicInsight } from "@/lib/progress/insight";
 import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
 import { isNoteQuizzable } from "@/lib/quiz/note-questions";
-import { countDueWords } from "@/lib/quiz/select-words";
 import { isPracticeTopic, topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
-import { getSavedWords } from "@/lib/words/saved-words";
+import { getWordCounts } from "@/lib/words/word-counts";
 
 export const metadata = { title: "Practice" };
 
 export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const params = await searchParams;
   const supabase = await createClient();
-  const [words, notes, weak, progress] = await Promise.all([
-    getSavedWords(supabase),
+  const [counts, notes, weak, progress] = await Promise.all([
+    getWordCounts(supabase),
     getAllNotes(supabase),
     // Without the ranking the page just has no Focus next card.
     loadWeakTopics(supabase).catch((error) => {
@@ -37,12 +36,12 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
 
   return (
     <QuizView
-      wordCount={words.length}
-      dueCount={countDueWords(words)}
+      wordCount={counts.total}
+      dueCount={counts.due}
       linked={linked}
       sayLessonCount={progress.filter((row) => row.status === "completed").length}
       weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
-      availability={topicAvailability(words, notes)}
+      availability={topicAvailability(counts, notes)}
     />
   );
 }

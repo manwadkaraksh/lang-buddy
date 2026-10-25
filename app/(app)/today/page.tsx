@@ -14,11 +14,10 @@ import { loadActivity, type Activity } from "@/lib/progress/load-progress";
 import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
 import { requireProfile } from "@/lib/profile/queries";
 import { nextStep } from "@/lib/quiz/next-step";
-import { countDueWords } from "@/lib/quiz/select-words";
 import { isPracticeTopic, topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
 import { getTimeZone } from "@/lib/time/timezone";
-import { getSavedWords } from "@/lib/words/saved-words";
+import { getRecentWords, getWordCounts } from "@/lib/words/word-counts";
 
 export const metadata = { title: "Today" };
 
@@ -32,7 +31,7 @@ export default async function TodayPage() {
   const timeZone = await getTimeZone();
 
   // Either piece can fail without taking the page down: it just leaves that card out.
-  const [activity, weak, words, notes, lessonProgress] = await Promise.all([
+  const [activity, weak, counts, recentWords, notes, lessonProgress] = await Promise.all([
     loadActivity(supabase, timeZone).catch((error): Activity | null => {
       logger.error("activity failed", { type: String(error) });
       return null;
@@ -41,14 +40,15 @@ export default async function TodayPage() {
       logger.error("weak topics failed", { type: String(error) });
       return [];
     }),
-    getSavedWords(supabase),
+    getWordCounts(supabase),
+    getRecentWords(supabase, RECENT_WORDS),
     getAllNotes(supabase),
     getLessonProgress(supabase),
   ]);
   const nextLesson = nextLessonFor(lessonProgress);
 
   // The most important weak topic that can be practiced today.
-  const availability = topicAvailability(words, notes);
+  const availability = topicAvailability(counts, notes);
   const focus = weak.find((entry) => isPracticeTopic(entry.topic) && availability[entry.topic].available);
 
   return (
@@ -64,7 +64,7 @@ export default async function TodayPage() {
       <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="space-y-6">
           {nextLesson && <NextLessonCard lesson={nextLesson} />}
-          <NextStepCard step={nextStep(words.length, countDueWords(words))} quiet={Boolean(nextLesson)} />
+          <NextStepCard step={nextStep(counts.total, counts.due)} quiet={Boolean(nextLesson)} />
 
           {focus && (
             <section aria-labelledby="today-focus" className="space-y-3 rounded-lg border border-line bg-surface p-5 md:p-6">
@@ -90,7 +90,7 @@ export default async function TodayPage() {
               href="/progress"
             />
           )}
-          <RecentlySavedCard words={words.slice(0, RECENT_WORDS)} total={words.length} />
+          <RecentlySavedCard words={recentWords} total={counts.total} />
         </div>
       </div>
     </PageContainer>

@@ -1,3 +1,4 @@
+import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { speakerClipHash } from "@/lib/audio/clip-key";
 import { collectCourseClips } from "@/lib/audio/course-clips";
@@ -51,5 +52,42 @@ describe("listen questions", () => {
     expect(clips).toHaveLength(1);
     expect(clips[0].text).toBe("Servus, Maya!");
     expect(speakerClipHash(clips[0].speaker, clips[0].text)).toBe(speakerClipHash({ who: "lena" }, "Servus, Maya!"));
+  });
+});
+
+describe("listen questions in the course", () => {
+  const folder = "content/a1/lessons";
+  const all = readdirSync(folder)
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => Lesson.parse(JSON.parse(readFileSync(`${folder}/${name}`, "utf-8"))));
+  const listenIn = (lesson: Lesson) => lesson.steps.flatMap((step) => (step.type === "quiz" ? step.questions.filter((q) => q.kind === "listen") : []));
+  const plain = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N} ]/gu, "").replace(/\s+/g, " ").trim();
+
+  it("give lessons 1 to 16 two listen questions each, and keep every quiz at 8 (10 in lesson 26)", () => {
+    for (const lesson of all) {
+      const number = Number(lesson.number);
+      if (number >= 1 && number <= 16) expect(listenIn(lesson), lesson.id).toHaveLength(2);
+      const quiz = lesson.steps.find((s) => s.type === "quiz");
+      expect(quiz?.type === "quiz" ? quiz.questions.length : 0, lesson.id).toBe(lesson.id === "a1-26" ? 10 : 8);
+    }
+  });
+
+  it("have the sentence that is played as the right German option, so the answer is really what was heard", () => {
+    for (const lesson of all) {
+      for (const question of listenIn(lesson)) {
+        if (question.kind !== "listen" || question.optionsAre !== "de") continue;
+        expect(plain(question.options[question.answer]), question.id).toBe(plain(question.audio.text));
+      }
+    }
+  });
+
+  it("never offer the same option twice, and keep the answer inside the options", () => {
+    for (const lesson of all) {
+      for (const question of listenIn(lesson)) {
+        if (question.kind !== "listen") continue;
+        expect(new Set(question.options).size, question.id).toBe(question.options.length);
+        expect(question.answer, question.id).toBeLessThan(question.options.length);
+      }
+    }
   });
 });

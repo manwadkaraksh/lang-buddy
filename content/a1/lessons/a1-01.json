@@ -226,12 +226,20 @@
           "why": "Guten Abend. Gute Nacht is only for going to bed."
         },
         {
-          "kind": "choice",
-          "id": "a1-01.q3",
-          "q": "You end a phone call with a landlord. Which goodbye fits best?",
-          "options": ["Auf Wiedersehen", "Auf Wiederhören", "Ciao", "Gute Nacht"],
+          "kind": "listen",
+          "id": "a1-01.ql1",
+          "q": "Which greeting did you hear?",
+          "audio": {
+            "text": "Guten Abend!",
+            "who": "narrator"
+          },
+          "options": [
+            "Guten Morgen!",
+            "Guten Abend!",
+            "Gute Nacht!"
+          ],
           "answer": 1,
-          "why": "Auf Wiederhören. On the phone you hear, not see."
+          "why": "Guten Abend, the greeting from about 6 pm, when you arrive somewhere."
         },
         {
           "kind": "choice",
@@ -257,12 +265,21 @@
           "why": "Not strange. Moin is used at any hour in the north."
         },
         {
-          "kind": "choice",
-          "id": "a1-01.q7",
-          "q": "Which is the safest all-purpose casual greeting?",
-          "options": ["Grüezi", "Hallo", "Gute Nacht"],
+          "kind": "listen",
+          "id": "a1-01.ql2",
+          "q": "What did Lena say?",
+          "audio": {
+            "text": "Tschüss!",
+            "who": "lena"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Hello!",
+            "Bye!",
+            "Thanks!"
+          ],
           "answer": 1,
-          "why": "Hallo. Grüezi is Swiss and formal; Gute Nacht is for bedtime."
+          "why": "Tschüss is the everyday goodbye."
         },
         {
           "kind": "typed",

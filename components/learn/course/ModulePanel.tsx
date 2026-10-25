@@ -1,6 +1,8 @@
-import { Check, Flag, Lock } from "lucide-react";
+import Link from "next/link";
+import { Check, ClipboardCheck, Flag, Lock } from "lucide-react";
 import { Avatar } from "@/components/learn/Avatar";
 import { German } from "@/components/learn/German";
+import { Button } from "@/components/ui/button";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
 import type { LessonView, ModuleView } from "@/lib/learn/course-view";
 import { cn } from "@/lib/utils";
@@ -80,12 +82,13 @@ export function ModulePanel({
       </div>
       <p className="mt-2 max-w-prose text-ink-2">{module.description}</p>
 
+      <div className="mt-4 flex flex-wrap items-center gap-2">
       {folded.length > 0 && (
         <button
           type="button"
           aria-expanded={showDone}
           onClick={onToggleDone}
-          className={cn("mt-4 inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-3 text-sm font-bold hover:bg-secondary/50", FOCUS_RING)}
+          className={cn("inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-3 text-sm font-bold hover:bg-secondary/50", FOCUS_RING)}
         >
           <span aria-hidden className="grid size-6 place-items-center rounded-full bg-brand-wash text-brand-ink">
             <Check size={14} />
@@ -93,6 +96,15 @@ export function ModulePanel({
           {folded.length} {folded.length === 1 ? "lesson" : "lessons"} done · {showDone ? "Hide" : "Show"}
         </button>
       )}
+      {/* A short quiz from lessons already finished. Optional, and never gates the next lesson. */}
+      {module.canReview && (
+        <Button asChild variant="outline" size="sm" className="min-h-11">
+          <Link href={`/learn/review/${module.id}`}>
+            <ClipboardCheck aria-hidden /> Review this module
+          </Link>
+        </Button>
+      )}
+      </div>
 
       <ol className="relative mt-4">
         <svg aria-hidden width={width} height={rows.length * ROW} className="pointer-events-none absolute left-0 top-0 overflow-visible">

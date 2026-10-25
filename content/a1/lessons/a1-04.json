@@ -184,12 +184,21 @@
           "why": "siebenundvierzig"
         },
         {
-          "kind": "choice",
-          "id": "a1-04.q2",
-          "q": "What number is zweiundachtzig?",
-          "options": ["28", "82", "72", "92"],
+          "kind": "listen",
+          "id": "a1-04.ql1",
+          "q": "How much did the seller ask?",
+          "audio": {
+            "text": "Dreiundzwanzig Euro.",
+            "who": "extra"
+          },
+          "optionsAre": "en",
+          "options": [
+            "13 euros",
+            "23 euros",
+            "32 euros"
+          ],
           "answer": 1,
-          "why": "82"
+          "why": "Dreiundzwanzig is 23: drei and zwanzig, with the ones first."
         },
         {
           "kind": "choice",
@@ -207,12 +216,21 @@
           "why": "fünf Euro neunzig"
         },
         {
-          "kind": "choice",
-          "id": "a1-04.q5",
-          "q": "Is 31 einsunddreißig or einunddreißig?",
-          "options": ["einsunddreißig", "einunddreißig"],
+          "kind": "listen",
+          "id": "a1-04.ql2",
+          "q": "Which number did you hear?",
+          "audio": {
+            "text": "siebenundvierzig",
+            "who": "narrator"
+          },
+          "optionsAre": "en",
+          "options": [
+            "74",
+            "47",
+            "77"
+          ],
           "answer": 1,
-          "why": "einunddreißig. In compound numbers 1 is ein."
+          "why": "siebenundvierzig is 47: sieben (7) and vierzig (40), the ones first."
         },
         {
           "kind": "typed",

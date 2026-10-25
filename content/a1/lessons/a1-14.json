@@ -190,11 +190,21 @@
       "title": "Quiz",
       "questions": [
         {
-          "kind": "typed",
-          "id": "a1-14.q1",
-          "q": "Translate: \"I'm cooking.\"",
-          "accept": ["Ich koche."],
-          "why": "Ich koche. There is no -ing form."
+          "kind": "listen",
+          "id": "a1-14.ql1",
+          "q": "What did Maya say?",
+          "audio": {
+            "text": "Abends lerne ich Deutsch.",
+            "who": "maya"
+          },
+          "optionsAre": "en",
+          "options": [
+            "In the evening I learn German.",
+            "In the morning I work.",
+            "At the weekend I play."
+          ],
+          "answer": 0,
+          "why": "Abends means in the evening, and lerne ich Deutsch means I learn German."
         },
         {
           "kind": "typed",
@@ -211,12 +221,21 @@
           "why": "Trinkst."
         },
         {
-          "kind": "choice",
-          "id": "a1-14.q4",
-          "q": "Which verb do you use for your address?",
-          "options": ["wohnen", "leben"],
+          "kind": "listen",
+          "id": "a1-14.ql2",
+          "q": "What did Maya say?",
+          "audio": {
+            "text": "Jonas kocht fast jeden Tag.",
+            "who": "maya"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Jonas cooks almost every day.",
+            "Jonas shops every day.",
+            "Jonas works every day."
+          ],
           "answer": 0,
-          "why": "wohnen."
+          "why": "fast jeden Tag is almost every day."
         },
         {
           "kind": "typed",

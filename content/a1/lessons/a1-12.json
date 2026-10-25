@@ -201,18 +201,38 @@
           "why": "seid. Not seit, which means since."
         },
         {
-          "kind": "typed",
-          "id": "a1-12.q6",
-          "q": "Fill in: Er ___ ein Auto. (haben)",
-          "accept": ["hat"],
-          "why": "hat."
+          "kind": "listen",
+          "id": "a1-12.ql1",
+          "q": "What did Maya say?",
+          "audio": {
+            "text": "Ich habe Hunger.",
+            "who": "maya"
+          },
+          "optionsAre": "en",
+          "options": [
+            "I'm hungry.",
+            "I'm tired.",
+            "I'm cold."
+          ],
+          "answer": 0,
+          "why": "German says Ich habe Hunger: I have hunger."
         },
         {
-          "kind": "typed",
-          "id": "a1-12.q7",
-          "q": "Translate: \"Do you have time?\" (du)",
-          "accept": ["Hast du Zeit?"],
-          "why": "Hast du Zeit?"
+          "kind": "listen",
+          "id": "a1-12.ql2",
+          "q": "What is Jonas asking?",
+          "audio": {
+            "text": "Hast du heute Abend Zeit?",
+            "who": "jonas"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Do you have time tonight?",
+            "Are you free tomorrow?",
+            "Do you have a car?"
+          ],
+          "answer": 0,
+          "why": "Hast du ... Zeit? asks if you have time."
         },
         {
           "kind": "typed",

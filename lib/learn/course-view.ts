@@ -3,6 +3,7 @@ import type { AvatarWho } from "@/components/learn/avatar/avatar-types";
 import type { Course } from "@/lib/content/course-schema";
 import { lessonSpeakers } from "@/lib/content/lesson-speakers";
 import type { Lesson } from "@/lib/content/schema";
+import { canReviewModule } from "@/lib/learn/review";
 
 /** One lesson as the course map shows it: only plain data, so it can go to the browser. */
 export type LessonView = {
@@ -38,6 +39,8 @@ export type ModuleView = {
   completed: number;
   total: number;
   isComplete: boolean;
+  /** Enough lessons are completed for "Review this module". */
+  canReview: boolean;
   lessons: LessonView[];
 };
 
@@ -80,6 +83,7 @@ export function buildCourseView(course: Course, getLesson: (id: string) => Lesso
     completed: entry.completed,
     total: entry.total,
     isComplete: entry.isComplete,
+    canReview: canReviewModule(entry.lessons.filter((lesson) => lesson.status === "completed").length),
     lessons: entry.lessons.flatMap((lessonEntry) => {
       const lesson = lessonOf.get(lessonEntry.lessonId);
       if (!lesson) return [];

@@ -226,11 +226,21 @@
           "why": "sie liest."
         },
         {
-          "kind": "typed",
-          "id": "a1-15.q4",
-          "q": "Fill in: Wir ___ (essen) um 19 Uhr.",
-          "accept": ["essen"],
-          "why": "essen. No change for wir."
+          "kind": "listen",
+          "id": "a1-15.ql1",
+          "q": "What did Maya say?",
+          "audio": {
+            "text": "Ich nehme einen Döner.",
+            "who": "maya"
+          },
+          "optionsAre": "en",
+          "options": [
+            "I'll take a döner.",
+            "I eat a döner.",
+            "I like döner."
+          ],
+          "answer": 0,
+          "why": "Ich nehme einen Döner: I'll take a döner."
         },
         {
           "kind": "typed",
@@ -240,11 +250,21 @@
           "why": "Sprichst."
         },
         {
-          "kind": "typed",
-          "id": "a1-15.q6",
-          "q": "Fill in: Er ___ (nehmen) den Bus.",
-          "accept": ["nimmt"],
-          "why": "nimmt."
+          "kind": "listen",
+          "id": "a1-15.ql2",
+          "q": "What did Jonas say?",
+          "audio": {
+            "text": "Lena isst nie Fleisch.",
+            "who": "jonas"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Lena never eats meat.",
+            "Lena eats a lot of meat.",
+            "Lena doesn't like fish."
+          ],
+          "answer": 0,
+          "why": "nie means never, and isst is the changed form of essen for Lena."
         },
         {
           "kind": "typed",

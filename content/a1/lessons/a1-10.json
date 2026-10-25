@@ -189,18 +189,37 @@
           "why": "Wohnt Lena in Kreuzberg?"
         },
         {
-          "kind": "typed",
-          "id": "a1-10.q3",
-          "q": "Fill in: ___ kommst du? (Where from?)",
-          "accept": ["Woher", "Woher kommst du?"],
-          "why": "Woher. The arrow coming from."
+          "kind": "listen",
+          "id": "a1-10.ql1",
+          "q": "What did Lena ask?",
+          "audio": {
+            "text": "Wohnst du allein?",
+            "who": "lena"
+          },
+          "options": [
+            "Wohnst du allein?",
+            "Wohnst du in Berlin?",
+            "Woher kommst du?"
+          ],
+          "answer": 0,
+          "why": "Wohnst du allein? is a yes/no question: the verb comes first."
         },
         {
-          "kind": "typed",
-          "id": "a1-10.q4",
-          "q": "Fill in: ___ ist das? (Who?)",
-          "accept": ["Wer", "Wer ist das?"],
-          "why": "Wer."
+          "kind": "listen",
+          "id": "a1-10.ql2",
+          "q": "What is Lena asking?",
+          "audio": {
+            "text": "Woher kommt Jonas?",
+            "who": "lena"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Where does Jonas come from?",
+            "Where does Jonas live?",
+            "Who is Jonas?"
+          ],
+          "answer": 0,
+          "why": "Woher kommt Jonas? asks where he comes from."
         },
         {
           "kind": "typed",

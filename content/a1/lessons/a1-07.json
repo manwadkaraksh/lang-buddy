@@ -163,20 +163,37 @@
       "title": "Quiz",
       "questions": [
         {
-          "kind": "choice",
-          "id": "a1-07.q1",
-          "q": "Your new landlord is about 60. du or Sie?",
-          "options": ["Sie", "du"],
+          "kind": "listen",
+          "id": "a1-07.ql1",
+          "q": "What is Frau Schulz asking?",
+          "audio": {
+            "text": "Woher kommen Sie?",
+            "who": "schulz"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Where are you from? (formal)",
+            "Where do you live? (formal)",
+            "What is your name? (formal)"
+          ],
           "answer": 0,
-          "why": "Sie"
+          "why": "Woher kommen Sie? asks where you are from, and Sie makes it formal."
         },
         {
-          "kind": "choice",
-          "id": "a1-07.q2",
-          "q": "A 22-year-old at a party. du or Sie?",
-          "options": ["du", "Sie"],
+          "kind": "listen",
+          "id": "a1-07.ql2",
+          "q": "Which form of \"you\" was used?",
+          "audio": {
+            "text": "Wie heißt du?",
+            "who": "narrator"
+          },
+          "optionsAre": "en",
+          "options": [
+            "du (informal)",
+            "Sie (formal)"
+          ],
           "answer": 0,
-          "why": "du"
+          "why": "Wie heißt du? uses du, the informal word for one person."
         },
         {
           "kind": "typed",

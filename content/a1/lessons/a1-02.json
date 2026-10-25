@@ -166,20 +166,38 @@
       "title": "Quiz",
       "questions": [
         {
-          "kind": "choice",
-          "id": "a1-02.q1",
-          "q": "Someone speaks too fast. Ask them to slow down.",
-          "options": ["Langsamer, bitte.", "Noch einmal, bitte.", "Was heißt ...?", "Kein Problem."],
+          "kind": "listen",
+          "id": "a1-02.ql1",
+          "q": "What did you hear?",
+          "audio": {
+            "text": "Langsamer, bitte.",
+            "who": "maya"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Slower, please.",
+            "Once more, please.",
+            "I don't understand."
+          ],
           "answer": 0,
-          "why": "Langsamer, bitte."
+          "why": "Langsamer, bitte means slower, please. It works every time."
         },
         {
-          "kind": "choice",
-          "id": "a1-02.q2",
-          "q": "You didn't hear what the cashier said. What's the polite \"what?\"?",
-          "options": ["Wie bitte?", "Was?", "Bitte schön.", "Tut mir leid."],
+          "kind": "listen",
+          "id": "a1-02.ql2",
+          "q": "What does this mean?",
+          "audio": {
+            "text": "Wie bitte?",
+            "who": "narrator"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Sorry? (I didn't catch that)",
+            "No, thanks",
+            "Excuse me"
+          ],
           "answer": 0,
-          "why": "Wie bitte? Plain Was? sounds blunt."
+          "why": "Wie bitte? is the polite way to say you did not catch something."
         },
         {
           "kind": "typed",

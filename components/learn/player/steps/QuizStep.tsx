@@ -221,12 +221,63 @@ function TypedAnswer({
 }
 
 /** One question at a time. Answers lock; feedback sits under the question (no pop-up) and the footer Continue takes focus. */
+/**
+ * One quiz question: the prompt, the way to answer it and, once answered, the right/wrong feedback inside the card. Used by the
+ * lesson quiz and by the module review, so both look and behave the same.
+ */
+export function QuestionBlock({
+  question,
+  given,
+  onAnswer,
+  headingRef,
+}: {
+  question: Question;
+  given: Given | undefined;
+  onAnswer: (given: Given) => void;
+  headingRef?: React.Ref<HTMLHeadingElement>;
+}) {
+  const result = given ? isCorrect(question, given) : null;
+  const answerText = correctAnswerText(question);
+  return (
+    <section className="space-y-5 rounded-lg border border-line bg-surface p-5">
+      <h2 ref={headingRef} tabIndex={-1} className="text-title outline-none">
+        {question.q}
+      </h2>
+
+      {/* Remounted for every question, so typed text and picked words never carry over. */}
+      {question.kind === "choice" && <ChoiceOptions key={question.id} question={question} given={given} onAnswer={onAnswer} />}
+      {question.kind === "listen" && (
+        <>
+          <ListenPrompt key={`${question.id}-audio`} question={question} isDone={given !== undefined} />
+          <ChoiceOptions key={question.id} question={question} given={given} onAnswer={onAnswer} />
+        </>
+      )}
+      {question.kind === "order" && <OrderTokens key={question.id} question={question} given={given} onAnswer={onAnswer} />}
+      {question.kind === "typed" && <TypedAnswer key={question.id} question={question} given={given} onAnswer={onAnswer} />}
+
+      {result !== null && (
+        <div className="space-y-3 rounded-md border border-line p-4 motion-safe:animate-in motion-safe:fade-in-0 motion-safe:duration-200">
+          <p className={cn("flex items-center gap-2 text-title", result ? "text-brand-ink" : "text-wrong")}>
+            {result ? <CircleCheck size={22} aria-hidden /> : <CircleX size={22} aria-hidden />}
+            <German>{result ? "Richtig!" : "Falsch"}</German>
+          </p>
+          {answerText && (
+            <div className="space-y-1">
+              <p className={LABEL}>{result ? "Answer" : "The answer is"}</p>
+              <German className="text-german">{answerText}</German>
+            </div>
+          )}
+          <p>{question.why}</p>
+        </div>
+      )}
+    </section>
+  );
+}
+
 export function QuizStep({ step, ctx }: StepProps<"quiz">) {
   const { state, dispatch, announce } = ctx;
   const question = step.questions[state.quizIndex];
   const given = state.answers[question.id];
-  const result = given ? isCorrect(question, given) : null;
-  const answerText = correctAnswerText(question);
   const questionRef = useRef<HTMLHeadingElement>(null);
 
   // Each new question takes focus, so keyboard and screen reader users start at the question.
@@ -277,38 +328,7 @@ export function QuizStep({ step, ctx }: StepProps<"quiz">) {
         })}
       </ol>
 
-      <section className="space-y-5 rounded-lg border border-line bg-surface p-5">
-        <h2 ref={questionRef} tabIndex={-1} className="text-title outline-none">
-          {question.q}
-        </h2>
-
-        {/* Remounted for every question, so typed text and picked words never carry over. */}
-        {question.kind === "choice" && <ChoiceOptions key={question.id} question={question} given={given} onAnswer={answer} />}
-        {question.kind === "listen" && (
-          <>
-            <ListenPrompt key={`${question.id}-audio`} question={question} isDone={given !== undefined} />
-            <ChoiceOptions key={question.id} question={question} given={given} onAnswer={answer} />
-          </>
-        )}
-        {question.kind === "order" && <OrderTokens key={question.id} question={question} given={given} onAnswer={answer} />}
-        {question.kind === "typed" && <TypedAnswer key={question.id} question={question} given={given} onAnswer={answer} />}
-
-        {result !== null && (
-          <div className="space-y-3 rounded-md border border-line p-4 motion-safe:animate-in motion-safe:fade-in-0 motion-safe:duration-200">
-            <p className={cn("flex items-center gap-2 text-title", result ? "text-brand-ink" : "text-wrong")}>
-              {result ? <CircleCheck size={22} aria-hidden /> : <CircleX size={22} aria-hidden />}
-              <German>{result ? "Richtig!" : "Falsch"}</German>
-            </p>
-            {answerText && (
-              <div className="space-y-1">
-                <p className={LABEL}>{result ? "Answer" : "The answer is"}</p>
-                <German className="text-german">{answerText}</German>
-              </div>
-            )}
-            <p>{question.why}</p>
-          </div>
-        )}
-      </section>
+      <QuestionBlock question={question} given={given} onAnswer={answer} headingRef={questionRef} />
     </div>
   );
 }

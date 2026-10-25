@@ -220,20 +220,38 @@
           "why": "Mueller"
         },
         {
-          "kind": "choice",
-          "id": "a1-05.q7",
-          "q": "The receptionist asks Wie schreibt man das? What does she want?",
-          "options": ["She wants you to spell it.", "She wants your phone number.", "She wants you to write it down yourself.", "She wants your signature."],
+          "kind": "listen",
+          "id": "a1-05.ql1",
+          "q": "Which letter is being spelled?",
+          "audio": {
+            "text": "B wie Berta?",
+            "who": "extra"
+          },
+          "optionsAre": "en",
+          "options": [
+            "B",
+            "D",
+            "P"
+          ],
           "answer": 0,
-          "why": "She wants you to spell it."
+          "why": "B wie Berta: the letter B, as in Berta."
         },
         {
-          "kind": "choice",
-          "id": "a1-05.q8",
-          "q": "Which letter sounds like \"ay\": E or I?",
-          "options": ["E", "I"],
+          "kind": "listen",
+          "id": "a1-05.ql2",
+          "q": "What did you hear?",
+          "audio": {
+            "text": "Doppel-L",
+            "who": "narrator"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Double L",
+            "Double O",
+            "Double T"
+          ],
           "answer": 0,
-          "why": "E"
+          "why": "Doppel-L is a double L."
         }
       ]
     }

@@ -181,12 +181,21 @@
           "why": "Mein Name ist ..."
         },
         {
-          "kind": "choice",
-          "id": "a1-06.q2",
-          "q": "Ich ___ aus Kanada.",
-          "options": ["komme", "wohne", "heiße", "spreche"],
+          "kind": "listen",
+          "id": "a1-06.ql1",
+          "q": "What did you hear?",
+          "audio": {
+            "text": "Ich heiße Maya.",
+            "who": "maya"
+          },
+          "optionsAre": "en",
+          "options": [
+            "My name is Maya.",
+            "I live in Maya.",
+            "I'm from Maya."
+          ],
           "answer": 0,
-          "why": "komme"
+          "why": "Ich heiße ... means my name is ..."
         },
         {
           "kind": "choice",
@@ -205,12 +214,21 @@
           "why": "Lehrerin"
         },
         {
-          "kind": "choice",
-          "id": "a1-06.q5",
-          "q": "Ich ___ in Berlin. (live)",
-          "options": ["wohne", "komme", "heiße", "arbeite"],
-          "answer": 0,
-          "why": "wohne"
+          "kind": "listen",
+          "id": "a1-06.ql2",
+          "q": "What did Maya say?",
+          "audio": {
+            "text": "Ich komme aus England.",
+            "who": "maya"
+          },
+          "optionsAre": "en",
+          "options": [
+            "I live in England.",
+            "I'm from England.",
+            "I work in England."
+          ],
+          "answer": 1,
+          "why": "Ich komme aus ... says where you are from."
         },
         {
           "kind": "typed",

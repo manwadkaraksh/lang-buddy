@@ -242,12 +242,19 @@
           "why": "Am Freitag gehen wir tanzen. The verb comes right after the time."
         },
         {
-          "kind": "choice",
-          "id": "a1-09.q3",
-          "q": "Which word is in chair 2? Im Winter ist es kalt.",
-          "options": ["Im Winter", "ist", "es", "kalt"],
-          "answer": 1,
-          "why": "ist. Im Winter is all of chair 1."
+          "kind": "listen",
+          "id": "a1-09.ql1",
+          "q": "What did Jonas say?",
+          "audio": {
+            "text": "Heute koche ich Pasta.",
+            "who": "jonas"
+          },
+          "options": [
+            "Heute koche ich Pasta.",
+            "Ich koche heute Pasta."
+          ],
+          "answer": 0,
+          "why": "Heute koche ich Pasta. Heute is in chair 1 and the verb koche is in chair 2."
         },
         {
           "kind": "typed",
@@ -257,12 +264,20 @@
           "why": "Im Park spielen wir Fußball."
         },
         {
-          "kind": "choice",
-          "id": "a1-09.q5",
-          "q": "Does aber count as chair 1? Ich bin müde, aber ich gehe zur Party.",
-          "options": ["No, it's a free word.", "Yes, so the verb must follow it.", "Only before a time word.", "Only in questions."],
+          "kind": "listen",
+          "id": "a1-09.ql2",
+          "q": "What did Maya say?",
+          "audio": {
+            "text": "Am Sonntag schlafe ich lange.",
+            "who": "maya"
+          },
+          "options": [
+            "Am Sonntag schlafe ich lange.",
+            "Am Sonntag spiele ich Fußball.",
+            "Am Sonntag koche ich Pasta."
+          ],
           "answer": 0,
-          "why": "No. aber is a free word: Ich bin müde, aber ich gehe zur Party."
+          "why": "Am Sonntag is all of chair 1, and schlafe is chair 2."
         },
         {
           "kind": "order",

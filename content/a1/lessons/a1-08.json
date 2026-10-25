@@ -190,20 +190,38 @@
           "why": "Gut, danke. Und Ihnen?"
         },
         {
-          "kind": "choice",
-          "id": "a1-08.q4",
-          "q": "What does Geht so mean?",
-          "options": ["So-so.", "Very good.", "Go away.", "Bad."],
+          "kind": "listen",
+          "id": "a1-08.ql1",
+          "q": "What is Herr Öztürk asking?",
+          "audio": {
+            "text": "Na, wie geht's?",
+            "who": "ozturk"
+          },
+          "optionsAre": "en",
+          "options": [
+            "How are you?",
+            "Where are you?",
+            "What's the weather like?"
+          ],
           "answer": 0,
-          "why": "So-so."
+          "why": "Wie geht's? asks how you are."
         },
         {
-          "kind": "choice",
-          "id": "a1-08.q5",
-          "q": "A friend texts Na? What's a good reply?",
-          "options": ["Na? or Gut, und dir?", "Auf Wiedersehen.", "Wie geht es Ihnen?", "Guten Tag."],
-          "answer": 0,
-          "why": "Na? or Gut, und dir? or Alles gut, und bei dir?"
+          "kind": "listen",
+          "id": "a1-08.ql2",
+          "q": "How is he doing?",
+          "audio": {
+            "text": "Geht so.",
+            "who": "ozturk"
+          },
+          "optionsAre": "en",
+          "options": [
+            "Great",
+            "So-so",
+            "Terrible"
+          ],
+          "answer": 1,
+          "why": "Geht so means so-so."
         },
         {
           "kind": "choice",

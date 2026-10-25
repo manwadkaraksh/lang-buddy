@@ -488,17 +488,21 @@
           "why": "zweihundertdreißig."
         },
         {
-          "kind": "choice",
-          "id": "a1-16.q2",
-          "q": "What number is sechshundertachtundsiebzig?",
+          "kind": "listen",
+          "id": "a1-16.ql1",
+          "q": "How much was it?",
+          "audio": {
+            "text": "neunhundertfünfzig Euro",
+            "who": "narrator"
+          },
+          "optionsAre": "en",
           "options": [
-            "678",
-            "687",
-            "768",
-            "876"
+            "590 euros",
+            "950 euros",
+            "915 euros"
           ],
-          "answer": 0,
-          "why": "678: sechshundert + acht-und-siebzig (eight-and-seventy)."
+          "answer": 1,
+          "why": "neunhundertfünfzig is 950: neun hundert, fünfzig."
         },
         {
           "kind": "typed",
@@ -519,17 +523,21 @@
           "why": "zweitausendvierundzwanzig."
         },
         {
-          "kind": "choice",
-          "id": "a1-16.q5",
-          "q": "A price tag says 1.499 €. Is that about one euro or about 1,500 euros?",
+          "kind": "listen",
+          "id": "a1-16.ql2",
+          "q": "Which year did you hear?",
+          "audio": {
+            "text": "Neunzehnhundertfünf",
+            "who": "narrator"
+          },
+          "optionsAre": "en",
           "options": [
-            "About 1,500 euros",
-            "About one euro",
-            "About 15 euros",
-            "About 150 euros"
+            "1905",
+            "1950",
+            "1915"
           ],
           "answer": 0,
-          "why": "About 1,500 euros. The dot separates thousands."
+          "why": "Neunzehnhundertfünf is 1905: nineteen hundred and five."
         },
         {
           "kind": "typed",

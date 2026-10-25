@@ -194,12 +194,21 @@
           "why": "vierzehn"
         },
         {
-          "kind": "choice",
-          "id": "a1-03.q2",
-          "q": "Which is correct?",
-          "options": ["sechszehn", "sechzehn"],
+          "kind": "listen",
+          "id": "a1-03.ql1",
+          "q": "Which number did you hear?",
+          "audio": {
+            "text": "vierzehn",
+            "who": "narrator"
+          },
+          "optionsAre": "en",
+          "options": [
+            "4",
+            "14",
+            "40"
+          ],
           "answer": 1,
-          "why": "sechzehn. 16 drops the s."
+          "why": "vierzehn is 14: vier plus zehn."
         },
         {
           "kind": "choice",
@@ -217,12 +226,21 @@
           "why": "null, eins, sieben, sechs, drei"
         },
         {
-          "kind": "choice",
-          "id": "a1-03.q5",
-          "q": "What is neunzehn in numbers?",
-          "options": ["9", "19", "90", "29"],
-          "answer": 1,
-          "why": "19"
+          "kind": "listen",
+          "id": "a1-03.ql2",
+          "q": "Which start of a phone number did you hear?",
+          "audio": {
+            "text": "Null, eins, sieben, sechs",
+            "who": "narrator"
+          },
+          "optionsAre": "en",
+          "options": [
+            "0176",
+            "0167",
+            "0716"
+          ],
+          "answer": 0,
+          "why": "Null, eins, sieben, sechs is 0 1 7 6, digit by digit."
         },
         {
           "kind": "choice",

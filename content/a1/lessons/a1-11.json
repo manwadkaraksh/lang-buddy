@@ -507,17 +507,21 @@
       "title": "Quiz",
       "questions": [
         {
-          "kind": "choice",
-          "id": "a1-11.q1",
-          "q": "Which pronoun do you use when talking to two friends?",
+          "kind": "listen",
+          "id": "a1-11.ql1",
+          "q": "What did you hear?",
+          "audio": {
+            "text": "Wir vermissen dich!",
+            "who": "narrator"
+          },
+          "optionsAre": "en",
           "options": [
-            "du",
-            "ihr",
-            "sie",
-            "er"
+            "We miss you!",
+            "I miss you!",
+            "They miss you!"
           ],
-          "answer": 1,
-          "why": "ihr."
+          "answer": 0,
+          "why": "Wir vermissen dich! uses wir, so it is we."
         },
         {
           "kind": "typed",
@@ -572,17 +576,21 @@
           "why": "Wir wohnen in Berlin."
         },
         {
-          "kind": "choice",
-          "id": "a1-11.q7",
-          "q": "___ ist müde. (she) Pick the pronoun.",
+          "kind": "listen",
+          "id": "a1-11.ql2",
+          "q": "Who cooks often?",
+          "audio": {
+            "text": "Jonas und ich kochen oft.",
+            "who": "maya"
+          },
+          "optionsAre": "en",
           "options": [
-            "Er",
-            "Es",
-            "Sie",
-            "Ihr"
+            "Jonas and I",
+            "Jonas and you",
+            "Jonas and she"
           ],
-          "answer": 2,
-          "why": "Sie ist müde. sie + ist means she."
+          "answer": 0,
+          "why": "Jonas und ich: Jonas and I. The verb kochen fits wir."
         },
         {
           "kind": "typed",

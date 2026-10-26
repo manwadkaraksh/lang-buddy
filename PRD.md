@@ -155,10 +155,10 @@ Use Supabase migrations (SQL files under `supabase/migrations/`) for every schem
 - **Form details:** `type="email"`, `autocomplete="email"`, Enter submits, errors announced to screen readers (`aria-live`), visible focus rings, small print linking Terms and Privacy Policy.
 - **Branded email (built: `supabase/templates/magic-link.html`, pasted into Supabase, Authentication, Emails, Magic Link):** the app's own look on a white card: the round green mark (the app's icon, loaded from the live site) next to the text wordmark, so it still reads with images blocked; "Willkommen!" marked as German; one pill-shaped green button "Sign in to Lang Buddy" (white on the brand green, 5.2:1); the same link again as plain text for when the button fails; and a soft green note that nobody can sign in without the link. Tables and inline styles only (email clients ignore most CSS), system fonts, no scripts and no linked styles, plus a dark-mode block for the clients that read it. It uses `token_hash`, so the link works on another device. A test checks the link shape, the placeholders, the colours and that every text and background pair meets 4.5:1.
 - **Room for social login:** leave space above the email field for "Continue with Google" and "Continue with Apple" with an "or" divider, so adding them later doesn't need a redesign.
-- **Demo link:** a quiet "Try the demo account" text link below the form signs straight into the seeded demo learner (see 12).
+- **Demo link (local development only):** a quiet "Try the demo account" text link below the form signs straight into the demo learner from `DEMO_USER_EMAIL` / `DEMO_USER_PASSWORD`. It is shown and accepted only when `NODE_ENV` is `development` (`npm run dev`; `lib/demo-account.ts`): on Vercel, in preview deploys and in production builds the link is not rendered and `signInDemo` refuses without trying to sign in, so the live site has no shared account. The demo user may still exist in the shared Supabase project, but nothing on the live site can reach it.
 - **Branded surroundings:** favicon and app icon, page title "Sign in · Lang Buddy", and an Open Graph preview image.
 - **Onboarding** (first sign-in only), three steps with a step counter and Back button: (1) "Wie heißt du?" with a name field; (2) daily goal as three large cards, 10, 20 or 30 minutes, with 10 preselected; (3) straight into Module 1, Lesson 1, not an empty Today screen. Level is A1 in this version and isn't asked.
-- **Done when:** a new user can sign up, log out, log in again and see their name; an expired link shows the expired state with a resend option; and the demo link signs into the demo account.
+- **Done when:** a new user can sign up, log out, log in again and see their name; an expired link shows the expired state with a resend option; and, in local development, the demo link signs into the demo account (and is absent on the live site).
 
 ### 8.2 Tutor chat
 - A chat screen where the learner can ask anything or paste a sentence from class.
@@ -428,10 +428,9 @@ Stop for review after each milestone.
 
 ## 12. Portfolio deliverables
 
-- **README:** a short design case study (the one-line job, personas, the five-tab decision, the der/die/das colour constraint, German in a serif), what the app does, a screenshot or short GIF, a live demo link with a demo account, an architecture diagram, the tech stack, key decisions and trade-offs (for example why FSRS, how audio and lookups are cached, how AI costs are capped), and how to run it locally.
+- **README:** a short design case study (the one-line job, personas, the five-tab decision, the der/die/das colour constraint, German in a serif), what the app does, a screenshot or short GIF, an architecture diagram, the tech stack, key decisions and trade-offs (for example why FSRS, how audio and lookups are cached, how AI costs are capped), and how to run it locally.
 - **docs/decisions/:** short decision records (one Markdown file per significant choice) written as choices are made.
 - **CI badge** and test commands in the README.
-- **Demo mode:** a seeded demo account with saved words, notes and progress, so a reviewer sees a lived-in app without signing up.
 
 ## 13. Out of scope for this version
 

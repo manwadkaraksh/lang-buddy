@@ -21,7 +21,7 @@ import { FormError } from "@/components/form-error";
 
 type Status = "idle" | "sending" | "sent";
 
-export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
+export function LoginForm({ linkProblem, showDemo = false }: { linkProblem?: "expired"; showDemo?: boolean }) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState<SignInErrorKind | null>(null);
@@ -195,23 +195,27 @@ export function LoginForm({ linkProblem }: { linkProblem?: "expired" }) {
       </form>
 
       <div className="space-y-3 text-center text-sm">
-        <form
-          action={() =>
-            startDemo(async () => {
-              const res = await signInDemo();
-              setDemoError(res?.error);
-            })
-          }
-        >
-          <button
-            type="submit"
-            disabled={demoPending}
-            className="min-h-11 rounded-md px-2 text-brand-ink underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
-          >
-            {demoPending ? "Opening the demo…" : "Try the demo account"}
-          </button>
-        </form>
-        <FormError>{demoError}</FormError>
+        {showDemo && (
+          <>
+            <form
+              action={() =>
+                startDemo(async () => {
+                  const res = await signInDemo();
+                  setDemoError(res?.error);
+                })
+              }
+            >
+              <button
+                type="submit"
+                disabled={demoPending}
+                className="min-h-11 rounded-md px-2 text-brand-ink underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+              >
+                {demoPending ? "Opening the demo…" : "Try the demo account"}
+              </button>
+            </form>
+            <FormError>{demoError}</FormError>
+          </>
+        )}
         <p className="text-ink-2">
           By continuing you agree to our{" "}
           <Link href="/terms" className="text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring">

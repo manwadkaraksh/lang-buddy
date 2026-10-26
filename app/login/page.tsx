@@ -3,6 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import { LoginForm } from "@/components/login-form";
 import { Wordmark } from "@/components/wordmark";
 import { pickSceneLine } from "@/lib/auth/scene-lines";
+import { isDemoAccountAvailable } from "@/lib/demo-account";
 
 export const metadata = { title: "Sign in" };
 
@@ -47,7 +48,7 @@ export default async function LoginPage({
 
       <main className="flex items-start justify-center px-6 py-8 md:items-center md:p-12">
         <div className="w-full max-w-sm">
-          <LoginForm linkProblem={error === "link_expired" ? "expired" : undefined} />
+          <LoginForm linkProblem={error === "link_expired" ? "expired" : undefined} showDemo={isDemoAccountAvailable()} />
         </div>
       </main>
     </div>

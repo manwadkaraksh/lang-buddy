@@ -22,6 +22,8 @@ export type Note = {
   moduleNumber: number | null;
   /** True for Grammar Guide notes (no owner). Learners can bookmark these but not edit them. */
   isSystem: boolean;
+  /** Set on the server for a curated lesson note whose lesson is not finished yet: its content has been removed (see `lockNotes`). */
+  isLocked?: boolean;
   /** Where the note comes from (see NoteOrigin). */
   origin: NoteOrigin;
   /** When the note was written, or when the learner bookmarked it. Used to sort My notes. */

@@ -65,7 +65,7 @@ export function topicAvailability(counts: Pick<WordCounts, "nouns" | "nounsWithP
   const fromNotes = (topic: NoteTopic): TopicAvailability =>
     noteQuestionSupply(notesForTopic(notes, topic)) >= MIN_TOPIC_QUESTIONS
       ? { available: true, reason: null }
-      : { available: false, reason: `Needs notes about ${topic.toLowerCase()} with example sentences.` };
+      : { available: false, reason: `Needs notes about ${topic.toLowerCase()} with example sentences. Finish more lessons to unlock them.` };
 
   return Object.fromEntries(
     PRACTICE_TOPICS.map((topic) => [

@@ -6,6 +6,7 @@ import { toast } from "sonner";
 import { deleteNote, restoreNote } from "@/app/(app)/collection/actions";
 import { FilterChips } from "@/components/FilterChips";
 import { NoteCard } from "@/components/NoteCard";
+import { LockedNoteDialog } from "@/components/LockedNoteDialog";
 import { NoteDialog } from "@/components/NoteDialog";
 import { NoteEditor } from "@/components/NoteEditor";
 import { NoteFilters } from "@/components/NoteFilters";
@@ -77,6 +78,7 @@ export function NotesView({
   const originCounts = useMemo(() => countByOrigin(notes), [notes]);
   const applied = appliedNoteFilters(browse, course);
   const topics = useMemo(() => noteTopics(notes), [notes]);
+  const lockedCount = useMemo(() => notes.filter((note) => note.isLocked).length, [notes]);
   const isFiltering = browse.query.trim() !== "" || applied.length > 0;
 
   // Keep the choices in the address bar, so a reload or a shared link shows the same list.
@@ -218,6 +220,12 @@ export function NotesView({
         </Button>
       </div>
 
+      {lockedCount > 0 && (
+        <p className="text-sm text-ink-2">
+          {lockedCount} {lockedCount === 1 ? "note is" : "notes are"} locked. Each opens when you finish its lesson.
+        </p>
+      )}
+
       {applied.length > 0 && (
         <FilterChips
           filters={applied}
@@ -276,7 +284,16 @@ export function NotesView({
         </>
       )}
 
-      {openNote && editing === undefined && (
+      {openNote?.isLocked && editing === undefined && (
+        <LockedNoteDialog
+          note={openNote}
+          onClose={() => {
+            setOpenNote(null);
+            focusBack();
+          }}
+        />
+      )}
+      {openNote && !openNote.isLocked && editing === undefined && (
         <NoteDialog
           note={openNote}
           onClose={() => {

@@ -5,6 +5,8 @@ import { WordsView } from "@/components/WordsView";
 import { getCourse, getLesson } from "@/lib/content/load";
 import { parseNoteBrowse, type CourseIndex } from "@/lib/notes/browse";
 import { getAllNotes } from "@/lib/notes/notes";
+import { getLessonProgress } from "@/lib/learn/progress-rows";
+import { completedLessonIds, lockNotes } from "@/lib/notes/unlock";
 import { createClient } from "@/lib/supabase/server";
 import { getSavedWords } from "@/lib/words/saved-words";
 
@@ -36,7 +38,8 @@ export default async function Page({
   const params = await searchParams;
   const current = params.view === "notes" ? "notes" : "words";
   const supabase = await createClient();
-  const notes = current === "notes" ? await getAllNotes(supabase) : [];
+  // Notes for lessons not finished yet come back without their content, so it never reaches the browser.
+  const notes = current === "notes" ? lockNotes(await getAllNotes(supabase), completedLessonIds(await getLessonProgress(supabase))) : [];
   const switcher = <ViewSwitch label="Collection view" basePath="/collection" views={VIEWS} current={current} />;
 
   // Words and Notes are grids that use the whole width of the page.

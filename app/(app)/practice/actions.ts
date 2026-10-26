@@ -6,6 +6,8 @@ import { writeNoteQuiz } from "@/lib/ai/write-note-quiz";
 import { writeQuiz } from "@/lib/ai/write-quiz";
 import { logger } from "@/lib/logger";
 import { NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
+import { getLessonProgress } from "@/lib/learn/progress-rows";
+import { completedLessonIds, unlockedNotes } from "@/lib/notes/unlock";
 import { getAllNotes, NOTE_SELECT, toNote, type NoteRow } from "@/lib/notes/notes";
 import {
   buildQuestions,
@@ -83,9 +85,11 @@ export async function startQuiz(input: unknown = MIXED_TARGET): Promise<StartQui
           .eq("id", target.data.noteId)
           .returns<NoteRow[]>()
           .maybeSingle();
-        notes = row ? [toNote(row)].filter(isNoteQuizzable) : [];
+        const completed = completedLessonIds(await getLessonProgress(supabase));
+        notes = row ? unlockedNotes([toNote(row)], completed).filter(isNoteQuizzable) : [];
       } else {
-        notes = notesForTopic(await getAllNotes(supabase), target.data.topic as NoteTopic);
+        const completed = completedLessonIds(await getLessonProgress(supabase));
+        notes = notesForTopic(unlockedNotes(await getAllNotes(supabase), completed), target.data.topic as NoteTopic);
       }
 
       // Example-sentence quizzes need Claude; while it rests, say so rather than fail quietly.

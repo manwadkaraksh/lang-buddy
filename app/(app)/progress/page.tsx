@@ -14,6 +14,7 @@ import { getCourse } from "@/lib/content/load";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
+import { completedLessonIds, unlockedNotes } from "@/lib/notes/unlock";
 import { buildCalendar, weekSentence } from "@/lib/progress/activity";
 import { CALENDAR_WEEKS } from "@/lib/progress/config";
 import { weakTopicInsight } from "@/lib/progress/insight";
@@ -52,7 +53,7 @@ export default async function Page() {
     );
   }
 
-  const [counts, notes, weak, lessonProgress, speakingRows] = await Promise.all([
+  const [counts, allNotes, weak, lessonProgress, speakingRows] = await Promise.all([
     getWordCounts(supabase),
     getAllNotes(supabase),
     // Without the ranking the page just has no Focus next card.
@@ -100,7 +101,7 @@ export default async function Page() {
 
           <FocusNext
             weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
-            availability={topicAvailability(counts, notes)}
+            availability={topicAvailability(counts, unlockedNotes(allNotes, completedLessonIds(lessonProgress)))}
             speakingHref="/practice/say"
             action={(topic) => (
               <Button asChild variant="outline" size="sm">

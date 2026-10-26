@@ -10,6 +10,7 @@ import { nextLessonFor } from "@/lib/learn/next-lesson";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
+import { completedLessonIds, unlockedNotes } from "@/lib/notes/unlock";
 import { buildFirstWeekItems, isWithinFirstWeek, loadFirstWeekActivity, shouldShowFirstWeek } from "@/lib/onboarding/first-week";
 import { weakTopicInsight } from "@/lib/progress/insight";
 import { loadActivity, type Activity } from "@/lib/progress/load-progress";
@@ -35,7 +36,7 @@ export default async function TodayPage() {
   // Either piece can fail without taking the page down: it just leaves that card out.
   // The first-week card only asks its two extra questions while the account is young.
   const isNewLearner = isWithinFirstWeek(user.created_at);
-  const [activity, weak, counts, recentWords, notes, lessonProgress, firstWeekActivity] = await Promise.all([
+  const [activity, weak, counts, recentWords, allNotes, lessonProgress, firstWeekActivity] = await Promise.all([
     loadActivity(supabase, timeZone).catch((error): Activity | null => {
       logger.error("activity failed", { type: String(error) });
       return null;
@@ -56,7 +57,7 @@ export default async function TodayPage() {
     : [];
 
   // The most important weak topic that can be practiced today.
-  const availability = topicAvailability(counts, notes);
+  const availability = topicAvailability(counts, unlockedNotes(allNotes, completedLessonIds(lessonProgress)));
   const focus = weak.find((entry) => isPracticeTopic(entry.topic) && availability[entry.topic].available);
 
   return (

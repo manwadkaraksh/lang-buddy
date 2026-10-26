@@ -1,6 +1,7 @@
 import { QuizView, type LinkedTarget } from "@/components/QuizView";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
+import { completedLessonIds, unlockedNotes } from "@/lib/notes/unlock";
 import { weakTopicInsight } from "@/lib/progress/insight";
 import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
 import { isNoteQuizzable } from "@/lib/quiz/note-questions";
@@ -14,7 +15,7 @@ export const metadata = { title: "Practice" };
 export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const params = await searchParams;
   const supabase = await createClient();
-  const [counts, notes, weak, progress] = await Promise.all([
+  const [counts, allNotes, weak, progress] = await Promise.all([
     getWordCounts(supabase),
     getAllNotes(supabase),
     // Without the ranking the page just has no Focus next card.
@@ -24,6 +25,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
     }),
     getLessonProgress(supabase),
   ]);
+
+  // Quizzes only draw on notes for lessons the learner has finished.
+  const notes = unlockedNotes(allNotes, completedLessonIds(progress));
 
   // A topic or note named in the link is offered first, never started on its own.
   let linked: LinkedTarget | null = null;

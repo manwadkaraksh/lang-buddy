@@ -4,16 +4,20 @@ import { useEffect, useRef, useState, useTransition } from "react";
 import Link from "next/link";
 import { Loader2, Mail } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
-import { signInDemo } from "@/app/login/actions";
+import { signInDemo, verifyCode } from "@/app/login/actions";
 import {
   classifySignInError,
+  CODE_LENGTH,
   ERROR_COPY,
+  isCompleteCode,
   isValidEmail,
   LINK_PROBLEM_COPY,
   LINK_VALID_FOR,
+  normalizeCode,
   RESEND_SECONDS,
   type SignInErrorKind,
 } from "@/lib/auth/errors";
+import { GoogleButton } from "@/components/auth/GoogleButton";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -21,19 +25,31 @@ import { FormError } from "@/components/form-error";
 
 type Status = "idle" | "sending" | "sent";
 
-export function LoginForm({ linkProblem, showDemo = false }: { linkProblem?: "expired"; showDemo?: boolean }) {
+export function LoginForm({
+  linkProblem,
+  showDemo = false,
+  showGoogle = false,
+}: {
+  linkProblem?: keyof typeof LINK_PROBLEM_COPY;
+  showDemo?: boolean;
+  showGoogle?: boolean;
+}) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState<SignInErrorKind | null>(null);
   const [resending, setResending] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState(0);
+  const [code, setCode] = useState("");
+  const [codeError, setCodeError] = useState<SignInErrorKind | null>(null);
+  const [verifying, startVerify] = useTransition();
   const [demoError, setDemoError] = useState<string>();
   const [demoPending, startDemo] = useTransition();
   const inputRef = useRef<HTMLInputElement>(null);
+  const codeRef = useRef<HTMLInputElement>(null);
 
-  // The form is replaced by the check-your-email state; keep keyboard focus on screen.
+  // The form is replaced by the check-your-email state; the cursor goes straight into the code field.
   useEffect(() => {
-    if (status === "sent") document.getElementById("sent-heading")?.focus();
+    if (status === "sent") codeRef.current?.focus();
   }, [status]);
 
   useEffect(() => {
@@ -63,7 +79,11 @@ export function LoginForm({ linkProblem, showDemo = false }: { linkProblem?: "ex
         return;
       }
       setSecondsLeft(RESEND_SECONDS);
+      // A new email carries a new code, so the old one (and its error) goes.
+      setCode("");
+      setCodeError(null);
       setStatus("sent");
+      if (from === "sent") codeRef.current?.focus();
     } catch {
       setError("network");
       setStatus(from);
@@ -72,19 +92,75 @@ export function LoginForm({ linkProblem, showDemo = false }: { linkProblem?: "ex
     }
   }
 
+  /** Checks the code on the server; on success the server sends the learner into the app. */
+  function submitCode(value: string) {
+    if (!isCompleteCode(value) || verifying) return;
+    setCodeError(null);
+    startVerify(async () => {
+      const result = await verifyCode(email, value);
+      if (result?.error) {
+        setCodeError(result.error);
+        codeRef.current?.focus();
+        codeRef.current?.select();
+      }
+    });
+  }
+
   if (status === "sent") {
     return (
       <div className="space-y-6">
         <div className="space-y-1">
-          <h1 id="sent-heading" tabIndex={-1} lang="de" className="font-german text-title-lg outline-none">
+          <h1 id="sent-heading" lang="de" className="font-german text-title-lg">
             Schau in dein Postfach
           </h1>
           <p className="text-ink-2">Check your inbox</p>
         </div>
-        <p>
-          We sent a sign-in link to <strong className="break-all">{email.trim()}</strong>. It&apos;s
-          valid for {LINK_VALID_FOR} and works once.
+        <p id="sent-text">
+          We sent a {CODE_LENGTH}-digit code to <strong className="break-all">{email.trim()}</strong>. Enter it here, or tap the button in the
+          email. It&apos;s valid for {LINK_VALID_FOR} and works once.
         </p>
+
+        <form
+          noValidate
+          onSubmit={(e) => {
+            e.preventDefault();
+            submitCode(code);
+          }}
+          className="space-y-3"
+        >
+          <Label htmlFor="code">Sign-in code</Label>
+          <Input
+            ref={codeRef}
+            id="code"
+            name="code"
+            inputMode="numeric"
+            autoComplete="one-time-code"
+            pattern="[0-9]*"
+            value={code}
+            onChange={(e) => {
+              const next = normalizeCode(e.target.value);
+              setCode(next);
+              if (codeError) setCodeError(null);
+              if (isCompleteCode(next)) submitCode(next);
+            }}
+            readOnly={verifying}
+            aria-busy={verifying}
+            aria-invalid={codeError === "invalid_code"}
+            aria-describedby="sent-text code-error"
+            className="h-14 text-center text-2xl font-semibold tracking-[0.4em]"
+          />
+          <FormError id="code-error">{codeError ? ERROR_COPY[codeError] : undefined}</FormError>
+          <Button type="submit" size="lg" className="w-full" disabled={verifying || !isCompleteCode(code)}>
+            {verifying ? (
+              <>
+                <Loader2 className="animate-spin" aria-hidden /> Signing in…
+              </>
+            ) : (
+              "Sign in"
+            )}
+          </Button>
+        </form>
+
         <div className="grid grid-cols-2 gap-3">
           <Button asChild variant="outline">
             <a href="https://mail.google.com" target="_blank" rel="noopener noreferrer">
@@ -102,7 +178,6 @@ export function LoginForm({ linkProblem, showDemo = false }: { linkProblem?: "ex
           <Button
             type="button"
             variant="outline"
-            className="w-full"
             disabled={secondsLeft > 0 || resending}
             onClick={() => void send("sent")}
           >
@@ -113,16 +188,17 @@ export function LoginForm({ linkProblem, showDemo = false }: { linkProblem?: "ex
             ) : secondsLeft > 0 ? (
               `Send again in ${secondsLeft}s`
             ) : (
-              "Send the link again"
+              "Send a new code"
             )}
           </Button>
           <Button
             type="button"
             variant="link"
-            className="w-full"
             onClick={() => {
               setStatus("idle");
               setError(null);
+              setCode("");
+              setCodeError(null);
               setSecondsLeft(0);
               setTimeout(() => inputRef.current?.focus(), 0);
             }}
@@ -143,7 +219,7 @@ export function LoginForm({ linkProblem, showDemo = false }: { linkProblem?: "ex
           Willkommen
         </h1>
         <p className="text-ink-2">
-          Sign in or create your account. We&apos;ll email you a link, so there&apos;s no password to
+          Sign in or create your account. We&apos;ll email you a code, so there&apos;s no password to
           remember.
         </p>
       </div>
@@ -154,9 +230,16 @@ export function LoginForm({ linkProblem, showDemo = false }: { linkProblem?: "ex
         </p>
       )}
 
-      {/* Reserved: "Continue with Google" / "Continue with Apple" and an "or" divider go here,
-          so adding social login later doesn't need a redesign. */}
-      <div data-slot="social-login" />
+      {showGoogle && (
+        <div className="space-y-4">
+          <GoogleButton />
+          <div className="flex items-center gap-3 text-sm text-ink-2">
+            <span aria-hidden className="h-px flex-1 bg-line" />
+            or
+            <span aria-hidden className="h-px flex-1 bg-line" />
+          </div>
+        </div>
+      )}
 
       <form
         noValidate
@@ -189,7 +272,7 @@ export function LoginForm({ linkProblem, showDemo = false }: { linkProblem?: "ex
               <Loader2 className="animate-spin" aria-hidden /> Sending…
             </>
           ) : (
-            "Email me a sign-in link"
+            "Email me a sign-in code"
           )}
         </Button>
       </form>

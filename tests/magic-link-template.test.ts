@@ -20,9 +20,16 @@ describe("the sign-in email template", () => {
     expect(html).toContain("Sign in to Lang Buddy");
   });
 
+  it("shows the 6-digit code large, above the button, and in the hidden preview line", () => {
+    const code = "{{ .Token }}";
+    expect(html.split(code).length - 1).toBeGreaterThanOrEqual(2); // the big code and the preview text
+    expect(html.indexOf(code, html.indexOf("</div>"))).toBeLessThan(html.indexOf("Sign in to Lang Buddy"));
+    expect(html).toContain("Enter this code in the Lang Buddy window you have open");
+  });
+
   it("uses only the placeholders Supabase fills in", () => {
     const placeholders = new Set(html.match(/\{\{[^}]+\}\}/g)?.map((p) => p.replace(/\s+/g, " ")));
-    expect([...placeholders].sort()).toEqual(["{{ .SiteURL }}", "{{ .TokenHash }}"]);
+    expect([...placeholders].sort()).toEqual(["{{ .SiteURL }}", "{{ .Token }}", "{{ .TokenHash }}"]);
   });
 
   it("has the app's green look and none of the old yellow and serif look", () => {
@@ -45,6 +52,8 @@ describe("the sign-in email template", () => {
       ["heading", "#101110", "#FFFFFF"],
       ["body text", "#55574F", "#FFFFFF"],
       ["note", "#55574F", "#E3F1E9"],
+      ["code", "#101110", "#E3F1E9"],
+      ["dark mode code", "#F2F4F0", "#17281F"],
       ["link", "#1F6B49", "#FFFFFF"],
       ["dark mode heading", "#F2F4F0", "#181C1A"],
       ["dark mode body text", "#A9AFA8", "#181C1A"],

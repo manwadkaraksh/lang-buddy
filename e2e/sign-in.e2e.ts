@@ -33,7 +33,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       await mockMagicLink(page);
       await page.goto("/login");
       await page.getByLabel("Email").fill("maya@example.com");
-      await page.getByRole("button", { name: "Email me a sign-in link" }).click();
+      await page.getByRole("button", { name: "Email me a sign-in code" }).click();
       await expect(page.getByRole("heading", { name: "Schau in dein Postfach" })).toBeVisible();
       await expectNoAxeViolations(page);
     });
@@ -47,10 +47,10 @@ test("sign-in smoke: email link request shows the check-your-email state", async
   await expect(page.getByRole("heading", { name: "Willkommen" })).toBeVisible();
 
   await page.getByLabel("Email").fill("maya@example.com");
-  await page.getByRole("button", { name: "Email me a sign-in link" }).click();
+  await page.getByRole("button", { name: "Email me a sign-in code" }).click();
 
-  const heading = page.getByRole("heading", { name: "Schau in dein Postfach" });
-  await expect(heading).toBeFocused(); // keyboard focus follows the new state
+  await expect(page.getByRole("heading", { name: "Schau in dein Postfach" })).toBeVisible();
+  await expect(page.getByLabel("Sign-in code")).toBeFocused(); // the cursor is already in the code field
   await expect(page.getByText("maya@example.com")).toBeVisible();
   await expect(page.getByRole("button", { name: /Send again in \d+s/ })).toBeDisabled();
 
@@ -58,10 +58,27 @@ test("sign-in smoke: email link request shows the check-your-email state", async
   await expect(page.getByLabel("Email")).toBeFocused();
 });
 
+test("the code field takes digits only, ignores spaces and waits for the full code", async ({ page }) => {
+  await mockMagicLink(page);
+  await page.goto("/login");
+  await page.getByLabel("Email").fill("maya@example.com");
+  await page.getByRole("button", { name: "Email me a sign-in code" }).click();
+  const code = page.getByLabel("Sign-in code");
+  await code.fill("12 3-4a5");
+  await expect(code).toHaveValue("12345");
+  await expect(page.getByRole("button", { name: "Sign in" })).toBeDisabled();
+});
+
+test("Continue with Google is not shown unless Google sign-in is switched on", async ({ page }) => {
+  await page.goto("/login");
+  await expect(page.getByRole("button", { name: "Email me a sign-in code" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Continue with Google" })).toHaveCount(0);
+});
+
 test("an invalid email shows a kind, announced error without any request", async ({ page }) => {
   await page.goto("/login");
   await page.getByLabel("Email").fill("not-an-email");
-  await page.getByRole("button", { name: "Email me a sign-in link" }).click();
+  await page.getByRole("button", { name: "Email me a sign-in code" }).click();
 
   await expect(page.getByRole("alert").filter({ hasText: "email address" })).toBeVisible();
   await expect(page.getByLabel("Email")).toHaveAttribute("aria-invalid", "true");

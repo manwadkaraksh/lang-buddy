@@ -5,6 +5,7 @@ import { WelcomeLine } from "@/components/auth/WelcomeLine";
 import { Wordmark } from "@/components/wordmark";
 import { pickSceneLine } from "@/lib/auth/scene-lines";
 import { isDemoAccountAvailable } from "@/lib/demo-account";
+import { isGoogleSignInOn } from "@/lib/auth/google";
 
 export const metadata = { title: "Sign in" };
 
@@ -42,7 +43,11 @@ export default async function LoginPage({
 
       <main className="flex items-start justify-center px-6 py-8 md:items-center md:p-12">
         <div className="w-full max-w-sm">
-          <LoginForm linkProblem={error === "link_expired" ? "expired" : undefined} showDemo={isDemoAccountAvailable()} />
+          <LoginForm
+            linkProblem={error === "link_expired" ? "expired" : error === "oauth_failed" ? "oauth_failed" : undefined}
+            showDemo={isDemoAccountAvailable()}
+            showGoogle={isGoogleSignInOn()}
+          />
         </div>
       </main>
     </div>

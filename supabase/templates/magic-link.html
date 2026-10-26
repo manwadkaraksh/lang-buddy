@@ -1,6 +1,7 @@
-<!-- Paste into Supabase → Authentication → Emails → Magic Link.
-     Subject: Your Lang Buddy sign-in link
-     Uses token_hash so the link also works on a different device (app/auth/confirm handles it).
+<!-- Paste into Supabase → Authentication → Emails → Magic Link AND the same text into Confirm signup (a first-time learner gets that one).
+     Subject: Your Lang Buddy sign-in code
+     The sign-in code ({{ .Token }}, 8 digits unless Supabase > Email OTP Length says otherwise) is typed into the sign-in screen that is already open; the button is the fallback. The link uses token_hash so
+     it also works on a different device (app/auth/confirm handles it).
      Email clients ignore most CSS, so everything that matters is inline and laid out with tables. The colours are the app's tokens
      (brand #2B7A55, ink #101110, ink-2 #55574F, line #E9EAE5, wash #E3F1E9, brand-ink #1F6B49). The dark-mode block is a bonus for the
      clients that read it (Apple Mail and some others). The round mark is the app's own icon from the live site, and the wordmark next
@@ -15,10 +16,11 @@
     .lb-muted { color: #A9AFA8 !important; }
     .lb-link { color: #6FCB9C !important; }
     .lb-note { background: #17281F !important; }
+    .lb-code { background: #17281F !important; }
   }
 </style>
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;color:#FBFBF9">
-  Your sign-in link works once and is valid for 1 hour.
+  Your Lang Buddy sign-in code is {{ .Token }}. It works once and is valid for 1 hour.
 </div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="lb-page" style="background:#FBFBF9">
   <tr>
@@ -36,7 +38,15 @@
             </table>
 
             <p lang="de" class="lb-ink" style="margin:0 0 8px;font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-0.02em;color:#101110">Willkommen!</p>
-            <p class="lb-muted" style="margin:0 0 28px;font-size:16px;line-height:1.5;color:#55574F">Tap the button to sign in. The link works once and is valid for 1 hour.</p>
+            <p class="lb-muted" style="margin:0 0 20px;font-size:16px;line-height:1.5;color:#55574F">Enter this code in the Lang Buddy window you have open. It works once and is valid for 1 hour.</p>
+
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 24px">
+              <tr>
+                <td align="center" class="lb-code lb-ink" style="background:#E3F1E9;border-radius:16px;padding:18px 16px;font-size:28px;line-height:1.1;font-weight:800;letter-spacing:6px;color:#101110">{{ .Token }}</td>
+              </tr>
+            </table>
+
+            <p class="lb-muted" style="margin:0 0 14px;font-size:16px;line-height:1.5;color:#55574F">Or tap the button instead:</p>
 
             <a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email"
                style="display:inline-block;background:#2B7A55;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:16px;line-height:1.25;padding:14px 28px;border-radius:999px">
@@ -51,7 +61,7 @@
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:28px 0 0">
               <tr>
                 <td class="lb-note lb-muted" style="background:#E3F1E9;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.5;color:#55574F">
-                  If you didn't ask for this email, you can ignore it. Nobody can sign in without this link.
+                  If you didn't ask for this email, you can ignore it. Nobody can sign in without this code or link.
                 </td>
               </tr>
             </table>

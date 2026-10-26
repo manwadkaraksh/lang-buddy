@@ -24,6 +24,11 @@ export async function GET(request: NextRequest) {
       ? nextParam
       : "/today";
 
+  // Google (or the provider) sent the learner back without a code, for example after they pressed Cancel on its page.
+  if (!code && !token_hash && (searchParams.get("error") || searchParams.get("error_description"))) {
+    redirect("/login?error=oauth_failed");
+  }
+
   const supabase = await createClient();
 
   if (code) {

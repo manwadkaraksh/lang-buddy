@@ -35,7 +35,7 @@ export default function Page() {
           Your account
         </h2>
         <ul className="list-disc space-y-2 pl-5">
-          <li>You sign in with an email address: we email you a link, so there is no password. One account is for one person.</li>
+          <li>You sign in with an email address (we email you a code, and a link, so there is no password) or with your Google account. One account is for one person.</li>
           <li>Lang Buddy is meant for people aged 16 and over. If you are younger, please ask a parent or guardian first.</li>
           <li>
             Keep your sign-in details to yourself and do not let other people use your account. If you think someone

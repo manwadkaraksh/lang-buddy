@@ -24,8 +24,9 @@ export default function Page() {
         </h2>
         <ul className="list-disc space-y-2 pl-5">
           <li>
-            <strong>Your account:</strong> your email address (you sign in with a link we email you, so there is no
-            password) and the name you gave when you started.
+            <strong>Your account:</strong> your email address (you sign in with a code or link we email you, or with Google, so
+            we keep no password) and the name you gave when you started. If you sign in with Google, Google also tells our
+            sign-in provider your name and the address of your profile picture; they are kept with your account and we do not use them anywhere.
           </li>
           <li>
             <strong>Your learning:</strong> the words you save, your personal notes, every quiz answer (which question
@@ -71,6 +72,10 @@ export default function Page() {
             shared, so it holds nothing about you. When you use <strong>Say it</strong>, your voice is sent through our
             server to Azure to be scored, and is not kept by us: we keep only the scores, the sentence and the words to
             work on. Please read Microsoft&apos;s own terms for how it handles audio.
+          </li>
+          <li>
+            <strong>Google</strong>, only if you choose Continue with Google: you are sent to Google&apos;s own sign-in page, and
+            Google tells us your email address and name. Google learns that you signed in to Lang Buddy. We send it nothing else.
           </li>
           <li>
             <strong>Supabase</strong> stores your account and data and handles signing you in.

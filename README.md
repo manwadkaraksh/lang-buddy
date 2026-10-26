@@ -30,7 +30,7 @@ CI (GitHub Actions) runs lint, type-check and unit tests, plus Playwright and ax
 
 ## Auth notes
 
-- Sign-in uses an email magic link (no passwords). Supabase's built-in email sender is rate-limited and for development only: **configure a custom SMTP provider (for example Resend) before real users arrive.**
+- Sign-in uses an emailed code typed into the sign-in screen (the email also carries a link, as a fallback) or Google (shown when `GOOGLE_SIGN_IN=true`); there are no passwords. The code length in `lib/auth/errors.ts` (`CODE_LENGTH`) must match Supabase's Email OTP Length setting. Supabase's built-in email sender is rate-limited and for development only: **configure a custom SMTP provider (for example Resend) before real users arrive.**
 - Branded email: paste `supabase/templates/magic-link.html` into Supabase → Authentication → Emails → Magic Link. It uses `token_hash`, so links also work across devices. Without it, links only work in the browser that requested them.
 - Expired or already-used links land on `/login?error=link_expired` with a message and the form to request a new one.
 - "Try the demo account" appears **only in local development** (`npm run dev`). It signs in with `DEMO_USER_EMAIL` / `DEMO_USER_PASSWORD` (server-only env vars in `.env.local`). Create that user in Supabase (Authentication → Users, auto-confirmed); without it the link shows a friendly "not set up yet" message. On a deployed site the link is not shown, so those two variables are not needed there.

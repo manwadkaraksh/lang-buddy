@@ -11,6 +11,8 @@ type SaveArgs = {
   /** The spelling the learner met the word in. */
   german: string;
   source: "chat" | "lesson" | "dictionary" | "translator";
+  /** Set when the word was tapped in a lesson, so the saved word carries its lesson and module. */
+  lessonId?: string;
 };
 
 /**
@@ -23,10 +25,10 @@ export function useSaveWord() {
   const [saveFailed, setSaveFailed] = useState(false);
 
   const save = useCallback(
-    async ({ entry, german, source }: SaveArgs): Promise<boolean> => {
+    async ({ entry, german, source, lessonId }: SaveArgs): Promise<boolean> => {
       setIsSaving(true);
       setSaveFailed(false);
-      const result = await saveWord({ entryId: entry.id, german, source });
+      const result = await saveWord({ entryId: entry.id, german, source, lessonId });
       setIsSaving(false);
       if (!result.ok) {
         setSaveFailed(true);

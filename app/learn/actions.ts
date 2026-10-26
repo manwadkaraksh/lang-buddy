@@ -2,9 +2,10 @@
 
 import { z } from "zod";
 import type { Given } from "@/lib/content/check-answer";
-import { getCourse, getLesson } from "@/lib/content/load";
+import { getLesson } from "@/lib/content/load";
 import type { Lesson } from "@/lib/content/schema";
 import { answersForPlayer, checkStoredAnswer, GivenSchema, scoreFromStored, type StoredAnswer } from "@/lib/learn/saved-answer";
+import { moduleNumberOf } from "@/lib/learn/lesson-tag";
 import { lessonWordRows } from "@/lib/learn/lesson-words";
 import { logger } from "@/lib/logger";
 import { createClient } from "@/lib/supabase/server";
@@ -17,12 +18,6 @@ const StepId = z.string().max(80);
 const QuestionId = z.string().max(80);
 
 /** The signed-in user's id and the lesson they named, or null when either is not valid. */
-/** The module (1 to 9) a lesson belongs to, from course.json. */
-function moduleNumberOf(lessonId: string): number | null {
-  const index = getCourse().modules.findIndex((module) => module.lessonIds.includes(lessonId));
-  return index === -1 ? null : index + 1;
-}
-
 async function context(lessonId: string) {
   const id = LessonId.safeParse(lessonId);
   if (!id.success) return null;

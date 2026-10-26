@@ -81,7 +81,7 @@ export function MapWidget({ body, stepId, ctx, fact }: WidgetProps<"map">) {
                 {selected.places !== selected.label && ` · ${selected.places}`}
               </p>
               <p className="flex items-center gap-1 text-title-lg">
-                <German>{selected.hello}</German>
+                <German tappable>{selected.hello}</German>
                 <ListenButton request={{ text: selected.hello }} label={selected.hello} className="text-ink-2" />
               </p>
               <p>

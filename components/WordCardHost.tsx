@@ -16,9 +16,16 @@ type OpenWordArgs = {
   /** The tapped element: the card anchors to it and focus returns to it on close. */
   trigger: HTMLElement;
   source?: "chat" | "lesson" | "dictionary" | "translator";
+  /** The lesson the word was tapped in, so a saved word is tagged with its lesson and module. */
+  lessonId?: string;
 };
 
 const WordCardContext = createContext<((args: OpenWordArgs) => void) | null>(null);
+
+/** Like `useWordCard`, but null outside a WordCardHost (the dev lesson pages have none). */
+export function useOptionalWordCard() {
+  return useContext(WordCardContext);
+}
 
 export function useWordCard() {
   const openWord = useContext(WordCardContext);
@@ -72,6 +79,7 @@ export function WordCardHost({ children }: { children: React.ReactNode }) {
       entry: card.entry,
       german: card.word,
       source: lastArgs.current?.source ?? "chat",
+      lessonId: lastArgs.current?.lessonId,
     });
     if (isSavedNow) close();
   }

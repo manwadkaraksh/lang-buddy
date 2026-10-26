@@ -92,7 +92,7 @@ export function TimeSliderWidget({ body, stepId, ctx, fact }: WidgetProps<"timeS
           {body.who && body.who !== "extra" && body.who !== "narrator" && <Avatar who={body.who} mood="happy" size={64} decorative className="shrink-0" />}
           <div className="flex min-w-0 flex-1 items-center justify-between gap-2 rounded-lg border border-line bg-surface px-4 py-3">
             <p className="text-title-lg" aria-live="polite">
-              <German>{active.de}</German>!
+              <German tappable>{active.de}</German>!
             </p>
             <ListenButton request={{ text: active.de, who: body.who ?? "narrator" }} label={active.de} className="text-ink-2" />
           </div>
@@ -111,7 +111,7 @@ export function TimeSliderWidget({ body, stepId, ctx, fact }: WidgetProps<"timeS
                 )}
               >
                 <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-                  <German className={cn("text-lg", isActive ? "font-extrabold" : "font-semibold")}>{band.de}</German>
+                  <German className={cn("text-lg", isActive ? "font-extrabold" : "font-semibold")} tappable>{band.de}</German>
                   <span className="text-sm font-semibold">
                     {band.when}
                     {isActive && <span className="ml-2 font-bold text-brand-ink">· Fits now</span>}

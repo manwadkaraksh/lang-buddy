@@ -81,7 +81,7 @@ function ListenPrompt({ question, isDone }: { question: Extract<Question, { kind
       </div>
       {isDone && (
         <p>
-          <span className={LABEL}>You heard</span> <German className="text-german">{question.audio.text}</German>
+          <span className={LABEL}>You heard</span> <German className="text-german" tappable>{question.audio.text}</German>
         </p>
       )}
       {!isDone && isTextShown && (
@@ -270,7 +270,7 @@ export function QuestionBlock({
           {answerText && (
             <div className="space-y-1">
               <p className={LABEL}>{result ? "Answer" : "The answer is"}</p>
-              <German className="text-german">{answerText}</German>
+              <German className="text-german" tappable={question.kind === "order"}>{answerText}</German>
             </div>
           )}
           {result && spellingNote && (

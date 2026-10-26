@@ -2,6 +2,7 @@
 
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
+import { lessonTag } from "@/lib/learn/lesson-tag";
 import { logger } from "@/lib/logger";
 import { MAX_WORD_CHARS } from "@/lib/words/config";
 import { findEntryById } from "@/lib/words/dictionary";
@@ -13,6 +14,8 @@ const saveSchema = z.object({
   entryId: z.string().uuid(),
   german: z.string().trim().min(1).max(MAX_WORD_CHARS),
   source: z.enum(["chat", "lesson", "dictionary", "translator"]),
+  /** The lesson the word was tapped in. Only its id is sent; the number and module are worked out here. */
+  lessonId: z.string().regex(/^[a-z0-9][a-z0-9.-]*$/).max(24).optional(),
 });
 
 export type SaveWordResult = { ok: true; wordId: string } | { ok: false };
@@ -47,6 +50,7 @@ export async function saveWord(input: z.input<typeof saveSchema>): Promise<SaveW
       english: entry.english,
       example: entry.example,
       source: parsed.data.source,
+      ...(parsed.data.source === "lesson" && parsed.data.lessonId ? lessonTag(parsed.data.lessonId) : {}),
     })
     .select("id")
     .single();

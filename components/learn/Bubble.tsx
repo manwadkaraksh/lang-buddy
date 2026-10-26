@@ -50,7 +50,7 @@ export function Bubble({
         >
           {line.stage && <p className="text-sm italic text-ink-2">{line.stage}</p>}
           <div className="flex items-center gap-1">
-            <German className="text-german">{line.de}</German>
+            <German className="text-german" tappable={!isSilent}>{line.de}</German>
             {!isSilent && (
               <span className="flex shrink-0">
                 <ListenButton request={{ text: line.de, ...speakerOfLine(line) }} label={line.de} className={cn("text-ink-2", PAIRED_ICON_WIDTH)} />

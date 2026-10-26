@@ -69,7 +69,7 @@ export function CastStep({ step, ctx }: StepProps<"cast">) {
             <Avatar who={selected.id} mood={selected.sample.mood} size={96} />
             <div className="min-w-0 flex-1 space-y-4">
               <div className="lb-reply inline-block max-w-full rounded-md bg-brand-wash px-4 py-3">
-                <German className="text-german">{selected.sample.de}</German>
+                <German className="text-german" tappable>{selected.sample.de}</German>
                 <p className="text-sm text-ink-2">{selected.sample.en}</p>
               </div>
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

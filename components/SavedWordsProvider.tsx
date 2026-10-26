@@ -54,6 +54,11 @@ export function SavedWordsProvider({
   return <SavedWordsContext.Provider value={value}>{children}</SavedWordsContext.Provider>;
 }
 
+/** Like `useSavedWords`, but null outside a SavedWordsProvider (the dev lesson pages have none). */
+export function useOptionalSavedWords(): SavedWords | null {
+  return useContext(SavedWordsContext);
+}
+
 export function useSavedWords(): SavedWords {
   const context = useContext(SavedWordsContext);
   if (!context) throw new Error("useSavedWords must be used inside SavedWordsProvider");

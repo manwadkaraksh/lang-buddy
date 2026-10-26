@@ -8,6 +8,7 @@ import "@/components/learn/learn.css";
 import { AppToaster } from "@/components/AppToaster";
 import { FeedbackDialog } from "@/components/FeedbackDialog";
 import { Button } from "@/components/ui/button";
+import { LessonIdProvider } from "@/components/learn/German";
 import { GlossaryProvider } from "@/components/learn/GlossaryText";
 import { FOCUS_RING } from "@/components/learn/styles";
 import { stopSpeaking } from "@/hooks/use-speak";
@@ -253,9 +254,11 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
         ) : (
           <div key={state.stepIndex} className={cn("lb-step mx-auto w-full px-4 py-8 sm:px-6", isWide ? "max-w-5xl" : "max-w-3xl")}>
             {Component && step ? (
-              <GlossaryProvider key={step.id} step={step}>
-                <Component step={step} ctx={ctx} />
-              </GlossaryProvider>
+              <LessonIdProvider value={lesson.id}>
+                <GlossaryProvider key={step.id} step={step}>
+                  <Component step={step} ctx={ctx} />
+                </GlossaryProvider>
+              </LessonIdProvider>
             ) : (
               <DoneStep ctx={ctx} />
             )}

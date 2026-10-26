@@ -179,7 +179,8 @@ export function WalkthroughStep({ step, ctx }: StepProps<"walkthrough">) {
         >
           <div className="min-w-0">
             <p className={LABEL}>Say it out loud</p>
-            <German className="text-title-lg" tappable>{step.finish.de}</German>
+            {/* block + margin: a tappable word's hover area reaches 0.5rem above the line and would otherwise cover the label */}
+            <German className="mt-3 block text-title-lg" tappable>{step.finish.de}</German>
           </div>
           <span className="flex shrink-0">
             <ListenButton request={{ text: step.finish.de, who: step.finish.who }} label={step.finish.de} className={PAIRED_ICON_WIDTH} />

@@ -268,7 +268,7 @@ export function QuestionBlock({
             <German>{result ? "Richtig!" : "Falsch"}</German>
           </p>
           {answerText && (
-            <div className="space-y-1">
+            <div className="space-y-2">
               <p className={LABEL}>{result ? "Answer" : "The answer is"}</p>
               <German className="text-german" tappable={question.kind === "order"}>{answerText}</German>
             </div>

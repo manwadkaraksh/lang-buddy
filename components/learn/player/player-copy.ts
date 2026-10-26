@@ -1,5 +1,5 @@
 import type { PlayerState } from "@/lib/content/player-reducer";
-import type { Lesson } from "@/lib/content/schema";
+import type { Lesson, Step } from "@/lib/content/schema";
 
 /** The label on the one filled button, by what it does next. */
 export function continueLabel(lesson: Lesson, state: PlayerState): string {
@@ -14,10 +14,11 @@ export function continueLabel(lesson: Lesson, state: PlayerState): string {
   return "Continue";
 }
 
-/** A short suggestion beside the buttons. Hints suggest, they never gate. */
-export function stepHint(lesson: Lesson, state: PlayerState): string {
-  const step = lesson.steps[state.stepIndex];
-  if (!step) return "";
+/**
+ * A short suggestion at the top of a step, under its title (never in the footer: on a phone it cost a row of height). Hints suggest, they
+ * never gate. Empty when the step needs none: the common-slips step already says it in its intro, and a quiz question explains itself.
+ */
+export function stepHint(lesson: Lesson, step: Step): string {
   switch (step.type) {
     case "cast":
       return `Takes about ${lesson.minutes} minutes`;
@@ -29,13 +30,11 @@ export function stepHint(lesson: Lesson, state: PlayerState): string {
       return "Tap to explore";
     case "flipCards":
       return "Tap a card to flip it";
-    case "mistakes":
-      return "Tap each scene";
-    case "fact":
-      return "";
     case "walkthrough":
       return "Take it one move at a time";
+    case "mistakes":
+    case "fact":
     case "quiz":
-      return state.answers[step.questions[state.quizIndex].id] ? "" : "Pick an answer to go on";
+      return "";
   }
 }

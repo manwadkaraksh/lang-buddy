@@ -13,6 +13,7 @@ import { speakAll, stopSpeaking, useSceneSpeaking } from "@/hooks/use-speak";
 import { speakerOfLine } from "@/lib/audio/speaker";
 import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
+import { stepHint } from "../player-copy";
 import type { StepProps } from "../player-types";
 
 /** The story scene: moment tabs, chat bubbles that pop in one after another, and the phrases collected so far. */
@@ -51,7 +52,7 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
 
   return (
     <div className="space-y-6">
-      <StepHeader eyebrow="Scene" title={step.title} headingRef={ctx.headingRef}>
+      <StepHeader eyebrow="Scene" title={step.title} headingRef={ctx.headingRef} hint={stepHint(ctx.lesson, step)}>
         <p className="text-ink-2">Goal: {lesson.goal}</p>
       </StepHeader>
 

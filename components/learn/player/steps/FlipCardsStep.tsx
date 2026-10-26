@@ -4,6 +4,7 @@ import { useState } from "react";
 import { German } from "@/components/learn/German";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
 import { StepHeader } from "../StepHeader";
+import { stepHint } from "../player-copy";
 import type { StepProps } from "../player-types";
 
 /** Flip cards: the German on the front, "use it with" on the back. */
@@ -22,7 +23,7 @@ export function FlipCardsStep({ step, ctx }: StepProps<"flipCards">) {
 
   return (
     <div className="space-y-6">
-      <StepHeader eyebrow="Practice" title={step.title} headingRef={ctx.headingRef}>
+      <StepHeader eyebrow="Practice" title={step.title} headingRef={ctx.headingRef} hint={stepHint(ctx.lesson, step)}>
         <p className="text-ink-2">{step.prompt}</p>
       </StepHeader>
 

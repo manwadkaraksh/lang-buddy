@@ -7,6 +7,7 @@ import { German } from "@/components/learn/German";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
 import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
+import { stepHint } from "../player-copy";
 import type { StepProps } from "../player-types";
 
 /** Meet the people this lesson introduces (the five in Lesson 1): tap each one for who they are, how they talk and a sample line. Never gated. */
@@ -21,7 +22,7 @@ export function CastStep({ step, ctx }: StepProps<"cast">) {
 
   return (
     <div className="space-y-6">
-      <StepHeader eyebrow="Before we start" title={step.title} headingRef={ctx.headingRef}>
+      <StepHeader eyebrow="Before we start" title={step.title} headingRef={ctx.headingRef} hint={stepHint(lesson, step)} hintIcon="clock">
         <p className="text-ink-2">
           {isFirstMeeting
             ? "Every lesson follows Maya, who has just moved to Berlin for a new job. You'll meet these people again and again. Tap someone to say hello."

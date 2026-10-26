@@ -16,7 +16,7 @@ import { resumeStepIndex } from "@/lib/content/course-progress";
 import { canContinue, initialPlayerState, playerReducer, stepFraction, type PlayerAction, type PlayerState } from "@/lib/content/player-reducer";
 import type { Lesson, Line, Step } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
-import { continueLabel, stepHint } from "./player-copy";
+import { continueLabel } from "./player-copy";
 import { WIDE_WIDGETS } from "./explore-widgets";
 import type { FollowingLesson } from "@/lib/learn/following-lesson";
 import type { LessonNote } from "@/lib/learn/lesson-note";
@@ -167,7 +167,6 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
 
   const subStepBack =
     (step?.type === "dialogue" && (state.momentIndex[step.id] ?? 0) > 0) || (step?.type === "quiz" && state.quizIndex > 0);
-  const hint = stepHint(lesson, state);
 
   return (
     <div className="lb-player flex h-dvh flex-col bg-background text-foreground" data-motion={state.motion}>
@@ -276,7 +275,6 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
             >
               Back
             </Button>
-            <p className="order-last basis-full text-center text-sm text-ink-2 sm:order-none sm:basis-0 sm:flex-1">{hint}</p>
             <Button
               ref={continueRef}
               type="button"

@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { FOCUS_RING, LABEL, OPTION_IDLE, OPTION_LOCKED, OPTION_RIGHT, OPTION_WRONG } from "@/components/learn/styles";
 import { correctAnswerText, isCorrect, type Given, type Question } from "@/lib/content/check-answer";
+import { useFocusOnMount } from "@/hooks/use-focus-on-mount";
 import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
 import type { StepProps } from "../player-types";
@@ -171,6 +172,7 @@ function TypedAnswer({
   const inputRef = useRef<HTMLInputElement>(null);
   const isDone = given !== undefined;
   const wasRight = isDone && isCorrect(question, given);
+  useFocusOnMount(inputRef, !isDone);
 
   function insert(letter: string) {
     const input = inputRef.current;
@@ -194,6 +196,7 @@ function TypedAnswer({
       <Input
         ref={inputRef}
         id={`${question.id}-input`}
+        aria-describedby={`${question.id}-question`}
         lang="de"
         value={given?.kind === "typed" ? given.text : typed}
         onChange={(event) => setTyped(event.target.value)}
@@ -240,7 +243,7 @@ export function QuestionBlock({
   const answerText = correctAnswerText(question);
   return (
     <section className="space-y-5 rounded-lg border border-line bg-surface p-5">
-      <h2 ref={headingRef} tabIndex={-1} className="text-title outline-none">
+      <h2 id={`${question.id}-question`} ref={headingRef} tabIndex={-1} className="text-title outline-none">
         {question.q}
       </h2>
 

@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ArticlePill } from "@/components/ArticlePill";
 import { BLANK_MARK, type QuizQuestion as Question, type WordQuestion } from "@/lib/quiz/types";
+import { useFocusOnMount } from "@/hooks/use-focus-on-mount";
 import { cn } from "@/lib/utils";
 
 const LABEL_CLASS = "text-label uppercase text-ink-2";
@@ -142,6 +143,7 @@ function PluralForm({
   const [typed, setTyped] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   const isDone = given !== null;
+  useFocusOnMount(inputRef, !isDone);
 
   function insert(letter: string) {
     const input = inputRef.current;
@@ -165,6 +167,7 @@ function PluralForm({
       <Input
         ref={inputRef}
         id="quiz-plural"
+        aria-describedby="quiz-question"
         lang="de"
         value={isDone ? given : typed}
         onChange={(event) => setTyped(event.target.value)}
@@ -224,7 +227,7 @@ export function QuizQuestion({
     <div className="space-y-5">
       <div className="space-y-2">
         <p className={LABEL_CLASS}>{KIND_LABEL[question.kind]}</p>
-        <h2 ref={headingRef} tabIndex={-1} className="text-title outline-none">
+        <h2 id="quiz-question" ref={headingRef} tabIndex={-1} className="text-title outline-none">
           <Prompt question={question} />
         </h2>
         {hint && <p className="text-ink-2">{hint}</p>}

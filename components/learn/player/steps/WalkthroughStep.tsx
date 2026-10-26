@@ -12,6 +12,7 @@ import { Button } from "@/components/ui/button";
 import { FOCUS_RING, LABEL, OPTION_IDLE, OPTION_LOCKED, OPTION_RIGHT, OPTION_WRONG } from "@/components/learn/styles";
 import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
+import { stepHint } from "../player-copy";
 import type { StepProps } from "../player-types";
 
 /** "Ich kaufe **einen** Kaffee": the part in ** ** is what this move just added. */
@@ -70,7 +71,7 @@ export function WalkthroughStep({ step, ctx }: StepProps<"walkthrough">) {
 
   return (
     <div className="space-y-6">
-      <StepHeader eyebrow="Think it through" title={step.title} headingRef={ctx.headingRef}>
+      <StepHeader eyebrow="Think it through" title={step.title} headingRef={ctx.headingRef} hint={stepHint(ctx.lesson, step)}>
         <p className="rounded-md bg-brand-wash p-4 font-semibold">
           You want to say: <span className="font-normal">{step.goal}</span>
         </p>

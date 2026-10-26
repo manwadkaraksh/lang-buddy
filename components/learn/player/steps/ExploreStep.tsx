@@ -4,6 +4,7 @@ import type { ComponentType } from "react";
 import { Gloss } from "@/components/learn/GlossaryText";
 import { LABEL } from "@/components/learn/styles";
 import { StepHeader } from "../StepHeader";
+import { stepHint } from "../player-copy";
 import { EXPLORE_WIDGETS, WIDGETS_WITH_OWN_FACT, type ExploreBodyData, type WidgetProps } from "../explore-widgets";
 import type { StepProps } from "../player-types";
 
@@ -13,7 +14,7 @@ export function ExploreStep({ step, ctx }: StepProps<"explore">) {
   const ownsFact = WIDGETS_WITH_OWN_FACT.includes(step.body.widget);
   return (
     <div className="space-y-6">
-      <StepHeader eyebrow="The language" title={step.title} headingRef={ctx.headingRef}>
+      <StepHeader eyebrow="The language" title={step.title} headingRef={ctx.headingRef} hint={stepHint(ctx.lesson, step)}>
         {step.intro && (
           <p className="text-ink-2">
             <Gloss id="intro" text={step.intro} />

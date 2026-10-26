@@ -76,7 +76,8 @@ describe("listen questions in the course", () => {
     for (const lesson of all) {
       for (const question of listenIn(lesson)) {
         if (question.kind !== "listen" || question.optionsAre !== "de") continue;
-        expect(plain(question.options[question.answer]), question.id).toBe(plain(question.audio.text));
+        // An option may end in a bracketed gloss ("ihr kocht (you all)"); what was heard is the German before it.
+        expect(plain(question.options[question.answer].replace(/\s*\([^)]*\)\s*$/, "")), question.id).toBe(plain(question.audio.text));
       }
     }
   });

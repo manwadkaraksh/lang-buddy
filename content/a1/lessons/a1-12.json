@@ -196,7 +196,7 @@
         {
           "kind": "typed",
           "id": "a1-12.q5",
-          "q": "Fill in: Ihr ___ super! (sein)",
+          "q": "Fill in: Ihr (you all) ___ super! (sein)",
           "accept": ["seid"],
           "why": "seid. Not seit, which means since."
         },

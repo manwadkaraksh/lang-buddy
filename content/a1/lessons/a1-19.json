@@ -670,7 +670,7 @@
         {
           "kind": "typed",
           "id": "a1-19.q8",
-          "q": "Replace the noun: Die Lampe ist neu. → ___ ist neu.",
+          "q": "Replace the noun with the pronoun for it: Die Lampe ist neu. → ___ ist neu.",
           "accept": [
             "Sie",
             "Sie ist neu."

@@ -680,7 +680,7 @@
         {
           "kind": "typed",
           "id": "a1-e5.q8",
-          "q": "Translate: \"Could you be quieter, please?\"",
+          "q": "Translate: \"Could you be quieter, please?\" (formal)",
           "accept": [
             "Können Sie bitte leiser sein?"
           ],

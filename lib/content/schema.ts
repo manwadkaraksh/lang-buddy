@@ -34,10 +34,10 @@ export const Question = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('choice'), id: Id, q: z.string(), options: z.array(z.string()).min(2).max(4),
              answer: z.number().int().min(0), why: z.string() }),
   // Listen and choose: the learner hears `audio` (the text stays hidden until they answer, or they can ask to see it) and picks
-  // what they heard, in German (`optionsAre: 'de'`) or as the English meaning (`'en'`). Scored like a choice question.
+  // what they heard, in German (`optionsAre: 'de'`) or as the English meaning (`'en'`). Scored like a choice question. `hint` is for a learner who cannot play audio: it must never be the German text itself (the options often contain it), so it is the English meaning and a test checks it. Without a hint the text can be shown instead.
   z.object({ kind: z.literal('listen'), id: Id, q: z.string(), audio: z.object({ text: z.string().min(1), who: CharId.default('narrator') }),
              optionsAre: z.enum(['de', 'en']).default('de'), options: z.array(z.string()).min(2).max(4),
-             answer: z.number().int().min(0), why: z.string() }),
+             hint: z.string().min(1).optional(), answer: z.number().int().min(0), why: z.string() }),
   z.object({ kind: z.literal('order'), id: Id, q: z.string(), tokens: z.array(z.string()).min(2),
              answer: z.array(z.number().int()), why: z.string() }),          // "Deutsch / lerne / ich"
   z.object({ kind: z.literal('typed'), id: Id, q: z.string(), accept: z.array(z.string()).min(1), why: z.string() }),

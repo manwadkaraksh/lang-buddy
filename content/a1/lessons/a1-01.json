@@ -228,6 +228,7 @@
         {
           "kind": "listen",
           "id": "a1-01.ql1",
+          "hint": "It means 'Good evening!'",
           "q": "Which greeting did you hear?",
           "audio": {
             "text": "Guten Abend!",

@@ -650,7 +650,7 @@
         {
           "kind": "typed",
           "id": "a1-32.q6",
-          "q": "Sie kommt ___ Arbeit. (von + der)",
+          "q": "Sie (she) kommt ___ Arbeit. (von + der)",
           "accept": [
             "von der"
           ],

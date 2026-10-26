@@ -191,6 +191,7 @@
         {
           "kind": "listen",
           "id": "a1-10.ql1",
+          "hint": "Do you live alone?",
           "q": "What did Lena ask?",
           "audio": {
             "text": "Wohnst du allein?",

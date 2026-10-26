@@ -13,6 +13,21 @@ export type ConjugationTable = {
   rows: { pronoun: string; cells: string[] }[];
 };
 
+/**
+ * How a pronoun is shown in a conjugation question: ihr and sie/Sie carry what they mean, because each is two or three different people
+ * (the row of the table says which verb ending, not which person the learner is being asked about).
+ */
+export function describePronoun(pronoun: string): string {
+  switch (pronoun.toLowerCase()) {
+    case "ihr":
+      return "ihr (you all)";
+    case "sie/sie":
+      return "sie / Sie (they, or you formal)";
+    default:
+      return pronoun;
+  }
+}
+
 const stripMarks = (cell: string) => cell.replace(/[*_`]/g, "").trim();
 
 function splitRow(line: string): string[] {
@@ -99,7 +114,7 @@ export function tableQuestions(note: Note, count: number, random: Random = Math.
       topic: note.topic,
       noteId: note.id,
       noteTitle: note.title,
-      sentence: `${cell.row.pronoun} ${BLANK_MARK}`,
+      sentence: `${describePronoun(cell.row.pronoun)} ${BLANK_MARK}`,
       hint: tenseLabel(cell.tense, verb),
       options: shuffle([cell.answer, ...wrong], random),
       answer: cell.answer,

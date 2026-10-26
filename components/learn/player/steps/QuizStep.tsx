@@ -62,7 +62,8 @@ function ChoiceOptions({
 }
 
 /**
- * The audio part of a listen question: a Play button and, for anyone who cannot listen right now, "Show the text instead".
+ * The audio part of a listen question: a Play button and, for anyone who cannot listen right now, a way round it. When the question has
+ * a hint (the English meaning, never the German, which the options often contain) that is what opens; otherwise "Show the text instead".
  * The German stays hidden until the learner answers (then it is shown with the feedback), so it is a real listening check.
  */
 function ListenPrompt({ question, isDone }: { question: Extract<Question, { kind: "listen" }>; isDone: boolean }) {
@@ -74,14 +75,26 @@ function ListenPrompt({ question, isDone }: { question: Extract<Question, { kind
         <ListenButton request={request} label="the sentence" appearance="text" className="min-h-11 border border-line px-4" />
         {!isDone && !isTextShown && (
           <button type="button" onClick={() => setIsTextShown(true)} className={cn("min-h-11 rounded-full px-2 text-sm font-semibold underline decoration-dotted underline-offset-4", FOCUS_RING)}>
-            Show the text instead
+            {question.hint ? "Can't listen right now? Show a hint" : "Show the text instead"}
           </button>
         )}
       </div>
-      {(isTextShown || isDone) && (
+      {isDone && (
         <p>
-          <span className={LABEL}>{isDone ? "You heard" : "The text"}</span>{" "}
-          <German className="text-german">{question.audio.text}</German>
+          <span className={LABEL}>You heard</span> <German className="text-german">{question.audio.text}</German>
+        </p>
+      )}
+      {!isDone && isTextShown && (
+        <p>
+          {question.hint ? (
+            <>
+              <span className={LABEL}>Hint</span> {question.hint}
+            </>
+          ) : (
+            <>
+              <span className={LABEL}>The text</span> <German className="text-german">{question.audio.text}</German>
+            </>
+          )}
         </p>
       )}
     </div>

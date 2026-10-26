@@ -271,7 +271,7 @@
         {
           "kind": "typed",
           "id": "a1-41.q4",
-          "q": "___ ihr Hunger? (haben)",
+          "q": "___ ihr (you all) Hunger? (haben)",
           "accept": ["Hattet"],
           "why": "Hattet. ihr adds -t; a question, so the verb is first."
         },

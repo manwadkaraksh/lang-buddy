@@ -244,6 +244,7 @@
         {
           "kind": "listen",
           "id": "a1-09.ql1",
+          "hint": "Today I'm cooking pasta.",
           "q": "What did Jonas say?",
           "audio": {
             "text": "Heute koche ich Pasta.",
@@ -266,6 +267,7 @@
         {
           "kind": "listen",
           "id": "a1-09.ql2",
+          "hint": "On Sunday I sleep late.",
           "q": "What did Maya say?",
           "audio": {
             "text": "Am Sonntag schlafe ich lange.",

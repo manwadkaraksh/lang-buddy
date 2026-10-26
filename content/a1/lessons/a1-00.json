@@ -191,6 +191,7 @@
         {
           "kind": "listen",
           "id": "a1-00.q1",
+          "hint": "It means 'wine'.",
           "q": "Which word did you hear?",
           "audio": { "text": "Wein", "who": "narrator" },
           "options": ["Wein", "Wien"],
@@ -200,6 +201,7 @@
         {
           "kind": "listen",
           "id": "a1-00.q2",
+          "hint": "It means 'beautiful'.",
           "q": "Which word did you hear?",
           "audio": { "text": "schön", "who": "narrator" },
           "options": ["schon", "schön"],
@@ -219,6 +221,7 @@
         {
           "kind": "listen",
           "id": "a1-00.q4",
+          "hint": "It means 'I'.",
           "q": "Which word did you hear?",
           "audio": { "text": "ich", "who": "narrator" },
           "options": ["ich", "ach"],
@@ -228,6 +231,7 @@
         {
           "kind": "listen",
           "id": "a1-00.q5",
+          "hint": "It means 'water'.",
           "q": "Which word did you hear?",
           "audio": { "text": "Wasser", "who": "narrator" },
           "options": ["Vater", "Wasser", "Wesen"],

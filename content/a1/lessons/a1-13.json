@@ -503,6 +503,7 @@
         {
           "kind": "listen",
           "id": "a1-13.ql1",
+          "hint": "I move.",
           "q": "Which form did you hear?",
           "audio": {
             "text": "Ich ziehe.",
@@ -549,15 +550,16 @@
         {
           "kind": "listen",
           "id": "a1-13.ql2",
+          "hint": "You cook (talking to one person).",
           "q": "Which form did you hear?",
           "audio": {
             "text": "du kochst",
             "who": "narrator"
           },
           "options": [
-            "du kochst",
-            "er kocht",
-            "ihr kocht"
+            "du kochst (you)",
+            "er kocht (he)",
+            "ihr kocht (you all)"
           ],
           "answer": 0,
           "why": "du kochst: the stem koch plus -st."
@@ -578,7 +580,7 @@
         {
           "kind": "typed",
           "id": "a1-13.q7",
-          "q": "Fill in: Ihr ___ (wohnen) in München.",
+          "q": "Fill in: Ihr (you all) ___ (wohnen) in München.",
           "accept": [
             "wohnt"
           ],

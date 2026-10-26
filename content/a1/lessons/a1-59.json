@@ -712,7 +712,7 @@
         {
           "kind": "typed",
           "id": "a1-59.q3",
-          "q": "Fill in with sollen: Sie ___ viel Wasser trinken.",
+          "q": "Fill in with sollen: Sie (formal) ___ viel Wasser trinken.",
           "accept": [
             "sollen"
           ],

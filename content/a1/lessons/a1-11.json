@@ -536,7 +536,7 @@
         {
           "kind": "typed",
           "id": "a1-11.q3",
-          "q": "Die Bahn ist spät. Replace die Bahn: ___ ist spät.",
+          "q": "Die Bahn ist spät. Replace die Bahn with the pronoun for it: ___ ist spät.",
           "accept": [
             "Sie",
             "Sie ist spät."

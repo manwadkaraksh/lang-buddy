@@ -204,7 +204,7 @@
         {
           "kind": "typed",
           "id": "a1-18.q3",
-          "q": "Fill in: Sie ___ (kommen) aus Polen.",
+          "q": "Fill in: Sie (she) ___ (kommen) aus Polen.",
           "accept": ["kommt"],
           "why": "kommt."
         },

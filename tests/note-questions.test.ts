@@ -6,6 +6,7 @@ import {
   isNoteQuizzable,
   parseConjugationTable,
   pickSentences,
+  describePronoun,
   tableQuestions,
 } from "@/lib/quiz/note-questions";
 import { weakTopicInsight } from "@/lib/progress/insight";
@@ -99,7 +100,8 @@ describe("tableQuestions", () => {
       const [pronoun] = question.sentence.split(" ___");
       const tense = question.hint.replace(" of gehen", "");
       const table = parseConjugationTable(TABLE)!;
-      const row = table.rows.find((candidate) => candidate.pronoun === pronoun)!;
+      // The sentence shows the pronoun with what it means ("ihr (you all)"), so find the row by that.
+      const row = table.rows.find((candidate) => describePronoun(candidate.pronoun) === pronoun)!;
       expect(row.cells[table.tenses.indexOf(tense)]).toBe(question.answer);
     }
   });

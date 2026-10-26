@@ -717,7 +717,7 @@
         {
           "kind": "typed",
           "id": "a1-56.q7",
-          "q": "Translate: \"Please stop here.\"",
+          "q": "Translate: \"Please stop here.\" (formal)",
           "accept": [
             "Halten Sie bitte hier.",
             "Bitte halten Sie hier."

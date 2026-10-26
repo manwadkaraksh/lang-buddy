@@ -747,7 +747,7 @@
         {
           "kind": "typed",
           "id": "a1-58.q2",
-          "q": "Translate: \"Could you repeat that, please?\"",
+          "q": "Translate: \"Could you repeat that, please?\" (formal)",
           "accept": [
             "Können Sie das bitte wiederholen?"
           ],

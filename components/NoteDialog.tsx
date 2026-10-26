@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Trash2, X } from "lucide-react";
-import { ListenButton } from "@/components/ListenButton";
+import { ListenButton, PAIRED_ICON_WIDTH } from "@/components/ListenButton";
 import { SayItButton, SayItPanel } from "@/components/SayIt";
 import { useSayIt } from "@/hooks/use-say-it";
 import { NoteBody } from "@/components/NoteBody";
@@ -13,6 +13,7 @@ import { Button } from "@/components/ui/button";
 import { formatNoteDate, lessonTag, readMinutes, topicLabel } from "@/lib/notes/browse";
 import { isNoteQuizzable } from "@/lib/quiz/note-questions";
 import type { Note } from "@/lib/notes/types";
+import { cn } from "@/lib/utils";
 
 /**
  * An open note: a fixed header (type, topic, date, reading time, close), the full note in a scrolling body, and a
@@ -151,8 +152,8 @@ function NoteExample({ german, english, lessonId }: { german: string; english?: 
           {english && <p className="text-ink-2">{english}</p>}
         </div>
         <span className="-mr-2 flex shrink-0">
-          <ListenButton request={{ text: german }} label={german} className="text-ink-2" />
-          <SayItButton sayIt={sayIt} label={german} className="text-ink-2" />
+          <ListenButton request={{ text: german }} label={german} className={cn("text-ink-2", PAIRED_ICON_WIDTH)} />
+          <SayItButton sayIt={sayIt} label={german} className={cn("text-ink-2", PAIRED_ICON_WIDTH)} />
         </span>
       </div>
       <SayItPanel sayIt={sayIt} text={german} />

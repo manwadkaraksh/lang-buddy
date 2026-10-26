@@ -4,7 +4,7 @@ import { Avatar } from "./Avatar";
 import { isAvatarWho } from "./avatar/avatar-types";
 import { German } from "./German";
 import { speakerOfLine } from "@/lib/audio/speaker";
-import { ListenButton } from "@/components/ListenButton";
+import { ListenButton, PAIRED_ICON_WIDTH } from "@/components/ListenButton";
 import { SayItButton, SayItPanel } from "@/components/SayIt";
 import { useSayIt } from "@/hooks/use-say-it";
 import { lessonIdFromItemId } from "@/lib/content/lesson-id";
@@ -51,8 +51,12 @@ export function Bubble({
           {line.stage && <p className="text-sm italic text-ink-2">{line.stage}</p>}
           <div className="flex items-center gap-1">
             <German className="text-german">{line.de}</German>
-            {!isSilent && <ListenButton request={{ text: line.de, ...speakerOfLine(line) }} label={line.de} className="text-ink-2" />}
-            {!isSilent && <SayItButton sayIt={sayIt} label={line.de} className="text-ink-2" />}
+            {!isSilent && (
+              <span className="flex shrink-0">
+                <ListenButton request={{ text: line.de, ...speakerOfLine(line) }} label={line.de} className={cn("text-ink-2", PAIRED_ICON_WIDTH)} />
+                <SayItButton sayIt={sayIt} label={line.de} className={cn("text-ink-2", PAIRED_ICON_WIDTH)} />
+              </span>
+            )}
           </div>
           {line.mistake === true && <p className="text-sm font-semibold text-ink-2">A slip: not a sentence to copy.</p>}
           {showEnglish && <p className="text-sm text-ink-2">{line.en}</p>}

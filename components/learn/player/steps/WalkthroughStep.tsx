@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Check, CircleCheck, CircleX, X } from "lucide-react";
 import { Gloss } from "@/components/learn/GlossaryText";
 import { German } from "@/components/learn/German";
-import { ListenButton } from "@/components/ListenButton";
+import { ListenButton, PAIRED_ICON_WIDTH } from "@/components/ListenButton";
 import { SayItButton, SayItPanel } from "@/components/SayIt";
 import { useSayIt } from "@/hooks/use-say-it";
 import { lessonIdFromItemId } from "@/lib/content/lesson-id";
@@ -182,8 +182,8 @@ export function WalkthroughStep({ step, ctx }: StepProps<"walkthrough">) {
             <German className="text-title-lg">{step.finish.de}</German>
           </div>
           <span className="flex shrink-0">
-            <ListenButton request={{ text: step.finish.de, who: step.finish.who }} label={step.finish.de} />
-            <SayItButton sayIt={sayIt} label={step.finish.de} />
+            <ListenButton request={{ text: step.finish.de, who: step.finish.who }} label={step.finish.de} className={PAIRED_ICON_WIDTH} />
+            <SayItButton sayIt={sayIt} label={step.finish.de} className={PAIRED_ICON_WIDTH} />
           </span>
         </section>
         <SayItPanel sayIt={sayIt} text={step.finish.de} />

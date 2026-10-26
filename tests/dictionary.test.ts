@@ -189,7 +189,7 @@ describe("resolveSearch", () => {
   it("asks Claude when a cached entry came from a chat tap and was never fully searched", async () => {
     const d = deps({ findCached: vi.fn(async () => [match(verb, false)]) });
     const result = await resolveSearch("essen", d);
-    expect(d.askClaude).toHaveBeenCalledWith("essen");
+    expect(d.askClaude).toHaveBeenCalledWith("essen", { mayUseStandIns: true }); // essen has ss in it, so it might be a stand-in for ß
     expect(result).toEqual({ entries: [verb, noun], fromCache: false });
   });
 

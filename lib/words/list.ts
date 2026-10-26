@@ -1,5 +1,6 @@
 import type { CourseIndex } from "@/lib/notes/browse";
 import type { SavedWord } from "@/lib/words/snapshot";
+import { foldUmlauts } from "@/lib/words/umlaut-spellings";
 
 type Source = SavedWord["source"];
 
@@ -134,11 +135,26 @@ export function normalizeForSearch(text: string): string {
     .trim();
 }
 
+/**
+ * Like normalizeForSearch, but ä ö ü ß are written ae oe ue ss first, so a learner without an umlaut key finds Bücher by typing Buecher.
+ * Other accents are still dropped.
+ */
+export function foldForSearch(text: string): string {
+  return foldUmlauts(text)
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .trim();
+}
+
+/** A word matches when the query matches either way of reading it: accents dropped ("bucher"), or umlauts as ae/oe/ue/ss ("buecher"). */
 export function searchWords(words: SavedWord[], query: string): SavedWord[] {
-  const needle = normalizeForSearch(query);
-  if (!needle) return words;
+  const needles = [...new Set([normalizeForSearch(query), foldForSearch(query)])].filter(Boolean);
+  if (needles.length === 0) return words;
   return words.filter((word) =>
-    [word.german, word.lemma, word.plural ?? "", word.english].some((field) => normalizeForSearch(field).includes(needle)),
+    [word.german, word.lemma, word.plural ?? "", word.english].some((field) => {
+      const readings = [normalizeForSearch(field), foldForSearch(field)];
+      return needles.some((needle) => readings.some((reading) => reading.includes(needle)));
+    }),
   );
 }
 

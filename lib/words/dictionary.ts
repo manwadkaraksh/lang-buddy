@@ -55,6 +55,21 @@ export async function findFormMatches(form: string): Promise<CachedMatch[]> {
   );
 }
 
+/** Every cached entry for any of several lowercase spellings (the other ae/oe/ue/ss spellings of a typed word), in one query. */
+export async function findFormMatchesMany(forms: string[]): Promise<CachedMatch[]> {
+  if (forms.length === 0) return [];
+  const { data, error } = await createAdminClient()
+    .from("dictionary_forms")
+    .select(`fully_searched, dictionary_entries (${ENTRY_COLUMNS})`)
+    .in("form", forms);
+  if (error) throw error;
+  return (data ?? []).flatMap((r) =>
+    r.dictionary_entries
+      ? [{ entry: toWordEntry(r.dictionary_entries as unknown as EntryRow), fullySearched: r.fully_searched as boolean }]
+      : [],
+  );
+}
+
 export async function findEntriesByForm(form: string): Promise<WordEntry[]> {
   return (await findFormMatches(form)).map((match) => match.entry);
 }

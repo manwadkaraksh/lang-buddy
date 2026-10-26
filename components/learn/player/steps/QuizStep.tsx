@@ -7,13 +7,13 @@ import { ListenButton } from "@/components/ListenButton";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { FOCUS_RING, LABEL, OPTION_IDLE, OPTION_LOCKED, OPTION_RIGHT, OPTION_WRONG } from "@/components/learn/styles";
-import { correctAnswerText, isCorrect, type Given, type Question } from "@/lib/content/check-answer";
+import { correctAnswerText, isCorrect, typedSpellingNote, type Given, type Question } from "@/lib/content/check-answer";
+import { UmlautKeys } from "@/components/UmlautKeys";
 import { useFocusOnMount } from "@/hooks/use-focus-on-mount";
 import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
 import type { StepProps } from "../player-types";
 
-const UMLAUTS = ["ä", "ö", "ü", "ß"] as const;
 const OPTION_BASE =
   "flex min-h-11 w-full items-center justify-between gap-3 rounded-md border px-4 py-3 text-left text-base font-semibold transition-colors duration-200 ease-out motion-reduce:transition-none";
 
@@ -187,14 +187,6 @@ function TypedAnswer({
   const wasRight = isDone && isCorrect(question, given);
   useFocusOnMount(inputRef, !isDone);
 
-  function insert(letter: string) {
-    const input = inputRef.current;
-    if (!input) return;
-    input.setRangeText(letter, input.selectionStart ?? typed.length, input.selectionEnd ?? typed.length, "end");
-    setTyped(input.value);
-    input.focus();
-  }
-
   return (
     <form
       className="space-y-3"
@@ -223,11 +215,7 @@ function TypedAnswer({
         spellCheck={false}
       />
       <div className="flex flex-wrap items-center gap-2">
-        {UMLAUTS.map((letter) => (
-          <Button key={letter} type="button" variant="outline" size="icon" lang="de" aria-label={`Insert ${letter}`} disabled={isDone} onClick={() => insert(letter)}>
-            {letter}
-          </Button>
-        ))}
+        <UmlautKeys inputRef={inputRef} onValue={setTyped} disabled={isDone} />
         <Button type="submit" variant="secondary" className="ml-auto" disabled={isDone || !typed.trim()}>
           Check
         </Button>
@@ -254,6 +242,8 @@ export function QuestionBlock({
 }) {
   const result = given ? isCorrect(question, given) : null;
   const answerText = correctAnswerText(question);
+  // Right, but written with ae/oe/ue/ss: say so kindly and show the real spelling (PRD 8.5).
+  const spellingNote = given ? typedSpellingNote(question, given) : null;
   return (
     <section className="space-y-5 rounded-lg border border-line bg-surface p-5">
       <h2 id={`${question.id}-question`} ref={headingRef} tabIndex={-1} className="text-title outline-none">
@@ -282,6 +272,11 @@ export function QuestionBlock({
               <p className={LABEL}>{result ? "Answer" : "The answer is"}</p>
               <German className="text-german">{answerText}</German>
             </div>
+          )}
+          {result && spellingNote && (
+            <p className="text-ink-2">
+              You wrote the ae, oe, ue or ss way, which is fine. It&apos;s spelled <German className="font-semibold">{spellingNote}</German>.
+            </p>
           )}
           <p>{question.why}</p>
         </div>

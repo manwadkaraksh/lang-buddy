@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { CircleCheck, CircleX } from "lucide-react";
 import { ArticlePill } from "@/components/ArticlePill";
 import { Button } from "@/components/ui/button";
+import { pluralSpellingNote } from "@/lib/quiz/check-plural";
 import { BLANK_MARK, type QuizQuestion } from "@/lib/quiz/types";
 import { cn } from "@/lib/utils";
 
@@ -82,6 +83,8 @@ export function QuizFeedback({
 
   // A multiple-choice answer already shows in the options (green check), so only typed and fill-in answers repeat it.
   const showsAnswer = question !== null && question.kind !== "meaning" && question.kind !== "article";
+  // A right plural typed with ae/oe/ue/ss ("Buecher"): say so kindly and show the real spelling (PRD 8.5).
+  const spellingNote = question !== null && question.kind === "plural" && isCorrect ? pluralSpellingNote(given, question.answer) : null;
 
   return (
     <div aria-live="polite">
@@ -112,6 +115,11 @@ export function QuizFeedback({
                 </p>
               )}
             </div>
+          )}
+          {spellingNote && (
+            <p className="text-ink-2">
+              You wrote the ae, oe, ue or ss way, which is fine. It&apos;s spelled <span lang="de" className="font-semibold">{spellingNote}</span>.
+            </p>
           )}
           <p>{question.explanation}</p>
           <Button ref={continueRef} type="button" className="w-full" onClick={onContinue}>

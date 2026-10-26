@@ -1,16 +1,18 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Search } from "lucide-react";
 import { DictionaryEntryCard } from "@/components/DictionaryEntryCard";
+import { UmlautKeys } from "@/components/UmlautKeys";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { MAX_TRANSLATE_CHARS, type Direction } from "@/lib/translator/config";
 import { MAX_WORD_CHARS } from "@/lib/words/config";
 import { isSingleWord } from "@/lib/words/dictionary-search";
+import { spellingCaption } from "@/lib/words/umlaut-spellings";
 import { fetchLookup, type LookupOutcome } from "@/lib/words/lookup-client";
 
 type Result = { query: string; attempt: number; outcome: LookupOutcome };
@@ -35,6 +37,7 @@ function TranslatorLink({ text, direction, children }: { text: string; direction
 export function DictionaryView({ query }: { query: string }) {
   const router = useRouter();
   const [text, setText] = useState(query);
+  const searchRef = useRef<HTMLInputElement>(null);
   const [seenQuery, setSeenQuery] = useState(query);
   const [attempt, setAttempt] = useState(0);
   const [result, setResult] = useState<Result | null>(null);
@@ -48,6 +51,7 @@ export function DictionaryView({ query }: { query: string }) {
   const canSearch = query !== "" && query.length <= MAX_WORD_CHARS && isSingleWord(query);
   const outcome = result && result.query === query && result.attempt === attempt ? result.outcome : null;
   const isLoading = canSearch && outcome === null;
+  const caption = outcome?.status === "ready" ? spellingCaption(query, outcome.entries.map((entry) => entry.lemma)) : null;
 
   useEffect(() => {
     if (!canSearch) return;
@@ -81,6 +85,7 @@ export function DictionaryView({ query }: { query: string }) {
         <Label htmlFor="dictionary-search">Look up a German word</Label>
         <div className="flex gap-2">
           <Input
+            ref={searchRef}
             id="dictionary-search"
             type="search"
             lang="de"
@@ -98,6 +103,7 @@ export function DictionaryView({ query }: { query: string }) {
             <Search aria-hidden /> Search
           </Button>
         </div>
+        <UmlautKeys inputRef={searchRef} onValue={setText} />
       </form>
 
       <div aria-live="polite" aria-busy={isLoading} className="space-y-3">
@@ -161,8 +167,19 @@ export function DictionaryView({ query }: { query: string }) {
                 ? "1 entry for "
                 : `${outcome.entries.length} entries for `}
               <span lang="de">&ldquo;{query}&rdquo;</span>
-              {outcome.entries.length > 1 && ". More than one word is spelled this way."}
+              {outcome.entries.length > 1 && !caption && ". More than one word is spelled this way."}
             </p>
+            {caption?.kind === "both" && (
+              <p className="text-ink-2">
+                Showing both spellings: <span lang="de" className="font-semibold">{caption.lemmas[0]}</span> and{" "}
+                <span lang="de" className="font-semibold">{caption.lemmas[1]}</span>. They are different words.
+              </p>
+            )}
+            {caption?.kind === "stand-in" && (
+              <p className="text-ink-2">
+                You wrote it with ae, oe, ue or ss, which is fine. It&apos;s spelled <span lang="de" className="font-semibold">{caption.lemma}</span>.
+              </p>
+            )}
             <ul className="space-y-3">
               {outcome.entries.map((entry) => (
                 <li key={entry.id}>

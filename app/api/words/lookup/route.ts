@@ -9,6 +9,7 @@ import {
   countLookupsLastHour,
   findEntriesByForm,
   findFormMatches,
+  findFormMatchesMany,
   storeEntry,
   storeSearchResults,
 } from "@/lib/words/dictionary";
@@ -60,9 +61,10 @@ export async function POST(request: Request) {
     if (sentence === "") {
       const searched = await resolveSearch(word, {
         findCached: findFormMatches,
-        askClaude: async (w) => {
+        findCachedMany: findFormMatchesMany,
+        askClaude: async (w, options) => {
           await assertUnderLimit(user.id);
-          return lookupWordEntries({ word: w, level });
+          return lookupWordEntries({ word: w, level, mayUseStandIns: options?.mayUseStandIns });
         },
         store: (results, w) => storeSearchResults(results, w, user.id),
       });

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeftRight, ArrowUpDown, Check, Copy } from "lucide-react";
+import { UmlautKeys } from "@/components/UmlautKeys";
 import { ListenButton } from "@/components/ListenButton";
 import { TappableText } from "@/components/TappableText";
 import { TranslatedWords } from "@/components/TranslatedWords";
@@ -131,6 +132,8 @@ export function TranslatorView({
               // Square, with padding between the border and the text. The negative left margin keeps the text lined up with the label.
               className={`-ml-3 mt-1 w-[calc(100%+0.75rem)] flex-1 resize-none rounded-none bg-transparent px-3 py-2 placeholder:text-base placeholder:font-normal placeholder:text-muted-foreground focus-visible:outline-none ${SENTENCE}`}
             />
+            {/* Only when the learner is typing German; the tutor reads ae/oe/ue/ss as ä/ö/ü/ß either way. */}
+            {direction === "de-en" && <UmlautKeys inputRef={inputRef} onValue={setText} className="mt-2" />}
             <div className={`${PANE_FOOTER} justify-between`}>
               <div className="flex items-center gap-1">
                 {/* Only German is read aloud: the left pane is German when translating German to English. */}

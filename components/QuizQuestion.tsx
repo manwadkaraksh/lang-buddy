@@ -6,11 +6,11 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ArticlePill } from "@/components/ArticlePill";
 import { BLANK_MARK, type QuizQuestion as Question, type WordQuestion } from "@/lib/quiz/types";
+import { UmlautKeys } from "@/components/UmlautKeys";
 import { useFocusOnMount } from "@/hooks/use-focus-on-mount";
 import { cn } from "@/lib/utils";
 
 const LABEL_CLASS = "text-label uppercase text-ink-2";
-const UMLAUTS = ["ä", "ö", "ü", "ß"] as const;
 
 const KIND_LABEL: Record<Question["kind"], string> = {
   meaning: "Meaning",
@@ -145,14 +145,6 @@ function PluralForm({
   const isDone = given !== null;
   useFocusOnMount(inputRef, !isDone);
 
-  function insert(letter: string) {
-    const input = inputRef.current;
-    if (!input) return;
-    input.setRangeText(letter, input.selectionStart ?? typed.length, input.selectionEnd ?? typed.length, "end");
-    setTyped(input.value);
-    input.focus();
-  }
-
   return (
     <form
       className="space-y-3"
@@ -181,20 +173,7 @@ function PluralForm({
         spellCheck={false}
       />
       <div className="flex flex-wrap items-center gap-2">
-        {UMLAUTS.map((letter) => (
-          <Button
-            key={letter}
-            type="button"
-            variant="outline"
-            size="icon"
-            lang="de"
-            aria-label={`Insert ${letter}`}
-            disabled={isDone}
-            onClick={() => insert(letter)}
-          >
-            {letter}
-          </Button>
-        ))}
+        <UmlautKeys inputRef={inputRef} onValue={setTyped} disabled={isDone} />
         <Button type="submit" className="ml-auto" disabled={isDone || !typed.trim()}>
           Check
         </Button>

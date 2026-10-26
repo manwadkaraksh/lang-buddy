@@ -2,6 +2,7 @@ import type { LookupListResult, RichFields } from "@/lib/ai/lookup-list-schema";
 import type { LookupResult } from "@/lib/ai/lookup-schema";
 import { MAX_SEARCH_ENTRIES } from "@/lib/words/config";
 import { sortEntries } from "@/lib/words/dictionary-search";
+import { alternativeSpellings, mayUseStandIns } from "@/lib/words/umlaut-spellings";
 import { cleanInflections, cleanSenses, cleanTags } from "@/lib/words/entry-content";
 import type { WordEntry } from "@/lib/words/types";
 
@@ -48,7 +49,10 @@ export type CachedMatch = { entry: WordEntry; fullySearched: boolean };
 export type SearchDeps = {
   /** Cached matches for this spelling (lowercase). */
   findCached: (form: string) => Promise<CachedMatch[]>;
-  askClaude: (word: string) => Promise<LookupListResult>;
+  /** Cached matches for the other ae/oe/ue/ss spellings of the typed word, in one query. Left out, each spelling is asked on its own. */
+  findCachedMany?: (forms: string[]) => Promise<CachedMatch[]>;
+  /** `mayUseStandIns` is true when the typed word has ae, oe, ue or ss in it, so Claude knows the learner may have no umlaut key. */
+  askClaude: (word: string, options?: { mayUseStandIns: boolean }) => Promise<LookupListResult>;
   /** Saves the entries, marks the spelling as fully searched and returns what the cache now holds for it. */
   store: (results: SearchResult[], word: string) => Promise<WordEntry[]>;
 };
@@ -58,17 +62,38 @@ export type SearchResult = LookupResult & RichFields;
 
 export type ResolvedSearch = { entries: WordEntry[]; fromCache: boolean } | { notGerman: true };
 
+/** The cached entries of a list of matches, each once (an entry can be found by several spellings). */
+function uniqueEntries(matches: CachedMatch[]): WordEntry[] {
+  const byId = new Map<string, WordEntry>();
+  for (const { entry } of matches) if (!byId.has(entry.id)) byId.set(entry.id, entry);
+  return [...byId.values()];
+}
+
 /**
  * A dictionary search has no sentence, so it must show every word that shares the spelling.
  * The cache answers only when the spelling is marked as fully searched; a word first cached
  * from a chat tap holds just one meaning, so it gets one Claude call for all of them.
+ *
+ * ae, oe, ue and ss are accepted for ä, ö, ü and ß (PRD 8.5). The typed spelling is always looked up first; then its other spellings
+ * are looked up in the cache, and only the ones that are real entries are shown, so Steuer, neue and Wasser are never rewritten.
+ * When both spellings are real words (Masse and Maße) both are returned, so the app never silently corrects the learner. When nothing
+ * is cached, Claude is told the learner may be using stand-ins and returns the real spelling; the typed form is stored to point to it.
  */
 export async function resolveSearch(word: string, deps: SearchDeps): Promise<ResolvedSearch> {
-  const cached = await deps.findCached(word.toLowerCase());
-  const fromCache = () => ({ entries: sortEntries(cached.map((match) => match.entry), word), fromCache: true });
-  if (cached.length > 0 && cached.every((match) => match.fullySearched)) return fromCache();
+  const exact = await deps.findCached(word.toLowerCase());
+  const spellings = alternativeSpellings(word);
+  const others: CachedMatch[] = spellings.length
+    ? deps.findCachedMany
+      ? await deps.findCachedMany(spellings)
+      : (await Promise.all(spellings.map((spelling) => deps.findCached(spelling)))).flat()
+    : [];
+  const fromCache = (matches: CachedMatch[]) => ({ entries: sortEntries(uniqueEntries(matches), word), fromCache: true });
 
-  const list = await deps.askClaude(word);
+  if (exact.length > 0 && exact.every((match) => match.fullySearched)) return fromCache([...exact, ...others]);
+  // Nothing under the typed spelling, but its umlaut spelling is a known word ("Muenchen" for München): no Claude call needed.
+  if (exact.length === 0 && others.length > 0 && others.every((match) => match.fullySearched)) return fromCache(others);
+
+  const list = await deps.askClaude(word, { mayUseStandIns: mayUseStandIns(word) });
   const results: SearchResult[] = list.isGermanWord
     ? list.entries
         .filter((entry) => entry.lemma.trim())
@@ -89,7 +114,8 @@ export async function resolveSearch(word: string, deps: SearchDeps): Promise<Res
 
   if (results.length === 0) {
     // Claude found nothing, but earlier lookups did: trust those rather than saying it is not German.
-    return cached.length > 0 ? fromCache() : { notGerman: true };
+    const known = [...exact, ...others];
+    return known.length > 0 ? fromCache(known) : { notGerman: true };
   }
 
   const entries = await deps.store(results, word);

@@ -191,7 +191,8 @@
           "id": "a1-03.q1",
           "q": "Write 14 in German.",
           "accept": ["vierzehn"],
-          "why": "vierzehn"
+          "why": "vierzehn (vier + zehn)",
+          "explain": "The teens (13 to 19) are built as ones + zehn: vier + zehn gives vierzehn. Watch the 6 and 7: sechzehn and siebzehn lose letters (no extra s, no -en)."
         },
         {
           "kind": "listen",
@@ -208,7 +209,9 @@
             "40"
           ],
           "answer": 1,
-          "why": "vierzehn is 14: vier plus zehn."
+          "why": "vierzehn is 14: vier plus zehn.",
+          "explain": "In vierzehn you hear vier first and then zehn, with the stress on the first part. Four is vier (a long i), forty is vierzig. The ending -zehn means teen, -zig means tens, so that tells you 14 and not 40.",
+          "whyNot": ["Four on its own would be just vier. This word has -zehn at the end, so it is a teen.","","Forty is vierzig. The ending is -zig, not -zehn, so you would hear a short i at the end."]
         },
         {
           "kind": "choice",
@@ -216,14 +219,17 @@
           "q": "On the phone, how might a German say 2?",
           "options": ["zwo", "drei", "eins", "zwölf"],
           "answer": 0,
-          "why": "zwo. It can't be mistaken for drei."
+          "why": "zwo. It can't be mistaken for drei.",
+          "explain": "On the phone zwei and drei sound very alike, so many Germans say zwo for 2. Nobody confuses zwo with drei, and it also saves the other person from asking you to repeat yourself.",
+          "whyNot": ["","Drei is 3. It is the number zwei is mixed up with, which is the reason zwo exists.","Eins is 1. It does not sound like 2.","Zwölf is 12. It looks like 2 but is a different number."]
         },
         {
           "kind": "typed",
           "id": "a1-03.q4",
           "q": "Write this number in German words, digit by digit: 01763",
           "accept": ["null, eins, sieben, sechs, drei", "null eins sieben sechs drei", "null,eins,sieben,sechs,drei"],
-          "why": "null, eins, sieben, sechs, drei"
+          "why": "null, eins, sieben, sechs, drei",
+          "explain": "Zero is null, 1 is eins, 7 is sieben, 6 is sechs, 3 is drei. In a phone number you read each digit as its own number. Commas are only to keep the words apart in the answer box, so you do not need to say them aloud."
         },
         {
           "kind": "listen",
@@ -240,7 +246,9 @@
             "0716"
           ],
           "answer": 0,
-          "why": "Null, eins, sieben, sechs is 0 1 7 6, digit by digit."
+          "why": "Null, eins, sieben, sechs is 0 1 7 6, digit by digit.",
+          "explain": "Listen to the order. Null, eins, sieben, sechs gives 0-1-7-6. The two numbers that cause the trouble are sechs and sieben, which both start with s. Sieben has two syllables, sechs has one.",
+          "whyNot": ["","That would be null, eins, sechs, sieben. The audio put sieben before sechs.","That would be null, sieben, eins, sechs. The audio started with null, eins."]
         },
         {
           "kind": "choice",
@@ -248,14 +256,17 @@
           "q": "Ich habe ___ Bruder. (one)",
           "options": ["eins", "ein"],
           "answer": 1,
-          "why": "ein. Before a noun, eins becomes ein."
+          "why": "ein. Before a noun, eins becomes ein.",
+          "explain": "Eins is the number you count with. In front of a noun it turns into the article ein (masculine and neuter) or eine (feminine): ein Bruder, eine Schwester. Same as English 'one' becoming 'a'.",
+          "whyNot": ["Eins is for counting alone, as in 'one, two, three'. Before a noun it changes.",""]
         },
         {
           "kind": "typed",
           "id": "a1-03.q7",
           "q": "What is 12 in German?",
           "accept": ["zwölf", "zwoelf"],
-          "why": "zwölf"
+          "why": "zwölf (or zwoelf)",
+          "explain": "Zwölf is one of the two numbers (11 and 12) that do not follow the 'ones + zehn' pattern: elf and zwölf are their own words. The pattern starts at 13 with dreizehn."
         },
         {
           "kind": "choice",
@@ -263,7 +274,9 @@
           "q": "Which number sounds like \"fear\"?",
           "options": ["vier", "fünf", "drei", "neun"],
           "answer": 0,
-          "why": "vier (4)"
+          "why": "vier (4)",
+          "explain": "Vier sounds like English 'fear', which is a handy memory trick. Fünf has an umlaut and sounds like 'fuenf', drei like 'dry', and neun like 'noyn'.",
+          "whyNot": ["","Fünf is 5. It sounds like 'fewnf', with a rounded vowel.","Drei is 3. It sounds like 'dry'.","Neun is 9. It sounds like 'noyn'."]
         }
       ]
     }

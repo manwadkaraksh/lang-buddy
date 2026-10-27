@@ -60,7 +60,7 @@ async function spendQuizAllowance(supabase: Supabase, userId: string): Promise<v
  * - Mixed ("Quiz me"): a mix of question kinds from the saved words.
  * - Articles or Plurals: only that kind of question from the saved nouns. No Claude call.
  * - Verbs, Cases, Word order, or one note: fill-in-the-blanks from the notes' conjugation tables (no Claude) and
- *   example sentences (one Claude call, which uses one of the hourly quizzes).
+ *   a topic quiz written about the notes' rules (one Claude call, which uses one of the hourly quizzes).
  */
 export async function startQuiz(input: unknown = MIXED_TARGET): Promise<StartQuizResult> {
   const target = quizTargetSchema.safeParse(input);
@@ -92,14 +92,14 @@ export async function startQuiz(input: unknown = MIXED_TARGET): Promise<StartQui
         notes = notesForTopic(unlockedNotes(await getAllNotes(supabase), completed), target.data.topic as NoteTopic);
       }
 
-      // Example-sentence quizzes need Claude; while it rests, say so rather than fail quietly.
+      // Topic quizzes need Claude; while it rests, say so rather than fail quietly.
       if ((await checkClaudeBudget()) !== "ok") return { ok: false, reason: "resting" };
       const quiz = await buildNoteQuiz({
         notes,
         count: QUIZ_LENGTH,
-        writeSentences: async (candidates) => {
+        writeQuestions: async (plan) => {
           await spendQuizAllowance(supabase, user.id);
-          return writeNoteQuiz({ candidates, level });
+          return writeNoteQuiz({ plan, level });
         },
       });
       const needed = target.data.kind === "note" ? 1 : MIN_TOPIC_QUESTIONS;

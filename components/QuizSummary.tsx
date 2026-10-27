@@ -155,8 +155,8 @@ export function QuizSummary({
                       <li key={questionKey(question)} className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                         {question.kind === "note_blank" ? (
                           <>
-                            <span lang="de" className="text-german font-semibold">
-                              {question.sentence.replace(BLANK_MARK, question.answer)}
+                            <span lang={question.optionsAre === "en" ? undefined : "de"} className="text-german font-semibold">
+                              {question.format && question.format !== "gap" ? `${question.german ?? question.prompt}: ${question.answer}` : question.sentence.replace(BLANK_MARK, question.answer)}
                             </span>
                             <span className="text-sm text-ink-2">From the note: {question.noteTitle}</span>
                           </>

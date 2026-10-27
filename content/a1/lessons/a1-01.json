@@ -215,7 +215,9 @@
           "q": "It's 9 am. You walk into a bakery. What do you say?",
           "options": ["Guten Morgen!", "Guten Abend!", "Gute Nacht!", "Servus!"],
           "answer": 0,
-          "why": "Guten Morgen! (or just Morgen!). Before 11 am, the morning greeting wins."
+          "why": "Guten Morgen! (or just Morgen!). Before 11 am, the morning greeting wins.",
+          "explain": "Germans pick the greeting by time of day: Guten Morgen until about 11, Guten Tag through the day, Guten Abend from about 6 pm. Servus is friendly and regional (south), so it is the odd one out for a bakery in a new town.",
+          "whyNot": ["","Guten Abend is for the evening, from about 6 pm. At 9 am it would sound like you are a day behind.","Gute Nacht is only a goodbye before sleep. You never use it to say hello.","Servus is a casual greeting from Bavaria and Austria. It is friendly but not the safe default, and it is not what the question asks for at a shop counter."]
         },
         {
           "kind": "choice",
@@ -223,7 +225,9 @@
           "q": "It's 8 pm and you arrive at a dinner party. Guten Abend or Gute Nacht?",
           "options": ["Guten Abend", "Gute Nacht"],
           "answer": 0,
-          "why": "Guten Abend. Gute Nacht is only for going to bed."
+          "why": "Guten Abend. Gute Nacht is only for going to bed.",
+          "explain": "Guten Abend is how you greet people in the evening, on arrival or at the start of a conversation. Gute Nacht is a wish, like 'sleep well', and you only say it when somebody is going to bed or you are.",
+          "whyNot": ["","Gute Nacht means 'good night' and ends the day. Saying it as you walk in sounds like you are leaving."]
         },
         {
           "kind": "listen",
@@ -240,7 +244,9 @@
             "Gute Nacht!"
           ],
           "answer": 1,
-          "why": "Guten Abend, the greeting from about 6 pm, when you arrive somewhere."
+          "why": "Guten Abend, the greeting from about 6 pm, when you arrive somewhere.",
+          "explain": "Listen for the ending of the second word: Morgen, Abend, Nacht. Abend has the a at the start and a soft d in the middle. All three greetings start with Guten or Gute, so the second word is what you listen for.",
+          "whyNot": ["Guten Morgen starts with a long m sound. The audio began with an open a.","","Gute Nacht ends with a hard 'ch' and 'acht', and it is the one to say before bed. The audio was a greeting."]
         },
         {
           "kind": "choice",
@@ -248,14 +254,17 @@
           "q": "Your colleague from Munich says Servus as she leaves. Is she saying hello or goodbye?",
           "options": ["Hello", "Goodbye"],
           "answer": 1,
-          "why": "Goodbye. Servus works both ways; context tells you which."
+          "why": "Goodbye. Servus works both ways; context tells you which.",
+          "explain": "Servus is the Bavarian and Austrian word that does both jobs, like 'ciao' in Italian. If someone says it as they walk in, it is hello; as they leave, it is goodbye. Here she is leaving, so it is goodbye.",
+          "whyNot": ["It can mean hello, but she says it as she leaves. Context decides: leaving means goodbye.",""]
         },
         {
           "kind": "typed",
           "id": "a1-01.q5",
           "q": "Fill the gap: Bis ___! (see you tomorrow)",
           "accept": ["morgen", "Bis morgen"],
-          "why": "Bis morgen!"
+          "why": "Bis morgen!",
+          "explain": "Bis means 'until' and morgen means 'tomorrow', so Bis morgen is 'until tomorrow'. The same pattern works for other times: Bis gleich (see you in a moment), Bis später (see you later), Bis bald (see you soon)."
         },
         {
           "kind": "choice",
@@ -263,7 +272,9 @@
           "q": "You're in Hamburg at 11 pm and a stranger says Moin. Is that strange?",
           "options": ["Yes, Moin is only a morning greeting", "No, Moin is used at any hour in the north"],
           "answer": 1,
-          "why": "Not strange. Moin is used at any hour in the north."
+          "why": "Not strange. Moin is used at any hour in the north.",
+          "explain": "Moin comes from the north coast (Hamburg, Bremen, Kiel). It sounds like a morning greeting but people use it all day and night. It is short and friendly. Moin moin is the same thing, a little warmer.",
+          "whyNot": ["People often think it comes from Morgen, so it must be morning only. In the north it has become an all-day hello.",""]
         },
         {
           "kind": "listen",
@@ -280,14 +291,17 @@
             "Thanks!"
           ],
           "answer": 1,
-          "why": "Tschüss is the everyday goodbye."
+          "why": "Tschüss is the everyday goodbye.",
+          "explain": "Tschüss is the everyday goodbye with friends, colleagues and in shops. The 'tsch' at the start is the sound in 'church'. With strangers you can also say Auf Wiedersehen, which is more formal.",
+          "whyNot": ["Hello would be Hallo or Guten Tag. Tschüss starts with a 'ch' sound, which is the clue that it is a goodbye.","","Thanks is Danke. It starts with a d and has two syllables."]
         },
         {
           "kind": "typed",
           "id": "a1-01.q8",
           "q": "You leave a shop. Say \"Have a nice day!\" in German.",
           "accept": ["Schönen Tag noch!", "Schönen Tag noch", "Schönen Tag!", "Schönen Tag"],
-          "why": "Schönen Tag noch!"
+          "why": "Schönen Tag noch! (Schönen Tag! also works.)",
+          "explain": "Schönen Tag noch! literally means 'a nice day still', which is why noch is there: you are wishing someone a nice rest of the day. It is the polite thing to say when you leave a shop. Schönen Tag! on its own works too."
         }
       ]
     }

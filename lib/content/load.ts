@@ -186,14 +186,15 @@ function seededRandom(seed: string): () => number {
  * option first, so without this the learner could win by always picking the first. Seeded by the id, so an order never changes
  * between visits (saved answers are option positions).
  */
-function shuffleChoice<T extends { id: string; options: string[]; answer: number }>(item: T): T {
+function shuffleChoice<T extends { id: string; options: string[]; answer: number; whyNot?: string[] }>(item: T): T {
   const random = seededRandom(item.id);
   const order = item.options.map((_, index) => index);
   for (let i = order.length - 1; i > 0; i--) {
     const j = Math.floor(random() * (i + 1));
     [order[i], order[j]] = [order[j], order[i]];
   }
-  return { ...item, options: order.map((index) => item.options[index]), answer: order.indexOf(item.answer) };
+  const whyNot = item.whyNot?.length === item.options.length ? order.map((index) => item.whyNot![index]) : item.whyNot;
+  return { ...item, options: order.map((index) => item.options[index]), answer: order.indexOf(item.answer), whyNot };
 }
 
 function mixAnswerPositions(lesson: Lesson): Lesson {

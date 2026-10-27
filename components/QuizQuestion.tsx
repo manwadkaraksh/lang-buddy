@@ -20,6 +20,18 @@ const KIND_LABEL: Record<Question["kind"], string> = {
   plural: "Plural",
 };
 
+const NOTE_FORMAT_LABEL = {
+  gap: "Fill in the blank",
+  situation: "What do you say?",
+  translate: "In German",
+  mistake: "Spot the right one",
+  meaning: "Meaning",
+} as const;
+
+function labelFor(question: Question): string {
+  return question.kind === "note_blank" ? NOTE_FORMAT_LABEL[question.format ?? "gap"] : KIND_LABEL[question.kind];
+}
+
 /** A German sentence with a visible gap where the answer goes. */
 function BlankSentence({ sentence }: { sentence: string }) {
   const [before, after] = sentence.split(BLANK_MARK);
@@ -67,8 +79,21 @@ function Prompt({ question }: { question: Question }) {
         </>
       );
     case "blank":
-    case "note_blank":
       return <BlankSentence sentence={question.sentence} />;
+    case "note_blank":
+      // A gap in a new sentence, or an English question (with the German phrase under it for "meaning").
+      return question.format && question.format !== "gap" ? (
+        <>
+          {question.prompt}
+          {question.german && (
+            <span lang="de" className="mt-2 block font-german">
+              {question.german}
+            </span>
+          )}
+        </>
+      ) : (
+        <BlankSentence sentence={question.sentence} />
+      );
   }
 }
 
@@ -76,7 +101,7 @@ function Prompt({ question }: { question: Question }) {
 function hintFor(question: Question): string | null {
   if (question.kind === "article" || question.kind === "plural") return question.english;
   if (question.kind === "blank") return `The missing word is a form of ${question.lemma} (${question.english}).`;
-  if (question.kind === "note_blank") return question.hint;
+  if (question.kind === "note_blank") return question.hint || null;
   return null;
 }
 
@@ -90,7 +115,7 @@ function OptionButtons({
   onAnswer: (given: string) => void;
 }) {
   const isDone = given !== null;
-  const isGerman = question.kind !== "meaning";
+  const isGerman = question.kind !== "meaning" && !(question.kind === "note_blank" && question.optionsAre === "en");
   return (
     <div className={cn("grid gap-3", question.kind === "article" ? "grid-cols-3" : "grid-cols-1 sm:grid-cols-2")}>
       {question.options.map((option, index) => {
@@ -205,7 +230,7 @@ export function QuizQuestion({
   return (
     <div className="space-y-5">
       <div className="space-y-2">
-        <p className={LABEL_CLASS}>{KIND_LABEL[question.kind]}</p>
+        <p className={LABEL_CLASS}>{labelFor(question)}</p>
         <h2 id="quiz-question" ref={headingRef} tabIndex={-1} className="text-title outline-none">
           <Prompt question={question} />
         </h2>

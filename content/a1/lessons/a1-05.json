@@ -181,7 +181,9 @@
           "q": "How do Germans say the letter J?",
           "options": ["yot", "jay", "jee", "hah"],
           "answer": 0,
-          "why": "\"yot\""
+          "why": "\"yot\"",
+          "explain": "German J is not like English J. It sounds like the English y in 'yes', and the letter name is yot. That is why Jan is said 'yan'.",
+          "whyNot": ["","Jay is how English names the letter. Germans say yot.","Jee is a mix of English and French. It is not the German name.","Hah is the letter H."]
         },
         {
           "kind": "choice",
@@ -189,35 +191,41 @@
           "q": "And W?",
           "options": ["vay", "double-u", "fow", "vee"],
           "answer": 0,
-          "why": "\"vay\""
+          "why": "\"vay\"",
+          "explain": "German W sounds like English V, and its name is vay. So Wasser is said 'vasser'. The German letter V is called fow, and sounds like an English F.",
+          "whyNot": ["","Double-u is English. Germans do not say it that way.","Fow is the letter V. It sounds like an F, which is easy to confuse with W.","Vee is the English name for V. The German W sounds like it, but its name is vay."]
         },
         {
           "kind": "typed",
           "id": "a1-05.q3",
           "q": "Write how Germans say each letter of ZOE: Z, O, E.",
           "accept": ["tset, oh, ay", "tset oh ay", "tset,oh,ay"],
-          "why": "Z is \"tset\", O is \"oh\", E is \"ay\": \"tset, oh, ay\""
+          "why": "Z is \"tset\", O is \"oh\", E is \"ay\": tset, oh, ay",
+          "explain": "Z is tset (the 'ts' sound as in 'cats'), O is oh, and E is ay (as in 'say'). When you spell a name aloud you say each letter on its own, so ZOE is tset, oh, ay."
         },
         {
           "kind": "typed",
           "id": "a1-05.q4",
           "q": "How do you say \"double L\"?",
           "accept": ["Doppel-L", "Doppel L"],
-          "why": "Doppel-L"
+          "why": "Doppel-L",
+          "explain": "Doppel means 'double', so a double letter is Doppel-L, Doppel-S, Doppel-T. It is common on the phone, for names such as Müller or Schmitt, because it stops people from missing a letter."
         },
         {
           "kind": "typed",
           "id": "a1-05.q5",
           "q": "What do you say for @ in an email address?",
           "accept": ["ät"],
-          "why": "ät"
+          "why": "ät",
+          "explain": "The @ sign is said ät, because it sounds like the English 'at'. A dot in an address is Punkt. So 'anna@mail.de' is 'anna ät mail punkt de'."
         },
         {
           "kind": "typed",
           "id": "a1-05.q6",
           "q": "Müller without umlauts is ...?",
           "accept": ["Mueller"],
-          "why": "Mueller"
+          "why": "Mueller (ü becomes ue)",
+          "explain": "ä, ö and ü can be written ae, oe and ue when you cannot type the umlaut, so Müller becomes Mueller. Official forms and email addresses often need this form."
         },
         {
           "kind": "listen",
@@ -234,7 +242,9 @@
             "P"
           ],
           "answer": 0,
-          "why": "B wie Berta: the letter B, as in Berta."
+          "why": "B wie Berta: the letter B, as in Berta.",
+          "explain": "When Germans spell a name on the phone they often add a name for each letter: B wie Berta. It helps because B, D and P sound so alike. The word after 'wie' starts with the letter, so Berta starts with a B.",
+          "whyNot": ["","D would be D wie Dora. The name here is Berta, which starts with B.","P would be P wie Paula. Berta does not start with P."]
         },
         {
           "kind": "listen",
@@ -251,7 +261,9 @@
             "Double T"
           ],
           "answer": 0,
-          "why": "Doppel-L is a double L."
+          "why": "Doppel-L is a double L.",
+          "explain": "Doppel-L is 'double L'. The second part tells you the letter: L is pronounced 'el'. The letters O and T would sound like oh and tay.",
+          "whyNot": ["","Double O would be Doppel-O, ending with an 'oh' sound.","Double T would be Doppel-T, ending with a 'tay' sound."]
         }
       ]
     }

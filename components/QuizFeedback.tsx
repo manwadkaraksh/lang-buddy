@@ -13,6 +13,13 @@ const LABEL = "text-label uppercase text-ink-2";
 
 /** The right answer, written out the way the learner should remember it. */
 function CorrectAnswer({ question }: { question: QuizQuestion }) {
+  if (question.kind === "note_blank" && question.format && question.format !== "gap") {
+    return (
+      <p lang={question.optionsAre === "en" ? undefined : "de"} className="font-german text-german font-bold">
+        {question.answer}
+      </p>
+    );
+  }
   if (question.kind === "blank" || question.kind === "note_blank") {
     const [before, after] = question.sentence.split(BLANK_MARK);
     return (
@@ -122,6 +129,12 @@ export function QuizFeedback({
             </p>
           )}
           <p>{question.explanation}</p>
+          {!isCorrect && given && question.optionNotes?.[given] && (
+            <div className="space-y-1">
+              <p className={LABEL}>Why not &ldquo;{given}&rdquo;</p>
+              <p>{question.optionNotes[given]}</p>
+            </div>
+          )}
           <Button ref={continueRef} type="button" className="w-full" onClick={onContinue}>
             {isLast ? "See results" : "Continue"}
           </Button>

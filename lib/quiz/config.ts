@@ -12,8 +12,8 @@ export const MAX_TABLE_QUESTIONS_PER_NOTE = 4;
 export const QUIZZES_PER_HOUR = 10;
 /** Wrong options on a multiple-choice question. */
 export const WRONG_OPTIONS = 3;
-/** Longest explanation we show; a longer one is replaced by a plain one. */
-export const MAX_EXPLANATION_CHARS = 240;
+/** Longest explanation we show (two or three sentences); a longer one is replaced by a plain one. */
+export const MAX_EXPLANATION_CHARS = 520;
 
 /** The kinds of question built from the learner's saved words. */
 export const WORD_QUESTION_TYPES = ["meaning", "article", "blank", "plural"] as const;
@@ -22,3 +22,6 @@ export type WordQuestionType = (typeof WORD_QUESTION_TYPES)[number];
 /** Every kind of question: the word ones, and a fill-in-the-blank taken from a note. */
 export const QUESTION_TYPES = [...WORD_QUESTION_TYPES, "note_blank"] as const;
 export type QuestionType = (typeof QUESTION_TYPES)[number];
+
+/** Longest note for one wrong option (a single sentence). */
+export const MAX_OPTION_NOTE_CHARS = 200;

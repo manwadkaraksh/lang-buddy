@@ -6,6 +6,8 @@ type Common = {
   topic: NoteTopic;
   /** Shown in the feedback sheet after the answer. */
   explanation: string;
+  /** Why a wrong option is wrong, by option text. Shown when the learner picks that option. */
+  optionNotes?: Record<string, string>;
 };
 
 /** What a word question is about, for the picture of the word (article pill, English hint). */
@@ -39,19 +41,33 @@ export type PluralQuestion = WordFace & {
   answer: string;
 };
 
+/** The ways a topic question can test a note's rule: a gap in a new sentence, or one of the other formats. */
+export const NOTE_QUESTION_FORMATS = ["gap", "situation", "translate", "mistake", "meaning"] as const;
+export type NoteQuestionFormat = (typeof NOTE_QUESTION_FORMATS)[number];
+
 /**
- * A fill-in-the-blank taken from a note: its example sentence, or a cell of its conjugation table. The right
- * answer is always text from the note itself. Its topic is the note's topic.
+ * A question about a note's topic. Mostly written by Claude about the note's rule (a gap in a new sentence, what to say in a
+ * situation, the German for an English phrase, the correct sentence of four, what a German phrase means); a conjugation table
+ * gives plain gap questions in code. Its topic is the note's topic.
  */
 export type NoteBlankQuestion = Common & {
   kind: "note_blank";
   noteId: string;
   noteTitle: string;
+  /** The German sentence with the gap for `gap`; for the other formats the prompt, which keeps the question's identity. */
   sentence: string;
-  /** The English of the example sentence, or "Present of gehen" for a table cell. */
+  /** The English of the sentence, or "Present of gehen" for a table cell. */
   hint: string;
   options: string[];
   answer: string;
+  /** Absent means `gap`. */
+  format?: NoteQuestionFormat;
+  /** The English question, for the formats other than `gap`. */
+  prompt?: string;
+  /** A German line under the prompt (the phrase to explain), for the formats that have one. */
+  german?: string;
+  /** Whether the options are English (the meaning format) or German. */
+  optionsAre?: "en" | "de";
 };
 
 export type WordQuestion = MeaningQuestion | ArticleQuestion | BlankQuestion | PluralQuestion;

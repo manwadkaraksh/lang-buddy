@@ -1,5 +1,5 @@
 import { NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
-import { MAX_EXPLANATION_CHARS, WRONG_OPTIONS, type WordQuestionType } from "@/lib/quiz/config";
+import { MAX_EXPLANATION_CHARS, MAX_OPTION_NOTE_CHARS, WRONG_OPTIONS, type WordQuestionType } from "@/lib/quiz/config";
 import { BLANK_MARK, type QuizQuestion } from "@/lib/quiz/types";
 import { normalizeForSearch } from "@/lib/words/list";
 import type { SavedWord } from "@/lib/words/snapshot";
@@ -17,6 +17,8 @@ export type ClaudeQuestion = {
   /** Blank only: the form of the word that fills the gap. */
   answer: string | null;
   wrongOptions: string[];
+  /** One sentence for each wrong option, in order, saying why it is wrong. */
+  wrongNotes?: string[];
   explanation: string;
   topic: NoteTopic | null;
 };
@@ -85,6 +87,17 @@ export function cleanWrongOptions(options: string[], answer: string): string[] {
   return result;
 }
 
+/** Claude's notes on why each wrong option is wrong, kept by option text, and only for options that are actually shown. */
+export function optionNotesFor(wrongOptions: string[], wrongNotes: string[] | undefined, shown: string[]): Record<string, string> | undefined {
+  const notes: Record<string, string> = {};
+  wrongOptions.forEach((option, index) => {
+    const text = (wrongNotes?.[index] ?? "").trim();
+    const key = option.trim();
+    if (text && text.length <= MAX_OPTION_NOTE_CHARS && shown.includes(key)) notes[key] = text;
+  });
+  return Object.keys(notes).length > 0 ? notes : undefined;
+}
+
 export function explanationOr(text: string | undefined, fallback: string): string {
   const clean = (text ?? "").trim();
   return clean && clean.length <= MAX_EXPLANATION_CHARS ? clean : fallback;
@@ -122,6 +135,7 @@ function meaningQuestion(
     options: shuffle([word.english, ...wrong], random),
     answer: word.english,
     explanation: explanationOr(claude?.explanation, `${displayWord(word)} means "${word.english}".`),
+    optionNotes: optionNotesFor(claude?.wrongOptions ?? [], claude?.wrongNotes, wrong),
   };
 }
 
@@ -149,6 +163,7 @@ function blankQuestion(id: string, word: SavedWord, claude: ClaudeQuestion | und
     options: shuffle([answer, ...wrong], random),
     answer,
     explanation: explanationOr(claude.explanation, `${sentence.replace(BLANK_MARK, answer)}`),
+    optionNotes: optionNotesFor(claude.wrongOptions, claude.wrongNotes, wrong),
   };
 }
 

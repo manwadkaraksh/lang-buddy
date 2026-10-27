@@ -181,7 +181,8 @@
           "id": "a1-04.q1",
           "q": "Write 47 in German.",
           "accept": ["siebenundvierzig"],
-          "why": "siebenundvierzig"
+          "why": "siebenundvierzig (7 + und + 40)",
+          "explain": "From 21 on German says the ones first: 47 is sieben (7) und (and) vierzig (40), written as one word. Say it from left to right as you read the digits backwards: 7 then 4."
         },
         {
           "kind": "listen",
@@ -198,7 +199,9 @@
             "32 euros"
           ],
           "answer": 1,
-          "why": "Dreiundzwanzig is 23: drei and zwanzig, with the ones first."
+          "why": "Dreiundzwanzig is 23: drei and zwanzig, with the ones first.",
+          "explain": "Dreiundzwanzig: drei (3) und zwanzig (20). You hear the 3 first, but the number is 23. The same trick works for every number from 21 to 99.",
+          "whyNot": ["13 would be dreizehn. This word has 'und' and zwanzig in it.","","32 is zweiunddreißig, with the 2 first. Here the first part is drei."]
         },
         {
           "kind": "choice",
@@ -206,14 +209,17 @@
           "q": "Spot the mistake: dreizig",
           "options": ["It should be dreißig.", "It should be dreisig.", "It should be dreizich.", "There is no mistake."],
           "answer": 0,
-          "why": "It should be dreißig."
+          "why": "It should be dreißig.",
+          "explain": "30 is dreißig, not dreizig. It is the only tens number with ß: after 20 (zwanzig), 30 is the odd one, then vierzig, fünfzig, sechzig and siebzig end in -zig as expected.",
+          "whyNot": ["","Dreisig does not exist. The sound is s, but it is written with ß.","Dreizich is not a German word. The ending is -ßig.","There is a mistake: dreizig is not a number. The right word is dreißig."]
         },
         {
           "kind": "typed",
           "id": "a1-04.q4",
-          "q": "Say 5,90 € in German.",
+          "q": "Write 5,90 € in German words.",
           "accept": ["fünf Euro neunzig"],
-          "why": "fünf Euro neunzig"
+          "why": "fünf Euro neunzig",
+          "explain": "A price is said in words: euros first, then cents. 5,90 € is fünf Euro neunzig. Note that the comma is a decimal comma, and that you do not say 'Cent' at the end when the number is spoken casually."
         },
         {
           "kind": "listen",
@@ -230,28 +236,33 @@
             "77"
           ],
           "answer": 1,
-          "why": "siebenundvierzig is 47: sieben (7) and vierzig (40), the ones first."
+          "why": "siebenundvierzig is 47: sieben (7) and vierzig (40), the ones first.",
+          "explain": "In siebenundvierzig the first thing you hear is sieben (7), then vierzig (40). The digits are therefore 4-7, not 7-4. This is the number trap in German, so it pays to listen for -zig and read backwards.",
+          "whyNot": ["74 is vierundsiebzig. There you hear vier first.","","77 is siebenundsiebzig. The second part here is vierzig, not siebzig."]
         },
         {
           "kind": "typed",
           "id": "a1-04.q6",
           "q": "Ask \"How much is the vase?\"",
           "accept": ["Was kostet die Vase?"],
-          "why": "Was kostet die Vase?"
+          "why": "Was kostet die Vase?",
+          "explain": "Was kostet ...? is 'what does ... cost?'. Kostet is the er/sie/es form of kosten. Use die with Vase, because Vase is feminine. For more than one thing it becomes Was kosten die Vasen?"
         },
         {
           "kind": "typed",
           "id": "a1-04.q7",
           "q": "What is 70 in German?",
           "accept": ["siebzig"],
-          "why": "siebzig"
+          "why": "siebzig",
+          "explain": "70 is siebzig, not siebenzig. The -en of sieben falls away before -zig, in the same way sechzig loses the s of sechs. So watch the pair: sechzehn, siebzehn, sechzig, siebzig."
         },
         {
           "kind": "typed",
           "id": "a1-04.q8",
           "q": "You hear neunundfünfzig. Write the number.",
           "accept": ["59"],
-          "why": "59"
+          "why": "59 (neun + und + fünfzig)",
+          "explain": "Neunundfünfzig: neun (9) und fünfzig (50). The ones come first, so write the 5 before the 9 and not after it: 59. Reading the number slowly from the end of the word usually helps."
         }
       ]
     }

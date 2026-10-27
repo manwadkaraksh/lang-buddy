@@ -2,10 +2,11 @@ import { describe, expect, it } from "vitest";
 import { buildNoteQuiz, QuizRateLimitedError } from "@/lib/quiz/build-note-quiz";
 import {
   blankOut,
-  buildSentenceQuestions,
+  buildTopicQuestions,
   isNoteQuizzable,
   parseConjugationTable,
-  pickSentences,
+  planTopicNotes,
+  type ClaudeTopicQuestion,
   describePronoun,
   tableQuestions,
 } from "@/lib/quiz/note-questions";
@@ -143,33 +144,61 @@ describe("blankOut", () => {
   });
 });
 
-describe("pickSentences and buildSentenceQuestions", () => {
-  it("takes turns across the notes", () => {
+describe("planTopicNotes and buildTopicQuestions", () => {
+  const written = (overrides: Partial<ClaudeTopicQuestion> = {}): ClaudeTopicQuestion => ({
+    noteIndex: 0,
+    format: "gap",
+    prompt: "Fill the gap",
+    german: null,
+    sentence: "Wir sehen den Lehrer.",
+    english: "We see the teacher.",
+    answer: "den",
+    wrongOptions: ["dem", "der", "das"],
+    wrongNotes: ["dem is dative.", "der is nominative.", "das is neuter."],
+    explanation: "Lehrer is masculine, and the object takes den.",
+    ...overrides,
+  });
+
+  it("shares the questions out among the notes", () => {
     const first = accusative();
     const second = note({ examples: [{ german: "Er hilft dem Mann.", english: "He helps the man." }] });
-    const picked = pickSentences([first, second], 2, () => 0.5);
-    expect(picked.map((candidate) => candidate.note.id).sort()).toEqual([first.id, second.id].sort());
+    const plan = planTopicNotes([first, second], 5, () => 0.5);
+    expect(plan.map((entry) => entry.wanted).sort()).toEqual([2, 3]);
+    expect(plan.map((entry) => entry.index).sort()).toEqual([0, 1]);
   });
 
-  it("builds a question only when the answer is a word of the sentence", () => {
-    const candidates = pickSentences([accusative()], 2, () => 0.5);
-    const good = candidates[0];
-    const claude = [
-      { id: good.id, answer: good.german.includes("den") ? "den" : "einen", wrongOptions: ["dem", "der", "das", "den "], explanation: "Masculine accusative." },
-      { id: candidates[1].id, answer: "nonsense", wrongOptions: ["a", "b", "c"], explanation: "x" },
-    ];
-    const questions = buildSentenceQuestions(candidates, claude, () => 0.5);
-    expect(questions).toHaveLength(1);
-    expect(questions[0].sentence).toContain("___");
-    expect(questions[0].options).toContain(questions[0].answer);
-    expect(questions[0].topic).toBe("Cases");
-    expect(questions[0].hint).toBe(good.english);
+  it("builds a gap question from a new sentence and keeps the note on each wrong option", () => {
+    const plan = planTopicNotes([accusative()], 3, () => 0.5);
+    const [question] = buildTopicQuestions(plan, [written()], () => 0.5);
+    expect(question.sentence).toBe("Wir sehen ___ Lehrer.");
+    expect(question.answer).toBe("den");
+    expect(question.options).toHaveLength(4);
+    expect(question.optionNotes?.dem).toBe("dem is dative.");
+    expect(question.topic).toBe("Cases");
   });
 
-  it("drops a question with too few usable wrong options", () => {
-    const [candidate] = pickSentences([accusative()], 1, () => 0.5);
-    const answer = candidate.german.includes("den") ? "den" : "einen";
-    expect(buildSentenceQuestions([candidate], [{ id: 0, answer, wrongOptions: [answer, "dem"], explanation: "x" }])).toEqual([]);
+  it("drops a gap sentence that is one of the note's own examples", () => {
+    const plan = planTopicNotes([accusative()], 3, () => 0.5);
+    expect(buildTopicQuestions(plan, [written({ sentence: "Ich sehe den Mann.", answer: "den" })])).toEqual([]);
+  });
+
+  it("drops a gap whose answer is not a single whole word of the sentence", () => {
+    const plan = planTopicNotes([accusative()], 3, () => 0.5);
+    expect(buildTopicQuestions(plan, [written({ answer: "dem" })])).toEqual([]);
+  });
+
+  it("builds a situation question with no gap and drops one with too few wrong options", () => {
+    const plan = planTopicNotes([accusative()], 3, () => 0.5);
+    const situation = written({ format: "situation", prompt: "It is your friend's birthday. What do you say?", sentence: null, english: null, answer: "Alles Gute zum Geburtstag!", wrongOptions: ["Gute Nacht!", "Gute Besserung!", "Viel Glück!"], wrongNotes: ["", "", ""] });
+    const [question] = buildTopicQuestions(plan, [situation, written({ format: "translate", prompt: "x", wrongOptions: ["a"] })], () => 0.5);
+    expect(question.prompt).toBe("It is your friend's birthday. What do you say?");
+    expect(question.format).toBe("situation");
+    expect(question.optionNotes).toBeUndefined();
+  });
+
+  it("drops a question for a note that was not asked about", () => {
+    const plan = planTopicNotes([accusative()], 3, () => 0.5);
+    expect(buildTopicQuestions(plan, [written({ noteIndex: 7 })])).toEqual([]);
   });
 });
 
@@ -181,7 +210,7 @@ describe("buildNoteQuiz", () => {
     const quiz = await buildNoteQuiz({
       notes: [conjugation()],
       count: 10,
-      writeSentences: async () => {
+      writeQuestions: async () => {
         called = true;
         return [];
       },
@@ -196,7 +225,7 @@ describe("buildNoteQuiz", () => {
     const quiz = await buildNoteQuiz({
       notes: [conjugation(), accusative().examples.length ? { ...accusative(), topic: "Verbs" } : accusative()],
       count: 10,
-      writeSentences: async () => {
+      writeQuestions: async () => {
         throw new QuizRateLimitedError();
       },
     });
@@ -208,7 +237,7 @@ describe("buildNoteQuiz", () => {
     const quiz = await buildNoteQuiz({
       notes: [accusative()],
       count: 10,
-      writeSentences: async () => {
+      writeQuestions: async () => {
         throw new Error("boom");
       },
     });
@@ -217,7 +246,7 @@ describe("buildNoteQuiz", () => {
   });
 
   it("returns nothing for notes with nothing to quiz", async () => {
-    const quiz = await buildNoteQuiz({ notes: [note({ body: "Words only." })], count: 10, writeSentences: asks });
+    const quiz = await buildNoteQuiz({ notes: [note({ body: "Words only." })], count: 10, writeQuestions: asks });
     expect(quiz.questions).toEqual([]);
   });
 });

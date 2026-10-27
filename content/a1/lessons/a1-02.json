@@ -180,7 +180,9 @@
             "I don't understand."
           ],
           "answer": 0,
-          "why": "Langsamer, bitte means slower, please. It works every time."
+          "why": "Langsamer, bitte means slower, please. It works every time.",
+          "explain": "Langsamer is the comparative of langsam ('slow'), the same way 'slower' is of 'slow'. Langsamer, bitte is polite and always works when someone talks too fast.",
+          "whyNot": ["","Once more would be Noch einmal, bitte. Langsamer is the 'slow' word.","I don't understand would be Ich verstehe nicht. This sentence asks for a change in speed, not a statement."]
         },
         {
           "kind": "listen",
@@ -197,21 +199,25 @@
             "Excuse me"
           ],
           "answer": 0,
-          "why": "Wie bitte? is the polite way to say you did not catch something."
+          "why": "Wie bitte? is the polite way to say you did not catch something.",
+          "explain": "Wie bitte? is what you say when you did not catch something. It is polite and short. Entschuldigung is for getting attention or saying sorry, which is why 'Excuse me' is not it.",
+          "whyNot": ["","No, thanks is Nein, danke. Wie bitte? asks for something to be repeated.","Excuse me is Entschuldigung. Wie bitte? is about not hearing, not about getting attention."]
         },
         {
           "kind": "typed",
           "id": "a1-02.q3",
           "q": "Ask what Pfand means.",
           "accept": ["Was heißt \"Pfand\"?", "Was heißt Pfand?", "Was heißt \"Pfand\"", "Was heißt Pfand"],
-          "why": "Was heißt \"Pfand\"?"
+          "why": "Was heißt \"Pfand\"?",
+          "explain": "Was heißt ...? means 'what does ... mean?'. It works for any word you do not know, so put the word in the gap: Was heißt 'Quittung'? Heißt is from heißen (to be called), the same verb as in 'Ich heiße Anna'."
         },
         {
           "kind": "typed",
           "id": "a1-02.q4",
           "q": "Someone says Danke! to you. Reply.",
           "accept": ["Bitte", "Bitte schön", "Gern geschehen", "Gerne"],
-          "why": "Bitte! or Gern geschehen! or Gerne! All three work."
+          "why": "Bitte! or Gern geschehen! or Gerne! All three work.",
+          "explain": "German has several replies to Danke. Bitte is the standard one, Bitte schön is friendlier, Gern geschehen is 'happy to', and Gerne is the short version. Bitte also means please, so the context tells you which one it is."
         },
         {
           "kind": "choice",
@@ -219,7 +225,9 @@
           "q": "You step on someone's foot. What do you say?",
           "options": ["Tut mir leid!", "Gern geschehen!", "Kein Problem!", "Wie bitte?"],
           "answer": 0,
-          "why": "Tut mir leid! or Entschuldigung! Both are right."
+          "why": "Tut mir leid! or Entschuldigung! Both are right.",
+          "explain": "When you are sorry, use Tut mir leid ('it makes me sorry') or Entschuldigung. Gern geschehen answers a thank you, Kein Problem tells someone it is fine, and Wie bitte? asks for a repeat. None of those apologise.",
+          "whyNot": ["","Gern geschehen is the answer to a thank you. You would say it after helping someone, not after hurting them.","Kein Problem is what you say to someone else who apologised. It does not say sorry.","Wie bitte? asks someone to repeat. It does not apologise."]
         },
         {
           "kind": "choice",
@@ -227,14 +235,17 @@
           "q": "True or false: bitte can mean \"here you go\".",
           "options": ["True", "False"],
           "answer": 0,
-          "why": "True. Handing something over: Bitte schön."
+          "why": "True. Handing something over: Bitte schön.",
+          "explain": "Bitte does a lot of jobs: please, you're welcome, pardon? and here you go. When you hand over a coffee or a ticket, you say Bitte or Bitte schön. The tone and the moment show which meaning is meant.",
+          "whyNot": ["","It is true. When you hand something over, Bitte (schön) means 'here you go'."]
         },
         {
           "kind": "typed",
           "id": "a1-02.q7",
           "q": "Ask \"How do you say receipt in German?\"",
           "accept": ["Wie sagt man \"receipt\" auf Deutsch?", "Wie sagt man receipt auf Deutsch?", "Wie sagt man \"receipt\" auf Deutsch", "Wie sagt man receipt auf Deutsch"],
-          "why": "Wie sagt man \"receipt\" auf Deutsch? (It's der Kassenbon.)"
+          "why": "Wie sagt man \"receipt\" auf Deutsch? (It's der Kassenbon.)",
+          "explain": "Wie sagt man ... auf Deutsch? is the question for the German word you are missing. Man means 'one' or 'you in general', so it is not about a specific person. It is also the question to ask in a shop when you need a word."
         },
         {
           "kind": "order",
@@ -242,7 +253,8 @@
           "q": "Put the words in order to say \"I'm learning German.\"",
           "tokens": ["Deutsch", "lerne", "ich"],
           "answer": [2, 1, 0],
-          "why": "Ich lerne Deutsch."
+          "why": "Ich lerne Deutsch.",
+          "explain": "German puts the verb in second place in a normal statement: Ich (1st) lerne (2nd) Deutsch. Starting with the verb or ending with it gives a question or a mistake. Lerne is ich-form, so it ends in -e."
         }
       ]
     }

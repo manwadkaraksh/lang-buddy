@@ -244,6 +244,14 @@ export function QuestionBlock({
   const answerText = correctAnswerText(question);
   // Right, but written with ae/oe/ue/ss: say so kindly and show the real spelling (PRD 8.5).
   const spellingNote = given ? typedSpellingNote(question, given) : null;
+  // A wrong pick on a choice question gets the reason that option is wrong, when the lesson has one.
+  const wrongPick =
+    given?.kind === "choice" && result === false && (question.kind === "choice" || question.kind === "listen") ? given.index : null;
+  const wrongPickText = wrongPick !== null && question.kind !== "typed" && question.kind !== "order" ? question.whyNot?.[wrongPick] : undefined;
+  const wrongPickNote =
+    wrongPick !== null && wrongPickText && (question.kind === "choice" || question.kind === "listen")
+      ? { option: question.options[wrongPick], text: wrongPickText }
+      : null;
   return (
     <section className="space-y-5 rounded-lg border border-line bg-surface p-5">
       <h2 id={`${question.id}-question`} ref={headingRef} tabIndex={-1} className="text-title outline-none">
@@ -279,6 +287,18 @@ export function QuestionBlock({
             </p>
           )}
           <p>{question.why}</p>
+          {wrongPickNote && (
+            <div className="space-y-1">
+              <p className={LABEL}>Why not {wrongPickNote.option}</p>
+              <p>{wrongPickNote.text}</p>
+            </div>
+          )}
+          {question.explain && (
+            <div className="space-y-1">
+              <p className={LABEL}>Good to know</p>
+              <p className="text-ink-2">{question.explain}</p>
+            </div>
+          )}
         </div>
       )}
     </section>

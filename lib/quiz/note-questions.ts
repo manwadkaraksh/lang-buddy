@@ -1,5 +1,6 @@
-import { cleanWrongOptions, explanationOr, shuffle, type Random } from "@/lib/quiz/build-questions";
-import { BLANK_MARK, type NoteBlankQuestion } from "@/lib/quiz/types";
+import { cleanWrongOptions, explanationOr, optionNotesFor, shuffle, type Random } from "@/lib/quiz/build-questions";
+import { BLANK_MARK, type NoteBlankQuestion, type NoteQuestionFormat } from "@/lib/quiz/types";
+import { normalizeForSearch } from "@/lib/words/list";
 import { MAX_TABLE_QUESTIONS_PER_NOTE, WRONG_OPTIONS } from "@/lib/quiz/config";
 import type { Note } from "@/lib/notes/types";
 
@@ -124,33 +125,6 @@ export function tableQuestions(note: Note, count: number, random: Random = Math.
   return questions;
 }
 
-/** One example sentence of a note that Claude is asked to make a question from. `id` is its position in the request. */
-export type SentenceCandidate = { id: number; note: Note; german: string; english: string };
-
-/** What Claude writes for one example sentence. */
-export type ClaudeNoteQuestion = { id: number; answer: string; wrongOptions: string[]; explanation: string };
-
-/**
- * Picks up to `count` example sentences, taking turns across the notes so one note does not fill the quiz, in a
- * shuffled order. Examples with no German text are skipped.
- */
-export function pickSentences(notes: Note[], count: number, random: Random = Math.random): SentenceCandidate[] {
-  const queues = shuffle(
-    notes.map((note) => shuffle(note.examples.filter((example) => example.german.trim() !== ""), random).map((example) => ({ note, example }))),
-    random,
-  ).filter((queue) => queue.length > 0);
-
-  const picked: SentenceCandidate[] = [];
-  for (let round = 0; picked.length < count && queues.some((queue) => queue.length > round); round++) {
-    for (const queue of queues) {
-      if (picked.length >= count) break;
-      const item = queue[round];
-      if (item) picked.push({ id: picked.length, note: item.note, german: item.example.german.trim(), english: item.example.english.trim() });
-    }
-  }
-  return picked;
-}
-
 const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 /**
@@ -166,35 +140,81 @@ export function blankOut(german: string, answer: string): string | null {
   return german.replace(pattern, BLANK_MARK);
 }
 
+/** A note the topic quiz is built around, with how many questions it should give. `index` is its position in the request. */
+export type TopicRequestNote = { index: number; note: Note; wanted: number };
+
+/** What Claude writes for one question about a note's topic (see topicQuestionSchema). */
+export type ClaudeTopicQuestion = {
+  noteIndex: number;
+  format: NoteQuestionFormat;
+  prompt: string;
+  german: string | null;
+  sentence: string | null;
+  english: string | null;
+  answer: string;
+  wrongOptions: string[];
+  wrongNotes: string[];
+  explanation: string;
+};
+
+/** Can Claude write questions about this note? It needs a rule to teach from: example sentences, or a body that is more than a conjugation table (tables give their own questions in code). */
+export const hasTopicMaterial = (note: Note) =>
+  note.examples.some((example) => example.german.trim() !== "") || (note.body.trim() !== "" && parseConjugationTable(note.body) === null);
+
+/** Shares `count` questions out among the notes, one at a time in a shuffled order, so no note takes over the quiz. */
+export function planTopicNotes(notes: Note[], count: number, random: Random = Math.random): TopicRequestNote[] {
+  const order = shuffle(notes.filter(hasTopicMaterial), random);
+  if (order.length === 0 || count <= 0) return [];
+  const wanted = order.map(() => 0);
+  for (let i = 0; i < count; i++) wanted[i % order.length] += 1;
+  return order.flatMap((note, index) => (wanted[index] > 0 ? [{ index, note, wanted: wanted[index] }] : []));
+}
+
+const sameText = (a: string, b: string) => normalizeForSearch(a) === normalizeForSearch(b);
+
 /**
- * Turns Claude's answers into questions. A question is dropped when its answer is not a word of the sentence, or it
- * has fewer than two usable wrong options. Wrong options are trimmed, de-duplicated and never the answer.
+ * Turns Claude's questions into quiz questions, keeping only the ones that pass the checks: a known note and format, a
+ * non-empty answer, at least two usable wrong options, and for a gap question a new sentence (not one of the note's examples)
+ * in which the answer is a whole word that occurs once. Each wrong option keeps Claude's note on why it is wrong.
  */
-export function buildSentenceQuestions(
-  candidates: SentenceCandidate[],
-  claude: ClaudeNoteQuestion[],
-  random: Random = Math.random,
-): NoteBlankQuestion[] {
-  const byId = new Map(claude.map((question) => [question.id, question]));
-  return candidates.flatMap((candidate) => {
-    const written = byId.get(candidate.id);
-    if (!written) return [];
-    const answer = written.answer.trim();
-    const sentence = blankOut(candidate.german, answer);
-    const wrong = cleanWrongOptions(written.wrongOptions, answer);
-    if (!sentence || wrong.length < 2) return [];
+export function buildTopicQuestions(plan: TopicRequestNote[], written: ClaudeTopicQuestion[], random: Random = Math.random): NoteBlankQuestion[] {
+  const noteAt = new Map(plan.map((entry) => [entry.index, entry.note]));
+  return written.flatMap((item) => {
+    const note = noteAt.get(item.noteIndex);
+    const answer = item.answer.trim();
+    if (!note || !answer || !item.prompt.trim()) return [];
+
+    const wrong = cleanWrongOptions(item.wrongOptions, answer).slice(0, WRONG_OPTIONS);
+    if (wrong.length < 2) return [];
+    const optionNotes = optionNotesFor(item.wrongOptions, item.wrongNotes, wrong);
+
+    const isGap = item.format === "gap";
+    let sentence = item.prompt.trim();
+    if (isGap) {
+      const full = (item.sentence ?? "").trim();
+      const blanked = blankOut(full, answer);
+      // A gap must be a new sentence about the rule, not one the learner has just read in the note.
+      if (!blanked || note.examples.some((example) => sameText(example.german, full))) return [];
+      sentence = blanked;
+    }
+    const german = item.german?.trim() || undefined;
     return [
       {
         kind: "note_blank" as const,
         id: "",
-        topic: candidate.note.topic,
-        noteId: candidate.note.id,
-        noteTitle: candidate.note.title,
+        topic: note.topic,
+        noteId: note.id,
+        noteTitle: note.title,
         sentence,
-        hint: candidate.english,
-        options: shuffle([answer, ...wrong.slice(0, WRONG_OPTIONS)], random),
+        hint: isGap ? (item.english ?? "").trim() : "",
+        options: shuffle([answer, ...wrong], random),
         answer,
-        explanation: explanationOr(written.explanation, `${candidate.german}`),
+        explanation: explanationOr(item.explanation, isGap ? sentence.replace(BLANK_MARK, answer) : answer),
+        optionNotes,
+        format: item.format,
+        prompt: isGap ? undefined : item.prompt.trim(),
+        german: item.format === "meaning" ? german : undefined,
+        optionsAre: item.format === "meaning" ? ("en" as const) : ("de" as const),
       },
     ];
   });

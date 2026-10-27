@@ -233,28 +233,32 @@
           "id": "a1-17.q1",
           "q": "What is the opposite of laut?",
           "accept": ["leise", "ruhig"],
-          "why": "leise or ruhig."
+          "why": "leise or ruhig.",
+          "explain": "Laut (loud) has two good opposites: leise (quiet, soft) and ruhig (calm, peaceful, used for places). Ruhig is the word in a rental ad: eine ruhige Wohnung."
         },
         {
           "kind": "typed",
           "id": "a1-17.q2",
           "q": "What is the opposite of teuer (one that sounds positive)?",
           "accept": ["günstig"],
-          "why": "günstig."
+          "why": "günstig.",
+          "explain": "Teuer (expensive) has günstig (good value) as a positive opposite. Billig also means cheap, but it can sound as if the quality is poor. Günstig says 'cheap in a good way'. Preiswert is similar."
         },
         {
           "kind": "typed",
           "id": "a1-17.q3",
           "q": "Fill in: Die Pizza ist ___. (tasty)",
           "accept": ["lecker"],
-          "why": "lecker."
+          "why": "lecker.",
+          "explain": "Lecker means tasty and is used for food and drink: Die Pizza ist lecker. It does not change after sein. Schmeckt is the verb: Es schmeckt gut."
         },
         {
           "kind": "typed",
           "id": "a1-17.q4",
           "q": "Correct it: Die Küche ist saubere.",
           "accept": ["Die Küche ist sauber."],
-          "why": "Die Küche ist sauber. No ending after sein."
+          "why": "Die Küche ist sauber. No ending after sein.",
+          "explain": "After sein the adjective stays in its basic form: Die Küche ist sauber. Endings (-e, -en) only appear when the adjective stands before a noun: eine saubere Küche."
         },
         {
           "kind": "choice",
@@ -262,21 +266,25 @@
           "q": "Which one is a problem?",
           "options": ["sehr teuer", "zu teuer"],
           "answer": 1,
-          "why": "zu teuer. Too expensive for you."
+          "why": "zu teuer. Too expensive for you.",
+          "explain": "Sehr (very) is neutral: sehr teuer states a fact. Zu (too) means more than is acceptable, so it is a problem: zu teuer, zu laut, zu klein. Sehr and zu are not the same.",
+          "whyNot": ["Sehr teuer just means 'very expensive'. It describes the price without saying it is too much.",""]
         },
         {
           "kind": "typed",
           "id": "a1-17.q6",
           "q": "Translate: \"The train is full.\"",
           "accept": ["Der Zug ist voll."],
-          "why": "Der Zug ist voll."
+          "why": "Der Zug ist voll.",
+          "explain": "Voll means full, and Der Zug is masculine, so you start with Der. Leer is the opposite (empty). A full train, bus or restaurant is voll."
         },
         {
           "kind": "typed",
           "id": "a1-17.q7",
           "q": "Translate: \"The Wi-Fi is quite slow.\"",
           "accept": ["Das WLAN ist ziemlich langsam."],
-          "why": "Das WLAN ist ziemlich langsam."
+          "why": "Das WLAN ist ziemlich langsam.",
+          "explain": "Ziemlich means 'quite' or 'rather' and goes before the adjective: ziemlich langsam. WLAN is the German word for Wi-Fi and is neuter (das WLAN). After sein, langsam has no ending."
         },
         {
           "kind": "order",
@@ -284,7 +292,8 @@
           "q": "Build a sentence about your home, starting with Die.",
           "tokens": ["klein", "ist", "Die", "Wohnung"],
           "answer": [2, 3, 1, 0],
-          "why": "Die Wohnung ist klein. No ending after ist."
+          "why": "Die Wohnung ist klein. No ending after ist.",
+          "explain": "A simple description is: article + noun + ist + adjective. Die Wohnung ist klein. The adjective stays plain after ist. The verb is in position 2 and the subject (Die Wohnung) is the first block."
         }
       ]
     }

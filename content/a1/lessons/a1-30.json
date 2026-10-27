@@ -237,21 +237,25 @@
             "Ich reservieren möchte einen Tisch für vier Personen um 20 Uhr."
           ],
           "answer": 0,
-          "why": "Ich möchte einen Tisch für vier Personen um 20 Uhr reservieren. The second verb goes to the end, and einen Tisch is accusative."
+          "why": "Ich möchte einen Tisch für vier Personen um 20 Uhr reservieren. The second verb goes to the end, and einen Tisch is accusative.",
+          "explain": "The modal verb möchte is second and the main verb reservieren goes to the end. The object einen Tisch is masculine accusative, so einen with -en. Time phrases like um 20 Uhr come before the final verb.",
+          "whyNot": ["","The second verb reservieren must be at the end, not right after möchte.","Tisch is masculine, and as the object it needs einen, not ein.","The modal verb möchte must be in position 2, not at the end."]
         },
         {
           "kind": "typed",
           "id": "a1-30.q2",
           "q": "Ask if a seat is free.",
           "accept": ["Ist hier noch frei?"],
-          "why": "Ist hier noch frei?"
+          "why": "Ist hier noch frei?",
+          "explain": "Ist hier noch frei? ('Is it still free here?') is the usual way to ask about a seat. Frei means free or unoccupied. You can also say Ist dieser Platz frei? ('Is this seat free?')."
         },
         {
           "kind": "typed",
           "id": "a1-30.q3",
           "q": "Order a still water.",
           "accept": ["Ein stilles Wasser, bitte.", "Ein Wasser ohne Kohlensäure, bitte."],
-          "why": "Ein stilles Wasser, bitte. or Ein Wasser ohne Kohlensäure, bitte."
+          "why": "Ein stilles Wasser, bitte. or Ein Wasser ohne Kohlensäure, bitte.",
+          "explain": "Still water is Wasser ohne Kohlensäure (without carbonic acid) or still. Sparkling is mit Kohlensäure. If you just say Wasser, you may get sparkling water. Wasser is neuter, so ein stilles Wasser."
         },
         {
           "kind": "choice",
@@ -259,28 +263,33 @@
           "q": "What is das Hauptgericht?",
           "options": ["Main course", "Starter", "Dessert", "Side dish"],
           "answer": 0,
-          "why": "Main course."
+          "why": "Main course.",
+          "explain": "Das Hauptgericht is the main course (Haupt = main, Gericht = dish). The starter is die Vorspeise and dessert is der Nachtisch or das Dessert. Beilagen are side dishes.",
+          "whyNot": ["","The starter is die Vorspeise.","Dessert is der Nachtisch.","A side dish is a Beilage."]
         },
         {
           "kind": "typed",
           "id": "a1-30.q5",
           "q": "Ask what the waiter recommends.",
           "accept": ["Was empfehlen Sie?"],
-          "why": "Was empfehlen Sie?"
+          "why": "Was empfehlen Sie?",
+          "explain": "Was empfehlen Sie? asks what the waiter recommends. Empfehlen is a stem-changing verb (du empfiehlst, er empfiehlt). Sie is formal because you do not know the waiter."
         },
         {
           "kind": "typed",
           "id": "a1-30.q6",
           "q": "Ask for the bill.",
           "accept": ["Die Rechnung, bitte.", "Wir möchten zahlen.", "Wir möchten bitte zahlen."],
-          "why": "Die Rechnung, bitte."
+          "why": "Die Rechnung, bitte.",
+          "explain": "Die Rechnung, bitte is the short, polite way to ask for the bill. Wir möchten zahlen works too. In Germany you usually pay at the table, and the waiter asks Zusammen oder getrennt? (together or separately)."
         },
         {
           "kind": "typed",
           "id": "a1-30.q7",
           "q": "Your bill is 27,50 €. Tip by telling the waiter the total.",
           "accept": ["Machen Sie 30.", "Machen Sie 29."],
-          "why": "Machen Sie 30. (or 29)"
+          "why": "Machen Sie 30. (or 29)",
+          "explain": "Germans round up by telling the waiter the total they want to pay: Machen Sie 30, bitte means 'make it 30', and the waiter keeps the difference as a tip (Trinkgeld). You say it when you hand over the money."
         },
         {
           "kind": "choice",
@@ -288,7 +297,9 @@
           "q": "Does Ich bekomme einen Salat mean \"I'm becoming a salad\"?",
           "options": ["No, it means I'll have a salad.", "Yes, bekommen means become.", "Only in Bavaria.", "Only for vegetarians."],
           "answer": 0,
-          "why": "No! bekommen means \"to get\". \"I'll have a salad.\""
+          "why": "No! bekommen means \"to get\". \"I'll have a salad.\"",
+          "explain": "Bekommen is a false friend: it means 'to get', not 'to become'. Ich bekomme einen Salat is a polite way to order: 'I'll have a salad'. Werden is the verb for 'become'.",
+          "whyNot": ["","Bekommen looks like 'become', but it means 'get'. 'Become' is werden.","It is not a regional meaning; bekommen means 'to get' everywhere.","It has nothing to do with being a vegetarian."]
         }
       ]
     }

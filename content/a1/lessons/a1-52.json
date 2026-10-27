@@ -607,7 +607,8 @@
           "accept": [
             "gefällt"
           ],
-          "why": "gefällt. One dress: singular."
+          "why": "gefällt. One dress: singular.",
+          "explain": "Gefallen works the other way round from English: the thing is the subject and the person is in the dative. Das Kleid gefällt mir means 'the dress pleases me'. Singular subject, so gefällt."
         },
         {
           "kind": "typed",
@@ -616,7 +617,8 @@
           "accept": [
             "gefallen"
           ],
-          "why": "gefallen. Shoes are plural, so the verb is plural."
+          "why": "gefallen. Shoes are plural, so the verb is plural.",
+          "explain": "The verb agrees with the thing that is liked, not with the person. Die Schuhe is plural, so the verb is gefallen: Die Schuhe gefallen mir nicht."
         },
         {
           "kind": "typed",
@@ -625,7 +627,8 @@
           "accept": [
             "Wie gefällt dir Berlin?"
           ],
-          "why": "Wie gefällt dir Berlin?"
+          "why": "Wie gefällt dir Berlin?",
+          "explain": "Wie gefällt dir Berlin? asks for an opinion. Dir is the dative of du, and Berlin is the subject. The formal version is Wie gefällt Ihnen Berlin?"
         },
         {
           "kind": "typed",
@@ -634,7 +637,8 @@
           "accept": [
             "ihr"
           ],
-          "why": "ihr. Dative of sie (she)."
+          "why": "ihr. Dative of sie (she).",
+          "explain": "The person who likes it is in the dative. The dative of sie (she) is ihr. So Die Musik gefällt ihr means 'she likes the music'."
         },
         {
           "kind": "typed",
@@ -643,7 +647,8 @@
           "accept": [
             "Ich schwimme gern."
           ],
-          "why": "Ich schwimme gern. gern for activities."
+          "why": "Ich schwimme gern. gern for activities.",
+          "explain": "Gern after a verb says you like doing it: Ich schwimme gern. It works for activities, not for objects. For objects use mögen or gefallen. The opposite is nicht gern."
         },
         {
           "kind": "typed",
@@ -652,7 +657,8 @@
           "accept": [
             "mag"
           ],
-          "why": "mag. er-form, no ending."
+          "why": "mag. er-form, no ending.",
+          "explain": "Mögen is irregular: ich mag, du magst, er mag. The ich and er forms share mag without an ending. Keinen Fisch uses kein, because Fisch has no article."
         },
         {
           "kind": "typed",
@@ -661,7 +667,8 @@
           "accept": [
             "Der Film gefällt mir."
           ],
-          "why": "Der Film gefällt mir. The film is the subject."
+          "why": "Der Film gefällt mir. The film is the subject.",
+          "explain": "In German the film is the subject and the person is in the dative: Der Film gefällt mir. Ich gefalle den Film mixes up the roles and is wrong twice: gefallen takes no accusative object, and the subject would be you."
         },
         {
           "kind": "typed",
@@ -671,7 +678,8 @@
             "Ich trinke lieber Tee.",
             "Tee trinke ich lieber."
           ],
-          "why": "Ich trinke lieber Tee."
+          "why": "Ich trinke lieber Tee.",
+          "explain": "Lieber is the comparative of gern and means 'rather' or 'prefer'. It goes after the verb: Ich trinke lieber Tee. Am liebsten says what you like most of all."
         }
       ]
     }

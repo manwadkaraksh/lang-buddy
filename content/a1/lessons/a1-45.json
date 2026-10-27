@@ -743,7 +743,8 @@
           "accept": [
             "bin"
           ],
-          "why": "bin. fahren nach Berlin is movement from A to B."
+          "why": "bin. fahren nach Berlin is movement from A to B.",
+          "explain": "Verbs of movement from one place to another use sein as the helper: Ich bin nach Berlin gefahren. Nach Berlin shows a destination. Fahren needs haben only when you drive something, as in Ich habe das Auto gefahren."
         },
         {
           "kind": "typed",
@@ -752,7 +753,8 @@
           "accept": [
             "haben"
           ],
-          "why": "haben. essen has no movement."
+          "why": "haben. essen has no movement.",
+          "explain": "Most verbs take haben, including eating and drinking. Essen involves no movement and no change of state, so wir haben Pizza gegessen. When in doubt, haben is the safer helper."
         },
         {
           "kind": "typed",
@@ -761,7 +763,8 @@
           "accept": [
             "getrunken"
           ],
-          "why": "getrunken. The i → u family."
+          "why": "getrunken. The i → u family.",
+          "explain": "Trinken is a strong verb with the pattern trinken – trank – getrunken (i → a → u). Strong participles end in -en. Learning them in groups helps: singen – gesungen, finden – gefunden."
         },
         {
           "kind": "typed",
@@ -770,7 +773,8 @@
           "accept": [
             "geschrieben"
           ],
-          "why": "geschrieben. The ei → ie family."
+          "why": "geschrieben. The ei → ie family.",
+          "explain": "Schreiben follows the ei → ie pattern: schreiben – schrieb – geschrieben. The participle ends in -en, like all strong verbs. Others in the family: bleiben – geblieben, steigen – gestiegen."
         },
         {
           "kind": "typed",
@@ -779,7 +783,8 @@
           "accept": [
             "ist"
           ],
-          "why": "ist. bleiben is a rebel: sein."
+          "why": "ist. bleiben is a rebel: sein.",
+          "explain": "Bleiben takes sein, even though it does not move. It describes a state, so it breaks the 'movement' rule. Sein, werden and bleiben are the three common state verbs that take sein: Maya ist zu Hause geblieben."
         },
         {
           "kind": "typed",
@@ -788,7 +793,8 @@
           "accept": [
             "Was ist passiert?"
           ],
-          "why": "Was ist passiert? passieren uses sein and gets no ge- (Lesson 46 explains why)."
+          "why": "Was ist passiert? passieren uses sein and gets no ge- (Lesson 46 explains why).",
+          "explain": "Passieren (to happen) ends in -ieren, so it takes no ge-: ist passiert. It takes sein because it describes something that happens to a thing. Was ist passiert? is the way to ask what happened."
         },
         {
           "kind": "typed",
@@ -797,7 +803,8 @@
           "accept": [
             "Ich bin gegangen."
           ],
-          "why": "Ich bin gegangen. gehen is movement, so sein."
+          "why": "Ich bin gegangen. gehen is movement, so sein.",
+          "explain": "Gehen is movement, so it takes sein: Ich bin gegangen. Ich habe gegangen is a common slip from English 'I have gone'. The participle gegangen is correct, but the helper must be bin."
         },
         {
           "kind": "typed",
@@ -806,7 +813,8 @@
           "accept": [
             "Ich bin eingeschlafen."
           ],
-          "why": "Ich bin eingeschlafen. A change of state uses sein; the verb is separable, so ge- sits in the middle."
+          "why": "Ich bin eingeschlafen. A change of state uses sein; the verb is separable, so ge- sits in the middle.",
+          "explain": "Einschlafen is a change of state (awake to asleep), so it takes sein. It is separable, so the ge- sits between the prefix and the stem: ein + ge + schlafen = eingeschlafen."
         }
       ]
     }

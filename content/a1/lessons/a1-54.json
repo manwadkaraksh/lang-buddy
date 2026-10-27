@@ -565,7 +565,8 @@
           "accept": [
             "Diese"
           ],
-          "why": "Diese. Feminine nominative."
+          "why": "Diese. Feminine nominative.",
+          "explain": "Dies- ('this') has the same endings as welch- and der/die/das. Die Lampe is feminine, so diese Lampe. Plural is also diese."
         },
         {
           "kind": "typed",
@@ -574,7 +575,8 @@
           "accept": [
             "diesen"
           ],
-          "why": "diesen. Masculine accusative: den → diesen."
+          "why": "diesen. Masculine accusative: den → diesen.",
+          "explain": "Masculine accusative takes -en: den becomes diesen. Ich nehme diesen Spiegel. Only the masculine changes, so feminine, neuter and plural stay the same."
         },
         {
           "kind": "typed",
@@ -583,7 +585,8 @@
           "accept": [
             "Dieses"
           ],
-          "why": "Dieses. Neuter."
+          "why": "Dieses. Neuter.",
+          "explain": "Das Bild is neuter, so the nominative is dieses, like das. The ending -es is the clue for neuter."
         },
         {
           "kind": "typed",
@@ -592,7 +595,8 @@
           "accept": [
             "diesem"
           ],
-          "why": "diesem. in + dative (location), neuter → dem → diesem."
+          "why": "diesem. in + dative (location), neuter → dem → diesem.",
+          "explain": "In takes the dative for where something is (location). Neuter dative is dem, so diesem Haus. For movement into a place it would be the accusative: in dieses Haus."
         },
         {
           "kind": "typed",
@@ -601,7 +605,8 @@
           "accept": [
             "diese Woche"
           ],
-          "why": "diese Woche. No preposition."
+          "why": "diese Woche. No preposition.",
+          "explain": "Time expressions with dies- have no preposition: diese Woche, diesen Monat, dieses Jahr. Die Woche is feminine, so diese."
         },
         {
           "kind": "typed",
@@ -611,7 +616,8 @@
             "Diesen Mantel",
             "Diesen"
           ],
-          "why": "Diesen (Mantel). Same ending as the question."
+          "why": "Diesen (Mantel). Same ending as the question.",
+          "explain": "When you answer a welch- question, copy the ending: Welchen Mantel? Diesen Mantel. Der Mantel is the accusative object, so diesen. You can drop the noun: Diesen!"
         },
         {
           "kind": "typed",
@@ -620,7 +626,8 @@
           "accept": [
             "diese Schuhe"
           ],
-          "why": "diese Schuhe."
+          "why": "diese Schuhe.",
+          "explain": "The plural of dies- is diese for all genders: diese Schuhe. The noun is plural (die Schuhe), so no ending change is needed."
         },
         {
           "kind": "typed",
@@ -632,7 +639,8 @@
             "Was kostet diese hier?",
             "Was kostet diese?"
           ],
-          "why": "Was kostet die hier?"
+          "why": "Was kostet die hier?",
+          "explain": "In casual speech people often use the article die as a pronoun meaning 'this one': Was kostet die hier? Die Jacke is feminine. Hier points at the item. This is very common in shops."
         }
       ]
     }

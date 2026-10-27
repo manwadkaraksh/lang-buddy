@@ -210,56 +210,64 @@
           "id": "a1-39.q1",
           "q": "Formal: \"Come in!\" (reinkommen)",
           "accept": ["Kommen Sie rein!", "Kommen Sie herein!"],
-          "why": "Kommen Sie rein!"
+          "why": "Kommen Sie rein!",
+          "explain": "The formal imperative uses the verb first, then Sie: Kommen Sie rein! It looks like the question form, but it ends with an exclamation mark. Reinkommen is separable, so the prefix goes to the end."
         },
         {
           "kind": "typed",
           "id": "a1-39.q2",
           "q": "To a friend: \"Wait!\"",
           "accept": ["Warte!"],
-          "why": "Warte!"
+          "why": "Warte!",
+          "explain": "The du-imperative is the stem of the verb with no du: Warte! For stems ending in -t or -d an -e is kept so it can be pronounced."
         },
         {
           "kind": "typed",
           "id": "a1-39.q3",
           "q": "To a friend: \"Take the bus!\"",
           "accept": ["Nimm den Bus!"],
-          "why": "Nimm den Bus!"
+          "why": "Nimm den Bus!",
+          "explain": "Nehmen is a stem-changing verb, and the du-imperative keeps the vowel change: Nimm! Note that Nimm has no -e or -st. The ones that change e → i do the same: sprich, gib, lies."
         },
         {
           "kind": "typed",
           "id": "a1-39.q4",
           "q": "To two friends: \"Come along!\" (mitkommen)",
           "accept": ["Kommt mit!"],
-          "why": "Kommt mit!"
+          "why": "Kommt mit!",
+          "explain": "The ihr-imperative is just the ihr form without ihr: Kommt mit! It uses the same ending -t as the present tense. Mitkommen is separable, so mit goes last."
         },
         {
           "kind": "typed",
           "id": "a1-39.q5",
           "q": "To a friend: \"Be quiet!\"",
           "accept": ["Sei ruhig!", "Sei leise!"],
-          "why": "Sei ruhig! (or Sei leise!)"
+          "why": "Sei ruhig! (or Sei leise!)",
+          "explain": "Sein has an irregular imperative: Sei! for du, Seid! for ihr and Seien Sie! for Sie. Ruhig means calm or quiet; leise means soft in sound. Both work here."
         },
         {
           "kind": "typed",
           "id": "a1-39.q6",
           "q": "To a friend: \"Drive slowly!\"",
           "accept": ["Fahr langsam!"],
-          "why": "Fahr langsam!"
+          "why": "Fahr langsam!",
+          "explain": "Fahren changes a to ä in the du present form (du fährst), but the imperative keeps the plain stem: Fahr! The vowel change in the imperative only happens with e → i verbs."
         },
         {
           "kind": "typed",
           "id": "a1-39.q7",
           "q": "Make it friendly: Komm mit!",
           "accept": ["Komm doch mit!", "Komm doch mal mit!"],
-          "why": "Komm doch mit! (or Komm doch mal mit!)"
+          "why": "Komm doch mit! (or Komm doch mal mit!)",
+          "explain": "Doch softens a command into an invitation: Komm doch mit! means 'Do come along!'. Mal makes it even gentler and more casual. Without these little words a command can sound blunt."
         },
         {
           "kind": "typed",
           "id": "a1-39.q8",
           "q": "To a friend: \"Read this!\"",
           "accept": ["Lies das!"],
-          "why": "Lies das!"
+          "why": "Lies das!",
+          "explain": "Lesen is an e → ie verb, so the du-imperative has the changed vowel: Lies! It matches the present form du liest without -st. The same for sehen: Sieh!"
         }
       ]
     }

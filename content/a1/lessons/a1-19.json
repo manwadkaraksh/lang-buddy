@@ -593,7 +593,9 @@
             "das"
           ],
           "answer": 1,
-          "why": "die. -ung is always die."
+          "why": "die. -ung is always die.",
+          "explain": "Nouns ending in -ung are always feminine: die Wohnung, die Zeitung, die Rechnung. Other endings that are always die: -heit, -keit, -schaft, -tät, -tion.",
+          "whyNot": ["Der is for masculine nouns, and -ung is never masculine.","","Das is for neuter nouns. -ung nouns are never neuter."]
         },
         {
           "kind": "choice",
@@ -605,7 +607,9 @@
             "das"
           ],
           "answer": 2,
-          "why": "das. -chen is always das."
+          "why": "das. -chen is always das.",
+          "explain": "The ending -chen makes a small version of a noun, and it is always neuter: das Brötchen, das Mädchen, das Häuschen. Das Mädchen is neuter even though it means 'girl'.",
+          "whyNot": ["Der is masculine. -chen words are always neuter.","Die is feminine. A word with -chen is always neuter.",""]
         },
         {
           "kind": "choice",
@@ -617,7 +621,9 @@
             "das"
           ],
           "answer": 0,
-          "why": "der. -er for a person who does a job."
+          "why": "der. -er for a person who does a job.",
+          "explain": "Nouns that name a person who does a job with -er are masculine: der Lehrer, der Fahrer, der Bäcker. The feminine adds -in: die Lehrerin. Not every noun with -er is masculine, but jobs are.",
+          "whyNot": ["","Die Lehrerin is the feminine form (with -in). Plain Lehrer is masculine.","Das is neuter, and a job with -er is not."]
         },
         {
           "kind": "choice",
@@ -629,7 +635,9 @@
             "das"
           ],
           "answer": 1,
-          "why": "die."
+          "why": "die.",
+          "explain": "In the plural all genders share one article: die. Der Tisch becomes die Tische, die Lampe becomes die Lampen, das Kind becomes die Kinder. So the plural article never needs guessing.",
+          "whyNot": ["Der is singular masculine. In the plural it becomes die.","","Das is singular neuter. In the plural it becomes die."]
         },
         {
           "kind": "choice",
@@ -641,7 +649,9 @@
             "das"
           ],
           "answer": 1,
-          "why": "die. -tät is die."
+          "why": "die. -tät is die.",
+          "explain": "The ending -tät is always feminine: die Universität, die Qualität, die Nationalität. It comes from Latin, and so do -tion (die Station) and -ur (die Kultur).",
+          "whyNot": ["Der is masculine. -tät is not.","","Das is neuter. -tät is not."]
         },
         {
           "kind": "choice",
@@ -653,7 +663,9 @@
             "das"
           ],
           "answer": 0,
-          "why": "der. The last word decides."
+          "why": "der. The last word decides.",
+          "explain": "In a compound noun the last part decides the gender. Fensterplatz ends in Platz (der Platz), so it is der Fensterplatz. The first part (das Fenster) only tells you what kind of seat it is.",
+          "whyNot": ["","Die would be correct if the last word were feminine. Platz is masculine.","Das is the gender of Fenster, but the gender comes from the last word, not the first."]
         },
         {
           "kind": "choice",
@@ -665,7 +677,9 @@
             "das"
           ],
           "answer": 0,
-          "why": "der. Seasons are der."
+          "why": "der. Seasons are der.",
+          "explain": "Days, months and seasons are masculine: der Montag, der Januar, der Sommer, der Winter. This is one of the groups that is easy to learn at once.",
+          "whyNot": ["","Die is feminine. No season is feminine.","Das is neuter. No season is neuter."]
         },
         {
           "kind": "typed",
@@ -675,7 +689,8 @@
             "Sie",
             "Sie ist neu."
           ],
-          "why": "Sie. die Lampe is feminine."
+          "why": "Sie. die Lampe is feminine.",
+          "explain": "Die Lampe is feminine, so the pronoun is sie. A pronoun must match the noun's gender even for things, which is why 'it' is sometimes er, sie or es in German."
         }
       ]
     }

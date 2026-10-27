@@ -163,56 +163,64 @@
           "id": "a1-29.q1",
           "q": "___ Geschwister hast du? (How many)",
           "accept": ["Wie viele"],
-          "why": "Wie viele. Geschwister is plural."
+          "why": "Wie viele. Geschwister is plural.",
+          "explain": "Wie viele asks about a number of countable things, so it goes with plural nouns: Wie viele Geschwister? Geschwister is plural, so you need viele with an e. Wie viel is for amounts that are not counted one by one, like money or time."
         },
         {
           "kind": "typed",
           "id": "a1-29.q2",
           "q": "___ kostet die Jacke? (How much)",
           "accept": ["Wie viel", "Was"],
-          "why": "Wie viel. (Was kostet ...? also works.)"
+          "why": "Wie viel. (Was kostet ...? also works.)",
+          "explain": "Wie viel is for an amount or a price: Wie viel kostet die Jacke? Was kostet ... is the more common everyday form and means the same. Don't add an e here; viele is only for countable plurals."
         },
         {
           "kind": "typed",
           "id": "a1-29.q3",
           "q": "___ wohnst du schon in Berlin? (How long)",
           "accept": ["Wie lange"],
-          "why": "Wie lange."
+          "why": "Wie lange.",
+          "explain": "Wie lange asks about a duration: Wie lange wohnst du schon in Berlin? 'How long' also appears in Wie lange dauert es? (how long does it take). German uses the present tense with schon for something that is still going on."
         },
         {
           "kind": "typed",
           "id": "a1-29.q4",
           "q": "___ gehst du ins Kino? (How often)",
           "accept": ["Wie oft"],
-          "why": "Wie oft."
+          "why": "Wie oft.",
+          "explain": "Wie oft asks about frequency: how often. Typical answers are einmal pro Woche, jeden Tag and manchmal. Wie oft goes at the start, and the verb comes second."
         },
         {
           "kind": "typed",
           "id": "a1-29.q5",
           "q": "___ besuchst du am Wochenende? (Whom)",
           "accept": ["Wen"],
-          "why": "Wen. You visit someone, so it's the accusative."
+          "why": "Wen. You visit someone, so it's the accusative.",
+          "explain": "Wen is the accusative of wer. You visit someone, so that someone is the object: Wen besuchst du? Wer would be used if you asked who does the visiting. Whom is rare in English, but German keeps the difference."
         },
         {
           "kind": "typed",
           "id": "a1-29.q6",
           "q": "___ Bus fährt zum Bahnhof? (Which)",
           "accept": ["Welcher"],
-          "why": "Welcher. der Bus."
+          "why": "Welcher. der Bus.",
+          "explain": "Welcher means 'which' and takes the endings of der: welcher Bus (masculine), welche Straße (feminine), welches Auto (neuter). Bus is masculine, so welcher."
         },
         {
           "kind": "typed",
           "id": "a1-29.q7",
           "q": "Ask \"Who is that?\"",
           "accept": ["Wer ist das?"],
-          "why": "Wer ist das?"
+          "why": "Wer ist das?",
+          "explain": "Wer asks about people: wer ist das? Was asks about things. The verb ist stays in second position. For several people you would ask Wer sind die Leute?"
         },
         {
           "kind": "typed",
           "id": "a1-29.q8",
           "q": "Ask \"What's this called in German?\"",
           "accept": ["Wie heißt das auf Deutsch?"],
-          "why": "Wie heißt das auf Deutsch?"
+          "why": "Wie heißt das auf Deutsch?",
+          "explain": "Wie heißt das auf Deutsch? literally asks 'what is that called in German?'. Heißen is also the verb in Wie heißt du? It is a very useful sentence to learn: point at an object and ask."
         }
       ]
     }

@@ -679,7 +679,9 @@
             "A flat on the third floor"
           ],
           "answer": 0,
-          "why": "A three-room flat."
+          "why": "A three-room flat.",
+          "explain": "Zi. is short for Zimmer and Whg. for Wohnung. 3-Zi.-Whg. is a three-room flat, and the kitchen and bathroom are usually not counted. Abbreviations like this are everywhere in flat ads.",
+          "whyNot": ["","A house with three floors would be a Haus with drei Etagen.","The number does not tell you how many people can live in the flat.","The third floor would be 3. OG."]
         },
         {
           "kind": "choice",
@@ -692,7 +694,9 @@
             "There is no difference"
           ],
           "answer": 0,
-          "why": "Kaltmiete excludes heating and service charges; Warmmiete includes them."
+          "why": "Kaltmiete excludes heating and service charges; Warmmiete includes them.",
+          "explain": "Kaltmiete is the base rent. Warmmiete adds heating and service costs (Nebenkosten). The warm rent is what you will really pay each month, so compare that figure.",
+          "whyNot": ["","They are not about seasons.","A deposit is die Kaution. Neither word means a deposit.","There is a difference, and it can be hundreds of euros."]
         },
         {
           "kind": "typed",
@@ -701,7 +705,8 @@
           "accept": [
             "Die Wohnung ist sehr hell."
           ],
-          "why": "Die Wohnung ist sehr hell. No ending after sein."
+          "why": "Die Wohnung ist sehr hell. No ending after sein.",
+          "explain": "After sein, adjectives take no ending: Die Wohnung ist hell. Sehr goes before the adjective. Hell means bright; the opposite is dunkel."
         },
         {
           "kind": "typed",
@@ -710,7 +715,8 @@
           "accept": [
             "Ab wann ist die Wohnung frei?"
           ],
-          "why": "Ab wann ist die Wohnung frei?"
+          "why": "Ab wann ist die Wohnung frei?",
+          "explain": "Ab wann means 'from when' and asks about a starting date. Frei means available. The verb ist is in second position after the question word."
         },
         {
           "kind": "choice",
@@ -721,7 +727,9 @@
             "No, usually a living room and a bedroom"
           ],
           "answer": 1,
-          "why": "No. Usually one living room and one bedroom."
+          "why": "No. Usually one living room and one bedroom.",
+          "explain": "In Germany Zimmer counts the rooms apart from the kitchen and bathroom, so a 2-Zimmer-Wohnung typically has a living room and a bedroom. Always check the plan.",
+          "whyNot": ["It has two rooms, but not two bedrooms. One is the living room.",""]
         },
         {
           "kind": "typed",
@@ -730,7 +738,8 @@
           "accept": [
             "größer als"
           ],
-          "why": "größer als. -er + umlaut + als."
+          "why": "größer als. -er + umlaut + als.",
+          "explain": "The comparative of groß is größer, with an umlaut and -er. 'Than' is als: größer als meine. Many short adjectives get an umlaut in the comparative: alt – älter, jung – jünger."
         },
         {
           "kind": "choice",
@@ -743,7 +752,9 @@
             "Erdgeschoss, the ground floor"
           ],
           "answer": 0,
-          "why": "Einbauküche, a fitted kitchen. Many German flats come without a kitchen."
+          "why": "Einbauküche, a fitted kitchen. Many German flats come without a kitchen.",
+          "explain": "EBK is the abbreviation for Einbauküche, a fitted kitchen. In Germany many flats are rented without a kitchen, so EBK is a selling point. Check the ad.",
+          "whyNot": ["","A single bed would be Einzelbett, which is not what the abbreviation EBK stands for.","An entrance hall is Flur or Eingangsbereich.","The ground floor is EG."]
         },
         {
           "kind": "typed",
@@ -752,7 +763,8 @@
           "accept": [
             "Darf ich ein Haustier haben?"
           ],
-          "why": "Darf ich ein Haustier haben?"
+          "why": "Darf ich ein Haustier haben?",
+          "explain": "Darf ich ... haben? asks permission. Dürfen is a modal verb, so haben goes to the end. Das Haustier means pet, and ein is the article because it is the object."
         }
       ]
     }

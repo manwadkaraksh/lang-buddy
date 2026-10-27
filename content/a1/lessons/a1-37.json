@@ -271,49 +271,56 @@
           "id": "a1-37.q1",
           "q": "Make a sentence: aufstehen / ich / um 6 Uhr",
           "accept": ["Ich stehe um 6 Uhr auf.", "Ich stehe um sechs Uhr auf."],
-          "why": "Ich stehe um 6 Uhr auf. The prefix goes to the end."
+          "why": "Ich stehe um 6 Uhr auf. The prefix goes to the end.",
+          "explain": "Aufstehen is a separable verb: it splits into stehe ... auf. The main part (stehe) stays in second position and the prefix (auf) goes to the very end. The time phrase um 6 Uhr sits in between."
         },
         {
           "kind": "typed",
           "id": "a1-37.q2",
           "q": "Make a sentence: anrufen / Jonas / mich / heute",
           "accept": ["Jonas ruft mich heute an."],
-          "why": "Jonas ruft mich heute an."
+          "why": "Jonas ruft mich heute an.",
+          "explain": "Anrufen splits like all separable verbs: ruft ... an. Jonas is position 1, ruft is position 2, and an is last. Mich is the accusative of ich, because you call someone."
         },
         {
           "kind": "typed",
           "id": "a1-37.q3",
           "q": "Ask \"Are you coming along?\"",
           "accept": ["Kommst du mit?"],
-          "why": "Kommst du mit?"
+          "why": "Kommst du mit?",
+          "explain": "Mitkommen splits into komm ... mit. In a yes/no question the verb is first and the prefix goes to the end: Kommst du mit? This is a common invitation among friends."
         },
         {
           "kind": "typed",
           "id": "a1-37.q4",
           "q": "Fill in both gaps: Der Zug ___ um 10 Uhr ___. (ankommen)",
           "accept": ["kommt an", "kommt ... an"],
-          "why": "kommt ... an."
+          "why": "kommt ... an.",
+          "explain": "Ankommen splits in a statement: kommt ... an. Der Zug is first, kommt is second, and the prefix an closes the sentence after um 10 Uhr."
         },
         {
           "kind": "typed",
           "id": "a1-37.q5",
           "q": "Fill in both gaps: Wann ___ der Film ___? (anfangen)",
           "accept": ["fängt an", "fängt ... an"],
-          "why": "fängt ... an. The vowel still changes."
+          "why": "fängt ... an. The vowel still changes.",
+          "explain": "Anfangen is irregular like fahren: a changes to ä in the er/sie/es form, so fängt an. The question Wann fängt der Film an? has the question word first, the verb second and the prefix last."
         },
         {
           "kind": "typed",
           "id": "a1-37.q6",
           "q": "With a modal: Ich möchte heute ___. (einkaufen)",
           "accept": ["einkaufen"],
-          "why": "einkaufen. With a modal, the verb stays whole."
+          "why": "einkaufen. With a modal, the verb stays whole.",
+          "explain": "With a modal verb (möchte, kann, muss) the second verb goes to the end as an infinitive and stays whole. The separable prefix only splits when the verb is the conjugated verb: Ich möchte einkaufen."
         },
         {
           "kind": "typed",
           "id": "a1-37.q7",
           "q": "Command: \"Close the window!\" (du)",
           "accept": ["Mach das Fenster zu!"],
-          "why": "Mach das Fenster zu!"
+          "why": "Mach das Fenster zu!",
+          "explain": "Zumachen is separable: in the imperative the main part comes first, the prefix last: Mach das Fenster zu! The du-imperative is the stem (mach) with no ending and no du."
         },
         {
           "kind": "choice",
@@ -321,7 +328,9 @@
           "q": "What does Ich lade dich ein mean in a restaurant?",
           "options": ["It's my treat (I'm paying)", "I'm inviting you to my flat", "I'm loading you", "I'd like the bill"],
           "answer": 0,
-          "why": "\"It's my treat\": I'm paying."
+          "why": "\"It's my treat\": I'm paying.",
+          "explain": "Einladen means to invite. In a restaurant, Ich lade dich ein means you are paying for the other person: 'it's my treat'.",
+          "whyNot": ["","Inviting someone to your flat would be Ich lade dich zu mir ein. In a restaurant context it means you pay.","Laden also means to load, but in this phrase with ein it means to invite.","The bill is die Rechnung. Ich lade dich ein is not asking for it."]
         }
       ]
     }

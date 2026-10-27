@@ -664,7 +664,8 @@
             0,
             4
           ],
-          "why": "immer, oft, manchmal, selten, nie."
+          "why": "immer, oft, manchmal, selten, nie.",
+          "explain": "The ladder of frequency is immer (always), oft (often), manchmal (sometimes), selten (rarely), nie (never). Learn it as a set, because these words turn up in nearly every conversation about habits."
         },
         {
           "kind": "typed",
@@ -673,7 +674,8 @@
           "accept": [
             "Ich trinke manchmal Tee."
           ],
-          "why": "Ich trinke manchmal Tee. The adverb comes after the verb."
+          "why": "Ich trinke manchmal Tee. The adverb comes after the verb.",
+          "explain": "Frequency adverbs go after the verb in a normal statement: Ich trinke manchmal Tee. The verb stays in position 2. Manchmal can also start the sentence."
         },
         {
           "kind": "typed",
@@ -682,7 +684,8 @@
           "accept": [
             "Manchmal trinke ich Tee."
           ],
-          "why": "Manchmal trinke ich Tee. V2: verb second, subject third."
+          "why": "Manchmal trinke ich Tee. V2: verb second, subject third.",
+          "explain": "If you start with the adverb, the verb stays second and the subject moves behind it: Manchmal trinke ich Tee. The same applies to oft, immer and nie."
         },
         {
           "kind": "typed",
@@ -691,7 +694,8 @@
           "accept": [
             "Jede"
           ],
-          "why": "Jede. die Woche → jede."
+          "why": "Jede. die Woche → jede.",
+          "explain": "Jed- ('every') has the endings of der/die/das. Die Woche is feminine, so jede Woche. Without a preposition, time expressions use the accusative: jeden Tag, jede Woche, jedes Jahr."
         },
         {
           "kind": "typed",
@@ -702,7 +706,8 @@
             "zweimal in der Woche",
             "zweimal die Woche"
           ],
-          "why": "zweimal pro Woche. (or zweimal in der Woche)"
+          "why": "zweimal pro Woche. (or zweimal in der Woche)",
+          "explain": "Zweimal is 'twice', and pro Woche means 'per week'. Pro is the easiest way to say 'per'. In der Woche also works."
         },
         {
           "kind": "typed",
@@ -711,7 +716,8 @@
           "accept": [
             "Ich gehe jeden Tag zur Arbeit."
           ],
-          "why": "Ich gehe jeden Tag zur Arbeit. Time before place."
+          "why": "Ich gehe jeden Tag zur Arbeit. Time before place.",
+          "explain": "Time comes before place in a sentence: jeden Tag (time) zur Arbeit (place). Jeden is accusative of masculine Tag. Zur is zu + der, because die Arbeit is feminine."
         },
         {
           "kind": "typed",
@@ -720,7 +726,8 @@
           "accept": [
             "montags"
           ],
-          "why": "montags."
+          "why": "montags.",
+          "explain": "Montags (with -s) means 'on Mondays' or 'every Monday'. Add -s to any day for a habit. It is written with a small letter, since it's an adverb."
         },
         {
           "kind": "typed",
@@ -729,7 +736,8 @@
           "accept": [
             "Noch nicht."
           ],
-          "why": "Noch nicht."
+          "why": "Noch nicht.",
+          "explain": "Noch nicht means 'not yet'. Noch nie means 'never yet' (never so far), and schon means 'already'. The three words work as a family."
         }
       ]
     }

@@ -201,21 +201,25 @@
           "q": "What time is halb drei?",
           "options": ["2:30", "3:30", "2:15", "3:15"],
           "answer": 0,
-          "why": "2:30. halb drei is half on the way to three."
+          "why": "2:30. halb drei is half on the way to three.",
+          "explain": "Halb drei means 'half to three', so it is half past two: 2:30. German counts toward the next hour, so halb + the next hour. That is why halb drei is not 3:30.",
+          "whyNot": ["","3:30 would be halb vier. Halb counts toward the next hour.","2:15 would be Viertel nach zwei.","3:15 would be Viertel nach drei."]
         },
         {
           "kind": "typed",
           "id": "a1-23.q2",
-          "q": "Say 6:15 casually.",
+          "q": "Write 6:15 in German words, the casual way.",
           "accept": ["Viertel nach sechs"],
-          "why": "Viertel nach sechs."
+          "why": "Viertel nach sechs.",
+          "explain": "Viertel nach means 'a quarter past', so 6:15 is Viertel nach sechs. It uses the hour that just passed, not the next one: sechs."
         },
         {
           "kind": "typed",
           "id": "a1-23.q3",
-          "q": "Say 9:45 casually.",
+          "q": "Write 9:45 in German words, the casual way.",
           "accept": ["Viertel vor zehn"],
-          "why": "Viertel vor zehn."
+          "why": "Viertel vor zehn.",
+          "explain": "A quarter to the next hour is Viertel vor + the next hour. 9:45 is nearly ten, so Viertel vor zehn. Some regions say dreiviertel zehn, but Viertel vor is understood everywhere."
         },
         {
           "kind": "choice",
@@ -223,14 +227,17 @@
           "q": "What time is zwanzig vor elf?",
           "options": ["10:40", "11:20", "10:20", "11:40"],
           "answer": 0,
-          "why": "10:40."
+          "why": "10:40.",
+          "explain": "Zwanzig vor elf means 'twenty before eleven', so 10:40. With vor you count back from the next hour. Zwanzig nach zehn would be 10:20.",
+          "whyNot": ["","11:20 would be zwanzig nach elf.","10:20 would be zwanzig nach zehn.","11:40 would be zwanzig vor zwölf."]
         },
         {
           "kind": "typed",
           "id": "a1-23.q5",
-          "q": "Say 4:30 casually.",
+          "q": "Write 4:30 in German words, the casual way.",
           "accept": ["halb fünf"],
-          "why": "halb fünf."
+          "why": "halb fünf.",
+          "explain": "Half past is halb + the next hour: 4:30 is halb fünf, 'half toward five'. English speakers often expect halb vier, but that is 3:30."
         },
         {
           "kind": "choice",
@@ -238,7 +245,9 @@
           "q": "Your friend says um halb zehn. You arrive at 10:30. On time?",
           "options": ["No, you're an hour late", "Yes, on time", "No, you're half an hour late", "No, you're early"],
           "answer": 0,
-          "why": "No, you're an hour late! Halb zehn is 9:30."
+          "why": "No, you're an hour late! Halb zehn is 9:30.",
+          "explain": "Halb zehn is 9:30, not 10:30, because halb names the next hour (ten). If you arrive at 10:30 you are an hour late. When in doubt, check the digits: Also um 9:30?",
+          "whyNot": ["","You would be on time only at 9:30. 10:30 is later than halb zehn.","Half an hour late would mean arriving at 10:00. You arrive at 10:30, which is an hour late.","You are not early; halb zehn is already over."]
         },
         {
           "kind": "choice",
@@ -246,14 +255,17 @@
           "q": "What does kurz nach acht mean?",
           "options": ["Just after eight", "Just before eight", "Half past eight", "Eight sharp"],
           "answer": 0,
-          "why": "Just after eight."
+          "why": "Just after eight.",
+          "explain": "Kurz nach means 'shortly after', so kurz nach acht is a few minutes after 8:00. The mirror is kurz vor (shortly before). Both are common when the exact time does not matter.",
+          "whyNot": ["","Just before eight is kurz vor acht.","Half past eight is halb neun (the next hour).","Eight sharp is Punkt acht."]
         },
         {
           "kind": "typed",
           "id": "a1-23.q8",
-          "q": "Say 1:35 casually.",
+          "q": "Write 1:35 in German words, the casual way.",
           "accept": ["fünf nach halb zwei"],
-          "why": "fünf nach halb zwei."
+          "why": "fünf nach halb zwei.",
+          "explain": "For times between halb and the hour, German counts from halb: 1:35 is five past half two, fünf nach halb zwei. The hour you name is the next hour, zwei, because halb zwei is 1:30."
         }
       ]
     }

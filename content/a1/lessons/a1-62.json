@@ -640,7 +640,8 @@
           "accept": [
             "Ich möchte ein Paket abholen."
           ],
-          "why": "Ich möchte ein Paket abholen."
+          "why": "Ich möchte ein Paket abholen.",
+          "explain": "Abholen is separable, but after the modal möchte it stays whole at the end. Ein Paket is neuter and the object. You pick up a parcel at the counter with your ID and the notification slip."
         },
         {
           "kind": "typed",
@@ -650,7 +651,8 @@
             "Zehn Briefmarken, bitte.",
             "Zehn Briefmarken bitte."
           ],
-          "why": "Zehn Briefmarken, bitte."
+          "why": "Zehn Briefmarken, bitte.",
+          "explain": "Die Briefmarke (stamp) is feminine and the plural is Briefmarken. After a number, the noun is plural: zehn Briefmarken. Bitte makes it a polite request."
         },
         {
           "kind": "typed",
@@ -659,7 +661,8 @@
           "accept": [
             "meiner Mutter"
           ],
-          "why": "meiner Mutter. Dative feminine: -er."
+          "why": "meiner Mutter. Dative feminine: -er.",
+          "explain": "Schicken has two objects: the receiver in the dative and the thing in the accusative. Die Mutter is feminine, so the dative possessive is meiner: meiner Mutter. Eine Karte is the accusative."
         },
         {
           "kind": "order",
@@ -677,7 +680,8 @@
             1,
             0
           ],
-          "why": "Ich schicke dir ein Foto. Person (dative) before thing (accusative)."
+          "why": "Ich schicke dir ein Foto. Person (dative) before thing (accusative).",
+          "explain": "With two objects, the person (dative) comes before the thing (accusative) when both are nouns or when the person is a pronoun: Ich schicke dir ein Foto. The verb is second, after ich."
         },
         {
           "kind": "choice",
@@ -690,7 +694,9 @@
             "A postcard"
           ],
           "answer": 0,
-          "why": "Registered mail."
+          "why": "Registered mail.",
+          "explain": "Per Einschreiben means sent as registered mail. It costs extra, but the post office gives you a receipt and the recipient signs for it. It is used for important documents.",
+          "whyNot": ["","Airmail is per Luftpost.","Express delivery is Express or Eilzustellung.","A postcard is eine Postkarte."]
         },
         {
           "kind": "choice",
@@ -701,7 +707,9 @@
             "After the street"
           ],
           "answer": 1,
-          "why": "After. Kastanienallee 12."
+          "why": "After. Kastanienallee 12.",
+          "explain": "In Germany the house number comes after the street name: Kastanienallee 12. The postcode comes before the town: 10115 Berlin. This is the opposite of the English order for the house number.",
+          "whyNot": ["Before the street is the English order. In German the number comes after.",""]
         },
         {
           "kind": "choice",
@@ -714,7 +722,9 @@
             "Green"
           ],
           "answer": 0,
-          "why": "Yellow."
+          "why": "Yellow.",
+          "explain": "German postboxes (Briefkasten) are yellow, the colour of Deutsche Post. A blue box is not a postbox. Look for the post horn symbol and the collection times.",
+          "whyNot": ["","Red postboxes are British, not German.","Blue is not the colour of German postboxes. It is the colour of the paper recycling bin.","Green is not the colour of German postboxes."]
         },
         {
           "kind": "typed",
@@ -724,7 +734,8 @@
             "Was kostet das nach England?",
             "Was kostet es nach England?"
           ],
-          "why": "Was kostet das nach England?"
+          "why": "Was kostet das nach England?",
+          "explain": "Was kostet das nach England? asks the price for sending something. Nach is used with countries and cities without an article. Das refers to the item you hand over."
         }
       ]
     }

@@ -171,42 +171,48 @@
           "id": "a1-27.q1",
           "q": "Ich suche ___ Handy. (my)",
           "accept": ["mein"],
-          "why": "mein. das Handy: no change."
+          "why": "mein. das Handy: no change.",
+          "explain": "Das Handy is neuter, and the accusative of neuter is the same as the nominative, so mein stays mein. Only masculine possessives add -en in the accusative."
         },
         {
           "kind": "typed",
           "id": "a1-27.q2",
           "q": "Ich suche ___ Ausweis. (my)",
           "accept": ["meinen"],
-          "why": "meinen. der Ausweis is masculine."
+          "why": "meinen. der Ausweis is masculine.",
+          "explain": "Der Ausweis is masculine and the object of suchen, so mein becomes meinen. The masculine accusative always gets -en."
         },
         {
           "kind": "typed",
           "id": "a1-27.q3",
           "q": "Hast du ___ Jacke? (your, du)",
           "accept": ["deine"],
-          "why": "deine. die Jacke is feminine."
+          "why": "deine. die Jacke is feminine.",
+          "explain": "Die Jacke is feminine. Feminine possessives end in -e in the nominative and the accusative: deine Jacke."
         },
         {
           "kind": "typed",
           "id": "a1-27.q4",
           "q": "Er besucht ___ Vater. (his)",
           "accept": ["seinen"],
-          "why": "seinen."
+          "why": "seinen.",
+          "explain": "Vater is masculine and is the object of besuchen, so sein takes -en: seinen Vater. The owner (his) gives the word, and the case gives the ending."
         },
         {
           "kind": "typed",
           "id": "a1-27.q5",
           "q": "Sie ruft ___ Bruder an. (her)",
           "accept": ["ihren"],
-          "why": "ihren."
+          "why": "ihren.",
+          "explain": "Bruder is masculine, and anrufen takes an accusative object, so ihr + en = ihren Bruder. The sentence is Sie ruft ihren Bruder an; the prefix an goes to the end."
         },
         {
           "kind": "typed",
           "id": "a1-27.q6",
           "q": "Wir lieben ___ Wohnung. (our)",
           "accept": ["unsere"],
-          "why": "unsere. die Wohnung is feminine."
+          "why": "unsere. die Wohnung is feminine.",
+          "explain": "Die Wohnung is feminine, and feminine nouns use the -e ending in the accusative: unsere Wohnung. The same as in the nominative."
         },
         {
           "kind": "choice",
@@ -214,14 +220,17 @@
           "q": "Nominative or accusative? Mein Kaffee ist kalt.",
           "options": ["Nominative", "Accusative"],
           "answer": 0,
-          "why": "Nominative. The coffee is the subject."
+          "why": "Nominative. The coffee is the subject.",
+          "explain": "Kaffee is the subject of the sentence, the thing that is cold. Subjects are in the nominative. Mein Kaffee has no -en, because the masculine nominative has no ending.",
+          "whyNot": ["","The accusative would be meinen Kaffee, and the coffee would be the object. Here it is the subject."]
         },
         {
           "kind": "typed",
           "id": "a1-27.q8",
           "q": "Formal: \"Your passport, please.\"",
           "accept": ["Ihren Pass, bitte."],
-          "why": "Ihren Pass, bitte. der Pass is masculine."
+          "why": "Ihren Pass, bitte. der Pass is masculine.",
+          "explain": "Formal your is Ihr, capitalised. Pass is masculine and is the object, so Ihren Pass. The capital I shows it is the formal 'your' and not 'her' or 'their'."
         }
       ]
     }

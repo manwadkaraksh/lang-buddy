@@ -204,21 +204,25 @@
             "At the weekend I play."
           ],
           "answer": 0,
-          "why": "Abends means in the evening, and lerne ich Deutsch means I learn German."
+          "why": "Abends means in the evening, and lerne ich Deutsch means I learn German.",
+          "explain": "Abends means 'in the evenings' and starts the sentence, so the verb lerne takes position 2 and the subject ich follows: Abends lerne ich Deutsch. Time words ending in -s mean 'regularly': morgens, mittags, abends.",
+          "whyNot": ["","In the morning I work would be Morgens arbeite ich. The audio had Abends and lerne.","At the weekend I play would be Am Wochenende spiele ich. The audio had Abends."]
         },
         {
           "kind": "typed",
           "id": "a1-14.q2",
           "q": "Translate: \"We're playing football tomorrow.\"",
           "accept": ["Morgen spielen wir Fußball.", "Wir spielen morgen Fußball."],
-          "why": "Morgen spielen wir Fußball. (or Wir spielen morgen Fußball.)"
+          "why": "Morgen spielen wir Fußball. (or Wir spielen morgen Fußball.)",
+          "explain": "German often uses the present tense for the near future, so spielen is enough with morgen. Both Morgen spielen wir Fußball and Wir spielen morgen Fußball are correct; the verb stays second in both."
         },
         {
           "kind": "typed",
           "id": "a1-14.q3",
           "q": "Fill in: ___ du Kaffee? (trinken)",
           "accept": ["Trinkst"],
-          "why": "Trinkst."
+          "why": "Trinkst.",
+          "explain": "A yes/no question starts with the verb, and du needs -st: Trinkst du Kaffee?. Kaffee has no article here, since you mean coffee in general."
         },
         {
           "kind": "listen",
@@ -235,28 +239,33 @@
             "Jonas works every day."
           ],
           "answer": 0,
-          "why": "fast jeden Tag is almost every day."
+          "why": "fast jeden Tag is almost every day.",
+          "explain": "Fast jeden Tag is 'almost every day'. Kocht is the er form of kochen, so Jonas cooks. Einkaufen would be shopping and arbeiten would be working, but the audio had kocht.",
+          "whyNot": ["","Shopping would be kauft ein. The audio had kocht.","Working would be arbeitet. The audio had kocht."]
         },
         {
           "kind": "typed",
           "id": "a1-14.q5",
           "q": "Fill in: Sie (she) ___ eine Wohnung. (suchen)",
           "accept": ["sucht"],
-          "why": "sucht."
+          "why": "sucht.",
+          "explain": "Sie (she) takes the er/sie/es ending -t: sie sucht. Suchen is regular. Be careful: with Sie (formal) or sie (they) it would be suchen."
         },
         {
           "kind": "typed",
           "id": "a1-14.q6",
           "q": "Correct it: Ich bin arbeiten heute.",
           "accept": ["Heute arbeite ich.", "Ich arbeite heute."],
-          "why": "Heute arbeite ich. (or Ich arbeite heute.)"
+          "why": "Heute arbeite ich. (or Ich arbeite heute.)",
+          "explain": "Ich bin arbeiten is an English habit of using 'am working'. German has one present tense, so you only need the conjugated verb: Ich arbeite heute. Never use sein with a plain verb like this."
         },
         {
           "kind": "typed",
           "id": "a1-14.q7",
           "q": "Fill in: Ich ___ mit Karte. (bezahlen)",
           "accept": ["bezahle"],
-          "why": "bezahle."
+          "why": "bezahle.",
+          "explain": "With ich the ending is -e: ich bezahle. Bezahlen is a regular verb with a prefix (be-) that stays fixed. Mit Karte (by card) takes no article, like bar for cash."
         },
         {
           "kind": "order",
@@ -264,7 +273,8 @@
           "q": "Build a sentence about your week, starting with Abends.",
           "tokens": ["ich", "Deutsch", "Abends", "lerne"],
           "answer": [2, 3, 0, 1],
-          "why": "Abends lerne ich Deutsch. The verb is in position 2 and has the right ending."
+          "why": "Abends lerne ich Deutsch. The verb is in position 2 and has the right ending.",
+          "explain": "Start with Abends, then the verb in position 2, then the subject and the object: Abends lerne ich Deutsch. Check two things in any sentence: the verb is second, and its ending fits the subject."
         }
       ]
     }

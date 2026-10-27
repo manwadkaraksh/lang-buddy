@@ -232,14 +232,16 @@
           "id": "a1-09.q1",
           "q": "Start with Morgen: Ich arbeite morgen.",
           "accept": ["Morgen arbeite ich."],
-          "why": "Morgen arbeite ich. The time is chair 1, the verb stays in chair 2."
+          "why": "Morgen arbeite ich. The time is chair 1, the verb stays in chair 2.",
+          "explain": "In a German statement the conjugated verb is always in second position, not second word. When you put a time word like Morgen first, the subject ich moves behind the verb: Morgen arbeite ich. English keeps 'I' first ('Tomorrow I work'), which is why this feels odd."
         },
         {
           "kind": "typed",
           "id": "a1-09.q2",
           "q": "Correct it: Am Freitag wir gehen tanzen.",
           "accept": ["Am Freitag gehen wir tanzen."],
-          "why": "Am Freitag gehen wir tanzen. The verb comes right after the time."
+          "why": "Am Freitag gehen wir tanzen. The verb comes right after the time.",
+          "explain": "Am Freitag is one block that fills position 1, so the verb gehen comes straight after it and the subject wir follows: Am Freitag gehen wir tanzen. A second verb (tanzen) goes to the end as an infinitive."
         },
         {
           "kind": "listen",
@@ -255,14 +257,17 @@
             "Ich koche heute Pasta."
           ],
           "answer": 0,
-          "why": "Heute koche ich Pasta. Heute is in chair 1 and the verb koche is in chair 2."
+          "why": "Heute koche ich Pasta. Heute is in chair 1 and the verb koche is in chair 2.",
+          "explain": "Both sentences mean the same, but the audio started with Heute. When something other than the subject comes first, the verb stays second and the subject moves behind it: Heute koche ich, not Heute ich koche.",
+          "whyNot": ["","Ich koche heute Pasta is correct German with the same meaning, but the audio began with Heute, not Ich."]
         },
         {
           "kind": "typed",
           "id": "a1-09.q4",
           "q": "Start with Im Park: Wir spielen im Park Fußball.",
           "accept": ["Im Park spielen wir Fußball."],
-          "why": "Im Park spielen wir Fußball."
+          "why": "Im Park spielen wir Fußball.",
+          "explain": "Im Park is a place phrase and counts as one block in position 1. The verb spielen follows it, then the subject wir, then the rest: Im Park spielen wir Fußball."
         },
         {
           "kind": "listen",
@@ -279,7 +284,9 @@
             "Am Sonntag koche ich Pasta."
           ],
           "answer": 0,
-          "why": "Am Sonntag is all of chair 1, and schlafe is chair 2."
+          "why": "Am Sonntag is all of chair 1, and schlafe is chair 2.",
+          "explain": "Am Sonntag (on Sunday) is the whole first block, and schlafe is the verb in position 2. Schlafen means to sleep and lange means for a long time. Listen for the verb to tell the three sentences apart.",
+          "whyNot": ["","Spiele Fußball means play football. The audio had schlafe (sleep).","Koche Pasta means cook pasta. The audio had schlafe (sleep)."]
         },
         {
           "kind": "order",
@@ -287,14 +294,16 @@
           "q": "Put in order, starting with Abends.",
           "tokens": ["trinke", "Tee", "ich", "Abends"],
           "answer": [3, 0, 2, 1],
-          "why": "Abends trinke ich Tee."
+          "why": "Abends trinke ich Tee.",
+          "explain": "Abends (in the evenings) takes position 1, the verb trinke takes position 2, then the subject ich and the object Tee: Abends trinke ich Tee. Check that the verb is second before you finish."
         },
         {
           "kind": "typed",
           "id": "a1-09.q7",
           "q": "Correct it: Heute Jonas kocht.",
           "accept": ["Heute kocht Jonas."],
-          "why": "Heute kocht Jonas."
+          "why": "Heute kocht Jonas.",
+          "explain": "Heute is in position 1, so the verb kocht must come next and then the subject Jonas. Two single words can be positions 1 and 3, but never 1 and 2 before the verb."
         },
         {
           "kind": "choice",
@@ -302,7 +311,9 @@
           "q": "Which sentence starts with Am Wochenende and is correct?",
           "options": ["Am Wochenende ich schlafe lange.", "Ich am Wochenende schlafe lange.", "Am Wochenende schlafe ich lange.", "Am Wochenende lange ich schlafe."],
           "answer": 2,
-          "why": "Am Wochenende schlafe ich lange. The verb comes straight after Am Wochenende."
+          "why": "Am Wochenende schlafe ich lange. The verb comes straight after Am Wochenende.",
+          "explain": "After a time phrase at the start, the verb comes next, then the subject, then the rest. The correct pattern is time + verb + subject + extras. The other options break it by putting the subject too early or the verb too late.",
+          "whyNot": ["The subject ich cannot come before the verb after Am Wochenende. The verb is always second.","This starts with Ich, but the sentence has to start with Am Wochenende, and the verb is not in second position.","","The verb schlafe cannot go at the end of a normal statement. It must be second."]
         }
       ]
     }

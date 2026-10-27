@@ -207,56 +207,64 @@
           "id": "a1-31.q1",
           "q": "Ich sehe ___. (you, du)",
           "accept": ["dich"],
-          "why": "dich."
+          "why": "dich.",
+          "explain": "Dich is the accusative of du: ich sehe dich. The nominative pronoun (du) changes when it is the object. The set is mich, dich, ihn, sie, es, uns, euch, sie, Sie."
         },
         {
           "kind": "typed",
           "id": "a1-31.q2",
           "q": "Kennst du ___? (him)",
           "accept": ["ihn"],
-          "why": "ihn."
+          "why": "ihn.",
+          "explain": "Ihn is the accusative of er. Kennen takes a direct object, so the pronoun changes. Er becomes ihn, and the others (sie, es) stay the same in the singular."
         },
         {
           "kind": "typed",
           "id": "a1-31.q3",
           "q": "Der Kaffee? Ich trinke ___ schwarz.",
           "accept": ["ihn"],
-          "why": "ihn. der Kaffee is masculine."
+          "why": "ihn. der Kaffee is masculine.",
+          "explain": "Der Kaffee is masculine, so the pronoun is er, and as an object it is ihn. The pronoun must match both the gender of the noun and its role in the sentence: Ich trinke ihn schwarz."
         },
         {
           "kind": "typed",
           "id": "a1-31.q4",
           "q": "Die Tasche? Ich kaufe ___.",
           "accept": ["sie"],
-          "why": "sie. die Tasche is feminine."
+          "why": "sie. die Tasche is feminine.",
+          "explain": "Die Tasche is feminine, so the pronoun is sie. In the accusative sie stays sie, so only the masculine changes: er → ihn."
         },
         {
           "kind": "typed",
           "id": "a1-31.q5",
           "q": "Das Auto? Wir verkaufen ___.",
           "accept": ["es"],
-          "why": "es. das Auto is neuter."
+          "why": "es. das Auto is neuter.",
+          "explain": "Das Auto is neuter, so the pronoun is es. It is the same in the nominative and accusative: das Auto → es. Wir verkaufen es."
         },
         {
           "kind": "typed",
           "id": "a1-31.q6",
           "q": "Er besucht ___. (us)",
           "accept": ["uns"],
-          "why": "uns."
+          "why": "uns.",
+          "explain": "Uns means 'us' in both the accusative and the dative. It is the object of besuchen, so Er besucht uns. Wir becomes uns, ihr becomes euch."
         },
         {
           "kind": "typed",
           "id": "a1-31.q7",
           "q": "Ich verstehe ___ nicht. (you, formal)",
           "accept": ["Sie"],
-          "why": "Sie."
+          "why": "Sie.",
+          "explain": "Formal you stays Sie in the accusative. Only the du forms (du → dich) and the masculine (er → ihn) change. The capital S is kept: Ich verstehe Sie nicht."
         },
         {
           "kind": "typed",
           "id": "a1-31.q8",
           "q": "Translate: \"I'll call you.\" (du)",
           "accept": ["Ich rufe dich an."],
-          "why": "Ich rufe dich an."
+          "why": "Ich rufe dich an.",
+          "explain": "Anrufen is a separable verb: the prefix an goes to the end and the pronoun sits in the middle. Ich rufe dich an. Dich is the accusative of du."
         }
       ]
     }

@@ -169,7 +169,9 @@
           "q": "___ Stuhl (der Stuhl)",
           "options": ["ein", "eine"],
           "answer": 0,
-          "why": "ein Stuhl. der becomes ein."
+          "why": "ein Stuhl. der becomes ein.",
+          "explain": "Ein is the indefinite article for masculine and neuter nouns; eine is for feminine. Der Stuhl is masculine, so ein Stuhl. Compare English 'a chair'.",
+          "whyNot": ["","Eine is for feminine nouns (die). Stuhl is masculine."]
         },
         {
           "kind": "choice",
@@ -177,7 +179,9 @@
           "q": "___ Tasche (die Tasche)",
           "options": ["ein", "eine"],
           "answer": 1,
-          "why": "eine Tasche. die becomes eine."
+          "why": "eine Tasche. die becomes eine.",
+          "explain": "Die Tasche is feminine, so the indefinite article is eine. A trick: die becomes eine, der and das both become ein.",
+          "whyNot": ["Ein is for masculine and neuter nouns. Tasche is feminine.",""]
         },
         {
           "kind": "choice",
@@ -185,7 +189,9 @@
           "q": "___ Fenster (das Fenster)",
           "options": ["ein", "eine"],
           "answer": 0,
-          "why": "ein Fenster. das becomes ein."
+          "why": "ein Fenster. das becomes ein.",
+          "explain": "Das Fenster is neuter, and neuter nouns use ein, just like masculine. Only the feminine is different: eine.",
+          "whyNot": ["","Eine is feminine. Fenster is neuter."]
         },
         {
           "kind": "choice",
@@ -193,14 +199,17 @@
           "q": "\"Books\" in German needs which article?",
           "options": ["ein", "eine", "no article", "der"],
           "answer": 2,
-          "why": "None: Bücher."
+          "why": "None: Bücher.",
+          "explain": "German has no plural of ein: you just use the plural noun without an article, Bücher, like English 'books'. Eine Bücher would be wrong, since eine is singular. Der Bücher is not a correct form.",
+          "whyNot": ["Ein is singular, so it can't go with a plural noun.","Eine is singular feminine. It can't go with Bücher.","","Der means 'the' and is singular masculine. It does not mean 'some' and does not fit a plural."]
         },
         {
           "kind": "typed",
           "id": "a1-20.q5",
           "q": "Correct it: Das ist ein Wohnung.",
           "accept": ["Das ist eine Wohnung."],
-          "why": "Das ist eine Wohnung. (die Wohnung)"
+          "why": "Das ist eine Wohnung. (die Wohnung)",
+          "explain": "Die Wohnung is feminine, so you need eine. Ein Wohnung is a very common slip when learners forget the gender. Whenever you learn a noun, learn it with its article."
         },
         {
           "kind": "choice",
@@ -208,21 +217,25 @@
           "q": "First mention or second? Da ist ein Bus. ___ Bus ist voll.",
           "options": ["Der", "Ein", "Eine", "Das"],
           "answer": 0,
-          "why": "Der Bus ist voll. It's the second mention, so \"the\"."
+          "why": "Der Bus ist voll. It's the second mention, so \"the\".",
+          "explain": "The first time you mention something you use ein: ein Bus. Once both speakers know which one, you switch to the definite article: der Bus. The same thing happens in English with 'a' and 'the'.",
+          "whyNot": ["","Ein is for first mention. This is the second mention, which needs 'the'.","Eine is feminine, and Bus is masculine.","Das is neuter, and Bus is masculine."]
         },
         {
           "kind": "typed",
           "id": "a1-20.q7",
           "q": "Correct it: Ich bin ein Student.",
           "accept": ["Ich bin Student."],
-          "why": "Ich bin Student. No article with jobs."
+          "why": "Ich bin Student. No article with jobs.",
+          "explain": "No article is used for jobs, nationalities and religions after sein: Ich bin Student, Ich bin Deutsche. With an adjective the article returns: Ich bin ein netter Student."
         },
         {
           "kind": "typed",
           "id": "a1-20.q8",
           "q": "Translate: \"Is there a supermarket here?\"",
           "accept": ["Gibt es hier einen Supermarkt?"],
-          "why": "Gibt es hier einen Supermarkt? You'll learn why it's einen in Lesson 26: Gibt es takes the accusative. For now, learn it as a phrase."
+          "why": "Gibt es hier einen Supermarkt? You'll learn why it's einen in Lesson 26: Gibt es takes the accusative. For now, learn it as a phrase.",
+          "explain": "Gibt es ... ('is there ...') introduces something that exists. After it, the noun takes a special ending in the masculine: einen Supermarkt. The reason is the accusative case, which you meet later, so learn it as a phrase for now."
         }
       ]
     }

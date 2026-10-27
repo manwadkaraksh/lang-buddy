@@ -610,7 +610,9 @@
             "The bottle bank"
           ],
           "answer": 0,
-          "why": "The yellow bin (packaging)."
+          "why": "The yellow bin (packaging).",
+          "explain": "In Germany plastic packaging, such as yoghurt pots, goes in the yellow bin or bag (gelbe Tonne). Paper goes in the blue bin, organic waste in the brown one and glass in the bottle bank.",
+          "whyNot": ["","Paper is for the blue bin, and yoghurt pots are plastic.","Organic waste goes in the brown bin.","Only glass goes in the bottle bank."]
         },
         {
           "kind": "choice",
@@ -623,7 +625,9 @@
             "The bottle bank"
           ],
           "answer": 1,
-          "why": "The blue bin (paper)."
+          "why": "The blue bin (paper).",
+          "explain": "Newspaper is paper, so it goes in the blue bin (Papiertonne). Cardboard and magazines go in there too, but not dirty paper such as greasy pizza boxes.",
+          "whyNot": ["The yellow bin is for plastic and metal packaging.","","The brown bin is for organic waste.","The bottle bank is for glass."]
         },
         {
           "kind": "typed",
@@ -632,7 +636,8 @@
           "accept": [
             "Man muss den Müll trennen."
           ],
-          "why": "Man muss den Müll trennen."
+          "why": "Man muss den Müll trennen.",
+          "explain": "Man means 'one' or 'you in general', and it takes the er/sie/es form of the verb: man muss. Trennen means to separate, and it is used for sorting rubbish: Müll trennen. Der Müll is masculine, accusative den."
         },
         {
           "kind": "typed",
@@ -642,7 +647,8 @@
             "Man darf sonntags nicht bohren.",
             "Sonntags darf man nicht bohren."
           ],
-          "why": "Man darf sonntags nicht bohren. nicht dürfen = forbidden (Lesson 59)."
+          "why": "Man darf sonntags nicht bohren. nicht dürfen = forbidden (Lesson 59).",
+          "explain": "Nicht dürfen means you mustn't. Sonntags means 'on Sundays' and is an adverb. Bohren means to drill. The sentence works with the time first or after man."
         },
         {
           "kind": "typed",
@@ -651,7 +657,8 @@
           "accept": [
             "den"
           ],
-          "why": "den. in + accusative (movement into), masculine."
+          "why": "den. in + accusative (movement into), masculine.",
+          "explain": "In takes the accusative when something moves into a place: Glas kommt in den Glascontainer. Der Glascontainer is masculine, so den. For where something is, in would take the dative."
         },
         {
           "kind": "choice",
@@ -664,7 +671,9 @@
             "Rent days"
           ],
           "answer": 0,
-          "why": "Quiet hours."
+          "why": "Quiet hours.",
+          "explain": "Ruhezeiten are quiet hours, when noise is not allowed. They usually include nights, Sundays and lunchtimes. Hausordnung lists them. Ruhe means quiet and Zeit means time.",
+          "whyNot": ["","Rubbish days are Müllabfuhr days.","Lunch breaks are Mittagspausen.","Rent days would be the day the rent is due."]
         },
         {
           "kind": "choice",
@@ -675,7 +684,9 @@
             "man muss"
           ],
           "answer": 1,
-          "why": "man muss. The er/sie/es form."
+          "why": "man muss. The er/sie/es form.",
+          "explain": "Man is a singular pronoun, so the verb takes the er/sie/es form: man muss, man darf, man kann. Müssen is the infinitive, and it is used with wir and sie, not with man.",
+          "whyNot": ["Müssen is the plural or infinitive form, which doesn't go with man.",""]
         },
         {
           "kind": "typed",
@@ -684,7 +695,8 @@
           "accept": [
             "Können Sie bitte leiser sein?"
           ],
-          "why": "Können Sie bitte leiser sein?"
+          "why": "Können Sie bitte leiser sein?",
+          "explain": "Können Sie bitte leiser sein? asks politely for less noise. Leiser is the comparative of leise (quiet). The formal Sie is used with neighbours you don't know well."
         }
       ]
     }

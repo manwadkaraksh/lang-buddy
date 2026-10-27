@@ -717,7 +717,8 @@
             "Eine Fahrkarte nach Hamburg hin und zurück, bitte.",
             "Hin und zurück nach Hamburg, bitte."
           ],
-          "why": "Eine Fahrkarte nach Hamburg, hin und zurück, bitte."
+          "why": "Eine Fahrkarte nach Hamburg, hin und zurück, bitte.",
+          "explain": "Hin und zurück means a return ticket (there and back). Nach takes a city without an article: nach Hamburg. Die Fahrkarte is feminine, so eine."
         },
         {
           "kind": "choice",
@@ -730,7 +731,9 @@
             "The train is leaving"
           ],
           "answer": 0,
-          "why": "The train is cancelled."
+          "why": "The train is cancelled.",
+          "explain": "Ausfallen means to be cancelled: Der Zug fällt aus. Fallen changes a to ä for er/sie/es and the prefix aus goes to the end. A late train is Der Zug hat Verspätung.",
+          "whyNot": ["","A late train is Verspätung.","A full train is voll.","A leaving train is abfahren."]
         },
         {
           "kind": "typed",
@@ -739,7 +742,8 @@
           "accept": [
             "fährt ab"
           ],
-          "why": "fährt ... ab. Separable verb: prefix to the end; fährt has the vowel change."
+          "why": "fährt ... ab. Separable verb: prefix to the end; fährt has the vowel change.",
+          "explain": "Abfahren is separable and fahren changes a to ä: fährt. Der Zug fährt um 10 Uhr ab. The prefix ab comes at the very end."
         },
         {
           "kind": "typed",
@@ -748,7 +752,8 @@
           "accept": [
             "Ich bin in Kassel umgestiegen."
           ],
-          "why": "Ich bin in Kassel umgestiegen. sein + ge- in the middle."
+          "why": "Ich bin in Kassel umgestiegen. sein + ge- in the middle.",
+          "explain": "Umsteigen is a movement verb, so the Perfekt uses sein: Ich bin in Kassel umgestiegen. It is separable, so ge- goes in the middle: um + ge + stiegen."
         },
         {
           "kind": "typed",
@@ -758,7 +763,8 @@
             "Von welchem Gleis fährt der Zug ab?",
             "Von welchem Gleis fährt der Zug?"
           ],
-          "why": "Von welchem Gleis fährt der Zug (ab)? von + dative → welchem."
+          "why": "Von welchem Gleis fährt der Zug (ab)? von + dative → welchem.",
+          "explain": "Von takes the dative, and das Gleis is neuter, so von welchem Gleis. Abfahren splits, and ab goes to the end. Gleis means platform or track."
         },
         {
           "kind": "typed",
@@ -767,7 +773,8 @@
           "accept": [
             "Ist dieser Platz frei?"
           ],
-          "why": "Ist dieser Platz frei?"
+          "why": "Ist dieser Platz frei?",
+          "explain": "Dieser Platz uses masculine nominative dies- + -er. Frei means free (not taken). You can also ask Ist hier noch frei?"
         },
         {
           "kind": "choice",
@@ -778,7 +785,9 @@
             "haben, because it's a regular verb"
           ],
           "answer": 0,
-          "why": "sein, because it's movement (A → B)."
+          "why": "sein, because it's movement (A → B).",
+          "explain": "Ankommen is a movement verb (you arrive somewhere), so the Perfekt uses sein: Ich bin angekommen. Being regular has nothing to do with it. Movement verbs use sein.",
+          "whyNot": ["","Regular verbs can still take sein. Movement from A to B decides the helper."]
         },
         {
           "kind": "typed",
@@ -787,7 +796,8 @@
           "accept": [
             "Ich habe meinen Anschluss verpasst."
           ],
-          "why": "Ich habe meinen Anschluss verpasst. verpassen is inseparable, no ge-."
+          "why": "Ich habe meinen Anschluss verpasst. verpassen is inseparable, no ge-.",
+          "explain": "Verpassen means to miss (a train or an event). It is inseparable, so the Perfekt has no ge-: verpasst. Der Anschluss is masculine, so meinen Anschluss in the accusative."
         }
       ]
     }

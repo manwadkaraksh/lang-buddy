@@ -252,14 +252,16 @@
           "id": "a1-28.q1",
           "q": "Conjugate möchten for er.",
           "accept": ["er möchte", "möchte"],
-          "why": "er möchte. No -t."
+          "why": "er möchte. No -t.",
+          "explain": "Möchten is a modal verb with an unusual pattern: ich möchte, du möchtest, er möchte. The er form has no -t, unlike regular verbs. The same applies to ich and er, which are identical."
         },
         {
           "kind": "typed",
           "id": "a1-28.q2",
           "q": "Fill in: ___ du einen Tee?",
           "accept": ["Möchtest"],
-          "why": "Möchtest."
+          "why": "Möchtest.",
+          "explain": "The yes/no question starts with the verb. For du you add -st to möchte: Möchtest du einen Tee? Einen is because Tee is masculine and the object."
         },
         {
           "kind": "order",
@@ -267,14 +269,16 @@
           "q": "Put in order to say \"I'd like to go to the cinema.\"",
           "tokens": ["möchte", "ich", "gehen", "ins Kino"],
           "answer": [1, 0, 3, 2],
-          "why": "Ich möchte ins Kino gehen."
+          "why": "Ich möchte ins Kino gehen.",
+          "explain": "With a modal verb the second verb goes to the end of the sentence as an infinitive: Ich möchte ins Kino gehen. Möchte is in second position, and gehen is the very last word."
         },
         {
           "kind": "typed",
           "id": "a1-28.q4",
           "q": "Correct it: Ich möchte essen eine Pizza.",
           "accept": ["Ich möchte eine Pizza essen."],
-          "why": "Ich möchte eine Pizza essen. The second verb goes to the end."
+          "why": "Ich möchte eine Pizza essen. The second verb goes to the end.",
+          "explain": "The modal verb möchte is second and the main verb essen goes to the end. The object goes in between: Ich möchte eine Pizza essen. English keeps the verbs together ('I would like to eat a pizza')."
         },
         {
           "kind": "choice",
@@ -282,28 +286,33 @@
           "q": "Which is the most polite?",
           "options": ["Ich will ...", "Ich möchte ...", "Ich hätte gern ..."],
           "answer": 2,
-          "why": "Ich hätte gern ..."
+          "why": "Ich hätte gern ...",
+          "explain": "Ich will is direct and sounds like a demand. Ich möchte is polite and normal. Ich hätte gern is the softest and is used when ordering. It is often used in cafés and restaurants.",
+          "whyNot": ["Ich will means 'I want' and sounds blunt when ordering.","Ich möchte is polite and correct, but Ich hätte gern is even more polite.",""]
         },
         {
           "kind": "typed",
           "id": "a1-28.q6",
           "q": "Tell the waiter you'd like to pay.",
           "accept": ["Ich möchte zahlen, bitte.", "Ich möchte bezahlen, bitte.", "Ich möchte zahlen", "Ich möchte bezahlen"],
-          "why": "Ich möchte zahlen, bitte."
+          "why": "Ich möchte zahlen, bitte.",
+          "explain": "Zahlen or bezahlen both mean to pay. In a restaurant you say Ich möchte zahlen, bitte, or simply Zahlen, bitte. Möchte is second and zahlen goes to the end."
         },
         {
           "kind": "typed",
           "id": "a1-28.q7",
           "q": "Fill in: Wir ___ einen Termin machen.",
           "accept": ["möchten"],
-          "why": "möchten."
+          "why": "möchten.",
+          "explain": "Wir takes the plural form of möchten: wir möchten. It looks like the infinitive, as with all wir forms. The second verb machen goes to the end."
         },
         {
           "kind": "typed",
           "id": "a1-28.q8",
           "q": "Ich möchte ___ Salat. (ein, der Salat)",
           "accept": ["einen"],
-          "why": "einen. der Salat is masculine."
+          "why": "einen. der Salat is masculine.",
+          "explain": "Salat is masculine and the object of möchte, so ein becomes einen: Ich möchte einen Salat. Möchte takes an accusative object, like other verbs of wanting."
         }
       ]
     }

@@ -257,21 +257,24 @@
           "id": "a1-26.q1",
           "q": "Ich kaufe ___ Tisch. (ein)",
           "accept": ["einen"],
-          "why": "einen. der Tisch is masculine."
+          "why": "einen. der Tisch is masculine.",
+          "explain": "The accusative is the case of the object. Masculine ein becomes einen: ich kaufe einen Tisch. Only the masculine changes in the accusative; the other genders look the same."
         },
         {
           "kind": "typed",
           "id": "a1-26.q2",
           "q": "Ich kaufe ___ Lampe. (ein)",
           "accept": ["eine"],
-          "why": "eine. die Lampe: no change."
+          "why": "eine. die Lampe: no change.",
+          "explain": "Feminine nouns do not change in the accusative. Die Lampe is the object here, and eine stays eine: Ich kaufe eine Lampe."
         },
         {
           "kind": "typed",
           "id": "a1-26.q3",
           "q": "Ich kaufe ___ Sofa. (ein)",
           "accept": ["ein"],
-          "why": "ein. das Sofa: no change."
+          "why": "ein. das Sofa: no change.",
+          "explain": "Neuter nouns do not change in the accusative either: ein Sofa stays ein Sofa. Only the masculine gets the -en ending."
         },
         {
           "kind": "choice",
@@ -279,28 +282,33 @@
           "q": "___ Kaffee ist kalt. (der) Nominative or accusative?",
           "options": ["Der: nominative", "Den: accusative"],
           "answer": 0,
-          "why": "Der, nominative. The coffee is the subject."
+          "why": "Der, nominative. The coffee is the subject.",
+          "explain": "Ask who or what does the action. Here Kaffee is the subject and cold is something it is, so it is nominative: Der Kaffee ist kalt. Der changes to den only for a masculine object.",
+          "whyNot": ["","Den is for a masculine object. Here the coffee is the subject, so it is nominative."]
         },
         {
           "kind": "typed",
           "id": "a1-26.q5",
           "q": "Ich trinke ___ Kaffee. (der)",
           "accept": ["den"],
-          "why": "den."
+          "why": "den.",
+          "explain": "Trinken needs an object, the thing you drink. Kaffee is masculine, so the accusative of der is den: Ich trinke den Kaffee."
         },
         {
           "kind": "typed",
           "id": "a1-26.q6",
           "q": "Wir haben ___ Hund. (kein)",
           "accept": ["keinen"],
-          "why": "keinen."
+          "why": "keinen.",
+          "explain": "Kein follows the endings of ein. Hund is masculine and the object of haben, so keinen: Wir haben keinen Hund."
         },
         {
           "kind": "typed",
           "id": "a1-26.q7",
           "q": "Correct it: Das ist einen Apfel.",
           "accept": ["Das ist ein Apfel."],
-          "why": "Das ist ein Apfel. sein takes no accusative."
+          "why": "Das ist ein Apfel. sein takes no accusative.",
+          "explain": "Sein does not take an object; it links two things that are the same. So after sein you use the nominative: Das ist ein Apfel. Ein stays ein, not einen."
         },
         {
           "kind": "choice",
@@ -308,21 +316,25 @@
           "q": "Who sees whom? Den Lehrer sieht der Schüler.",
           "options": ["The student sees the teacher", "The teacher sees the student", "They see each other", "Nobody sees anyone"],
           "answer": 0,
-          "why": "The student sees the teacher. Den Lehrer is the object."
+          "why": "The student sees the teacher. Den Lehrer is the object.",
+          "explain": "In German you identify the subject by the case, not by the word order. Den Lehrer is accusative (the object), so it is what is being seen, and der Schüler is nominative, the one who sees. Den at the start does not make it the subject.",
+          "whyNot": ["","That would be Der Lehrer sieht den Schüler. Den marks the teacher as the object.","No word in the sentence says 'each other'.","The verb sieht means someone sees someone."]
         },
         {
           "kind": "typed",
           "id": "a1-26.q9",
           "q": "Es gibt ___ Supermarkt hier. (ein)",
           "accept": ["einen"],
-          "why": "einen. der Supermarkt is masculine."
+          "why": "einen. der Supermarkt is masculine.",
+          "explain": "Es gibt (there is/are) is followed by the accusative. Supermarkt is masculine, so einen: Es gibt einen Supermarkt hier."
         },
         {
           "kind": "typed",
           "id": "a1-26.q10",
           "q": "Order at a bakery: a coffee and a pretzel.",
           "accept": ["Ich hätte gern einen Kaffee und eine Brezel, bitte.", "Ich hätte gern einen Kaffee und eine Brezel", "Ich möchte einen Kaffee und eine Brezel, bitte."],
-          "why": "Ich hätte gern einen Kaffee und eine Brezel, bitte."
+          "why": "Ich hätte gern einen Kaffee und eine Brezel, bitte.",
+          "explain": "Ich hätte gern ... is the polite way to order, softer than Ich möchte. Kaffee is masculine, so einen, and Brezel is feminine, so eine. Both are the objects of the order, so they are in the accusative."
         }
       ]
     }

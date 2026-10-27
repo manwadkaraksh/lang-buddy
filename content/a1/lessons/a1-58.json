@@ -742,7 +742,8 @@
             "Hier spricht Maya.",
             "Hier ist Maya."
           ],
-          "why": "Hier spricht Maya. (or Hier ist Maya.)"
+          "why": "Hier spricht Maya. (or Hier ist Maya.)",
+          "explain": "On the phone Germans introduce themselves with Hier spricht ... or Hier ist ..., not 'This is'. Hier means 'here' in the sense of 'at this end'. You don't say Ich bin Maya as you would in person."
         },
         {
           "kind": "typed",
@@ -751,7 +752,8 @@
           "accept": [
             "Können Sie das bitte wiederholen?"
           ],
-          "why": "Können Sie das bitte wiederholen?"
+          "why": "Können Sie das bitte wiederholen?",
+          "explain": "Können Sie das bitte wiederholen? is the polite way to ask someone to repeat. Wiederholen is inseparable, so it stays whole and goes to the end after the modal. Bitte softens the request."
         },
         {
           "kind": "typed",
@@ -760,7 +762,8 @@
           "accept": [
             "dich"
           ],
-          "why": "dich. anrufen takes the accusative."
+          "why": "dich. anrufen takes the accusative.",
+          "explain": "Anrufen takes the accusative: you call someone, not 'to someone'. So the pronoun is dich, not dir. The prefix an goes to the end: Ich rufe dich morgen an."
         },
         {
           "kind": "choice",
@@ -773,17 +776,20 @@
             "Gute Nacht!"
           ],
           "answer": 0,
-          "why": "Auf Wiederhören!"
+          "why": "Auf Wiederhören!",
+          "explain": "Auf Wiederhören! literally means 'until we hear again'. It is the phone version of Auf Wiedersehen (until we see again). Tschüss is casual and fine for friends.",
+          "whyNot": ["","Auf Wiedersehen works face to face. On the phone you cannot see each other, so Auf Wiederhören fits better.","Tschüss is casual, so it is fine for friends but not for a formal call.","Gute Nacht is only for the end of the day."]
         },
         {
           "kind": "typed",
           "id": "a1-58.q5",
-          "q": "Spell \"Otto\" using the spelling alphabet.",
+          "q": "Write out \"Otto\" with the spelling alphabet (O wie Otto ...).",
           "accept": [
             "O wie Otto, T wie Theodor, T wie Theodor, O wie Otto",
             "O wie Otto T wie Theodor T wie Theodor O wie Otto"
           ],
-          "why": "O wie Otto, T wie Theodor, T wie Theodor, O wie Otto."
+          "why": "O wie Otto, T wie Theodor, T wie Theodor, O wie Otto.",
+          "explain": "The German spelling alphabet gives a name for each letter: O wie Otto, T wie Theodor. Say the letter, wie, and the name. It prevents mistakes with letters that sound alike on the line."
         },
         {
           "kind": "typed",
@@ -792,7 +798,8 @@
           "accept": [
             "Kann ich eine Nachricht hinterlassen?"
           ],
-          "why": "Kann ich eine Nachricht hinterlassen?"
+          "why": "Kann ich eine Nachricht hinterlassen?",
+          "explain": "Eine Nachricht hinterlassen means to leave a message. Hinterlassen is inseparable and goes to the end after the modal kann. Die Nachricht is feminine, so eine."
         },
         {
           "kind": "typed",
@@ -801,7 +808,8 @@
           "accept": [
             "Ich rufe dich an."
           ],
-          "why": "Ich rufe dich an. Accusative, not dative."
+          "why": "Ich rufe dich an. Accusative, not dative.",
+          "explain": "Anrufen takes the accusative, so dich. Dir is the dative, and it would be used with verbs like helfen. A good test is to ask 'who is called?': that is the direct object."
         },
         {
           "kind": "typed",
@@ -810,7 +818,8 @@
           "accept": [
             "Ich habe Herrn Becker angerufen."
           ],
-          "why": "Ich habe Herrn Becker angerufen. Separable: ge- in the middle."
+          "why": "Ich habe Herrn Becker angerufen. Separable: ge- in the middle.",
+          "explain": "Anrufen is separable and strong. The Perfekt has ge- in the middle: an + ge + rufen = angerufen. Herr is a noun that adds -n in every case except the nominative singular, so the accusative is Herrn."
         }
       ]
     }

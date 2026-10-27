@@ -215,21 +215,24 @@
           "id": "a1-43.q1",
           "q": "Translate: \"I have a headache.\"",
           "accept": ["Ich habe Kopfschmerzen."],
-          "why": "Ich habe Kopfschmerzen. Body part + schmerzen."
+          "why": "Ich habe Kopfschmerzen. Body part + schmerzen.",
+          "explain": "Kopfschmerzen is a plural compound: Kopf (head) + Schmerzen (pains). The pattern is body part + schmerzen: Halsschmerzen, Bauchschmerzen. You say Ich habe ..., and there is no article."
         },
         {
           "kind": "typed",
           "id": "a1-43.q2",
           "q": "Fill in: Meine Beine ___ weh.",
           "accept": ["tun"],
-          "why": "tun. Beine is plural."
+          "why": "tun. Beine is plural.",
+          "explain": "Wehtun means 'to hurt'. The body part is the subject, so a plural noun like Beine takes tun: Meine Beine tun weh. With a singular, it is tut: Mein Kopf tut weh."
         },
         {
           "kind": "typed",
           "id": "a1-43.q3",
           "q": "Fill in with können: Ich ___ heute nicht kommen.",
           "accept": ["kann"],
-          "why": "kann. The ich-form has no ending."
+          "why": "kann. The ich-form has no ending.",
+          "explain": "Können is a modal verb. Ich and er have no ending: ich kann, du kannst, er kann. The main verb kommen goes to the end as an infinitive."
         },
         {
           "kind": "order",
@@ -237,28 +240,32 @@
           "q": "Put in order to ask \"Can you make me tea?\"",
           "tokens": ["du", "kannst", "machen", "mir", "Tee"],
           "answer": [1, 0, 3, 4, 2],
-          "why": "Kannst du mir Tee machen? Modal first (yes/no question), infinitive at the end."
+          "why": "Kannst du mir Tee machen? Modal first (yes/no question), infinitive at the end.",
+          "explain": "In a yes/no question the modal verb is first and the main verb goes to the end: Kannst du mir Tee machen? Mir is the dative (for me) and Tee is the object."
         },
         {
           "kind": "typed",
           "id": "a1-43.q5",
           "q": "Translate: \"I have a cold.\"",
           "accept": ["Ich habe eine Erkältung.", "Ich bin erkältet."],
-          "why": "Ich habe eine Erkältung. (or Ich bin erkältet.)"
+          "why": "Ich habe eine Erkältung. (or Ich bin erkältet.)",
+          "explain": "Ich habe eine Erkältung says you have a cold. Ich bin erkältet means the same. A cold in English is a noun with 'a', so German needs the article eine here."
         },
         {
           "kind": "typed",
           "id": "a1-43.q6",
           "q": "What do you say to someone who is ill?",
           "accept": ["Gute Besserung!"],
-          "why": "Gute Besserung!"
+          "why": "Gute Besserung!",
+          "explain": "Gute Besserung! literally means 'good improvement' and is what you wish someone who is ill. It is short and always polite."
         },
         {
           "kind": "typed",
           "id": "a1-43.q7",
           "q": "Correct it: Ich habe krank.",
           "accept": ["Ich bin krank."],
-          "why": "Ich bin krank. krank is an adjective, so sein."
+          "why": "Ich bin krank. krank is an adjective, so sein.",
+          "explain": "Krank is an adjective, and adjectives take sein: Ich bin krank. Haben is for things you have, like Kopfschmerzen or Fieber. Do not use haben with an adjective."
         },
         {
           "kind": "choice",
@@ -266,7 +273,9 @@
           "q": "What is the Krankmeldung?",
           "options": ["The doctor's sick note for your employer", "A hospital bill", "A medicine", "A holiday request"],
           "answer": 0,
-          "why": "The doctor's sick note for your employer (also AU / Krankschreibung)."
+          "why": "The doctor's sick note for your employer (also AU / Krankschreibung).",
+          "explain": "The Krankmeldung is the notice that you are ill. The doctor's note for your employer is also called the AU (Arbeitsunfähigkeitsbescheinigung) or Krankschreibung. Call your employer on the first day.",
+          "whyNot": ["","A hospital bill is eine Krankenhausrechnung.","A medicine is ein Medikament.","A holiday request is ein Urlaubsantrag."]
         }
       ]
     }

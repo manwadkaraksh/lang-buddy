@@ -178,7 +178,9 @@
           "q": "Say \"My name is ...\" in the formal way.",
           "options": ["Mein Name ist ...", "Ich heiße ...", "Ich bin ...", "Ich komme aus ..."],
           "answer": 0,
-          "why": "Mein Name ist ..."
+          "why": "Mein Name ist ...",
+          "explain": "Mein Name ist ... is the formal, slightly more official way to give your name. Ich heiße ... ('I am called') is the everyday one. Both are correct, but the question asked for the formal one.",
+          "whyNot": ["","Ich heiße ... is correct and friendly, but it is the everyday way, not the formal one.","Ich bin ... says 'I am' and is used with a name in casual talk, not as the formal way.","Ich komme aus ... says where you are from, not your name."]
         },
         {
           "kind": "listen",
@@ -195,7 +197,9 @@
             "I'm from Maya."
           ],
           "answer": 0,
-          "why": "Ich heiße ... means my name is ..."
+          "why": "Ich heiße ... means my name is ...",
+          "explain": "Heißen means 'to be called', so Ich heiße Maya is 'I am called Maya'. Ich wohne in ... says where you live and Ich komme aus ... says where you come from. Listen for the verb after ich.",
+          "whyNot": ["","That would be Ich wohne in ..., with wohne (live). The audio had heiße.","That would be Ich komme aus ..., with komme (come)."]
         },
         {
           "kind": "choice",
@@ -203,7 +207,9 @@
           "q": "Correct the mistake: Ich bin ein Student.",
           "options": ["Ich bin Student.", "Ich bin eine Student.", "Ich bin der Student.", "Ich ist Student."],
           "answer": 0,
-          "why": "Ich bin Student (or Studentin). No article with jobs."
+          "why": "Ich bin Student (or Studentin). No article with jobs.",
+          "explain": "With a job or a role after sein, German leaves out the article: Ich bin Lehrer, Ich bin Student. English says 'a teacher'. If you add an adjective, the article comes back: Ich bin ein guter Student.",
+          "whyNot": ["","Eine is feminine, and Student is masculine. Even so, the article is not used with a job.","Der Student means 'the student', a specific one. Here you are just saying what you do.","The verb must agree: ich bin, not ich ist."]
         },
         {
           "kind": "choice",
@@ -211,7 +217,9 @@
           "q": "A woman who is a teacher says: Ich bin ___.",
           "options": ["Lehrerin", "Lehrer", "Lehren", "Lehrin"],
           "answer": 0,
-          "why": "Lehrerin"
+          "why": "Lehrerin",
+          "explain": "Many German jobs have a masculine form and a feminine form with -in: Lehrer / Lehrerin, Student / Studentin. A woman uses the -in form. The plural of Lehrerin is Lehrerinnen.",
+          "whyNot": ["","Lehrer is the masculine form, used for a man.","Lehren is the verb 'to teach'. Here you need a noun for the person.","Lehrin is not a word; the feminine ending is added to Lehrer to give Lehrerin."]
         },
         {
           "kind": "listen",
@@ -228,21 +236,25 @@
             "I work in England."
           ],
           "answer": 1,
-          "why": "Ich komme aus ... says where you are from."
+          "why": "Ich komme aus ... says where you are from.",
+          "explain": "Ich komme aus ... (literally 'I come out of ...') says your country or town of origin. Ich wohne in ... says where you live now. Aus is 'from' and in is 'in': they are not interchangeable.",
+          "whyNot": ["That would be Ich wohne in England. The audio had komme aus.","","That would be Ich arbeite in England, with arbeite (work)."]
         },
         {
           "kind": "typed",
           "id": "a1-06.q6",
           "q": "How do you say \"I'm from the USA\"?",
           "accept": ["Ich komme aus den USA"],
-          "why": "Ich komme aus den USA."
+          "why": "Ich komme aus den USA.",
+          "explain": "Countries with a plural name or a 'the' in English use den with aus: aus den USA. Most countries need no article: Ich komme aus England, Ich komme aus Deutschland. The USA is plural in German (die USA), and aus takes the dative, so den."
         },
         {
           "kind": "typed",
           "id": "a1-06.q7",
           "q": "Translate: \"I speak English and a little German.\"",
           "accept": ["Ich spreche Englisch und ein bisschen Deutsch"],
-          "why": "Ich spreche Englisch und ein bisschen Deutsch."
+          "why": "Ich spreche Englisch und ein bisschen Deutsch.",
+          "explain": "Languages are capitalised in German and take no article after sprechen: Englisch, Deutsch. 'A little' is ein bisschen. The verb comes second: Ich (1st) spreche (2nd) Englisch und ein bisschen Deutsch."
         },
         {
           "kind": "choice",
@@ -255,7 +267,9 @@
             "Ich komme Sam. Ich wohne aus Köln."
           ],
           "answer": 0,
-          "why": "Any version with Ich heiße / Ich komme aus / Ich wohne in is correct. Check: verb right after ich? Capitalised nouns and languages?"
+          "why": "Any version with Ich heiße / Ich komme aus / Ich wohne in is correct. Check: verb right after ich? Capitalised nouns and languages?",
+          "explain": "A good introduction has the verb straight after ich (heiße, komme, wohne) and the right small word (aus for origin, in for where you live). Names of cities and languages start with capitals, and no ein appears before a name.",
+          "whyNot": ["","The verb must agree with ich: ich heiße, not ich heißen.","You do not say ein before your name; ein Sam would mean 'a Sam'.","Komme and wohne are mixed up: you come from (aus) a place and live in (in) a place, and komme does not take a name."]
         }
       ]
     }

@@ -714,7 +714,8 @@
           "accept": [
             "eine Flasche Wasser"
           ],
-          "why": "eine Flasche Wasser. No \"of\"."
+          "why": "eine Flasche Wasser. No \"of\".",
+          "explain": "With containers and measures, German puts the noun straight after with no 'of': eine Flasche Wasser. English needs 'of', German doesn't. The same goes for ein Glas Milch, eine Tasse Tee."
         },
         {
           "kind": "typed",
@@ -724,7 +725,8 @@
             "zwei Kilo Kartoffeln",
             "zwei Kilogramm Kartoffeln"
           ],
-          "why": "zwei Kilo Kartoffeln. Kilo stays singular."
+          "why": "zwei Kilo Kartoffeln. Kilo stays singular.",
+          "explain": "Units of weight stay singular after a number: zwei Kilo. The thing measured follows with no 'of': Kartoffeln in the plural. Kilogramm is the formal form."
         },
         {
           "kind": "typed",
@@ -733,7 +735,8 @@
           "accept": [
             "Dosen"
           ],
-          "why": "Dosen. Containers take a plural."
+          "why": "Dosen. Containers take a plural.",
+          "explain": "Containers like Dose, Flasche and Packung are feminine and take -n in the plural: Dosen, Flaschen, Packungen. Drei Dosen Tomaten has no 'of', the same as before."
         },
         {
           "kind": "choice",
@@ -746,7 +749,9 @@
             "The checkout"
           ],
           "answer": 0,
-          "why": "A deposit on bottles and cans that you get back at the return machine."
+          "why": "A deposit on bottles and cans that you get back at the return machine.",
+          "explain": "Pfand is a deposit you pay on bottles and cans and get back at the Pfandautomat in the supermarket. It is a few cents per bottle, and a Pfandflasche has a symbol on the label. The deposit is on the receipt.",
+          "whyNot": ["","A shopping bag is eine Tüte or Tasche.","A loyalty card is eine Kundenkarte.","The checkout is die Kasse."]
         },
         {
           "kind": "typed",
@@ -755,7 +760,8 @@
           "accept": [
             "Wo finde ich die Milch?"
           ],
-          "why": "Wo finde ich die Milch?"
+          "why": "Wo finde ich die Milch?",
+          "explain": "Wo finde ich ...? is how you ask where something is in a shop. Finden is a regular verb and ich takes -e. Die Milch is feminine, so die."
         },
         {
           "kind": "choice",
@@ -768,7 +774,9 @@
             "Whether you have cash"
           ],
           "answer": 0,
-          "why": "Whether you need a (plastic or paper) bag."
+          "why": "Whether you need a (plastic or paper) bag.",
+          "explain": "Brauchen means 'to need'. Eine Tüte is a bag. In German shops carrier bags often cost a few cents, so the cashier asks. Answer Ja, bitte or Nein, danke, ich habe einen Beutel dabei.",
+          "whyNot": ["","A card would be Haben Sie eine Karte?","A receipt would be Möchten Sie einen Bon?","Cash would be Bar oder mit Karte?"]
         },
         {
           "kind": "typed",
@@ -777,7 +785,8 @@
           "accept": [
             "eine Flasche Wein"
           ],
-          "why": "eine Flasche Wein. No von."
+          "why": "eine Flasche Wein. No von.",
+          "explain": "Measure and container phrases never use von: eine Flasche Wein, ein Glas Wasser. Von would turn it into a different construction, like eine Flasche von dem Wein, meaning a specific bottle."
         },
         {
           "kind": "typed",
@@ -788,7 +797,8 @@
             "Ich hätte gern 200 Gramm Käse.",
             "Ich möchte 200 Gramm Käse, bitte."
           ],
-          "why": "Ich hätte gern 200 Gramm Käse, bitte."
+          "why": "Ich hätte gern 200 Gramm Käse, bitte.",
+          "explain": "Ich hätte gern ... is the polite order phrase. Gramm stays singular after a number: 200 Gramm Käse. Käse is a mass noun, so no article."
         }
       ]
     }

@@ -526,7 +526,8 @@
             "der siebte",
             "siebte"
           ],
-          "why": "der siebte."
+          "why": "der siebte.",
+          "explain": "Ordinal numbers add -te up to 19: der siebte. From 20 on they add -ste: der zwanzigste. Dates use these: der siebte Mai. Three are irregular: erste (1st), dritte (3rd), siebte (7th, drops -en)."
         },
         {
           "kind": "typed",
@@ -536,7 +537,8 @@
             "der einundzwanzigste",
             "einundzwanzigste"
           ],
-          "why": "der einundzwanzigste."
+          "why": "der einundzwanzigste.",
+          "explain": "From 20 the ending is -ste, not -te: der einundzwanzigste. The number part is the normal cardinal number (einundzwanzig) with -ste added."
         },
         {
           "kind": "choice",
@@ -549,7 +551,9 @@
             "Heute ist der vierzehn Oktober."
           ],
           "answer": 0,
-          "why": "Heute ist der vierzehnte Oktober. Heute ist der ...te + month."
+          "why": "Heute ist der vierzehnte Oktober. Heute ist der ...te + month.",
+          "explain": "To say today's date use Heute ist der + the ordinal (with -te) + the month: Heute ist der vierzehnte Oktober. After ist the article is der, nominative, with no am.",
+          "whyNot": ["","Am belongs with a date for an event on that day (am vierzehnten), not after Heute ist.","A date needs the article and an ordinal. Vierzehnte alone is missing der.","Vierzehn is a cardinal number. A date needs the ordinal vierzehnte."]
         },
         {
           "kind": "typed",
@@ -558,16 +562,18 @@
           "accept": [
             "Am fünften Juli."
           ],
-          "why": "Am fünften Juli. am ...ten + month."
+          "why": "Am fünften Juli. am ...ten + month.",
+          "explain": "For 'on a date' you use am + the ordinal with -n: am fünften Juli. The -n is the dative ending, since am is an + dem. So the answer to Wann ... is am fünften Juli."
         },
         {
           "kind": "typed",
           "id": "a1-33.q5",
-          "q": "What does der 1. Mai say aloud?",
+          "q": "Write der 1. Mai out in words.",
           "accept": [
             "der erste Mai"
           ],
-          "why": "der erste Mai."
+          "why": "der erste Mai.",
+          "explain": "The first has an irregular ordinal: erste, not einte. The date is der erste Mai. Other irregular ones: der dritte (3rd) and der siebte (7th)."
         },
         {
           "kind": "typed",
@@ -576,7 +582,8 @@
           "accept": [
             "ersten"
           ],
-          "why": "ersten. im = in dem, so the dative -n."
+          "why": "ersten. im = in dem, so the dative -n.",
+          "explain": "German counts floors from the Erdgeschoss (ground floor), so the first Stock is one above it. Im ersten Stock: im = in dem, so the adjective takes -en in the dative. The second floor is im zweiten Stock."
         },
         {
           "kind": "choice",
@@ -589,7 +596,9 @@
             "First floor"
           ],
           "answer": 0,
-          "why": "Ground floor (Erdgeschoss)."
+          "why": "Ground floor (Erdgeschoss).",
+          "explain": "EG is short for Erdgeschoss, the ground floor. Floors then go 1. OG (Obergeschoss), 2. OG, and so on, and UG is Untergeschoss (basement). Check the lift buttons: E or 0 is the ground floor.",
+          "whyNot": ["","The basement is UG (Untergeschoss) or Keller.","The attic floor is DG (Dachgeschoss).","The first floor is 1. OG, one above EG."]
         },
         {
           "kind": "typed",
@@ -598,7 +607,8 @@
           "accept": [
             "erstes"
           ],
-          "why": "erstes."
+          "why": "erstes.",
+          "explain": "Mal (time, occasion) is neuter, so the ordinal takes the neuter ending after mein: mein erstes Mal. The adjective ending after mein is -es for neuter nominative. A first time is das erste Mal."
         }
       ]
     }

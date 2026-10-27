@@ -698,7 +698,8 @@
             "Ich möchte einen Termin.",
             "Ich möchte einen Termin bitte."
           ],
-          "why": "Ich möchte einen Termin, bitte."
+          "why": "Ich möchte einen Termin, bitte.",
+          "explain": "Einen Termin is an appointment; Termin is masculine and the object of möchte, so einen. This is also what you say on the phone to the reception: Ich möchte einen Termin vereinbaren."
         },
         {
           "kind": "typed",
@@ -707,7 +708,8 @@
           "accept": [
             "Was fehlt Ihnen?"
           ],
-          "why": "Was fehlt Ihnen?"
+          "why": "Was fehlt Ihnen?",
+          "explain": "Was fehlt Ihnen? literally means 'what is missing to you?' and is how a doctor asks what's wrong. Fehlen takes the dative, so Ihnen is the formal 'you'."
         },
         {
           "kind": "typed",
@@ -716,7 +718,8 @@
           "accept": [
             "sollen"
           ],
-          "why": "sollen. Sie-form."
+          "why": "sollen. Sie-form.",
+          "explain": "Sollen means 'should / be supposed to' and is used for doctor's advice. The Sie form looks like the infinitive: Sie sollen. The main verb trinken goes to the end."
         },
         {
           "kind": "choice",
@@ -727,7 +730,9 @@
             "You mustn't smoke"
           ],
           "answer": 1,
-          "why": "You mustn't smoke. nicht dürfen = forbidden."
+          "why": "You mustn't smoke. nicht dürfen = forbidden.",
+          "explain": "Nicht dürfen means it is forbidden: you mustn't. It is not the same as nicht müssen. Dürfen means 'be allowed to', so 'not allowed' is the negative.",
+          "whyNot": ["You don't have to smoke would be Sie müssen nicht rauchen. Here dürfen is used, which is about permission.",""]
         },
         {
           "kind": "choice",
@@ -738,7 +743,9 @@
             "You don't have to come"
           ],
           "answer": 1,
-          "why": "You don't have to come. nicht müssen = optional."
+          "why": "You don't have to come. nicht müssen = optional.",
+          "explain": "Nicht müssen means 'don't have to' (no obligation), while nicht dürfen means 'must not' (forbidden). English 'must not' and 'don't have to' differ, and German follows that difference with two different verbs.",
+          "whyNot": ["You mustn't come would be Sie dürfen nicht kommen.",""]
         },
         {
           "kind": "typed",
@@ -747,7 +754,8 @@
           "accept": [
             "dreimal täglich nach dem Essen"
           ],
-          "why": "dreimal täglich nach dem Essen."
+          "why": "dreimal täglich nach dem Essen.",
+          "explain": "Dreimal täglich means three times a day, and nach dem Essen means after eating (dative after nach). Doctors write this on prescriptions. Täglich is a single word for 'daily'."
         },
         {
           "kind": "typed",
@@ -756,7 +764,8 @@
           "accept": [
             "Seit wann haben Sie die Schmerzen?"
           ],
-          "why": "Seit wann haben Sie die Schmerzen? seit + present."
+          "why": "Seit wann haben Sie die Schmerzen? seit + present.",
+          "explain": "Seit wann asks when something began and is still going on. German uses the present tense with it: Seit wann haben Sie die Schmerzen? English would use a perfect (have you had)."
         },
         {
           "kind": "choice",
@@ -769,7 +778,9 @@
             "911"
           ],
           "answer": 0,
-          "why": "112. (116 117 is the non-emergency doctor on call.)"
+          "why": "112. (116 117 is the non-emergency doctor on call.)",
+          "explain": "112 is the European emergency number for ambulance and fire; 110 is the police. 116 117 is the doctor on call for when it is not an emergency. 911 is the American number.",
+          "whyNot": ["","116 117 is the non-emergency doctor on call, for illnesses that cannot wait for your doctor but are not life-threatening.","110 is the police.","911 is the emergency number in the USA, not in Germany."]
         }
       ]
     }

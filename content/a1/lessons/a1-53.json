@@ -508,7 +508,8 @@
           "accept": [
             "Welche"
           ],
-          "why": "Welche. die → welche."
+          "why": "Welche. die → welche.",
+          "explain": "Welch- ('which') takes the same endings as der/die/das. Die Farbe is feminine, so welche Farbe. It asks you to choose from a known set."
         },
         {
           "kind": "typed",
@@ -517,7 +518,8 @@
           "accept": [
             "Welchen"
           ],
-          "why": "Welchen. Object, masculine → den → welchen."
+          "why": "Welchen. Object, masculine → den → welchen.",
+          "explain": "Nehmen needs an accusative object, and Bus is masculine. Der becomes den in the accusative, so welch- becomes welchen: Welchen Bus nehmen wir?"
         },
         {
           "kind": "typed",
@@ -526,7 +528,8 @@
           "accept": [
             "Welches"
           ],
-          "why": "Welches. das → welches."
+          "why": "Welches. das → welches.",
+          "explain": "Das Buch is neuter, and neuter welch- ends in -es, like das: Welches Buch liest du? The -es matches the ending of the article das."
         },
         {
           "kind": "typed",
@@ -535,7 +538,8 @@
           "accept": [
             "Welche"
           ],
-          "why": "Welche. Plural."
+          "why": "Welche. Plural.",
+          "explain": "In the plural all genders use welche, as they all use die: Welche Schuhe kaufst du? The plural is the easiest case, since there's only one form."
         },
         {
           "kind": "typed",
@@ -545,7 +549,8 @@
             "welchem",
             "Welchem"
           ],
-          "why": "welchem. mit + dative, masculine → dem → welchem."
+          "why": "welchem. mit + dative, masculine → dem → welchem.",
+          "explain": "Mit takes the dative. The masculine dative of der is dem, so welch- becomes welchem: Mit welchem Zug fährst du? The ending matches the article."
         },
         {
           "kind": "typed",
@@ -554,7 +559,8 @@
           "accept": [
             "Welcher"
           ],
-          "why": "Welcher. Subject, masculine → der → welcher."
+          "why": "Welcher. Subject, masculine → der → welcher.",
+          "explain": "Der Bus is the subject of fährt, so it is nominative. The masculine nominative of der is der, so welcher: Welcher Bus fährt zum Zoo?"
         },
         {
           "kind": "typed",
@@ -564,7 +570,8 @@
             "Welche Größe haben Sie?",
             "Welche Größe hast du?"
           ],
-          "why": "Welche Größe haben Sie? (or Welche Größe hast du?)"
+          "why": "Welche Größe haben Sie? (or Welche Größe hast du?)",
+          "explain": "Welche Größe asks which size you take. Größe is feminine, so welche. You answer with just the number or letter: Größe 38 or M."
         },
         {
           "kind": "choice",
@@ -575,7 +582,9 @@
             "Was für ein Auto?"
           ],
           "answer": 1,
-          "why": "Was für ein Auto? asks what kind of car."
+          "why": "Was für ein Auto? asks what kind of car.",
+          "explain": "Welch- picks out one from a group: Welches Auto? Was für ein asks what type or kind: Was für ein Auto? ('what sort of car?'). After Was für ein, the noun takes its own case, not the case of für.",
+          "whyNot": ["Welches Auto? asks which one out of a group, not what kind.",""]
         }
       ]
     }

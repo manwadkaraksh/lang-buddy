@@ -485,7 +485,8 @@
           "accept": [
             "zweihundertdreißig"
           ],
-          "why": "zweihundertdreißig."
+          "why": "zweihundertdreißig.",
+          "explain": "Hundreds are written as one word: zwei + hundert + dreißig. After the hundreds, the tens follow with no 'and': zweihundertdreißig. Dreißig has ß, like in 30."
         },
         {
           "kind": "listen",
@@ -502,25 +503,29 @@
             "915 euros"
           ],
           "answer": 1,
-          "why": "neunhundertfünfzig is 950: neun hundert, fünfzig."
+          "why": "neunhundertfünfzig is 950: neun hundert, fünfzig.",
+          "explain": "Neunhundertfünfzig is neun (9) + hundert (100) + fünfzig (50), so 950. Unlike the ones-then-tens order of small numbers, big numbers read left to right: hundreds, then tens. Fünfzig (50) and fünfzehn (15) are easy to mix up, so listen for -zig or -zehn.",
+          "whyNot": ["590 would be fünfhundertneunzig, with fünf first. The audio began with neun.","","915 would be neunhundertfünfzehn, ending in -zehn. The audio ended in -zig, so it is 50."]
         },
         {
           "kind": "typed",
           "id": "a1-16.q3",
-          "q": "Say the year 1995 in German.",
+          "q": "Write the year 1995 in German words.",
           "accept": [
             "neunzehnhundertfünfundneunzig"
           ],
-          "why": "neunzehnhundertfünfundneunzig."
+          "why": "neunzehnhundertfünfundneunzig.",
+          "explain": "Years from 1100 to 1999 are said as hundreds: neunzehn (19) + hundert (100) + the rest. So 1995 is neunzehnhundertfünfundneunzig. English does the same: 'nineteen ninety-five'."
         },
         {
           "kind": "typed",
           "id": "a1-16.q4",
-          "q": "Say the year 2024 in German.",
+          "q": "Write the year 2024 in German words.",
           "accept": [
             "zweitausendvierundzwanzig"
           ],
-          "why": "zweitausendvierundzwanzig."
+          "why": "zweitausendvierundzwanzig.",
+          "explain": "From 2000 on, years are said as full numbers: zwei + tausend (1000) + the rest. So 2024 is zweitausendvierundzwanzig, with the ones first in vierundzwanzig as in all numbers from 21."
         },
         {
           "kind": "listen",
@@ -537,7 +542,9 @@
             "1915"
           ],
           "answer": 0,
-          "why": "Neunzehnhundertfünf is 1905: nineteen hundred and five."
+          "why": "Neunzehnhundertfünf is 1905: nineteen hundred and five.",
+          "explain": "Neunzehnhundertfünf is 19 (neunzehn) + 100 (hundert) + 5 (fünf), so 1905. The pieces are said in the same order as you write the digits for years. Fünf at the end is the last two digits: 05.",
+          "whyNot": ["","1950 would be neunzehnhundertfünfzig, ending with -zig.","1915 would be neunzehnhundertfünfzehn, ending with -zehn."]
         },
         {
           "kind": "typed",
@@ -547,7 +554,8 @@
             "Ich bin 2019 nach Berlin gekommen.",
             "Ich bin im Jahr 2019 nach Berlin gekommen."
           ],
-          "why": "Ich bin 2019 nach Berlin gekommen. (or im Jahr 2019)"
+          "why": "Ich bin 2019 nach Berlin gekommen. (or im Jahr 2019)",
+          "explain": "German does not use 'in' before a bare year: Ich bin 2019 nach Berlin gekommen. If you want a word before the year, use im Jahr 2019. 'In 2019' is a direct translation from English."
         },
         {
           "kind": "choice",
@@ -560,7 +568,9 @@
             "Rent plus a deposit"
           ],
           "answer": 0,
-          "why": "Rent plus heating and service costs."
+          "why": "Rent plus heating and service costs.",
+          "explain": "Kaltmiete is the rent for the flat itself; Warmmiete adds heating and service costs (Nebenkosten). This is the number to compare when you look for a flat, because the cold rent can look cheap. Möbel (furniture) and Kaution (deposit) are separate.",
+          "whyNot": ["","Rent only is the Kaltmiete. Warm means heating is included.","Furniture is not part of Warmmiete. It is only for a furnished flat, called möbliert.","A deposit is the Kaution, and you pay it once, not every month."]
         },
         {
           "kind": "typed",
@@ -569,7 +579,8 @@
           "accept": [
             "tausendzweihundertfünfzig"
           ],
-          "why": "tausendzweihundertfünfzig."
+          "why": "tausendzweihundertfünfzig.",
+          "explain": "German uses a point for thousands, 1.250, where English uses a comma. Tausend needs no ein in front: tausendzweihundertfünfzig. A comma is used for decimals instead, as in 5,90 €."
         }
       ]
     }

@@ -179,56 +179,64 @@
           "id": "a1-24.q1",
           "q": "(I) ___ Tasche ist neu.",
           "accept": ["Meine"],
-          "why": "Meine. Tasche is die."
+          "why": "Meine. Tasche is die.",
+          "explain": "Possessive words (mein, dein, sein ...) take the same endings as ein. Die Tasche is feminine, so mein gets -e: meine Tasche. For der and das nouns there is no ending."
         },
         {
           "kind": "typed",
           "id": "a1-24.q2",
           "q": "(you, du) Ist das ___ Schlüssel?",
           "accept": ["dein"],
-          "why": "dein. Schlüssel is der: no ending."
+          "why": "dein. Schlüssel is der: no ending.",
+          "explain": "Dein (your, one person you say du to) matches Schlüssel, which is masculine (der). Masculine and neuter singular have no ending in the nominative: dein Schlüssel. The ending -e only appears with feminine and plural nouns."
         },
         {
           "kind": "typed",
           "id": "a1-24.q3",
           "q": "Jonas owns a bike. Das ist ___ Fahrrad.",
           "accept": ["sein"],
-          "why": "sein. A man owns it."
+          "why": "sein. A man owns it.",
+          "explain": "Sein means 'his' and goes with a male owner; it doesn't depend on the gender of the thing. Das Fahrrad is neuter, so no ending: sein Fahrrad. The owner decides the word, the thing decides the ending."
         },
         {
           "kind": "typed",
           "id": "a1-24.q4",
           "q": "Lena owns a car. Das ist ___ Auto.",
           "accept": ["ihr"],
-          "why": "ihr. A woman owns it."
+          "why": "ihr. A woman owns it.",
+          "explain": "Ihr means 'her' when the owner is a woman. Das Auto is neuter, so there is no ending. Be careful: ihr is also 'you all' as a pronoun, and the meaning depends on the sentence."
         },
         {
           "kind": "typed",
           "id": "a1-24.q5",
           "q": "(we) ___ Wohnung ist klein.",
           "accept": ["Unsere"],
-          "why": "Unsere. Wohnung is die."
+          "why": "Unsere. Wohnung is die.",
+          "explain": "Unser (our) is the possessive for wir. Die Wohnung is feminine, so it gets -e: unsere Wohnung. Masculine and neuter nouns have no ending: unser Tisch, unser Auto."
         },
         {
           "kind": "typed",
           "id": "a1-24.q6",
           "q": "Formal: \"Is that your bag?\"",
           "accept": ["Ist das Ihre Tasche?"],
-          "why": "Ist das Ihre Tasche? Formal Ihr is capitalised; Tasche is die."
+          "why": "Ist das Ihre Tasche? Formal Ihr is capitalised; Tasche is die.",
+          "explain": "Formal your is Ihr, written with a capital I. Die Tasche is feminine, so Ihre Tasche. The capital letter separates it from ihr (her, their), which is lower case."
         },
         {
           "kind": "typed",
           "id": "a1-24.q7",
           "q": "Correct it: Das ist seine Handy.",
           "accept": ["Das ist sein Handy."],
-          "why": "Das ist sein Handy. Handy is das: no -e."
+          "why": "Das ist sein Handy. Handy is das: no -e.",
+          "explain": "Das Handy is neuter, so sein has no ending: sein Handy. The -e is only for feminine and plural nouns. Seine would go with die Tasche (seine Tasche)."
         },
         {
           "kind": "typed",
           "id": "a1-24.q8",
           "q": "(you all) Ist das ___ Hund?",
           "accept": ["euer"],
-          "why": "euer. Hund is der: no ending."
+          "why": "euer. Hund is der: no ending.",
+          "explain": "Euer (your, for several people you say du to) goes with ihr. Der Hund is masculine, so no ending: euer Hund. With an ending the e before r drops: eure Wohnung."
         }
       ]
     }

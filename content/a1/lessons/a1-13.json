@@ -515,7 +515,9 @@
             "er zieht"
           ],
           "answer": 0,
-          "why": "ich ziehe: the stem zieh plus -e."
+          "why": "ich ziehe: the stem zieh plus -e.",
+          "explain": "For ich the ending is -e on the stem: zieh + e = ziehe. Du takes -st (ziehst) and er takes -t (zieht). Hear the last sound: -e, -st or -t tells you who is acting.",
+          "whyNot": ["","Du ziehst ends in -st. The audio ended with a vowel (-e).","Er zieht ends in -t. The audio ended with a vowel (-e)."]
         },
         {
           "kind": "typed",
@@ -525,7 +527,8 @@
             "du kochst",
             "kochst"
           ],
-          "why": "du kochst."
+          "why": "du kochst.",
+          "explain": "A regular verb is the stem (koch) plus the ending. Du always ends in -st: koch + st = kochst. The same pattern works for most verbs: du wohnst, du lernst, du machst."
         },
         {
           "kind": "typed",
@@ -535,7 +538,8 @@
             "er arbeitet",
             "arbeitet"
           ],
-          "why": "er arbeitet. The stem ends in -t, so it gets the extra e."
+          "why": "er arbeitet. The stem ends in -t, so it gets the extra e.",
+          "explain": "If the stem ends in -t or -d (arbeit-), you add an extra e so the ending can be heard: er arbeitet, du arbeitest. The same applies to finden (du findest) and warten (er wartet)."
         },
         {
           "kind": "typed",
@@ -545,7 +549,8 @@
             "du tanzt",
             "tanzt"
           ],
-          "why": "du tanzt. After -z, du takes only -t."
+          "why": "du tanzt. After -z, du takes only -t.",
+          "explain": "When the stem ends in an s-sound (s, ß, z, x), the du ending is only -t, because the s is already there: du tanzt, du heißt, du reist. Writing tanzst would stack two s-sounds."
         },
         {
           "kind": "listen",
@@ -562,7 +567,9 @@
             "ihr kocht (you all)"
           ],
           "answer": 0,
-          "why": "du kochst: the stem koch plus -st."
+          "why": "du kochst: the stem koch plus -st.",
+          "explain": "Du kocht is wrong because du always ends in -st: du kochst. Er kocht and ihr kocht share -t, so only du ends in -st. Listen for the clear s before the t.",
+          "whyNot": ["","Er kocht has only -t. The audio had -st, so it was du.","Ihr kocht also has only -t. The audio had -st."]
         },
         {
           "kind": "choice",
@@ -575,7 +582,9 @@
             "Slide"
           ],
           "answer": 0,
-          "why": "Push."
+          "why": "Push.",
+          "explain": "Drücken means 'push' (also 'press'), and ziehen means 'pull'. The sign Drücken is on doors you push open. Ziehen means pull. If you get this wrong you walk into a door, so learn the pair together.",
+          "whyNot": ["","Pull is the sign Ziehen.","Knock is klopfen.","Slide is schieben, a different word."]
         },
         {
           "kind": "typed",
@@ -584,7 +593,8 @@
           "accept": [
             "wohnt"
           ],
-          "why": "wohnt. ihr takes -t."
+          "why": "wohnt. ihr takes -t.",
+          "explain": "Ihr always ends in -t: ihr wohnt, ihr kocht, ihr macht. The ending is the same as for er/sie/es, so the subject must tell you who is meant."
         },
         {
           "kind": "typed",
@@ -593,7 +603,8 @@
           "accept": [
             "Sie arbeitet in Berlin."
           ],
-          "why": "Sie arbeitet in Berlin."
+          "why": "Sie arbeitet in Berlin.",
+          "explain": "Sie (she) needs the er/sie/es form, which ends in -t. Arbeiten has a stem ending in -t, so you need the extra e: arbeitet. Arbeit alone is a noun meaning 'work'."
         }
       ]
     }

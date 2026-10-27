@@ -551,7 +551,8 @@
           "accept": [
             "meinem"
           ],
-          "why": "meinem. der Bruder, dative."
+          "why": "meinem. der Bruder, dative.",
+          "explain": "Mit takes the dative. Der Bruder is masculine, so the possessive gets the dative ending -em: meinem Bruder. The ending is the same as for dem."
         },
         {
           "kind": "typed",
@@ -560,7 +561,8 @@
           "accept": [
             "meiner"
           ],
-          "why": "meiner. die Tante, dative."
+          "why": "meiner. die Tante, dative.",
+          "explain": "Bei takes the dative, and die Tante is feminine, so the possessive ends in -er: meiner Tante. Feminine dative is always -er, like der."
         },
         {
           "kind": "typed",
@@ -569,7 +571,8 @@
           "accept": [
             "ihrem"
           ],
-          "why": "ihrem. das Kind, dative."
+          "why": "ihrem. das Kind, dative.",
+          "explain": "Das Kind is neuter, and the neuter dative is -em, like masculine: ihrem Kind. Her is ihr, since the owner is a woman."
         },
         {
           "kind": "typed",
@@ -578,7 +581,8 @@
           "accept": [
             "unseren Freunden"
           ],
-          "why": "unseren Freunden. Plural dative: -en and an extra -n on the noun."
+          "why": "unseren Freunden. Plural dative: -en and an extra -n on the noun.",
+          "explain": "In the plural the dative possessive ends in -en, and the noun adds -n: unseren Freunden. Reason: plural dative is always marked, twice in this case."
         },
         {
           "kind": "typed",
@@ -587,7 +591,8 @@
           "accept": [
             "seiner"
           ],
-          "why": "seiner. die Mutter, dative."
+          "why": "seiner. die Mutter, dative.",
+          "explain": "Helfen takes the dative, and die Mutter is feminine, so seiner Mutter. Seiner has the same ending as der, the feminine dative."
         },
         {
           "kind": "typed",
@@ -596,7 +601,8 @@
           "accept": [
             "deinen"
           ],
-          "why": "deinen. Plural, dative."
+          "why": "deinen. Plural, dative.",
+          "explain": "Von takes the dative. Eltern is plural, so the possessive ends in -en: von deinen Eltern. Eltern already ends in -n, so no extra -n is added."
         },
         {
           "kind": "typed",
@@ -605,7 +611,8 @@
           "accept": [
             "Ich war bei meiner Nachbarin."
           ],
-          "why": "Ich war bei meiner Nachbarin. Frau Schulz is die Nachbarin."
+          "why": "Ich war bei meiner Nachbarin. Frau Schulz is die Nachbarin.",
+          "explain": "Die Nachbarin is feminine, so the dative possessive is meiner, not meinem. A woman is called Nachbarin; the male neighbour is der Nachbar. Check the gender before you choose the ending."
         },
         {
           "kind": "typed",
@@ -614,7 +621,8 @@
           "accept": [
             "bei mir"
           ],
-          "why": "bei mir."
+          "why": "bei mir.",
+          "explain": "Bei mir means 'at my place' (literally 'by me'). Bei always takes the dative, and mir is the dative of ich. Use bei + a person for someone's home: bei Anna, bei meinen Eltern."
         }
       ]
     }

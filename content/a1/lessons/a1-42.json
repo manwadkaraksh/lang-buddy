@@ -544,7 +544,9 @@
             "anrufen"
           ],
           "answer": 1,
-          "why": "bezahlen. be- is a glue prefix; auf-, ein- and an- are separable."
+          "why": "bezahlen. be- is a glue prefix; auf-, ein- and an- are separable.",
+          "explain": "Inseparable verbs have a prefix that never splits off: be-, ge-, er-, ver-, zer-, ent-, emp-. Bezahlen starts with be-, so it stays whole: Ich bezahle. Auf-, ein- and an- are separable.",
+          "whyNot": ["Aufstehen splits: Ich stehe auf.","","Einkaufen splits: Ich kaufe ein.","Anrufen splits: Ich rufe an."]
         },
         {
           "kind": "typed",
@@ -553,7 +555,8 @@
           "accept": [
             "verstehe"
           ],
-          "why": "verstehe. Regular ich-form; the prefix stays."
+          "why": "verstehe. Regular ich-form; the prefix stays.",
+          "explain": "Verstehen is inseparable, so the prefix stays attached: Ich verstehe. The ich ending is -e. Ich verstehe das nicht is one of the most useful sentences for learners."
         },
         {
           "kind": "typed",
@@ -563,7 +566,8 @@
             "Kannst du das erklären?",
             "Können Sie das erklären?"
           ],
-          "why": "Kannst du das erklären? The infinitive goes to the end, prefix included."
+          "why": "Kannst du das erklären? The infinitive goes to the end, prefix included.",
+          "explain": "Erklären is inseparable (er- is a fixed prefix). With the modal kannst it goes to the end as an infinitive, whole: Kannst du das erklären? Use Können Sie ... when you are formal."
         },
         {
           "kind": "typed",
@@ -572,7 +576,8 @@
           "accept": [
             "vergisst"
           ],
-          "why": "vergisst. e → i for er / sie / es."
+          "why": "vergisst. e → i for er / sie / es.",
+          "explain": "Vergessen is inseparable and changes e to i: er vergisst. The double s is because the vowel is short. Compare essen: er isst."
         },
         {
           "kind": "choice",
@@ -585,7 +590,9 @@
             "I'm making coffee"
           ],
           "answer": 0,
-          "why": "I'll have a coffee (I get a coffee). Not \"I become a coffee\"."
+          "why": "I'll have a coffee (I get a coffee). Not \"I become a coffee\".",
+          "explain": "Bekommen means 'to get', not 'to become'. It is a false friend of English 'become', which in German is werden. Ich bekomme einen Kaffee is how you order: 'I'll have a coffee'.",
+          "whyNot": ["","To become is werden. Bekommen means to get.","Nothing in the sentence is about buying a shop.","Making coffee would be Ich mache Kaffee."]
         },
         {
           "kind": "typed",
@@ -594,7 +601,8 @@
           "accept": [
             "Ich bezahle die Rechnung."
           ],
-          "why": "Ich bezahle die Rechnung. be- never separates."
+          "why": "Ich bezahle die Rechnung. be- never separates.",
+          "explain": "Bezahlen is inseparable, so it never splits. Only separable verbs put the prefix at the end. Ich bezahle die Rechnung, with all of the verb in position 2."
         },
         {
           "kind": "choice",
@@ -605,7 +613,9 @@
             "BE-su-chen"
           ],
           "answer": 0,
-          "why": "be-SU-chen. Inseparable prefixes are unstressed."
+          "why": "be-SU-chen. Inseparable prefixes are unstressed.",
+          "explain": "Inseparable prefixes (be-, ver-, er- ...) are not stressed. The stress falls on the main part of the verb: besuchen. Separable prefixes are stressed: AUF-stehen.",
+          "whyNot": ["","Stress on the prefix would be a separable verb, like AN-rufen. Be- is inseparable and unstressed."]
         },
         {
           "kind": "typed",
@@ -614,7 +624,8 @@
           "accept": [
             "Was empfehlen Sie?"
           ],
-          "why": "Was empfehlen Sie? The Sie-form is the infinitive form."
+          "why": "Was empfehlen Sie? The Sie-form is the infinitive form.",
+          "explain": "Empfehlen is inseparable. With Sie the verb has the same form as the infinitive: empfehlen. The question word Was is first, the verb second, then Sie."
         }
       ]
     }

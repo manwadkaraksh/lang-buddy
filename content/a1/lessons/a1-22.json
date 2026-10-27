@@ -185,23 +185,26 @@
         {
           "kind": "typed",
           "id": "a1-22.q1",
-          "q": "Say 7:20 officially.",
+          "q": "Write 7:20 officially in German words.",
           "accept": ["sieben Uhr zwanzig"],
-          "why": "sieben Uhr zwanzig."
+          "why": "sieben Uhr zwanzig.",
+          "explain": "The official (24-hour) way says the hour, the word Uhr, then the minutes: sieben Uhr zwanzig. This is what you hear on trains, at the doctor and on timetables. Uhr is not changed to Uhren."
         },
         {
           "kind": "typed",
           "id": "a1-22.q2",
-          "q": "Say 21:45.",
+          "q": "Write 21:45 in German words.",
           "accept": ["einundzwanzig Uhr fünfundvierzig"],
-          "why": "einundzwanzig Uhr fünfundvierzig."
+          "why": "einundzwanzig Uhr fünfundvierzig.",
+          "explain": "The 24-hour clock goes up to 24, so 21:45 is einundzwanzig Uhr fünfundvierzig. Remember the ones come first in 21 and 45. The casual way would be Viertel vor zehn."
         },
         {
           "kind": "typed",
           "id": "a1-22.q3",
           "q": "Ask what time it is (either way).",
           "accept": ["Wie spät ist es?", "Wie viel Uhr ist es?"],
-          "why": "Wie spät ist es? or Wie viel Uhr ist es?"
+          "why": "Wie spät ist es? or Wie viel Uhr ist es?",
+          "explain": "Wie spät ist es? literally asks 'how late is it?' and Wie viel Uhr ist es? asks 'how much o'clock is it?'. Both are everyday and equally correct. Don't say Was ist die Zeit?, which means something else."
         },
         {
           "kind": "choice",
@@ -209,7 +212,9 @@
           "q": "Der Kurs ist ___ 18 ___ 20 Uhr. (from ... to)",
           "options": ["von ... bis", "um ... bis", "ab ... um", "gegen ... bis"],
           "answer": 0,
-          "why": "von ... bis."
+          "why": "von ... bis.",
+          "explain": "Von ... bis means 'from ... to' for a period: von 18 bis 20 Uhr. Um is 'at' a single time, ab is 'from' a starting point and gegen is 'around' a time. A course that runs for two hours needs von ... bis.",
+          "whyNot": ["","Um gives one moment (um 18 Uhr), so it can't start a period together with bis.","Ab ... um does not form a period like this. Ab means 'from' without an end.","Gegen means 'around' a time, and it does not pair with bis."]
         },
         {
           "kind": "choice",
@@ -217,7 +222,9 @@
           "q": "Uhr or Stunde? Ich warte seit einer ___.",
           "options": ["Uhr", "Stunde"],
           "answer": 1,
-          "why": "Stunde. It's a duration."
+          "why": "Stunde. It's a duration.",
+          "explain": "Uhr is the clock time (um acht Uhr) and Stunde is a length of time (eine Stunde). Seit einer Stunde means 'for an hour'. The article einer is dative, because seit takes the dative.",
+          "whyNot": ["Uhr is for the time on the clock, not for how long you wait.",""]
         },
         {
           "kind": "choice",
@@ -225,14 +232,17 @@
           "q": "What does So geschlossen mean?",
           "options": ["Closed on Sunday", "Open on Sunday", "Open from Sunday", "Sale on Sunday"],
           "answer": 0,
-          "why": "Closed on Sunday."
+          "why": "Closed on Sunday.",
+          "explain": "So is the abbreviation for Sonntag, and geschlossen is 'closed'. On shop doors, times are given like Mo–Fr 9–18, Sa 9–14, So geschlossen. Learning geschlossen and geöffnet (open) saves you a trip.",
+          "whyNot": ["","Open on Sunday would be So geöffnet.","Open from Sunday would need ab Sonntag.","A sale is called Ausverkauf or Angebot."]
         },
         {
           "kind": "typed",
           "id": "a1-22.q7",
           "q": "Translate: \"The film starts at 8 pm.\"",
           "accept": ["Der Film beginnt um zwanzig Uhr.", "Der Film beginnt um 20 Uhr."],
-          "why": "Der Film beginnt um zwanzig Uhr."
+          "why": "Der Film beginnt um zwanzig Uhr.",
+          "explain": "Beginnen means 'to begin' and takes um with a time: um 20 Uhr. 8 pm is 20 Uhr on the 24-hour clock. Der Film is masculine and the verb is in second position."
         },
         {
           "kind": "choice",
@@ -240,7 +250,9 @@
           "q": "What does Abfahrt mean on a board?",
           "options": ["Departure", "Arrival", "Platform", "Delay"],
           "answer": 0,
-          "why": "Departure."
+          "why": "Departure.",
+          "explain": "Abfahrt means departure (from fahren, ab = away). Ankunft is arrival, Gleis is the platform and Verspätung is the delay. Learn these four for any train station.",
+          "whyNot": ["","Arrival is Ankunft.","The platform is Gleis.","A delay is Verspätung."]
         }
       ]
     }

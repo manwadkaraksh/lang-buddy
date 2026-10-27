@@ -213,7 +213,8 @@
           "id": "a1-e1.q1",
           "q": "How do you say \"by tram\"?",
           "accept": ["mit der Tram", "mit der Straßenbahn"],
-          "why": "mit der Tram (or mit der Straßenbahn)."
+          "why": "mit der Tram (or mit der Straßenbahn).",
+          "explain": "Mit takes the dative, so die Tram becomes mit der Tram. Tram and Straßenbahn mean the same. For bus you say mit dem Bus, because Bus is masculine."
         },
         {
           "kind": "choice",
@@ -221,14 +222,17 @@
           "q": "What does Der Zug fällt aus mean?",
           "options": ["The train is cancelled", "The train is late", "The train is full", "The train leaves from platform 5"],
           "answer": 0,
-          "why": "The train is cancelled."
+          "why": "The train is cancelled.",
+          "explain": "Ausfallen is a separable verb meaning 'to be cancelled': Der Zug fällt aus. A late train is Der Zug hat Verspätung. You'll hear this on station announcements.",
+          "whyNot": ["","A late train is Der Zug hat Verspätung.","A full train would be Der Zug ist voll.","The platform is given as Gleis 5, not with fällt aus."]
         },
         {
           "kind": "typed",
           "id": "a1-e1.q3",
           "q": "Ask \"Where do I have to get off?\"",
           "accept": ["Wo muss ich aussteigen?"],
-          "why": "Wo muss ich aussteigen?"
+          "why": "Wo muss ich aussteigen?",
+          "explain": "Aussteigen means to get off. With the modal muss the verb stays whole and goes to the end: Wo muss ich aussteigen? The opposite is einsteigen (get on)."
         },
         {
           "kind": "choice",
@@ -236,7 +240,9 @@
           "q": "What is Schienenersatzverkehr?",
           "options": ["A replacement bus service", "A rail strike", "A ticket machine", "A night train"],
           "answer": 0,
-          "why": "A replacement bus service."
+          "why": "A replacement bus service.",
+          "explain": "Schienenersatzverkehr is a replacement bus service used when the rails are closed for works. Schiene = rail, Ersatz = replacement, Verkehr = traffic. Look for the SEV sign at the station.",
+          "whyNot": ["","A rail strike is ein Bahnstreik.","A ticket machine is ein Fahrkartenautomat.","A night train is ein Nachtzug."]
         },
         {
           "kind": "choice",
@@ -244,21 +250,25 @@
           "q": "You hear Ausstieg rechts. What do you do?",
           "options": ["Get off on the right side", "Get on at the right door", "Stand on the right", "Show your ticket on the right"],
           "answer": 0,
-          "why": "Get off on the right side."
+          "why": "Get off on the right side.",
+          "explain": "Ausstieg means exit, and rechts means on the right. The announcement tells you which doors to use: get off on the right side. Einstieg would be the entrance.",
+          "whyNot": ["","Getting on would be Einstieg.","The announcement does not say where to stand.","Showing a ticket is Fahrkartenkontrolle."]
         },
         {
           "kind": "typed",
           "id": "a1-e1.q6",
           "q": "Fill in both gaps: Ich ___ am Hauptbahnhof ___. (umsteigen)",
           "accept": ["steige um", "steige ... um"],
-          "why": "steige ... um."
+          "why": "steige ... um.",
+          "explain": "Umsteigen means to change trains, and it is separable: steige ... um. Ich is position 1, steige is position 2, and the prefix um comes last, after am Hauptbahnhof."
         },
         {
           "kind": "typed",
           "id": "a1-e1.q7",
           "q": "Ask \"Does this bus go to the airport?\"",
           "accept": ["Fährt dieser Bus zum Flughafen?"],
-          "why": "Fährt dieser Bus zum Flughafen?"
+          "why": "Fährt dieser Bus zum Flughafen?",
+          "explain": "A yes/no question starts with the verb: Fährt dieser Bus ...? Fahren changes a to ä for er/sie/es. Zu + dem contracts to zum: zum Flughafen. Der Flughafen is masculine."
         },
         {
           "kind": "choice",
@@ -271,7 +281,9 @@
             "Riding a black bus; yes, it's fun"
           ],
           "answer": 0,
-          "why": "Riding without a ticket. No: expect a fine."
+          "why": "Riding without a ticket. No: expect a fine.",
+          "explain": "Schwarzfahren means riding without a valid ticket. It is not legal: inspectors check often and the fine is usually 60 euros. Schwarz here means 'illegal', as in Schwarzmarkt.",
+          "whyNot": ["","Schwarzfahren is not about night. It means riding without a ticket.","It is not a good idea, because the fine is expensive.","It has nothing to do with a bus colour."]
         }
       ]
     }

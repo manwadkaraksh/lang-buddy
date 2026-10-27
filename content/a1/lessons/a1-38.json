@@ -213,14 +213,16 @@
           "id": "a1-38.q1",
           "q": "Start with Um 7 Uhr: Ich stehe auf.",
           "accept": ["Um 7 Uhr stehe ich auf.", "Um sieben Uhr stehe ich auf."],
-          "why": "Um 7 Uhr stehe ich auf."
+          "why": "Um 7 Uhr stehe ich auf.",
+          "explain": "A time phrase in position 1 pushes the subject behind the verb. Um 7 Uhr is one block, then stehe (position 2), then ich, with the prefix auf at the end: Um 7 Uhr stehe ich auf."
         },
         {
           "kind": "typed",
           "id": "a1-38.q2",
           "q": "Translate: \"In the evening I watch TV.\" (a habit)",
           "accept": ["Abends sehe ich fern."],
-          "why": "Abends sehe ich fern."
+          "why": "Abends sehe ich fern.",
+          "explain": "Fernsehen is separable: sehe ... fern. Abends (in the evenings) shows a habit and starts the sentence, so the verb comes next: Abends sehe ich fern."
         },
         {
           "kind": "choice",
@@ -228,7 +230,9 @@
           "q": "What does Feierabend mean?",
           "options": ["The end of the working day", "A party evening", "The lunch break", "The weekend"],
           "answer": 0,
-          "why": "The end of the working day."
+          "why": "The end of the working day.",
+          "explain": "Feierabend is the end of the working day, and also the free time that follows. People say Ich mache Feierabend (I'm finishing work) and Schönen Feierabend! when someone leaves work.",
+          "whyNot": ["","A party is eine Feier or eine Party. Feierabend is about finishing work.","The lunch break is die Mittagspause.","The weekend is das Wochenende."]
         },
         {
           "kind": "choice",
@@ -236,21 +240,25 @@
           "q": "nach Hause or zu Hause? Ich bin heute Abend ___.",
           "options": ["zu Hause", "nach Hause"],
           "answer": 0,
-          "why": "zu Hause. You are at home."
+          "why": "zu Hause. You are at home.",
+          "explain": "Zu Hause means 'at home' (where you are), and nach Hause means 'home' (going there). So 'I'm at home tonight' needs zu Hause. Use nach Hause with a movement verb: Ich gehe nach Hause.",
+          "whyNot": ["","Nach Hause means going home, a direction. The sentence says where you will be."]
         },
         {
           "kind": "typed",
           "id": "a1-38.q5",
           "q": "Fill in: Zuerst dusche ich, ___ frühstücke ich. (then)",
           "accept": ["dann"],
-          "why": "dann."
+          "why": "dann.",
+          "explain": "Zuerst, dann, danach and zum Schluss order a routine. Dann means 'then'. After zuerst dusche ich, the next step starts with dann and the verb stays second: dann frühstücke ich."
         },
         {
           "kind": "typed",
           "id": "a1-38.q6",
           "q": "Translate: \"Every Monday I go swimming.\"",
           "accept": ["Montags gehe ich schwimmen."],
-          "why": "Montags gehe ich schwimmen."
+          "why": "Montags gehe ich schwimmen.",
+          "explain": "Montags (with -s) means 'every Monday' or 'on Mondays'. Add -s to any day to show a habit: montags, dienstags. Gehen + a verb of activity is a common pattern: schwimmen gehen."
         },
         {
           "kind": "order",
@@ -258,7 +266,8 @@
           "q": "Put in order, starting with Um 12.",
           "tokens": ["ich", "Mittagspause", "Um 12", "mache"],
           "answer": [2, 3, 0, 1],
-          "why": "Um 12 mache ich Mittagspause."
+          "why": "Um 12 mache ich Mittagspause.",
+          "explain": "Um 12 is the time block in position 1, so the verb mache comes next, then the subject ich, then Mittagspause. Mittagspause machen means to take a lunch break."
         },
         {
           "kind": "order",
@@ -266,7 +275,8 @@
           "q": "Put in order to describe your morning, starting with Zuerst.",
           "tokens": ["ich", "auf", "stehe", "Zuerst"],
           "answer": [3, 2, 0, 1],
-          "why": "Zuerst stehe ich auf. Time first, verb second, prefix at the end."
+          "why": "Zuerst stehe ich auf. Time first, verb second, prefix at the end.",
+          "explain": "Zuerst is position 1, stehe is the verb in position 2, ich is the subject, and the prefix auf goes last: Zuerst stehe ich auf. Check the verb is second and the prefix is at the end."
         }
       ]
     }

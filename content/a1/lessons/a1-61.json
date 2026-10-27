@@ -747,7 +747,9 @@
             "Title"
           ],
           "answer": 0,
-          "why": "First name."
+          "why": "First name.",
+          "explain": "Vorname is your first (given) name, and Nachname or Familienname is your surname. Vor = before, so the name that comes before the family name. Rufname is the name you are called by.",
+          "whyNot": ["","Your surname is Nachname or Familienname.","A nickname is Spitzname.","A title is Titel."]
         },
         {
           "kind": "typed",
@@ -758,7 +760,8 @@
             "5.8.1990",
             "5.08.1990"
           ],
-          "why": "05.08.1990. Day first."
+          "why": "05.08.1990. Day first.",
+          "explain": "German dates go day, month, year, separated by dots: 05.08.1990. English speakers who write month first would produce 08.05.1990, which Germans read as 8 May. Always check the order on forms."
         },
         {
           "kind": "choice",
@@ -771,7 +774,9 @@
             "Hometown pub"
           ],
           "answer": 0,
-          "why": "Place of birth. The last part (Ort) is the main word."
+          "why": "Place of birth. The last part (Ort) is the main word.",
+          "explain": "In a German compound, the last part is the main word and the first part describes it: Geburt (birth) + Ort (place) = place of birth. Reading from the end is the best trick for long words.",
+          "whyNot": ["","Date of birth is Geburtsdatum, with Datum at the end.","A birth certificate is Geburtsurkunde.","Hometown pub is not a word, and Ort means place, not pub."]
         },
         {
           "kind": "typed",
@@ -780,7 +785,8 @@
           "accept": [
             "ledig"
           ],
-          "why": "ledig."
+          "why": "ledig.",
+          "explain": "Ledig means single (never married). Verheiratet is married, geschieden is divorced and verwitwet is widowed. Familienstand is the word for marital status on forms."
         },
         {
           "kind": "typed",
@@ -789,7 +795,8 @@
           "accept": [
             "Wo muss ich unterschreiben?"
           ],
-          "why": "Wo muss ich unterschreiben?"
+          "why": "Wo muss ich unterschreiben?",
+          "explain": "Unterschreiben means to sign (it is inseparable, so it stays whole after muss). Die Unterschrift is the signature. A form usually has a line marked Unterschrift."
         },
         {
           "kind": "choice",
@@ -802,7 +809,9 @@
             "The date of birth"
           ],
           "answer": 0,
-          "why": "Postleitzahl, the postcode."
+          "why": "Postleitzahl, the postcode.",
+          "explain": "PLZ stands for Postleitzahl, the postcode, which has five digits in Germany. On forms it comes before the town: PLZ and Ort. Hausnummer is the house number.",
+          "whyNot": ["","A phone number is Telefonnummer or Tel.","The house number is Hausnummer.","The date of birth is Geburtsdatum."]
         },
         {
           "kind": "typed",
@@ -813,7 +822,8 @@
             "Krankenschwester österreichisch",
             "Beruf: Krankenschwester, Nationalität: österreichisch"
           ],
-          "why": "Beruf: Krankenschwester; Nationalität: österreichisch. Exam-style: info hidden in a sentence."
+          "why": "Beruf: Krankenschwester; Nationalität: österreichisch. Exam-style: info hidden in a sentence.",
+          "explain": "Exam forms hide the information in a sentence. Krankenschwester is the job (Beruf) and österreichisch is the adjective from Österreich, the nationality. Nationality words are lower case when they are adjectives."
         },
         {
           "kind": "choice",
@@ -825,7 +835,9 @@
             "das"
           ],
           "answer": 2,
-          "why": "das. The last word decides: das Datum."
+          "why": "das. The last word decides: das Datum.",
+          "explain": "Geburtsdatum is a compound, so the last word decides: das Datum, so das Geburtsdatum. The same trick works for every compound noun. Geburtsort is der Ort.",
+          "whyNot": ["Der is not right. The last part, Datum, is neuter.","Die is not right. The last part, Datum, is neuter.",""]
         }
       ]
     }

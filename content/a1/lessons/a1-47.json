@@ -667,7 +667,8 @@
           "accept": [
             "war"
           ],
-          "why": "war. Use the short past for sein."
+          "why": "war. Use the short past for sein.",
+          "explain": "For sein the simple past war is used in speech, rather than the Perfekt ist gewesen. Dein Urlaub is singular, so war. The question Wie war ...? asks how something was."
         },
         {
           "kind": "typed",
@@ -676,7 +677,8 @@
           "accept": [
             "sind"
           ],
-          "why": "sind. fliegen is movement."
+          "why": "sind. fliegen is movement.",
+          "explain": "Fliegen is a movement verb, so it takes sein: wir sind geflogen. The participle of fliegen is geflogen, a strong verb like fahren – gefahren."
         },
         {
           "kind": "choice",
@@ -687,7 +689,9 @@
             "Ich hatte viel Spaß."
           ],
           "answer": 1,
-          "why": "Ich hatte viel Spaß. haben prefers hatte in speech."
+          "why": "Ich hatte viel Spaß. haben prefers hatte in speech.",
+          "explain": "In speech, haben and sein use their simple past (hatte, war) rather than the Perfekt (habe gehabt, bin gewesen). Both sentences are correct, but Ich hatte viel Spaß sounds natural, while the Perfekt sounds stiff.",
+          "whyNot": ["Ich habe viel Spaß gehabt is grammatically correct but sounds stiff. Germans say hatte.",""]
         },
         {
           "kind": "order",
@@ -707,7 +711,8 @@
             2,
             0
           ],
-          "why": "Dann haben wir den Dom besichtigt. dann takes position 1; the verb comes second."
+          "why": "Dann haben wir den Dom besichtigt. dann takes position 1; the verb comes second.",
+          "explain": "Dann is position 1, so the helper haben takes position 2 and the subject wir follows. The participle besichtigt goes last: Dann haben wir den Dom besichtigt. Besichtigen is inseparable, so no ge-."
         },
         {
           "kind": "typed",
@@ -716,7 +721,8 @@
           "accept": [
             "Es hat jeden Tag geregnet."
           ],
-          "why": "Es hat jeden Tag geregnet."
+          "why": "Es hat jeden Tag geregnet.",
+          "explain": "Es regnet is a weather phrase with es as the subject. In the Perfekt it is Es hat geregnet, with haben. Jeden Tag means 'every day' and is in the accusative."
         },
         {
           "kind": "choice",
@@ -727,7 +733,9 @@
             "Ferien"
           ],
           "answer": 1,
-          "why": "Ferien. Schools have Ferien."
+          "why": "Ferien. Schools have Ferien.",
+          "explain": "Urlaub is holiday that a worker takes from work; Ferien are school or university holidays. Children have Ferien and adults have Urlaub. Ferien has no singular and always means a period when schools are closed.",
+          "whyNot": ["Urlaub is for people who work. Children at school have Ferien.",""]
         },
         {
           "kind": "typed",
@@ -736,7 +744,8 @@
           "accept": [
             "an den"
           ],
-          "why": "an den. an + accusative for direction to the beach."
+          "why": "an den. an + accusative for direction to the beach.",
+          "explain": "An den Strand gehen is movement to a place, so an takes the accusative: an den Strand. Der Strand is masculine, so den. Compare am Strand (dative) for where you are."
         },
         {
           "kind": "typed",
@@ -747,7 +756,8 @@
             "Ich habe viele Fotos fotografiert.",
             "Ich habe viel fotografiert."
           ],
-          "why": "Ich habe viele Fotos gemacht. (or fotografiert)"
+          "why": "Ich habe viele Fotos gemacht. (or fotografiert)",
+          "explain": "Fotos machen is the everyday way to say take photos. Fotografieren also works, and it is an -ieren verb, so no ge-: fotografiert. Viele Fotos is plural, so there is no article."
         }
       ]
     }

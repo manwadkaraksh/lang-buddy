@@ -667,7 +667,8 @@
           "accept": [
             "Ich möchte mich anmelden."
           ],
-          "why": "Ich möchte mich anmelden."
+          "why": "Ich möchte mich anmelden.",
+          "explain": "Anmelden is separable and reflexive: Ich melde mich an. After the modal möchte the verb stays whole and goes to the end. Mich is the reflexive pronoun for ich."
         },
         {
           "kind": "typed",
@@ -676,7 +677,8 @@
           "accept": [
             "uns"
           ],
-          "why": "uns."
+          "why": "uns.",
+          "explain": "Reflexive verbs use a pronoun that matches the subject. For wir it is uns: Wir melden uns an. The prefix an goes to the end. The pronouns: mich, dich, sich, uns, euch, sich."
         },
         {
           "kind": "typed",
@@ -685,7 +687,8 @@
           "accept": [
             "sich"
           ],
-          "why": "sich. 3rd person reflexive."
+          "why": "sich. 3rd person reflexive.",
+          "explain": "For er/sie/es and for sie (they) the reflexive pronoun is sich: Er meldet sich an. Sich is the same for all third-person forms, which makes it easy."
         },
         {
           "kind": "choice",
@@ -698,7 +701,9 @@
             "90"
           ],
           "answer": 1,
-          "why": "14 days."
+          "why": "14 days.",
+          "explain": "In Germany you must register your address (Anmeldung) within 14 days of moving in. Do it at the Bürgeramt, and bring your passport and the landlord's confirmation. Book an appointment early, as slots fill up.",
+          "whyNot": ["Seven days is shorter than the real deadline.","","30 days is longer than the real deadline.","90 days is far longer than the real deadline."]
         },
         {
           "kind": "choice",
@@ -711,7 +716,9 @@
             "The Anmeldeformular"
           ],
           "answer": 0,
-          "why": "The Wohnungsgeberbestätigung."
+          "why": "The Wohnungsgeberbestätigung.",
+          "explain": "The Wohnungsgeberbestätigung is the confirmation from your landlord that you moved in. You need it to register. The Meldebescheinigung is what you receive afterwards from the office.",
+          "whyNot": ["","The Meldebescheinigung is what the registration office gives you.","The Steuer-ID is the tax ID that you receive by post afterwards.","The Anmeldeformular is the form you fill in yourself."]
         },
         {
           "kind": "typed",
@@ -720,7 +727,8 @@
           "accept": [
             "Ich habe mich angemeldet."
           ],
-          "why": "Ich habe mich angemeldet. Separable: an-ge-meldet."
+          "why": "Ich habe mich angemeldet. Separable: an-ge-meldet.",
+          "explain": "Anmelden is separable, so ge- goes between the prefix and the stem: an + ge + meldet = angemeldet. It takes haben, and the reflexive mich stays after the helper: Ich habe mich angemeldet."
         },
         {
           "kind": "typed",
@@ -729,7 +737,8 @@
           "accept": [
             "Ich bin umgezogen. Ich muss mich ummelden."
           ],
-          "why": "Ich bin umgezogen. Ich muss mich ummelden. umziehen = movement, so sein."
+          "why": "Ich bin umgezogen. Ich muss mich ummelden. umziehen = movement, so sein.",
+          "explain": "Umziehen (to move house) is movement, so the Perfekt uses sein: Ich bin umgezogen. Ummelden means to change your registered address. Muss is a modal, so ummelden is whole at the end."
         },
         {
           "kind": "choice",
@@ -742,7 +751,9 @@
             "A rental contract"
           ],
           "answer": 0,
-          "why": "Your proof of registered address."
+          "why": "Your proof of registered address.",
+          "explain": "The Meldebescheinigung is the official proof that you are registered at an address. You need it for the bank, your employer and many other things, so keep it safe.",
+          "whyNot": ["","The tax ID is the Steuer-ID.","A passport is der Reisepass.","A rental contract is der Mietvertrag."]
         }
       ]
     }

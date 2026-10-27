@@ -201,21 +201,24 @@
           "id": "a1-40.q1",
           "q": "zum or zur? Wie komme ich ___ Bahnhof?",
           "accept": ["zum"],
-          "why": "zum. der Bahnhof is masculine: zu + dem."
+          "why": "zum. der Bahnhof is masculine: zu + dem.",
+          "explain": "Zu always takes the dative. Zu + dem contracts to zum, and der Bahnhof is masculine, so zum Bahnhof. Zum is the usual spoken and written form."
         },
         {
           "kind": "typed",
           "id": "a1-40.q2",
           "q": "zum or zur? Wie komme ich ___ Apotheke?",
           "accept": ["zur"],
-          "why": "zur. die Apotheke is feminine: zu + der."
+          "why": "zur. die Apotheke is feminine: zu + der.",
+          "explain": "Zu + der contracts to zur. Die Apotheke is feminine, so zur Apotheke. Remember the pair: zum for masculine and neuter, zur for feminine."
         },
         {
           "kind": "typed",
           "id": "a1-40.q3",
           "q": "Translate: \"Go straight on.\" (formal)",
           "accept": ["Gehen Sie geradeaus."],
-          "why": "Gehen Sie geradeaus. Sie-imperative: verb first, then Sie."
+          "why": "Gehen Sie geradeaus. Sie-imperative: verb first, then Sie.",
+          "explain": "A polite direction is the Sie-imperative: the verb first, then Sie. Geradeaus is a single word meaning 'straight ahead'. The pattern is Gehen Sie ..., followed by the direction."
         },
         {
           "kind": "order",
@@ -223,7 +226,8 @@
           "q": "Put in order to say \"Turn left at the lights.\" (formal)",
           "tokens": ["Sie", "ab", "an der Ampel", "links", "biegen"],
           "answer": [4, 0, 2, 3, 1],
-          "why": "Biegen Sie an der Ampel links ab. Verb first (imperative), the prefix ab at the very end."
+          "why": "Biegen Sie an der Ampel links ab. Verb first (imperative), the prefix ab at the very end.",
+          "explain": "Abbiegen is separable: biege ... ab. In the imperative the verb comes first, then Sie, then the details, and ab goes to the end: Biegen Sie an der Ampel links ab. Der Ampel is dative after an."
         },
         {
           "kind": "choice",
@@ -231,21 +235,25 @@
           "q": "What does gegenüber vom Supermarkt mean?",
           "options": ["Opposite the supermarket", "Next to the supermarket", "Behind the supermarket", "Inside the supermarket"],
           "answer": 0,
-          "why": "Opposite the supermarket. gegenüber von + dative; von dem shrinks to vom."
+          "why": "Opposite the supermarket. gegenüber von + dative; von dem shrinks to vom.",
+          "explain": "Gegenüber von means 'opposite'. It takes the dative, and von dem shortens to vom: gegenüber vom Supermarkt. Neben is next to, hinter is behind and in is inside.",
+          "whyNot": ["","Next to the supermarket is neben dem Supermarkt.","Behind the supermarket is hinter dem Supermarkt.","Inside the supermarket is im Supermarkt."]
         },
         {
           "kind": "typed",
           "id": "a1-40.q6",
-          "q": "Say \"Turn right\" to a friend (du).",
+          "q": "Write \"Turn right\" to a friend (du).",
           "accept": ["Bieg rechts ab!", "Biege rechts ab!"],
-          "why": "Bieg rechts ab! The du-imperative drops -st and du; the prefix still goes last."
+          "why": "Bieg rechts ab! The du-imperative drops -st and du; the prefix still goes last.",
+          "explain": "The du-imperative is the stem without -st and without du. Abbiegen splits, so the prefix goes last: Bieg rechts ab! The -e (Biege) is optional in writing."
         },
         {
           "kind": "typed",
           "id": "a1-40.q7",
           "q": "Translate: \"Is it far on foot?\"",
           "accept": ["Ist das zu Fuß weit?"],
-          "why": "Ist das zu Fuß weit? zu Fuß is a fixed phrase."
+          "why": "Ist das zu Fuß weit? zu Fuß is a fixed phrase.",
+          "explain": "Zu Fuß means 'on foot' and is a fixed phrase, so there is no article. Weit is 'far'. In a question, Ist das zu Fuß weit? puts the verb first."
         },
         {
           "kind": "choice",
@@ -253,7 +261,9 @@
           "q": "Sie haben recht means:",
           "options": ["You're on the right", "You're correct"],
           "answer": 1,
-          "why": "You're correct. recht haben = to be right. The direction is rechts."
+          "why": "You're correct. recht haben = to be right. The direction is rechts.",
+          "explain": "Recht haben means to be right (to be correct). Rechts is the direction on the right. The two words look alike but have different jobs. Sie haben recht is a polite way to agree.",
+          "whyNot": ["The direction on the right is rechts, with an s. Recht is about being correct.",""]
         }
       ]
     }

@@ -186,58 +186,66 @@
         {
           "kind": "typed",
           "id": "a1-36.q1",
-          "q": "Say \"I'm cold.\"",
+          "q": "Write \"I'm cold\" in German.",
           "accept": ["Mir ist kalt."],
-          "why": "Mir ist kalt."
+          "why": "Mir ist kalt.",
+          "explain": "German says 'to me is cold', with mir (the dative of ich) as the person who feels it: Mir ist kalt. The same pattern works for warm: Mir ist warm. Ich bin kalt would mean your body is cold, like an object."
         },
         {
           "kind": "typed",
           "id": "a1-36.q2",
-          "q": "Say \"I'm bored.\" (careful!)",
+          "q": "Write \"I'm bored\" in German (careful!)",
           "accept": ["Mir ist langweilig."],
-          "why": "Mir ist langweilig. (Ich bin langweilig = I'm boring!)"
+          "why": "Mir ist langweilig. (Ich bin langweilig = I'm boring!)",
+          "explain": "Langweilig can describe someone who is boring or a feeling of boredom. Mir ist langweilig means 'I'm bored' (the dative expresses who feels it). Ich bin langweilig means 'I am boring', which is probably not what you meant."
         },
         {
           "kind": "typed",
           "id": "a1-36.q3",
           "q": "Kann ich ___ helfen? (you, formal)",
           "accept": ["Ihnen"],
-          "why": "Ihnen."
+          "why": "Ihnen.",
+          "explain": "Helfen takes the dative, and formal you in the dative is Ihnen, written with a capital I. Kann ich Ihnen helfen? is the standard shop phrase."
         },
         {
           "kind": "typed",
           "id": "a1-36.q4",
           "q": "Das Buch gehört ___. (him)",
           "accept": ["ihm"],
-          "why": "ihm."
+          "why": "ihm.",
+          "explain": "Gehören takes the dative. The dative of er is ihm: Das Buch gehört ihm. It literally means 'The book belongs to him'."
         },
         {
           "kind": "typed",
           "id": "a1-36.q5",
           "q": "Wie geht es ___? (her)",
           "accept": ["ihr"],
-          "why": "ihr."
+          "why": "ihr.",
+          "explain": "Wie geht es ihr? uses the dative: es geht ihr, 'it goes to her'. The dative of sie (she) is ihr. The same pattern is used for Wie geht es Ihnen?"
         },
         {
           "kind": "typed",
           "id": "a1-36.q6",
           "q": "Die Jacke steht ___ gut! (you, du)",
           "accept": ["dir"],
-          "why": "dir."
+          "why": "dir.",
+          "explain": "Stehen with clothes takes the dative: Die Jacke steht dir gut means 'the jacket suits you'. The dative of du is dir."
         },
         {
           "kind": "typed",
           "id": "a1-36.q7",
           "q": "Translate: \"I don't care.\"",
           "accept": ["Das ist mir egal.", "Das ist mir Wurst."],
-          "why": "Das ist mir egal. (or Das ist mir Wurst.)"
+          "why": "Das ist mir egal. (or Das ist mir Wurst.)",
+          "explain": "Das ist mir egal means 'I don't care'. Egal is something that is equal to you, and mir is the dative. Das ist mir Wurst is a colloquial version meaning 'it's sausage to me'."
         },
         {
           "kind": "typed",
           "id": "a1-36.q8",
           "q": "Correct it: Ich helfe dich.",
           "accept": ["Ich helfe dir."],
-          "why": "Ich helfe dir. helfen takes the dative."
+          "why": "Ich helfe dir. helfen takes the dative.",
+          "explain": "Helfen takes the dative, not the accusative. The dative of du is dir. Helfen is one of a small group of verbs that always take the dative: helfen, gehören, gefallen, schmecken."
         }
       ]
     }

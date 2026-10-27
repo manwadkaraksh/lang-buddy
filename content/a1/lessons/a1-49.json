@@ -615,7 +615,8 @@
           "accept": [
             "Es regnet."
           ],
-          "why": "Es regnet."
+          "why": "Es regnet.",
+          "explain": "Es regnet is a weather sentence where es is the subject, but it does not stand for anything. English does the same: 'It's raining'. The verb is regnen, and the ending is -t for es."
         },
         {
           "kind": "typed",
@@ -624,7 +625,8 @@
           "accept": [
             "Es ist sonnig und warm."
           ],
-          "why": "Es ist sonnig und warm."
+          "why": "Es ist sonnig und warm.",
+          "explain": "After sein, weather adjectives stay plain: Es ist sonnig und warm. Both adjectives are linked by und. Sonnig comes from die Sonne."
         },
         {
           "kind": "typed",
@@ -633,7 +635,8 @@
           "accept": [
             "Heute schneit es."
           ],
-          "why": "Heute schneit es. es moves after the verb but stays."
+          "why": "Heute schneit es. es moves after the verb but stays.",
+          "explain": "Es stays in the sentence even when something else comes first: Heute schneit es. The verb is in second position, so es moves behind it. You can't drop es."
         },
         {
           "kind": "typed",
@@ -642,7 +645,8 @@
           "accept": [
             "gibt"
           ],
-          "why": "gibt. es gibt + accusative."
+          "why": "gibt. es gibt + accusative.",
+          "explain": "Es gibt means 'there is' or 'there are' and is followed by the accusative: Es gibt ein Gewitter. It is a fixed expression with gibt from geben."
         },
         {
           "kind": "typed",
@@ -651,7 +655,8 @@
           "accept": [
             "Gestern hat es geregnet."
           ],
-          "why": "Gestern hat es geregnet. haben + participle."
+          "why": "Gestern hat es geregnet. haben + participle.",
+          "explain": "Weather verbs use haben in the Perfekt: Es hat geregnet. Gestern is position 1, so hat is position 2 and es follows. The participle geregnet is regular: ge + regn + et."
         },
         {
           "kind": "typed",
@@ -660,7 +665,8 @@
           "accept": [
             "Mir ist kalt."
           ],
-          "why": "Mir ist kalt. A dative feeling, not ich bin kalt."
+          "why": "Mir ist kalt. A dative feeling, not ich bin kalt.",
+          "explain": "A feeling of temperature uses the dative: Mir ist kalt, 'to me is cold'. Ich bin kalt would mean you are a cold person, which is not what you want to say."
         },
         {
           "kind": "choice",
@@ -673,7 +679,9 @@
             "Um"
           ],
           "answer": 0,
-          "why": "Im. Seasons and months take im."
+          "why": "Im. Seasons and months take im.",
+          "explain": "Seasons and months take im (in dem): im Winter, im Juli. Days take am (an dem): am Montag. Times on the clock take um: um acht Uhr. These three are worth learning as a set.",
+          "whyNot": ["","Am is for days (am Montag), not seasons.","In without the article is wrong for seasons. It must be im.","Um is for clock times."]
         },
         {
           "kind": "typed",
@@ -682,7 +690,8 @@
           "accept": [
             "Wie ist das Wetter?"
           ],
-          "why": "Wie ist das Wetter?"
+          "why": "Wie ist das Wetter?",
+          "explain": "Wie ist das Wetter? is the standard question. Das Wetter is neuter. You can also ask Wie wird das Wetter morgen? to ask about tomorrow."
         }
       ]
     }

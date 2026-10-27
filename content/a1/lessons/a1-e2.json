@@ -584,7 +584,8 @@
             "Dir auch!",
             "Danke, dir auch!"
           ],
-          "why": "Danke, gleichfalls! (or Dir auch!)"
+          "why": "Danke, gleichfalls! (or Dir auch!)",
+          "explain": "Gleichfalls means 'likewise' and is the polite thing to say back to a wish. Dir auch is the casual version. The same replies work for Guten Appetit and Schönen Tag."
         },
         {
           "kind": "typed",
@@ -596,7 +597,8 @@
             "Du kommst aus England, ne?",
             "Du kommst aus England, gell?"
           ],
-          "why": "Du kommst aus England, oder? (or nicht? / ne? / gell?) Word order doesn't change."
+          "why": "Du kommst aus England, oder? (or nicht? / ne? / gell?) Word order doesn't change.",
+          "explain": "A tag question adds oder? to a statement. The word order doesn't change. Nicht? and ne? are also common, and gell? is typical in the south. All of them check that the other person agrees."
         },
         {
           "kind": "typed",
@@ -605,7 +607,8 @@
           "accept": [
             "Hast du am Wochenende was vor?"
           ],
-          "why": "Hast du am Wochenende was vor? vorhaben is separable."
+          "why": "Hast du am Wochenende was vor? vorhaben is separable.",
+          "explain": "Vorhaben is separable: du hast ... vor. Was is short for etwas in speech. The question Hast du am Wochenende was vor? is the standard way to ask about plans."
         },
         {
           "kind": "choice",
@@ -618,7 +621,9 @@
             "Not at all"
           ],
           "answer": 0,
-          "why": "So-so."
+          "why": "So-so.",
+          "explain": "Geht so means 'so-so'. It is the answer when things are neither good nor bad. For great you say Super or Sehr gut.",
+          "whyNot": ["","Going great would be Super or Läuft gut.","I'm leaving is Ich gehe jetzt.","Not at all is Überhaupt nicht."]
         },
         {
           "kind": "choice",
@@ -631,7 +636,9 @@
             "Guten Morgen!"
           ],
           "answer": 0,
-          "why": "Mahlzeit! Just echo it."
+          "why": "Mahlzeit! Just echo it.",
+          "explain": "Mahlzeit! is a lunchtime greeting among colleagues. It means 'mealtime' and you simply say it back. It is common in many offices, mostly around noon.",
+          "whyNot": ["","Gute Nacht is for going to bed.","Wie bitte? asks someone to repeat.","Guten Morgen is a morning greeting, not for lunchtime."]
         },
         {
           "kind": "typed",
@@ -641,7 +648,8 @@
             "en",
             "Schönen"
           ],
-          "why": "Schönen. der Feierabend, accusative = -en."
+          "why": "Schönen. der Feierabend, accusative = -en.",
+          "explain": "Schönen Feierabend! is short for Ich wünsche dir einen schönen Feierabend. The thing you wish is an accusative object, and the masculine accusative ending is -en: schönen."
         },
         {
           "kind": "typed",
@@ -650,7 +658,8 @@
           "accept": [
             "Wohnen Sie schon lange hier?"
           ],
-          "why": "Wohnen Sie schon lange hier? Sie-form for a neighbour."
+          "why": "Wohnen Sie schon lange hier? Sie-form for a neighbour.",
+          "explain": "A neighbour you don't know well is addressed with Sie: Wohnen Sie schon lange hier? Schon lange means 'for a long time already'. The present tense with schon is the German way of asking how long."
         },
         {
           "kind": "choice",
@@ -663,7 +672,9 @@
             "A greeting at lunch"
           ],
           "answer": 0,
-          "why": "The end of the working day (and the free time after it)."
+          "why": "The end of the working day (and the free time after it).",
+          "explain": "Feierabend is the end of the working day and also the free time after it. Schönen Feierabend! is a friendly goodbye to a colleague. It's not a meal, a trip or a greeting.",
+          "whyNot": ["","A meal would be eine Mahlzeit.","A weekend trip is ein Wochenendausflug.","A greeting at lunch is Mahlzeit."]
         }
       ]
     }

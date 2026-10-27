@@ -616,7 +616,8 @@
           "accept": [
             "gespielt"
           ],
-          "why": "gespielt. ge + spiel + t."
+          "why": "gespielt. ge + spiel + t.",
+          "explain": "A regular participle is ge + stem + t: spielen gives gespielt. You build it with haben or sein plus the participle at the end: Ich habe gespielt. Regular verbs share this pattern, so one rule covers hundreds of verbs."
         },
         {
           "kind": "typed",
@@ -625,7 +626,8 @@
           "accept": [
             "gearbeitet"
           ],
-          "why": "gearbeitet. The stem ends in -t, so add -e- before the final -t."
+          "why": "gearbeitet. The stem ends in -t, so add -e- before the final -t.",
+          "explain": "When the stem ends in -t or -d, you need an extra e before the final t so it can be pronounced: gearbeitet, gewartet, geredet. Compare gespielt, where no e is needed."
         },
         {
           "kind": "typed",
@@ -634,7 +636,8 @@
           "accept": [
             "haben"
           ],
-          "why": "haben. wir → haben."
+          "why": "haben. wir → haben.",
+          "explain": "The Perfekt has two parts: a helper (haben or sein) and the participle at the end. Wir takes haben in the plural: wir haben. Hören is regular, so the participle is gehört."
         },
         {
           "kind": "order",
@@ -652,7 +655,8 @@
             1,
             0
           ],
-          "why": "Ich habe Brot gekauft. The participle goes at the very end."
+          "why": "Ich habe Brot gekauft. The participle goes at the very end.",
+          "explain": "In the Perfekt the helper stays in position 2 and the participle goes to the very end. Everything else sits between them: Ich habe Brot gekauft. English keeps the verbs together; German splits them into a bracket."
         },
         {
           "kind": "typed",
@@ -661,7 +665,8 @@
           "accept": [
             "Was hast du gemacht?"
           ],
-          "why": "Was hast du gemacht? Question word, helper, subject, participle."
+          "why": "Was hast du gemacht? Question word, helper, subject, participle.",
+          "explain": "A W-question begins with the question word, then the helper verb, then the subject, and the participle goes last: Was hast du gemacht? It is the standard way to ask 'what did you do?' in speech."
         },
         {
           "kind": "typed",
@@ -670,7 +675,8 @@
           "accept": [
             "Er hat Pasta gekocht."
           ],
-          "why": "Er hat Pasta gekocht. The object goes inside the bracket."
+          "why": "Er hat Pasta gekocht. The object goes inside the bracket.",
+          "explain": "The object belongs inside the bracket, between the helper and the participle: Er hat Pasta gekocht. The participle is always the last word of the main clause."
         },
         {
           "kind": "typed",
@@ -679,7 +685,8 @@
           "accept": [
             "Gestern habe ich viel gelernt."
           ],
-          "why": "Gestern habe ich viel gelernt. The helper stays in position 2; the subject moves after it."
+          "why": "Gestern habe ich viel gelernt. The helper stays in position 2; the subject moves after it.",
+          "explain": "Gestern is position 1, so the helper habe stays in position 2 and the subject moves behind it: Gestern habe ich viel gelernt. The participle still goes last."
         },
         {
           "kind": "choice",
@@ -692,7 +699,9 @@
             "Ich arbeite."
           ],
           "answer": 1,
-          "why": "Ich habe gearbeitet. war is the exception: most verbs use the Perfekt in speech."
+          "why": "Ich habe gearbeitet. war is the exception: most verbs use the Perfekt in speech.",
+          "explain": "The Perfekt is helper + participle: Ich habe gearbeitet. Ich war müde is the simple past of sein, and Ich bin müde and Ich arbeite are present tense. In speech most verbs use the Perfekt; sein and haben are the exceptions with war and hatte.",
+          "whyNot": ["Ich war müde is the simple past (Präteritum) of sein, the exception that people use in speech.","","Ich bin müde is present tense.","Ich arbeite is present tense."]
         }
       ]
     }

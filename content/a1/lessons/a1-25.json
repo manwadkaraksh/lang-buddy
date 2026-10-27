@@ -191,35 +191,41 @@
           "q": "What is \"siblings\" in German?",
           "options": ["Geschwister", "Eltern", "Kinder", "Großeltern"],
           "answer": 0,
-          "why": "Geschwister."
+          "why": "Geschwister.",
+          "explain": "Geschwister means siblings, brothers and sisters together. It is plural only in meaning and does not have a singular for 'a sibling'; you say ein Bruder or eine Schwester instead. Eltern are parents and Großeltern are grandparents.",
+          "whyNot": ["","Eltern means parents.","Kinder means children.","Großeltern means grandparents."]
         },
         {
           "kind": "typed",
           "id": "a1-25.q2",
           "q": "What is the plural of Bruder?",
           "accept": ["Brüder", "die Brüder"],
-          "why": "Brüder."
+          "why": "Brüder.",
+          "explain": "Bruder has an umlaut in the plural: die Brüder. Several nouns for family do this: Vater, Väter; Mutter, Mütter; Tochter, Töchter. The umlaut is part of learning the plural."
         },
         {
           "kind": "typed",
           "id": "a1-25.q3",
           "q": "Translate: \"I have a sister.\"",
           "accept": ["Ich habe eine Schwester."],
-          "why": "Ich habe eine Schwester."
+          "why": "Ich habe eine Schwester.",
+          "explain": "Die Schwester is feminine, and as the thing you have it takes the article eine: Ich habe eine Schwester. The verb haben is second. Its plural is Schwestern."
         },
         {
           "kind": "typed",
           "id": "a1-25.q4",
           "q": "Fill in: Meine Eltern ___ in Spanien. (wohnen)",
           "accept": ["wohnen"],
-          "why": "wohnen. Eltern is plural."
+          "why": "wohnen. Eltern is plural.",
+          "explain": "Eltern is plural, so the verb takes the plural ending -en: Meine Eltern wohnen. Even though it is one family, the German word Eltern has no singular, so you use the plural form of the verb."
         },
         {
           "kind": "typed",
           "id": "a1-25.q5",
           "q": "Translate: \"My father is a teacher.\"",
           "accept": ["Mein Vater ist Lehrer."],
-          "why": "Mein Vater ist Lehrer. No article for jobs."
+          "why": "Mein Vater ist Lehrer. No article for jobs.",
+          "explain": "Mein Vater is masculine, so mein has no ending. Jobs are used without an article: ist Lehrer. A woman would say Meine Mutter ist Lehrerin."
         },
         {
           "kind": "choice",
@@ -227,14 +233,17 @@
           "q": "What does Einzelkind mean?",
           "options": ["Only child", "Single person", "Grandchild", "Cousin"],
           "answer": 0,
-          "why": "Only child."
+          "why": "Only child.",
+          "explain": "Einzelkind is a compound of einzeln (single) and Kind (child), so 'only child'. Many German words are built like this, which is why long words are easy once you know the parts.",
+          "whyNot": ["","A single person is Single (der/die Single) or ledig for a marital status.","A grandchild is Enkel or Enkelin.","A cousin is Cousin or Cousine."]
         },
         {
           "kind": "typed",
           "id": "a1-25.q7",
           "q": "Paul is Frau Schulz's grandson. Fill in with a possessive: Paul ist ___ Enkel.",
           "accept": ["ihr"],
-          "why": "ihr. A woman owns it; Enkel is der, so no ending."
+          "why": "ihr. A woman owns it; Enkel is der, so no ending.",
+          "explain": "The possessive follows the owner: Frau Schulz is a woman, so ihr. Enkel is masculine (der Enkel), so no ending is added in the nominative: ihr Enkel."
         },
         {
           "kind": "order",
@@ -242,7 +251,8 @@
           "q": "Say you have a brother, starting with Ich.",
           "tokens": ["Bruder", "habe", "Ich", "einen"],
           "answer": [2, 1, 3, 0],
-          "why": "Ich habe einen Bruder."
+          "why": "Ich habe einen Bruder.",
+          "explain": "The statement is Ich habe einen Bruder: ich (position 1), the verb habe in position 2, then einen Bruder. Einen has -en because Bruder is the object of haben and is masculine. You'll meet this in lesson 26."
         }
       ]
     }

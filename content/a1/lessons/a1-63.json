@@ -627,7 +627,8 @@
           "accept": [
             "Ich möchte ein Konto eröffnen."
           ],
-          "why": "Ich möchte ein Konto eröffnen."
+          "why": "Ich möchte ein Konto eröffnen.",
+          "explain": "Ein Konto eröffnen means to open an account. Das Konto is neuter, so ein. Eröffnen is inseparable (er- is a fixed prefix), so it stays whole and goes to the end."
         },
         {
           "kind": "choice",
@@ -640,7 +641,9 @@
             "A bank fee"
           ],
           "answer": 0,
-          "why": "A standing order (an automatic monthly transfer)."
+          "why": "A standing order (an automatic monthly transfer).",
+          "explain": "A Dauerauftrag is a standing order: the bank transfers the same amount at set times, such as your rent every month. Dauer means duration and Auftrag means order.",
+          "whyNot": ["","A bank statement is ein Kontoauszug.","A cash machine is ein Geldautomat.","A bank fee is eine Gebühr."]
         },
         {
           "kind": "typed",
@@ -649,17 +652,19 @@
           "accept": [
             "Ich möchte Geld abheben."
           ],
-          "why": "Ich möchte Geld abheben."
+          "why": "Ich möchte Geld abheben.",
+          "explain": "Abheben means to withdraw (take out) money. It is separable but stays whole after möchte. Geld has no article. You can also say Ich möchte Bargeld abheben."
         },
         {
           "kind": "typed",
           "id": "a1-63.q4",
-          "q": "Read aloud in German: 12,50 €.",
+          "q": "Write 12,50 € in German words.",
           "accept": [
             "zwölf Euro fünfzig",
             "zwölf Euro und fünfzig Cent"
           ],
-          "why": "zwölf Euro fünfzig."
+          "why": "zwölf Euro fünfzig.",
+          "explain": "Prices are read as euros first and cents second: zwölf Euro fünfzig. Cent is optional. Zwölf is an irregular number, as eleven and twelve don't follow the pattern."
         },
         {
           "kind": "choice",
@@ -672,7 +677,9 @@
             "€10.00"
           ],
           "answer": 0,
-          "why": "€1,000.00. Dot and comma swap."
+          "why": "€1,000.00. Dot and comma swap.",
+          "explain": "German uses a dot for thousands and a comma for decimals, the opposite of English. So 1.000,00 € is one thousand euros: €1,000.00. Check this when you read a statement.",
+          "whyNot": ["","€1.00 would be 1,00 € in German.","€100.00 would be 100,00 € in German.","€10.00 would be 10,00 € in German."]
         },
         {
           "kind": "typed",
@@ -681,7 +688,8 @@
           "accept": [
             "auf"
           ],
-          "why": "auf. Destination account, accusative."
+          "why": "auf. Destination account, accusative.",
+          "explain": "Überweisen means to transfer. The money goes onto an account, so auf takes the accusative: auf mein Konto. Überweisen is inseparable and stays whole."
         },
         {
           "kind": "choice",
@@ -694,7 +702,9 @@
             "116 117"
           ],
           "answer": 0,
-          "why": "116 116."
+          "why": "116 116.",
+          "explain": "116 116 is the number to block your bank card if it is lost or stolen (the Sperr-Notruf). Call right away. 112 is the general emergency number and 110 is the police.",
+          "whyNot": ["","112 is for ambulance and fire, not for a lost card.","110 is the police, not the card block line.","116 117 is the doctor on call."]
         },
         {
           "kind": "typed",
@@ -703,7 +713,8 @@
           "accept": [
             "Kann ich hier mit Karte zahlen?"
           ],
-          "why": "Kann ich hier mit Karte zahlen?"
+          "why": "Kann ich hier mit Karte zahlen?",
+          "explain": "Kann ich hier mit Karte zahlen? is useful because some small shops take only cash. Mit Karte means by card, with no article. Zahlen goes to the end after the modal."
         }
       ]
     }

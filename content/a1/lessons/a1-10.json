@@ -179,14 +179,16 @@
           "id": "a1-10.q1",
           "q": "Make a question: Du hast Hunger.",
           "accept": ["Hast du Hunger?"],
-          "why": "Hast du Hunger? The verb goes first."
+          "why": "Hast du Hunger? The verb goes first.",
+          "explain": "A yes/no question starts with the verb. Take the statement and swap the subject and the verb: Du hast Hunger becomes Hast du Hunger?. There is no 'do' as in English, and the question mark is all the rest you need."
         },
         {
           "kind": "typed",
           "id": "a1-10.q2",
           "q": "Make a question: Lena wohnt in Kreuzberg.",
           "accept": ["Wohnt Lena in Kreuzberg?"],
-          "why": "Wohnt Lena in Kreuzberg?"
+          "why": "Wohnt Lena in Kreuzberg?",
+          "explain": "The same swap works with a name: Lena wohnt in Kreuzberg becomes Wohnt Lena in Kreuzberg?. The verb moves to the front, the subject follows, and the rest stays in place."
         },
         {
           "kind": "listen",
@@ -203,7 +205,9 @@
             "Woher kommst du?"
           ],
           "answer": 0,
-          "why": "Wohnst du allein? is a yes/no question: the verb comes first."
+          "why": "Wohnst du allein? is a yes/no question: the verb comes first.",
+          "explain": "Yes/no questions start with the verb (Wohnst ...). A W-question starts with a question word such as wo or woher. Here the audio began with wohnst and ended with allein (alone), so it is a yes/no question about living alone.",
+          "whyNot": ["","Wohnst du in Berlin? starts the same way, but the audio ended with allein, not in Berlin.","Woher kommst du? is a W-question starting with a question word. The audio started with wohnst."]
         },
         {
           "kind": "listen",
@@ -220,21 +224,25 @@
             "Who is Jonas?"
           ],
           "answer": 0,
-          "why": "Woher kommt Jonas? asks where he comes from."
+          "why": "Woher kommt Jonas? asks where he comes from.",
+          "explain": "Woher means 'from where', so woher kommt Jonas asks where he comes from. Wo wohnt Jonas? would ask where he lives and Wer ist Jonas? asks who he is. The question word tells you the topic.",
+          "whyNot": ["","Where does Jonas live would be Wo wohnt Jonas? The audio had woher and kommt.","Who is Jonas would be Wer ist Jonas? The audio had woher."]
         },
         {
           "kind": "typed",
           "id": "a1-10.q5",
           "q": "Correct it: Wo gehst du heute Abend?",
           "accept": ["Wohin gehst du heute Abend?"],
-          "why": "Wohin gehst du heute Abend? Going somewhere needs wohin."
+          "why": "Wohin gehst du heute Abend? Going somewhere needs wohin.",
+          "explain": "Wo asks where something is (location), wohin asks where to (direction), woher asks where from. Gehen is a movement, so you need wohin: Wohin gehst du heute Abend?."
         },
         {
           "kind": "typed",
           "id": "a1-10.q6",
           "q": "Translate: \"Do you speak English?\" (du)",
           "accept": ["Sprichst du Englisch?"],
-          "why": "Sprichst du Englisch?"
+          "why": "Sprichst du Englisch?",
+          "explain": "Sprechen changes its vowel for du and er: du sprichst (e becomes i). The question puts the verb first: Sprichst du Englisch?. Languages are capitalised and take no article."
         },
         {
           "kind": "order",
@@ -242,14 +250,16 @@
           "q": "Put in order to make a question.",
           "tokens": ["du", "wann", "arbeitest"],
           "answer": [1, 2, 0],
-          "why": "Wann arbeitest du?"
+          "why": "Wann arbeitest du?",
+          "explain": "A W-question starts with the question word, then the verb, then the subject: Wann arbeitest du?. So the order is question word (position 1), verb (position 2), subject."
         },
         {
           "kind": "typed",
           "id": "a1-10.q8",
           "q": "Turn into an oder? question: Du bist müde.",
           "accept": ["Du bist müde, oder?"],
-          "why": "Du bist müde, oder?"
+          "why": "Du bist müde, oder?",
+          "explain": "Adding oder? ('or?') to the end of a statement makes it a question that expects a yes: Du bist müde, oder?. It is like 'You're tired, aren't you?' in English. Use a comma before oder."
         }
       ]
     }

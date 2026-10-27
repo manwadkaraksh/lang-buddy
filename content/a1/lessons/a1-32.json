@@ -609,7 +609,8 @@
           "accept": [
             "dem"
           ],
-          "why": "dem."
+          "why": "dem.",
+          "explain": "Mit always takes the dative. The masculine dative of der is dem: mit dem Bus. Compare accusative den. The preposition decides the case, so learn mit with dem, der, dem, den."
         },
         {
           "kind": "typed",
@@ -618,7 +619,8 @@
           "accept": [
             "der"
           ],
-          "why": "der. Feminine dative."
+          "why": "der. Feminine dative.",
+          "explain": "After mit the dative is used. The feminine dative of die is der, which looks like masculine nominative but is a different case: mit der U-Bahn."
         },
         {
           "kind": "typed",
@@ -627,7 +629,8 @@
           "accept": [
             "dem"
           ],
-          "why": "dem."
+          "why": "dem.",
+          "explain": "Geben has two objects: the person gets (dative) and the thing is given (accusative). Das Kind is the person, so it is dative: dem Kind. Neuter and masculine both use dem in the dative."
         },
         {
           "kind": "typed",
@@ -636,7 +639,8 @@
           "accept": [
             "der"
           ],
-          "why": "der."
+          "why": "der.",
+          "explain": "Helfen takes the dative, even though English says 'help someone'. The feminine dative is der: Wir helfen der Nachbarin. Learn helfen together with dative."
         },
         {
           "kind": "typed",
@@ -645,7 +649,8 @@
           "accept": [
             "zum"
           ],
-          "why": "zum."
+          "why": "zum.",
+          "explain": "Zu always takes the dative, and zu + dem contracts to zum: zum Arzt. Contractions are normal in speech and writing. Zur is zu + der."
         },
         {
           "kind": "typed",
@@ -654,7 +659,8 @@
           "accept": [
             "von der"
           ],
-          "why": "von der. (von + der does not contract.)"
+          "why": "von der. (von + der does not contract.)",
+          "explain": "Von takes the dative. Von + dem contracts to vom, but von + der does not contract, so the feminine stays von der: von der Arbeit."
         },
         {
           "kind": "typed",
@@ -663,7 +669,8 @@
           "accept": [
             "den Kindern"
           ],
-          "why": "den Kindern. Plural dative: den + -n."
+          "why": "den Kindern. Plural dative: den + -n.",
+          "explain": "In the dative plural the article is den and the noun adds -n: den Kindern. Spielen mit takes the dative. If a plural already ends in -n (like Frauen) it does not add another."
         },
         {
           "kind": "choice",
@@ -676,7 +683,9 @@
             "Both are accusative"
           ],
           "answer": 0,
-          "why": "dem Vater = dative (to whom), ein Buch = accusative (what)."
+          "why": "dem Vater = dative (to whom), ein Buch = accusative (what).",
+          "explain": "Schenken has the receiver in the dative (who gets it) and the gift in the accusative (what). Dem Vater is the receiver. Ein Buch is the gift. A trick: ask 'to whom?' for the dative and 'what?' for the accusative.",
+          "whyNot": ["","It is the other way round. The thing that is given is accusative, the receiver is dative.","Only the person who gets the gift is dative. The gift itself is accusative.","The person who gets the gift is dative, so they are not both accusative."]
         }
       ]
     }

@@ -656,7 +656,8 @@
           "accept": [
             "Wohin möchten Sie?"
           ],
-          "why": "Wohin möchten Sie?"
+          "why": "Wohin möchten Sie?",
+          "explain": "Wohin asks about direction. A taxi driver asks Wohin möchten Sie? (where to). The formal Sie is used for a stranger. Möchten stays at the front after wohin."
         },
         {
           "kind": "typed",
@@ -666,7 +667,8 @@
             "Zum Flughafen, bitte.",
             "Zum Flughafen bitte."
           ],
-          "why": "Zum Flughafen, bitte. der Flughafen → zum."
+          "why": "Zum Flughafen, bitte. der Flughafen → zum.",
+          "explain": "Zu + dem contracts to zum, and der Flughafen is masculine, so zum Flughafen. In a taxi you only need to name the place and add bitte."
         },
         {
           "kind": "typed",
@@ -675,7 +677,8 @@
           "accept": [
             "Wie lange dauert es?"
           ],
-          "why": "Wie lange dauert es?"
+          "why": "Wie lange dauert es?",
+          "explain": "Dauern means 'to last, to take (time)'. Wie lange dauert es? asks how long something takes. Es is the subject. You can also ask Wie lange dauert die Fahrt?"
         },
         {
           "kind": "choice",
@@ -688,7 +691,9 @@
             "Stop here"
           ],
           "answer": 0,
-          "why": "Keep the change."
+          "why": "Keep the change.",
+          "explain": "Stimmt so (literally 'it's right like that') tells the driver to keep the change as a tip. You say it as you hand over the money.",
+          "whyNot": ["","That's wrong is Das stimmt nicht or Das ist falsch.","How much is it is Was kostet das?","Stop here is Halten Sie hier."]
         },
         {
           "kind": "choice",
@@ -701,7 +706,9 @@
             "Wie lange dauert es?"
           ],
           "answer": 0,
-          "why": "Machen Sie 20."
+          "why": "Machen Sie 20.",
+          "explain": "Machen Sie 20 means 'make it 20', so the driver rounds up and keeps the difference. It is a polite way to tip. Das macht 18 is the driver's phrase for the price.",
+          "whyNot": ["","Das macht 18 is what the driver says when giving the price.","Halten Sie hier is 'stop here'.","Wie lange dauert es is 'how long does it take'."]
         },
         {
           "kind": "choice",
@@ -712,7 +719,9 @@
             "Wohin"
           ],
           "answer": 1,
-          "why": "Wohin. fahren = movement, so direction."
+          "why": "Wohin. fahren = movement, so direction.",
+          "explain": "Fahren is a movement verb, so you ask about the direction: Wohin fahren Sie? Wo asks about a place where you already are: Wo wohnen Sie?",
+          "whyNot": ["Wo asks about a fixed location, not a direction.",""]
         },
         {
           "kind": "typed",
@@ -722,7 +731,8 @@
             "Halten Sie bitte hier.",
             "Bitte halten Sie hier."
           ],
-          "why": "Halten Sie bitte hier."
+          "why": "Halten Sie bitte hier.",
+          "explain": "A polite request uses the Sie-imperative: Halten Sie. Bitte can go in several places. The verb halten goes first, then Sie."
         },
         {
           "kind": "typed",
@@ -731,7 +741,8 @@
           "accept": [
             "Ich habe es eilig."
           ],
-          "why": "Ich habe es eilig."
+          "why": "Ich habe es eilig.",
+          "explain": "Es eilig haben means to be in a hurry. Es is part of the fixed phrase, so you can't leave it out. Ich habe es eilig is polite and clear, for example in a taxi."
         }
       ]
     }

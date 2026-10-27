@@ -532,7 +532,8 @@
             "Sehr geehrter Herr Becker,",
             "Sehr geehrter Herr Becker"
           ],
-          "why": "Sehr geehrter Herr Becker, masculine, so -r."
+          "why": "Sehr geehrter Herr Becker, masculine, so -r.",
+          "explain": "A formal letter to a man opens with Sehr geehrter Herr + surname, followed by a comma. Geehrter has -r because Herr is masculine; to a woman it would be Sehr geehrte Frau Becker. Don't use a first name in a formal letter."
         },
         {
           "kind": "typed",
@@ -544,7 +545,8 @@
             "Lieber Ali",
             "Hallo Ali"
           ],
-          "why": "Lieber Ali, (or Hallo Ali,)"
+          "why": "Lieber Ali, (or Hallo Ali,)",
+          "explain": "Among friends use Lieber + first name for a man (Liebe for a woman) or the casual Hallo. A comma follows the name, and the first word of the next line starts with a small letter unless it is a noun."
         },
         {
           "kind": "typed",
@@ -553,7 +555,8 @@
           "accept": [
             "Mit freundlichen Grüßen"
           ],
-          "why": "Mit freundlichen Grüßen"
+          "why": "Mit freundlichen Grüßen",
+          "explain": "Mit freundlichen Grüßen is the standard formal closing, 'with friendly greetings'. It stays unchanged whatever the gender of the recipient. Informal letters end with Liebe Grüße or Viele Grüße."
         },
         {
           "kind": "typed",
@@ -563,7 +566,8 @@
             "er",
             "Lieber"
           ],
-          "why": "Lieber. Male: extra r."
+          "why": "Lieber. Male: extra r.",
+          "explain": "Lieb- is an adjective that takes an ending to match the person: Lieber for a man (masculine), Liebe for a woman. The same ending -er appears in Sehr geehrter Herr, because both greet a masculine person."
         },
         {
           "kind": "typed",
@@ -573,7 +577,8 @@
             "Vielen Dank für die Einladung!",
             "Vielen Dank für die Einladung"
           ],
-          "why": "Vielen Dank für die Einladung!"
+          "why": "Vielen Dank für die Einladung!",
+          "explain": "Danke für + accusative says what you're thanking for: Vielen Dank für die Einladung. Die Einladung is feminine, so die. Vielen Dank is a stronger Danke."
         },
         {
           "kind": "typed",
@@ -582,7 +587,8 @@
           "accept": [
             "Ich lade dich zu meiner Party ein."
           ],
-          "why": "Ich lade dich zu meiner Party ein. Separable: ein at the end; zu + dative (meiner)."
+          "why": "Ich lade dich zu meiner Party ein. Separable: ein at the end; zu + dative (meiner).",
+          "explain": "Einladen is separable: ich lade ... ein. Zu takes the dative, and die Party is feminine, so zu meiner Party. Dich is the accusative: you invite someone."
         },
         {
           "kind": "typed",
@@ -591,7 +597,8 @@
           "accept": [
             "Liebe Lena, am Samstag ist die Party."
           ],
-          "why": "Liebe Lena, am Samstag ist die Party. A small letter after the comma."
+          "why": "Liebe Lena, am Samstag ist die Party. A small letter after the comma.",
+          "explain": "After the greeting comma the next word starts with a small letter, unless it is a noun or a name. So Liebe Lena, am Samstag ... The comma works like a pause inside the sentence, not like a full stop."
         },
         {
           "kind": "typed",
@@ -600,7 +607,8 @@
           "accept": [
             "Ich kann leider nicht kommen."
           ],
-          "why": "Ich kann leider nicht kommen."
+          "why": "Ich kann leider nicht kommen.",
+          "explain": "Leider (unfortunately) goes after the verb and before nicht: Ich kann leider nicht kommen. It softens the refusal, which is polite when you decline an invitation. The modal kann takes the infinitive at the end."
         }
       ]
     }

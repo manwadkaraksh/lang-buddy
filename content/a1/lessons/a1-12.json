@@ -170,35 +170,40 @@
           "id": "a1-12.q1",
           "q": "Conjugate sein for wir.",
           "accept": ["wir sind", "sind"],
-          "why": "wir sind."
+          "why": "wir sind.",
+          "explain": "Sein is irregular, so its forms must be learned: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. Wir and sie/Sie share sind, which helps when you listen."
         },
         {
           "kind": "typed",
           "id": "a1-12.q2",
           "q": "Conjugate haben for du.",
           "accept": ["du hast", "hast"],
-          "why": "du hast. The b drops out for du and er."
+          "why": "du hast. The b drops out for du and er.",
+          "explain": "Haben is nearly regular, but du and er/sie/es lose the b: du hast, er hat, not habst or habt. The other forms are ich habe, wir haben, ihr habt, sie haben."
         },
         {
           "kind": "typed",
           "id": "a1-12.q3",
           "q": "Translate: \"I'm hungry.\"",
           "accept": ["Ich habe Hunger."],
-          "why": "Ich habe Hunger. German has hunger."
+          "why": "Ich habe Hunger. German has hunger.",
+          "explain": "German says 'I have hunger', not 'I am hungry'. The same pattern is used for Durst (thirst) and Angst (fear): Ich habe Durst. Learn the whole phrase, because translating word by word will not work."
         },
         {
           "kind": "typed",
           "id": "a1-12.q4",
           "q": "Correct it: Ich habe 30 Jahre alt.",
           "accept": ["Ich bin 30 Jahre alt.", "Ich bin 30."],
-          "why": "Ich bin 30 Jahre alt. Age uses sein."
+          "why": "Ich bin 30 Jahre alt. Age uses sein.",
+          "explain": "Age uses sein, not haben. English also says 'I am 30', so this is a mistake caused by confusing it with the Spanish or French 'I have 30 years'. Jahre alt is optional, so Ich bin 30 is fine."
         },
         {
           "kind": "typed",
           "id": "a1-12.q5",
           "q": "Fill in: Ihr (you all) ___ super! (sein)",
           "accept": ["seid"],
-          "why": "seid. Not seit, which means since."
+          "why": "seid. Not seit, which means since.",
+          "explain": "Ihr seid is the 'you all' form of sein. It sounds like seit ('since, for'), which is a preposition and a different word, so check the spelling with d at the end for the verb."
         },
         {
           "kind": "listen",
@@ -215,7 +220,9 @@
             "I'm cold."
           ],
           "answer": 0,
-          "why": "German says Ich habe Hunger: I have hunger."
+          "why": "German says Ich habe Hunger: I have hunger.",
+          "explain": "German says 'I have hunger': Ich habe Hunger. Müde is 'tired' and kalt 'cold' use sein: Ich bin müde, Mir ist kalt. So the verb haben and the noun Hunger are your clue.",
+          "whyNot": ["","Tired is Ich bin müde. The audio had habe and Hunger.","Cold is Mir ist kalt or Ich friere. The audio had habe and Hunger."]
         },
         {
           "kind": "listen",
@@ -232,14 +239,17 @@
             "Do you have a car?"
           ],
           "answer": 0,
-          "why": "Hast du ... Zeit? asks if you have time."
+          "why": "Hast du ... Zeit? asks if you have time.",
+          "explain": "Hast du ... Zeit? is 'have you got time?'. Heute Abend means tonight (this evening), whereas morgen would be tomorrow. A question about time to meet someone is common.",
+          "whyNot": ["","Tomorrow would be morgen. The audio had heute Abend (tonight).","A car is ein Auto. The audio had Zeit (time)."]
         },
         {
           "kind": "typed",
           "id": "a1-12.q8",
           "q": "How do you say \"I'm cold\"?",
           "accept": ["Mir ist kalt."],
-          "why": "Mir ist kalt."
+          "why": "Mir ist kalt.",
+          "explain": "German uses 'to me is cold': Mir ist kalt. Mir is the dative of ich ('to me'), and the same pattern works for warm: Mir ist warm. Ich bin kalt would mean you are cold to the touch, like an object."
         }
       ]
     }

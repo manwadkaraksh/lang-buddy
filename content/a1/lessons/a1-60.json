@@ -569,7 +569,8 @@
             "Sehr geehrte Damen und Herren,",
             "Sehr geehrte Damen und Herren"
           ],
-          "why": "Sehr geehrte Damen und Herren,"
+          "why": "Sehr geehrte Damen und Herren,",
+          "explain": "When you don't know who will read the letter, use Sehr geehrte Damen und Herren, followed by a comma. It is the standard formal opening and addresses everyone."
         },
         {
           "kind": "typed",
@@ -578,7 +579,8 @@
           "accept": [
             "Können Sie mir bitte die Preise schicken?"
           ],
-          "why": "Können Sie mir bitte die Preise schicken?"
+          "why": "Können Sie mir bitte die Preise schicken?",
+          "explain": "An order like Schicken Sie ... sounds abrupt in a letter. Können Sie mir bitte ... schicken? is a polite request. The modal can goes first and the main verb schicken goes to the end. Mir is the dative: to me."
         },
         {
           "kind": "typed",
@@ -587,7 +589,8 @@
           "accept": [
             "Ich möchte ein Einzelzimmer reservieren."
           ],
-          "why": "Ich möchte ein Einzelzimmer reservieren."
+          "why": "Ich möchte ein Einzelzimmer reservieren.",
+          "explain": "Reservieren is the infinitive, at the end after möchte. Ein Einzelzimmer is neuter. A double room is ein Doppelzimmer. Einzelzimmer is a compound of einzeln (single) and Zimmer."
         },
         {
           "kind": "typed",
@@ -597,7 +600,8 @@
             "vom 3. bis zum 5. Mai",
             "vom 3. bis 5. Mai"
           ],
-          "why": "vom 3. bis zum 5. Mai (read: vom dritten bis zum fünften Mai)."
+          "why": "vom 3. bis zum 5. Mai (read: vom dritten bis zum fünften Mai).",
+          "explain": "Vom is von + dem, and bis zum is bis + zu + dem, both with the dative. The dot after the number tells you it is an ordinal: 3. is dritten. In letters you write the figures with the dot."
         },
         {
           "kind": "typed",
@@ -606,7 +610,8 @@
           "accept": [
             "Ihre"
           ],
-          "why": "Ihre. Formal \"your\", capitalised."
+          "why": "Ihre. Formal \"your\", capitalised.",
+          "explain": "Ihre is the formal 'your' in the feminine, since die Antwort is feminine. It is capitalised, and auf takes the accusative for freuen: Ich freue mich auf Ihre Antwort."
         },
         {
           "kind": "typed",
@@ -616,7 +621,8 @@
             "Ist das Frühstück inbegriffen?",
             "Ist das Frühstück im Preis inbegriffen?"
           ],
-          "why": "Ist das Frühstück inbegriffen? (or ... im Preis inbegriffen?)"
+          "why": "Ist das Frühstück inbegriffen? (or ... im Preis inbegriffen?)",
+          "explain": "Inbegriffen means 'included'. Ist das Frühstück inbegriffen? is a key question when you book. Das Frühstück is neuter. You can add im Preis for 'in the price'."
         },
         {
           "kind": "typed",
@@ -625,7 +631,8 @@
           "accept": [
             "Sehr geehrte Damen und Herren, ich möchte ein Zimmer."
           ],
-          "why": "Sehr geehrte Damen und Herren, ich möchte ein Zimmer. A small letter after the comma."
+          "why": "Sehr geehrte Damen und Herren, ich möchte ein Zimmer. A small letter after the comma.",
+          "explain": "After the comma that follows the greeting, a new sentence starts with a small letter, unless it begins with a noun. So Sehr geehrte Damen und Herren, ich möchte ... with ich in lower case."
         },
         {
           "kind": "choice",
@@ -638,7 +645,9 @@
             "As many as possible"
           ],
           "answer": 2,
-          "why": "All three."
+          "why": "All three.",
+          "explain": "In the exam, Schreiben Teil 2 gives three content points (for example, ask about the price, the date and breakfast). You must cover all three to get full marks. Covering only two or fewer loses points.",
+          "whyNot": ["You need all of the points in the task, not just one.","Two is not enough. You need all three.","","All three is the requirement. More than that is not necessary and wastes time."]
         }
       ]
     }

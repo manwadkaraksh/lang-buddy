@@ -173,21 +173,24 @@
           "id": "a1-08.q1",
           "q": "Ask your friend how they are.",
           "accept": ["Wie geht's?", "Wie geht's dir?", "Wie geht’s?", "Wie geht’s dir?"],
-          "why": "Wie geht's? or Wie geht's dir?"
+          "why": "Wie geht's? or Wie geht's dir?",
+          "explain": "Wie geht's? is short for Wie geht es dir? It is what you say to friends, family and people you are on du terms with. The apostrophe is the missing e of es."
         },
         {
           "kind": "typed",
           "id": "a1-08.q2",
           "q": "Ask your doctor how they are.",
           "accept": ["Wie geht es Ihnen?"],
-          "why": "Wie geht es Ihnen?"
+          "why": "Wie geht es Ihnen?",
+          "explain": "With a doctor (or anyone you say Sie to) you use Wie geht es Ihnen? Ihnen is the formal 'to you' and always has a capital I. The short Wie geht's? is too casual here."
         },
         {
           "kind": "typed",
           "id": "a1-08.q3",
           "q": "Someone says Wie geht es Ihnen? Reply \"Good, thanks. And you?\"",
           "accept": ["Gut, danke. Und Ihnen?", "Gut danke. Und Ihnen?", "Gut, danke und Ihnen?"],
-          "why": "Gut, danke. Und Ihnen?"
+          "why": "Gut, danke. Und Ihnen?",
+          "explain": "Und Ihnen? ('and to you?') is the formal return question. It matches Wie geht es Ihnen?. The informal version is Und dir?. Answer in the same register you were asked in."
         },
         {
           "kind": "listen",
@@ -204,7 +207,9 @@
             "What's the weather like?"
           ],
           "answer": 0,
-          "why": "Wie geht's? asks how you are."
+          "why": "Wie geht's? asks how you are.",
+          "explain": "Na is a friendly opener, a bit like 'so' or 'well'. Wie geht's? is 'how are you?'. Wie ist das Wetter? would be the weather question, and Wo bist du? would be 'where are you'.",
+          "whyNot": ["","Where are you would be Wo bist du? The audio had wie geht's.","The weather is asked with Wie ist das Wetter?"]
         },
         {
           "kind": "listen",
@@ -221,7 +226,9 @@
             "Terrible"
           ],
           "answer": 1,
-          "why": "Geht so means so-so."
+          "why": "Geht so means so-so.",
+          "explain": "Geht so is a very common answer and means 'it goes so-so'. People often add a little shrug. It is neither bad nor good: Gut means good, and Nicht so gut means not so good.",
+          "whyNot": ["Great would be Super or Sehr gut. Geht so is not enthusiastic.","","Terrible would be Schlecht or Nicht gut at all. Geht so is neutral."]
         },
         {
           "kind": "choice",
@@ -229,7 +236,9 @@
           "q": "Spot the mismatch: Wie geht es Ihnen? Gut, und dir?",
           "options": ["The reply should be Und Ihnen?", "The question should be Wie geht's?", "Gut is wrong.", "There is no mismatch."],
           "answer": 0,
-          "why": "Formal question, casual reply. It should be Und Ihnen?"
+          "why": "Formal question, casual reply. It should be Und Ihnen?",
+          "explain": "Match the register in a conversation. A formal question (Ihnen) is answered with a formal question back (Und Ihnen?). Switching to dir sounds as if you moved to du without asking.",
+          "whyNot": ["","The formal question Wie geht es Ihnen? is correct for the situation. The reply is the part that does not match.","Gut is a normal answer.","There is a mismatch: Ihnen then dir mixes formal and informal."]
         },
         {
           "kind": "choice",
@@ -237,14 +246,17 @@
           "q": "Is Wie geht's? a good greeting for a cashier you've never met?",
           "options": ["No, it's for people you know.", "Yes, it's the standard greeting.", "Yes, but only in the north.", "Only on the phone."],
           "answer": 0,
-          "why": "No, it's for people you know."
+          "why": "No, it's for people you know.",
+          "explain": "Wie geht's? is for people you know. A cashier you do not know hears it as an odd question, since they would not answer in detail. Use Guten Tag or Hallo, and save Wie geht's? for friends and colleagues.",
+          "whyNot": ["","It is not the standard greeting. Hallo and Guten Tag are.","It is not about the north. That is Moin.","It works on the phone and face to face, but still only with people you know."]
         },
         {
           "kind": "typed",
           "id": "a1-08.q8",
           "q": "Your friend says Nicht so gut. What do you ask next?",
           "accept": ["Was ist los?"],
-          "why": "Was ist los?"
+          "why": "Was ist los?",
+          "explain": "Was ist los? means 'what's wrong?' or 'what's going on?'. It shows you care and invites the person to talk. It is friendly, so use it with someone you know."
         }
       ]
     }

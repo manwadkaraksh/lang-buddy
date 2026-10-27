@@ -177,7 +177,9 @@
             "What is your name? (formal)"
           ],
           "answer": 0,
-          "why": "Woher kommen Sie? asks where you are from, and Sie makes it formal."
+          "why": "Woher kommen Sie? asks where you are from, and Sie makes it formal.",
+          "explain": "Woher means 'where from', and kommen Sie is the formal 'you come'. Wo wohnen Sie? would ask where you live. The word Sie (capital S) with -en on the verb tells you the speaker is being polite.",
+          "whyNot": ["","Where do you live would be Wo wohnen Sie? The audio started with woher, 'where from'.","What is your name would be Wie heißen Sie? There is no woher in it."]
         },
         {
           "kind": "listen",
@@ -193,28 +195,33 @@
             "Sie (formal)"
           ],
           "answer": 0,
-          "why": "Wie heißt du? uses du, the informal word for one person."
+          "why": "Wie heißt du? uses du, the informal word for one person.",
+          "explain": "Du goes with a verb ending in -st: heißt du, kommst du, wohnst du. Sie goes with -en: heißen Sie, kommen Sie. Listening to the ending of the verb tells you which one it is.",
+          "whyNot": ["","Sie would be Wie heißen Sie? The verb in the audio was heißt, which goes with du."]
         },
         {
           "kind": "typed",
           "id": "a1-07.q3",
           "q": "Make it formal: Woher kommst du?",
           "accept": ["Woher kommen Sie?"],
-          "why": "Woher kommen Sie?"
+          "why": "Woher kommen Sie?",
+          "explain": "To change du into Sie, change the pronoun and the verb ending: du kommst becomes Sie kommen. Sie always takes the same ending as wir and sie (they): -en. The capital S is what separates 'you formal' from 'she' or 'they'."
         },
         {
           "kind": "typed",
           "id": "a1-07.q4",
           "q": "Make it informal: Wo wohnen Sie?",
           "accept": ["Wo wohnst du?"],
-          "why": "Wo wohnst du?"
+          "why": "Wo wohnst du?",
+          "explain": "Going from Sie to du, the verb ending goes from -en to -st: wohnen becomes wohnst. Most regular verbs follow this: du kommst, du heißt (the s is already there), du machst."
         },
         {
           "kind": "typed",
           "id": "a1-07.q5",
           "q": "Correct the mistake: Wie heißt Sie?",
           "accept": ["Wie heißen Sie?"],
-          "why": "Wie heißen Sie? Formal Sie takes the -en ending."
+          "why": "Wie heißen Sie? Formal Sie takes the -en ending.",
+          "explain": "Formal Sie needs the verb in the -en form (heißen), the same as for wir. Heißt would go with er, sie (she) or ihr. So the question is Wie heißen Sie? and a common slip is to use Sie with the du verb."
         },
         {
           "kind": "choice",
@@ -222,14 +229,17 @@
           "q": "Someone asks Wollen wir uns duzen? What are they suggesting?",
           "options": ["Switching to du.", "Switching to Sie.", "Going for a walk.", "Introducing themselves."],
           "answer": 0,
-          "why": "Switching to du."
+          "why": "Switching to du.",
+          "explain": "Duzen means to say du to someone, as opposed to siezen (saying Sie). Wollen wir uns duzen? is a friendly offer, usually made by the older or more senior person. It is polite to wait until the other person offers.",
+          "whyNot": ["","That would be siezen. They are not asking to go back to the formal way.","Nothing in the sentence is about walking; uns duzen is about saying du.","Introducing themselves would be Ich stelle mich vor, which is a different phrase."]
         },
         {
           "kind": "typed",
           "id": "a1-07.q7",
           "q": "Was ___ du beruflich?",
           "accept": ["machst"],
-          "why": "machst"
+          "why": "machst",
+          "explain": "Was machst du beruflich? asks what your job is (beruflich means 'professionally'). Machen is a regular verb, so du gets -st: machst. It is a friendly alternative to the more formal Was sind Sie von Beruf?"
         },
         {
           "kind": "choice",
@@ -237,7 +247,9 @@
           "q": "In Sprechen sie Englisch? with a small s, who is being asked?",
           "options": ["They (or she)", "You, formally", "You, casually", "I"],
           "answer": 0,
-          "why": "\"They\" (or \"she\" with a different verb). Formal you needs a capital S."
+          "why": "\"They\" (or \"she\" with a different verb). Formal you needs a capital S.",
+          "explain": "In German, a capital S makes Sie the formal 'you'. With a small s, sie means 'she' or 'they', and the verb ending shows which: sie spricht (she) or sie sprechen (they). Sprechen sie ... with a small s is therefore asking about 'they'.",
+          "whyNot": ["","Formal you is written Sie with a capital S. With a small s it changes the meaning.","Casual you is du. Sie, in any spelling, is not casual.","I is ich, and the verb would end in -e: ich spreche."]
         }
       ]
     }

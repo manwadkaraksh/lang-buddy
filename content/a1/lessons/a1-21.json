@@ -251,21 +251,24 @@
           "id": "a1-21.q1",
           "q": "Negate: Ich habe ein Fahrrad.",
           "accept": ["Ich habe kein Fahrrad."],
-          "why": "Ich habe kein Fahrrad."
+          "why": "Ich habe kein Fahrrad.",
+          "explain": "Kein is the negative of ein and is used for nouns. It follows the same endings as ein: kein Fahrrad (neuter), keine Wohnung, kein Hund. 'No bike' is kein Fahrrad, not nicht ein Fahrrad."
         },
         {
           "kind": "typed",
           "id": "a1-21.q2",
           "q": "Negate: Das ist teuer.",
           "accept": ["Das ist nicht teuer."],
-          "why": "Das ist nicht teuer."
+          "why": "Das ist nicht teuer.",
+          "explain": "With an adjective, a verb or a whole sentence, you use nicht. Nicht goes before the adjective: nicht teuer. Kein is only for nouns with ein or without an article."
         },
         {
           "kind": "typed",
           "id": "a1-21.q3",
           "q": "Negate: Wir haben Zeit.",
           "accept": ["Wir haben keine Zeit."],
-          "why": "Wir haben keine Zeit."
+          "why": "Wir haben keine Zeit.",
+          "explain": "Zeit has no article here, and nouns without an article are negated with kein. Zeit is feminine, so it is keine Zeit, just like eine."
         },
         {
           "kind": "choice",
@@ -273,7 +276,9 @@
           "q": "kein or nicht? Ich spreche ___ Französisch.",
           "options": ["kein", "nicht"],
           "answer": 0,
-          "why": "kein. A language with no article takes kein."
+          "why": "kein. A language with no article takes kein.",
+          "explain": "Languages after sprechen have no article, so the negative is kein, not nicht: Ich spreche kein Französisch. Compare Ich spreche nicht gut Französisch, where nicht negates the verb.",
+          "whyNot": ["","Nicht negates verbs, adjectives and whole sentences. Here the noun has no article, so you need kein."]
         },
         {
           "kind": "choice",
@@ -281,28 +286,33 @@
           "q": "kein or nicht? Das ist ___ mein Handy. (mein works like der/die/das here)",
           "options": ["kein", "nicht"],
           "answer": 1,
-          "why": "nicht."
+          "why": "nicht.",
+          "explain": "Mein works like ein (it also has endings), but kein is used only to negate ein or no article. When the noun has mein, dein or der, you use nicht: Das ist nicht mein Handy.",
+          "whyNot": ["Kein replaces ein or no article. Here the noun has mein, so you can't use kein.",""]
         },
         {
           "kind": "typed",
           "id": "a1-21.q6",
           "q": "Negate: Ich arbeite heute.",
           "accept": ["Ich arbeite heute nicht."],
-          "why": "Ich arbeite heute nicht."
+          "why": "Ich arbeite heute nicht.",
+          "explain": "To negate a verb, put nicht after the verb and its objects, at the end of the sentence if nothing else follows: Ich arbeite heute nicht. Nicht is placed just before the thing it negates."
         },
         {
           "kind": "typed",
           "id": "a1-21.q7",
           "q": "Translate: \"No idea!\"",
           "accept": ["Keine Ahnung!"],
-          "why": "Keine Ahnung!"
+          "why": "Keine Ahnung!",
+          "explain": "Keine Ahnung! means 'no idea!'. Ahnung is feminine, so it is keine. It is a very common answer. A more formal one is Ich weiß es nicht."
         },
         {
           "kind": "typed",
           "id": "a1-21.q8",
           "q": "Correct it: Ich habe nicht Hunger.",
           "accept": ["Ich habe keinen Hunger."],
-          "why": "Ich habe keinen Hunger. (der Hunger) The -en ending comes from the accusative, which you'll meet in Lesson 26. For now, learn it as a phrase."
+          "why": "Ich habe keinen Hunger. (der Hunger) The -en ending comes from the accusative, which you'll meet in Lesson 26. For now, learn it as a phrase.",
+          "explain": "Hunger is a noun without an article, so you use kein. Hunger is masculine, and as an object it takes the ending -en: keinen Hunger. The case that explains this comes later; learn it as a phrase."
         }
       ]
     }

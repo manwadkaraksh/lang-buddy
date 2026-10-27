@@ -209,21 +209,24 @@
           "id": "a1-15.q1",
           "q": "Conjugate fahren for du.",
           "accept": ["du fährst", "fährst"],
-          "why": "du fährst."
+          "why": "du fährst.",
+          "explain": "Fahren is a stem-changing verb: a becomes ä for du and er/sie/es. So du fährst and er fährt, but ich fahre and wir fahren. The change affects only those two forms."
         },
         {
           "kind": "typed",
           "id": "a1-15.q2",
           "q": "Conjugate sprechen for er.",
           "accept": ["er spricht", "spricht"],
-          "why": "er spricht."
+          "why": "er spricht.",
+          "explain": "Sprechen changes e to i for du and er/sie/es: du sprichst, er spricht. The other forms are regular: ich spreche, wir sprechen."
         },
         {
           "kind": "typed",
           "id": "a1-15.q3",
           "q": "Conjugate lesen for sie (she).",
           "accept": ["sie liest", "liest"],
-          "why": "sie liest."
+          "why": "sie liest.",
+          "explain": "Lesen changes e to ie for du and er/sie/es: du liest, sie liest. The other forms are regular: ich lese, wir lesen."
         },
         {
           "kind": "listen",
@@ -240,14 +243,17 @@
             "I like döner."
           ],
           "answer": 0,
-          "why": "Ich nehme einen Döner: I'll take a döner."
+          "why": "Ich nehme einen Döner: I'll take a döner.",
+          "explain": "Nehmen ('to take') changes its stem for du and er: ich nehme, du nimmst, er nimmt. Ich nehme einen Döner is a natural way to order food: 'I'll take a döner'.",
+          "whyNot": ["","I eat a döner would be Ich esse einen Döner. The audio had nehme (take).","I like döner would be Ich mag Döner. The audio had nehme."]
         },
         {
           "kind": "typed",
           "id": "a1-15.q5",
           "q": "Fill in: ___ du Türkisch? (sprechen)",
           "accept": ["Sprichst"],
-          "why": "Sprichst."
+          "why": "Sprichst.",
+          "explain": "The du form of sprechen has the vowel change: sprichst. Spreche would go with ich. Türkisch is capitalised, like other languages."
         },
         {
           "kind": "listen",
@@ -264,21 +270,25 @@
             "Lena doesn't like fish."
           ],
           "answer": 0,
-          "why": "nie means never, and isst is the changed form of essen for Lena."
+          "why": "nie means never, and isst is the changed form of essen for Lena.",
+          "explain": "Essen is a stem-changing verb: er isst, du isst. Nie means 'never' and kein Fleisch would mean 'no meat'. So Lena never eats meat. Nie sits right after the verb, where nicht often goes.",
+          "whyNot": ["","A lot of meat would be viel Fleisch. The audio had nie (never).","The audio never mentioned fish; the word was Fleisch (meat)."]
         },
         {
           "kind": "typed",
           "id": "a1-15.q7",
           "q": "How do you say \"I don't know\"?",
           "accept": ["Ich weiß nicht."],
-          "why": "Ich weiß nicht."
+          "why": "Ich weiß nicht.",
+          "explain": "Wissen is irregular in the singular: ich weiß, du weißt, er weiß. The ß is used because the vowel is long. Use Ich weiß nicht for 'I don't know'; kennen is for people and places."
         },
         {
           "kind": "typed",
           "id": "a1-15.q8",
           "q": "Correct it: Jonas schlaft lange.",
           "accept": ["Jonas schläft lange."],
-          "why": "Jonas schläft lange."
+          "why": "Jonas schläft lange.",
+          "explain": "Schlafen changes a to ä for er and du: er schläft, du schläfst. Schlaft would not exist for er. The stem change is always the same pattern a to ä, so fahren and schlafen go together."
         }
       ]
     }

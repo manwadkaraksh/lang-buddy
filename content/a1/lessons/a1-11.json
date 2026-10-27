@@ -521,7 +521,9 @@
             "They miss you!"
           ],
           "answer": 0,
-          "why": "Wir vermissen dich! uses wir, so it is we."
+          "why": "Wir vermissen dich! uses wir, so it is we.",
+          "explain": "Wir is 'we' and goes with the verb ending -en: wir vermissen. Ich would have vermisse and sie (they) would be sie vermissen. The ending -en together with wir is the clue.",
+          "whyNot": ["","I miss you would be Ich vermisse dich! The audio started with wir and the verb had -en.","They miss you would be Sie vermissen dich! The audio started with wir."]
         },
         {
           "kind": "typed",
@@ -531,7 +533,8 @@
             "Er",
             "Er ist heiß."
           ],
-          "why": "Er ist heiß. der Kaffee is masculine."
+          "why": "Er ist heiß. der Kaffee is masculine.",
+          "explain": "Der Kaffee is masculine (der), so the pronoun is er, even though it is a thing and not a person. The pronoun matches the noun's gender: der goes with er, die with sie, das with es."
         },
         {
           "kind": "typed",
@@ -541,7 +544,8 @@
             "Sie",
             "Sie ist spät."
           ],
-          "why": "Sie ist spät. die Bahn is feminine."
+          "why": "Sie ist spät. die Bahn is feminine.",
+          "explain": "Die Bahn is feminine (die), so the pronoun is sie. Remember that sie also means 'they', so the verb tells them apart: sie ist (she/it) but sie sind (they)."
         },
         {
           "kind": "typed",
@@ -551,7 +555,8 @@
             "Es",
             "Es ist kaputt."
           ],
-          "why": "Es ist kaputt. das Handy is neuter."
+          "why": "Es ist kaputt. das Handy is neuter.",
+          "explain": "Das Handy is neuter (das), so the pronoun is es. Es is also used for weather and time (Es regnet) where there is no real subject."
         },
         {
           "kind": "choice",
@@ -564,7 +569,9 @@
             "He is from Spain, or they are from Spain."
           ],
           "answer": 0,
-          "why": "sind is plural, so Sie can mean \"they\" or \"you (formal)\"."
+          "why": "sind is plural, so Sie can mean \"they\" or \"you (formal)\".",
+          "explain": "Sind goes with wir, sie (they) and Sie (you formal). With Sie at the start, only the two plural-looking options are possible: they, or you formal. Context tells you which one. She would need ist, not sind.",
+          "whyNot": ["","She or it would use ist (Sie ist ...). Here the verb is sind.","We would be wir sind, and you all would be ihr seid. Neither is written Sie sind.","Sie never means 'he'. The word for he is er."]
         },
         {
           "kind": "typed",
@@ -573,7 +580,8 @@
           "accept": [
             "Wir wohnen in Berlin."
           ],
-          "why": "Wir wohnen in Berlin."
+          "why": "Wir wohnen in Berlin.",
+          "explain": "Wir takes the plain infinitive ending: wir wohnen. For wir and for sie (they) and Sie (formal), the verb looks just like the dictionary form. Cities need no article: in Berlin."
         },
         {
           "kind": "listen",
@@ -590,7 +598,9 @@
             "Jonas and she"
           ],
           "answer": 0,
-          "why": "Jonas und ich: Jonas and I. The verb kochen fits wir."
+          "why": "Jonas und ich: Jonas and I. The verb kochen fits wir.",
+          "explain": "Jonas und ich ('Jonas and I') is the same as wir, so the verb takes -en: kochen. With ich alone it would be koche. Listen for the plural ending and for ich in the subject.",
+          "whyNot": ["","Jonas and you would be Jonas und du (or ihr), with the verb kocht or kochen for formal.","Jonas and she would be Jonas und sie, and you would hear sie, not ich."]
         },
         {
           "kind": "typed",
@@ -599,7 +609,8 @@
           "accept": [
             "Was macht ihr heute?"
           ],
-          "why": "Was macht ihr heute?"
+          "why": "Was macht ihr heute?",
+          "explain": "Ihr is 'you all', used for two or more people you say du to. Its verb ends in -t: ihr macht. Compare du machst (one person) and Sie machen (formal)."
         }
       ]
     }

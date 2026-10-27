@@ -252,42 +252,48 @@
           "id": "a1-41.q1",
           "q": "Ich ___ gestern im Kino. (sein)",
           "accept": ["war"],
-          "why": "war. ich and er / sie / es share war."
+          "why": "war. ich and er / sie / es share war.",
+          "explain": "War is the simple past of sein. Ich and er/sie/es have the same form: ich war, er war. The other forms are du warst, wir waren, ihr wart. War and hatte are the simple past forms people use most in everyday speech."
         },
         {
           "kind": "typed",
           "id": "a1-41.q2",
           "q": "Du ___ keine Zeit. (haben)",
           "accept": ["hattest"],
-          "why": "hattest. du adds -st."
+          "why": "hattest. du adds -st.",
+          "explain": "Hatte is the simple past of haben. The du form adds -st: du hattest. The forms are ich hatte, du hattest, er hatte, wir hatten, ihr hattet, sie hatten."
         },
         {
           "kind": "typed",
           "id": "a1-41.q3",
           "q": "Wir ___ letzte Woche in Köln. (sein)",
           "accept": ["waren"],
-          "why": "waren."
+          "why": "waren.",
+          "explain": "The wir form is waren, the same as sie (they) and Sie (formal). Letzte Woche means 'last week', a clue for past tense. The plural forms end in -en."
         },
         {
           "kind": "typed",
           "id": "a1-41.q4",
           "q": "___ ihr (you all) Hunger? (haben)",
           "accept": ["Hattet"],
-          "why": "Hattet. ihr adds -t; a question, so the verb is first."
+          "why": "Hattet. ihr adds -t; a question, so the verb is first.",
+          "explain": "Hattet is the ihr form: hatte + t. A question starts with the verb, so Hattet ihr Hunger? Note the two t's at the end."
         },
         {
           "kind": "typed",
           "id": "a1-41.q5",
           "q": "Translate: \"How was the party?\"",
           "accept": ["Wie war die Party?"],
-          "why": "Wie war die Party? die Party is singular, so war."
+          "why": "Wie war die Party? die Party is singular, so war.",
+          "explain": "Die Party is singular, so the verb is war (not waren). Wie war ...? is the question for asking how something was, the same for events and films."
         },
         {
           "kind": "typed",
           "id": "a1-41.q6",
           "q": "Translate: \"I was scared.\" (use haben)",
           "accept": ["Ich hatte Angst."],
-          "why": "Ich hatte Angst. German has fear."
+          "why": "Ich hatte Angst. German has fear.",
+          "explain": "German says 'I had fear': Ich hatte Angst. This is the same pattern as Ich habe Hunger in the present. Use hatte to put the phrase in the past."
         },
         {
           "kind": "order",
@@ -295,14 +301,16 @@
           "q": "Put in V2 order, starting with Gestern.",
           "tokens": ["gestern", "müde", "war", "ich"],
           "answer": [0, 2, 3, 1],
-          "why": "Gestern war ich müde. Time first, verb second, subject third."
+          "why": "Gestern war ich müde. Time first, verb second, subject third.",
+          "explain": "Gestern is position 1, war is the verb in position 2, ich is the subject and müde comes last. Check the verb is in second place even when the sentence starts with a time word."
         },
         {
           "kind": "typed",
           "id": "a1-41.q8",
           "q": "Correct the mistake: Er hattet Kopfschmerzen.",
           "accept": ["Er hatte Kopfschmerzen."],
-          "why": "Er hatte Kopfschmerzen. -et is the ihr ending; er has no ending in the past."
+          "why": "Er hatte Kopfschmerzen. -et is the ihr ending; er has no ending in the past.",
+          "explain": "In the simple past, er has no ending: er hatte. The -t of hattet belongs to ihr. Kopfschmerzen is a plural noun (headache), so there is no article."
         }
       ]
     }

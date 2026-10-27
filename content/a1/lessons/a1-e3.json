@@ -610,7 +610,8 @@
             "Ich brauche etwas gegen Husten.",
             "Ich brauche etwas gegen den Husten."
           ],
-          "why": "Ich brauche etwas gegen Husten."
+          "why": "Ich brauche etwas gegen Husten.",
+          "explain": "Gegen means 'against', and etwas gegen Husten is 'something for a cough'. After gegen the illness usually has no article. The Apotheke will show you options."
         },
         {
           "kind": "typed",
@@ -619,7 +620,8 @@
           "accept": [
             "den"
           ],
-          "why": "den. gegen + accusative, masculine."
+          "why": "den. gegen + accusative, masculine.",
+          "explain": "Gegen takes the accusative. Husten is masculine (der Husten), so the article becomes den: gegen den Husten. Gegen is one of the five accusative-only prepositions."
         },
         {
           "kind": "choice",
@@ -630,7 +632,9 @@
             "No, only at the Apotheke"
           ],
           "answer": 1,
-          "why": "No. Only at the Apotheke."
+          "why": "No. Only at the Apotheke.",
+          "explain": "In Germany many medicines, including most painkillers like ibuprofen, are sold only in a pharmacy (Apotheke). A Drogerie sells cosmetics and some vitamins, not medicine.",
+          "whyNot": ["Supermarkets don't sell ibuprofen. It's pharmacy-only.",""]
         },
         {
           "kind": "typed",
@@ -639,7 +643,8 @@
           "accept": [
             "Gibt es Nebenwirkungen?"
           ],
-          "why": "Gibt es Nebenwirkungen?"
+          "why": "Gibt es Nebenwirkungen?",
+          "explain": "Nebenwirkungen means side effects (neben = beside, Wirkung = effect). Gibt es ...? means 'is there/are there ...?' and is followed by the accusative. The plural needs no article here."
         },
         {
           "kind": "choice",
@@ -652,7 +657,9 @@
             "Herbal"
           ],
           "answer": 0,
-          "why": "Prescription-only."
+          "why": "Prescription-only.",
+          "explain": "Rezeptpflichtig means a prescription (Rezept) is required (Pflicht = duty). Rezeptfrei is the opposite. You will see it on packages and in pharmacies.",
+          "whyNot": ["","Free of charge is kostenlos.","Medicines you can buy in supermarkets are rezeptfrei, and most are not.","Herbal is pflanzlich."]
         },
         {
           "kind": "order",
@@ -672,7 +679,8 @@
             0,
             2
           ],
-          "why": "für, um, durch, gegen, ohne."
+          "why": "für, um, durch, gegen, ohne.",
+          "explain": "The five prepositions that always take the accusative are für, um, durch, gegen, ohne. A mnemonic is FUDGO: Für, Um, Durch, Gegen, Ohne. Learn them in this order so that you can recall them."
         },
         {
           "kind": "typed",
@@ -681,7 +689,8 @@
           "accept": [
             "Wie oft muss ich das nehmen?"
           ],
-          "why": "Wie oft muss ich das nehmen? müssen + infinitive at the end."
+          "why": "Wie oft muss ich das nehmen? müssen + infinitive at the end.",
+          "explain": "Wie oft muss ich das nehmen? asks how often you have to take it. Müssen is a modal verb, so nehmen goes to the end. Das refers to the medicine."
         },
         {
           "kind": "choice",
@@ -694,7 +703,9 @@
             "A bakery"
           ],
           "answer": 0,
-          "why": "To the Notdienst-Apotheke (the on-duty pharmacy)."
+          "why": "To the Notdienst-Apotheke (the on-duty pharmacy).",
+          "explain": "Outside normal hours one pharmacy in each area stays open: the Notdienst-Apotheke (emergency service). Its address is posted on the door of every other pharmacy. A Drogerie is not a pharmacy.",
+          "whyNot": ["","A Drogerie sells cosmetics and household goods, and is closed on Sundays too.","Supermarkets don't sell medicine and are mostly closed on Sundays.","A bakery sells bread, not medicine."]
         }
       ]
     }

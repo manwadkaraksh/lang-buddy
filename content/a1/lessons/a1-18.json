@@ -192,56 +192,64 @@
           "id": "a1-18.q1",
           "q": "Introduce your flatmate Tom.",
           "accept": ["Das ist Tom, mein Mitbewohner."],
-          "why": "Das ist Tom, mein Mitbewohner."
+          "why": "Das ist Tom, mein Mitbewohner.",
+          "explain": "Das ist ... works for any single person, whatever the gender. Mein Mitbewohner is masculine ('my flatmate'); a woman would be meine Mitbewohnerin. The comma then adds who the person is."
         },
         {
           "kind": "typed",
           "id": "a1-18.q2",
           "q": "Introduce two people: Lena and Ali.",
           "accept": ["Das sind Lena und Ali."],
-          "why": "Das sind Lena und Ali."
+          "why": "Das sind Lena und Ali.",
+          "explain": "For more than one person you say Das sind ... because the verb sein must be plural: sind. Das stays the same. Lena und Ali is a plural subject (two people)."
         },
         {
           "kind": "typed",
           "id": "a1-18.q3",
           "q": "Fill in: Sie (she) ___ (kommen) aus Polen.",
           "accept": ["kommt"],
-          "why": "kommt."
+          "why": "kommt.",
+          "explain": "Sie (she) takes the same verb ending as er: -t. Sie kommt aus Polen. Compare Sie kommen (they, or formal you), which has -en."
         },
         {
           "kind": "typed",
           "id": "a1-18.q4",
           "q": "Fill in: Er ___ (arbeiten) bei Siemens.",
           "accept": ["arbeitet"],
-          "why": "arbeitet. The -t stem needs the extra e."
+          "why": "arbeitet. The -t stem needs the extra e.",
+          "explain": "Arbeiten has a stem ending in -t, so er needs an extra e to be pronounceable: er arbeitet. Bei means 'at' or 'for' a company: bei Siemens, bei Google."
         },
         {
           "kind": "typed",
           "id": "a1-18.q5",
           "q": "How do you react, casually, when someone is introduced?",
           "accept": ["Freut mich!", "Hi!", "Hallo!"],
-          "why": "Freut mich! (or Hi! / Hallo!)"
+          "why": "Freut mich! (or Hi! / Hallo!)",
+          "explain": "Freut mich! (short for Es freut mich) means 'pleased to meet you'. Hi and Hallo are fine among young people. In formal situations you say Freut mich or Sehr erfreut."
         },
         {
           "kind": "typed",
           "id": "a1-18.q6",
           "q": "How do you make clear someone is \"just a friend\" (female)?",
           "accept": ["Das ist eine Freundin von mir."],
-          "why": "Das ist eine Freundin von mir."
+          "why": "Das ist eine Freundin von mir.",
+          "explain": "Eine Freundin von mir is 'a friend of mine'. Meine Freundin would mean 'my girlfriend', which is not the same. The eine matters here, since it says she is one of your friends."
         },
         {
           "kind": "typed",
           "id": "a1-18.q7",
           "q": "Formal: introduce your boss, Frau Wagner.",
           "accept": ["Darf ich vorstellen? Das ist Frau Wagner, meine Chefin.", "Darf ich vorstellen? Das ist meine Chefin, Frau Wagner."],
-          "why": "Darf ich vorstellen? Das ist Frau Wagner, meine Chefin."
+          "why": "Darf ich vorstellen? Das ist Frau Wagner, meine Chefin.",
+          "explain": "Darf ich vorstellen? ('May I introduce?') is the polite opener. Chefin is the feminine of Chef (boss). Add the title and surname, Frau Wagner, so everyone knows how to address her."
         },
         {
           "kind": "typed",
           "id": "a1-18.q8",
           "q": "You already know the person. What do you say?",
           "accept": ["Wir kennen uns schon."],
-          "why": "Wir kennen uns schon."
+          "why": "Wir kennen uns schon.",
+          "explain": "Wir kennen uns schon means 'we already know each other'. Kennen is for people and places you know; wissen is for facts. Uns is the reflexive 'each other'."
         }
       ]
     }

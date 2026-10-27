@@ -784,7 +784,8 @@
           "accept": [
             "Ich suche einen Pullover."
           ],
-          "why": "Ich suche einen Pullover. der Pullover → accusative einen."
+          "why": "Ich suche einen Pullover. der Pullover → accusative einen.",
+          "explain": "Suchen needs an accusative object. Der Pullover is masculine, so ein becomes einen: Ich suche einen Pullover. Pullover is the German word for a jumper."
         },
         {
           "kind": "typed",
@@ -793,7 +794,8 @@
           "accept": [
             "sie"
           ],
-          "why": "sie. die Jacke, feminine accusative = sie."
+          "why": "sie. die Jacke, feminine accusative = sie.",
+          "explain": "Die Jacke is feminine, so the pronoun is sie. In the accusative the feminine form doesn't change: sie. Only the masculine changes to ihn."
         },
         {
           "kind": "typed",
@@ -802,7 +804,8 @@
           "accept": [
             "ihn"
           ],
-          "why": "ihn. der Mantel, masculine accusative = ihn."
+          "why": "ihn. der Mantel, masculine accusative = ihn.",
+          "explain": "Der Mantel is masculine and the object of haben. The pronoun for a masculine object is ihn. Kleiner (smaller) is the comparative of klein."
         },
         {
           "kind": "typed",
@@ -811,7 +814,8 @@
           "accept": [
             "passt"
           ],
-          "why": "passt. passen = size."
+          "why": "passt. passen = size.",
+          "explain": "Passen is about size and fit: Die Hose passt mir nicht means 'the trousers don't fit me'. It takes the dative. Stehen is about whether something looks good on you."
         },
         {
           "kind": "typed",
@@ -820,7 +824,8 @@
           "accept": [
             "steht"
           ],
-          "why": "steht. stehen = looks good."
+          "why": "steht. stehen = looks good.",
+          "explain": "Stehen with a person in the dative means 'it suits you' (colour, style): Grün steht dir super. Passen is for size and fit; gefallen is for liking."
         },
         {
           "kind": "typed",
@@ -829,7 +834,8 @@
           "accept": [
             "Kann ich es anprobieren?"
           ],
-          "why": "Kann ich es anprobieren? das Kleid = es; anprobieren is separable but stays together as an infinitive."
+          "why": "Kann ich es anprobieren? das Kleid = es; anprobieren is separable but stays together as an infinitive.",
+          "explain": "Anprobieren is separable, but with a modal like kann it stays whole as an infinitive at the end. Das Kleid is neuter, so the pronoun is es: Kann ich es anprobieren?"
         },
         {
           "kind": "typed",
@@ -839,7 +845,8 @@
             "Ich schaue nur.",
             "Ich schaue nur, danke."
           ],
-          "why": "Ich schaue nur."
+          "why": "Ich schaue nur.",
+          "explain": "Ich schaue nur is the polite way to say you don't need help. Schauen means to look, and nur means only. You can add danke to be friendly."
         },
         {
           "kind": "choice",
@@ -850,7 +857,9 @@
             "One trouser leg"
           ],
           "answer": 0,
-          "why": "One pair of trousers. German counts trousers as one thing."
+          "why": "One pair of trousers. German counts trousers as one thing.",
+          "explain": "German counts trousers as one thing, so eine Hose is one pair. The word Hose is singular, unlike English 'trousers'. To say 'two pairs' you say zwei Hosen.",
+          "whyNot": ["","A single leg is a Hosenbein. Eine Hose is the whole pair."]
         }
       ]
     }

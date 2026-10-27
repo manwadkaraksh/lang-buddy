@@ -196,7 +196,9 @@
           "audio": { "text": "Wein", "who": "narrator" },
           "options": ["Wein", "Wien"],
           "answer": 0,
-          "why": "Wein, with ei like 'eye'. Wien (Vienna) has ie, which sounds like 'ee'."
+          "why": "Wein, with ei like 'eye'. Wien (Vienna) has ie, which sounds like 'ee'.",
+          "explain": "German ei sounds like English 'eye', and ie sounds like 'ee'. So Wein (wine) is 'vine' and Wien (Vienna) is 'veen'. Listening for that one vowel is the whole trick.",
+          "whyNot": ["","Wien (the city Vienna) has ie, which sounds like 'ee'. The audio had the 'eye' sound."]
         },
         {
           "kind": "listen",
@@ -206,7 +208,9 @@
           "audio": { "text": "schön", "who": "narrator" },
           "options": ["schon", "schön"],
           "answer": 1,
-          "why": "schön, with ö: 'ay' with rounded lips. schon (already) has a plain o."
+          "why": "schön, with ö: 'ay' with rounded lips. schon (already) has a plain o.",
+          "explain": "The ö is an 'ay' sound said with rounded lips, like 'ur' with no r. It changes the word: schön means beautiful, schon means already. Two dots change the meaning, so they matter.",
+          "whyNot": ["Schon (already) has a plain, short o like in 'on'. The audio had the rounded ö.",""]
         },
         {
           "kind": "listen",
@@ -216,7 +220,9 @@
           "optionsAre": "en",
           "options": ["two", "six", "ten", "seven"],
           "answer": 2,
-          "why": "zehn is ten: z sounds like 'ts', so it is 'tsayn'."
+          "why": "zehn is ten: z sounds like 'ts', so it is 'tsayn'.",
+          "explain": "The German z is always a 'ts' sound, so zehn is 'tsayn', not 'zen'. Hearing that 'ts' at the start is the clue for ten. Zwei, zwölf and zwanzig start the same way, so the rest of the word tells them apart.",
+          "whyNot": ["Two is zwei. It also starts with 'ts' but has a 'v' sound after it.","Six is sechs. It starts with a soft 'z' sound (written s) and ends in 'ks'.","","Seven is sieben, which starts with a soft 'z' and has two syllables."]
         },
         {
           "kind": "listen",
@@ -226,7 +232,9 @@
           "audio": { "text": "ich", "who": "narrator" },
           "options": ["ich", "ach"],
           "answer": 0,
-          "why": "ich, with a soft ch after i, like the 'h' in 'huge'."
+          "why": "ich, with a soft ch after i, like the 'h' in 'huge'.",
+          "explain": "After i, e and ö, the ch is soft, like the 'h' in 'huge' or a hissing cat. After a, o, u it is rougher, from the back of the throat, as in ach. So ich (I) and ach (oh!) differ by vowel and by sound.",
+          "whyNot": ["","Ach is an exclamation like 'oh'. The ch comes from the back of the throat, and the audio had the soft one."]
         },
         {
           "kind": "listen",
@@ -236,7 +244,9 @@
           "audio": { "text": "Wasser", "who": "narrator" },
           "options": ["Vater", "Wasser", "Wesen"],
           "answer": 1,
-          "why": "Wasser, with w said like 'v': 'VAH-suh'. Vater (father) starts with v, which is an 'f': 'FAH-tuh'."
+          "why": "Wasser, with w said like 'v': 'VAH-suh'. Vater (father) starts with v, which is an 'f': 'FAH-tuh'.",
+          "explain": "German w is said like an English v: Wasser is 'VAH-suh'. German v is usually said like an f: Vater is 'FAH-tuh'. So the first sound of Wasser and Vater is different, even though they look alike.",
+          "whyNot": ["Vater (father) starts with v, which sounds like f. The audio started with a 'v' sound, which is written w.","","Wesen (being) starts with 'v' too, but the vowel is 'ay' and the middle is 'z', not 's' as in Wasser."]
         },
         {
           "kind": "choice",
@@ -244,7 +254,9 @@
           "q": "How is the German letter z said?",
           "options": ["Like 'ts', as at the end of 'cats'", "Like an English z", "Like an English s", "Like a y"],
           "answer": 0,
-          "why": "z is 'ts': zehn is 'tsayn', and Zeit (time) is 'tsite'."
+          "why": "z is 'ts': zehn is 'tsayn', and Zeit (time) is 'tsite'.",
+          "explain": "German z is always 'ts', as in Zeit (time, 'tsite') and zehn. The English z sound is written s in German, as in Sonne (sun).",
+          "whyNot": ["","The sound of English z is written with s in German (Sonne, 'ZOH-nuh').","S in German is often the same as English z before a vowel, but the letter z itself is 'ts'.","Y is a different letter; in German j is the 'y' sound."]
         },
         {
           "kind": "choice",
@@ -252,14 +264,17 @@
           "q": "How is the German letter w said?",
           "options": ["Like an English v", "Like an English w", "Like an f", "Like a y"],
           "answer": 0,
-          "why": "w is 'v': Wasser is 'VAH-suh'. (And v is usually 'f': viel sounds like 'feel'.)"
+          "why": "w is 'v': Wasser is 'VAH-suh'. (And v is usually 'f': viel sounds like 'feel'.)",
+          "explain": "German w sounds like English v. Because v is usually said like f (viel, 'feel'), the two letters look swapped compared with English. Remember: w is v, v is f.",
+          "whyNot": ["","The English 'w' sound exists in German only in words borrowed from English. The German w is a 'v'.","The German letter v is often an f, but w is not.","The y sound is written j in German (Jahr, 'yahr')."]
         },
         {
           "kind": "typed",
           "id": "a1-00.q8",
           "q": "Your keyboard has no ö. Write schön with oe instead.",
           "accept": ["schoen"],
-          "why": "schoen. When you cannot type ä, ö, ü or ß, write ae, oe, ue and ss."
+          "why": "schoen. When you cannot type ä, ö, ü or ß, write ae, oe, ue and ss.",
+          "explain": "ä, ö, ü and ß can be written ae, oe, ue and ss when you cannot type them, for example in an email address or on a form. So schön becomes schoen and Straße becomes Strasse. German readers understand it everywhere."
         }
       ]
     }

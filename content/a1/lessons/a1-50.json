@@ -665,7 +665,8 @@
           "accept": [
             "Hast du Lust, ins Kino zu gehen?"
           ],
-          "why": "Hast du Lust, ins Kino zu gehen? zu + infinitive at the end."
+          "why": "Hast du Lust, ins Kino zu gehen? zu + infinitive at the end.",
+          "explain": "Lust haben means 'to feel like'. After it, a clause with zu + infinitive follows, with the infinitive at the end: Hast du Lust, ins Kino zu gehen? The comma separates the two parts."
         },
         {
           "kind": "typed",
@@ -674,7 +675,8 @@
           "accept": [
             "Wie"
           ],
-          "why": "Wie. Wie wäre es mit ...?"
+          "why": "Wie. Wie wäre es mit ...?",
+          "explain": "Wie wäre es mit ...? ('How about ...?') is the standard way to suggest something. Wäre is a polite subjunctive of sein. After mit you use the dative: mit Samstag (no article for days)."
         },
         {
           "kind": "order",
@@ -698,7 +700,8 @@
             0,
             3
           ],
-          "why": "Am Montag habe ich leider schon was vor. Time first, verb second; vor at the end."
+          "why": "Am Montag habe ich leider schon was vor. Time first, verb second; vor at the end.",
+          "explain": "Am Montag is the time block in position 1, so the verb habe is second, then ich, then leider schon was, with vor at the end. Vorhaben splits, so the prefix vor closes the sentence. Leider (unfortunately) softens the no."
         },
         {
           "kind": "typed",
@@ -707,7 +710,8 @@
           "accept": [
             "Wollen"
           ],
-          "why": "Wollen. wir-form."
+          "why": "Wollen. wir-form.",
+          "explain": "Wollen is a modal verb. For wir it looks like the infinitive: wir wollen. In a question the verb is first, and kochen goes to the end. Wollen wir ...? means 'shall we ...?'"
         },
         {
           "kind": "choice",
@@ -720,7 +724,9 @@
             "am Sonntag, im acht Uhr, um Juli"
           ],
           "answer": 0,
-          "why": "am Sonntag, um acht Uhr, im Juli. am + day, um + clock time, im + month."
+          "why": "am Sonntag, um acht Uhr, im Juli. am + day, um + clock time, im + month.",
+          "explain": "The three small words follow a pattern: am for days (am Sonntag), um for clock times (um acht Uhr) and im for months and seasons (im Juli). All options have the same three words but only one puts them in the right places.",
+          "whyNot": ["","Im Sonntag is wrong; days take am.","Um Sonntag is wrong; days take am, not um.","Im acht Uhr is wrong; clock times take um."]
         },
         {
           "kind": "typed",
@@ -729,7 +735,8 @@
           "accept": [
             "Passt dir Freitag?"
           ],
-          "why": "Passt dir Freitag? dir is dative."
+          "why": "Passt dir Freitag? dir is dative.",
+          "explain": "Passen takes the dative, so you ask about the person with dir: Passt dir Freitag? ('Does Friday suit you?'). The formal version is Passt Ihnen Freitag?"
         },
         {
           "kind": "choice",
@@ -740,7 +747,9 @@
             "Verabredung"
           ],
           "answer": 1,
-          "why": "Verabredung. A Termin is an official appointment."
+          "why": "Verabredung. A Termin is an official appointment.",
+          "explain": "A Verabredung is a social arrangement with friends, like dinner. A Termin is an official appointment, like a doctor or a meeting. Using Termin for dinner with friends would sound very formal.",
+          "whyNot": ["A Termin is an official appointment, like the dentist or a meeting.",""]
         },
         {
           "kind": "order",
@@ -760,7 +769,8 @@
             4,
             1
           ],
-          "why": "Wir treffen uns um acht vor dem Kino. Time before place."
+          "why": "Wir treffen uns um acht vor dem Kino. Time before place.",
+          "explain": "Treffen is used with the reflexive uns: wir treffen uns. In a sentence, the order is time before place: um acht vor dem Kino. The verb is second, so Wir treffen uns um acht vor dem Kino."
         }
       ]
     }

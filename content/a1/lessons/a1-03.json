@@ -221,7 +221,7 @@
         {
           "kind": "typed",
           "id": "a1-03.q4",
-          "q": "Say this number digit by digit: 01763",
+          "q": "Write this number in German words, digit by digit: 01763",
           "accept": ["null, eins, sieben, sechs, drei", "null eins sieben sechs drei", "null,eins,sieben,sechs,drei"],
           "why": "null, eins, sieben, sechs, drei"
         },

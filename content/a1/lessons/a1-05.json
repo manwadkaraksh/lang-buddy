@@ -194,9 +194,9 @@
         {
           "kind": "typed",
           "id": "a1-05.q3",
-          "q": "Spell ZOE aloud, using how Germans say the letters.",
+          "q": "Write how Germans say each letter of ZOE: Z, O, E.",
           "accept": ["tset, oh, ay", "tset oh ay", "tset,oh,ay"],
-          "why": "\"tset, oh, ay\""
+          "why": "Z is \"tset\", O is \"oh\", E is \"ay\": \"tset, oh, ay\""
         },
         {
           "kind": "typed",

@@ -167,12 +167,64 @@ export function getAllLessonIds(): string[] {
   return course.modules.flatMap((module) => module.lessonIds);
 }
 
+/** A small seeded random number generator (mulberry32), so the same question always shuffles the same way. */
+function seededRandom(seed: string): () => number {
+  let state = 1779033703 ^ seed.length;
+  for (let i = 0; i < seed.length; i++) state = Math.imul(state ^ seed.charCodeAt(i), 3432918353);
+  state >>>= 0;
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = state;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/**
+ * Puts the options of a choice in a fixed but mixed order and moves `answer` with the right one. The lesson files list the right
+ * option first, so without this the learner could win by always picking the first. Seeded by the id, so an order never changes
+ * between visits (saved answers are option positions).
+ */
+function shuffleChoice<T extends { id: string; options: string[]; answer: number }>(item: T): T {
+  const random = seededRandom(item.id);
+  const order = item.options.map((_, index) => index);
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return { ...item, options: order.map((index) => item.options[index]), answer: order.indexOf(item.answer) };
+}
+
+function mixAnswerPositions(lesson: Lesson): Lesson {
+  return {
+    ...lesson,
+    steps: lesson.steps.map((step) => {
+      if (step.type === "quiz") {
+        return {
+          ...step,
+          questions: step.questions.map((question) =>
+            question.kind === "choice" || question.kind === "listen" ? shuffleChoice(question) : question,
+          ),
+        };
+      }
+      if (step.type === "walkthrough") {
+        return {
+          ...step,
+          moves: step.moves.map((move) => (move.kind === "try" ? shuffleChoice(move) : move)),
+        };
+      }
+      return step;
+    }),
+  };
+}
+
 /** Returns the parsed lesson, or null when the id is not in the course. */
 export function getLesson(id: string): Lesson | null {
   const cached = lessons.get(id);
   if (cached) return cached;
   if (!getAllLessonIds().includes(id) || !(id in LESSON_FILES)) return null;
-  const lesson = Lesson.parse(LESSON_FILES[id]);
+  const lesson = mixAnswerPositions(Lesson.parse(LESSON_FILES[id]));
   lessons.set(id, lesson);
   return lesson;
 }

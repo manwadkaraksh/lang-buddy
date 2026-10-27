@@ -27,7 +27,7 @@ export function stepHint(lesson: Lesson, step: Step): string {
     case "explore":
       if (step.body.widget === "timeSlider") return "Drag the slider";
       if (step.body.widget === "map") return `Tap all ${step.body.pins.length} pins`;
-      return "Tap to explore";
+      return "";
     case "flipCards":
       return "Tap a card to flip it";
     case "walkthrough":

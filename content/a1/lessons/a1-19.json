@@ -419,6 +419,7 @@
           ],
           "answer": 1,
           "explain": "die. Every -ung word is die: die Zeitung, die Wohnung.",
+          "whyNot": ["der is for masculine nouns, and no -ung word is masculine.","","das is for neuter nouns, and no -ung word is neuter."],
           "build": "**Die** Zeitung"
         },
         {

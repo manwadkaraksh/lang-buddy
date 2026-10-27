@@ -158,7 +158,8 @@
             "waren"
           ],
           "answer": 0,
-          "explain": "warst. du adds -st: du warst. (ihr adds -t: ihr wart.)"
+          "explain": "warst. du adds -st: du warst. (ihr adds -t: ihr wart.)",
+          "whyNot": ["","wart is the ihr form: ihr wart.","waren is the wir and sie/Sie form."]
         },
         {
           "kind": "step",

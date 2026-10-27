@@ -343,6 +343,7 @@
           ],
           "answer": 1,
           "explain": "-st. The rhythm is e, st, t, en, t, en: ich -e, du -st, er -t.",
+          "whyNot": ["-e goes with ich: ich wohne.","","-t goes with er, sie, es and ihr."],
           "build": "Du **wohnst**"
         },
         {

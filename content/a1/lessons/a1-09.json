@@ -156,7 +156,8 @@
             "morgen"
           ],
           "answer": 1,
-          "explain": "gehe. Ich gehe morgen ins Kino. Chair 2 is always the verb, whatever you start with."
+          "explain": "gehe. Ich gehe morgen ins Kino. Chair 2 is always the verb, whatever you start with.",
+          "whyNot": ["Ich is in chair 1 now. Chair 2 is always the verb.","","Morgen has moved behind the verb. It is not in chair 2."]
         },
         {
           "kind": "step",

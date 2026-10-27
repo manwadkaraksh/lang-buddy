@@ -398,6 +398,7 @@
           ],
           "answer": 1,
           "explain": "meinem. Masculine and neuter words take -em in the dative. (Feminine takes -er: mit meiner Freundin.)",
+          "whyNot": ["meinen is the masculine accusative, used for an object. After mit you need the dative.","","meiner is the feminine dative. Freund is masculine."],
           "build": "Ich gehe mit **meinem Freund**"
         },
         {

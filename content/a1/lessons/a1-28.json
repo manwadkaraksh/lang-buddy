@@ -175,6 +175,7 @@
           ],
           "answer": 1,
           "explain": "At the very end, as an infinitive. Möchte is in chair 2, and the second verb goes to the end of the sentence.",
+          "whyNot": ["Straight after möchte is where English keeps it ('would like to drink'). In German the second verb goes to the end.","","Nothing but ich can come before the verb here, and möchte must be in chair 2."],
           "build": "Ich möchte einen Kaffee **trinken.**"
         },
         {

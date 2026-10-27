@@ -159,6 +159,14 @@ export function WalkthroughStep({ step, ctx }: StepProps<"walkthrough">) {
                         {given === move.answer ? <CircleCheck size={22} aria-hidden /> : <CircleX size={22} aria-hidden />}
                         <German>{given === move.answer ? "Richtig!" : "Falsch"}</German>
                       </p>
+                      {given !== move.answer && move.whyNot?.[given] && (
+                        <div className="space-y-1">
+                          <p className={LABEL}>
+                            Why not <German>{move.options[given]}</German>
+                          </p>
+                          <p>{move.whyNot[given]}</p>
+                        </div>
+                      )}
                       <p>
                         <Gloss id={`move:${move.id}:explain`} text={move.explain} />
                       </p>

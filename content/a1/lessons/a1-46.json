@@ -612,7 +612,8 @@
             "angeruft"
           ],
           "answer": 1,
-          "explain": "angerufen. The prefix an- stays in front, ge- goes in the middle, and rufen is a strong verb, so it ends in -en."
+          "explain": "angerufen. The prefix an- stays in front, ge- goes in the middle, and rufen is a strong verb, so it ends in -en.",
+          "whyNot": ["geanrufen puts ge- in front. With a separable verb, ge- goes between the prefix and the stem.","","angeruft treats rufen as a regular verb with -t, but rufen is strong and ends in -en."]
         },
         {
           "kind": "step",

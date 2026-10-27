@@ -187,7 +187,8 @@
             "einen"
           ],
           "answer": 1,
-          "explain": "eine. Die Brezel is feminine, and feminine words do not change in the accusative."
+          "explain": "eine. Die Brezel is feminine, and feminine words do not change in the accusative.",
+          "whyNot": ["ein is for neuter words, and for masculine ones before the verb. Brezel is feminine.","","einen is only for masculine words in the accusative. Brezel is feminine."]
         }
       ],
       "finish": {

@@ -201,6 +201,7 @@
           ],
           "answer": 1,
           "explain": "At the very end: Ich stehe um sieben auf.",
+          "whyNot": ["Right after stehe is where English puts 'up' ('get up'). German puts the prefix last.","","A prefix never starts a statement. It goes to the end."],
           "build": "Ich stehe um sieben **auf.**"
         }
       ],

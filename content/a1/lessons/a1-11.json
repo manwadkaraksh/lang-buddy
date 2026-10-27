@@ -352,6 +352,7 @@
           ],
           "answer": 1,
           "explain": "-en. With wir the verb looks exactly like the infinitive: wir gehen.",
+          "whyNot": ["-e goes with ich: ich gehe.","","-st goes with du: du gehst."],
           "build": "Wir **gehen**"
         },
         {

@@ -66,7 +66,7 @@ export const ExploreBody = z.discriminatedUnion('widget', [
 const WalkMove = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('step'), id: Id, ask: z.string(), answer: z.string(), why: z.string().optional(), build: z.string().optional() }),
   z.object({ kind: z.literal('try'), id: Id, prompt: z.string(), options: z.array(z.string()).min(2).max(3), answer: z.number().int().min(0),
-             explain: z.string(), build: z.string().optional() }),
+             explain: z.string(), whyNot: z.array(z.string()).optional(), build: z.string().optional() }),
 ]);
 
 const base = { id: Id, title: z.string() };

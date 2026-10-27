@@ -468,7 +468,8 @@
             "arbeitet"
           ],
           "answer": 0,
-          "explain": "gearbeitet. The stem ends in -t, so an -e- is added before the final -t."
+          "explain": "gearbeitet. The stem ends in -t, so an -e- is added before the final -t.",
+          "whyNot": ["","gearbeit leaves off the end of the stem. A stem ending in -t needs -et: gearbeitet.","arbeitet has no ge-, which a regular participle needs. It is also the er form of the present."]
         }
       ],
       "finish": {

@@ -174,6 +174,7 @@
           ],
           "answer": 1,
           "explain": "keine. Zeit is feminine (die Zeit), and kein works like ein: it takes an -e for feminine words.",
+          "whyNot": ["kein is for masculine and neuter words. Zeit is feminine.","","nicht negates verbs and adjectives, or a noun that already has der, die, das or mein. Zeit has no article, so it needs a form of kein."],
           "build": "Ich habe **keine** Zeit."
         },
         {

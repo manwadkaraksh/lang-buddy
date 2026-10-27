@@ -1,6 +1,7 @@
 import { NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
 import { MAX_EXPLANATION_CHARS, MAX_OPTION_NOTE_CHARS, WRONG_OPTIONS, type WordQuestionType } from "@/lib/quiz/config";
 import { BLANK_MARK, type QuizQuestion } from "@/lib/quiz/types";
+import { articleExplanation, articleOptionNotes, pluralExplanation } from "@/lib/quiz/explain-noun";
 import { normalizeForSearch } from "@/lib/words/list";
 import type { SavedWord } from "@/lib/words/snapshot";
 
@@ -169,7 +170,6 @@ function blankQuestion(id: string, word: SavedWord, claude: ClaudeQuestion | und
 
 function articleQuestion(id: string, word: SavedWord): QuizQuestion {
   const article = word.article as "der" | "die" | "das";
-  const plural = word.plural && hasPlural(word) ? `, plural: die ${word.plural}` : "";
   return {
     ...faceOf(word),
     kind: "article",
@@ -178,7 +178,8 @@ function articleQuestion(id: string, word: SavedWord): QuizQuestion {
     article,
     options: ["der", "die", "das"],
     answer: article,
-    explanation: `It is ${article} ${word.lemma}${plural}.`,
+    explanation: articleExplanation(word.lemma, article, hasPlural(word) ? (word.plural ?? "").trim() : null),
+    optionNotes: articleOptionNotes(word.lemma, article),
   };
 }
 
@@ -191,7 +192,7 @@ function pluralQuestion(id: string, word: SavedWord): QuizQuestion {
     topic: "Plurals",
     article: word.article as "der" | "die" | "das",
     answer: plural,
-    explanation: `The plural of ${displayWord(word)} is die ${plural}.`,
+    explanation: pluralExplanation(displayWord(word), word.lemma, plural),
   };
 }
 

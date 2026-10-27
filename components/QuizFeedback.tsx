@@ -5,6 +5,7 @@ import { CircleCheck, CircleX } from "lucide-react";
 import { ArticlePill } from "@/components/ArticlePill";
 import { Button } from "@/components/ui/button";
 import { pluralSpellingNote } from "@/lib/quiz/check-plural";
+import { pluralMiss } from "@/lib/quiz/explain-noun";
 import { BLANK_MARK, type QuizQuestion } from "@/lib/quiz/types";
 import { cn } from "@/lib/utils";
 
@@ -93,6 +94,9 @@ export function QuizFeedback({
   // A right plural typed with ae/oe/ue/ss ("Buecher"): say so kindly and show the real spelling (PRD 8.5).
   const spellingNote = question !== null && question.kind === "plural" && isCorrect ? pluralSpellingNote(given, question.answer) : null;
 
+  // A wrong typed plural: say what is off (the umlaut, the singular written again, the ending) before the explanation.
+  const pluralHint = question !== null && question.kind === "plural" && !isCorrect && given ? pluralMiss(given, question.lemma, question.answer) : null;
+
   return (
     <div aria-live="polite">
       {question && (
@@ -128,6 +132,7 @@ export function QuizFeedback({
               You wrote the ae, oe, ue or ss way, which is fine. It&apos;s spelled <span lang="de" className="font-semibold">{spellingNote}</span>.
             </p>
           )}
+          {pluralHint && <p className="text-ink-2">{pluralHint}</p>}
           <p>{question.explanation}</p>
           {!isCorrect && given && question.optionNotes?.[given] && (
             <div className="space-y-1">

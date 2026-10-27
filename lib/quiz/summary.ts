@@ -1,11 +1,11 @@
-import type { NoteTopic } from "@/lib/notes/config";
+import { topicName, type NoteTopic } from "@/lib/notes/config";
 import { isPracticeTopic, type PracticeTopic, type TopicAvailability } from "@/lib/quiz/targets";
 import type { QuizQuestion } from "@/lib/quiz/types";
 
 type Answered = { question: QuizQuestion; correct: boolean };
 
 /** Meaning questions are filed under "Other"; learners see them as Vocabulary. */
-export const quizTopicLabel = (topic: NoteTopic) => (topic === "Other" ? "Vocabulary" : topic);
+export const quizTopicLabel = (topic: NoteTopic) => (topic === "Other" ? "Vocabulary" : topicName(topic));
 
 export type MissedGroup = { topic: NoteTopic; questions: QuizQuestion[] };
 

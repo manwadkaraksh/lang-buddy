@@ -8,6 +8,9 @@ import type { ClaudeTopicQuestion, TopicRequestNote } from "@/lib/quiz/note-ques
 
 export class NoteQuizWritingFailedError extends Error {}
 
+/** Most tokens Claude may use for one topic quiz, thinking included. */
+const MAX_QUIZ_TOKENS = 16000;
+
 /** Longest part of a note's body sent to Claude, so one long note cannot use up the request. */
 const MAX_BODY_CHARS = 2500;
 
@@ -24,6 +27,7 @@ The point is to test whether the learner understands the TOPIC and can use it, n
   - "mistake": "prompt" is "Which sentence is correct?" (or "Which sentence has no mistake?"); the options are four German sentences, one correct and three each with a different, realistic mistake of the kind this rule causes.
   - "meaning": "german" is a German phrase or short sentence the learner may meet; "prompt" is "What does this mean?"; the options are English.
 - Choose the formats that suit the topic. Greetings and wishes fit situation and translate; grammar fits gap and mistake; vocabulary fits meaning.
+- Stay within what the learner has met. Use only German words and phrases that appear in the notes you are given, plus very basic ${level} words (ich, du, ja, nein, numbers, days, common greetings). Do not bring in other vocabulary, and do not test a phrase that is not in the notes.
 - Everything must be correct, natural German at ${level} level that follows the note's rule. If you cannot write a good, correct question for a note, write fewer rather than a doubtful one.
 - answer: the right option, spelled exactly as it should be shown, with correct capital letters.
 - wrongOptions: exactly ${WRONG_OPTIONS} wrong options that a ${level} learner could really pick: the wrong article, case, word order, register (du or Sie) or wish. Same language and similar length as the answer. None may also be correct, none may equal the answer, and each must differ from the others.
@@ -54,10 +58,12 @@ export async function writeNoteQuiz(params: { plan: TopicRequestNote[]; level: s
 
   const message = await getAnthropic().messages.parse({
     model: QUIZ_MODEL,
-    max_tokens: 8000,
+    // Twelve questions with option notes and explanations are a long answer, and thinking counts against the cap too: at 8000 tokens
+    // with effort "medium" the JSON was cut off mid-string. Low effort and a generous cap leave room for the whole answer.
+    max_tokens: MAX_QUIZ_TOKENS,
     system: buildNoteQuizSystemPrompt(params.level),
     messages: [{ role: "user", content: `<notes>${JSON.stringify(items)}</notes>` }],
-    output_config: { effort: "medium", format: zodOutputFormat(topicQuizBatchSchema) },
+    output_config: { effort: "low", format: zodOutputFormat(topicQuizBatchSchema) },
   });
   await logClaudeUsage("note-quiz", message.model, message.usage);
 

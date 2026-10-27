@@ -285,3 +285,16 @@ describe("weakTopicInsight", () => {
     }
   });
 });
+
+describe("topic names and note sources", () => {
+  it("shows Greetings & wishes as Greetings & small talk and leaves other topics alone", async () => {
+    const { topicName } = await import("@/lib/notes/config");
+    expect(topicName("Greetings & wishes")).toBe("Greetings & small talk");
+    expect(topicName("Cases")).toBe("Cases");
+  });
+
+  it("lists the notes a topic quiz draws on", () => {
+    const result = topicAvailability({ nouns: 0, nounsWithPlural: 0 }, [accusative(), accusative(), conjugation()]);
+    expect(result.Cases.noteTitles).toEqual(["The accusative", "The accusative"]);
+  });
+});

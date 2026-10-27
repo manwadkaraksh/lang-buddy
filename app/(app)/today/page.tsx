@@ -21,6 +21,7 @@ import { isPracticeTopic, topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
 import { getTimeZone } from "@/lib/time/timezone";
 import { getRecentWords, getWordCounts } from "@/lib/words/word-counts";
+import { topicName } from "@/lib/notes/config";
 
 export const metadata = { title: "Today" };
 
@@ -85,7 +86,7 @@ export default async function TodayPage() {
               <p className="text-title">{weakTopicInsight(focus)}</p>
               <Button asChild variant="outline">
                 <Link href={`/practice?topic=${encodeURIComponent(focus.topic)}`}>
-                  Practice {focus.topic.toLowerCase()}
+                  Practice {topicName(focus.topic).toLowerCase()}
                 </Link>
               </Button>
             </section>

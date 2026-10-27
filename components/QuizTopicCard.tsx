@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import type { TopicAvailability } from "@/lib/quiz/targets";
 import { cn } from "@/lib/utils";
+import { topicName } from "@/lib/notes/config";
 
 /**
  * One topic in the Practice grid, and the whole card is the button: it gets a green edge and tint on hover and the arrow moves,
@@ -16,7 +17,7 @@ export function QuizTopicCard({
 }: {
   topic: string;
   description: string;
-  source: "From your words" | "From notes";
+  source: string;
   availability: TopicAvailability;
   className?: string;
   onPractice: () => void;
@@ -24,7 +25,7 @@ export function QuizTopicCard({
   const body = (
     <>
       <span className="flex flex-wrap items-baseline justify-between gap-x-3">
-        <span className="font-semibold">{topic}</span>
+        <span className="font-semibold">{topicName(topic)}</span>
         <span className="text-sm text-ink-2">{source}</span>
       </span>
       <span className="block flex-1 text-ink-2">{availability.available ? description : availability.reason}</span>
@@ -47,7 +48,7 @@ export function QuizTopicCard({
       <button
         type="button"
         onClick={onPractice}
-        aria-label={`Practice ${topic}. ${source}. ${description}`}
+        aria-label={`Practice ${topicName(topic)}. ${source}. ${description}`}
         className="group flex min-h-11 w-full cursor-pointer flex-col gap-3 rounded-md border border-line bg-surface p-4 text-left transition-[border-color,background-color,box-shadow] duration-200 ease-out hover:border-brand hover:bg-brand-wash hover:shadow-sm focus-visible:border-ring focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring motion-reduce:transition-none"
       >
         {body}

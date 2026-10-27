@@ -6,19 +6,19 @@ import { PRACTICE_TOPICS, type PracticeTopic, type TopicAvailability } from "@/l
 const TOPIC_DESCRIPTIONS: Record<PracticeTopic, string> = {
   Articles: "Pick der, die or das for your saved nouns.",
   Plurals: "Type the plural of your saved nouns.",
-  Pronouns: "Fill in ich, mir, ihn and the others from your notes' examples.",
-  Cases: "Fill in the right article or ending from your notes' examples.",
-  Prepositions: "Fill in mit, seit, gegen and friends from your notes' examples.",
-  Verbs: "Fill in verb forms from your notes, including conjugation tables.",
-  "Modal verbs": "Fill in können, müssen, möchten and the others from your notes.",
-  "Separable verbs": "Fill in verbs that split or never split, from your notes.",
-  Perfekt: "Fill in participles and helpers from your notes' examples.",
-  "Word order": "Fill in words from your notes' example sentences.",
-  Questions: "Fill in question words and question forms from your notes.",
-  Adjectives: "Fill in describing words from your notes' examples.",
-  "Numbers & time": "Fill in numbers, times and dates from your notes' examples.",
-  "Greetings & wishes": "Fill in greetings, goodbyes and wishes from your notes.",
-  Phrases: "Fill in everyday phrases from your notes' examples.",
+  Pronouns: "Questions on ich, mir, ihn and the others, built on your notes.",
+  Cases: "Questions on the right article or ending, built on your notes.",
+  Prepositions: "Questions on mit, seit, gegen and friends, built on your notes.",
+  Verbs: "Questions on verb forms, built on your notes and conjugation tables.",
+  "Modal verbs": "Questions on können, müssen, möchten and the others, built on your notes.",
+  "Separable verbs": "Questions on verbs that split or never split, built on your notes.",
+  Perfekt: "Questions on participles and helpers, built on your notes.",
+  "Word order": "Questions on where the words go, built on your notes.",
+  Questions: "Questions on question words and question forms, built on your notes.",
+  Adjectives: "Questions on describing words, built on your notes.",
+  "Numbers & time": "Questions on numbers, times and dates, built on your notes.",
+  "Greetings & wishes": "What to say when: hello, goodbyes, introductions, du or Sie, small talk and wishes.",
+  Phrases: "What to say in everyday situations, built on your notes.",
 };
 
 // Two groups so fifteen cards stay easy to scan.
@@ -28,6 +28,13 @@ const GROUPS: { id: string; label: string; topics: readonly PracticeTopic[] }[] 
 ];
 
 const FROM_WORDS: readonly PracticeTopic[] = ["Articles", "Plurals"];
+
+/** Where a card's questions come from: the learner's words, or how many of their unlocked notes. */
+function sourceLabel(topic: PracticeTopic, availability: TopicAvailability): string {
+  if (FROM_WORDS.includes(topic)) return "From your words";
+  const count = availability.noteTitles?.length;
+  return count ? `From ${count} ${count === 1 ? "note" : "notes"}` : "From notes";
+}
 
 // Joined as a plain string: twMerge (inside cn) would drop the custom text-label size when a colour follows it.
 const LABEL = "text-label uppercase text-ink-2";
@@ -54,7 +61,7 @@ export function PracticeTopics({
                 key={topic}
                 topic={topic}
                 description={TOPIC_DESCRIPTIONS[topic]}
-                source={FROM_WORDS.includes(topic) ? "From your words" : "From notes"}
+                source={sourceLabel(topic, availability[topic])}
                 availability={availability[topic]}
                 // An odd last card fills the row instead of leaving a hole.
                 className="sm:last:odd:col-span-2"

@@ -16,6 +16,7 @@ import { RESTING_COPY } from "@/lib/ai/resting-copy";
 import { MIN_QUIZ_WORDS, QUIZ_LENGTH } from "@/lib/quiz/config";
 import { isPracticeTopic, MIXED_TARGET, type PracticeTopic, type QuizTarget, type TopicAvailability } from "@/lib/quiz/targets";
 import type { QuizQuestion } from "@/lib/quiz/types";
+import { topicName } from "@/lib/notes/config";
 
 type Failure = Extract<StartQuizResult, { ok: false }>["reason"];
 
@@ -164,10 +165,20 @@ export function QuizView({
                 </h2>
                 <p className="text-ink-2">
                   {linked.target.kind === "note"
-                    ? "Fill in the blanks from this note's examples."
+                    ? "Questions on this note's topic, in new sentences and situations."
                     : availability[linked.target.topic].reason ??
                       "Short questions on just this topic. Your answers still count towards your progress."}
                 </p>
+                {linked.target.kind === "topic" && availability[linked.target.topic].noteTitles?.length ? (
+                  <div className="space-y-1">
+                    <p className={LABEL}>Built on your notes</p>
+                    <ul className="list-disc space-y-0.5 pl-5 text-ink-2">
+                      {availability[linked.target.topic].noteTitles?.map((title) => (
+                        <li key={title}>{title}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
                 <Button type="button" disabled={linkedBlocked} onClick={() => start(linked.target)}>
                   {linked.target.kind === "note" ? "Quiz me on this note" : `Quiz me on ${linked.title}`}
                 </Button>
@@ -240,7 +251,7 @@ export function QuizView({
                   speakingHref={sayLessonCount > 0 ? "/practice/say" : undefined}
                   action={(topic) => (
                     <Button type="button" variant="outline" size="sm" onClick={() => start({ kind: "topic", topic })}>
-                      Practice<span className="sr-only"> {topic}</span>
+                      Practice<span className="sr-only"> {topicName(topic)}</span>
                     </Button>
                   )}
                   footer={<Link href="/progress" className={LINK}>See your progress</Link>}

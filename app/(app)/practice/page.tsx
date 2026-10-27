@@ -9,6 +9,7 @@ import { isPracticeTopic, topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { getWordCounts } from "@/lib/words/word-counts";
+import { topicName } from "@/lib/notes/config";
 
 export const metadata = { title: "Practice" };
 
@@ -32,7 +33,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
   // A topic or note named in the link is offered first, never started on its own.
   let linked: LinkedTarget | null = null;
   if (isPracticeTopic(params.topic)) {
-    linked = { target: { kind: "topic", topic: params.topic }, title: params.topic };
+    linked = { target: { kind: "topic", topic: params.topic }, title: topicName(params.topic) };
   } else if (params.note) {
     const note = notes.find((candidate) => candidate.id === params.note);
     if (note && isNoteQuizzable(note)) linked = { target: { kind: "note", noteId: note.id }, title: note.title };

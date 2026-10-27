@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { isPracticeTopic, type PracticeTopic, type TopicAvailability } from "@/lib/quiz/targets";
+import { topicName } from "@/lib/notes/config";
 
 export type WeakTopicRow = { topic: string; insight: string };
 
@@ -42,14 +43,14 @@ export function FocusNext({
           return (
             <li key={topic} className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3 first:pt-0 last:pb-0">
               <div className="min-w-0 flex-1 basis-60">
-                <p className="font-semibold">{topic}</p>
+                <p className="font-semibold">{topicName(topic)}</p>
                 <p className="text-ink-2">{canPractice ? insight : `${insight} There is no practice for this one yet.`}</p>
               </div>
               {canPractice &&
                 (isPronunciation(topic) ? (
                   <Button asChild variant="outline" size="sm">
                     <Link href={speakingHref as string}>
-                      Say it<span className="sr-only"> for {topic}</span>
+                      Say it<span className="sr-only"> for {topicName(topic)}</span>
                     </Link>
                   </Button>
                 ) : (

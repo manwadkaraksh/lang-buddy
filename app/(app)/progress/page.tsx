@@ -25,6 +25,7 @@ import { topicAvailability } from "@/lib/quiz/targets";
 import { createClient } from "@/lib/supabase/server";
 import { getTimeZone } from "@/lib/time/timezone";
 import { getWordCounts } from "@/lib/words/word-counts";
+import { topicName } from "@/lib/notes/config";
 
 export const metadata = { title: "Progress" };
 
@@ -106,7 +107,7 @@ export default async function Page() {
             action={(topic) => (
               <Button asChild variant="outline" size="sm">
                 <Link href={`/practice?topic=${encodeURIComponent(topic)}`}>
-                  Practice<span className="sr-only"> {topic}</span>
+                  Practice<span className="sr-only"> {topicName(topic)}</span>
                 </Link>
               </Button>
             )}

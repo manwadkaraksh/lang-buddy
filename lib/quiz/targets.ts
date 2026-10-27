@@ -2,7 +2,7 @@ import { z } from "zod";
 import type { NoteTopic } from "@/lib/notes/config";
 import type { Note } from "@/lib/notes/types";
 import { MAX_TABLE_QUESTIONS_PER_NOTE, MIN_QUIZ_WORDS, MIN_TOPIC_QUESTIONS } from "@/lib/quiz/config";
-import { parseConjugationTable } from "@/lib/quiz/note-questions";
+import { hasTopicMaterial, parseConjugationTable } from "@/lib/quiz/note-questions";
 import type { WordCounts } from "@/lib/words/word-counts";
 
 /** The topics a learner can practice: two from their saved words, the rest from the examples and tables in their notes. */
@@ -38,7 +38,8 @@ export type QuizTarget = z.infer<typeof quizTargetSchema>;
 
 export const MIXED_TARGET: QuizTarget = { kind: "mixed" };
 
-export type TopicAvailability = { available: boolean; reason: string | null };
+/** `noteTitles` lists the unlocked notes a topic quiz draws from, so the learner can see where the questions come from (note topics only). */
+export type TopicAvailability = { available: boolean; reason: string | null; noteTitles?: string[] };
 
 /** The notes a topic quiz draws from. */
 export const notesForTopic = (notes: Note[], topic: NoteTopic) => notes.filter((note) => note.topic === topic);
@@ -64,7 +65,7 @@ export function topicAvailability(counts: Pick<WordCounts, "nouns" | "nounsWithP
       : { available: false, reason: `Needs at least ${MIN_QUIZ_WORDS} saved ${what}. You have ${count}.` };
   const fromNotes = (topic: NoteTopic): TopicAvailability =>
     noteQuestionSupply(notesForTopic(notes, topic)) >= MIN_TOPIC_QUESTIONS
-      ? { available: true, reason: null }
+      ? { available: true, reason: null, noteTitles: notesForTopic(notes, topic).filter(hasTopicMaterial).map((note) => note.title) }
       : { available: false, reason: `Needs notes about ${topic.toLowerCase()} with example sentences. Finish more lessons to unlock them.` };
 
   return Object.fromEntries(

@@ -1,7 +1,8 @@
+import { topicName } from "@/lib/notes/config";
 import type { WeakTopic } from "@/lib/progress/weak-topics";
 
 /** "Word order" reads better as "word order" inside a sentence; the other topic names are fine in lowercase too. */
-const inSentence = (topic: string) => topic.toLowerCase();
+const inSentence = (topic: string) => topicName(topic).toLowerCase();
 
 /**
  * One kind sentence about a weak topic (PRD 6.2 tone): says what happened, offers practice, never says "you keep

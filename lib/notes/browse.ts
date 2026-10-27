@@ -1,5 +1,5 @@
 import { isLessonId } from "@/lib/content/lesson-id";
-import { NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
+import { NOTE_TOPICS, type NoteTopic, topicName } from "@/lib/notes/config";
 import type { Note, NoteOrigin } from "@/lib/notes/types";
 import { normalizeForSearch, type AppliedFilter } from "@/lib/words/list";
 
@@ -59,7 +59,7 @@ export function countByOrigin(notes: Note[]): Record<NoteOrigin, number> {
 const MAX_QUERY_CHARS = 200;
 
 /** The topic as the learner sees it: a note with no topic is filed under "Other". */
-export const topicLabel = (topic: string) => (topic === "Other" ? "No topic" : topic);
+export const topicLabel = (topic: string) => (topic === "Other" ? "No topic" : topicName(topic));
 
 /** Reads the choices from the URL. Anything unknown falls back to the default, so a hand-edited link cannot break the page. */
 export function parseNoteBrowse(params: Record<string, string | undefined>): NoteBrowse {

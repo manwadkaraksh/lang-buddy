@@ -13,7 +13,10 @@ const REPORTS_PER_MINUTE = 20;
 let reportWindowStart = 0;
 let reportsInWindow = 0;
 
-function report(level: "error" | "warning", message: string, data?: Record<string, unknown>) {
+// Optional extras for error tracking: the caught error (gives Sentry a stack trace) and the learner's id (never the email).
+type ReportContext = { error?: unknown; userId?: string };
+
+function report(level: "error" | "warning", message: string, data?: Record<string, unknown>, context?: ReportContext) {
   const now = Date.now();
   if (now - reportWindowStart > 60_000) {
     reportWindowStart = now;
@@ -21,7 +24,18 @@ function report(level: "error" | "warning", message: string, data?: Record<strin
   }
   if (reportsInWindow >= REPORTS_PER_MINUTE) return;
   reportsInWindow += 1;
-  Sentry.captureMessage(message, { level, extra: data });
+  Sentry.withScope((scope) => {
+    scope.setLevel(level);
+    scope.setExtras({ ...data, message });
+    if (context?.userId) scope.setUser({ id: context.userId });
+    if (context?.error instanceof Error) {
+      // The message becomes a tag-like label so issues stay readable and grouped by what failed.
+      scope.setTag("log_message", message);
+      Sentry.captureException(context.error);
+    } else {
+      Sentry.captureMessage(message);
+    }
+  });
 }
 
 export const logger = {
@@ -31,9 +45,9 @@ export const logger = {
   warn(message: string, data?: Record<string, unknown>) {
     console.warn(`[lang-buddy] ${message}`, data ?? "");
   },
-  error(message: string, data?: Record<string, unknown>) {
+  error(message: string, data?: Record<string, unknown>, context?: ReportContext) {
     console.error(`[lang-buddy] ${message}`, data ?? "");
-    report("error", message, data);
+    report("error", message, data, context);
   },
 };
 

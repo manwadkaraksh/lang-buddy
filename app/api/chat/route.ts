@@ -109,7 +109,7 @@ export async function POST(request: Request) {
       if (error) logger.error("chat topic save failed", { code: error.code });
     } catch (error) {
       // Only the error is logged, never the learner's message.
-      logger.error("chat topic tagging failed", { type: String(error) });
+      logger.error("chat topic tagging failed", { type: String(error) }, { error, userId: user.id });
     }
   });
 

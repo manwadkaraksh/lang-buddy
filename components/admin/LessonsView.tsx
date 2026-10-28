@@ -5,7 +5,7 @@ import { Meter } from "@/components/admin/Meter";
 import { PageHeader } from "@/components/admin/PageHeader";
 import { SortHeader } from "@/components/admin/SortHeader";
 import { StatusPill } from "@/components/admin/StatusPill";
-import { BUTTON_OUTLINE, BUTTON_PRIMARY, CARD, CHIP, CHIP_ACTIVE, CHIP_IDLE, EYEBROW, FIELD, FOCUS, HEADING, LINK, TD, TH } from "@/components/admin/styles";
+import { BUTTON_OUTLINE, BUTTON_PRIMARY, CARD, CHIP, CHIP_ACTIVE, CHIP_IDLE, EYEBROW, FIELD, FOCUS, HEADING, LINK, TD } from "@/components/admin/styles";
 import type { LessonDropOffRow } from "@/lib/admin/data";
 import { formatNumber } from "@/lib/admin/format";
 import { filterLessons, lowestRate, rateTone, sortLessons, withParams, type LessonParams, type LessonSort } from "@/lib/admin/lists";

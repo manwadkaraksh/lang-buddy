@@ -2,7 +2,8 @@
 
 import { useRef, useState, useSyncExternalStore, useTransition } from "react";
 import { useTheme } from "next-themes";
-import { CircleUser, Laptop, LogOut, MessageSquare, Moon, Sun } from "lucide-react";
+import Link from "next/link";
+import { CircleUser, Inbox, Laptop, LogOut, Moon, ShieldCheck, Sun } from "lucide-react";
 import { logout } from "@/app/(app)/actions";
 import { FeedbackDialog } from "@/components/FeedbackDialog";
 import { Button } from "@/components/ui/button";
@@ -24,7 +25,7 @@ const THEMES = [
 ] as const;
 
 /** One menu for the account: who is signed in, the colour theme, Send feedback and Log out. Keeps the top bar to one row on phones. */
-export function AccountMenu({ name }: { name: string }) {
+export function AccountMenu({ name, isAdmin = false }: { name: string; isAdmin?: boolean }) {
   const { theme, setTheme } = useTheme();
   const [isLoggingOut, startLogout] = useTransition();
   const [isFeedbackOpen, setFeedbackOpen] = useState(false);
@@ -64,8 +65,15 @@ export function AccountMenu({ name }: { name: string }) {
             </DropdownMenuRadioGroup>
           )}
           <DropdownMenuSeparator />
+          {isAdmin && (
+            <DropdownMenuItem asChild className="min-h-11">
+              <Link href="/admin">
+                <ShieldCheck aria-hidden /> Admin
+              </Link>
+            </DropdownMenuItem>
+          )}
           <DropdownMenuItem className="min-h-11" onSelect={() => setFeedbackOpen(true)}>
-            <MessageSquare aria-hidden /> Send feedback
+            <Inbox aria-hidden /> Send feedback
           </DropdownMenuItem>
           <DropdownMenuItem className="min-h-11" disabled={isLoggingOut} onSelect={() => startLogout(() => logout())}>
             <LogOut aria-hidden /> Log out

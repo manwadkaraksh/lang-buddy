@@ -18,7 +18,7 @@ export const requireProfile = cache(async () => {
 
   const { data: profile } = await supabase
     .from("profiles")
-    .select("display_name, daily_goal_minutes, level, created_at")
+    .select("display_name, daily_goal_minutes, level, created_at, is_admin")
     .eq("id", id)
     .maybeSingle();
 

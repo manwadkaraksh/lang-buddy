@@ -29,9 +29,15 @@ export default function Page() {
             sign-in provider your name and the address of your profile picture; they are kept with your account and we do not use them anywhere.
           </li>
           <li>
+            <strong>Who can see it:</strong> the person who runs Lang Buddy has an admin page that shows your email address, your name, how far
+            you are in the lessons, simple counts such as quiz answers, and any feedback you send. That page does not show your chat messages,
+            saved words, notes or recordings.
+          </li>
+          <li>
             <strong>Your learning:</strong> the words you save, your personal notes, every quiz answer (which question
             type and topic, whether it was right, and when). Your streak and weekly goal are worked out from these and
-            from the days you saved words or asked the tutor a question.
+            from the days you saved words or asked the tutor a question. We also record which days you used the app, as a date
+            and nothing more, so we can see how many people use it each day.
           </li>
           <li>
             <strong>Tutor chat:</strong> your messages and the tutor&apos;s replies are deleted automatically after 30

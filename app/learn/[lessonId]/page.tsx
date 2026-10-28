@@ -1,7 +1,9 @@
 import { notFound } from "next/navigation";
+import { after } from "next/server";
 import { LessonPlayer } from "@/components/learn/player/LessonPlayer";
 import { SavedWordsProvider } from "@/components/SavedWordsProvider";
 import { WordCardHost } from "@/components/WordCardHost";
+import { recordActivityDay } from "@/lib/admin/activity";
 import { getAllLessonIds, getCast, getLesson } from "@/lib/content/load";
 import { followingLesson } from "@/lib/learn/following-lesson";
 import { getLessonNote } from "@/lib/learn/lesson-note";
@@ -24,7 +26,12 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
   const lesson = getLesson(lessonId); // zod-parsed JSON, read at build time
   if (!lesson) notFound();
   // Lessons sit outside the app shell, so they bring their own saved-word marks and word card for the tappable German.
-  const savedMarks = await getSavedMarks(await createClient());
+  const supabase = await createClient();
+  const savedMarks = await getSavedMarks(supabase);
+  // A lesson counts as a day of use for the admin page (the lesson player sits outside the app layout).
+  const { data: claims } = await supabase.auth.getClaims();
+  const learnerId = claims?.claims?.sub;
+  if (learnerId) after(() => recordActivityDay(learnerId));
   return (
     <SavedWordsProvider initialForms={savedMarks.forms} initialEntryIds={savedMarks.entryIds}>
       <WordCardHost>

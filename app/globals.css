@@ -150,3 +150,76 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/*
+ * Admin pages only (PRD 8.16). They have their own palette, taken from the admin design, and the learner app's tokens above are not
+ * touched. The wrapper class is set once in app/admin/layout.tsx. Status colours (good, warn, bad) always come with a word or a number.
+ */
+.admin-theme {
+  --a-bg: #f4f4f6;
+  --a-surface: #ffffff;
+  --a-subtle: #f5f5f7;
+  --a-ink: #1d1d1f;
+  --a-ink-2: #6a6a70;
+  --a-line: #e7e7eb;
+  --a-teal: #0a7f78; /* the design teal darkened a touch: white text on #0b8a83 is 4.2:1, below the 4.5:1 minimum */
+  --a-teal-ink: #0a7a74;
+  --a-teal-wash: #e0f4f2;
+  --a-on-teal: #ffffff;
+  --a-chart-strong: #075e59;
+  --a-chart: #2ba89f;
+  --a-chart-soft: #c4e8e4;
+  --a-good: #248a3d;
+  --a-good-ink: #1f7334;
+  --a-good-wash: #e4f5e8;
+  --a-warn: #e07b00;
+  --a-warn-ink: #8f4b00;
+  --a-warn-wash: #fff1df;
+  --a-bad: #d70015;
+  --a-bad-ink: #b3001b;
+  --a-bad-wash: #ffe9eb;
+  --a-hero-from: #05514d;
+  --a-hero-to: #086f69;
+  --a-hero-tile: #075c58;
+  --a-icon-teal: #e0f4f2;
+  --a-icon-peach: #fff1e0;
+  --a-icon-pink: #fce8ef;
+  --a-icon-green: #e4f6e8;
+  --a-icon-yellow: #fff6d6;
+  --a-shadow: 0 1px 2px rgb(20 30 40 / 0.04), 0 6px 20px rgb(20 30 40 / 0.04);
+  background: var(--a-bg);
+  color: var(--a-ink);
+}
+
+.dark .admin-theme {
+  --a-bg: #0d1111;
+  --a-surface: #151a1a;
+  --a-subtle: #1b2121;
+  --a-ink: #ecf1f0;
+  --a-ink-2: #9ea9a7;
+  --a-line: #262f2e;
+  --a-teal: #0a7f78; /* the design teal darkened a touch: white text on #0b8a83 is 4.2:1, below the 4.5:1 minimum */
+  --a-teal-ink: #5ed0c6;
+  --a-teal-wash: #123433;
+  --a-chart-strong: #7fe0d6;
+  --a-chart: #2ba89f;
+  --a-chart-soft: #1d4a47;
+  --a-good: #4cc36b;
+  --a-good-ink: #6fd68b;
+  --a-good-wash: #14301c;
+  --a-warn: #ffa23a;
+  --a-warn-ink: #ffb866;
+  --a-warn-wash: #36260e;
+  --a-bad: #ff6b78;
+  --a-bad-ink: #ff8b96;
+  --a-bad-wash: #3a171b;
+  --a-hero-from: #0a3a37;
+  --a-hero-to: #0d4f4a;
+  --a-hero-tile: #0a2f2d;
+  --a-icon-teal: #123433;
+  --a-icon-peach: #3a2a14;
+  --a-icon-pink: #3a1a26;
+  --a-icon-green: #14301c;
+  --a-icon-yellow: #38300f;
+  --a-shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 6px 20px rgb(0 0 0 / 0.25);
+}

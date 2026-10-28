@@ -9,7 +9,7 @@ import { Wordmark } from "@/components/wordmark";
  * size and only <main> scrolls. That keeps the bottom bar in place on phones and lets a page pin
  * things (like the chat box) to the bottom.
  */
-export function AppShell({ name, children }: { name: string; children: React.ReactNode }) {
+export function AppShell({ name, isAdmin = false, children }: { name: string; isAdmin?: boolean; children: React.ReactNode }) {
   return (
     <div className="flex h-dvh flex-col overflow-hidden">
       <a
@@ -29,7 +29,7 @@ export function AppShell({ name, children }: { name: string; children: React.Rea
             <BookOpen size={18} aria-hidden />
             Dictionary
           </Link>
-          <AccountMenu name={name} />
+          <AccountMenu name={name} isAdmin={isAdmin} />
         </div>
       </header>
       <div className="flex min-h-0 flex-1 flex-col md:flex-row">

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useReducer, useRef, useState, type ComponentType } from "react";
 import Link from "next/link";
-import { Film, MessageSquare, X } from "lucide-react";
+import { Film, Inbox, X } from "lucide-react";
 import { completeLesson, openLessonProgress, saveAnswer, saveStep, saveTasks } from "@/app/learn/actions";
 import "@/components/learn/learn.css";
 import { AppToaster } from "@/components/AppToaster";
@@ -207,7 +207,7 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
               onClick={() => setFeedbackOpen(true)}
               className={cn("grid size-11 shrink-0 place-items-center rounded-full text-ink-2 hover:bg-secondary/50", FOCUS_RING)}
             >
-              <MessageSquare size={18} aria-hidden />
+              <Inbox size={18} aria-hidden />
             </button>
           )}
           <button

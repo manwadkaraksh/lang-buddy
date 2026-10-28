@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef, useState, useTransition } from "react";
 import { usePathname } from "next/navigation";
 import { useTheme } from "next-themes";
-import { Bug, Check, ChevronDown, Info, Lightbulb, MessageCircle, X, type LucideIcon } from "lucide-react";
+import { Bug, Check, ChevronDown, Inbox, Info, Lightbulb, X, type LucideIcon } from "lucide-react";
 import { toast } from "sonner";
 import { sendFeedback } from "@/app/(app)/actions";
 import { FormError } from "@/components/form-error";
@@ -21,7 +21,7 @@ import {
 } from "@/lib/feedback/schema";
 import { cn } from "@/lib/utils";
 
-const KIND_ICONS: Record<FeedbackKind, LucideIcon> = { bug: Bug, idea: Lightbulb, other: MessageCircle };
+const KIND_ICONS: Record<FeedbackKind, LucideIcon> = { bug: Bug, idea: Lightbulb, other: Inbox };
 
 const PLACEHOLDERS: Record<FeedbackKind, string> = {
   bug: "What did you do, and what happened instead?",

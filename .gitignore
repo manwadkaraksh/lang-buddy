@@ -30,3 +30,14 @@ test-results
 .claude/skills
 CLAUDE.md
 docs/decisions.md
+
+# local-only files (never committed)
+.claude/
+AGENTS.md
+Dictionary.png
+Learn landing page.png
+ReferenceScreen.jpeg
+content/source/de-a1/german-a1-full-course.md
+docs/
+supabase/.temp/
+task.md

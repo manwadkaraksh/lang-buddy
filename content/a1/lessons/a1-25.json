@@ -222,10 +222,11 @@
         {
           "kind": "typed",
           "id": "a1-25.q5",
-          "q": "Translate: \"My father is a teacher.\"",
-          "accept": ["Mein Vater ist Lehrer."],
-          "why": "Mein Vater ist Lehrer. No article for jobs.",
-          "explain": "Mein Vater is masculine, so mein has no ending. Jobs are used without an article: ist Lehrer. A woman would say Meine Mutter ist Lehrerin."
+          "q": "Translate: \"My mother is a doctor.\"",
+          "gloss": "die Ärztin = doctor (female)",
+          "accept": ["Meine Mutter ist Ärztin."],
+          "why": "Meine Mutter ist Ärztin.",
+          "explain": "Mutter is feminine, so meine. A job needs no article after sein: Ärztin, not eine Ärztin. A woman is Ärztin, a man is Arzt."
         },
         {
           "kind": "choice",

@@ -710,23 +710,19 @@
         {
           "kind": "typed",
           "id": "a1-48.q1",
-          "q": "Translate: \"a bottle of water\"",
-          "accept": [
-            "eine Flasche Wasser"
-          ],
-          "why": "eine Flasche Wasser. No \"of\".",
-          "explain": "With containers and measures, German puts the noun straight after with no 'of': eine Flasche Wasser. English needs 'of', German doesn't. The same goes for ein Glas Milch, eine Tasse Tee."
+          "q": "Translate: \"a bottle of milk\"",
+          "accept": ["eine Flasche Milch"],
+          "why": "eine Flasche Milch",
+          "explain": "For amounts, German puts the container or unit first and the thing directly after it, with no von: eine Flasche Milch."
         },
         {
           "kind": "typed",
           "id": "a1-48.q2",
-          "q": "Translate: \"two kilos of potatoes\"",
-          "accept": [
-            "zwei Kilo Kartoffeln",
-            "zwei Kilogramm Kartoffeln"
-          ],
-          "why": "zwei Kilo Kartoffeln. Kilo stays singular.",
-          "explain": "Units of weight stay singular after a number: zwei Kilo. The thing measured follows with no 'of': Kartoffeln in the plural. Kilogramm is the formal form."
+          "q": "Translate: \"three kilos of apples\"",
+          "gloss": "der Apfel (plural Äpfel) = apple",
+          "accept": ["drei Kilo Äpfel", "drei Kilogramm Äpfel"],
+          "why": "drei Kilo Äpfel",
+          "explain": "After a number, Kilo stays singular, and the thing follows directly: drei Kilo Äpfel."
         },
         {
           "kind": "typed",
@@ -756,12 +752,11 @@
         {
           "kind": "typed",
           "id": "a1-48.q5",
-          "q": "Translate: \"Where can I find the milk?\"",
-          "accept": [
-            "Wo finde ich die Milch?"
-          ],
-          "why": "Wo finde ich die Milch?",
-          "explain": "Wo finde ich ...? is how you ask where something is in a shop. Finden is a regular verb and ich takes -e. Die Milch is feminine, so die."
+          "q": "Translate: \"Where can I find the bread?\"",
+          "gloss": "das Brot = bread",
+          "accept": ["Wo finde ich das Brot?"],
+          "why": "Wo finde ich das Brot?",
+          "explain": "Finden is the verb to find. Das Brot is neuter, so das."
         },
         {
           "kind": "choice",
@@ -781,24 +776,19 @@
         {
           "kind": "typed",
           "id": "a1-48.q7",
-          "q": "Correct the mistake: eine Flasche von Wein",
-          "accept": [
-            "eine Flasche Wein"
-          ],
-          "why": "eine Flasche Wein. No von.",
-          "explain": "Measure and container phrases never use von: eine Flasche Wein, ein Glas Wasser. Von would turn it into a different construction, like eine Flasche von dem Wein, meaning a specific bottle."
+          "q": "Correct the mistake: ein Glas von Wasser",
+          "accept": ["ein Glas Wasser"],
+          "why": "ein Glas Wasser",
+          "explain": "After a unit, German does not use von: ein Glas Wasser."
         },
         {
           "kind": "typed",
           "id": "a1-48.q8",
-          "q": "Translate: \"I'd like 200 grams of cheese, please.\"",
-          "accept": [
-            "Ich hätte gern 200 Gramm Käse, bitte.",
-            "Ich hätte gern 200 Gramm Käse.",
-            "Ich möchte 200 Gramm Käse, bitte."
-          ],
-          "why": "Ich hätte gern 200 Gramm Käse, bitte.",
-          "explain": "Ich hätte gern ... is the polite order phrase. Gramm stays singular after a number: 200 Gramm Käse. Käse is a mass noun, so no article."
+          "q": "Translate: \"I'd like 300 grams of ham, please.\"",
+          "gloss": "der Schinken = ham",
+          "accept": ["Ich hätte gern 300 Gramm Schinken, bitte.", "Ich hätte gern 300 Gramm Schinken.", "Ich möchte 300 Gramm Schinken, bitte."],
+          "why": "Ich hätte gern 300 Gramm Schinken, bitte.",
+          "explain": "Gramm stays singular after a number, and the thing follows directly: 300 Gramm Schinken."
         }
       ]
     }

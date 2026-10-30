@@ -138,56 +138,60 @@
     {
       "id": "a1-28.s.think",
       "type": "walkthrough",
-      "title": "Build: Ich möchte einen Kaffee trinken",
-      "goal": "I'd like to drink a coffee.",
+      "title": "Build: Wir möchten einen Tisch reservieren",
+      "goal": "We'd like to book a table.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-28.think.1",
           "ask": "What do you want to say?",
-          "answer": "\"I'd like to drink a coffee.\" In German that has two verbs: möchten (would like) and trinken (to drink).",
+          "answer": "\"We'd like to book a table.\" In German that has two verbs: möchten (would like) and reservieren (to book).",
           "why": "A modal verb like möchten always needs a second verb to say what you would like to do."
         },
         {
           "kind": "step",
           "id": "a1-28.think.2",
           "ask": "Who is the doer, and which form of möchten?",
-          "answer": "You: ich. With ich the form is möchte. (er, sie and es use möchte too, with no -t.)",
-          "why": "Modal verbs are special: ich and er / sie / es look identical.",
-          "build": "**Ich möchte**"
+          "answer": "You and your friend: wir. With wir the form is möchten, the same as the infinitive.",
+          "why": "With wir and sie (they) a modal verb looks like the infinitive.",
+          "build": "**Wir möchten**"
         },
         {
           "kind": "step",
           "id": "a1-28.think.3",
           "ask": "What do you want?",
-          "answer": "A coffee: der Kaffee. It is the thing you want, so it is the object, and a masculine object takes einen.",
+          "answer": "A table: der Tisch. It is the thing you want, so it is the object, and a masculine object takes einen.",
           "why": "This is the accusative from Lesson 26.",
-          "build": "Ich möchte **einen Kaffee**"
+          "build": "Wir möchten **einen Tisch**"
         },
         {
           "kind": "try",
           "id": "a1-28.think.4",
-          "prompt": "Where does trinken go?",
+          "prompt": "Where does reservieren go?",
           "options": [
-            "Straight after möchte",
+            "Straight after möchten",
             "At the very end",
-            "Before ich"
+            "Before wir"
           ],
           "answer": 1,
-          "explain": "At the very end, as an infinitive. Möchte is in chair 2, and the second verb goes to the end of the sentence.",
-          "whyNot": ["Straight after möchte is where English keeps it ('would like to drink'). In German the second verb goes to the end.","","Nothing but ich can come before the verb here, and möchte must be in chair 2."],
-          "build": "Ich möchte einen Kaffee **trinken.**"
+          "explain": "At the very end, as an infinitive. Möchten is in chair 2, and the second verb goes to the end of the sentence.",
+          "whyNot": [
+            "That is where the object goes. The second verb must go to the very end.",
+            "",
+            "Wir is the subject, and möchten must stay in chair 2. The infinitive does not move to the front."
+          ],
+          "build": "Wir möchten einen Tisch **reservieren.**"
         },
         {
           "kind": "step",
           "id": "a1-28.think.5",
           "ask": "Look at the whole sentence.",
-          "answer": "The verb möchte and the verb trinken hug the rest of the sentence, like a bracket. You will see the same shape with every modal verb.",
+          "answer": "The verb möchten and the verb reservieren hug the rest of the sentence, like a bracket. You will see the same shape with every modal verb.",
           "why": "This sentence bracket is the same idea you will use again with the Perfekt."
         }
       ],
       "finish": {
-        "de": "Ich möchte einen Kaffee trinken."
+        "de": "Wir möchten einen Tisch reservieren."
       }
     },
     {
@@ -294,10 +298,11 @@
         {
           "kind": "typed",
           "id": "a1-28.q6",
-          "q": "Tell the waiter you'd like to pay.",
-          "accept": ["Ich möchte zahlen, bitte.", "Ich möchte bezahlen, bitte.", "Ich möchte zahlen", "Ich möchte bezahlen"],
-          "why": "Ich möchte zahlen, bitte.",
-          "explain": "Zahlen or bezahlen both mean to pay. In a restaurant you say Ich möchte zahlen, bitte, or simply Zahlen, bitte. Möchte is second and zahlen goes to the end."
+          "q": "Tell the waiter you'd like a table for two.",
+          "gloss": "für zwei Personen = for two people",
+          "accept": ["Ich möchte einen Tisch für zwei Personen, bitte.", "Ich möchte einen Tisch für zwei, bitte.", "Ich hätte gern einen Tisch für zwei Personen.", "Ich hätte gern einen Tisch für zwei."],
+          "why": "Ich möchte einen Tisch für zwei Personen, bitte.",
+          "explain": "Möchten + the object: Ich möchte einen Tisch. Der Tisch is masculine, so ein becomes einen. Für zwei Personen says for how many."
         },
         {
           "kind": "typed",

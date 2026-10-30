@@ -157,28 +157,28 @@
     {
       "id": "a1-37.s.think",
       "type": "walkthrough",
-      "title": "Build: Ich stehe um sieben auf",
-      "goal": "I get up at seven.",
+      "title": "Build: Der Bus fährt um acht ab",
+      "goal": "The bus leaves at eight.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-37.think.1",
           "ask": "Which verb do you need?",
-          "answer": "\"Get up\": aufstehen. It is made of auf (up) and stehen (to stand).",
+          "answer": "\"Leave\" (by vehicle): abfahren. It is made of ab (off) and fahren (to travel).",
           "why": "Some verbs have a prefix that can come off. They are called separable verbs."
         },
         {
           "kind": "step",
           "id": "a1-37.think.2",
           "ask": "Which part stays with the doer?",
-          "answer": "The main part, stehen. It fits ich as usual: stehe, and it takes chair 2.",
+          "answer": "The main part, fahren. The doer is der Bus (it, er), and fahren changes its vowel: er fährt. It takes chair 2.",
           "why": "The verb that changes for the doer always takes chair 2.",
-          "build": "Ich **stehe**"
+          "build": "Der Bus **fährt**"
         },
         {
           "kind": "step",
           "id": "a1-37.think.3",
-          "ask": "What happens to auf?",
+          "ask": "What happens to ab?",
           "answer": "It jumps to the very end of the sentence.",
           "why": "The verb and its prefix hug the rest of the sentence, like the bracket you know from möchten."
         },
@@ -186,27 +186,31 @@
           "kind": "step",
           "id": "a1-37.think.4",
           "ask": "What goes in the middle?",
-          "answer": "The time: um sieben.",
+          "answer": "The time: um acht.",
           "why": "Everything else sits between the two halves.",
-          "build": "Ich stehe **um sieben**"
+          "build": "Der Bus fährt **um acht**"
         },
         {
           "kind": "try",
           "id": "a1-37.think.5",
-          "prompt": "Where does auf go?",
+          "prompt": "Where does ab go?",
           "options": [
-            "Right after stehe",
+            "Right after fährt",
             "At the very end",
-            "Before Ich"
+            "Before Der Bus"
           ],
           "answer": 1,
-          "explain": "At the very end: Ich stehe um sieben auf.",
-          "whyNot": ["Right after stehe is where English puts 'up' ('get up'). German puts the prefix last.","","A prefix never starts a statement. It goes to the end."],
-          "build": "Ich stehe um sieben **auf.**"
+          "explain": "At the very end: Der Bus fährt um acht ab.",
+          "whyNot": [
+            "Then the verb and its prefix would stand together, but a separable prefix jumps to the end.",
+            "",
+            "Der Bus is the subject, and the verb must stay in chair 2. The prefix goes to the end."
+          ],
+          "build": "Der Bus fährt um acht **ab.**"
         }
       ],
       "finish": {
-        "de": "Ich stehe um sieben auf."
+        "de": "Der Bus fährt um acht ab."
       }
     },
     {
@@ -286,10 +290,10 @@
         {
           "kind": "typed",
           "id": "a1-37.q3",
-          "q": "Ask \"Are you coming along?\"",
-          "accept": ["Kommst du mit?"],
-          "why": "Kommst du mit?",
-          "explain": "Mitkommen splits into komm ... mit. In a yes/no question the verb is first and the prefix goes to the end: Kommst du mit? This is a common invitation among friends."
+          "q": "Ask \"Is Jonas coming along?\"",
+          "accept": ["Kommt Jonas mit?"],
+          "why": "Kommt Jonas mit?",
+          "explain": "Mitkommen is separable: kommt stays in chair 1 for a yes/no question and mit goes to the end: Kommt Jonas mit?"
         },
         {
           "kind": "typed",
@@ -318,10 +322,11 @@
         {
           "kind": "typed",
           "id": "a1-37.q7",
-          "q": "Command: \"Close the window!\" (du)",
-          "accept": ["Mach das Fenster zu!"],
-          "why": "Mach das Fenster zu!",
-          "explain": "Zumachen is separable: in the imperative the main part comes first, the prefix last: Mach das Fenster zu! The du-imperative is the stem (mach) with no ending and no du."
+          "q": "Command: \"Open the door!\" (du)",
+          "gloss": "die Tür = door",
+          "accept": ["Mach die Tür auf!"],
+          "why": "Mach die Tür auf!",
+          "explain": "Aufmachen is separable. In a command the verb comes first and the prefix goes to the end: Mach die Tür auf!"
         },
         {
           "kind": "choice",

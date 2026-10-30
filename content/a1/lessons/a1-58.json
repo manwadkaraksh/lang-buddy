@@ -737,23 +737,19 @@
         {
           "kind": "typed",
           "id": "a1-58.q1",
-          "q": "Translate: \"This is Maya speaking.\"",
-          "accept": [
-            "Hier spricht Maya.",
-            "Hier ist Maya."
-          ],
-          "why": "Hier spricht Maya. (or Hier ist Maya.)",
-          "explain": "On the phone Germans introduce themselves with Hier spricht ... or Hier ist ..., not 'This is'. Hier means 'here' in the sense of 'at this end'. You don't say Ich bin Maya as you would in person."
+          "q": "Translate: \"This is Jonas speaking.\"",
+          "accept": ["Hier spricht Jonas.", "Hier ist Jonas."],
+          "why": "Hier spricht Jonas.",
+          "explain": "On the phone Germans say Hier spricht ... or Hier ist ... and not 'This is'."
         },
         {
           "kind": "typed",
           "id": "a1-58.q2",
-          "q": "Translate: \"Could you repeat that, please?\" (formal)",
-          "accept": [
-            "Können Sie das bitte wiederholen?"
-          ],
-          "why": "Können Sie das bitte wiederholen?",
-          "explain": "Können Sie das bitte wiederholen? is the polite way to ask someone to repeat. Wiederholen is inseparable, so it stays whole and goes to the end after the modal. Bitte softens the request."
+          "q": "Translate: \"Could you speak more slowly, please?\" (formal)",
+          "gloss": "langsamer = more slowly",
+          "accept": ["Können Sie bitte langsamer sprechen?"],
+          "why": "Können Sie bitte langsamer sprechen?",
+          "explain": "Können Sie + the infinitive at the end. Langsamer is the comparative of langsam."
         },
         {
           "kind": "typed",
@@ -794,32 +790,27 @@
         {
           "kind": "typed",
           "id": "a1-58.q6",
-          "q": "Translate: \"Can I leave a message?\"",
-          "accept": [
-            "Kann ich eine Nachricht hinterlassen?"
-          ],
-          "why": "Kann ich eine Nachricht hinterlassen?",
-          "explain": "Eine Nachricht hinterlassen means to leave a message. Hinterlassen is inseparable and goes to the end after the modal kann. Die Nachricht is feminine, so eine."
+          "q": "Translate: \"Can I call back later?\"",
+          "gloss": "zurückrufen = to call back; später = later",
+          "accept": ["Kann ich später zurückrufen?"],
+          "why": "Kann ich später zurückrufen?",
+          "explain": "Zurückrufen is separable, and after a modal verb it stays together at the end."
         },
         {
           "kind": "typed",
           "id": "a1-58.q7",
-          "q": "Correct the mistake: Ich rufe dir an.",
-          "accept": [
-            "Ich rufe dich an."
-          ],
-          "why": "Ich rufe dich an. Accusative, not dative.",
-          "explain": "Anrufen takes the accusative, so dich. Dir is the dative, and it would be used with verbs like helfen. A good test is to ask 'who is called?': that is the direct object."
+          "q": "Correct the mistake: Ich besuche dir morgen.",
+          "accept": ["Ich besuche dich morgen."],
+          "why": "Ich besuche dich morgen.",
+          "explain": "Besuchen takes the accusative, not the dative: dich."
         },
         {
           "kind": "typed",
           "id": "a1-58.q8",
-          "q": "Perfekt: Ich rufe Herrn Becker an. → Ich habe ...",
-          "accept": [
-            "Ich habe Herrn Becker angerufen."
-          ],
-          "why": "Ich habe Herrn Becker angerufen. Separable: ge- in the middle.",
-          "explain": "Anrufen is separable and strong. The Perfekt has ge- in the middle: an + ge + rufen = angerufen. Herr is a noun that adds -n in every case except the nominative singular, so the accusative is Herrn."
+          "q": "Perfekt: Ich rufe meine Mutter an. → Ich habe ...",
+          "accept": ["Ich habe meine Mutter angerufen."],
+          "why": "Ich habe meine Mutter angerufen.",
+          "explain": "Anrufen is separable, so the ge- goes in the middle: angerufen."
         }
       ]
     }

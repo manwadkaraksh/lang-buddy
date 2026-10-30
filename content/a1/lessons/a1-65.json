@@ -748,33 +748,28 @@
         {
           "kind": "typed",
           "id": "a1-65.q4",
-          "q": "Perfekt: Ich steige in Kassel um. → Ich ...",
-          "accept": [
-            "Ich bin in Kassel umgestiegen."
-          ],
-          "why": "Ich bin in Kassel umgestiegen. sein + ge- in the middle.",
-          "explain": "Umsteigen is a movement verb, so the Perfekt uses sein: Ich bin in Kassel umgestiegen. It is separable, so ge- goes in the middle: um + ge + stiegen."
+          "q": "Perfekt: Ich fahre nach Köln. → Ich ...",
+          "accept": ["Ich bin nach Köln gefahren."],
+          "why": "Ich bin nach Köln gefahren.",
+          "explain": "Fahren is a verb of movement, so the helper is sein: Ich bin gefahren."
         },
         {
           "kind": "typed",
           "id": "a1-65.q5",
-          "q": "Translate: \"Which platform does the train leave from?\"",
-          "accept": [
-            "Von welchem Gleis fährt der Zug ab?",
-            "Von welchem Gleis fährt der Zug?"
-          ],
-          "why": "Von welchem Gleis fährt der Zug (ab)? von + dative → welchem.",
-          "explain": "Von takes the dative, and das Gleis is neuter, so von welchem Gleis. Abfahren splits, and ab goes to the end. Gleis means platform or track."
+          "q": "Translate: \"Which platform does the train arrive at?\"",
+          "gloss": "das Gleis = platform",
+          "accept": ["Auf welchem Gleis kommt der Zug an?"],
+          "why": "Auf welchem Gleis kommt der Zug an?",
+          "explain": "Auf takes the dative here, answering 'where': auf welchem Gleis. Ankommen is separable."
         },
         {
           "kind": "typed",
           "id": "a1-65.q6",
-          "q": "Translate: \"Is this seat free?\"",
-          "accept": [
-            "Ist dieser Platz frei?"
-          ],
-          "why": "Ist dieser Platz frei?",
-          "explain": "Dieser Platz uses masculine nominative dies- + -er. Frei means free (not taken). You can also ask Ist hier noch frei?"
+          "q": "Translate: \"Is this seat reserved?\"",
+          "gloss": "reserviert = reserved",
+          "accept": ["Ist dieser Platz reserviert?"],
+          "why": "Ist dieser Platz reserviert?",
+          "explain": "Dieser Platz is masculine, so dieser. Reserviert is the participle used as an adjective."
         },
         {
           "kind": "choice",
@@ -792,12 +787,10 @@
         {
           "kind": "typed",
           "id": "a1-65.q8",
-          "q": "Translate: \"I've missed my connection.\"",
-          "accept": [
-            "Ich habe meinen Anschluss verpasst."
-          ],
-          "why": "Ich habe meinen Anschluss verpasst. verpassen is inseparable, no ge-.",
-          "explain": "Verpassen means to miss (a train or an event). It is inseparable, so the Perfekt has no ge-: verpasst. Der Anschluss is masculine, so meinen Anschluss in the accusative."
+          "q": "Translate: \"I've missed my train.\"",
+          "accept": ["Ich habe meinen Zug verpasst."],
+          "why": "Ich habe meinen Zug verpasst.",
+          "explain": "Verpassen has no ge-. Der Zug is masculine accusative, so meinen."
         }
       ]
     }

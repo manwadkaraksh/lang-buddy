@@ -277,10 +277,11 @@
         {
           "kind": "typed",
           "id": "a1-15.q7",
-          "q": "How do you say \"I don't know\"?",
-          "accept": ["Ich weiß nicht."],
-          "why": "Ich weiß nicht.",
-          "explain": "Wissen is irregular in the singular: ich weiß, du weißt, er weiß. The ß is used because the vowel is long. Use Ich weiß nicht for 'I don't know'; kennen is for people and places."
+          "q": "Translate: \"He doesn't know.\"",
+          "gloss": "wissen = to know (a fact)",
+          "accept": ["Er weiß nicht."],
+          "why": "Er weiß nicht.",
+          "explain": "Wissen is irregular: ich weiß, du weißt, er weiß. The er form has no -t at the end."
         },
         {
           "kind": "typed",

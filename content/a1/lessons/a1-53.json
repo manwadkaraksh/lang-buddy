@@ -534,12 +534,11 @@
         {
           "kind": "typed",
           "id": "a1-53.q4",
-          "q": "___ Schuhe kaufst du? (plural)",
-          "accept": [
-            "Welche"
-          ],
-          "why": "Welche. Plural.",
-          "explain": "In the plural all genders use welche, as they all use die: Welche Schuhe kaufst du? The plural is the easiest case, since there's only one form."
+          "q": "___ Äpfel kaufst du? (plural)",
+          "gloss": "der Apfel (plural Äpfel) = apple",
+          "accept": ["Welche"],
+          "why": "Welche.",
+          "explain": "In the plural welche works for every gender: Welche Äpfel? The accusative plural is the same as the nominative."
         },
         {
           "kind": "typed",
@@ -565,13 +564,11 @@
         {
           "kind": "typed",
           "id": "a1-53.q7",
-          "q": "Translate: \"What size do you take?\" (die Größe)",
-          "accept": [
-            "Welche Größe haben Sie?",
-            "Welche Größe hast du?"
-          ],
-          "why": "Welche Größe haben Sie? (or Welche Größe hast du?)",
-          "explain": "Welche Größe asks which size you take. Größe is feminine, so welche. You answer with just the number or letter: Größe 38 or M."
+          "q": "Translate: \"Which colour do you take?\" (die Farbe)",
+          "gloss": "nehmen = to take",
+          "accept": ["Welche Farbe nehmen Sie?", "Welche Farbe nimmst du?"],
+          "why": "Welche Farbe nehmen Sie?",
+          "explain": "Die Farbe is feminine and the object, so welche. Nehmen changes its vowel for du: nimmst. The English does not say if it is du or Sie, so both are right."
         },
         {
           "kind": "choice",

@@ -131,43 +131,47 @@
     {
       "id": "a1-41.s.think",
       "type": "walkthrough",
-      "title": "Build: Gestern war ich krank",
-      "goal": "Yesterday I was ill.",
+      "title": "Build: Gestern hatte ich Besuch",
+      "goal": "Yesterday I had company.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-41.think.1",
           "ask": "Which verb do you need?",
-          "answer": "\"Was\": the past of sein (to be). For this verb German uses a short past, war, and not the longer Perfekt.",
+          "answer": "\"Had\": the past of haben (to have). For this verb German uses a short past, hatte, and not the longer Perfekt.",
           "why": "For sein and haben, Germans nearly always use the short form."
         },
         {
           "kind": "step",
           "id": "a1-41.think.2",
           "ask": "Which form fits ich?",
-          "answer": "war. (er, sie and es use war too.)",
+          "answer": "hatte. (er, sie and es use hatte too.)",
           "why": "ich and er / sie / es look identical in the past: there is no -t ending."
         },
         {
           "kind": "try",
           "id": "a1-41.think.3",
-          "prompt": "What is the past of du bist?",
+          "prompt": "What is the past of du hast?",
           "options": [
-            "warst",
-            "wart",
-            "waren"
+            "hattest",
+            "hattet",
+            "hatten"
           ],
           "answer": 0,
-          "explain": "warst. du adds -st: du warst. (ihr adds -t: ihr wart.)",
-          "whyNot": ["","wart is the ihr form: ihr wart.","waren is the wir and sie/Sie form."]
+          "explain": "hattest. du adds -st: du hattest. (ihr adds -t: ihr hattet.)",
+          "whyNot": [
+            "",
+            "hattet is the form for ihr, not du.",
+            "hatten is the form for wir and sie (they), not du."
+          ]
         },
         {
           "kind": "step",
           "id": "a1-41.think.4",
           "ask": "Start the sentence.",
-          "answer": "Gestern takes chair 1, and war takes chair 2 straight away.",
+          "answer": "Gestern takes chair 1, and hatte takes chair 2 straight away.",
           "why": "The verb stays in chair 2, as always.",
-          "build": "**Gestern war**"
+          "build": "**Gestern hatte**"
         },
         {
           "kind": "step",
@@ -175,19 +179,19 @@
           "ask": "Where does ich go?",
           "answer": "Behind the verb.",
           "why": "When something else takes chair 1, the doer steps back.",
-          "build": "Gestern war **ich**"
+          "build": "Gestern hatte **ich**"
         },
         {
           "kind": "step",
           "id": "a1-41.think.6",
-          "ask": "How were you?",
-          "answer": "krank, ill.",
-          "why": "A describing word after war does not change.",
-          "build": "Gestern war ich **krank.**"
+          "ask": "What did you have?",
+          "answer": "Besuch, visitors or company. Like Hunger, it needs no article.",
+          "why": "The thing you had follows the doer.",
+          "build": "Gestern hatte ich **Besuch.**"
         }
       ],
       "finish": {
-        "de": "Gestern war ich krank."
+        "de": "Gestern hatte ich Besuch."
       }
     },
     {
@@ -275,26 +279,28 @@
         {
           "kind": "typed",
           "id": "a1-41.q4",
-          "q": "___ ihr (you all) Hunger? (haben)",
+          "q": "___ ihr (you all) Zeit? (haben)",
           "accept": ["Hattet"],
-          "why": "Hattet. ihr adds -t; a question, so the verb is first.",
-          "explain": "Hattet is the ihr form: hatte + t. A question starts with the verb, so Hattet ihr Hunger? Note the two t's at the end."
+          "why": "Hattet.",
+          "explain": "Ihr adds -t to the past stem: ihr hattet. A question starts with the verb."
         },
         {
           "kind": "typed",
           "id": "a1-41.q5",
-          "q": "Translate: \"How was the party?\"",
-          "accept": ["Wie war die Party?"],
-          "why": "Wie war die Party? die Party is singular, so war.",
-          "explain": "Die Party is singular, so the verb is war (not waren). Wie war ...? is the question for asking how something was, the same for events and films."
+          "q": "Translate: \"How was the concert?\"",
+          "gloss": "das Konzert = concert",
+          "accept": ["Wie war das Konzert?"],
+          "why": "Wie war das Konzert?",
+          "explain": "War is the past of sein. Das Konzert is neuter, so das. A W-question puts the verb second."
         },
         {
           "kind": "typed",
           "id": "a1-41.q6",
-          "q": "Translate: \"I was scared.\" (use haben)",
-          "accept": ["Ich hatte Angst."],
-          "why": "Ich hatte Angst. German has fear.",
-          "explain": "German says 'I had fear': Ich hatte Angst. This is the same pattern as Ich habe Hunger in the present. Use hatte to put the phrase in the past."
+          "q": "Translate: \"I was thirsty.\" (use haben)",
+          "gloss": "der Durst = thirst",
+          "accept": ["Ich hatte Durst."],
+          "why": "Ich hatte Durst.",
+          "explain": "German says 'I had thirst': Ich hatte Durst, just as in the present, Ich habe Durst."
         },
         {
           "kind": "order",
@@ -308,10 +314,11 @@
         {
           "kind": "typed",
           "id": "a1-41.q8",
-          "q": "Correct the mistake: Er hattet Kopfschmerzen.",
-          "accept": ["Er hatte Kopfschmerzen."],
-          "why": "Er hatte Kopfschmerzen. -et is the ihr ending; er has no ending in the past.",
-          "explain": "In the simple past, er has no ending: er hatte. The -t of hattet belongs to ihr. Kopfschmerzen is a plural noun (headache), so there is no article."
+          "q": "Correct the mistake: Maya hattet Fieber.",
+          "gloss": "das Fieber = fever",
+          "accept": ["Maya hatte Fieber."],
+          "why": "Maya hatte Fieber.",
+          "explain": "Only ihr takes -t in the past. Er, sie and es use hatte."
         }
       ]
     }

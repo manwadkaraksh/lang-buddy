@@ -569,62 +569,66 @@
     {
       "id": "a1-46.s.think",
       "type": "walkthrough",
-      "title": "Build: Gestern habe ich eingekauft",
-      "goal": "Yesterday I did the shopping.",
+      "title": "Build: Gestern habe ich die Tür zugemacht",
+      "goal": "Yesterday I closed the door.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-46.think.1",
           "ask": "Which verb do you need?",
-          "answer": "\"Do the shopping\": einkaufen. It is made of ein + kaufen, so it is a separable verb.",
-          "why": "A separable verb's prefix carries the stress: EIN-kaufen."
+          "answer": "\"Close\": zumachen. It is made of zu + machen, so it is a separable verb.",
+          "why": "A separable verb's prefix carries the stress: ZU-machen."
         },
         {
           "kind": "step",
           "id": "a1-46.think.2",
           "ask": "Start the sentence with the helper.",
-          "answer": "Gestern is chair 1, habe is chair 2, and ich goes behind it.",
+          "answer": "Gestern is chair 1, habe is chair 2, and ich goes behind it. Then what you closed: die Tür.",
           "why": "You know this part from the Perfekt: the helper takes chair 2.",
-          "build": "**Gestern habe ich**"
+          "build": "Gestern habe ich **die Tür**"
         },
         {
           "kind": "step",
           "id": "a1-46.think.3",
           "ask": "Where does ge- go?",
-          "answer": "Between the prefix and the verb: ein + ge + kauft. Think of ge- as the filling of a sandwich.",
+          "answer": "Between the prefix and the verb: zu + ge + macht. Think of ge- as the filling of a sandwich.",
           "why": "The stressed prefix stays at the front, so ge- goes right after it."
         },
         {
           "kind": "step",
           "id": "a1-46.think.4",
           "ask": "Put the participle together.",
-          "answer": "The verb part kaufen is regular: kauf + t. With the prefix and the ge- in the middle it is eingekauft. It goes to the very end.",
+          "answer": "The verb part machen is regular: mach + t. With the prefix and the ge- in the middle it is zugemacht. It goes to the very end.",
           "why": "The same bracket as before: helper in chair 2, participle at the end.",
-          "build": "Gestern habe ich **eingekauft.**"
+          "build": "Gestern habe ich die Tür **zugemacht.**"
         },
         {
           "kind": "try",
           "id": "a1-46.think.5",
-          "prompt": "What is the participle of anrufen (to call)?",
+          "prompt": "What is the participle of aufmachen (to open)?",
           "options": [
-            "geanrufen",
-            "angerufen",
-            "angeruft"
+            "geaufmacht",
+            "aufgemacht",
+            "aufmacht"
           ],
           "answer": 1,
-          "explain": "angerufen. The prefix an- stays in front, ge- goes in the middle, and rufen is a strong verb, so it ends in -en.",
-          "whyNot": ["geanrufen puts ge- in front. With a separable verb, ge- goes between the prefix and the stem.","","angeruft treats rufen as a regular verb with -t, but rufen is strong and ends in -en."]
+          "explain": "aufgemacht. The prefix auf- stays in front, ge- goes in the middle, and machen is regular, so it ends in -t.",
+          "whyNot": [
+            "ge- goes in the middle of a separable verb, not in front of the prefix.",
+            "",
+            "aufmacht is the present tense (er macht auf). The participle needs ge-."
+          ]
         },
         {
           "kind": "step",
           "id": "a1-46.think.6",
-          "ask": "What about a verb with a glue prefix, like bezahlen?",
-          "answer": "There is no ge- at all: bezahlt. be- is a glue prefix, and it never separates.",
+          "ask": "What about a verb with a glue prefix, like besichtigen?",
+          "answer": "There is no ge- at all: besichtigt. be- is a glue prefix, and it never separates.",
           "why": "Only verbs whose first syllable is stressed get a ge-."
         }
       ],
       "finish": {
-        "de": "Gestern habe ich eingekauft."
+        "de": "Gestern habe ich die Tür zugemacht."
       }
     },
     {
@@ -805,22 +809,19 @@
         {
           "kind": "typed",
           "id": "a1-46.q5",
-          "q": "Correct the mistake: Ich habe die Rechnung gebezahlt.",
-          "accept": [
-            "Ich habe die Rechnung bezahlt."
-          ],
-          "why": "Ich habe die Rechnung bezahlt. be- is a glue prefix.",
-          "explain": "Bezahlen starts with the inseparable prefix be-, so it never takes ge-: Ich habe bezahlt. The participle is bezahlt, not gebezahlt. This applies to all verbs with be-."
+          "q": "Correct the mistake: Wir haben die Stadt gebesichtigt.",
+          "gloss": "besichtigen = to visit (a sight)",
+          "accept": ["Wir haben die Stadt besichtigt."],
+          "why": "Wir haben die Stadt besichtigt.",
+          "explain": "Verbs starting with be- are inseparable and take no ge-: besichtigt."
         },
         {
           "kind": "typed",
           "id": "a1-46.q6",
-          "q": "Translate: \"I didn't understand that.\"",
-          "accept": [
-            "Ich habe das nicht verstanden."
-          ],
-          "why": "Ich habe das nicht verstanden.",
-          "explain": "Verstehen is inseparable and strong, so the participle is verstanden, with no ge-. Nicht goes before the participle: Ich habe das nicht verstanden."
+          "q": "Translate: \"We didn't understand him.\"",
+          "accept": ["Wir haben ihn nicht verstanden."],
+          "why": "Wir haben ihn nicht verstanden.",
+          "explain": "Verstehen starts with ver-, so there is no ge-: verstanden. Nicht goes before the participle."
         },
         {
           "kind": "typed",
@@ -835,12 +836,10 @@
         {
           "kind": "typed",
           "id": "a1-46.q8",
-          "q": "Translate: \"I went shopping.\" (einkaufen)",
-          "accept": [
-            "Ich habe eingekauft."
-          ],
-          "why": "Ich habe eingekauft. The ge- sits in the middle.",
-          "explain": "Einkaufen is separable and regular, so the participle is ein + ge + kauf + t = eingekauft. It takes haben because there is no movement or change of state: Ich habe eingekauft."
+          "q": "Translate: \"I called my mother.\" (anrufen)",
+          "accept": ["Ich habe meine Mutter angerufen."],
+          "why": "Ich habe meine Mutter angerufen.",
+          "explain": "Anrufen is separable, so the ge- goes in the middle: angerufen. The object is feminine accusative, so meine stays meine."
         }
       ]
     }

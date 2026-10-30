@@ -623,12 +623,10 @@
         {
           "kind": "typed",
           "id": "a1-52.q3",
-          "q": "Translate: \"How do you like Berlin?\" (du)",
-          "accept": [
-            "Wie gefällt dir Berlin?"
-          ],
-          "why": "Wie gefällt dir Berlin?",
-          "explain": "Wie gefällt dir Berlin? asks for an opinion. Dir is the dative of du, and Berlin is the subject. The formal version is Wie gefällt Ihnen Berlin?"
+          "q": "Translate: \"How do you like the film?\" (du)",
+          "accept": ["Wie gefällt dir der Film?"],
+          "why": "Wie gefällt dir der Film?",
+          "explain": "Gefallen takes the dative: dir. The thing you like (der Film) is the subject, so it stays der."
         },
         {
           "kind": "typed",
@@ -643,12 +641,10 @@
         {
           "kind": "typed",
           "id": "a1-52.q5",
-          "q": "Translate: \"I like swimming.\" (gern)",
-          "accept": [
-            "Ich schwimme gern."
-          ],
-          "why": "Ich schwimme gern. gern for activities.",
-          "explain": "Gern after a verb says you like doing it: Ich schwimme gern. It works for activities, not for objects. For objects use mögen or gefallen. The opposite is nicht gern."
+          "q": "Translate: \"I like cooking.\" (gern)",
+          "accept": ["Ich koche gern."],
+          "why": "Ich koche gern.",
+          "explain": "Gern after the verb says you like doing it: Ich koche gern."
         },
         {
           "kind": "typed",
@@ -673,13 +669,10 @@
         {
           "kind": "typed",
           "id": "a1-52.q8",
-          "q": "Translate: \"I prefer tea.\" (lieber)",
-          "accept": [
-            "Ich trinke lieber Tee.",
-            "Tee trinke ich lieber."
-          ],
-          "why": "Ich trinke lieber Tee.",
-          "explain": "Lieber is the comparative of gern and means 'rather' or 'prefer'. It goes after the verb: Ich trinke lieber Tee. Am liebsten says what you like most of all."
+          "q": "Translate: \"I prefer coffee.\" (lieber)",
+          "accept": ["Ich trinke lieber Kaffee.", "Kaffee trinke ich lieber."],
+          "why": "Ich trinke lieber Kaffee.",
+          "explain": "Lieber after the verb says you prefer it. Both orders keep the verb in chair 2."
         }
       ]
     }

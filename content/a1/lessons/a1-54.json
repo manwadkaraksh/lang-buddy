@@ -571,22 +571,19 @@
         {
           "kind": "typed",
           "id": "a1-54.q2",
-          "q": "Ich nehme ___ Spiegel. (der Spiegel, accusative)",
-          "accept": [
-            "diesen"
-          ],
-          "why": "diesen. Masculine accusative: den → diesen.",
-          "explain": "Masculine accusative takes -en: den becomes diesen. Ich nehme diesen Spiegel. Only the masculine changes, so feminine, neuter and plural stay the same."
+          "q": "Ich kaufe ___ Tisch. (der Tisch, accusative)",
+          "accept": ["diesen"],
+          "why": "diesen.",
+          "explain": "Dies- works like der: in the masculine accusative it takes -en: diesen Tisch."
         },
         {
           "kind": "typed",
           "id": "a1-54.q3",
-          "q": "___ Bild ist von meiner Oma. (das Bild)",
-          "accept": [
-            "Dieses"
-          ],
-          "why": "Dieses. Neuter.",
-          "explain": "Das Bild is neuter, so the nominative is dieses, like das. The ending -es is the clue for neuter."
+          "q": "___ Foto ist schön. (das Foto)",
+          "gloss": "das Foto = photo",
+          "accept": ["Dieses"],
+          "why": "Dieses.",
+          "explain": "Das Foto is neuter, so dies- ends in -es: dieses Foto."
         },
         {
           "kind": "typed",
@@ -632,15 +629,10 @@
         {
           "kind": "typed",
           "id": "a1-54.q8",
-          "q": "Translate (casual spoken): \"How much is this one?\" (die Jacke)",
-          "accept": [
-            "Was kostet die hier?",
-            "Was kostet die?",
-            "Was kostet diese hier?",
-            "Was kostet diese?"
-          ],
+          "q": "Translate (casual spoken): \"How much is this one?\" (die Tasche)",
+          "accept": ["Was kostet die hier?", "Was kostet die?", "Was kostet diese hier?", "Was kostet diese?"],
           "why": "Was kostet die hier?",
-          "explain": "In casual speech people often use the article die as a pronoun meaning 'this one': Was kostet die hier? Die Jacke is feminine. Hier points at the item. This is very common in shops."
+          "explain": "In spoken German die can replace diese: Was kostet die hier? Both mean 'this one'."
         }
       ]
     }

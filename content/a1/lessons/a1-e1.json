@@ -211,10 +211,10 @@
         {
           "kind": "typed",
           "id": "a1-e1.q1",
-          "q": "How do you say \"by tram\"?",
-          "accept": ["mit der Tram", "mit der Straßenbahn"],
-          "why": "mit der Tram (or mit der Straßenbahn).",
-          "explain": "Mit takes the dative, so die Tram becomes mit der Tram. Tram and Straßenbahn mean the same. For bus you say mit dem Bus, because Bus is masculine."
+          "q": "How do you say \"by bus\"?",
+          "accept": ["mit dem Bus"],
+          "why": "mit dem Bus",
+          "explain": "Mit takes the dative. Der Bus is masculine, so dem: mit dem Bus."
         },
         {
           "kind": "choice",
@@ -229,10 +229,11 @@
         {
           "kind": "typed",
           "id": "a1-e1.q3",
-          "q": "Ask \"Where do I have to get off?\"",
-          "accept": ["Wo muss ich aussteigen?"],
-          "why": "Wo muss ich aussteigen?",
-          "explain": "Aussteigen means to get off. With the modal muss the verb stays whole and goes to the end: Wo muss ich aussteigen? The opposite is einsteigen (get on)."
+          "q": "Ask \"Where do I have to buy a ticket?\"",
+          "gloss": "die Fahrkarte = ticket; kaufen = to buy",
+          "accept": ["Wo muss ich eine Fahrkarte kaufen?", "Wo muss ich ein Ticket kaufen?"],
+          "why": "Wo muss ich eine Fahrkarte kaufen?",
+          "explain": "Müssen takes the second verb at the end: Wo muss ich eine Fahrkarte kaufen? Die Fahrkarte is feminine, so eine."
         },
         {
           "kind": "choice",
@@ -265,10 +266,11 @@
         {
           "kind": "typed",
           "id": "a1-e1.q7",
-          "q": "Ask \"Does this bus go to the airport?\"",
-          "accept": ["Fährt dieser Bus zum Flughafen?"],
-          "why": "Fährt dieser Bus zum Flughafen?",
-          "explain": "A yes/no question starts with the verb: Fährt dieser Bus ...? Fahren changes a to ä for er/sie/es. Zu + dem contracts to zum: zum Flughafen. Der Flughafen is masculine."
+          "q": "Ask \"Does this tram go to the station?\"",
+          "gloss": "diese = this (feminine)",
+          "accept": ["Fährt diese Straßenbahn zum Bahnhof?", "Fährt diese Tram zum Bahnhof?"],
+          "why": "Fährt diese Straßenbahn zum Bahnhof?",
+          "explain": "Zum is zu + dem, and der Bahnhof is masculine. Diese is 'this' for a feminine noun: diese Straßenbahn."
         },
         {
           "kind": "choice",

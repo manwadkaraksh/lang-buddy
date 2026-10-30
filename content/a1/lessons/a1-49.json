@@ -621,12 +621,11 @@
         {
           "kind": "typed",
           "id": "a1-49.q2",
-          "q": "Translate: \"It's sunny and warm.\"",
-          "accept": [
-            "Es ist sonnig und warm."
-          ],
-          "why": "Es ist sonnig und warm.",
-          "explain": "After sein, weather adjectives stay plain: Es ist sonnig und warm. Both adjectives are linked by und. Sonnig comes from die Sonne."
+          "q": "Translate: \"It's cloudy and windy.\"",
+          "gloss": "bewölkt = cloudy; windig = windy",
+          "accept": ["Es ist bewölkt und windig."],
+          "why": "Es ist bewölkt und windig.",
+          "explain": "German weather sentences use es: Es ist bewölkt. Adjectives after ist take no ending."
         },
         {
           "kind": "typed",
@@ -661,12 +660,11 @@
         {
           "kind": "typed",
           "id": "a1-49.q6",
-          "q": "Translate: \"I'm cold.\"",
-          "accept": [
-            "Mir ist kalt."
-          ],
-          "why": "Mir ist kalt. A dative feeling, not ich bin kalt.",
-          "explain": "A feeling of temperature uses the dative: Mir ist kalt, 'to me is cold'. Ich bin kalt would mean you are a cold person, which is not what you want to say."
+          "q": "Translate: \"I'm hot.\"",
+          "gloss": "heiß = hot",
+          "accept": ["Mir ist heiß."],
+          "why": "Mir ist heiß.",
+          "explain": "German says 'to me is hot': Mir ist heiß. The person is in the dative."
         },
         {
           "kind": "choice",
@@ -686,12 +684,10 @@
         {
           "kind": "typed",
           "id": "a1-49.q8",
-          "q": "Translate: \"What's the weather like?\"",
-          "accept": [
-            "Wie ist das Wetter?"
-          ],
-          "why": "Wie ist das Wetter?",
-          "explain": "Wie ist das Wetter? is the standard question. Das Wetter is neuter. You can also ask Wie wird das Wetter morgen? to ask about tomorrow."
+          "q": "Translate: \"What's the weather like in Berlin?\"",
+          "accept": ["Wie ist das Wetter in Berlin?"],
+          "why": "Wie ist das Wetter in Berlin?",
+          "explain": "Wie asks how something is. Das Wetter is neuter, so das. In Berlin says where."
         }
       ]
     }

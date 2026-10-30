@@ -564,13 +564,10 @@
         {
           "kind": "typed",
           "id": "a1-60.q1",
-          "q": "Formal greeting when you don't know the name?",
-          "accept": [
-            "Sehr geehrte Damen und Herren,",
-            "Sehr geehrte Damen und Herren"
-          ],
-          "why": "Sehr geehrte Damen und Herren,",
-          "explain": "When you don't know who will read the letter, use Sehr geehrte Damen und Herren, followed by a comma. It is the standard formal opening and addresses everyone."
+          "q": "Formal closing for a letter?",
+          "accept": ["Mit freundlichen Grüßen"],
+          "why": "Mit freundlichen Grüßen",
+          "explain": "Mit freundlichen Grüßen is the standard formal closing. There is no comma after it in a formal letter."
         },
         {
           "kind": "typed",
@@ -585,12 +582,11 @@
         {
           "kind": "typed",
           "id": "a1-60.q3",
-          "q": "Translate: \"I'd like to reserve a single room.\"",
-          "accept": [
-            "Ich möchte ein Einzelzimmer reservieren."
-          ],
-          "why": "Ich möchte ein Einzelzimmer reservieren.",
-          "explain": "Reservieren is the infinitive, at the end after möchte. Ein Einzelzimmer is neuter. A double room is ein Doppelzimmer. Einzelzimmer is a compound of einzeln (single) and Zimmer."
+          "q": "Translate: \"I'd like to reserve a double room.\"",
+          "gloss": "das Doppelzimmer = double room",
+          "accept": ["Ich möchte ein Doppelzimmer reservieren."],
+          "why": "Ich möchte ein Doppelzimmer reservieren.",
+          "explain": "Möchte + the infinitive at the end. Das Doppelzimmer is neuter, so ein."
         },
         {
           "kind": "typed",
@@ -616,23 +612,19 @@
         {
           "kind": "typed",
           "id": "a1-60.q6",
-          "q": "Translate: \"Is breakfast included?\"",
-          "accept": [
-            "Ist das Frühstück inbegriffen?",
-            "Ist das Frühstück im Preis inbegriffen?"
-          ],
-          "why": "Ist das Frühstück inbegriffen? (or ... im Preis inbegriffen?)",
-          "explain": "Inbegriffen means 'included'. Ist das Frühstück inbegriffen? is a key question when you book. Das Frühstück is neuter. You can add im Preis for 'in the price'."
+          "q": "Translate: \"Is parking included?\"",
+          "gloss": "der Parkplatz = parking space",
+          "accept": ["Ist der Parkplatz inbegriffen?", "Ist der Parkplatz im Preis inbegriffen?"],
+          "why": "Ist der Parkplatz inbegriffen?",
+          "explain": "Inbegriffen means included. Der Parkplatz is masculine."
         },
         {
           "kind": "typed",
           "id": "a1-60.q7",
-          "q": "Correct: Sehr geehrte Damen und Herren, Ich möchte ein Zimmer.",
-          "accept": [
-            "Sehr geehrte Damen und Herren, ich möchte ein Zimmer."
-          ],
-          "why": "Sehr geehrte Damen und Herren, ich möchte ein Zimmer. A small letter after the comma.",
-          "explain": "After the comma that follows the greeting, a new sentence starts with a small letter, unless it begins with a noun. So Sehr geehrte Damen und Herren, ich möchte ... with ich in lower case."
+          "q": "Correct: Sehr geehrter Herr Becker, Ich bitte um eine Antwort.",
+          "accept": ["Sehr geehrter Herr Becker, ich bitte um eine Antwort."],
+          "why": "Sehr geehrter Herr Becker, ich bitte um eine Antwort.",
+          "explain": "After the comma in a German letter the text continues with a small letter, unless the word is a noun."
         },
         {
           "kind": "choice",

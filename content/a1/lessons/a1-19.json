@@ -391,14 +391,14 @@
     {
       "id": "a1-19.s.think",
       "type": "walkthrough",
-      "title": "Build: Die Zeitung ist alt",
-      "goal": "The newspaper is old.",
+      "title": "Build: Die Rechnung ist teuer",
+      "goal": "The bill is expensive.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-19.think.1",
           "ask": "What is the noun?",
-          "answer": "\"Newspaper\": Zeitung. You never learn a noun without its article, so you need to find out whether it is der, die or das.",
+          "answer": "\"Bill\": Rechnung. You never learn a noun without its article, so you need to find out whether it is der, die or das.",
           "why": "In German the article is part of the word."
         },
         {
@@ -418,9 +418,13 @@
             "das"
           ],
           "answer": 1,
-          "explain": "die. Every -ung word is die: die Zeitung, die Wohnung.",
-          "whyNot": ["der is for masculine nouns, and no -ung word is masculine.","","das is for neuter nouns, and no -ung word is neuter."],
-          "build": "**Die** Zeitung"
+          "explain": "die. Every -ung word is die: die Rechnung, die Zeitung.",
+          "whyNot": [
+            "der goes with masculine words, and -ung is never masculine.",
+            "",
+            "das goes with neuter words, and -ung is never neuter."
+          ],
+          "build": "**Die** Rechnung"
         },
         {
           "kind": "step",
@@ -428,26 +432,26 @@
           "ask": "Now add the verb.",
           "answer": "ist. With one thing, \"is\" is ist.",
           "why": "You know it from Lesson 12: sein, es ist.",
-          "build": "Die Zeitung **ist**"
+          "build": "Die Rechnung **ist**"
         },
         {
           "kind": "step",
           "id": "a1-19.think.5",
           "ask": "Say what you think of it.",
-          "answer": "alt, old.",
+          "answer": "teuer, expensive.",
           "why": "A describing word after ist does not change.",
-          "build": "Die Zeitung ist **alt.**"
+          "build": "Die Rechnung ist **teuer.**"
         },
         {
           "kind": "step",
           "id": "a1-19.think.6",
           "ask": "Check it: what would you say instead of the noun?",
-          "answer": "A die word is replaced by sie: Sie ist alt. The article and the pronoun go together: der goes with er, die with sie, das with es.",
+          "answer": "A die word is replaced by sie: Sie ist teuer. The article and the pronoun go together: der goes with er, die with sie, das with es.",
           "why": "This is why the gender matters: it shows up again in the next sentence."
         }
       ],
       "finish": {
-        "de": "Die Zeitung ist alt."
+        "de": "Die Rechnung ist teuer."
       }
     },
     {
@@ -587,44 +591,31 @@
         {
           "kind": "choice",
           "id": "a1-19.q1",
-          "q": "___ Wohnung",
-          "options": [
-            "der",
-            "die",
-            "das"
-          ],
-          "answer": 1,
-          "why": "die. -ung is always die.",
-          "explain": "Nouns ending in -ung are always feminine: die Wohnung, die Zeitung, die Rechnung. Other endings that are always die: -heit, -keit, -schaft, -tät, -tion.",
-          "whyNot": ["Der is for masculine nouns, and -ung is never masculine.","","Das is for neuter nouns. -ung nouns are never neuter."]
+          "q": "___ Garten",
+          "options": ["der", "die", "das"],
+          "answer": 0,
+          "why": "der.",
+          "explain": "Garten is masculine: der Garten. Most nouns have no reliable rule, so learn each noun with its article."
         },
         {
           "kind": "choice",
           "id": "a1-19.q2",
-          "q": "___ Brötchen",
-          "options": [
-            "der",
-            "die",
-            "das"
-          ],
+          "q": "___ Hündchen (small dog)",
+          "gloss": "das Hündchen = little dog",
+          "options": ["der", "die", "das"],
           "answer": 2,
-          "why": "das. -chen is always das.",
-          "explain": "The ending -chen makes a small version of a noun, and it is always neuter: das Brötchen, das Mädchen, das Häuschen. Das Mädchen is neuter even though it means 'girl'.",
-          "whyNot": ["Der is masculine. -chen words are always neuter.","Die is feminine. A word with -chen is always neuter.",""]
+          "why": "das.",
+          "explain": "Words ending in -chen are always neuter: das Hündchen. The ending makes a small version of Hund (der Hund), but the article changes to das."
         },
         {
           "kind": "choice",
           "id": "a1-19.q3",
-          "q": "___ Lehrer",
-          "options": [
-            "der",
-            "die",
-            "das"
-          ],
+          "q": "___ Pilot",
+          "gloss": "der Pilot = pilot",
+          "options": ["der", "die", "das"],
           "answer": 0,
-          "why": "der. -er for a person who does a job.",
-          "explain": "Nouns that name a person who does a job with -er are masculine: der Lehrer, der Fahrer, der Bäcker. The feminine adds -in: die Lehrerin. Not every noun with -er is masculine, but jobs are.",
-          "whyNot": ["","Die Lehrerin is the feminine form (with -in). Plain Lehrer is masculine.","Das is neuter, and a job with -er is not."]
+          "why": "der.",
+          "explain": "Male people and their jobs are usually der: der Pilot. The woman is die Pilotin."
         },
         {
           "kind": "choice",
@@ -643,16 +634,12 @@
         {
           "kind": "choice",
           "id": "a1-19.q5",
-          "q": "___ Universität",
-          "options": [
-            "der",
-            "die",
-            "das"
-          ],
+          "q": "___ Gesundheit",
+          "gloss": "die Gesundheit = health",
+          "options": ["der", "die", "das"],
           "answer": 1,
-          "why": "die. -tät is die.",
-          "explain": "The ending -tät is always feminine: die Universität, die Qualität, die Nationalität. It comes from Latin, and so do -tion (die Station) and -ur (die Kultur).",
-          "whyNot": ["Der is masculine. -tät is not.","","Das is neuter. -tät is not."]
+          "why": "die.",
+          "explain": "Nouns ending in -heit are always feminine: die Gesundheit (health). The same goes for -keit and -ung."
         },
         {
           "kind": "choice",
@@ -671,16 +658,12 @@
         {
           "kind": "choice",
           "id": "a1-19.q7",
-          "q": "___ Sommer",
-          "options": [
-            "der",
-            "die",
-            "das"
-          ],
+          "q": "___ Herbst",
+          "gloss": "der Herbst = autumn",
+          "options": ["der", "die", "das"],
           "answer": 0,
-          "why": "der. Seasons are der.",
-          "explain": "Days, months and seasons are masculine: der Montag, der Januar, der Sommer, der Winter. This is one of the groups that is easy to learn at once.",
-          "whyNot": ["","Die is feminine. No season is feminine.","Das is neuter. No season is neuter."]
+          "why": "der.",
+          "explain": "Seasons, months and days are all der: der Herbst (autumn), like der Sommer."
         },
         {
           "kind": "typed",

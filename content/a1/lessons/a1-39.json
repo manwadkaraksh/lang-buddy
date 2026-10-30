@@ -224,10 +224,10 @@
         {
           "kind": "typed",
           "id": "a1-39.q3",
-          "q": "To a friend: \"Take the bus!\"",
-          "accept": ["Nimm den Bus!"],
-          "why": "Nimm den Bus!",
-          "explain": "Nehmen is a stem-changing verb, and the du-imperative keeps the vowel change: Nimm! Note that Nimm has no -e or -st. The ones that change e → i do the same: sprich, gib, lies."
+          "q": "To a friend: \"Take the train!\"",
+          "accept": ["Nimm den Zug!"],
+          "why": "Nimm den Zug!",
+          "explain": "Nehmen changes its vowel in the command: nimm! The object is masculine and accusative, so den Zug."
         },
         {
           "kind": "typed",
@@ -256,10 +256,11 @@
         {
           "kind": "typed",
           "id": "a1-39.q7",
-          "q": "Make it friendly: Komm mit!",
-          "accept": ["Komm doch mit!", "Komm doch mal mit!"],
-          "why": "Komm doch mit! (or Komm doch mal mit!)",
-          "explain": "Doch softens a command into an invitation: Komm doch mit! means 'Do come along!'. Mal makes it even gentler and more casual. Without these little words a command can sound blunt."
+          "q": "Make it friendly: Warte kurz!",
+          "gloss": "kurz = briefly",
+          "accept": ["Warte doch kurz!", "Warte mal kurz!", "Warte doch mal kurz!"],
+          "why": "Warte doch kurz!",
+          "explain": "Doch and mal soften a command, so it sounds friendly and not bossy."
         },
         {
           "kind": "typed",

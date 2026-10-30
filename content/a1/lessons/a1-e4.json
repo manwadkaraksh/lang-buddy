@@ -663,12 +663,10 @@
         {
           "kind": "typed",
           "id": "a1-e4.q1",
-          "q": "Translate: \"I'd like to register (my address).\"",
-          "accept": [
-            "Ich möchte mich anmelden."
-          ],
-          "why": "Ich möchte mich anmelden.",
-          "explain": "Anmelden is separable and reflexive: Ich melde mich an. After the modal möchte the verb stays whole and goes to the end. Mich is the reflexive pronoun for ich."
+          "q": "Translate: \"We'd like to register (our address).\"",
+          "accept": ["Wir möchten uns anmelden."],
+          "why": "Wir möchten uns anmelden.",
+          "explain": "Sich anmelden is reflexive: with wir the pronoun is uns."
         },
         {
           "kind": "typed",
@@ -723,12 +721,10 @@
         {
           "kind": "typed",
           "id": "a1-e4.q6",
-          "q": "Perfekt: Ich melde mich an. → Ich habe ...",
-          "accept": [
-            "Ich habe mich angemeldet."
-          ],
-          "why": "Ich habe mich angemeldet. Separable: an-ge-meldet.",
-          "explain": "Anmelden is separable, so ge- goes between the prefix and the stem: an + ge + meldet = angemeldet. It takes haben, and the reflexive mich stays after the helper: Ich habe mich angemeldet."
+          "q": "Perfekt: Wir melden uns an. → Wir haben ...",
+          "accept": ["Wir haben uns angemeldet."],
+          "why": "Wir haben uns angemeldet.",
+          "explain": "Anmelden is separable, so the ge- goes in the middle: angemeldet. The pronoun uns stays in front of it."
         },
         {
           "kind": "typed",

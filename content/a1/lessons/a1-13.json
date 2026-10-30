@@ -307,63 +307,67 @@
     {
       "id": "a1-13.s.think",
       "type": "walkthrough",
-      "title": "Build: Du wohnst in Berlin",
-      "goal": "You live in Berlin.",
+      "title": "Build: Er redet viel",
+      "goal": "He talks a lot.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-13.think.1",
           "ask": "Which verb do you need?",
-          "answer": "\"Live\": wohnen. Every German verb in the dictionary ends in -en.",
+          "answer": "\"Talk\": reden. Every German verb in the dictionary ends in -en.",
           "why": "That -en is the infinitive ending. You swap it for the ending that fits the doer."
         },
         {
           "kind": "step",
           "id": "a1-13.think.2",
           "ask": "Cut off the infinitive ending. What is left?",
-          "answer": "wohn. That is the stem.",
+          "answer": "red. That is the stem.",
           "why": "The stem never changes. Only the ending after it does."
         },
         {
           "kind": "step",
           "id": "a1-13.think.3",
           "ask": "Who is the doer?",
-          "answer": "You: du, the casual word for one person.",
-          "why": "You say du to a friend, a flatmate or a child.",
-          "build": "**Du**"
+          "answer": "Your brother: er, one man.",
+          "why": "You use er for one man or boy, or for a thing that is der.",
+          "build": "**Er**"
         },
         {
           "kind": "try",
           "id": "a1-13.think.4",
-          "prompt": "Which ending belongs to du?",
+          "prompt": "Which ending belongs to er?",
           "options": [
             "-e",
             "-st",
             "-t"
           ],
-          "answer": 1,
-          "explain": "-st. The rhythm is e, st, t, en, t, en: ich -e, du -st, er -t.",
-          "whyNot": ["-e goes with ich: ich wohne.","","-t goes with er, sie, es and ihr."],
-          "build": "Du **wohnst**"
+          "answer": 2,
+          "explain": "-t. The rhythm is e, st, t, en, t, en: ich -e, du -st, er -t.",
+          "whyNot": [
+            "-e is the ending for ich: ich rede.",
+            "-st is the ending for du: du redest.",
+            ""
+          ]
         },
         {
           "kind": "step",
           "id": "a1-13.think.5",
-          "ask": "Where do you live?",
-          "answer": "In Berlin: in Berlin.",
-          "why": "Places follow the verb, just like in English.",
-          "build": "Du wohnst **in Berlin.**"
+          "ask": "But can you say \"er redt\"?",
+          "answer": "It is hard to pronounce, because the stem ends in -d. German adds an extra e: er redet.",
+          "why": "The -e- only helps you say it. The ending is still -t.",
+          "build": "Er **redet**"
         },
         {
           "kind": "step",
           "id": "a1-13.think.6",
-          "ask": "What if the stem ends in -t, like arbeiten (to work)?",
-          "answer": "You cannot say \"du arbeitst\": it is too hard to pronounce. German adds an extra e: du arbeitest.",
-          "why": "The -e- only helps you say it. The ending is still -st."
+          "ask": "How much does he talk?",
+          "answer": "A lot: viel. It follows the verb.",
+          "why": "Words that say how much or how often follow the verb.",
+          "build": "Er redet **viel.**"
         }
       ],
       "finish": {
-        "de": "Du wohnst in Berlin."
+        "de": "Er redet viel."
       }
     },
     {

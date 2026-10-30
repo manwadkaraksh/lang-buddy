@@ -213,10 +213,11 @@
         {
           "kind": "typed",
           "id": "a1-43.q1",
-          "q": "Translate: \"I have a headache.\"",
-          "accept": ["Ich habe Kopfschmerzen."],
-          "why": "Ich habe Kopfschmerzen. Body part + schmerzen.",
-          "explain": "Kopfschmerzen is a plural compound: Kopf (head) + Schmerzen (pains). The pattern is body part + schmerzen: Halsschmerzen, Bauchschmerzen. You say Ich habe ..., and there is no article."
+          "q": "Translate: \"I have a stomachache.\"",
+          "gloss": "der Bauch = stomach",
+          "accept": ["Ich habe Bauchschmerzen."],
+          "why": "Ich habe Bauchschmerzen.",
+          "explain": "German uses haben for pain: Ich habe Bauchschmerzen. Schmerzen is plural, so there is no article."
         },
         {
           "kind": "typed",
@@ -246,10 +247,11 @@
         {
           "kind": "typed",
           "id": "a1-43.q5",
-          "q": "Translate: \"I have a cold.\"",
-          "accept": ["Ich habe eine Erkältung.", "Ich bin erkältet."],
-          "why": "Ich habe eine Erkältung. (or Ich bin erkältet.)",
-          "explain": "Ich habe eine Erkältung says you have a cold. Ich bin erkältet means the same. A cold in English is a noun with 'a', so German needs the article eine here."
+          "q": "Translate: \"I have a fever.\"",
+          "gloss": "das Fieber = fever",
+          "accept": ["Ich habe Fieber."],
+          "why": "Ich habe Fieber.",
+          "explain": "German uses haben with illnesses: Ich habe Fieber. There is no article."
         },
         {
           "kind": "typed",
@@ -262,10 +264,10 @@
         {
           "kind": "typed",
           "id": "a1-43.q7",
-          "q": "Correct it: Ich habe krank.",
-          "accept": ["Ich bin krank."],
-          "why": "Ich bin krank. krank is an adjective, so sein.",
-          "explain": "Krank is an adjective, and adjectives take sein: Ich bin krank. Haben is for things you have, like Kopfschmerzen or Fieber. Do not use haben with an adjective."
+          "q": "Correct it: Er hat müde.",
+          "accept": ["Er ist müde."],
+          "why": "Er ist müde.",
+          "explain": "Müde is how someone feels, so it goes with sein: Er ist müde. Haben goes with nouns like Hunger."
         },
         {
           "kind": "choice",

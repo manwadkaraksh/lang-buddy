@@ -701,22 +701,20 @@
         {
           "kind": "typed",
           "id": "a1-64.q3",
-          "q": "Translate: \"The flat is very bright.\"",
-          "accept": [
-            "Die Wohnung ist sehr hell."
-          ],
-          "why": "Die Wohnung ist sehr hell. No ending after sein.",
-          "explain": "After sein, adjectives take no ending: Die Wohnung ist hell. Sehr goes before the adjective. Hell means bright; the opposite is dunkel."
+          "q": "Translate: \"The flat is very quiet.\"",
+          "gloss": "ruhig = quiet",
+          "accept": ["Die Wohnung ist sehr ruhig."],
+          "why": "Die Wohnung ist sehr ruhig.",
+          "explain": "After sein the adjective takes no ending: Die Wohnung ist sehr ruhig."
         },
         {
           "kind": "typed",
           "id": "a1-64.q4",
-          "q": "Translate: \"From when is the flat available?\"",
-          "accept": [
-            "Ab wann ist die Wohnung frei?"
-          ],
-          "why": "Ab wann ist die Wohnung frei?",
-          "explain": "Ab wann means 'from when' and asks about a starting date. Frei means available. The verb ist is in second position after the question word."
+          "q": "Translate: \"From when can I move in?\"",
+          "gloss": "einziehen = to move in",
+          "accept": ["Ab wann kann ich einziehen?"],
+          "why": "Ab wann kann ich einziehen?",
+          "explain": "Einziehen is separable, and after kann it stays together at the end."
         },
         {
           "kind": "choice",
@@ -759,12 +757,11 @@
         {
           "kind": "typed",
           "id": "a1-64.q8",
-          "q": "Translate: \"Are pets allowed?\" (Darf ich ...)",
-          "accept": [
-            "Darf ich ein Haustier haben?"
-          ],
-          "why": "Darf ich ein Haustier haben?",
-          "explain": "Darf ich ... haben? asks permission. Dürfen is a modal verb, so haben goes to the end. Das Haustier means pet, and ein is the article because it is the object."
+          "q": "Translate: \"Am I allowed to smoke here?\" (Darf ich ...)",
+          "gloss": "rauchen = to smoke",
+          "accept": ["Darf ich hier rauchen?"],
+          "why": "Darf ich hier rauchen?",
+          "explain": "Dürfen asks for permission, and the second verb goes to the end."
         }
       ]
     }

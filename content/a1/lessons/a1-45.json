@@ -789,32 +789,28 @@
         {
           "kind": "typed",
           "id": "a1-45.q6",
-          "q": "Translate: \"What happened?\"",
-          "accept": [
-            "Was ist passiert?"
-          ],
-          "why": "Was ist passiert? passieren uses sein and gets no ge- (Lesson 46 explains why).",
-          "explain": "Passieren (to happen) ends in -ieren, so it takes no ge-: ist passiert. It takes sein because it describes something that happens to a thing. Was ist passiert? is the way to ask what happened."
+          "q": "Translate: \"Did you sleep well?\" (du)",
+          "gloss": "schlafen = to sleep",
+          "accept": ["Hast du gut geschlafen?"],
+          "why": "Hast du gut geschlafen?",
+          "explain": "Schlafen takes haben in the Perfekt. The participle is geschlafen and goes to the end."
         },
         {
           "kind": "typed",
           "id": "a1-45.q7",
-          "q": "Correct the mistake: Ich habe gegangen.",
-          "accept": [
-            "Ich bin gegangen."
-          ],
-          "why": "Ich bin gegangen. gehen is movement, so sein.",
-          "explain": "Gehen is movement, so it takes sein: Ich bin gegangen. Ich habe gegangen is a common slip from English 'I have gone'. The participle gegangen is correct, but the helper must be bin."
+          "q": "Correct the mistake: Er hat gekommen.",
+          "accept": ["Er ist gekommen."],
+          "why": "Er ist gekommen.",
+          "explain": "Verbs of movement and change of place take sein in the Perfekt: Er ist gekommen."
         },
         {
           "kind": "typed",
           "id": "a1-45.q8",
-          "q": "Translate: \"I fell asleep.\" (einschlafen)",
-          "accept": [
-            "Ich bin eingeschlafen."
-          ],
-          "why": "Ich bin eingeschlafen. A change of state uses sein; the verb is separable, so ge- sits in the middle.",
-          "explain": "Einschlafen is a change of state (awake to asleep), so it takes sein. It is separable, so the ge- sits between the prefix and the stem: ein + ge + schlafen = eingeschlafen."
+          "q": "Translate: \"I woke up.\" (aufwachen)",
+          "gloss": "aufwachen = to wake up",
+          "accept": ["Ich bin aufgewacht."],
+          "why": "Ich bin aufgewacht.",
+          "explain": "Aufwachen is a change of state, so it takes sein: Ich bin aufgewacht. The ge- goes between auf and wacht."
         }
       ]
     }

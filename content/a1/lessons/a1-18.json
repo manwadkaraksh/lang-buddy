@@ -198,10 +198,10 @@
         {
           "kind": "typed",
           "id": "a1-18.q2",
-          "q": "Introduce two people: Lena and Ali.",
-          "accept": ["Das sind Lena und Ali."],
-          "why": "Das sind Lena und Ali.",
-          "explain": "For more than one person you say Das sind ... because the verb sein must be plural: sind. Das stays the same. Lena und Ali is a plural subject (two people)."
+          "q": "Introduce two people: Maya and Tom.",
+          "accept": ["Das sind Maya und Tom."],
+          "why": "Das sind Maya und Tom.",
+          "explain": "With more than one person, das ist becomes das sind: Das sind Maya und Tom. The verb agrees with the people."
         },
         {
           "kind": "typed",
@@ -246,10 +246,11 @@
         {
           "kind": "typed",
           "id": "a1-18.q8",
-          "q": "You already know the person. What do you say?",
-          "accept": ["Wir kennen uns schon."],
-          "why": "Wir kennen uns schon.",
-          "explain": "Wir kennen uns schon means 'we already know each other'. Kennen is for people and places you know; wissen is for facts. Uns is the reflexive 'each other'."
+          "q": "Introduce your sister Anna to a friend.",
+          "gloss": "die Schwester = sister",
+          "accept": ["Das ist meine Schwester Anna.", "Das ist Anna, meine Schwester."],
+          "why": "Das ist meine Schwester Anna.",
+          "explain": "Das ist + the person. Schwester is feminine, so meine: meine Schwester. A comma and a name can follow: Das ist Anna, meine Schwester."
         }
       ]
     }

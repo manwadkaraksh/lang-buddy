@@ -717,12 +717,11 @@
         {
           "kind": "typed",
           "id": "a1-47.q5",
-          "q": "Translate: \"It rained every day.\"",
-          "accept": [
-            "Es hat jeden Tag geregnet."
-          ],
-          "why": "Es hat jeden Tag geregnet.",
-          "explain": "Es regnet is a weather phrase with es as the subject. In the Perfekt it is Es hat geregnet, with haben. Jeden Tag means 'every day' and is in the accusative."
+          "q": "Translate: \"It snowed every day.\"",
+          "gloss": "schneien = to snow",
+          "accept": ["Es hat jeden Tag geschneit."],
+          "why": "Es hat jeden Tag geschneit.",
+          "explain": "Weather verbs take haben: Es hat geschneit. Jeden Tag is accusative, 'every day'."
         },
         {
           "kind": "choice",

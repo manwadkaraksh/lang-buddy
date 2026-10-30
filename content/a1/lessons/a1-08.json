@@ -171,18 +171,19 @@
         {
           "kind": "typed",
           "id": "a1-08.q1",
-          "q": "Ask your friend how they are.",
-          "accept": ["Wie geht's?", "Wie geht's dir?", "Wie geht’s?", "Wie geht’s dir?"],
-          "why": "Wie geht's? or Wie geht's dir?",
-          "explain": "Wie geht's? is short for Wie geht es dir? It is what you say to friends, family and people you are on du terms with. The apostrophe is the missing e of es."
+          "q": "You asked your friend how they are. They say Gut! Ask \"And you?\" in the informal way.",
+          "accept": ["Und dir?"],
+          "why": "Und dir?",
+          "explain": "Und dir? is the informal 'And you?'. Dir goes with du; the formal version is Und Ihnen?"
         },
         {
           "kind": "typed",
           "id": "a1-08.q2",
-          "q": "Ask your doctor how they are.",
-          "accept": ["Wie geht es Ihnen?"],
-          "why": "Wie geht es Ihnen?",
-          "explain": "With a doctor (or anyone you say Sie to) you use Wie geht es Ihnen? Ihnen is the formal 'to you' and always has a capital I. The short Wie geht's? is too casual here."
+          "q": "Your boss asks Wie geht es Ihnen? Reply \"Very well, thanks.\"",
+          "gloss": "sehr = very",
+          "accept": ["Sehr gut, danke.", "Sehr gut, danke. Und Ihnen?"],
+          "why": "Sehr gut, danke.",
+          "explain": "Sehr gut, danke is a polite, natural reply. You can add Und Ihnen? to ask back, formally."
         },
         {
           "kind": "typed",

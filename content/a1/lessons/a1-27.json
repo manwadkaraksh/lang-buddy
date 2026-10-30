@@ -201,10 +201,11 @@
         {
           "kind": "typed",
           "id": "a1-27.q5",
-          "q": "Sie ruft ___ Bruder an. (her)",
+          "q": "Sie besucht ___ Onkel. (her)",
+          "gloss": "der Onkel = uncle",
           "accept": ["ihren"],
           "why": "ihren.",
-          "explain": "Bruder is masculine, and anrufen takes an accusative object, so ihr + en = ihren Bruder. The sentence is Sie ruft ihren Bruder an; the prefix an goes to the end."
+          "explain": "Besuchen takes an object, so Onkel is accusative. Der Onkel is masculine, so ihr becomes ihren: Sie besucht ihren Onkel."
         },
         {
           "kind": "typed",
@@ -227,10 +228,11 @@
         {
           "kind": "typed",
           "id": "a1-27.q8",
-          "q": "Formal: \"Your passport, please.\"",
-          "accept": ["Ihren Pass, bitte."],
-          "why": "Ihren Pass, bitte. der Pass is masculine.",
-          "explain": "Formal your is Ihr, capitalised. Pass is masculine and is the object, so Ihren Pass. The capital I shows it is the formal 'your' and not 'her' or 'their'."
+          "q": "Formal: \"Your ticket, please.\"",
+          "gloss": "die Fahrkarte = ticket",
+          "accept": ["Ihre Fahrkarte, bitte."],
+          "why": "Ihre Fahrkarte, bitte.",
+          "explain": "The formal 'your' is Ihr with a capital I. Die Fahrkarte is feminine, so it takes -e: Ihre Fahrkarte."
         }
       ]
     }

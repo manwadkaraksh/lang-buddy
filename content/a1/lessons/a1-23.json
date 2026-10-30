@@ -208,18 +208,18 @@
         {
           "kind": "typed",
           "id": "a1-23.q2",
-          "q": "Write 6:15 in German words, the casual way.",
-          "accept": ["Viertel nach sechs"],
-          "why": "Viertel nach sechs.",
-          "explain": "Viertel nach means 'a quarter past', so 6:15 is Viertel nach sechs. It uses the hour that just passed, not the next one: sechs."
+          "q": "Write 7:15 in German words, the casual way.",
+          "accept": ["Viertel nach sieben"],
+          "why": "Viertel nach sieben",
+          "explain": "Viertel nach + the hour: Viertel nach sieben, literally 'quarter past seven'."
         },
         {
           "kind": "typed",
           "id": "a1-23.q3",
-          "q": "Write 9:45 in German words, the casual way.",
-          "accept": ["Viertel vor zehn"],
-          "why": "Viertel vor zehn.",
-          "explain": "A quarter to the next hour is Viertel vor + the next hour. 9:45 is nearly ten, so Viertel vor zehn. Some regions say dreiviertel zehn, but Viertel vor is understood everywhere."
+          "q": "Write 11:45 in German words, the casual way.",
+          "accept": ["Viertel vor zwölf"],
+          "why": "Viertel vor zwölf",
+          "explain": "Viertel vor + the next hour: Viertel vor zwölf, literally 'quarter to twelve'."
         },
         {
           "kind": "choice",
@@ -262,10 +262,10 @@
         {
           "kind": "typed",
           "id": "a1-23.q8",
-          "q": "Write 1:35 in German words, the casual way.",
-          "accept": ["fünf nach halb zwei"],
-          "why": "fünf nach halb zwei.",
-          "explain": "For times between halb and the hour, German counts from halb: 1:35 is five past half two, fünf nach halb zwei. The hour you name is the next hour, zwei, because halb zwei is 1:30."
+          "q": "Write 3:35 in German words, the casual way.",
+          "accept": ["fünf nach halb vier"],
+          "why": "fünf nach halb vier",
+          "explain": "Halb vier is 3:30, so 3:35 is five minutes after that: fünf nach halb vier. Halb counts toward the next hour."
         }
       ]
     }

@@ -225,10 +225,10 @@
         {
           "kind": "typed",
           "id": "a1-24.q7",
-          "q": "Correct it: Das ist seine Handy.",
-          "accept": ["Das ist sein Handy."],
-          "why": "Das ist sein Handy. Handy is das: no -e.",
-          "explain": "Das Handy is neuter, so sein has no ending: sein Handy. The -e is only for feminine and plural nouns. Seine would go with die Tasche (seine Tasche)."
+          "q": "Correct it: Das ist meine Auto.",
+          "accept": ["Das ist mein Auto."],
+          "why": "Das ist mein Auto.",
+          "explain": "Das Auto is neuter, so the possessive takes no ending: mein Auto. Meine is for feminine and plural."
         },
         {
           "kind": "typed",

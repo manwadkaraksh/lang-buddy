@@ -561,13 +561,11 @@
         {
           "kind": "typed",
           "id": "a1-42.q3",
-          "q": "Translate: \"Can you explain that?\"",
-          "accept": [
-            "Kannst du das erklären?",
-            "Können Sie das erklären?"
-          ],
-          "why": "Kannst du das erklären? The infinitive goes to the end, prefix included.",
-          "explain": "Erklären is inseparable (er- is a fixed prefix). With the modal kannst it goes to the end as an infinitive, whole: Kannst du das erklären? Use Können Sie ... when you are formal."
+          "q": "Translate: \"Can you repeat that?\"",
+          "gloss": "wiederholen = to repeat",
+          "accept": ["Kannst du das wiederholen?", "Können Sie das wiederholen?"],
+          "why": "Kannst du das wiederholen?",
+          "explain": "Können + the infinitive at the end. The English does not say if it is du or Sie, so both are right."
         },
         {
           "kind": "typed",
@@ -597,12 +595,10 @@
         {
           "kind": "typed",
           "id": "a1-42.q6",
-          "q": "Correct the mistake: Ich zahle die Rechnung be.",
-          "accept": [
-            "Ich bezahle die Rechnung."
-          ],
-          "why": "Ich bezahle die Rechnung. be- never separates.",
-          "explain": "Bezahlen is inseparable, so it never splits. Only separable verbs put the prefix at the end. Ich bezahle die Rechnung, with all of the verb in position 2."
+          "q": "Correct the mistake: Er sucht uns be.",
+          "accept": ["Er besucht uns."],
+          "why": "Er besucht uns.",
+          "explain": "Besuchen is inseparable: the be- stays in front and never jumps to the end."
         },
         {
           "kind": "choice",
@@ -620,12 +616,10 @@
         {
           "kind": "typed",
           "id": "a1-42.q8",
-          "q": "Translate: \"What do you recommend?\" (formal)",
-          "accept": [
-            "Was empfehlen Sie?"
-          ],
-          "why": "Was empfehlen Sie? The Sie-form is the infinitive form.",
-          "explain": "Empfehlen is inseparable. With Sie the verb has the same form as the infinitive: empfehlen. The question word Was is first, the verb second, then Sie."
+          "q": "Translate: \"I don't understand you.\" (formal)",
+          "accept": ["Ich verstehe Sie nicht."],
+          "why": "Ich verstehe Sie nicht.",
+          "explain": "Verstehen is inseparable. Sie is the object here, and it looks the same as the subject. Nicht goes at the end."
         }
       ]
     }

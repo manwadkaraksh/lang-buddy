@@ -316,63 +316,67 @@
     {
       "id": "a1-11.s.think",
       "type": "walkthrough",
-      "title": "Build: Wir gehen ins Kino",
-      "goal": "You and Maya are going to the cinema.",
+      "title": "Build: Jonas und Lena kochen heute Pasta",
+      "goal": "Jonas and Lena are cooking pasta today.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-11.think.1",
           "ask": "Who is doing it?",
-          "answer": "You and Maya together. Counting you, that is more than one person, and you are one of them: it is \"we\".",
+          "answer": "Jonas and Lena: two people, and you are not one of them. In German that is \"they\".",
           "why": "Before you choose a German word, decide who the doer is."
         },
         {
           "kind": "step",
           "id": "a1-11.think.2",
-          "ask": "Which German word is \"we\"?",
-          "answer": "wir.",
+          "ask": "Which German word is \"they\"?",
+          "answer": "sie, with a small s in the middle of a sentence. It looks like sie (she), but the verb ending tells them apart.",
           "why": "There is one word for each doer: ich, du, er, sie, es, wir, ihr, sie.",
-          "build": "**Wir**"
+          "build": "**Jonas und Lena**"
         },
         {
           "kind": "step",
           "id": "a1-11.think.3",
           "ask": "What is the action?",
-          "answer": "\"Going\": gehen. That is the infinitive, the form you find in a dictionary.",
+          "answer": "\"Cooking\": kochen. That is the infinitive, the form you find in a dictionary.",
           "why": "You start from the infinitive and fit it to the doer."
         },
         {
           "kind": "try",
           "id": "a1-11.think.4",
-          "prompt": "Which ending does wir take?",
+          "prompt": "Which ending does sie (they) take?",
           "options": [
             "-e",
             "-en",
             "-st"
           ],
           "answer": 1,
-          "explain": "-en. With wir the verb looks exactly like the infinitive: wir gehen.",
-          "whyNot": ["-e goes with ich: ich gehe.","","-st goes with du: du gehst."],
-          "build": "Wir **gehen**"
+          "explain": "-en. With sie (they) the verb looks exactly like the infinitive: sie kochen.",
+          "whyNot": [
+            "-e is the ending for ich: ich koche.",
+            "",
+            "-st is the ending for du: du kochst."
+          ],
+          "build": "Jonas und Lena **kochen**"
         },
         {
           "kind": "step",
           "id": "a1-11.think.5",
-          "ask": "And if the doer were Jonas?",
-          "answer": "Jonas is \"he\": er. Then the ending changes to -t: er geht.",
+          "ask": "And if the doer were just Lena?",
+          "answer": "Lena is \"she\": sie. Then the ending changes to -t: sie kocht.",
           "why": "Each doer picks its own ending. wir and sie (they) always look like the infinitive."
         },
         {
           "kind": "step",
           "id": "a1-11.think.6",
           "ask": "What is left?",
-          "answer": "Where you are going: ins Kino.",
+          "answer": "When and what: heute Pasta.",
           "why": "Everything else follows the verb.",
-          "build": "Wir gehen **ins Kino.**"
+          "build": "Jonas und Lena kochen **heute Pasta.**"
         }
       ],
       "finish": {
-        "de": "Wir gehen ins Kino."
+        "de": "Jonas und Lena kochen heute Pasta."
       }
     },
     {
@@ -606,12 +610,10 @@
         {
           "kind": "typed",
           "id": "a1-11.q8",
-          "q": "Ask your two flatmates: \"What are you doing today?\"",
-          "accept": [
-            "Was macht ihr heute?"
-          ],
-          "why": "Was macht ihr heute?",
-          "explain": "Ihr is 'you all', used for two or more people you say du to. Its verb ends in -t: ihr macht. Compare du machst (one person) and Sie machen (formal)."
+          "q": "Ask your two flatmates: \"Where are you going today?\"",
+          "accept": ["Wohin geht ihr heute?", "Wo geht ihr heute hin?"],
+          "why": "Wohin geht ihr heute?",
+          "explain": "Ihr is 'you all' (informal plural), and the verb ends in -t: ihr geht. Wohin asks for the direction, and heute can also stand before the verb part."
         }
       ]
     }

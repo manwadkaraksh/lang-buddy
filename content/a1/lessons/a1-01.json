@@ -298,10 +298,10 @@
         {
           "kind": "typed",
           "id": "a1-01.q8",
-          "q": "You leave a shop. Say \"Have a nice day!\" in German.",
-          "accept": ["Schönen Tag noch!", "Schönen Tag noch", "Schönen Tag!", "Schönen Tag"],
-          "why": "Schönen Tag noch! (Schönen Tag! also works.)",
-          "explain": "Schönen Tag noch! literally means 'a nice day still', which is why noch is there: you are wishing someone a nice rest of the day. It is the polite thing to say when you leave a shop. Schönen Tag! on its own works too."
+          "q": "A friend leaves your flat in the evening. Say \"Have a nice evening!\" in German.",
+          "accept": ["Schönen Abend noch!", "Schönen Abend!"],
+          "why": "Schönen Abend noch!",
+          "explain": "Schönen Abend noch! works like Schönen Tag noch!: a short wish that leaves out 'I wish you'. Abend is masculine, and the wish needs the -en ending: einen schönen Abend."
         }
       ]
     }

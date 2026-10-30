@@ -219,10 +219,10 @@
         {
           "kind": "typed",
           "id": "a1-38.q2",
-          "q": "Translate: \"In the evening I watch TV.\" (a habit)",
-          "accept": ["Abends sehe ich fern."],
-          "why": "Abends sehe ich fern.",
-          "explain": "Fernsehen is separable: sehe ... fern. Abends (in the evenings) shows a habit and starts the sentence, so the verb comes next: Abends sehe ich fern."
+          "q": "Translate: \"In the morning I drink coffee.\" (a habit)",
+          "accept": ["Morgens trinke ich Kaffee.", "Ich trinke morgens Kaffee."],
+          "why": "Morgens trinke ich Kaffee.",
+          "explain": "Morgens (with -s) means 'in the mornings', a habit. Both orders are right, but the verb must be in chair 2: Morgens trinke ich Kaffee, or Ich trinke morgens Kaffee."
         },
         {
           "kind": "choice",
@@ -255,10 +255,10 @@
         {
           "kind": "typed",
           "id": "a1-38.q6",
-          "q": "Translate: \"Every Monday I go swimming.\"",
-          "accept": ["Montags gehe ich schwimmen."],
-          "why": "Montags gehe ich schwimmen.",
-          "explain": "Montags (with -s) means 'every Monday' or 'on Mondays'. Add -s to any day to show a habit: montags, dienstags. Gehen + a verb of activity is a common pattern: schwimmen gehen."
+          "q": "Translate: \"Every Friday I play football.\"",
+          "accept": ["Freitags spiele ich Fußball.", "Ich spiele freitags Fußball."],
+          "why": "Freitags spiele ich Fußball.",
+          "explain": "Freitags (with -s) means 'every Friday'. The verb stays in chair 2: Freitags spiele ich Fußball, or Ich spiele freitags Fußball."
         },
         {
           "kind": "order",

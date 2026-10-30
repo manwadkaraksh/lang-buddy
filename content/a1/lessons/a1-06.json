@@ -244,17 +244,18 @@
           "kind": "typed",
           "id": "a1-06.q6",
           "q": "How do you say \"I'm from the USA\"?",
-          "accept": ["Ich komme aus den USA"],
+          "accept": ["Ich komme aus den USA", "Ich bin aus den USA"],
           "why": "Ich komme aus den USA.",
           "explain": "Countries with a plural name or a 'the' in English use den with aus: aus den USA. Most countries need no article: Ich komme aus England, Ich komme aus Deutschland. The USA is plural in German (die USA), and aus takes the dative, so den."
         },
         {
           "kind": "typed",
           "id": "a1-06.q7",
-          "q": "Translate: \"I speak English and a little German.\"",
-          "accept": ["Ich spreche Englisch und ein bisschen Deutsch"],
-          "why": "Ich spreche Englisch und ein bisschen Deutsch.",
-          "explain": "Languages are capitalised in German and take no article after sprechen: Englisch, Deutsch. 'A little' is ein bisschen. The verb comes second: Ich (1st) spreche (2nd) Englisch und ein bisschen Deutsch."
+          "q": "Translate: \"I speak Spanish and a little French.\"",
+          "gloss": "Spanisch = Spanish; Französisch = French",
+          "accept": ["Ich spreche Spanisch und ein bisschen Französisch"],
+          "why": "Ich spreche Spanisch und ein bisschen Französisch",
+          "explain": "Sprechen is a verb that changes its vowel: ich spreche. Languages are written with a capital letter and no article after sprechen, and ein bisschen means 'a little'."
         },
         {
           "kind": "choice",

@@ -692,24 +692,19 @@
         {
           "kind": "typed",
           "id": "a1-59.q1",
-          "q": "Translate: \"I'd like an appointment.\"",
-          "accept": [
-            "Ich möchte einen Termin, bitte.",
-            "Ich möchte einen Termin.",
-            "Ich möchte einen Termin bitte."
-          ],
-          "why": "Ich möchte einen Termin, bitte.",
-          "explain": "Einen Termin is an appointment; Termin is masculine and the object of möchte, so einen. This is also what you say on the phone to the reception: Ich möchte einen Termin vereinbaren."
+          "q": "Translate: \"I'd like an appointment on Monday.\"",
+          "accept": ["Ich möchte einen Termin am Montag, bitte.", "Ich möchte einen Termin am Montag.", "Ich möchte am Montag einen Termin.", "Ich möchte am Montag einen Termin, bitte."],
+          "why": "Ich möchte einen Termin am Montag, bitte.",
+          "explain": "Möchte + einen Termin (masculine accusative). Am Montag can come after the Termin or in the middle, as long as the verb stays in chair 2."
         },
         {
           "kind": "typed",
           "id": "a1-59.q2",
-          "q": "Translate: \"What's the matter?\" (doctor to patient)",
-          "accept": [
-            "Was fehlt Ihnen?"
-          ],
-          "why": "Was fehlt Ihnen?",
-          "explain": "Was fehlt Ihnen? literally means 'what is missing to you?' and is how a doctor asks what's wrong. Fehlen takes the dative, so Ihnen is the formal 'you'."
+          "q": "Ask the patient: \"Where does it hurt?\"",
+          "gloss": "wehtun = to hurt",
+          "accept": ["Wo tut es weh?"],
+          "why": "Wo tut es weh?",
+          "explain": "Wehtun means to hurt and is separable: Wo tut es weh?"
         },
         {
           "kind": "typed",
@@ -750,22 +745,20 @@
         {
           "kind": "typed",
           "id": "a1-59.q6",
-          "q": "Translate: \"three times a day after meals\"",
-          "accept": [
-            "dreimal täglich nach dem Essen"
-          ],
-          "why": "dreimal täglich nach dem Essen.",
-          "explain": "Dreimal täglich means three times a day, and nach dem Essen means after eating (dative after nach). Doctors write this on prescriptions. Täglich is a single word for 'daily'."
+          "q": "Translate: \"twice a day before meals\"",
+          "gloss": "täglich = daily",
+          "accept": ["zweimal täglich vor dem Essen"],
+          "why": "zweimal täglich vor dem Essen",
+          "explain": "Vor takes the dative here: vor dem Essen. Zweimal täglich says how often."
         },
         {
           "kind": "typed",
           "id": "a1-59.q7",
-          "q": "Translate: \"How long have you had the pain?\" (Seit wann ...)",
-          "accept": [
-            "Seit wann haben Sie die Schmerzen?"
-          ],
-          "why": "Seit wann haben Sie die Schmerzen? seit + present.",
-          "explain": "Seit wann asks when something began and is still going on. German uses the present tense with it: Seit wann haben Sie die Schmerzen? English would use a perfect (have you had)."
+          "q": "Translate: \"How long have you had the cough?\" (Seit wann ..., formal)",
+          "gloss": "der Husten = cough",
+          "accept": ["Seit wann haben Sie den Husten?"],
+          "why": "Seit wann haben Sie den Husten?",
+          "explain": "Seit wann + the present tense. Der Husten is masculine, so den."
         },
         {
           "kind": "choice",

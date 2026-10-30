@@ -623,12 +623,11 @@
         {
           "kind": "typed",
           "id": "a1-63.q1",
-          "q": "Translate: \"I'd like to open an account.\"",
-          "accept": [
-            "Ich möchte ein Konto eröffnen."
-          ],
-          "why": "Ich möchte ein Konto eröffnen.",
-          "explain": "Ein Konto eröffnen means to open an account. Das Konto is neuter, so ein. Eröffnen is inseparable (er- is a fixed prefix), so it stays whole and goes to the end."
+          "q": "Translate: \"I'd like to close an account.\"",
+          "gloss": "schließen = to close",
+          "accept": ["Ich möchte ein Konto schließen."],
+          "why": "Ich möchte ein Konto schließen.",
+          "explain": "Möchte + the infinitive at the end. Das Konto is neuter, so ein."
         },
         {
           "kind": "choice",
@@ -648,23 +647,19 @@
         {
           "kind": "typed",
           "id": "a1-63.q3",
-          "q": "Translate: \"I'd like to withdraw money.\"",
-          "accept": [
-            "Ich möchte Geld abheben."
-          ],
-          "why": "Ich möchte Geld abheben.",
-          "explain": "Abheben means to withdraw (take out) money. It is separable but stays whole after möchte. Geld has no article. You can also say Ich möchte Bargeld abheben."
+          "q": "Translate: \"I'd like to pay in some money.\"",
+          "gloss": "einzahlen = to pay in",
+          "accept": ["Ich möchte Geld einzahlen."],
+          "why": "Ich möchte Geld einzahlen.",
+          "explain": "Einzahlen is separable and stays together after möchte."
         },
         {
           "kind": "typed",
           "id": "a1-63.q4",
-          "q": "Write 12,50 € in German words.",
-          "accept": [
-            "zwölf Euro fünfzig",
-            "zwölf Euro und fünfzig Cent"
-          ],
-          "why": "zwölf Euro fünfzig.",
-          "explain": "Prices are read as euros first and cents second: zwölf Euro fünfzig. Cent is optional. Zwölf is an irregular number, as eleven and twelve don't follow the pattern."
+          "q": "Write 8,20 € in German words.",
+          "accept": ["acht Euro zwanzig", "acht Euro und zwanzig Cent"],
+          "why": "acht Euro zwanzig",
+          "explain": "Say the euros, then the cents: acht Euro zwanzig."
         },
         {
           "kind": "choice",
@@ -709,12 +704,11 @@
         {
           "kind": "typed",
           "id": "a1-63.q8",
-          "q": "Translate: \"Can I pay by card here?\"",
-          "accept": [
-            "Kann ich hier mit Karte zahlen?"
-          ],
-          "why": "Kann ich hier mit Karte zahlen?",
-          "explain": "Kann ich hier mit Karte zahlen? is useful because some small shops take only cash. Mit Karte means by card, with no article. Zahlen goes to the end after the modal."
+          "q": "Translate: \"Can I pay in cash here?\"",
+          "gloss": "bar = in cash",
+          "accept": ["Kann ich hier bar zahlen?", "Kann ich hier mit Bargeld zahlen?"],
+          "why": "Kann ich hier bar zahlen?",
+          "explain": "Bar zahlen means to pay in cash."
         }
       ]
     }

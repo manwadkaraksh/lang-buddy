@@ -578,14 +578,10 @@
         {
           "kind": "typed",
           "id": "a1-e2.q1",
-          "q": "Reply to: Schönes Wochenende!",
-          "accept": [
-            "Danke, gleichfalls!",
-            "Dir auch!",
-            "Danke, dir auch!"
-          ],
-          "why": "Danke, gleichfalls! (or Dir auch!)",
-          "explain": "Gleichfalls means 'likewise' and is the polite thing to say back to a wish. Dir auch is the casual version. The same replies work for Guten Appetit and Schönen Tag."
+          "q": "Reply to: Schönen Feierabend!",
+          "accept": ["Danke, gleichfalls!", "Dir auch!", "Danke, dir auch!", "Ihnen auch!", "Danke, Ihnen auch!"],
+          "why": "Danke, gleichfalls!",
+          "explain": "Danke, gleichfalls! returns the wish. You can also say Dir auch! to someone you call du, or Ihnen auch! to someone you call Sie."
         },
         {
           "kind": "typed",
@@ -603,12 +599,11 @@
         {
           "kind": "typed",
           "id": "a1-e2.q3",
-          "q": "Translate: \"Got plans for the weekend?\" (du)",
-          "accept": [
-            "Hast du am Wochenende was vor?"
-          ],
-          "why": "Hast du am Wochenende was vor? vorhaben is separable.",
-          "explain": "Vorhaben is separable: du hast ... vor. Was is short for etwas in speech. The question Hast du am Wochenende was vor? is the standard way to ask about plans."
+          "q": "Translate: \"Got plans for tonight?\" (du)",
+          "gloss": "etwas vorhaben = to have plans",
+          "accept": ["Hast du heute Abend was vor?", "Hast du heute Abend etwas vor?"],
+          "why": "Hast du heute Abend was vor?",
+          "explain": "Etwas vorhaben means to have plans. Was is the spoken short form of etwas. Vor goes to the end."
         },
         {
           "kind": "choice",
@@ -654,12 +649,10 @@
         {
           "kind": "typed",
           "id": "a1-e2.q7",
-          "q": "Translate (to a neighbour): \"Have you lived here long?\"",
-          "accept": [
-            "Wohnen Sie schon lange hier?"
-          ],
-          "why": "Wohnen Sie schon lange hier? Sie-form for a neighbour.",
-          "explain": "A neighbour you don't know well is addressed with Sie: Wohnen Sie schon lange hier? Schon lange means 'for a long time already'. The present tense with schon is the German way of asking how long."
+          "q": "Translate (to a colleague you don't know well): \"Have you worked here long?\"",
+          "accept": ["Arbeiten Sie schon lange hier?"],
+          "why": "Arbeiten Sie schon lange hier?",
+          "explain": "A colleague you don't know well is Sie, so the verb is arbeiten. Schon lange means 'for a long time already' with the present tense."
         },
         {
           "kind": "choice",

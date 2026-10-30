@@ -396,59 +396,59 @@
     {
       "id": "a1-44.s.think",
       "type": "walkthrough",
-      "title": "Build: Gestern habe ich Karten gespielt",
-      "goal": "Yesterday I played cards.",
+      "title": "Build: Am Samstag haben wir Fotos gemacht",
+      "goal": "On Saturday we took photos.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-44.think.1",
           "ask": "What is different about the German past?",
-          "answer": "English says \"played\", one word. German uses two parts: a helper (haben) and a participle. They sit at the two ends of the sentence, like a bracket.",
+          "answer": "English says \"took\", one word. German uses two parts: a helper (haben) and a participle. They sit at the two ends of the sentence, like a bracket.",
           "why": "This is the spoken past tense, the Perfekt."
         },
         {
           "kind": "step",
           "id": "a1-44.think.2",
           "ask": "Who and when?",
-          "answer": "The doer is \"I\": ich. The time is \"yesterday\": gestern.",
+          "answer": "The doer is \"we\": wir. The time is \"on Saturday\": am Samstag.",
           "why": "You choose the words that are easy first."
         },
         {
           "kind": "step",
           "id": "a1-44.think.3",
           "ask": "Which helper do you use?",
-          "answer": "For most verbs it is haben. With ich it is habe.",
+          "answer": "For most verbs it is haben. With wir it is haben.",
           "why": "It is the same idea as the endings in Lesson 13, now for haben."
         },
         {
           "kind": "step",
           "id": "a1-44.think.4",
           "ask": "Which verb says what you did?",
-          "answer": "\"Play\": spielen.",
+          "answer": "\"Make\" (a photo): machen.",
           "why": "This is the verb that will become the participle."
         },
         {
           "kind": "step",
           "id": "a1-44.think.5",
           "ask": "Build the participle, and keep it aside.",
-          "answer": "Take the stem spiel, add ge- in front and -t at the end: gespielt. You will use it last.",
+          "answer": "Take the stem mach, add ge- in front and -t at the end: gemacht. You will use it last.",
           "why": "Regular verbs follow one formula: ge- + stem + -t."
         },
         {
           "kind": "step",
           "id": "a1-44.think.6",
           "ask": "Start the sentence.",
-          "answer": "Gestern is chair 1, and habe is chair 2 straight away.",
+          "answer": "Am Samstag is chair 1, and haben is chair 2 straight away.",
           "why": "The helper is the verb that takes chair 2.",
-          "build": "**Gestern habe**"
+          "build": "**Am Samstag haben**"
         },
         {
           "kind": "step",
           "id": "a1-44.think.7",
           "ask": "Add the doer and the middle.",
-          "answer": "ich goes behind the helper, then what you played: Karten.",
+          "answer": "wir goes behind the helper, then what you made: Fotos.",
           "why": "The middle of the bracket holds everything else.",
-          "build": "Gestern habe **ich Karten**"
+          "build": "Am Samstag haben **wir Fotos**"
         },
         {
           "kind": "step",
@@ -456,24 +456,28 @@
           "ask": "Close the bracket.",
           "answer": "The participle goes to the very end.",
           "why": "The helper and the participle hug the rest of the sentence.",
-          "build": "Gestern habe ich Karten **gespielt.**"
+          "build": "Am Samstag haben wir Fotos **gemacht.**"
         },
         {
           "kind": "try",
           "id": "a1-44.think.9",
-          "prompt": "Say \"Yesterday I worked\": Gestern habe ich ___.",
+          "prompt": "Say \"Yesterday I danced\": Gestern habe ich ___.",
           "options": [
-            "gearbeitet",
-            "gearbeit",
-            "arbeitet"
+            "getanzt",
+            "getanzet",
+            "tanzt"
           ],
           "answer": 0,
-          "explain": "gearbeitet. The stem ends in -t, so an -e- is added before the final -t.",
-          "whyNot": ["","gearbeit leaves off the end of the stem. A stem ending in -t needs -et: gearbeitet.","arbeitet has no ge-, which a regular participle needs. It is also the er form of the present."]
+          "explain": "getanzt. The stem tanz ends in -z, not -t, so no extra -e- is needed: ge- + tanz + -t.",
+          "whyNot": [
+            "",
+            "The stem tanz does not end in -t or -d, so no extra e is needed.",
+            "tanzt is the present tense, but the Perfekt needs the ge- participle."
+          ]
         }
       ],
       "finish": {
-        "de": "Gestern habe ich Karten gespielt."
+        "de": "Am Samstag haben wir Fotos gemacht."
       }
     },
     {
@@ -662,12 +666,10 @@
         {
           "kind": "typed",
           "id": "a1-44.q5",
-          "q": "Translate: \"What did you do?\" (du)",
-          "accept": [
-            "Was hast du gemacht?"
-          ],
-          "why": "Was hast du gemacht? Question word, helper, subject, participle.",
-          "explain": "A W-question begins with the question word, then the helper verb, then the subject, and the participle goes last: Was hast du gemacht? It is the standard way to ask 'what did you do?' in speech."
+          "q": "Translate: \"What did you buy?\" (du)",
+          "accept": ["Was hast du gekauft?"],
+          "why": "Was hast du gekauft?",
+          "explain": "The Perfekt uses haben + the participle at the end: Was hast du gekauft? Kaufen is regular: ge- + kauf + -t."
         },
         {
           "kind": "typed",

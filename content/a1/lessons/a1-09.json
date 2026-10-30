@@ -105,46 +105,46 @@
     {
       "id": "a1-09.s.think",
       "type": "walkthrough",
-      "title": "Build: Morgen gehe ich ins Kino",
-      "goal": "Tomorrow I'm going to the cinema.",
+      "title": "Build: Am Dienstag lerne ich Deutsch",
+      "goal": "On Tuesday I learn German.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-09.think.1",
           "ask": "What are the pieces of your English sentence?",
-          "answer": "Tomorrow / I / am going / to the cinema. Each piece becomes a block in German.",
+          "answer": "On Tuesday / I / learn / German. Each piece becomes a block in German.",
           "why": "German builds sentences from blocks. The one fixed rule is where the verb goes."
         },
         {
           "kind": "step",
           "id": "a1-09.think.2",
           "ask": "Which block is the verb?",
-          "answer": "\"Am going\": in German gehen. With ich it becomes gehe.",
+          "answer": "\"Learn\": in German lernen. With ich it becomes lerne.",
           "why": "The verb is the block that says what happens."
         },
         {
           "kind": "step",
           "id": "a1-09.think.3",
           "ask": "What goes in chair 1?",
-          "answer": "Any block can. German likes the time first, so you start with Morgen.",
+          "answer": "Any block can. Here the time goes first: Am Dienstag.",
           "why": "Chair 1 is the first place in the sentence. Whatever sits there, the verb does not move.",
-          "build": "**Morgen**"
+          "build": "**Am Dienstag**"
         },
         {
           "kind": "step",
           "id": "a1-09.think.4",
           "ask": "What goes in chair 2?",
-          "answer": "The verb, straight away: gehe.",
+          "answer": "The verb, straight away: lerne.",
           "why": "The verb always takes chair 2, whatever stands in chair 1.",
-          "build": "Morgen **gehe**"
+          "build": "Am Dienstag **lerne**"
         },
         {
           "kind": "step",
           "id": "a1-09.think.5",
           "ask": "Where does ich go?",
-          "answer": "Behind the verb. In English that sounds like \"Tomorrow go I\", but in German it is normal.",
+          "answer": "Behind the verb. In English that sounds like \"On Tuesday learn I\", but in German it is normal.",
           "why": "When something else takes chair 1, the subject steps back behind the verb.",
-          "build": "Morgen gehe **ich**"
+          "build": "Am Dienstag lerne **ich**"
         },
         {
           "kind": "try",
@@ -152,24 +152,28 @@
           "prompt": "Start the same sentence with Ich instead. Which word is in chair 2 now?",
           "options": [
             "Ich",
-            "gehe",
-            "morgen"
+            "lerne",
+            "Dienstag"
           ],
           "answer": 1,
-          "explain": "gehe. Ich gehe morgen ins Kino. Chair 2 is always the verb, whatever you start with.",
-          "whyNot": ["Ich is in chair 1 now. Chair 2 is always the verb.","","Morgen has moved behind the verb. It is not in chair 2."]
+          "explain": "lerne. Ich lerne am Dienstag Deutsch. Chair 2 is always the verb, whatever you start with.",
+          "whyNot": [
+            "Ich is the doer. If it starts the sentence, it takes chair 1, and the verb follows in chair 2.",
+            "",
+            "Dienstag is only part of the time phrase. It is never the verb, and the verb takes chair 2."
+          ]
         },
         {
           "kind": "step",
           "id": "a1-09.think.7",
           "ask": "What is left?",
-          "answer": "Where you are going: ins Kino. It fills the rest of the sentence.",
+          "answer": "What you learn: Deutsch. It fills the rest of the sentence.",
           "why": "Everything after the verb and the subject follows in a natural order.",
-          "build": "Morgen gehe ich **ins Kino.**"
+          "build": "Am Dienstag lerne ich **Deutsch.**"
         }
       ],
       "finish": {
-        "de": "Morgen gehe ich ins Kino."
+        "de": "Am Dienstag lerne ich Deutsch."
       }
     },
     {

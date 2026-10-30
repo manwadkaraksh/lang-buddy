@@ -840,13 +840,10 @@
         {
           "kind": "typed",
           "id": "a1-55.q7",
-          "q": "Translate: \"I'm just looking.\"",
-          "accept": [
-            "Ich schaue nur.",
-            "Ich schaue nur, danke."
-          ],
-          "why": "Ich schaue nur.",
-          "explain": "Ich schaue nur is the polite way to say you don't need help. Schauen means to look, and nur means only. You can add danke to be friendly."
+          "q": "Translate: \"It's too expensive for me.\"",
+          "accept": ["Das ist mir zu teuer."],
+          "why": "Das ist mir zu teuer.",
+          "explain": "Zu teuer means too expensive. Mir is the dative: it says for whom."
         },
         {
           "kind": "choice",

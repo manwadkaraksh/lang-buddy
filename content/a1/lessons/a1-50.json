@@ -661,12 +661,11 @@
         {
           "kind": "typed",
           "id": "a1-50.q1",
-          "q": "Translate: \"Do you fancy going to the cinema?\"",
-          "accept": [
-            "Hast du Lust, ins Kino zu gehen?"
-          ],
-          "why": "Hast du Lust, ins Kino zu gehen? zu + infinitive at the end.",
-          "explain": "Lust haben means 'to feel like'. After it, a clause with zu + infinitive follows, with the infinitive at the end: Hast du Lust, ins Kino zu gehen? The comma separates the two parts."
+          "q": "Translate: \"Do you fancy going swimming?\"",
+          "gloss": "schwimmen = to swim",
+          "accept": ["Hast du Lust, schwimmen zu gehen?", "Hast du Lust zu schwimmen?", "Haben Sie Lust, schwimmen zu gehen?", "Haben Sie Lust zu schwimmen?"],
+          "why": "Hast du Lust, schwimmen zu gehen?",
+          "explain": "Lust haben + zu + infinitive at the end. The English does not say if it is du or Sie, so both are right."
         },
         {
           "kind": "typed",
@@ -731,12 +730,11 @@
         {
           "kind": "typed",
           "id": "a1-50.q6",
-          "q": "Translate: \"Does Friday suit you?\" (passen)",
-          "accept": [
-            "Passt dir Freitag?"
-          ],
-          "why": "Passt dir Freitag? dir is dative.",
-          "explain": "Passen takes the dative, so you ask about the person with dir: Passt dir Freitag? ('Does Friday suit you?'). The formal version is Passt Ihnen Freitag?"
+          "q": "Translate: \"Does Tuesday suit you?\" (passen)",
+          "gloss": "der Dienstag = Tuesday",
+          "accept": ["Passt dir Dienstag?", "Passt es dir am Dienstag?", "Passt Ihnen Dienstag?", "Passt es Ihnen am Dienstag?"],
+          "why": "Passt dir Dienstag?",
+          "explain": "Passen takes the dative: dir (du) or Ihnen (Sie). The English does not say which, so both are right."
         },
         {
           "kind": "choice",

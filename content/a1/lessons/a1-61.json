@@ -791,12 +791,11 @@
         {
           "kind": "typed",
           "id": "a1-61.q5",
-          "q": "Translate: \"Where do I have to sign?\"",
-          "accept": [
-            "Wo muss ich unterschreiben?"
-          ],
-          "why": "Wo muss ich unterschreiben?",
-          "explain": "Unterschreiben means to sign (it is inseparable, so it stays whole after muss). Die Unterschrift is the signature. A form usually has a line marked Unterschrift."
+          "q": "Translate: \"Where do I have to enter the date?\"",
+          "gloss": "eintragen = to enter (in a form)",
+          "accept": ["Wo muss ich das Datum eintragen?"],
+          "why": "Wo muss ich das Datum eintragen?",
+          "explain": "Eintragen is separable, and after muss it stays together at the end."
         },
         {
           "kind": "choice",

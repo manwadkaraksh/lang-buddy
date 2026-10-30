@@ -184,10 +184,11 @@
         {
           "kind": "typed",
           "id": "a1-12.q3",
-          "q": "Translate: \"I'm hungry.\"",
-          "accept": ["Ich habe Hunger."],
-          "why": "Ich habe Hunger. German has hunger.",
-          "explain": "German says 'I have hunger', not 'I am hungry'. The same pattern is used for Durst (thirst) and Angst (fear): Ich habe Durst. Learn the whole phrase, because translating word by word will not work."
+          "q": "Translate: \"I'm thirsty.\"",
+          "gloss": "der Durst = thirst",
+          "accept": ["Ich habe Durst."],
+          "why": "Ich habe Durst.",
+          "explain": "German says 'I have thirst': Ich habe Durst, just like Ich habe Hunger. The verb is haben, not sein."
         },
         {
           "kind": "typed",
@@ -246,10 +247,11 @@
         {
           "kind": "typed",
           "id": "a1-12.q8",
-          "q": "How do you say \"I'm cold\"?",
-          "accept": ["Mir ist kalt."],
-          "why": "Mir ist kalt.",
-          "explain": "German uses 'to me is cold': Mir ist kalt. Mir is the dative of ich ('to me'), and the same pattern works for warm: Mir ist warm. Ich bin kalt would mean you are cold to the touch, like an object."
+          "q": "How do you say \"I'm tired\"?",
+          "gloss": "müde = tired",
+          "accept": ["Ich bin müde."],
+          "why": "Ich bin müde.",
+          "explain": "Müde is an adjective, so it goes with sein: Ich bin müde. The verb is sein, unlike Hunger and Durst, which use haben."
         }
       ]
     }

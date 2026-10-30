@@ -138,23 +138,23 @@
     {
       "id": "a1-21.s.think",
       "type": "walkthrough",
-      "title": "Build: Ich habe keine Zeit",
-      "goal": "You have no time.",
+      "title": "Build: Wir haben keinen Garten",
+      "goal": "We have no garden.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-21.think.1",
-          "ask": "Which verb do you need?",
-          "answer": "\"Have\": haben. With ich it is habe.",
+          "ask": "Which verb do you need, and who is the doer?",
+          "answer": "\"Have\": haben. You and others: wir. With wir the verb looks like the infinitive: haben.",
           "why": "You know this verb from Lesson 12.",
-          "build": "**Ich habe**"
+          "build": "**Wir haben**"
         },
         {
           "kind": "step",
           "id": "a1-21.think.2",
           "ask": "What is the noun?",
-          "answer": "\"Time\": die Zeit. There is no ein or der in front of it, because in English you just say \"time\".",
-          "why": "Nouns without an article are the ones that need a closer look when you say no."
+          "answer": "\"Garden\": der Garten. There is an ein in \"a garden\" that you cannot see, because you are saying there is none.",
+          "why": "Nouns with ein, or with no article at all, are the ones that need kein."
         },
         {
           "kind": "step",
@@ -166,27 +166,31 @@
         {
           "kind": "try",
           "id": "a1-21.think.4",
-          "prompt": "Choose the word: Ich habe ___ Zeit.",
+          "prompt": "Choose the word: Wir haben ___ Garten.",
           "options": [
             "kein",
             "keine",
-            "nicht"
+            "keinen"
           ],
-          "answer": 1,
-          "explain": "keine. Zeit is feminine (die Zeit), and kein works like ein: it takes an -e for feminine words.",
-          "whyNot": ["kein is for masculine and neuter words. Zeit is feminine.","","nicht negates verbs and adjectives, or a noun that already has der, die, das or mein. Zeit has no article, so it needs a form of kein."],
-          "build": "Ich habe **keine** Zeit."
+          "answer": 2,
+          "explain": "keinen. Garten is masculine (der Garten), and as the object it takes -n: ein becomes einen, so kein becomes keinen.",
+          "whyNot": [
+            "kein is the masculine form only when the noun is the subject. Garten is the object here.",
+            "keine is for feminine nouns and plurals. Garten is masculine.",
+            ""
+          ],
+          "build": "Wir haben **keinen** Garten."
         },
         {
           "kind": "step",
           "id": "a1-21.think.5",
-          "ask": "What about a sentence with no noun, like \"I'm not working\"?",
-          "answer": "There is no noun, so you use nicht: Ich arbeite nicht.",
+          "ask": "What about a sentence with no noun, like \"We are not working\"?",
+          "answer": "There is no noun, so you use nicht: Wir arbeiten nicht.",
           "why": "kein replaces ein (or nothing) before a noun. For verbs, adjectives and names, it is nicht."
         }
       ],
       "finish": {
-        "de": "Ich habe keine Zeit."
+        "de": "Wir haben keinen Garten."
       }
     },
     {
@@ -250,26 +254,28 @@
         {
           "kind": "typed",
           "id": "a1-21.q1",
-          "q": "Negate: Ich habe ein Fahrrad.",
-          "accept": ["Ich habe kein Fahrrad."],
-          "why": "Ich habe kein Fahrrad.",
-          "explain": "Kein is the negative of ein and is used for nouns. It follows the same endings as ein: kein Fahrrad (neuter), keine Wohnung, kein Hund. 'No bike' is kein Fahrrad, not nicht ein Fahrrad."
+          "q": "Negate: Ich habe ein Handy.",
+          "accept": ["Ich habe kein Handy."],
+          "why": "Ich habe kein Handy.",
+          "explain": "Kein replaces ein and negates a noun with an indefinite article: Ich habe kein Handy."
         },
         {
           "kind": "typed",
           "id": "a1-21.q2",
-          "q": "Negate: Das ist teuer.",
-          "accept": ["Das ist nicht teuer."],
-          "why": "Das ist nicht teuer.",
-          "explain": "With an adjective, a verb or a whole sentence, you use nicht. Nicht goes before the adjective: nicht teuer. Kein is only for nouns with ein or without an article."
+          "q": "Negate: Die Suppe ist heiß.",
+          "gloss": "die Suppe = soup",
+          "accept": ["Die Suppe ist nicht heiß."],
+          "why": "Die Suppe ist nicht heiß.",
+          "explain": "Nicht negates adjectives and verbs: Die Suppe ist nicht heiß. Kein only replaces ein or no article."
         },
         {
           "kind": "typed",
           "id": "a1-21.q3",
-          "q": "Negate: Wir haben Zeit.",
-          "accept": ["Wir haben keine Zeit."],
-          "why": "Wir haben keine Zeit.",
-          "explain": "Zeit has no article here, and nouns without an article are negated with kein. Zeit is feminine, so it is keine Zeit, just like eine."
+          "q": "Negate: Wir haben Geld.",
+          "gloss": "das Geld = money",
+          "accept": ["Wir haben kein Geld."],
+          "why": "Wir haben kein Geld.",
+          "explain": "A noun without an article is negated with kein: Wir haben kein Geld."
         },
         {
           "kind": "choice",
@@ -294,10 +300,10 @@
         {
           "kind": "typed",
           "id": "a1-21.q6",
-          "q": "Negate: Ich arbeite heute.",
-          "accept": ["Ich arbeite heute nicht."],
-          "why": "Ich arbeite heute nicht.",
-          "explain": "To negate a verb, put nicht after the verb and its objects, at the end of the sentence if nothing else follows: Ich arbeite heute nicht. Nicht is placed just before the thing it negates."
+          "q": "Negate: Ich komme heute.",
+          "accept": ["Ich komme heute nicht."],
+          "why": "Ich komme heute nicht.",
+          "explain": "A verb is negated with nicht, and nicht goes at the end: Ich komme heute nicht."
         },
         {
           "kind": "typed",

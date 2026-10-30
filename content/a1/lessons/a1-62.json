@@ -636,23 +636,20 @@
         {
           "kind": "typed",
           "id": "a1-62.q1",
-          "q": "Translate: \"I'd like to collect a parcel.\"",
-          "accept": [
-            "Ich möchte ein Paket abholen."
-          ],
-          "why": "Ich möchte ein Paket abholen.",
-          "explain": "Abholen is separable, but after the modal möchte it stays whole at the end. Ein Paket is neuter and the object. You pick up a parcel at the counter with your ID and the notification slip."
+          "q": "Translate: \"I'd like to send a parcel to England.\"",
+          "gloss": "das Paket = parcel",
+          "accept": ["Ich möchte ein Paket nach England schicken."],
+          "why": "Ich möchte ein Paket nach England schicken.",
+          "explain": "Nach goes with countries and cities. Das Paket is neuter, so ein."
         },
         {
           "kind": "typed",
           "id": "a1-62.q2",
-          "q": "Translate: \"ten stamps, please\"",
-          "accept": [
-            "Zehn Briefmarken, bitte.",
-            "Zehn Briefmarken bitte."
-          ],
-          "why": "Zehn Briefmarken, bitte.",
-          "explain": "Die Briefmarke (stamp) is feminine and the plural is Briefmarken. After a number, the noun is plural: zehn Briefmarken. Bitte makes it a polite request."
+          "q": "Translate: \"five stamps, please\"",
+          "gloss": "die Briefmarke = stamp",
+          "accept": ["Fünf Briefmarken, bitte.", "Fünf Briefmarken bitte."],
+          "why": "Fünf Briefmarken, bitte.",
+          "explain": "Briefmarke is feminine, so the plural is Briefmarken."
         },
         {
           "kind": "typed",
@@ -729,13 +726,11 @@
         {
           "kind": "typed",
           "id": "a1-62.q8",
-          "q": "Translate: \"How much does it cost to England?\"",
-          "accept": [
-            "Was kostet das nach England?",
-            "Was kostet es nach England?"
-          ],
-          "why": "Was kostet das nach England?",
-          "explain": "Was kostet das nach England? asks the price for sending something. Nach is used with countries and cities without an article. Das refers to the item you hand over."
+          "q": "Translate: \"How much does it cost to Spain?\"",
+          "gloss": "Spanien = Spain",
+          "accept": ["Was kostet das nach Spanien?", "Was kostet es nach Spanien?"],
+          "why": "Was kostet das nach Spanien?",
+          "explain": "Nach goes with countries and cities. Was kostet das? asks for the price."
         }
       ]
     }

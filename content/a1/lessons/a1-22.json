@@ -201,10 +201,11 @@
         {
           "kind": "typed",
           "id": "a1-22.q3",
-          "q": "Ask what time it is (either way).",
-          "accept": ["Wie spät ist es?", "Wie viel Uhr ist es?"],
-          "why": "Wie spät ist es? or Wie viel Uhr ist es?",
-          "explain": "Wie spät ist es? literally asks 'how late is it?' and Wie viel Uhr ist es? asks 'how much o'clock is it?'. Both are everyday and equally correct. Don't say Was ist die Zeit?, which means something else."
+          "q": "Ask when the shop opens.",
+          "gloss": "öffnen = to open; der Laden = shop",
+          "accept": ["Wann öffnet der Laden?", "Wann macht der Laden auf?"],
+          "why": "Wann öffnet der Laden?",
+          "explain": "Wann asks for the time, and the verb comes second: Wann öffnet der Laden? Aufmachen is the everyday way to say it: Wann macht der Laden auf?"
         },
         {
           "kind": "choice",
@@ -239,10 +240,11 @@
         {
           "kind": "typed",
           "id": "a1-22.q7",
-          "q": "Translate: \"The film starts at 8 pm.\"",
-          "accept": ["Der Film beginnt um zwanzig Uhr.", "Der Film beginnt um 20 Uhr."],
-          "why": "Der Film beginnt um zwanzig Uhr.",
-          "explain": "Beginnen means 'to begin' and takes um with a time: um 20 Uhr. 8 pm is 20 Uhr on the 24-hour clock. Der Film is masculine and the verb is in second position."
+          "q": "Translate: \"The shop closes at 6 pm.\"",
+          "gloss": "schließen = to close",
+          "accept": ["Der Laden schließt um 18 Uhr.", "Der Laden schließt um achtzehn Uhr."],
+          "why": "Der Laden schließt um 18 Uhr.",
+          "explain": "Um + a time says 'at': um 18 Uhr. In opening hours, German uses the 24-hour clock."
         },
         {
           "kind": "choice",

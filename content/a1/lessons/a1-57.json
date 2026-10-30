@@ -680,12 +680,10 @@
         {
           "kind": "typed",
           "id": "a1-57.q3",
-          "q": "Start with Manchmal: Ich trinke Tee.",
-          "accept": [
-            "Manchmal trinke ich Tee."
-          ],
-          "why": "Manchmal trinke ich Tee. V2: verb second, subject third.",
-          "explain": "If you start with the adverb, the verb stays second and the subject moves behind it: Manchmal trinke ich Tee. The same applies to oft, immer and nie."
+          "q": "Start with Oft: Ich gehe ins Kino.",
+          "accept": ["Oft gehe ich ins Kino."],
+          "why": "Oft gehe ich ins Kino.",
+          "explain": "With Oft in chair 1, the verb takes chair 2 and ich steps behind it."
         },
         {
           "kind": "typed",
@@ -700,14 +698,10 @@
         {
           "kind": "typed",
           "id": "a1-57.q5",
-          "q": "Translate: \"twice a week\"",
-          "accept": [
-            "zweimal pro Woche",
-            "zweimal in der Woche",
-            "zweimal die Woche"
-          ],
-          "why": "zweimal pro Woche. (or zweimal in der Woche)",
-          "explain": "Zweimal is 'twice', and pro Woche means 'per week'. Pro is the easiest way to say 'per'. In der Woche also works."
+          "q": "Translate: \"three times a week\"",
+          "accept": ["dreimal pro Woche", "dreimal in der Woche", "dreimal die Woche"],
+          "why": "dreimal pro Woche",
+          "explain": "A number + mal says how often: dreimal. Pro Woche or in der Woche says per week."
         },
         {
           "kind": "typed",

@@ -128,8 +128,8 @@
     {
       "id": "a1-26.s.think",
       "type": "walkthrough",
-      "title": "Build: Ich kaufe einen Kaffee",
-      "goal": "I'm buying a coffee.",
+      "title": "Build: Ich trinke einen Saft",
+      "goal": "I'm drinking a juice.",
       "moves": [
         {
           "kind": "step",
@@ -143,56 +143,60 @@
           "kind": "step",
           "id": "a1-26.think.2",
           "ask": "What is the action?",
-          "answer": "\"Buying\": kaufen. That is the infinitive, the dictionary form.",
+          "answer": "\"Drinking\": trinken. That is the infinitive, the dictionary form.",
           "why": "You start from the infinitive and fit it to the doer."
         },
         {
           "kind": "step",
           "id": "a1-26.think.3",
           "ask": "How does the verb fit ich?",
-          "answer": "Take off -en to get the stem kauf, then add -e: kaufe.",
+          "answer": "Take off -en to get the stem trink, then add -e: trinke.",
           "why": "You learned in Lesson 13 that every doer has its own ending, and ich always takes -e.",
-          "build": "Ich **kaufe**"
+          "build": "Ich **trinke**"
         },
         {
           "kind": "step",
           "id": "a1-26.think.4",
-          "ask": "What is being bought?",
-          "answer": "A coffee: der Kaffee. The der tells you it is masculine.",
+          "ask": "What is being drunk?",
+          "answer": "A juice: der Saft. The der tells you it is masculine.",
           "why": "In the accusative only masculine words change, so you always check the gender first."
         },
         {
           "kind": "step",
           "id": "a1-26.think.5",
-          "ask": "Is the coffee the doer?",
-          "answer": "No. Ask \"I buy what?\": a coffee. Something is done to the coffee, so it is the object, and the object takes the accusative.",
+          "ask": "Is the juice the doer?",
+          "answer": "No. Ask \"I drink what?\": a juice. Something is done to the juice, so it is the object, and the object takes the accusative.",
           "why": "The thing something is done to is the object.",
-          "build": "Ich kaufe … **Kaffee**"
+          "build": "Ich trinke … **Saft**"
         },
         {
           "kind": "step",
           "id": "a1-26.think.6",
           "ask": "Which article do you use?",
-          "answer": "On its own it would be ein Kaffee. In the accusative a masculine ein gets -en: einen. (der becomes den, and kein becomes keinen.)",
+          "answer": "On its own it would be ein Saft. In the accusative a masculine ein gets -en: einen. (der becomes den, and kein becomes keinen.)",
           "why": "Every masculine accusative article ends in -n: den, einen, keinen.",
-          "build": "Ich kaufe **einen** Kaffee."
+          "build": "Ich trinke **einen** Saft."
         },
         {
           "kind": "try",
           "id": "a1-26.think.7",
-          "prompt": "Now you buy a pretzel. Ich kaufe ___ Brezel.",
+          "prompt": "Now you drink a water. Ich trinke ___ Wasser.",
           "options": [
             "ein",
             "eine",
             "einen"
           ],
-          "answer": 1,
-          "explain": "eine. Die Brezel is feminine, and feminine words do not change in the accusative.",
-          "whyNot": ["ein is for neuter words, and for masculine ones before the verb. Brezel is feminine.","","einen is only for masculine words in the accusative. Brezel is feminine."]
+          "answer": 0,
+          "explain": "ein. Das Wasser is neuter, and neuter words do not change in the accusative.",
+          "whyNot": [
+            "",
+            "eine is for feminine words. Das Wasser is neuter.",
+            "einen is only for masculine words in the accusative. Das Wasser is neuter, so it does not change."
+          ]
         }
       ],
       "finish": {
-        "de": "Ich kaufe einen Kaffee."
+        "de": "Ich trinke einen Saft."
       }
     },
     {
@@ -306,10 +310,10 @@
         {
           "kind": "typed",
           "id": "a1-26.q7",
-          "q": "Correct it: Das ist einen Apfel.",
-          "accept": ["Das ist ein Apfel."],
-          "why": "Das ist ein Apfel. sein takes no accusative.",
-          "explain": "Sein does not take an object; it links two things that are the same. So after sein you use the nominative: Das ist ein Apfel. Ein stays ein, not einen."
+          "q": "Correct it: Das ist einen Hund.",
+          "accept": ["Das ist ein Hund."],
+          "why": "Das ist ein Hund.",
+          "explain": "After Das ist the noun is the subject, so it stays in the nominative: ein Hund. Einen comes only for an object."
         },
         {
           "kind": "choice",

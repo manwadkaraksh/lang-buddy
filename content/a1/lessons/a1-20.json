@@ -166,32 +166,32 @@
         {
           "kind": "choice",
           "id": "a1-20.q1",
-          "q": "___ Stuhl (der Stuhl)",
-          "options": ["ein", "eine"],
+          "q": "___ Hund (der Hund)",
+          "gloss": "der Hund = dog",
+          "options": ["ein", "eine", "einen"],
           "answer": 0,
-          "why": "ein Stuhl. der becomes ein.",
-          "explain": "Ein is the indefinite article for masculine and neuter nouns; eine is for feminine. Der Stuhl is masculine, so ein Stuhl. Compare English 'a chair'.",
-          "whyNot": ["","Eine is for feminine nouns (die). Stuhl is masculine."]
+          "why": "ein.",
+          "explain": "Der Hund is masculine, and as the subject ('Das ist ...') the form is ein: ein Hund. The form einen comes only when the noun is the object."
         },
         {
           "kind": "choice",
           "id": "a1-20.q2",
-          "q": "___ Tasche (die Tasche)",
-          "options": ["ein", "eine"],
+          "q": "___ Tür (die Tür)",
+          "gloss": "die Tür = door",
+          "options": ["ein", "eine", "einen"],
           "answer": 1,
-          "why": "eine Tasche. die becomes eine.",
-          "explain": "Die Tasche is feminine, so the indefinite article is eine. A trick: die becomes eine, der and das both become ein.",
-          "whyNot": ["Ein is for masculine and neuter nouns. Tasche is feminine.",""]
+          "why": "eine.",
+          "explain": "Die Tür is feminine, so the article is eine: eine Tür."
         },
         {
           "kind": "choice",
           "id": "a1-20.q3",
-          "q": "___ Fenster (das Fenster)",
-          "options": ["ein", "eine"],
+          "q": "___ Buch (das Buch)",
+          "gloss": "das Buch = book",
+          "options": ["ein", "eine", "einen"],
           "answer": 0,
-          "why": "ein Fenster. das becomes ein.",
-          "explain": "Das Fenster is neuter, and neuter nouns use ein, just like masculine. Only the feminine is different: eine.",
-          "whyNot": ["","Eine is feminine. Fenster is neuter."]
+          "why": "ein.",
+          "explain": "Das Buch is neuter, so ein, just like ein Fenster: ein Buch."
         },
         {
           "kind": "choice",

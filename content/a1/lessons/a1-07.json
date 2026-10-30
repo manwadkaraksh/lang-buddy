@@ -202,26 +202,28 @@
         {
           "kind": "typed",
           "id": "a1-07.q3",
-          "q": "Make it formal: Woher kommst du?",
-          "accept": ["Woher kommen Sie?"],
-          "why": "Woher kommen Sie?",
-          "explain": "To change du into Sie, change the pronoun and the verb ending: du kommst becomes Sie kommen. Sie always takes the same ending as wir and sie (they): -en. The capital S is what separates 'you formal' from 'she' or 'they'."
+          "q": "Make it formal: Wie alt bist du?",
+          "gloss": "alt = old",
+          "accept": ["Wie alt sind Sie?"],
+          "why": "Wie alt sind Sie?",
+          "explain": "With Sie the verb sein is sind, not bist: Wie alt sind Sie? Formal Sie always takes the verb form of wir and sie (plural)."
         },
         {
           "kind": "typed",
           "id": "a1-07.q4",
-          "q": "Make it informal: Wo wohnen Sie?",
-          "accept": ["Wo wohnst du?"],
-          "why": "Wo wohnst du?",
-          "explain": "Going from Sie to du, the verb ending goes from -en to -st: wohnen becomes wohnst. Most regular verbs follow this: du kommst, du heißt (the s is already there), du machst."
+          "q": "Make it informal: Sind Sie Studentin?",
+          "gloss": "die Studentin = student (female)",
+          "accept": ["Bist du Studentin?", "Bist du Student?"],
+          "why": "Bist du Studentin?",
+          "explain": "With du the verb sein is bist: Bist du Studentin? A woman is a Studentin, a man is a Student."
         },
         {
           "kind": "typed",
           "id": "a1-07.q5",
-          "q": "Correct the mistake: Wie heißt Sie?",
-          "accept": ["Wie heißen Sie?"],
-          "why": "Wie heißen Sie? Formal Sie takes the -en ending.",
-          "explain": "Formal Sie needs the verb in the -en form (heißen), the same as for wir. Heißt would go with er, sie (she) or ihr. So the question is Wie heißen Sie? and a common slip is to use Sie with the du verb."
+          "q": "Correct the mistake: Woher kommt Sie?",
+          "accept": ["Woher kommen Sie?"],
+          "why": "Woher kommen Sie?",
+          "explain": "Sie (formal 'you') takes the verb ending -en, the same as wir and sie (they): Woher kommen Sie? Kommt is for er, sie (she) and es."
         },
         {
           "kind": "choice",
@@ -236,10 +238,10 @@
         {
           "kind": "typed",
           "id": "a1-07.q7",
-          "q": "Was ___ du beruflich?",
-          "accept": ["machst"],
-          "why": "machst",
-          "explain": "Was machst du beruflich? asks what your job is (beruflich means 'professionally'). Machen is a regular verb, so du gets -st: machst. It is a friendly alternative to the more formal Was sind Sie von Beruf?"
+          "q": "Wo ___ du? (wohnen)",
+          "accept": ["wohnst"],
+          "why": "wohnst.",
+          "explain": "With du the verb ends in -st: du wohnst. Wo wohnst du? means 'Where do you live?'"
         },
         {
           "kind": "choice",

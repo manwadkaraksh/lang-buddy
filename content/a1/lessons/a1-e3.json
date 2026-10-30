@@ -605,13 +605,10 @@
         {
           "kind": "typed",
           "id": "a1-e3.q1",
-          "q": "Translate: \"I need something for a cough.\"",
-          "accept": [
-            "Ich brauche etwas gegen Husten.",
-            "Ich brauche etwas gegen den Husten."
-          ],
-          "why": "Ich brauche etwas gegen Husten.",
-          "explain": "Gegen means 'against', and etwas gegen Husten is 'something for a cough'. After gegen the illness usually has no article. The Apotheke will show you options."
+          "q": "Translate: \"I need something for a headache.\"",
+          "accept": ["Ich brauche etwas gegen Kopfschmerzen."],
+          "why": "Ich brauche etwas gegen Kopfschmerzen.",
+          "explain": "Gegen + the accusative says what the medicine is for. Kopfschmerzen is plural and needs no article."
         },
         {
           "kind": "typed",
@@ -639,12 +636,11 @@
         {
           "kind": "typed",
           "id": "a1-e3.q4",
-          "q": "Translate: \"Are there side effects?\"",
-          "accept": [
-            "Gibt es Nebenwirkungen?"
-          ],
-          "why": "Gibt es Nebenwirkungen?",
-          "explain": "Nebenwirkungen means side effects (neben = beside, Wirkung = effect). Gibt es ...? means 'is there/are there ...?' and is followed by the accusative. The plural needs no article here."
+          "q": "Translate: \"Do I need a prescription?\"",
+          "gloss": "das Rezept = prescription",
+          "accept": ["Brauche ich ein Rezept?"],
+          "why": "Brauche ich ein Rezept?",
+          "explain": "Brauchen takes the accusative: ein Rezept (neuter, so ein)."
         },
         {
           "kind": "choice",
@@ -685,12 +681,10 @@
         {
           "kind": "typed",
           "id": "a1-e3.q7",
-          "q": "Translate: \"How often do I have to take it?\"",
-          "accept": [
-            "Wie oft muss ich das nehmen?"
-          ],
-          "why": "Wie oft muss ich das nehmen? müssen + infinitive at the end.",
-          "explain": "Wie oft muss ich das nehmen? asks how often you have to take it. Müssen is a modal verb, so nehmen goes to the end. Das refers to the medicine."
+          "q": "Translate: \"How long do I have to take it?\"",
+          "accept": ["Wie lange muss ich das nehmen?"],
+          "why": "Wie lange muss ich das nehmen?",
+          "explain": "Wie lange asks for the duration. Müssen sends the second verb to the end."
         },
         {
           "kind": "choice",

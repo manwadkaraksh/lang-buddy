@@ -527,13 +527,10 @@
         {
           "kind": "typed",
           "id": "a1-51.q1",
-          "q": "Greeting for a letter to Herr Becker?",
-          "accept": [
-            "Sehr geehrter Herr Becker,",
-            "Sehr geehrter Herr Becker"
-          ],
-          "why": "Sehr geehrter Herr Becker, masculine, so -r.",
-          "explain": "A formal letter to a man opens with Sehr geehrter Herr + surname, followed by a comma. Geehrter has -r because Herr is masculine; to a woman it would be Sehr geehrte Frau Becker. Don't use a first name in a formal letter."
+          "q": "Greeting for a letter to Frau Wagner?",
+          "accept": ["Sehr geehrte Frau Wagner,", "Sehr geehrte Frau Wagner"],
+          "why": "Sehr geehrte Frau Wagner,",
+          "explain": "For a woman the formal greeting is Sehr geehrte (with -e), not geehrter. Then a comma and a small letter on the next line."
         },
         {
           "kind": "typed",
@@ -551,12 +548,10 @@
         {
           "kind": "typed",
           "id": "a1-51.q3",
-          "q": "Formal closing?",
-          "accept": [
-            "Mit freundlichen Grüßen"
-          ],
-          "why": "Mit freundlichen Grüßen",
-          "explain": "Mit freundlichen Grüßen is the standard formal closing, 'with friendly greetings'. It stays unchanged whatever the gender of the recipient. Informal letters end with Liebe Grüße or Viele Grüße."
+          "q": "Closing for a message to a friend?",
+          "accept": ["Liebe Grüße", "Viele Grüße", "Herzliche Grüße", "Bis bald"],
+          "why": "Liebe Grüße",
+          "explain": "Liebe Grüße and Viele Grüße are the usual friendly closings. Mit freundlichen Grüßen is too formal here."
         },
         {
           "kind": "typed",
@@ -572,13 +567,11 @@
         {
           "kind": "typed",
           "id": "a1-51.q5",
-          "q": "Translate: \"Thank you for the invitation.\"",
-          "accept": [
-            "Vielen Dank für die Einladung!",
-            "Vielen Dank für die Einladung"
-          ],
-          "why": "Vielen Dank für die Einladung!",
-          "explain": "Danke für + accusative says what you're thanking for: Vielen Dank für die Einladung. Die Einladung is feminine, so die. Vielen Dank is a stronger Danke."
+          "q": "Translate: \"Thank you for your message.\"",
+          "gloss": "die Nachricht = message",
+          "accept": ["Vielen Dank für deine Nachricht!", "Vielen Dank für Ihre Nachricht!", "Vielen Dank für deine Nachricht", "Vielen Dank für Ihre Nachricht"],
+          "why": "Vielen Dank für deine Nachricht!",
+          "explain": "Für takes the accusative. Die Nachricht is feminine, so deine (du) or Ihre (Sie). The English does not say which, so both are right."
         },
         {
           "kind": "typed",
@@ -603,12 +596,10 @@
         {
           "kind": "typed",
           "id": "a1-51.q8",
-          "q": "Translate: \"Unfortunately I can't come.\"",
-          "accept": [
-            "Ich kann leider nicht kommen."
-          ],
-          "why": "Ich kann leider nicht kommen.",
-          "explain": "Leider (unfortunately) goes after the verb and before nicht: Ich kann leider nicht kommen. It softens the refusal, which is polite when you decline an invitation. The modal kann takes the infinitive at the end."
+          "q": "Translate: \"Unfortunately I have no time.\"",
+          "accept": ["Ich habe leider keine Zeit."],
+          "why": "Ich habe leider keine Zeit.",
+          "explain": "Leider (unfortunately) goes after the verb. Zeit is a noun with no article, so you negate it with keine: keine Zeit."
         }
       ]
     }

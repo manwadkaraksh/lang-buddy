@@ -255,10 +255,10 @@
         {
           "kind": "typed",
           "id": "a1-17.q4",
-          "q": "Correct it: Die Küche ist saubere.",
-          "accept": ["Die Küche ist sauber."],
-          "why": "Die Küche ist sauber. No ending after sein.",
-          "explain": "After sein the adjective stays in its basic form: Die Küche ist sauber. Endings (-e, -en) only appear when the adjective stands before a noun: eine saubere Küche."
+          "q": "Correct it: Das Zimmer ist kleine.",
+          "accept": ["Das Zimmer ist klein."],
+          "why": "Das Zimmer ist klein.",
+          "explain": "After sein, the adjective stays in its basic form with no ending: Das Zimmer ist klein. Endings come only when the adjective stands before a noun."
         },
         {
           "kind": "choice",
@@ -273,10 +273,11 @@
         {
           "kind": "typed",
           "id": "a1-17.q6",
-          "q": "Translate: \"The train is full.\"",
-          "accept": ["Der Zug ist voll."],
-          "why": "Der Zug ist voll.",
-          "explain": "Voll means full, and Der Zug is masculine, so you start with Der. Leer is the opposite (empty). A full train, bus or restaurant is voll."
+          "q": "Translate: \"The bus is empty.\"",
+          "gloss": "leer = empty",
+          "accept": ["Der Bus ist leer."],
+          "why": "Der Bus ist leer.",
+          "explain": "Bus is masculine, so der Bus. The adjective after sein takes no ending: Der Bus ist leer."
         },
         {
           "kind": "typed",

@@ -632,23 +632,20 @@
         {
           "kind": "typed",
           "id": "a1-e5.q3",
-          "q": "Translate: \"You have to separate the rubbish.\" (man)",
-          "accept": [
-            "Man muss den Müll trennen."
-          ],
-          "why": "Man muss den Müll trennen.",
-          "explain": "Man means 'one' or 'you in general', and it takes the er/sie/es form of the verb: man muss. Trennen means to separate, and it is used for sorting rubbish: Müll trennen. Der Müll is masculine, accusative den."
+          "q": "Translate: \"You have to close the door.\" (man)",
+          "gloss": "die Tür = door",
+          "accept": ["Man muss die Tür schließen."],
+          "why": "Man muss die Tür schließen.",
+          "explain": "Man + muss + the object, and the infinitive goes to the end."
         },
         {
           "kind": "typed",
           "id": "a1-e5.q4",
-          "q": "Translate: \"You mustn't drill on Sundays.\" (man)",
-          "accept": [
-            "Man darf sonntags nicht bohren.",
-            "Sonntags darf man nicht bohren."
-          ],
-          "why": "Man darf sonntags nicht bohren. nicht dürfen = forbidden (Lesson 59).",
-          "explain": "Nicht dürfen means you mustn't. Sonntags means 'on Sundays' and is an adverb. Bohren means to drill. The sentence works with the time first or after man."
+          "q": "Translate: \"You mustn't make noise at night.\" (man)",
+          "gloss": "der Lärm = noise; nachts = at night",
+          "accept": ["Man darf nachts keinen Lärm machen.", "Nachts darf man keinen Lärm machen."],
+          "why": "Man darf nachts keinen Lärm machen.",
+          "explain": "Darf nicht means 'mustn't'. Keinen is masculine accusative. Both orders keep the verb in chair 2."
         },
         {
           "kind": "typed",
@@ -691,12 +688,10 @@
         {
           "kind": "typed",
           "id": "a1-e5.q8",
-          "q": "Translate: \"Could you be quieter, please?\" (formal)",
-          "accept": [
-            "Können Sie bitte leiser sein?"
-          ],
-          "why": "Können Sie bitte leiser sein?",
-          "explain": "Können Sie bitte leiser sein? asks politely for less noise. Leiser is the comparative of leise (quiet). The formal Sie is used with neighbours you don't know well."
+          "q": "Translate: \"Could you close the door, please?\" (formal)",
+          "accept": ["Können Sie bitte die Tür schließen?"],
+          "why": "Können Sie bitte die Tür schließen?",
+          "explain": "Können Sie + the infinitive at the end is the polite way to ask."
         }
       ]
     }

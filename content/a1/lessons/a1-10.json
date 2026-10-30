@@ -231,10 +231,10 @@
         {
           "kind": "typed",
           "id": "a1-10.q5",
-          "q": "Correct it: Wo gehst du heute Abend?",
-          "accept": ["Wohin gehst du heute Abend?"],
-          "why": "Wohin gehst du heute Abend? Going somewhere needs wohin.",
-          "explain": "Wo asks where something is (location), wohin asks where to (direction), woher asks where from. Gehen is a movement, so you need wohin: Wohin gehst du heute Abend?."
+          "q": "Correct it: Wo fährst du morgen?",
+          "accept": ["Wohin fährst du morgen?", "Wo fährst du morgen hin?"],
+          "why": "Wohin fährst du morgen?",
+          "explain": "Wo asks for a place where you are; wohin asks for a direction, where you are going. With a verb of movement like fahren you need wohin: Wohin fährst du morgen?"
         },
         {
           "kind": "typed",
@@ -256,10 +256,10 @@
         {
           "kind": "typed",
           "id": "a1-10.q8",
-          "q": "Turn into an oder? question: Du bist müde.",
-          "accept": ["Du bist müde, oder?"],
-          "why": "Du bist müde, oder?",
-          "explain": "Adding oder? ('or?') to the end of a statement makes it a question that expects a yes: Du bist müde, oder?. It is like 'You're tired, aren't you?' in English. Use a comma before oder."
+          "q": "Turn into an oder? question: Ihr kommt morgen.",
+          "accept": ["Ihr kommt morgen, oder?"],
+          "why": "Ihr kommt morgen, oder?",
+          "explain": "Adding oder? to a statement turns it into a question that asks for agreement. The word order stays the same, and oder? goes at the end."
         }
       ]
     }

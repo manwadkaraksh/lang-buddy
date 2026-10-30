@@ -10,12 +10,13 @@ export type Given =
   | { kind: "typed"; text: string };
 
 /**
- * Typed answers ignore case, extra spaces and a closing ! . or ?. ä ö ü ß may be written ae oe ue ss (PRD 8.5), but an umlaut word
+ * Typed answers ignore case, extra spaces, commas and a closing ! . or ?. ä ö ü ß may be written ae oe ue ss (PRD 8.5), but an umlaut word
  * written with neither ("Bucher") is wrong: isCorrect compares the folded forms, and this function only cleans.
  */
 export function normalizeTyped(text: string): string {
   return text
     .trim()
+    .replace(/\s*,\s*/g, " ")
     .replace(/\s+/g, " ")
     .replace(/[!.?]+$/, "")
     .trim()

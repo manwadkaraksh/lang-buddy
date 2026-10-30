@@ -245,7 +245,7 @@
           "kind": "typed",
           "id": "a1-30.q2",
           "q": "Ask if a seat is free.",
-          "accept": ["Ist hier noch frei?"],
+          "accept": ["Ist hier noch frei?", "Ist dieser Platz frei?", "Ist hier frei?"],
           "why": "Ist hier noch frei?",
           "explain": "Ist hier noch frei? ('Is it still free here?') is the usual way to ask about a seat. Frei means free or unoccupied. You can also say Ist dieser Platz frei? ('Is this seat free?')."
         },
@@ -279,7 +279,7 @@
           "kind": "typed",
           "id": "a1-30.q6",
           "q": "Ask for the bill.",
-          "accept": ["Die Rechnung, bitte.", "Wir möchten zahlen.", "Wir möchten bitte zahlen."],
+          "accept": ["Die Rechnung, bitte.", "Wir möchten zahlen.", "Wir möchten bitte zahlen.", "Ich möchte zahlen.", "Ich möchte bitte zahlen.", "Zahlen, bitte."],
           "why": "Die Rechnung, bitte.",
           "explain": "Die Rechnung, bitte is the short, polite way to ask for the bill. Wir möchten zahlen works too. In Germany you usually pay at the table, and the waiter asks Zusammen oder getrennt? (together or separately)."
         },

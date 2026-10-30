@@ -190,7 +190,7 @@
           "kind": "typed",
           "id": "a1-34.q1",
           "q": "Ask \"Since when do you live in Berlin?\"",
-          "accept": ["Seit wann wohnst du in Berlin?"],
+          "accept": ["Seit wann wohnst du in Berlin?", "Seit wann wohnen Sie in Berlin?"],
           "why": "Seit wann wohnst du in Berlin?",
           "explain": "Seit wann asks when something started and is still going on. Present tense follows: Seit wann wohnst du in Berlin? In English you would use the perfect (have you lived), but German uses the present."
         },
@@ -198,7 +198,7 @@
           "kind": "typed",
           "id": "a1-34.q2",
           "q": "Translate: \"I've been learning German for two months.\"",
-          "accept": ["Ich lerne seit zwei Monaten Deutsch."],
+          "accept": ["Ich lerne seit zwei Monaten Deutsch.", "Ich lerne Deutsch seit zwei Monaten."],
           "why": "Ich lerne seit zwei Monaten Deutsch. Present tense with seit, and the dative plural -n.",
           "explain": "German uses the present tense with seit for something that began in the past and is still true: Ich lerne seit zwei Monaten Deutsch. Seit takes the dative, so Monat gets -en: zwei Monaten."
         },
@@ -230,7 +230,7 @@
           "kind": "typed",
           "id": "a1-34.q6",
           "q": "Ask \"How often do you do sport?\" (Sport machen)",
-          "accept": ["Wie oft machst du Sport?"],
+          "accept": ["Wie oft machst du Sport?", "Wie oft machen Sie Sport?"],
           "why": "Wie oft machst du Sport?",
           "explain": "Wie oft asks about frequency. Sport machen means to do sports. The pattern is question word + verb + subject: Wie oft machst du Sport? The usual answers are jeden Tag, einmal pro Woche and nie."
         },

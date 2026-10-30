@@ -235,7 +235,7 @@
           "kind": "typed",
           "id": "a1-36.q7",
           "q": "Translate: \"I don't care.\"",
-          "accept": ["Das ist mir egal.", "Das ist mir Wurst."],
+          "accept": ["Das ist mir egal.", "Das ist mir Wurst.", "Es ist mir egal."],
           "why": "Das ist mir egal. (or Das ist mir Wurst.)",
           "explain": "Das ist mir egal means 'I don't care'. Egal is something that is equal to you, and mir is the dative. Das ist mir Wurst is a colloquial version meaning 'it's sausage to me'."
         },

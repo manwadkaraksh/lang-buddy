@@ -560,7 +560,10 @@
           "id": "a1-33.q4",
           "q": "Your birthday is on 5 July. Answer: Wann hast du Geburtstag?",
           "accept": [
-            "Am fünften Juli."
+            "Am fünften Juli.",
+            "Am 5. Juli.",
+            "Ich habe am fünften Juli Geburtstag.",
+            "Ich habe am 5. Juli Geburtstag."
           ],
           "why": "Am fünften Juli. am ...ten + month.",
           "explain": "For 'on a date' you use am + the ordinal with -n: am fünften Juli. The -n is the dative ending, since am is an + dem. So the answer to Wann ... is am fünften Juli."

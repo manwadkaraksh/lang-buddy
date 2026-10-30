@@ -159,6 +159,185 @@
       "type": "walkthrough",
       "title": "Build: Der Bus fährt um acht ab",
       "goal": "The bus leaves at eight.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-37.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w-ab",
+                "text": "ab",
+                "at": [
+                  40,
+                  36
+                ],
+                "lang": "de",
+                "size": 64
+              },
+              {
+                "do": "write",
+                "id": "w-fahren",
+                "text": "fahren",
+                "at": {
+                  "after": "w-ab",
+                  "gap": 2
+                },
+                "lang": "de",
+                "size": 64
+              },
+              {
+                "do": "write",
+                "id": "gloss",
+                "text": "= to leave (by vehicle)",
+                "at": {
+                  "below": "w-ab",
+                  "gap": 4
+                },
+                "size": 34,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a1-37.think.2",
+            "draw": [
+              {
+                "do": "split",
+                "after": "w-ab"
+              },
+              {
+                "do": "underline",
+                "target": "w-fahren"
+              },
+              {
+                "do": "write",
+                "id": "bus",
+                "text": "Der Bus",
+                "at": [
+                  36,
+                  200
+                ],
+                "lang": "de",
+                "size": 46
+              },
+              {
+                "do": "write",
+                "id": "faehrt",
+                "text": "fährt",
+                "at": {
+                  "after": "bus",
+                  "gap": 14
+                },
+                "lang": "de",
+                "size": 46,
+                "tone": "accent"
+              },
+              {
+                "do": "arrow",
+                "from": "w-fahren",
+                "to": "faehrt",
+                "curve": true
+              },
+              {
+                "do": "write",
+                "id": "pos2",
+                "text": "position 2",
+                "at": {
+                  "below": "faehrt",
+                  "gap": 4
+                },
+                "size": 28,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a1-37.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "gap",
+                "text": "___",
+                "at": [
+                  470,
+                  200
+                ],
+                "size": 46,
+                "tone": "muted"
+              },
+              {
+                "do": "write",
+                "id": "end",
+                "text": "end",
+                "at": {
+                  "below": "gap",
+                  "gap": 4
+                },
+                "size": 28,
+                "tone": "accent",
+                "lang": "en"
+              },
+              {
+                "do": "motion",
+                "from": "w-ab",
+                "to": "gap"
+              }
+            ]
+          },
+          {
+            "at": "a1-37.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "um-acht",
+                "text": "um acht",
+                "at": {
+                  "after": "faehrt",
+                  "gap": 16
+                },
+                "lang": "de",
+                "size": 46
+              }
+            ]
+          },
+          {
+            "at": "a1-37.think.5",
+            "draw": [
+              {
+                "do": "move",
+                "id": "w-ab",
+                "to": "gap",
+                "path": "arc"
+              },
+              {
+                "do": "write",
+                "id": "stop",
+                "text": ".",
+                "at": {
+                  "after": "gap",
+                  "gap": 0
+                },
+                "size": 46
+              },
+              {
+                "do": "write",
+                "id": "en",
+                "text": "The bus leaves at eight.",
+                "at": [
+                  36,
+                  338
+                ],
+                "size": 34,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
       "moves": [
         {
           "kind": "step",

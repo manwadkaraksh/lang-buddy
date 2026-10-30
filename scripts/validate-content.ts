@@ -10,6 +10,7 @@ import { join, relative } from "node:path";
 import type { ZodType } from "zod";
 import { Cast, Course } from "../lib/content/course-schema";
 import { Lesson } from "../lib/content/schema";
+import { validateBoard } from "../lib/board/validate";
 import { seedNoteSchema } from "../lib/notes/note-schema";
 
 const root = process.cwd();
@@ -115,6 +116,8 @@ const wordSpelling = new Map<string, { de: string; where: string }>();
 for (const { file, lesson } of lessons.values()) {
   const raw = readJson(file) as Record<string, unknown>;
   const { words, ...rest } = raw;
+  // Board item ids are local to one board (checked by validateBoard), so they stay out of the course-wide id check.
+  for (const step of (rest.steps as Record<string, unknown>[]) ?? []) delete step.board;
   walkIds(rest, "", (id, path) => claimId(file, id, path));
 
   const wordIds = new Set<string>();
@@ -186,6 +189,9 @@ for (const { file, lesson } of lessons.values()) {
         checkSpeaker(item.reply.who, `${at}.items[${i}].reply.who`, item.reply);
       });
     } else if (step.type === "walkthrough") {
+      if (step.board) {
+        for (const problem of validateBoard(step.board, step.moves.map((move) => move.id))) fail(file, `${at}.board.${problem.path}`, problem.message);
+      }
       step.moves.forEach((move, m) => {
         if (move.kind === "try" && move.answer >= move.options.length) fail(file, `${at}.moves[${m}].answer`, `answer ${move.answer} is outside the ${move.options.length} options`);
       });

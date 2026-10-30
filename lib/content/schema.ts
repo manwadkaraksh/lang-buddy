@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { Board } from './board-schema';
 
 // Stable ids: never renamed once live. Progress, audio and saved words depend on them.
 const Id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
@@ -84,7 +85,7 @@ export const Step = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('mistakes'),
              items: z.array(z.object({ id: Id, when: z.string(), setup: z.string(), said: Line, reply: Line, fix: z.string() })) }),
   z.object({ ...base, type: z.literal('fact'), text: z.string() }),
-  z.object({ ...base, type: z.literal('walkthrough'), goal: z.string(), moves: z.array(WalkMove).min(5).max(12),
+  z.object({ ...base, type: z.literal('walkthrough'), goal: z.string(), moves: z.array(WalkMove).min(5).max(12), board: Board.optional(),
              finish: z.object({ de: z.string(), who: CharId.default('narrator') }) }),
   z.object({ ...base, type: z.literal('quiz'), questions: z.array(Question).min(4).max(10) }),
 ]);

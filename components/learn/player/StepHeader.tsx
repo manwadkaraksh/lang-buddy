@@ -12,6 +12,7 @@ export function StepHeader({
   headingRef,
   hint,
   hintIcon = "info",
+  compact = false,
   children,
 }: {
   eyebrow: string;
@@ -19,13 +20,15 @@ export function StepHeader({
   headingRef: RefObject<HTMLHeadingElement | null>;
   hint?: string;
   hintIcon?: "info" | "clock";
+  /** Tighter spacing and a smaller title, for steps that must fit one phone screen (a walkthrough with a board). */
+  compact?: boolean;
   children?: React.ReactNode;
 }) {
   const Icon = hintIcon === "clock" ? Clock : Info;
   return (
-    <header className="space-y-2">
+    <header className={compact ? "space-y-1" : "space-y-2"}>
       <p className={LABEL}>{eyebrow}</p>
-      <h1 ref={headingRef} tabIndex={-1} className="text-title-lg outline-none">
+      <h1 ref={headingRef} tabIndex={-1} className={compact ? "text-title outline-none" : "text-title-lg outline-none"}>
         {title}
       </h1>
       {children}

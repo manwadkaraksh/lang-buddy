@@ -193,3 +193,46 @@
 .lb-react-happy     { animation: lb-hop .6s ease-out both; animation-delay: var(--react-delay, 0s); }
 .lb-react-surprised { animation: lb-avatar-pop .45s ease-out both; animation-delay: var(--react-delay, 0s); }
 .lb-react-confused  { animation: lb-tilt .7s ease-in-out both; animation-delay: var(--react-delay, 0s); }
+
+/* ------------------------------------------------------------------------------------------------
+   Board: a whiteboard that draws a grammar idea. A 600 x 400 grid scaled to the card width (cqw units),
+   so text, strokes and props keep their place at every size. Only transform, opacity, clip-path and
+   stroke-dashoffset animate. Under reduced motion or "Animations off" the player's rules above switch
+   every animation off, and the base styles below are the finished drawing.
+------------------------------------------------------------------------------------------------ */
+.lb-board {
+  position: relative; display: block; width: 100%; aspect-ratio: 3 / 2; container-type: inline-size; overflow: hidden;
+  border: 1px solid hsl(var(--line)); border-radius: 1.75rem; background-color: hsl(var(--surface)); cursor: pointer; text-align: left;
+  background-image: linear-gradient(hsl(var(--line) / 0.6) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--line) / 0.6) 1px, transparent 1px);
+  background-size: 6% 9%; background-position: -1px -1px;
+}
+.lb-board-item { position: absolute; line-height: 1; white-space: nowrap; }
+.lb-board-hand { font-family: var(--font-hand), "Segoe Print", "Comic Sans MS", cursive; font-weight: 700; }
+.lb-board-hand.is-muted { font-weight: 500; }
+.lb-board-layer { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.lb-board path, .lb-board-gallery path { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.6; }
+.lb-board path.is-accent { stroke-width: 3.2; }
+.lb-board path.is-muted { stroke-width: 2; }
+.lb-board path.is-filled { fill: currentColor; }
+.lb-board path.is-dashed { stroke-dasharray: 10 6; }
+.lb-tone-ink { color: hsl(var(--ink)); }
+.lb-tone-accent { color: hsl(var(--brand-ink)); }
+.lb-tone-muted { color: hsl(var(--ink-2)); }
+.lb-board-hint { position: absolute; right: 0.875rem; bottom: 0.625rem; font-size: 0.75rem; color: hsl(var(--ink-2)); opacity: 0; pointer-events: none; }
+.lb-hidden { visibility: hidden; }
+
+.lb-a-write { animation: lb-board-write var(--d) linear var(--w) both; }
+.lb-a-draw { stroke-dasharray: 1; animation: lb-board-draw var(--d) ease-out var(--w) both; }
+.lb-a-fade { animation: lb-board-fade var(--d) ease-out var(--w) both; }
+.lb-a-move { animation: lb-board-move var(--d) ease-in-out var(--w) both; }
+.lb-a-hint { animation: lb-board-hint var(--d) linear both; }
+@keyframes lb-board-write { from { clip-path: inset(-30% 100% -30% -5%); } to { clip-path: inset(-30% -5% -30% -5%); } }
+@keyframes lb-board-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes lb-board-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lb-board-hint { 0%, 85% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes lb-board-move {
+  0% { transform: translate(calc(var(--dx) * 100cqw / 600), calc(var(--dy) * 100cqw / 600)); }
+  50% { transform: translate(calc(var(--dx) * 45cqw / 600 + 3cqw), calc(var(--dy) * 45cqw / 600 - var(--lift) * 1cqw)) rotate(-6deg); }
+  100% { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .lb-board *, .lb-board *::before { animation: none !important; } }

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Hanken_Grotesk } from "next/font/google";
+import { Caveat, Hanken_Grotesk } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import "./globals.css";
 
@@ -39,6 +39,15 @@ const sans = Hanken_Grotesk({
   subsets: ["latin", "latin-ext"],
 });
 
+// Handwriting for the lesson board only. Not preloaded: it downloads when a board is first shown.
+const hand = Caveat({
+  variable: "--font-hand",
+  weight: ["500", "700"],
+  display: "swap",
+  preload: false,
+  subsets: ["latin", "latin-ext"],
+});
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -46,7 +55,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${sans.variable} antialiased`} suppressHydrationWarning>
+      <body className={`${sans.variable} ${hand.variable} antialiased`} suppressHydrationWarning>
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

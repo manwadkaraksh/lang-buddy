@@ -205,18 +205,19 @@
         {
           "kind": "typed",
           "id": "a1-31.q1",
-          "q": "Ich sehe ___. (you, du)",
+          "q": "Ich höre ___ nicht. (you, du)",
+          "gloss": "hören = to hear",
           "accept": ["dich"],
           "why": "dich.",
-          "explain": "Dich is the accusative of du: ich sehe dich. The nominative pronoun (du) changes when it is the object. The set is mich, dich, ihn, sie, es, uns, euch, sie, Sie."
+          "explain": "Dich is the accusative of du. Hören takes a direct object, so du changes to dich: Ich höre dich nicht."
         },
         {
           "kind": "typed",
           "id": "a1-31.q2",
-          "q": "Kennst du ___? (him)",
+          "q": "Ich kenne ___ nicht. (him)",
           "accept": ["ihn"],
           "why": "ihn.",
-          "explain": "Ihn is the accusative of er. Kennen takes a direct object, so the pronoun changes. Er becomes ihn, and the others (sie, es) stay the same in the singular."
+          "explain": "Ihn is the accusative of er. Kennen takes a direct object, so er becomes ihn: Ich kenne ihn nicht."
         },
         {
           "kind": "typed",
@@ -229,18 +230,20 @@
         {
           "kind": "typed",
           "id": "a1-31.q4",
-          "q": "Die Tasche? Ich kaufe ___.",
+          "q": "Die Zeitung? Ich lese ___ jeden Tag.",
+          "gloss": "die Zeitung = newspaper; lesen = to read",
           "accept": ["sie"],
-          "why": "sie. die Tasche is feminine.",
-          "explain": "Die Tasche is feminine, so the pronoun is sie. In the accusative sie stays sie, so only the masculine changes: er → ihn."
+          "why": "sie.",
+          "explain": "Die Zeitung is feminine, so the pronoun is sie. In the accusative sie stays sie; only the masculine changes (er → ihn)."
         },
         {
           "kind": "typed",
           "id": "a1-31.q5",
-          "q": "Das Auto? Wir verkaufen ___.",
+          "q": "Das Brot? Ich esse ___ gern.",
+          "gloss": "das Brot = bread; essen = to eat",
           "accept": ["es"],
-          "why": "es. das Auto is neuter.",
-          "explain": "Das Auto is neuter, so the pronoun is es. It is the same in the nominative and accusative: das Auto → es. Wir verkaufen es."
+          "why": "es.",
+          "explain": "Das Brot is neuter, so the pronoun is es. Es stays es in the accusative."
         },
         {
           "kind": "typed",

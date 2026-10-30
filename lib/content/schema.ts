@@ -33,18 +33,20 @@ export const Word = z.object({
 // The longer teaching after an answer. `explain` says why the answer is right and what to remember; `whyNot` has one line per option
 // (same order as `options`, empty for the right one) saying why that option is wrong, shown when the learner picks it.
 const Detail = { explain: z.string().optional(), whyNot: z.array(z.string()).optional() };
+// English for words the learner has not met yet, shown under the question.
+const Gloss = { gloss: z.string().min(1).optional() };
 
 export const Question = z.discriminatedUnion('kind', [
-  z.object({ kind: z.literal('choice'), id: Id, q: z.string(), options: z.array(z.string()).min(2).max(4),
+  z.object({ kind: z.literal('choice'), id: Id, q: z.string(), ...Gloss, options: z.array(z.string()).min(2).max(4),
              answer: z.number().int().min(0), why: z.string(), ...Detail }),
   // Listen and choose: the learner hears `audio` (the text stays hidden until they answer, or they can ask to see it) and picks
   // what they heard, in German (`optionsAre: 'de'`) or as the English meaning (`'en'`). Scored like a choice question. `hint` is for a learner who cannot play audio: it must never be the German text itself (the options often contain it), so it is the English meaning and a test checks it. Without a hint the text can be shown instead.
-  z.object({ kind: z.literal('listen'), id: Id, q: z.string(), audio: z.object({ text: z.string().min(1), who: CharId.default('narrator') }),
+  z.object({ kind: z.literal('listen'), id: Id, q: z.string(), ...Gloss, audio: z.object({ text: z.string().min(1), who: CharId.default('narrator') }),
              optionsAre: z.enum(['de', 'en']).default('de'), options: z.array(z.string()).min(2).max(4),
              hint: z.string().min(1).optional(), answer: z.number().int().min(0), why: z.string(), ...Detail }),
-  z.object({ kind: z.literal('order'), id: Id, q: z.string(), tokens: z.array(z.string()).min(2),
+  z.object({ kind: z.literal('order'), id: Id, q: z.string(), ...Gloss, tokens: z.array(z.string()).min(2),
              answer: z.array(z.number().int()), why: z.string(), explain: z.string().optional() }),          // "Deutsch / lerne / ich"
-  z.object({ kind: z.literal('typed'), id: Id, q: z.string(), accept: z.array(z.string()).min(1), why: z.string(), explain: z.string().optional() }),
+  z.object({ kind: z.literal('typed'), id: Id, q: z.string(), ...Gloss, accept: z.array(z.string()).min(1), why: z.string(), explain: z.string().optional() }),
 ]);
 
 // Explore: "items" is the generic tap-to-reveal; the rest are special widgets in a small registry.

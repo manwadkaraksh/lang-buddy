@@ -186,26 +186,28 @@
         {
           "kind": "typed",
           "id": "a1-36.q1",
-          "q": "Write \"I'm cold\" in German.",
-          "accept": ["Mir ist kalt."],
-          "why": "Mir ist kalt.",
-          "explain": "German says 'to me is cold', with mir (the dative of ich) as the person who feels it: Mir ist kalt. The same pattern works for warm: Mir ist warm. Ich bin kalt would mean your body is cold, like an object."
+          "q": "Write \"I'm hot\" in German.",
+          "gloss": "heiß = hot",
+          "accept": ["Mir ist heiß."],
+          "why": "Mir ist heiß.",
+          "explain": "German says 'to me is hot', with mir (the dative of ich) as the person who feels it. It is the same pattern as Mir ist kalt."
         },
         {
           "kind": "typed",
           "id": "a1-36.q2",
-          "q": "Write \"I'm bored\" in German (careful!)",
-          "accept": ["Mir ist langweilig."],
-          "why": "Mir ist langweilig. (Ich bin langweilig = I'm boring!)",
-          "explain": "Langweilig can describe someone who is boring or a feeling of boredom. Mir ist langweilig means 'I'm bored' (the dative expresses who feels it). Ich bin langweilig means 'I am boring', which is probably not what you meant."
+          "q": "Wie geht es ___? (him)",
+          "accept": ["ihm"],
+          "why": "ihm.",
+          "explain": "Wie geht es ihm? asks 'how is it going for him?'. The person is in the dative, so er becomes ihm."
         },
         {
           "kind": "typed",
           "id": "a1-36.q3",
-          "q": "Kann ich ___ helfen? (you, formal)",
-          "accept": ["Ihnen"],
-          "why": "Ihnen.",
-          "explain": "Helfen takes the dative, and formal you in the dative is Ihnen, written with a capital I. Kann ich Ihnen helfen? is the standard shop phrase."
+          "q": "Können Sie ___ helfen? (me)",
+          "gloss": "helfen = to help",
+          "accept": ["mir"],
+          "why": "mir.",
+          "explain": "Helfen takes the dative, not the accusative. The dative of ich is mir: Können Sie mir helfen?"
         },
         {
           "kind": "typed",
@@ -218,10 +220,11 @@
         {
           "kind": "typed",
           "id": "a1-36.q5",
-          "q": "Wie geht es ___? (her)",
-          "accept": ["ihr"],
-          "why": "ihr.",
-          "explain": "Wie geht es ihr? uses the dative: es geht ihr, 'it goes to her'. The dative of sie (she) is ihr. The same pattern is used for Wie geht es Ihnen?"
+          "q": "Das Essen schmeckt ___ gut. (us)",
+          "gloss": "das Essen = food; schmecken = to taste",
+          "accept": ["uns"],
+          "why": "uns.",
+          "explain": "Schmecken takes the dative. The dative of wir is uns, the same as the accusative: Das Essen schmeckt uns gut."
         },
         {
           "kind": "typed",

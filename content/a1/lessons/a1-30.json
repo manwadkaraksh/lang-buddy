@@ -244,10 +244,11 @@
         {
           "kind": "typed",
           "id": "a1-30.q2",
-          "q": "Ask if a seat is free.",
-          "accept": ["Ist hier noch frei?", "Ist dieser Platz frei?", "Ist hier frei?"],
-          "why": "Ist hier noch frei?",
-          "explain": "Ist hier noch frei? ('Is it still free here?') is the usual way to ask about a seat. Frei means free or unoccupied. You can also say Ist dieser Platz frei? ('Is this seat free?')."
+          "q": "Ask if the table by the window is free.",
+          "gloss": "das Fenster = window",
+          "accept": ["Ist der Tisch am Fenster frei?", "Ist der Tisch am Fenster noch frei?"],
+          "why": "Ist der Tisch am Fenster frei?",
+          "explain": "Am Fenster is an + dem Fenster, 'at the window' (das Fenster is neuter, and an takes the dative here). Frei means free or unoccupied."
         },
         {
           "kind": "typed",
@@ -270,10 +271,11 @@
         {
           "kind": "typed",
           "id": "a1-30.q5",
-          "q": "Ask what the waiter recommends.",
-          "accept": ["Was empfehlen Sie?"],
-          "why": "Was empfehlen Sie?",
-          "explain": "Was empfehlen Sie? asks what the waiter recommends. Empfehlen is a stem-changing verb (du empfiehlst, er empfiehlt). Sie is formal because you do not know the waiter."
+          "q": "Ask for the menu.",
+          "gloss": "die Speisekarte = the menu",
+          "accept": ["Die Speisekarte, bitte.", "Die Karte, bitte.", "Wir möchten die Speisekarte, bitte.", "Ich möchte die Speisekarte, bitte.", "Können wir die Speisekarte haben?"],
+          "why": "Die Speisekarte, bitte.",
+          "explain": "Die Speisekarte, bitte is the short, polite way to ask. Die Karte works too. Speisekarte is feminine, so die."
         },
         {
           "kind": "typed",

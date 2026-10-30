@@ -201,10 +201,11 @@
         {
           "kind": "typed",
           "id": "a1-29.q6",
-          "q": "___ Bus fährt zum Bahnhof? (Which)",
+          "q": "___ Film läuft heute Abend? (Which)",
+          "gloss": "der Film = film; laufen = to be on (showing)",
           "accept": ["Welcher"],
-          "why": "Welcher. der Bus.",
-          "explain": "Welcher means 'which' and takes the endings of der: welcher Bus (masculine), welche Straße (feminine), welches Auto (neuter). Bus is masculine, so welcher."
+          "why": "Welcher.",
+          "explain": "Film is masculine (der Film), so the question word is welcher, the same ending as der. Welcher Film? asks which one out of several."
         },
         {
           "kind": "typed",

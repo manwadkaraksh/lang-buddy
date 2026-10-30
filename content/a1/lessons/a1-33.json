@@ -571,12 +571,10 @@
         {
           "kind": "typed",
           "id": "a1-33.q5",
-          "q": "Write der 1. Mai out in words.",
-          "accept": [
-            "der erste Mai"
-          ],
-          "why": "der erste Mai.",
-          "explain": "The first has an irregular ordinal: erste, not einte. The date is der erste Mai. Other irregular ones: der dritte (3rd) and der siebte (7th)."
+          "q": "Write der 3. März out in words.",
+          "accept": ["der dritte März"],
+          "why": "der dritte März",
+          "explain": "Ordinals from 1 to 19 add -te, with a few irregular ones (erste, dritte, siebte). So der 3. März is der dritte März."
         },
         {
           "kind": "typed",

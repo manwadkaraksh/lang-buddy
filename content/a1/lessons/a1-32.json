@@ -615,12 +615,11 @@
         {
           "kind": "typed",
           "id": "a1-32.q2",
-          "q": "Ich fahre mit ___ U-Bahn. (die)",
-          "accept": [
-            "der"
-          ],
-          "why": "der. Feminine dative.",
-          "explain": "After mit the dative is used. The feminine dative of die is der, which looks like masculine nominative but is a different case: mit der U-Bahn."
+          "q": "Ich fahre mit ___ Straßenbahn. (die)",
+          "gloss": "die Straßenbahn = tram",
+          "accept": ["der"],
+          "why": "der.",
+          "explain": "Mit always takes the dative. Die Straßenbahn is feminine, and the dative of die is der: mit der Straßenbahn."
         },
         {
           "kind": "typed",

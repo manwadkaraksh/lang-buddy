@@ -558,12 +558,11 @@
         {
           "kind": "typed",
           "id": "a1-35.q2",
-          "q": "Ich wohne bei ___ Tante. (my)",
-          "accept": [
-            "meiner"
-          ],
-          "why": "meiner. die Tante, dative.",
-          "explain": "Bei takes the dative, and die Tante is feminine, so the possessive ends in -er: meiner Tante. Feminine dative is always -er, like der."
+          "q": "Ich wohne bei ___ Oma. (my)",
+          "gloss": "die Oma = grandma",
+          "accept": ["meiner"],
+          "why": "meiner.",
+          "explain": "Bei takes the dative. Die Oma is feminine, and the dative of meine is meiner: bei meiner Oma."
         },
         {
           "kind": "typed",

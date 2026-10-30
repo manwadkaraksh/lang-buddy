@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import a101 from "@/content/a1/lessons/a1-01.json";
 import { correctAnswerText, isCorrect, normalizeTyped, type Question } from "@/lib/content/check-answer";
 import { canContinue, initialPlayerState, playerReducer, stepFraction, type PlayerAction, type PlayerState } from "@/lib/content/player-reducer";
-import { Lesson } from "@/lib/content/schema";
+import { Lesson, Question as QuestionSchema } from "@/lib/content/schema";
 
 const lesson = Lesson.parse(a101);
 const run = (state: PlayerState, ...actions: PlayerAction[]) => actions.reduce((s, a) => playerReducer(s, a, lesson), state);
@@ -27,6 +27,12 @@ describe("isCorrect", () => {
   it("ignores case, spaces and closing punctuation when typed", () => {
     expect(isCorrect(typed, { kind: "typed", text: "  schönen   TAG noch " })).toBe(true);
     expect(isCorrect(typed, { kind: "typed", text: "Schönen Tag." })).toBe(true);
+  });
+
+  it("ignores commas and shows a gloss only when the lesson gives one", () => {
+    const polite: Question = { kind: "typed", id: "t.p", q: "?", accept: ["Ein Wasser, bitte."], why: "" };
+    expect(isCorrect(polite, { kind: "typed", text: "ein wasser bitte" })).toBe(true);
+    expect(QuestionSchema.parse({ ...polite, id: "a1-01.q1", gloss: "das Wasser = water" }).gloss).toBe("das Wasser = water");
   });
 
   it("keeps umlauts exact and rejects empty text", () => {

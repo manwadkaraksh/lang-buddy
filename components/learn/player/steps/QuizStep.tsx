@@ -257,6 +257,7 @@ export function QuestionBlock({
       <h2 id={`${question.id}-question`} ref={headingRef} tabIndex={-1} className="text-title outline-none">
         {question.q}
       </h2>
+      {question.gloss && <p className="-mt-3 text-sm text-ink-2">{question.gloss}</p>}
 
       {/* Remounted for every question, so typed text and picked words never carry over. */}
       {question.kind === "choice" && <ChoiceOptions key={question.id} question={question} given={given} onAnswer={onAnswer} />}

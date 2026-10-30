@@ -205,18 +205,19 @@
         {
           "kind": "typed",
           "id": "a1-34.q3",
-          "q": "Translate: \"three days ago\"",
-          "accept": ["vor drei Tagen"],
-          "why": "vor drei Tagen.",
-          "explain": "Vor + dative means 'ago': vor drei Tagen. The dative plural of Tag is Tagen, with an extra -n. Vor goes before the number in German, where English puts 'ago' after."
+          "q": "Translate: \"five days ago\"",
+          "accept": ["vor fünf Tagen", "vor 5 Tagen"],
+          "why": "vor fünf Tagen",
+          "explain": "Vor + dative means 'ago': vor fünf Tagen. The dative plural of Tag is Tagen, with an extra -n. Vor goes before the number in German, where English puts 'ago' after."
         },
         {
           "kind": "typed",
           "id": "a1-34.q4",
-          "q": "Translate: \"in an hour\"",
-          "accept": ["in einer Stunde"],
-          "why": "in einer Stunde.",
-          "explain": "In + dative means that something will happen after that time: in einer Stunde. Stunde is feminine, so the dative is einer. Different from 'in' for a place with the accusative."
+          "q": "Translate: \"in three months\"",
+          "gloss": "der Monat = month",
+          "accept": ["in drei Monaten"],
+          "why": "in drei Monaten",
+          "explain": "In + dative means that something will happen after that time: in drei Monaten. The dative plural of Monat is Monaten, with an extra -n."
         },
         {
           "kind": "typed",
@@ -247,10 +248,11 @@
         {
           "kind": "typed",
           "id": "a1-34.q8",
-          "q": "Correct it (it's still happening): Ich warte für 20 Minuten.",
-          "accept": ["Ich warte seit 20 Minuten.", "Ich warte seit zwanzig Minuten."],
-          "why": "Ich warte seit 20 Minuten.",
-          "explain": "If something started in the past and is still happening, use seit: Ich warte seit 20 Minuten. Für means 'for a purpose or a planned length', as in für eine Woche (for a week, in the future)."
+          "q": "Correct it (it's still true): Ich wohne für zwei Jahre hier.",
+          "gloss": "das Jahr = year",
+          "accept": ["Ich wohne seit zwei Jahren hier.", "Ich wohne hier seit zwei Jahren."],
+          "why": "Ich wohne seit zwei Jahren hier.",
+          "explain": "If something started in the past and is still true, use seit: seit zwei Jahren. Seit takes the dative, so Jahr becomes Jahren. Für means 'for a purpose or a planned length'."
         }
       ]
     }

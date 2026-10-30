@@ -356,6 +356,151 @@
       "type": "walkthrough",
       "title": "Build: Ich fahre mit meiner Schwester nach Hamburg",
       "goal": "I'm travelling to Hamburg with my sister.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-35.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s1",
+                "text": "Ich",
+                "at": [
+                  36,
+                  200
+                ],
+                "lang": "de",
+                "size": 40
+              },
+              {
+                "do": "write",
+                "id": "s2",
+                "text": "fahre",
+                "at": {
+                  "after": "s1",
+                  "gap": 14
+                },
+                "lang": "de",
+                "size": 40
+              }
+            ]
+          },
+          {
+            "at": "a1-35.think.2",
+            "draw": [
+              {
+                "do": "pill",
+                "id": "p-die",
+                "article": "die",
+                "at": [
+                  40,
+                  76
+                ]
+              },
+              {
+                "do": "write",
+                "id": "nm",
+                "text": "meine",
+                "at": [
+                  100,
+                  60
+                ],
+                "lang": "de",
+                "size": 44
+              },
+              {
+                "do": "write",
+                "id": "ns",
+                "text": "Schwester",
+                "at": {
+                  "after": "nm",
+                  "gap": 10
+                },
+                "lang": "de",
+                "size": 44
+              }
+            ]
+          },
+          {
+            "at": "a1-35.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s3",
+                "text": "mit",
+                "at": {
+                  "after": "s2",
+                  "gap": 14
+                },
+                "lang": "de",
+                "size": 40,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-35.think.4",
+            "draw": [
+              {
+                "do": "circle",
+                "target": "s3"
+              },
+              {
+                "do": "write",
+                "id": "dat",
+                "text": "mit + dative",
+                "at": {
+                  "below": "s3",
+                  "gap": 14
+                },
+                "lang": "en",
+                "size": 28,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-35.think.5",
+            "draw": [
+              {
+                "do": "replace",
+                "target": "nm",
+                "text": "meiner",
+                "id": "nm2",
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "s4",
+                "text": "meiner Schwester",
+                "at": {
+                  "after": "s3",
+                  "gap": 14
+                },
+                "lang": "de",
+                "size": 40,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-35.think.6",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s5",
+                "text": "nach Hamburg.",
+                "at": [
+                  36,
+                  310
+                ],
+                "lang": "de",
+                "size": 40
+              }
+            ]
+          }
+        ]
+      },
       "moves": [
         {
           "kind": "step",

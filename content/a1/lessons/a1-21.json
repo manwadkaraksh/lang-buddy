@@ -140,6 +140,170 @@
       "type": "walkthrough",
       "title": "Build: Wir haben keinen Garten",
       "goal": "We have no garden.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-21.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s1",
+                "text": "Wir",
+                "at": [
+                  36,
+                  200
+                ],
+                "lang": "de",
+                "size": 40
+              },
+              {
+                "do": "write",
+                "id": "s2",
+                "text": "haben",
+                "at": {
+                  "after": "s1",
+                  "gap": 14
+                },
+                "lang": "de",
+                "size": 40,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-21.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "ein",
+                "text": "(ein)",
+                "at": {
+                  "after": "s2",
+                  "gap": 14
+                },
+                "lang": "de",
+                "size": 40,
+                "tone": "muted"
+              },
+              {
+                "do": "write",
+                "id": "ng",
+                "text": "Garten",
+                "at": {
+                  "after": "ein",
+                  "gap": 8
+                },
+                "lang": "de",
+                "size": 40
+              }
+            ]
+          },
+          {
+            "at": "a1-21.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "n1",
+                "text": "nicht ein",
+                "at": [
+                  36,
+                  320
+                ],
+                "lang": "de",
+                "size": 44,
+                "tone": "muted"
+              },
+              {
+                "do": "write",
+                "id": "eq",
+                "text": "= kein",
+                "at": {
+                  "after": "n1",
+                  "gap": 14
+                },
+                "lang": "de",
+                "size": 44,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-21.think.4",
+            "draw": [
+              {
+                "do": "replace",
+                "target": "ein",
+                "text": "keinen",
+                "id": "kn",
+                "lang": "de"
+              },
+              {
+                "do": "circle",
+                "target": "kn"
+              },
+              {
+                "do": "write",
+                "id": "acc",
+                "text": "keinen = accusative (Lesson 26)",
+                "at": [
+                  36,
+                  262
+                ],
+                "size": 30,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a1-21.think.5",
+            "draw": [
+              {
+                "do": "clear"
+              },
+              {
+                "do": "write",
+                "id": "a1",
+                "text": "Wir arbeiten",
+                "at": [
+                  36,
+                  160
+                ],
+                "lang": "de",
+                "size": 44
+              },
+              {
+                "do": "write",
+                "id": "nt",
+                "text": "nicht",
+                "at": {
+                  "after": "a1",
+                  "gap": 14
+                },
+                "lang": "de",
+                "size": 44,
+                "tone": "accent"
+              },
+              {
+                "do": "underline",
+                "target": "nt"
+              },
+              {
+                "do": "write",
+                "id": "nn",
+                "text": "no noun: nicht",
+                "at": {
+                  "below": "nt",
+                  "gap": 10
+                },
+                "lang": "en",
+                "size": 30,
+                "tone": "accent"
+              }
+            ]
+          }
+        ]
+      },
       "moves": [
         {
           "kind": "step",
@@ -173,7 +337,7 @@
             "keinen"
           ],
           "answer": 2,
-          "explain": "keinen. Garten is masculine (der Garten), and as the object it takes -n: ein becomes einen, so kein becomes keinen.",
+          "explain": "keinen. Garten is masculine (der Garten), and as the object it takes -n: ein becomes einen, so kein becomes keinen. This -en is the accusative, which Lesson 26 explains. For now, just remember keinen.",
           "whyNot": [
             "kein is the masculine form only when the noun is the subject. Garten is the object here.",
             "keine is for feminine nouns and plurals. Garten is masculine.",

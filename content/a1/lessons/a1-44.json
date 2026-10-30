@@ -398,6 +398,195 @@
       "type": "walkthrough",
       "title": "Build: Am Samstag haben wir Fotos gemacht",
       "goal": "On Saturday we took photos.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-44.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "h1",
+                "text": "haben",
+                "at": [
+                  40,
+                  150
+                ],
+                "lang": "de",
+                "size": 56,
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "p1",
+                "text": "gemacht",
+                "at": [
+                  380,
+                  150
+                ],
+                "lang": "de",
+                "size": 56,
+                "tone": "accent"
+              },
+              {
+                "do": "arrow",
+                "from": "h1",
+                "to": "p1",
+                "curve": true,
+                "label": "like a bracket"
+              }
+            ]
+          },
+          {
+            "at": "a1-44.think.5",
+            "draw": [
+              {
+                "do": "clear"
+              },
+              {
+                "do": "write",
+                "id": "m",
+                "text": "mach",
+                "at": [
+                  230,
+                  90
+                ],
+                "lang": "de",
+                "size": 64
+              },
+              {
+                "do": "write",
+                "id": "g",
+                "text": "ge",
+                "at": [
+                  140,
+                  90
+                ],
+                "lang": "de",
+                "size": 64,
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "t",
+                "text": "t",
+                "at": {
+                  "after": "m",
+                  "gap": 2
+                },
+                "lang": "de",
+                "size": 64,
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "res",
+                "text": "= gemacht",
+                "at": {
+                  "below": "m",
+                  "gap": 14
+                },
+                "lang": "de",
+                "size": 56
+              }
+            ]
+          },
+          {
+            "at": "a1-44.think.6",
+            "draw": [
+              {
+                "do": "clear"
+              },
+              {
+                "do": "write",
+                "id": "s1",
+                "text": "Am Samstag",
+                "at": [
+                  36,
+                  200
+                ],
+                "lang": "de",
+                "size": 38
+              },
+              {
+                "do": "write",
+                "id": "s2",
+                "text": "haben",
+                "at": {
+                  "after": "s1",
+                  "gap": 12
+                },
+                "lang": "de",
+                "size": 38,
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "pos2",
+                "text": "position 2",
+                "at": {
+                  "below": "s2",
+                  "gap": 4
+                },
+                "lang": "en",
+                "size": 26,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-44.think.7",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s3",
+                "text": "wir",
+                "at": {
+                  "after": "s2",
+                  "gap": 12
+                },
+                "lang": "de",
+                "size": 38
+              },
+              {
+                "do": "write",
+                "id": "s4",
+                "text": "Fotos",
+                "at": {
+                  "after": "s3",
+                  "gap": 12
+                },
+                "lang": "de",
+                "size": 38
+              }
+            ]
+          },
+          {
+            "at": "a1-44.think.8",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s5",
+                "text": "gemacht.",
+                "at": {
+                  "after": "s4",
+                  "gap": 12
+                },
+                "lang": "de",
+                "size": 38,
+                "tone": "accent"
+              },
+              {
+                "do": "circle",
+                "target": "s2"
+              },
+              {
+                "do": "circle",
+                "target": "s5"
+              }
+            ]
+          }
+        ]
+      },
       "moves": [
         {
           "kind": "step",

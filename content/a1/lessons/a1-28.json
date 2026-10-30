@@ -140,6 +140,144 @@
       "type": "walkthrough",
       "title": "Build: Wir möchten einen Tisch reservieren",
       "goal": "We'd like to book a table.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-28.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "v1",
+                "text": "möchten",
+                "at": [
+                  36,
+                  50
+                ],
+                "lang": "de",
+                "size": 36,
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "v2",
+                "text": "reservieren",
+                "at": {
+                  "after": "v1",
+                  "gap": 60
+                },
+                "lang": "de",
+                "size": 36,
+                "tone": "accent"
+              },
+              {
+                "do": "arrow",
+                "id": "arr1",
+                "from": "v1",
+                "to": "v2",
+                "label": "two verbs"
+              }
+            ]
+          },
+          {
+            "at": "a1-28.think.2",
+            "draw": [
+              {
+                "do": "clear",
+                "ids": [
+                  "arr1",
+                  "arr1.label"
+                ]
+              },
+              {
+                "do": "write",
+                "id": "s1",
+                "text": "Wir",
+                "at": [
+                  36,
+                  200
+                ],
+                "lang": "de",
+                "size": 36
+              },
+              {
+                "do": "write",
+                "id": "s2",
+                "text": "möchten",
+                "at": {
+                  "after": "s1",
+                  "gap": 12
+                },
+                "lang": "de",
+                "size": 36,
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "pos2",
+                "text": "position 2",
+                "at": {
+                  "below": "s2",
+                  "gap": 4
+                },
+                "lang": "en",
+                "size": 26,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-28.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s3",
+                "text": "einen Tisch",
+                "at": {
+                  "after": "s2",
+                  "gap": 12
+                },
+                "lang": "de",
+                "size": 36
+              },
+              {
+                "do": "write",
+                "id": "gap",
+                "text": "___",
+                "at": {
+                  "after": "s3",
+                  "gap": 12
+                },
+                "size": 36,
+                "tone": "muted"
+              }
+            ]
+          },
+          {
+            "at": "a1-28.think.4",
+            "draw": [
+              {
+                "do": "move",
+                "id": "v2",
+                "to": "gap",
+                "path": "arc"
+              }
+            ]
+          },
+          {
+            "at": "a1-28.think.5",
+            "draw": [
+              {
+                "do": "circle",
+                "target": "s2"
+              },
+              {
+                "do": "circle",
+                "target": "v2"
+              }
+            ]
+          }
+        ]
+      },
       "moves": [
         {
           "kind": "step",

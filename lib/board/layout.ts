@@ -48,7 +48,7 @@ export type Compiled = {
   duration: number[];
 };
 
-const FALLBACK_CHAR = 0.46;
+const FALLBACK_CHAR = 0.4; // Caveat Bold measures about 0.37 of its size per character; a little over, so estimates err on the safe side
 export const estimateSize = (text: string, size: number) => ({ w: Math.max(size * 0.5, text.length * size * FALLBACK_CHAR), h: size * 1.15 });
 const PILL = { w: 46, h: 26 };
 

@@ -571,6 +571,207 @@
       "type": "walkthrough",
       "title": "Build: Gestern habe ich die Tür zugemacht",
       "goal": "Yesterday I closed the door.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-46.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "z1",
+                "text": "zu",
+                "at": [
+                  150,
+                  60
+                ],
+                "lang": "de",
+                "size": 80
+              },
+              {
+                "do": "write",
+                "id": "m1",
+                "text": "machen",
+                "at": {
+                  "after": "z1",
+                  "gap": 4
+                },
+                "lang": "de",
+                "size": 80
+              },
+              {
+                "do": "split",
+                "after": "z1"
+              },
+              {
+                "do": "write",
+                "id": "gl",
+                "text": "= to close",
+                "at": {
+                  "below": "z1",
+                  "gap": 6
+                },
+                "lang": "en",
+                "size": 34,
+                "tone": "muted"
+              }
+            ]
+          },
+          {
+            "at": "a1-46.think.2",
+            "draw": [
+              {
+                "do": "clear"
+              },
+              {
+                "do": "write",
+                "id": "s1",
+                "text": "Gestern habe ich die Tür",
+                "at": [
+                  36,
+                  36
+                ],
+                "lang": "de",
+                "size": 38
+              }
+            ]
+          },
+          {
+            "at": "a1-46.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "z2",
+                "text": "zu",
+                "at": [
+                  110,
+                  170
+                ],
+                "lang": "de",
+                "size": 70
+              },
+              {
+                "do": "write",
+                "id": "m2",
+                "text": "macht",
+                "at": [
+                  248,
+                  170
+                ],
+                "lang": "de",
+                "size": 70
+              },
+              {
+                "do": "write",
+                "id": "g",
+                "text": "ge",
+                "at": [
+                  182,
+                  110
+                ],
+                "lang": "de",
+                "size": 70,
+                "tone": "accent"
+              },
+              {
+                "do": "move",
+                "id": "g",
+                "to": [
+                  182,
+                  170
+                ],
+                "path": "arc"
+              },
+              {
+                "do": "underline",
+                "target": "g"
+              },
+              {
+                "do": "write",
+                "id": "fill",
+                "text": "the filling",
+                "at": {
+                  "below": "g",
+                  "gap": 4
+                },
+                "lang": "en",
+                "size": 28,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-46.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "p",
+                "text": "zugemacht.",
+                "at": {
+                  "after": "s1",
+                  "gap": 12
+                },
+                "lang": "de",
+                "size": 38,
+                "tone": "accent"
+              },
+              {
+                "do": "arrow",
+                "from": "m2",
+                "to": "p",
+                "curve": true
+              }
+            ]
+          },
+          {
+            "at": "a1-46.think.6",
+            "draw": [
+              {
+                "do": "clear"
+              },
+              {
+                "do": "write",
+                "id": "bad",
+                "text": "gebesichtigt",
+                "at": [
+                  60,
+                  90
+                ],
+                "lang": "de",
+                "size": 60,
+                "tone": "muted"
+              },
+              {
+                "do": "strike",
+                "target": "bad"
+              },
+              {
+                "do": "write",
+                "id": "good",
+                "text": "besichtigt",
+                "at": [
+                  60,
+                  200
+                ],
+                "lang": "de",
+                "size": 60,
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "why",
+                "text": "be- is glue: no ge-",
+                "at": {
+                  "below": "good",
+                  "gap": 8
+                },
+                "lang": "en",
+                "size": 32,
+                "tone": "muted"
+              }
+            ]
+          }
+        ]
+      },
       "moves": [
         {
           "kind": "step",

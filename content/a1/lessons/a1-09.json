@@ -107,6 +107,208 @@
       "type": "walkthrough",
       "title": "Build: Am Dienstag lerne ich Deutsch",
       "goal": "On Tuesday I learn German.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-09.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "e1",
+                "text": "On Tuesday",
+                "at": [
+                  30,
+                  70
+                ],
+                "lang": "en",
+                "size": 36
+              },
+              {
+                "do": "write",
+                "id": "e2",
+                "text": "I",
+                "at": {
+                  "after": "e1",
+                  "gap": 24
+                },
+                "lang": "en",
+                "size": 36
+              },
+              {
+                "do": "write",
+                "id": "e3",
+                "text": "learn",
+                "at": {
+                  "after": "e2",
+                  "gap": 24
+                },
+                "lang": "en",
+                "size": 36
+              },
+              {
+                "do": "write",
+                "id": "e4",
+                "text": "German",
+                "at": {
+                  "after": "e3",
+                  "gap": 24
+                },
+                "lang": "en",
+                "size": 36
+              },
+              {
+                "do": "box",
+                "target": "e1"
+              },
+              {
+                "do": "box",
+                "target": "e2"
+              },
+              {
+                "do": "box",
+                "target": "e3"
+              },
+              {
+                "do": "box",
+                "target": "e4"
+              }
+            ]
+          },
+          {
+            "at": "a1-09.think.2",
+            "draw": [
+              {
+                "do": "circle",
+                "target": "e3"
+              },
+              {
+                "do": "replace",
+                "target": "e3",
+                "text": "lerne",
+                "id": "d-lerne",
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a1-09.think.3",
+            "draw": [
+              {
+                "do": "prop",
+                "id": "c1",
+                "name": "chair",
+                "at": [
+                  100,
+                  215
+                ]
+              },
+              {
+                "do": "write",
+                "id": "n1",
+                "text": "1",
+                "at": [
+                  127,
+                  325
+                ],
+                "size": 40,
+                "tone": "accent"
+              },
+              {
+                "do": "replace",
+                "target": "e1",
+                "text": "Am Dienstag",
+                "id": "d-dienstag",
+                "lang": "de"
+              },
+              {
+                "do": "move",
+                "id": "d-dienstag",
+                "to": [
+                  47,
+                  160
+                ],
+                "path": "arc"
+              }
+            ]
+          },
+          {
+            "at": "a1-09.think.4",
+            "draw": [
+              {
+                "do": "prop",
+                "id": "c2",
+                "name": "chair",
+                "at": [
+                  300,
+                  215
+                ]
+              },
+              {
+                "do": "write",
+                "id": "n2",
+                "text": "2",
+                "at": [
+                  327,
+                  325
+                ],
+                "size": 40,
+                "tone": "accent"
+              },
+              {
+                "do": "move",
+                "id": "d-lerne",
+                "to": [
+                  295,
+                  160
+                ],
+                "path": "arc"
+              }
+            ]
+          },
+          {
+            "at": "a1-09.think.5",
+            "draw": [
+              {
+                "do": "replace",
+                "target": "e2",
+                "text": "ich",
+                "id": "d-ich",
+                "lang": "de"
+              },
+              {
+                "do": "move",
+                "id": "d-ich",
+                "to": [
+                  400,
+                  160
+                ],
+                "path": "arc"
+              }
+            ]
+          },
+          {
+            "at": "a1-09.think.7",
+            "draw": [
+              {
+                "do": "replace",
+                "target": "e4",
+                "text": "Deutsch",
+                "id": "d-deutsch",
+                "lang": "de"
+              },
+              {
+                "do": "move",
+                "id": "d-deutsch",
+                "to": [
+                  455,
+                  160
+                ],
+                "path": "arc"
+              }
+            ]
+          }
+        ]
+      },
       "moves": [
         {
           "kind": "step",

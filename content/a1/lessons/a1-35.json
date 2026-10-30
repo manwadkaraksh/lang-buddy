@@ -354,31 +354,31 @@
     {
       "id": "a1-35.s.think",
       "type": "walkthrough",
-      "title": "Build: Ich gehe mit meinem Freund ins Kino",
-      "goal": "I'm going to the cinema with my friend.",
+      "title": "Build: Ich fahre mit meiner Schwester nach Hamburg",
+      "goal": "I'm travelling to Hamburg with my sister.",
       "moves": [
         {
           "kind": "step",
           "id": "a1-35.think.1",
           "ask": "Start with the doer and the verb.",
-          "answer": "You: ich. The verb is gehen, and with ich it is gehe.",
+          "answer": "You: ich. The verb is fahren (to travel by vehicle), and with ich it is fahre.",
           "why": "This is the same start as in the sentences you already know.",
-          "build": "**Ich gehe**"
+          "build": "**Ich fahre**"
         },
         {
           "kind": "step",
           "id": "a1-35.think.2",
-          "ask": "Who are you going with?",
-          "answer": "Your friend: mein Freund. Der Freund is masculine.",
+          "ask": "Who are you travelling with?",
+          "answer": "Your sister: meine Schwester. Die Schwester is feminine.",
           "why": "You always check the gender first."
         },
         {
           "kind": "step",
           "id": "a1-35.think.3",
-          "ask": "Which little word links you and your friend?",
+          "ask": "Which little word links you and your sister?",
           "answer": "mit, which means \"with\". It is a preposition.",
           "why": "A preposition links a noun to the rest of the sentence.",
-          "build": "Ich gehe **mit**"
+          "build": "Ich fahre **mit**"
         },
         {
           "kind": "step",
@@ -390,28 +390,32 @@
         {
           "kind": "try",
           "id": "a1-35.think.5",
-          "prompt": "What does masculine mein become in the dative?",
+          "prompt": "What does feminine meine become in the dative?",
           "options": [
+            "meine",
             "meinen",
-            "meinem",
             "meiner"
           ],
-          "answer": 1,
-          "explain": "meinem. Masculine and neuter words take -em in the dative. (Feminine takes -er: mit meiner Freundin.)",
-          "whyNot": ["meinen is the masculine accusative, used for an object. After mit you need the dative.","","meiner is the feminine dative. Freund is masculine."],
-          "build": "Ich gehe mit **meinem Freund**"
+          "answer": 2,
+          "explain": "meiner. Feminine words take -er in the dative. (Masculine and neuter take -em: mit meinem Bruder.)",
+          "whyNot": [
+            "meine is the feminine nominative and accusative, the form for the doer or an object. After mit you need the dative.",
+            "meinen is the masculine accusative (or the plural dative), not the feminine dative.",
+            ""
+          ],
+          "build": "Ich fahre mit **meiner Schwester**"
         },
         {
           "kind": "step",
           "id": "a1-35.think.6",
-          "ask": "Where does the cinema go?",
-          "answer": "After the rest: ins Kino, where you are going.",
+          "ask": "Where are you going?",
+          "answer": "To Hamburg: nach Hamburg. Cities and most countries use nach, with no article.",
           "why": "Everything else follows the verb and the people.",
-          "build": "Ich gehe mit meinem Freund **ins Kino.**"
+          "build": "Ich fahre mit meiner Schwester **nach Hamburg.**"
         }
       ],
       "finish": {
-        "de": "Ich gehe mit meinem Freund ins Kino."
+        "de": "Ich fahre mit meiner Schwester nach Hamburg."
       }
     },
     {

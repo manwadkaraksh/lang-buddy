@@ -35,8 +35,10 @@ export function QuizSession({
   const isCorrect = given !== null && (question.kind === "plural" ? isPluralCorrect(given, question.answer) : given === question.answer);
 
   // Each new question starts with the cursor on its heading.
+  // <main> is the scroller, so it is returned to the top too: the next question is never left below the fold.
   useEffect(() => {
-    headingRef.current?.focus();
+    headingRef.current?.closest("main")?.scrollTo({ top: 0 });
+    headingRef.current?.focus({ preventScroll: true });
   }, [index]);
 
   function answer(value: string) {

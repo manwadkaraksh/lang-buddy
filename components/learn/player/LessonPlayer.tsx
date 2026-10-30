@@ -151,6 +151,15 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
     headingRef.current?.focus({ preventScroll: true });
   }, [state.stepIndex]);
 
+  // Moving to the next scene or quiz question inside a step also starts at the top (focus is handled by the step itself).
+  const currentStep = lesson.steps[state.stepIndex];
+  const subIndex = currentStep?.type === "dialogue" ? (state.momentIndex[currentStep.id] ?? 0) : currentStep?.type === "quiz" ? state.quizIndex : 0;
+  const previousSubIndex = useRef(subIndex);
+  useEffect(() => {
+    if (subIndex !== previousSubIndex.current) mainRef.current?.scrollTo({ top: 0 });
+    previousSubIndex.current = subIndex;
+  }, [subIndex]);
+
   // After a quiz answer, focus moves to Continue so the next step is one keypress away.
   const answeredCount = Object.keys(state.answers).length;
   const previousAnswered = useRef(answeredCount);

@@ -41,3 +41,9 @@ content/source/de-a1/german-a1-full-course.md
 docs/
 supabase/.temp/
 task.md
+
+# marketing video (Remotion) build output and tools
+marketing/video/node_modules/
+marketing/video/out/
+marketing/video/reference/
+brag-output/

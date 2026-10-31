@@ -1,0 +1,26 @@
+{
+  "name": "lang-buddy-video",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Lang Buddy marketing video, built with Remotion",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "stills": "node scripts/stills.mjs",
+    "render": "node scripts/render.mjs",
+    "draft": "remotion render src/index.ts Main out/draft-720p.mp4 --scale=0.6667"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "@remotion/transitions": "4.0.539",
+    "lucide-react": "0.468.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}

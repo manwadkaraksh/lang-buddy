@@ -1,0 +1,241 @@
+/* Copied from components/learn/learn.css. */
+/* Lesson player motion. CSS keyframes only. Lessons carry no animation code: components pick a class from the data. */
+
+@keyframes lb-slide-in { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+@keyframes lb-pop      { 0% { opacity: 0; transform: scale(.85); } 70% { transform: scale(1.04); } 100% { opacity: 1; transform: none; } }
+@keyframes lb-shake    { 0%, 100% { transform: none; } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@keyframes lb-fade-up  { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes lb-rise     { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: none; } }
+@keyframes lb-confetti {
+  0%   { opacity: 1; transform: translate3d(0, -12vh, 0) rotate(0deg); }
+  100% { opacity: 0; transform: translate3d(var(--drift, 0px), 70vh, 0) rotate(var(--turn, 360deg)); }
+}
+
+.lb-step   { animation: lb-slide-in .38s ease-out both; }
+.lb-bubble { animation: lb-pop .35s ease-out both; animation-delay: calc(var(--i, 0) * .6s); }
+.lb-fix    { animation: lb-fade-up .35s ease-out both; animation-delay: .6s; }
+.lb-reply  { animation: lb-pop .35s ease-out both; }
+.lb-wrong  { animation: lb-shake .35s ease-in-out; }
+.lb-rise   { animation: lb-rise 1.2s ease-out both; animation-delay: calc(var(--i, 0) * .12s); }
+.lb-confetti { animation: lb-confetti 2.8s ease-in forwards; animation-delay: var(--delay, 0s); }
+
+/* Flip card: both faces share one grid cell, so the card is as tall as the taller face. */
+.lb-flip       { perspective: 900px; }
+.lb-flip-inner { display: grid; transform-style: preserve-3d; transition: transform .5s ease-in-out; }
+.lb-flip-inner > * { grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.lb-flip-back  { transform: rotateY(180deg); }
+.lb-flip[data-flipped="true"] .lb-flip-inner { transform: rotateY(180deg); }
+
+/* One switch for everything: the OS setting or the player's own toggle. */
+@media (prefers-reduced-motion: reduce) {
+  .lb-player *, .lb-player *::before, .lb-player *::after { animation: none !important; transition: none !important; }
+}
+.lb-player[data-motion="off"] *, .lb-player[data-motion="off"] *::before, .lb-player[data-motion="off"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+/* Without motion, confetti would sit frozen on the screen: hide it. */
+.lb-player[data-motion="off"] .lb-confetti { display: none; }
+@media (prefers-reduced-motion: reduce) { .lb-player .lb-confetti { display: none; } }
+
+/* ------------------------------------------------------------------------------------------------
+   Illustration colours for avatars and backdrops. These are artwork colours, not UI colours: red, blue and article
+   green keep their one job in the interface, and none of these is ever used for text, buttons or feedback.
+   ------------------------------------------------------------------------------------------------ */
+:root {
+  --av-ink: #3b2a22;
+  --av-qmark: #5a4a42; /* the question mark floats over the circle, so it needs its own light and dark values */
+  --av-blush: #ec8f84;
+  --av-skin-maya: #f2c6a5;
+  --av-skin-jonas: #f0c2a0;
+  --av-skin-schulz: #efcfb8;
+  --av-skin-ozturk: #c98f62;
+  --av-skin-lena: #f5cdb0;
+  --av-skin-sophie: #f1c4a3;
+  --av-hair-maya: #4a2f27;
+  --av-hair-schulz: #cdc7c0;
+  --av-hair-ozturk: #2b1d17;
+  --av-hair-lena: #efc65a;
+  --av-hair-sophie: #8a4b38;
+  --av-top-maya: #e8b530;
+  --av-top-jonas: #55616f;
+  --av-top-jonas-2: #46505c;
+  --av-beanie: #e8734a;
+  --av-beanie-2: #cf5f38;
+  --av-top-schulz: #a98ae0;
+  --av-top-schulz-2: #efe8fb;
+  --av-top-ozturk: #b87a4b;
+  --av-apron: #f7f3ea;
+  --av-top-lena: #e88bb4;
+  --av-top-sophie: #4ba3a8;
+  --av-top-sophie-2: #3a8a8f;
+  --av-scrunchie: #d9548f;
+  --av-bg-maya: #fbebc8;
+  --av-bg-jonas: #fbe0d4;
+  --av-bg-schulz: #e8e3f7;
+  --av-bg-ozturk: #f0ddcb;
+  --av-bg-lena: #fbdde8;
+  --av-bg-sophie: #d9eeee;
+
+  --av-skin-x0: #f0c2a0;
+  --av-hair-x0: #5a3b2a;
+  --av-top-x0: #6d8fb3;
+  --av-bg-x0: #e3eaf2;
+  --av-skin-x1: #d9a47c;
+  --av-hair-x1: #2a2a33;
+  --av-top-x1: #9aa86a;
+  --av-bg-x1: #eef0dc;
+  --av-skin-x2: #f2cdb4;
+  --av-hair-x2: #b9b4ad;
+  --av-top-x2: #c97a5a;
+  --av-bg-x2: #f5e4dc;
+  --av-skin-x3: #f5cdb0;
+  --av-hair-x3: #c4622d;
+  --av-top-x3: #6b8f87;
+  --av-bg-x3: #e1eeea;
+
+  --bd-wood: #c9ae86;
+  --bd-wood-2: #b4976c;
+  --bd-metal: #8d949b;
+  --bd-paper: #fbf8f1;
+  --bd-plant: #5f9a6b;
+  --bd-lamp-colour: #ffd98a;
+  --bd-grass: #9fc08a;
+  --bd-accent-1: #d98a5f;
+  --bd-accent-2: #6fa3a8;
+  --bd-accent-3: #c9b25a;
+  --bd-dim: 0;
+}
+.dark {
+  --av-qmark: #f0e6d8;
+  --av-bg-x0: #2b3744;
+  --av-bg-x1: #38402a;
+  --av-bg-x2: #473329;
+  --av-bg-x3: #25403a;
+  --av-bg-maya: #4a3f22;
+  --av-bg-jonas: #4a2f28;
+  --av-bg-schulz: #38324d;
+  --av-bg-ozturk: #4a382b;
+  --av-bg-lena: #4d2f3b;
+  --av-bg-sophie: #25413f;
+  --bd-wood: #8a7452;
+  --bd-wood-2: #6f5b3f;
+  --bd-metal: #6c737a;
+  --bd-paper: #d9d4c8;
+  --bd-plant: #4a7a54;
+  --bd-grass: #5f7d52;
+  --bd-accent-1: #a86a48;
+  --bd-accent-2: #52797d;
+  --bd-accent-3: #9a8744;
+  --bd-dim: 0.3; /* the whole scene is dimmed a little in dark mode */
+}
+
+/* Scene walls and floors. Time of day below only changes the sky, the sun or moon, the tint and the lamp glow. */
+.lb-scene { --bd-wall: #eeebe4; --bd-floor: #d9d3c6; }
+.lb-scene[data-scene="kitchen"]   { --bd-wall: #fdf1d6; --bd-floor: #e8d5ae; }
+.lb-scene[data-scene="stairwell"] { --bd-wall: #ece6da; --bd-floor: #d3c9b8; }
+.lb-scene[data-scene="office"]    { --bd-wall: #e4ebee; --bd-floor: #cdc6ba; }
+.lb-scene[data-scene="spaeti"]       { --bd-wall: #ece4d2; --bd-floor: #c9c1af; }
+.lb-scene[data-scene="waiting-room"] { --bd-wall: #e6ebe3; --bd-floor: #cfd2c6; }
+.lb-scene[data-scene="cafe"]         { --bd-wall: #f3e6d6; --bd-floor: #d8c3a5; }
+.lb-scene[data-scene="street"]       { --bd-wall: #e9e6df; --bd-floor: #cfcac0; }
+.lb-scene[data-scene="bakery"]       { --bd-wall: #f6e7cf; --bd-floor: #dcc7a2; }
+.lb-scene[data-scene="gasthaus"]     { --bd-wall: #efe0c4; --bd-floor: #bd9f78; }
+.lb-scene[data-scene="flea-market"]  { --bd-wall: #e7dfd0; --bd-floor: #cfc4ad; }
+.lb-scene[data-scene="ubahn"]        { --bd-wall: #e4e7e6; --bd-floor: #c3c4c0; }
+.lb-scene[data-scene="bedroom"]      { --bd-wall: #efe8f0; --bd-floor: #d7c6a6; }
+.lb-scene[data-scene="supermarket"]  { --bd-wall: #eaf0e6; --bd-floor: #d4d2c8; }
+.lb-scene[data-scene="department-store"] { --bd-wall: #f0e9ee; --bd-floor: #cdbfb0; }
+.lb-scene[data-scene="taxi"]         { --bd-wall: #d9d2bf; --bd-floor: #8a8478; }
+.lb-scene[data-scene="pharmacy"]     { --bd-wall: #e9f1ea; --bd-floor: #d6d8d0; }
+.lb-scene[data-scene="gym"]          { --bd-wall: #e4e8ee; --bd-floor: #8f9298; }
+.lb-scene[data-scene="post-office"]  { --bd-wall: #f1ecdc; --bd-floor: #cfc7b3; }
+.lb-scene[data-scene="station"]      { --bd-wall: #dfe3e6; --bd-floor: #b9babb; }
+.dark .lb-scene[data-scene="kitchen"]   { --bd-wall: #cdbf9c; --bd-floor: #a89774; }
+.dark .lb-scene[data-scene="stairwell"] { --bd-wall: #bfb8aa; --bd-floor: #968d7e; }
+.dark .lb-scene[data-scene="office"]    { --bd-wall: #b3bcc1; --bd-floor: #968f84; }
+.dark .lb-scene[data-scene="spaeti"]       { --bd-wall: #c2baa6; --bd-floor: #968f7d; }
+.dark .lb-scene[data-scene="waiting-room"] { --bd-wall: #b8beb3; --bd-floor: #8f9387; }
+.dark .lb-scene[data-scene="cafe"]         { --bd-wall: #cdb9a4; --bd-floor: #a38d70; }
+.dark .lb-scene[data-scene="street"]       { --bd-wall: #bdbab3; --bd-floor: #98948b; }
+.dark .lb-scene[data-scene="bakery"]       { --bd-wall: #cdb99a; --bd-floor: #a58f6c; }
+.dark .lb-scene[data-scene="gasthaus"]     { --bd-wall: #c4b393; --bd-floor: #8f7656; }
+.dark .lb-scene[data-scene="flea-market"]  { --bd-wall: #b9b2a3; --bd-floor: #968c78; }
+.dark .lb-scene[data-scene="ubahn"]        { --bd-wall: #b4b8b6; --bd-floor: #8e8f8b; }
+.dark .lb-scene[data-scene="bedroom"]      { --bd-wall: #c2bac3; --bd-floor: #a38f70; }
+.dark .lb-scene[data-scene="supermarket"]  { --bd-wall: #b8c2b3; --bd-floor: #96958c; }
+.dark .lb-scene[data-scene="department-store"] { --bd-wall: #c4bbc2; --bd-floor: #9c9084; }
+.dark .lb-scene[data-scene="taxi"]         { --bd-wall: #aaa28c; --bd-floor: #6f6a5f; }
+.dark .lb-scene[data-scene="pharmacy"]     { --bd-wall: #b4c0b6; --bd-floor: #96988f; }
+.dark .lb-scene[data-scene="gym"]          { --bd-wall: #b0b6c0; --bd-floor: #62656b; }
+.dark .lb-scene[data-scene="post-office"]  { --bd-wall: #c1b99f; --bd-floor: #968e7a; }
+.dark .lb-scene[data-scene="station"]      { --bd-wall: #b0b5b9; --bd-floor: #85868a; }
+
+.lb-scene[data-time="morning"] { --bd-sky: #cde5f2; --bd-sun: #f5b93a; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: -16px; --bd-sun-y: 12px; --bd-tint: #ffe2b0; --bd-tint-o: 0.12; --bd-lamp-o: 0; }
+.lb-scene[data-time="day"]     { --bd-sky: #bfe0f5; --bd-sun: #f7c948; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: 0px;   --bd-sun-y: -10px; --bd-tint: #ffffff; --bd-tint-o: 0; --bd-lamp-o: 0; }
+.lb-scene[data-time="evening"] { --bd-sky: #f3c6a0; --bd-sun: #ee8a3c; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: 16px;  --bd-sun-y: 14px; --bd-tint: #ff9a5c; --bd-tint-o: 0.16; --bd-lamp-o: 0.35; }
+.lb-scene[data-time="night"]   { --bd-sky: #1f2a44; --bd-sun: #f7c948; --bd-sun-o: 0; --bd-moon-o: 1; --bd-sun-x: 0px;   --bd-sun-y: 0px;   --bd-tint: #1d2f7a; --bd-tint-o: 0.42; --bd-lamp-o: 0.8; }
+
+/* Indoors the night comes through the windows and the lights, not as a dark wash over the room: a light cool tint, and every lamp, sign and bulb glows at full strength. */
+.lb-scene[data-setting="indoor"][data-time="evening"] { --bd-lamp-o: 0.65; }
+.lb-scene[data-setting="indoor"][data-time="night"]   { --bd-tint: #2a3a7a; --bd-tint-o: 0.16; --bd-lamp-o: 1; }
+.lb-scene[data-setting="outdoor"][data-time="night"]  { --bd-lamp-o: 1; }
+
+/* Avatars: idle bob, blink and a short reaction when the mood changes (happy hops, surprised pops, confused tilts). */
+@keyframes lb-bob          { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
+@keyframes lb-blink        { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+@keyframes lb-hop          { 0%, 100% { transform: translateY(0); } 35% { transform: translateY(-6px); } 60% { transform: translateY(0); } 78% { transform: translateY(-2px); } }
+@keyframes lb-avatar-pop   { 0% { transform: scale(1); } 40% { transform: scale(1.1); } 100% { transform: scale(1); } }
+@keyframes lb-tilt         { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-6deg); } 65% { transform: rotate(5deg); } }
+
+.lb-avatar { animation: lb-bob 3s ease-in-out infinite; animation-delay: var(--bob-delay, 0s); }
+.lb-eyes   { transform-origin: center; transform-box: fill-box; animation: lb-blink 4.5s infinite; animation-delay: var(--blink-delay, 0s); }
+.lb-react  { transform-origin: 50% 100%; transform-box: fill-box; animation-delay: var(--react-delay, 0s); animation-fill-mode: both; }
+.lb-react-happy     { animation: lb-hop .6s ease-out both; animation-delay: var(--react-delay, 0s); }
+.lb-react-surprised { animation: lb-avatar-pop .45s ease-out both; animation-delay: var(--react-delay, 0s); }
+.lb-react-confused  { animation: lb-tilt .7s ease-in-out both; animation-delay: var(--react-delay, 0s); }
+
+/* ------------------------------------------------------------------------------------------------
+   Board: a whiteboard that draws a grammar idea. A 600 x 400 grid scaled to the card width (cqw units),
+   so text, strokes and props keep their place at every size. Only transform, opacity, clip-path and
+   stroke-dashoffset animate. Under reduced motion or "Animations off" the player's rules above switch
+   every animation off, and the base styles below are the finished drawing.
+------------------------------------------------------------------------------------------------ */
+.lb-board {
+  position: relative; display: block; width: 100%; aspect-ratio: 3 / 2; container-type: inline-size; overflow: hidden;
+  border: 1px solid hsl(var(--line)); border-radius: 1.75rem; background-color: hsl(var(--surface)); cursor: pointer; text-align: left;
+  background-image: linear-gradient(hsl(var(--line) / 0.6) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--line) / 0.6) 1px, transparent 1px);
+  background-size: 6% 9%; background-position: -1px -1px;
+}
+.lb-board-item { position: absolute; line-height: 1; white-space: nowrap; }
+.lb-board-hand { font-family: var(--font-hand), "Segoe Print", "Comic Sans MS", cursive; font-weight: 700; }
+.lb-board-hand.is-muted { font-weight: 500; }
+.lb-board-layer { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.lb-board path, .lb-board-gallery path { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.6; }
+.lb-board path.is-accent { stroke-width: 3.2; }
+.lb-board path.is-muted { stroke-width: 2; }
+.lb-board path.is-filled { fill: currentColor; }
+.lb-board path.is-dashed { stroke-dasharray: 10 6; }
+.lb-tone-ink { color: hsl(var(--ink)); }
+.lb-tone-accent { color: hsl(var(--brand-ink)); }
+.lb-tone-muted { color: hsl(var(--ink-2)); }
+.lb-board-hint { position: absolute; right: 0.875rem; bottom: 0.625rem; font-size: 0.75rem; color: hsl(var(--ink-2)); opacity: 0; pointer-events: none; }
+.lb-hidden { visibility: hidden; }
+
+.lb-a-write { animation: lb-board-write var(--d) linear var(--w) both; }
+.lb-a-draw { stroke-dasharray: 1; animation: lb-board-draw var(--d) ease-out var(--w) both; }
+.lb-a-fade { animation: lb-board-fade var(--d) ease-out var(--w) both; }
+.lb-a-move { animation: lb-board-move var(--d) ease-in-out var(--w) both; }
+.lb-a-hint { animation: lb-board-hint var(--d) linear both; }
+@keyframes lb-board-write { from { clip-path: inset(-30% 100% -30% -5%); } to { clip-path: inset(-30% -5% -30% -5%); } }
+@keyframes lb-board-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes lb-board-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lb-board-hint { 0%, 85% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes lb-board-move {
+  0% { transform: translate(calc(var(--dx) * 100cqw / 600), calc(var(--dy) * 100cqw / 600)); }
+  50% { transform: translate(calc(var(--dx) * 45cqw / 600 + 3cqw), calc(var(--dy) * 45cqw / 600 - var(--lift) * 1cqw)) rotate(-6deg); }
+  100% { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .lb-board *, .lb-board *::before { animation: none !important; } }
+
+* { animation: none !important; transition: none !important; }

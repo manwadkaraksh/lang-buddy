@@ -12,5 +12,5 @@ export default defineConfig([
     files: ["**/*.{jsx,tsx}"],
     rules: jsxA11y.flatConfigs.recommended.rules,
   },
-  globalIgnores([".next/**", "out/**", "next-env.d.ts", "node_modules/**"]),
+  globalIgnores([".next/**", "out/**", "next-env.d.ts", "node_modules/**", "marketing/**"]),
 ]);

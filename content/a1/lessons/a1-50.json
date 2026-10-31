@@ -420,7 +420,7 @@
             "id": "a1-50.time.order",
             "label": "Time before place",
             "de": "Wir treffen uns um acht vor dem Kino.",
-            "detail": "The order in a sentence is Time, Manner, Place. German classrooms call it TeKaMoLo."
+            "detail": "The order in a sentence is Time, Manner, Place. German classrooms call it TeKaMoLo. Notice vor dem Kino: it says where you meet, so the dative. Gehen wir ins Kino? says where you go, so the accusative (ins = in das). Lesson 35 explains these two-way prepositions."
           }
         ]
       }

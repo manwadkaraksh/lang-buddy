@@ -376,7 +376,7 @@
             "id": "a1-56.wohin.wohin",
             "label": "Wohin? asks about direction",
             "de": "Wohin möchten Sie?",
-            "detail": "Where to? You answer with direction words: nach, zu, in die."
+            "detail": "Where to? You answer with direction words: nach, zu, in die. (After words like in, an and auf the question Wohin? takes the accusative; Lesson 35 explains these two-way prepositions.)"
           },
           {
             "id": "a1-56.wohin.wo",

@@ -4,7 +4,7 @@
   "module": "a1-m5",
   "title": "With my friend",
   "goal": "Say who you spend time with, where you stay, and who you give things to.",
-  "minutes": 15,
+  "minutes": 20,
   "dependsOn": [],
   "story": {
     "previously": "Maya answered Öztürk's questions.",
@@ -564,6 +564,336 @@
       }
     },
     {
+      "id": "a1-35.s.twoway",
+      "type": "explore",
+      "title": "Two-way prepositions: wo or wohin?",
+      "intro": "Nine small words can take the dative or the accusative. The question decides: Wo? is the dative, Wohin? is the accusative.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Preposition",
+          "Wo? (dative)",
+          "Wohin? (accusative)"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "an",
+            "am Fenster",
+            "ans Fenster"
+          ],
+          [
+            "auf",
+            "auf dem Tisch",
+            "auf den Tisch"
+          ],
+          [
+            "hinter",
+            "hinter dem Haus",
+            "hinter das Haus"
+          ],
+          [
+            "in",
+            "im Garten",
+            "in den Garten"
+          ],
+          [
+            "neben",
+            "neben dem Bus",
+            "neben den Bus"
+          ],
+          [
+            "über",
+            "über dem Bett",
+            "über das Bett"
+          ],
+          [
+            "unter",
+            "unter dem Stuhl",
+            "unter den Stuhl"
+          ],
+          [
+            "vor",
+            "vor der Tür",
+            "vor die Tür"
+          ],
+          [
+            "zwischen",
+            "zwischen den Büchern",
+            "zwischen die Bücher"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a1-35.s.wowohin",
+      "type": "explore",
+      "title": "Which question decides?",
+      "intro": "Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a1-35.wowohin.rule",
+            "label": "The question decides",
+            "de": "Wo? → dem · Wohin? → den",
+            "detail": "With these nine words the case follows the question. Wo? is a dot: something is there and stays, so the dative. Wohin? is an arrow: something moves there, so the accusative. (mit, bei, nach and the others from before always take the dative, whatever the question.)"
+          },
+          {
+            "id": "a1-35.wowohin.contract",
+            "label": "Contractions",
+            "de": "im · am · ins · ans",
+            "detail": "in dem becomes im and an dem becomes am (Wo?). in das becomes ins and an das becomes ans (Wohin?). So: im Kino is the dot, ins Kino is the arrow."
+          },
+          {
+            "id": "a1-35.wowohin.pairs",
+            "label": "Verb pairs",
+            "de": "stehen · stellen",
+            "detail": "Many verbs come in pairs. The Wo? verb stays put: Die Lampe steht im Flur. The Wohin? verb moves something: Wir stellen die Lampe in den Flur. Other pairs: liegen and legen, sitzen and setzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-35.s.think2",
+      "type": "walkthrough",
+      "title": "Build: Ich lege das Buch auf den Tisch",
+      "goal": "I'm putting the book on the table.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-35.hang.1",
+            "draw": [
+              {
+                "do": "prop",
+                "id": "tbl",
+                "name": "table",
+                "at": [
+                  380,
+                  120
+                ]
+              },
+              {
+                "do": "prop",
+                "id": "bk",
+                "name": "book",
+                "at": [
+                  70,
+                  170
+                ]
+              },
+              {
+                "do": "write",
+                "id": "buch",
+                "text": "das Buch",
+                "at": [
+                  50,
+                  230
+                ],
+                "lang": "de",
+                "size": 40
+              },
+              {
+                "do": "write",
+                "id": "tisch",
+                "text": "der Tisch",
+                "at": [
+                  385,
+                  225
+                ],
+                "lang": "de",
+                "size": 40
+              }
+            ]
+          },
+          {
+            "at": "a1-35.hang.4",
+            "draw": [
+              {
+                "do": "motion",
+                "from": "bk",
+                "to": "tbl"
+              },
+              {
+                "do": "write",
+                "id": "wohin",
+                "text": "wohin?",
+                "at": [
+                  215,
+                  110
+                ],
+                "lang": "de",
+                "size": 46,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-35.hang.5",
+            "draw": [
+              {
+                "do": "move",
+                "id": "bk",
+                "to": [
+                  405,
+                  88
+                ],
+                "path": "arc"
+              },
+              {
+                "do": "write",
+                "id": "auf",
+                "text": "auf den Tisch",
+                "at": [
+                  240,
+                  300
+                ],
+                "lang": "de",
+                "size": 44,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-35.hang.6",
+            "draw": [
+              {
+                "do": "clear"
+              },
+              {
+                "do": "prop",
+                "id": "tbl2",
+                "name": "table",
+                "at": [
+                  400,
+                  60
+                ]
+              },
+              {
+                "do": "prop",
+                "id": "bk2",
+                "name": "book",
+                "on": "tbl2",
+                "spot": "on"
+              },
+              {
+                "do": "dot",
+                "target": "bk2"
+              },
+              {
+                "do": "write",
+                "id": "l1",
+                "text": "Das Buch liegt",
+                "at": [
+                  36,
+                  200
+                ],
+                "lang": "de",
+                "size": 40
+              },
+              {
+                "do": "write",
+                "id": "l2",
+                "text": "auf dem Tisch.",
+                "at": {
+                  "after": "l1",
+                  "gap": 12
+                },
+                "lang": "de",
+                "size": 40,
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "l3",
+                "text": "wo? = the dot = dative",
+                "at": [
+                  36,
+                  275
+                ],
+                "lang": "en",
+                "size": 34,
+                "tone": "accent"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-35.hang.1",
+          "ask": "What do you want to say?",
+          "answer": "I put the book on the table. You take the book and lay it on the table, so it moves.",
+          "why": "Whenever something moves to a new place, think of an arrow."
+        },
+        {
+          "kind": "step",
+          "id": "a1-35.hang.2",
+          "ask": "Who is the doer, and which verb?",
+          "answer": "You: ich. The verb is legen (to lay or put something down flat), and with ich it is lege.",
+          "why": "Ich takes chair 1 and lege takes chair 2.",
+          "build": "Ich lege"
+        },
+        {
+          "kind": "step",
+          "id": "a1-35.hang.3",
+          "ask": "What do you put down?",
+          "answer": "The book: das Buch. It is the thing you move, so it is the object. A neuter object looks the same: das Buch.",
+          "why": "Only masculine words change in the accusative.",
+          "build": "Ich lege **das Buch**"
+        },
+        {
+          "kind": "try",
+          "id": "a1-35.hang.4",
+          "prompt": "Is the book already on the table, or does it move there?",
+          "options": [
+            "It moves: Wohin?",
+            "It is already there: Wo?"
+          ],
+          "answer": 0,
+          "explain": "It moves, so the question is Wohin? The arrow points at the table.",
+          "whyNot": [
+            "",
+            "Wo? would mean the book is already lying there. Here someone is putting it down."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a1-35.hang.5",
+          "prompt": "After Wohin?, which form of auf + Tisch is right?",
+          "options": [
+            "auf dem Tisch",
+            "auf den Tisch",
+            "auf der Tisch"
+          ],
+          "answer": 1,
+          "explain": "auf den Tisch. Wohin? takes the accusative, and masculine der becomes den.",
+          "whyNot": [
+            "auf dem Tisch is the dative (Wo?). The book is not there yet.",
+            "",
+            "der is the plain form of the word. Der Tisch is masculine, so after Wohin? it becomes den."
+          ],
+          "build": "Ich lege das Buch **auf den Tisch.**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-35.hang.6",
+          "ask": "What if the book is already lying there?",
+          "answer": "Then the question is Wo?, and the dot takes the dative: Das Buch liegt auf dem Tisch.",
+          "why": "Same two words, different question: arrow (accusative), dot (dative)."
+        }
+      ],
+      "finish": {
+        "de": "Ich lege das Buch auf den Tisch.",
+        "who": "narrator"
+      }
+    },
+    {
       "id": "a1-35.s.cards",
       "type": "flipCards",
       "title": "meinem, meiner or meinen?",
@@ -716,12 +1046,11 @@
         {
           "kind": "typed",
           "id": "a1-35.q3",
-          "q": "Sie spricht mit ___ Kind. (her)",
-          "accept": [
-            "ihrem"
-          ],
-          "why": "ihrem. das Kind, dative.",
-          "explain": "Das Kind is neuter, and the neuter dative is -em, like masculine: ihrem Kind. Her is ihr, since the owner is a woman."
+          "q": "Die Katze sitzt auf ___ Sofa. (the; she is already there)",
+          "gloss": "das Sofa = sofa; sitzen = to sit",
+          "accept": ["dem"],
+          "why": "dem.",
+          "explain": "Wo? is a dot, so the dative. Das Sofa is neuter: dem."
         },
         {
           "kind": "typed",
@@ -734,24 +1063,23 @@
           "explain": "In the plural the dative possessive ends in -en, and the noun adds -n: unseren Freunden. Reason: plural dative is always marked, twice in this case."
         },
         {
-          "kind": "typed",
+          "kind": "choice",
           "id": "a1-35.q5",
-          "q": "Er hilft ___ Mutter. (his)",
-          "accept": [
-            "seiner"
-          ],
-          "why": "seiner. die Mutter, dative.",
-          "explain": "Helfen takes the dative, and die Mutter is feminine, so seiner Mutter. Seiner has the same ending as der, the feminine dative."
+          "q": "Which question fits: \"Ich gehe in die Küche.\"?",
+          "gloss": "die Küche = kitchen",
+          "options": ["Wo bist du?", "Wohin gehst du?"],
+          "answer": 1,
+          "why": "Wohin gehst du?.",
+          "explain": "You are going into the kitchen, so the question is Wohin? and the accusative follows: in die Küche."
         },
         {
           "kind": "typed",
           "id": "a1-35.q6",
-          "q": "Das Geschenk ist von ___ Eltern. (your, du)",
-          "accept": [
-            "deinen"
-          ],
-          "why": "deinen. Plural, dative.",
-          "explain": "Von takes the dative. Eltern is plural, so the possessive ends in -en: von deinen Eltern. Eltern already ends in -n, so no extra -n is added."
+          "q": "Wir hängen das Bild neben ___ Tür. (the, it is being hung up now)",
+          "gloss": "hängen = to hang something up",
+          "accept": ["die"],
+          "why": "die.",
+          "explain": "Wohin? is an arrow, so the accusative. Die Tür is feminine: die stays die."
         },
         {
           "kind": "typed",

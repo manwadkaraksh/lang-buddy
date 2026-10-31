@@ -93,10 +93,10 @@
         "widget": "items",
         "items": [
           { "id": "a1-29.q.welch", "label": "Choosing: welch-", "de": "welcher Bus, welche Milch, welches Gleis", "detail": "Welch- means \"which\", and changes like der / die / das: welcher Bus, welche Milch, welches Gleis. (Full lesson: 53.)" },
-          { "id": "a1-29.q.wen", "label": "Asking about people: wer and wen", "de": "Wer ist das? · Wen besuchst du?", "detail": "wer (who, the subject) changes to wen (whom, accusative): Wer ist das? (Who is that?) Wen besuchst du? (Whom are you visiting? Who are you visiting?)" },
+          { "id": "a1-29.q.wen", "label": "Asking about people: wer and wen", "de": "Wer ist das? · Wen besuchst du?", "detail": "wer (who, the subject) changes to wen (whom, accusative):\n- Wer ist das? (Who is that?)\n- Wen besuchst du? (Whom are you visiting? Who are you visiting?)" },
           { "id": "a1-29.q.was", "label": "Asking about things with was", "de": "Was kostet das?", "detail": "Was ist das? Was machst du? Was kostet das? (Was kostet ... = How much is ...?)" },
           { "id": "a1-29.q.order", "label": "The order never changes", "de": "Wie oft fährt die U-Bahn?", "detail": "Question word (chair 1), verb (chair 2), subject, rest." },
-          { "id": "a1-29.q.more", "label": "More examples", "de": "Wie viele Zimmer hat die Wohnung?", "detail": "Wie viele Zimmer hat die Wohnung? (How many rooms does the flat have?) Wie oft fährt die U-Bahn? (How often does the U-Bahn run?) Wen rufst du an? (Who are you calling?) Welcher Tag ist heute? (What day is it today?)" }
+          { "id": "a1-29.q.more", "label": "More examples", "de": "Wie viele Zimmer hat die Wohnung?", "detail": "- Wie viele Zimmer hat die Wohnung? (How many rooms does the flat have?)\n- Wie oft fährt die U-Bahn? (How often does the U-Bahn run?)\n- Wen rufst du an? (Who are you calling?)\n- Welcher Tag ist heute? (What day is it today?)" }
         ]
       }
     },

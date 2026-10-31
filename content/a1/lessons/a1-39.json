@@ -190,7 +190,7 @@
           "setup": "Maya tries the du-form of sein, as if it were regular.",
           "said": { "id": "a1-39.mistake.3.said", "who": "maya", "mood": "neutral", "de": "Bist ruhig!", "en": "Be quiet!" },
           "reply": { "id": "a1-39.mistake.3.reply", "who": "lena", "mood": "happy", "de": "Bist? Sei ruhig! Sein ist ein Rebell.", "en": "Bist? Sei ruhig! Sein is a rebel." },
-          "fix": "sein is the rebel: Sei ruhig! (du), Seid ruhig! (ihr), Seien Sie ruhig! (Sie)."
+          "fix": "sein is the rebel:\n- Sei ruhig! (du)\n- Seid ruhig! (ihr)\n- Seien Sie ruhig! (Sie)"
         }
       ]
     },

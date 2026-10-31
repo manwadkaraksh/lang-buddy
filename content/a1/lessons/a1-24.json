@@ -112,7 +112,7 @@
           { "id": "a1-24.know.his-her", "label": "his or her? Look at the owner", "de": "sein Fahrrad · ihr Fahrrad", "detail": "Jonas (he) owns it: sein: Das ist sein Fahrrad. Lena (she) owns it: ihr: Das ist ihr Fahrrad. They own it: ihr: Das ist ihr Haus." },
           { "id": "a1-24.know.euer", "label": "euer drops an e", "de": "euer Auto · eure Wohnung", "detail": "euer Auto, but eure Wohnung (not euere)." },
           { "id": "a1-24.know.formal", "label": "Formal Ihr is capitalised", "de": "Ist das Ihr Ausweis, Frau Brooks?", "detail": "Ist das Ihr Ausweis, Frau Brooks? (Is this your ID, Ms Brooks?)" },
-          { "id": "a1-24.know.more", "label": "More examples", "de": "Wo ist meine Brille?", "detail": "Wo ist meine Brille? (Where are my glasses? Brille is singular and feminine in German!) Unser Vermieter ist nett. (Our landlord is nice.) Wie ist Ihre Telefonnummer? (What's your phone number? Formal.)" }
+          { "id": "a1-24.know.more", "label": "More examples", "de": "Wo ist meine Brille?", "detail": "- Wo ist meine Brille? (Where are my glasses? Brille is singular and feminine in German!)\n- Unser Vermieter ist nett. (Our landlord is nice.)\n- Wie ist Ihre Telefonnummer? (What's your phone number? Formal.)" }
         ]
       }
     },

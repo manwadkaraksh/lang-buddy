@@ -133,7 +133,7 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-23.know.more", "label": "More examples", "de": "Ich komme um halb sechs.", "detail": "Ich komme um halb sechs. (I'll come at 5:30.) Der Unterricht beginnt um Viertel nach neun. (Class starts at 9:15.) Es ist kurz vor zwölf. (It's just before twelve. Also an idiom: \"it's the last minute\".)" }
+          { "id": "a1-23.know.more", "label": "More examples", "de": "Ich komme um halb sechs.", "detail": "- Ich komme um halb sechs. (I'll come at 5:30.)\n- Der Unterricht beginnt um Viertel nach neun. (Class starts at 9:15.)\n- Es ist kurz vor zwölf. (It's just before twelve. Also an idiom: \"it's the last minute\".)" }
         ]
       }
     },

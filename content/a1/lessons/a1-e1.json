@@ -125,8 +125,8 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-e1.move.separable", "label": "Separable verbs from Lesson 37", "de": "Ich steige am Alexanderplatz ein.", "detail": "Ich steige am Alexanderplatz ein. (I get on at Alexanderplatz.) Wo muss ich aussteigen? (Where do I get off?) Ich steige in Friedrichstraße um. (I change at Friedrichstraße.) Der Bus fährt alle zehn Minuten. (The bus runs every ten minutes.)" },
-          { "id": "a1-e1.move.help", "label": "Asking for help", "de": "Welche Linie fährt zum Hauptbahnhof?", "detail": "Welche Linie fährt zum Hauptbahnhof? (Which line goes to the main station?) Fährt dieser Bus zum Flughafen? (Does this bus go to the airport?) Wie viele Stationen sind es noch? (How many more stops?)" }
+          { "id": "a1-e1.move.separable", "label": "Separable verbs from Lesson 37", "de": "Ich steige am Alexanderplatz ein.", "detail": "- Ich steige am Alexanderplatz ein. (I get on at Alexanderplatz.)\n- Wo muss ich aussteigen? (Where do I get off?)\n- Ich steige in Friedrichstraße um. (I change at Friedrichstraße.)\n- Der Bus fährt alle zehn Minuten. (The bus runs every ten minutes.)" },
+          { "id": "a1-e1.move.help", "label": "Asking for help", "de": "Welche Linie fährt zum Hauptbahnhof?", "detail": "- Welche Linie fährt zum Hauptbahnhof? (Which line goes to the main station?)\n- Fährt dieser Bus zum Flughafen? (Does this bus go to the airport?)\n- Wie viele Stationen sind es noch? (How many more stops?)" }
         ]
       }
     },

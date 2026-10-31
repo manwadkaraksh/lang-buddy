@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Check, Sparkles } from "lucide-react";
 import { ListenButton } from "@/components/ListenButton";
-import { Gloss } from "@/components/learn/GlossaryText";
+import { RichGloss } from "@/components/learn/GlossaryText";
 import { Bubble } from "@/components/learn/Bubble";
 import { German } from "@/components/learn/German";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
@@ -84,9 +84,7 @@ export function MapWidget({ body, stepId, ctx, fact }: WidgetProps<"map">) {
                 <German tappable>{selected.hello}</German>
                 <ListenButton request={{ text: selected.hello }} label={selected.hello} className="text-ink-2" />
               </p>
-              <p>
-                <Gloss id={`pin:${selected.id}`} text={selected.detail} />
-              </p>
+              <RichGloss id={`pin:${selected.id}`} text={selected.detail} />
               {selected.line && (
                 <ul>
                   <Bubble line={selected.line} speaker={speakerLabel(selected.line)} side="left" showEnglish={state.showEnglish} showAvatar />
@@ -106,9 +104,7 @@ export function MapWidget({ body, stepId, ctx, fact }: WidgetProps<"map">) {
             <Sparkles size={18} aria-hidden className="mt-0.5 shrink-0 text-brand-ink" />
             <div className="space-y-1">
               <p className={LABEL}>Good to know</p>
-              <p>
-                <Gloss id="fact" text={fact} />
-              </p>
+              <RichGloss id="fact" text={fact} />
             </div>
           </aside>
         )}

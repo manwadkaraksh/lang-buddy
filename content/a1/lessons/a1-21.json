@@ -131,7 +131,7 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-21.know.more", "label": "More examples", "de": "Ich spreche kein Spanisch.", "detail": "Ich spreche kein Spanisch. (I don't speak Spanish. Languages without an article take kein.) Das ist kein Kaffee, das ist Tee! (That's not coffee, that's tea!) Der Zug kommt nicht. (The train isn't coming.)" }
+          { "id": "a1-21.know.more", "label": "More examples", "de": "Ich spreche kein Spanisch.", "detail": "- Ich spreche kein Spanisch. (I don't speak Spanish. Languages without an article take kein.)\n- Das ist kein Kaffee, das ist Tee! (That's not coffee, that's tea!)\n- Der Zug kommt nicht. (The train isn't coming.)" }
         ]
       }
     },

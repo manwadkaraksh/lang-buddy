@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
-import { Gloss } from "@/components/learn/GlossaryText";
+import { RichGloss } from "@/components/learn/GlossaryText";
 import { Bubble } from "@/components/learn/Bubble";
 import { ListenButton } from "@/components/ListenButton";
 import { SayItButton, SayItPanel } from "@/components/SayIt";
@@ -42,9 +42,7 @@ export function ItemsWidget({ body, stepId, ctx }: WidgetProps<"items">) {
             </button>
             {isOpen && (
               <div id={`${item.id}-detail`} className="lb-reply space-y-3 px-5 pb-5">
-                <p>
-                  <Gloss id={`item:${item.id}`} text={item.detail} />
-                </p>
+                <RichGloss id={`item:${item.id}`} text={item.detail} />
                 {item.listen && <ListenAndSay text={item.de} who={item.who ?? "narrator"} lessonId={lessonIdFromItemId(item.id)} />}
                 {item.line && (
                   <ul>

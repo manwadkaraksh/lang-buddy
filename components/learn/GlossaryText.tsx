@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { FOCUS_RING } from "@/components/learn/styles";
 import type { Step } from "@/lib/content/schema";
 import { assignTerms, stepTextBlocks, termById, type Segment } from "@/lib/glossary/glossary";
+import { toBlocks, type RichPart } from "@/lib/glossary/rich-text";
 import { learnedTerms, readMemory, withOpened, withShown, writeMemory } from "@/lib/glossary/memory";
 import { cn } from "@/lib/utils";
 
@@ -45,6 +46,28 @@ export function Gloss({ id, text }: { id: string; text: string }) {
       {parts.map((part, index) => (part.termId ? <TermButton key={index} termId={part.termId} word={part.text} /> : part.text))}
     </>
   );
+}
+
+/**
+ * Reading text with a little structure: paragraphs for new lines and a real bullet list for lines starting with "- ".
+ * Grammar words stay tappable. Plain one-paragraph text renders as a single <p>, as before.
+ */
+export function RichGloss({ id, text, className }: { id: string; text: string; className?: string }) {
+  const segments = useContext(GlossaryContext)?.get(id);
+  const blocks = useMemo(() => toBlocks(segments?.length ? segments : [{ text }]), [segments, text]);
+  const renderParts = (parts: RichPart[]) => parts.map((part, index) => (part.termId ? <TermButton key={index} termId={part.termId} word={part.text} /> : part.text));
+  const rendered = blocks.map((block, index) =>
+    block.kind === "p" ? (
+      <p key={index} className={className}>{renderParts(block.parts)}</p>
+    ) : (
+      <ul key={index} className={cn("list-disc space-y-1 pl-5 marker:text-ink-2", className)}>
+        {block.items.map((item, itemIndex) => (
+          <li key={itemIndex}>{renderParts(item)}</li>
+        ))}
+      </ul>
+    ),
+  );
+  return rendered.length === 1 ? rendered[0] : <div className="space-y-2">{rendered}</div>;
 }
 
 function TermButton({ termId, word }: { termId: string; word: string }) {

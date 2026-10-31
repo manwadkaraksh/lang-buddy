@@ -126,7 +126,7 @@
         ],
         "deColumns": [0]
       },
-      "fact": "In use: Ich nehme den Bus elf. (I'm taking bus 11.) Ich wohne in Nummer zwölf. (I live at number 12.) Mein Bruder ist siebzehn. (My brother is 17.)"
+      "fact": "In use:\n- Ich nehme den Bus elf. (I'm taking bus 11.)\n- Ich wohne in Nummer zwölf. (I live at number 12.)\n- Mein Bruder ist siebzehn. (My brother is 17.)"
     },
     {
       "id": "a1-03.s.cards",

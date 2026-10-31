@@ -103,7 +103,7 @@
         "widget": "items",
         "items": [
           { "id": "a1-27.know.side", "label": "Side by side", "de": "Wo ist mein Schlüssel? · Ich suche meinen Schlüssel.", "detail": "Wo ist mein Schlüssel? The key is the subject: nominative. Ich suche meinen Schlüssel. I'm looking for it: accusative." },
-          { "id": "a1-27.know.more", "label": "More examples", "de": "Ich vermisse meinen Vater.", "detail": "Ich vermisse meinen Vater. (I miss my father.) Kennst du meine Freundin Lena? (Do you know my friend Lena?) Er verkauft sein Fahrrad. (He's selling his bike.) At the airport: Ihren Pass und Ihre Bordkarte, bitte. (Your passport and boarding pass, please.)" },
+          { "id": "a1-27.know.more", "label": "More examples", "de": "Ich vermisse meinen Vater.", "detail": "- Ich vermisse meinen Vater. (I miss my father.)\n- Kennst du meine Freundin Lena? (Do you know my friend Lena?)\n- Er verkauft sein Fahrrad. (He's selling his bike.)\n- At the airport: Ihren Pass und Ihre Bordkarte, bitte. (Your passport and boarding pass, please.)" },
           { "id": "a1-27.know.chunks", "label": "Two things you'll meet properly later", "de": "Sie ruft ihren Bruder an. · gesehen", "detail": "ruft ... an (to phone someone) and gesehen (seen) are verb forms you will learn in later lessons. For now, just notice the possessive and its -en." }
         ]
       }

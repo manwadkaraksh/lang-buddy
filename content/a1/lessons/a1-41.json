@@ -124,7 +124,7 @@
           { "id": "a1-41.more.film", "label": "How was it?", "de": "Wie war der Film? Er war langweilig.", "detail": "How was the film? It was boring." },
           { "id": "a1-41.more.excuse", "label": "The classic excuse", "de": "Ich hatte keine Zeit.", "detail": "I had no time." },
           { "id": "a1-41.more.luck", "label": "Luck", "de": "Hattest du Glück?", "detail": "Were you lucky? (literally: did you have luck?)" },
-          { "id": "a1-41.more.travel", "label": "Where we were", "de": "Letztes Jahr waren wir in Wien.", "detail": "Last year we were in Vienna. Früher hatte ich einen Hund. (I used to have a dog.) Wart ihr schon mal in Hamburg? (Have you all ever been to Hamburg?)" }
+          { "id": "a1-41.more.travel", "label": "Where we were", "de": "Letztes Jahr waren wir in Wien.", "detail": "Last year we were in Vienna.\n- Früher hatte ich einen Hund. (I used to have a dog.)\n- Wart ihr schon mal in Hamburg? (Have you all ever been to Hamburg?)" }
         ]
       }
     },

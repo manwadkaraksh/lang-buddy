@@ -120,7 +120,7 @@
         "widget": "items",
         "items": [
           { "id": "a1-22.know.uhr-stunde", "label": "Uhr or Stunde?", "de": "Der Film dauert zwei Stunden.", "detail": "Uhr is the clock time (it's 3 o'clock). Stunde is a duration (an hour). Der Film dauert zwei Stunden (the film lasts two hours) and Er beginnt um zwei Uhr (it starts at two)." },
-          { "id": "a1-22.know.more", "label": "More examples", "de": "Der Zug nach Hamburg fährt um 14 Uhr 6 von Gleis 3.", "detail": "Der Zug nach Hamburg fährt um 14 Uhr 6 von Gleis 3. (The train to Hamburg leaves at 14:06 from platform 3.) Die Praxis ist von 8 bis 12 Uhr geöffnet. (The practice is open 8 to 12.)" }
+          { "id": "a1-22.know.more", "label": "More examples", "de": "Der Zug nach Hamburg fährt um 14 Uhr 6 von Gleis 3.", "detail": "- Der Zug nach Hamburg fährt um 14 Uhr 6 von Gleis 3. (The train to Hamburg leaves at 14:06 from platform 3.)\n- Die Praxis ist von 8 bis 12 Uhr geöffnet. (The practice is open 8 to 12.)" }
         ]
       }
     },

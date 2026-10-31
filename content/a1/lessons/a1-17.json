@@ -166,7 +166,7 @@
         "widget": "items",
         "items": [
           { "id": "a1-17.know.food", "label": "Food words", "de": "lecker · Schmeckt gut!", "detail": "lecker (tasty) is the everyday word. Schmeckt gut! also means \"tastes good\"." },
-          { "id": "a1-17.know.more", "label": "More examples", "de": "Die U-Bahn ist sauber und schnell.", "detail": "Mein Chef ist nett, aber sehr streng. (My boss is nice, but very strict.) Die U-Bahn ist sauber und schnell. (The U-Bahn is clean and fast.) Die Party ist langweilig. Komm, wir gehen! (The party is boring. Come on, let's go!)" }
+          { "id": "a1-17.know.more", "label": "More examples", "de": "Die U-Bahn ist sauber und schnell.", "detail": "- Mein Chef ist nett, aber sehr streng. (My boss is nice, but very strict.)\n- Die U-Bahn ist sauber und schnell. (The U-Bahn is clean and fast.)\n- Die Party ist langweilig. Komm, wir gehen! (The party is boring. Come on, let's go!)" }
         ]
       }
     },

@@ -87,7 +87,7 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-28.way.thing", "label": "1. With a thing (accusative)", "de": "Ich möchte einen Tee.", "detail": "Ich möchte einen Tee. (I'd like a tea.) Möchtest du ein Wasser? (Would you like a water?)" },
+          { "id": "a1-28.way.thing", "label": "1. With a thing (accusative)", "de": "Ich möchte einen Tee.", "detail": "- Ich möchte einen Tee. (I'd like a tea.)\n- Möchtest du ein Wasser? (Would you like a water?)" },
           { "id": "a1-28.way.action", "label": "2. With an action: the second verb goes to the END", "de": "Ich möchte einen Kaffee trinken.", "detail": "The second verb goes to the end, in the infinitive. Ich möchte einen Kaffee trinken. Wir möchten morgen ins Kino gehen. Möchtest du heute Abend kochen?" },
           { "id": "a1-28.way.bracket", "label": "The sentence bracket (Satzklammer)", "de": "Ich möchte ... trinken.", "detail": "The conjugated verb and the infinitive hug the rest of the sentence. You'll see it with every modal verb (können, müssen, wollen ...) later." }
         ]
@@ -131,7 +131,7 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-28.know.phrases", "label": "Super-useful möchten phrases", "de": "Ich möchte zahlen.", "detail": "Ich möchte bezahlen / zahlen. (I'd like to pay.) Ich möchte einen Termin machen. (I'd like to make an appointment.) Ich möchte das zurückgeben. (I'd like to return this.) Möchten Sie etwas trinken? (Would you like something to drink?)" }
+          { "id": "a1-28.know.phrases", "label": "Super-useful möchten phrases", "de": "Ich möchte zahlen.", "detail": "- Ich möchte bezahlen / zahlen. (I'd like to pay.)\n- Ich möchte einen Termin machen. (I'd like to make an appointment.)\n- Ich möchte das zurückgeben. (I'd like to return this.)\n- Möchten Sie etwas trinken? (Would you like something to drink?)" }
         ]
       }
     },

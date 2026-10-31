@@ -121,7 +121,7 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-26.know.more", "label": "More examples", "de": "Hast du einen Stift?", "detail": "Hast du einen Stift? (Do you have a pen?) Ich nehme den Salat. (I'll have the salad.) Wir haben keinen Zucker mehr. (We're out of sugar.) Es gibt keinen Parkplatz. (There's no parking space.)" }
+          { "id": "a1-26.know.more", "label": "More examples", "de": "Hast du einen Stift?", "detail": "- Hast du einen Stift? (Do you have a pen?)\n- Ich nehme den Salat. (I'll have the salad.)\n- Wir haben keinen Zucker mehr. (We're out of sugar.)\n- Es gibt keinen Parkplatz. (There's no parking space.)" }
         ]
       }
     },

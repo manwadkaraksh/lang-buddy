@@ -103,7 +103,7 @@
         "items": [
           { "id": "a1-12.know.tricks", "label": "Memory tricks", "de": "bin, bist, ist", "detail": "bin, bist, ist rhyme with English \"been\"; sind for the plurals. haben only drops the b for du hast and er hat; everything else keeps it. ihr seid (you all are) is not seit (since): same sound, different spelling." },
           { "id": "a1-12.know.sein", "label": "Where both languages use sein", "de": "Ich bin 28.", "detail": "Age: Ich bin 28 (Jahre alt), never Ich habe 28 Jahre. Feelings and states: Ich bin müde / glücklich / krank / nervös. Job and origin: Ich bin Designerin. Ich bin aus England." },
-          { "id": "a1-12.know.more", "label": "More examples", "de": "Habt ihr Kinder?", "detail": "Hast du ein Fahrrad? (Do you have a bike?) Wir sind spät! (We're late!) Habt ihr Kinder? (Do you guys have kids?) Das ist mein Freund. Er hat einen Hund. (That's my friend. He has a dog.)" }
+          { "id": "a1-12.know.more", "label": "More examples", "de": "Habt ihr Kinder?", "detail": "- Hast du ein Fahrrad? (Do you have a bike?)\n- Wir sind spät! (We're late!)\n- Habt ihr Kinder? (Do you guys have kids?)\n- Das ist mein Freund. Er hat einen Hund. (That's my friend. He has a dog.)" }
         ]
       }
     },

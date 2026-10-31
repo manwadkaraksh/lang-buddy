@@ -142,7 +142,7 @@
         "widget": "items",
         "items": [
           { "id": "a1-15.know.how", "label": "How to know if a verb changes", "de": "fahren, fährt", "detail": "You can't guess, but dictionaries and the app list the er form next to the verb (fahren, fährt). Learn verbs in pairs like that." },
-          { "id": "a1-15.know.more", "label": "More examples", "de": "Weißt du, wo der Bahnhof ist?", "detail": "Siehst du den Bus? (Do you see the bus?) Lena liest jeden Abend. (Lena reads every evening.) Kannst du mir helfen? Jonas hilft mir nie! (Can you help me? Jonas never helps me!) Weißt du, wo der Bahnhof ist? (Do you know where the station is?)" }
+          { "id": "a1-15.know.more", "label": "More examples", "de": "Weißt du, wo der Bahnhof ist?", "detail": "- Siehst du den Bus? (Do you see the bus?)\n- Lena liest jeden Abend. (Lena reads every evening.)\n- Kannst du mir helfen? Jonas hilft mir nie! (Can you help me? Jonas never helps me!)\n- Weißt du, wo der Bahnhof ist? (Do you know where the station is?)" }
         ]
       }
     },

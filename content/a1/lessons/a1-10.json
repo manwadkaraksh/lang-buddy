@@ -109,10 +109,10 @@
       "body": {
         "widget": "items",
         "items": [
-          { "id": "a1-10.know.arrow", "label": "Wo, woher, wohin", "de": "wo · woher · wohin", "detail": "German splits English \"where\" into three. Think of an arrow: wo is the dot where you are, woher is the arrow coming from, wohin is the arrow going to." },
+          { "id": "a1-10.know.arrow", "label": "Wo, woher, wohin", "de": "wo · woher · wohin", "detail": "German splits English \"where\" into three questions. Think of an arrow:\n- wo is the dot where you are.\n- woher is the arrow coming from.\n- wohin is the arrow going to." },
           { "id": "a1-10.know.intonation", "label": "Intonation", "de": "Hast du Zeit? ↗", "detail": "Yes/no questions go up at the end. W-questions usually go down." },
           { "id": "a1-10.know.oder", "label": "Add oder? to a statement", "de": "Du kommst aus England, oder?", "detail": "Germans often add oder? to a statement to make it a question, like English \"right?\". Du kommst aus England, oder? means \"You're from England, right?\"." },
-          { "id": "a1-10.know.more", "label": "More examples", "de": "Wann fährt der Bus?", "detail": "Hast du Zeit? (Do you have time?) Ist das dein Fahrrad? (Is that your bike?) Wann fährt der Bus? (When does the bus leave?) Warum ist es so laut? (Why is it so loud?)" }
+          { "id": "a1-10.know.more", "label": "More examples", "de": "Wann fährt der Bus?", "detail": "- Hast du Zeit? (Do you have time?)\n- Ist das dein Fahrrad? (Is that your bike?)\n- Wann fährt der Bus? (When does the bus leave?)\n- Warum ist es so laut? (Why is it so loud?)" }
         ]
       }
     },

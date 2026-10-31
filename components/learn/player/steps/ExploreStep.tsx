@@ -1,7 +1,7 @@
 "use client";
 
 import type { ComponentType } from "react";
-import { Gloss } from "@/components/learn/GlossaryText";
+import { RichGloss } from "@/components/learn/GlossaryText";
 import { LABEL } from "@/components/learn/styles";
 import { StepHeader } from "../StepHeader";
 import { stepHint } from "../player-copy";
@@ -16,18 +16,14 @@ export function ExploreStep({ step, ctx }: StepProps<"explore">) {
     <div className="space-y-6">
       <StepHeader eyebrow="The language" title={step.title} headingRef={ctx.headingRef} hint={stepHint(ctx.lesson, step)}>
         {step.intro && (
-          <p className="text-ink-2">
-            <Gloss id="intro" text={step.intro} />
-          </p>
+          <RichGloss id="intro" text={step.intro} className="text-ink-2" />
         )}
       </StepHeader>
       <Widget body={step.body} stepId={step.id} ctx={ctx} fact={ownsFact ? step.fact : undefined} />
       {step.fact && !ownsFact && (
         <aside className="space-y-1 rounded-md bg-brand-wash p-4">
           <p className={LABEL}>Good to know</p>
-          <p>
-            <Gloss id="fact" text={step.fact} />
-          </p>
+          <RichGloss id="fact" text={step.fact} />
         </aside>
       )}
     </div>

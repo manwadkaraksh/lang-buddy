@@ -101,7 +101,7 @@
           { "id": "a1-20.know.why", "label": "Why learn der / die / das if ein hides the difference?", "de": "einen Tisch · ein Sofa", "detail": "Because ein only hides masculine versus neuter in this case. In the next modules (accusative, dative) they split apart: einen Tisch but ein Sofa. Learning the article now saves pain later." },
           { "id": "a1-20.know.naming", "label": "Naming things: Das ist ein ...", "de": "Das ist ein Kugelschreiber.", "detail": "Das ist ein Kugelschreiber. (That's a pen.) Note that das here means \"that\", whatever the noun's gender." },
           { "id": "a1-20.know.jobs", "label": "Jobs and nationalities: no article", "de": "Ich bin Lehrerin.", "detail": "From Lesson 6: Ich bin Lehrerin, not Ich bin eine Lehrerin." },
-          { "id": "a1-20.know.more", "label": "More examples", "de": "Gibt es hier eine Apotheke?", "detail": "Gibt es hier eine Apotheke? (Is there a pharmacy here?) Ich habe eine Idee! (I have an idea!) Das ist ein Problem. (That's a problem.) Hier ist ein Café. Das Café ist neu. (Here's a café. The café is new.)" }
+          { "id": "a1-20.know.more", "label": "More examples", "de": "Gibt es hier eine Apotheke?", "detail": "- Gibt es hier eine Apotheke? (Is there a pharmacy here?)\n- Ich habe eine Idee! (I have an idea!)\n- Das ist ein Problem. (That's a problem.)\n- Hier ist ein Café. Das Café ist neu. (Here's a café. The café is new.)" }
         ]
       }
     },

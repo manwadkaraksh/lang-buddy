@@ -26,6 +26,8 @@ export const PROPS = {
   person: { w: 50, h: 100, strokes: [oval(25, 12, 10, 10), poly([25, 22, 25, 62]), poly([8, 38, 25, 32, 42, 38]), poly([12, 98, 25, 62, 38, 98])] },
   car: { w: 120, h: 60, strokes: [poly([2, 40, 2, 28, 26, 24, 40, 6, 80, 6, 96, 24, 118, 28, 118, 40, 2, 40]), oval(28, 44, 10, 10), oval(92, 44, 10, 10)] },
   clock: { w: 80, h: 80, strokes: [oval(40, 40, 36, 36), poly([40, 40, 40, 16]), poly([40, 40, 58, 48]), poly([40, 8, 40, 13]), poly([72, 40, 67, 40]), poly([40, 72, 40, 67]), poly([8, 40, 13, 40])] },
+  // The face at 12:30 (hour hand just past twelve, minute hand pointing down), for "halb".
+  'clock-half': { w: 80, h: 80, strokes: [oval(40, 40, 36, 36), poly([40, 40, 45, 22]), poly([40, 40, 40, 66]), poly([40, 8, 40, 13]), poly([72, 40, 67, 40]), poly([40, 72, 40, 67]), poly([8, 40, 13, 40])] },
 } satisfies Record<string, PropDef>;
 
 export type PropName = keyof typeof PROPS;

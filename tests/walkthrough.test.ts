@@ -14,8 +14,8 @@ const walkthroughs = lessons.flatMap((lesson) =>
 );
 
 describe("Think it through steps", () => {
-  it("exist in the twelve pilot lessons, each placed after the explanation and before the cards", () => {
-    expect(walkthroughs.map((w) => w.lesson.id)).toEqual(["a1-09", "a1-11", "a1-13", "a1-19", "a1-21", "a1-26", "a1-28", "a1-35", "a1-37", "a1-41", "a1-44", "a1-46"]);
+  it("exist in the sixteen board and pilot lessons, each placed after the explanation and before the cards", () => {
+    expect(walkthroughs.map((w) => w.lesson.id)).toEqual(["a1-09", "a1-10", "a1-11", "a1-13", "a1-19", "a1-21", "a1-23", "a1-25", "a1-26", "a1-28", "a1-32", "a1-35", "a1-37", "a1-41", "a1-44", "a1-46"]);
     for (const { lesson, step } of walkthroughs) {
       const at = lesson.steps.indexOf(step);
       expect(lesson.steps[at - 1]?.type, lesson.id).toBe("explore");

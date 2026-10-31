@@ -4,7 +4,7 @@
   "module": "a1-m5",
   "title": "Giving a present",
   "goal": "Understand the dative, the \"to whom\" case, and the prepositions that always trigger it.",
-  "minutes": 15,
+  "minutes": 18,
   "dependsOn": [],
   "story": {
     "previously": "Maya bought a lamp.",
@@ -469,6 +469,168 @@
           0,
           1
         ]
+      }
+    },
+    {
+      "id": "a1-32.s.think",
+      "type": "walkthrough",
+      "title": "Build: Ich gebe dem Gast ein Glas",
+      "goal": "I give the guest a glass.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-32.think.1",
+            "draw": [
+              {
+                "do": "prop",
+                "id": "p1",
+                "name": "person",
+                "at": [
+                  60,
+                  130
+                ]
+              },
+              {
+                "do": "write",
+                "id": "ich",
+                "text": "ich",
+                "at": [
+                  62,
+                  270
+                ],
+                "lang": "de",
+                "size": 36
+              }
+            ]
+          },
+          {
+            "at": "a1-32.think.2",
+            "draw": [
+              {
+                "do": "prop",
+                "id": "p2",
+                "name": "person",
+                "at": [
+                  490,
+                  130
+                ]
+              },
+              {
+                "do": "write",
+                "id": "gast",
+                "text": "der Gast",
+                "at": [
+                  440,
+                  270
+                ],
+                "lang": "de",
+                "size": 36
+              },
+              {
+                "do": "arrow",
+                "from": "p1",
+                "to": "p2",
+                "label": "to whom?"
+              }
+            ]
+          },
+          {
+            "at": "a1-32.think.3",
+            "draw": [
+              {
+                "do": "replace",
+                "target": "gast",
+                "text": "dem Gast",
+                "id": "gast2",
+                "lang": "de"
+              },
+              {
+                "do": "circle",
+                "target": "gast2"
+              }
+            ]
+          },
+          {
+            "at": "a1-32.think.4",
+            "draw": [
+              {
+                "do": "prop",
+                "id": "gift",
+                "name": "cup",
+                "at": [
+                  275,
+                  60
+                ]
+              },
+              {
+                "do": "write",
+                "id": "glas",
+                "text": "ein Glas",
+                "at": {
+                  "after": "gift",
+                  "gap": 10,
+                  "dy": 8
+                },
+                "lang": "de",
+                "size": 36
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-32.think.1",
+          "ask": "Who gives, and which verb?",
+          "answer": "You: ich. The verb is geben (to give), and with ich it is gebe.",
+          "why": "Geben is irregular only for du and er (gibst, gibt). Ich is regular.",
+          "build": "Ich gebe"
+        },
+        {
+          "kind": "step",
+          "id": "a1-32.think.2",
+          "ask": "Who receives it?",
+          "answer": "The guest: der Gast. The one who receives is the \"to whom\", and that person goes into the dative.",
+          "why": "Ask yourself: to whom do I give it?"
+        },
+        {
+          "kind": "try",
+          "id": "a1-32.think.3",
+          "prompt": "What does der Gast become in the dative?",
+          "options": [
+            "der Gast",
+            "dem Gast",
+            "den Gast"
+          ],
+          "answer": 1,
+          "explain": "dem Gast. Masculine words take -em in the dative: der becomes dem.",
+          "whyNot": [
+            "der Gast is the doer's form. Here the guest only receives.",
+            "",
+            "den Gast is the accusative, for the thing acted on. The receiver takes the dative."
+          ],
+          "build": "Ich gebe **dem Gast**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-32.think.4",
+          "ask": "What do you give?",
+          "answer": "A glass: das Glas. The thing you give is the object, and a neuter object keeps ein: ein Glas.",
+          "why": "Only masculine words change in the accusative.",
+          "build": "Ich gebe dem Gast **ein Glas.**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-32.think.5",
+          "ask": "Look at the two objects.",
+          "answer": "The person comes first (dem Gast), then the thing (ein Glas). That is the usual order.",
+          "why": "Dative first, then accusative: who gets it, then what."
+        }
+      ],
+      "finish": {
+        "de": "Ich gebe dem Gast ein Glas.",
+        "who": "narrator"
       }
     },
     {

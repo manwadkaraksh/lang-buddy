@@ -4,7 +4,7 @@
   "module": "a1-m2",
   "title": "Yes/no and W-questions",
   "goal": "Ask both kinds of questions confidently.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Jonas planned the weekend in tidy sentences.",
@@ -114,6 +114,170 @@
           { "id": "a1-10.know.oder", "label": "Add oder? to a statement", "de": "Du kommst aus England, oder?", "detail": "Germans often add oder? to a statement to make it a question, like English \"right?\". Du kommst aus England, oder? means \"You're from England, right?\"." },
           { "id": "a1-10.know.more", "label": "More examples", "de": "Wann fährt der Bus?", "detail": "Hast du Zeit? (Do you have time?) Ist das dein Fahrrad? (Is that your bike?) Wann fährt der Bus? (When does the bus leave?) Warum ist es so laut? (Why is it so loud?)" }
         ]
+      }
+    },
+    {
+      "id": "a1-10.s.think",
+      "type": "walkthrough",
+      "title": "Build: Wohin fährt Jonas morgen?",
+      "goal": "Where is Jonas going tomorrow?",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-10.think.1",
+            "draw": [
+              {
+                "do": "prop",
+                "id": "h",
+                "name": "house",
+                "at": [
+                  245,
+                  110
+                ]
+              },
+              {
+                "do": "dot",
+                "target": "h"
+              },
+              {
+                "do": "write",
+                "id": "wo",
+                "text": "wo?",
+                "at": [
+                  272,
+                  228
+                ],
+                "lang": "de",
+                "size": 44,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-10.think.2",
+            "draw": [
+              {
+                "do": "prop",
+                "id": "p1",
+                "name": "person",
+                "at": [
+                  60,
+                  130
+                ]
+              },
+              {
+                "do": "motion",
+                "from": "p1",
+                "to": "h"
+              },
+              {
+                "do": "write",
+                "id": "wohin",
+                "text": "wohin?",
+                "at": [
+                  70,
+                  250
+                ],
+                "lang": "de",
+                "size": 44,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-10.think.3",
+            "draw": [
+              {
+                "do": "prop",
+                "id": "p2",
+                "name": "person",
+                "at": [
+                  490,
+                  130
+                ]
+              },
+              {
+                "do": "motion",
+                "from": "h",
+                "to": "p2"
+              },
+              {
+                "do": "write",
+                "id": "woher",
+                "text": "woher?",
+                "at": [
+                  450,
+                  250
+                ],
+                "lang": "de",
+                "size": 44,
+                "tone": "accent"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-10.think.1",
+          "ask": "What do you want to ask?",
+          "answer": "Where someone is going. English has one word, where, but German splits it into three questions: wo, woher and wohin.",
+          "why": "Think of a house. Wo is the dot inside it: someone is there and stays there."
+        },
+        {
+          "kind": "step",
+          "id": "a1-10.think.2",
+          "ask": "Is Jonas in a place, coming from it, or going to it?",
+          "answer": "He is going to it. For movement towards a place German uses wohin.",
+          "why": "Picture an arrow pointing into the house."
+        },
+        {
+          "kind": "try",
+          "id": "a1-10.think.3",
+          "prompt": "Which W-word asks about going to a place?",
+          "options": [
+            "Wo",
+            "Woher",
+            "Wohin"
+          ],
+          "answer": 2,
+          "explain": "Wohin. It asks where to, with an arrow pointing into the place.",
+          "whyNot": [
+            "Wo asks where something is, standing still: the dot inside the house.",
+            "Woher asks where someone comes from: the arrow leaving the house.",
+            ""
+          ],
+          "build": "**Wohin**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-10.think.4",
+          "ask": "Which verb, and which form?",
+          "answer": "Fahren (to travel by vehicle). Jonas is er, and fahren changes its vowel: er fährt.",
+          "why": "The W-word takes chair 1 and the verb takes chair 2.",
+          "build": "Wohin **fährt**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-10.think.5",
+          "ask": "Who goes?",
+          "answer": "Jonas goes behind the verb.",
+          "why": "Jonas is one person, so the verb stays fährt.",
+          "build": "Wohin fährt **Jonas**"
+        },
+        {
+          "kind": "step",
+          "id": "a1-10.think.6",
+          "ask": "When?",
+          "answer": "Tomorrow: morgen. Extra information goes at the end of a question too.",
+          "why": "Details such as the time usually come last.",
+          "build": "Wohin fährt Jonas **morgen?**"
+        }
+      ],
+      "finish": {
+        "de": "Wohin fährt Jonas morgen?",
+        "who": "narrator"
       }
     },
     {

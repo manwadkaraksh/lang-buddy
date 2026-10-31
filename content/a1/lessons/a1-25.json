@@ -4,7 +4,7 @@
   "module": "a1-m4",
   "title": "My family",
   "goal": "Talk about your family using everything from the last lessons.",
-  "minutes": 12,
+  "minutes": 15,
   "dependsOn": [],
   "story": {
     "previously": "Maya sorted out whose is whose.",
@@ -125,6 +125,195 @@
           { "id": "a1-25.know.mann-frau", "label": "Mann and Frau", "de": "mein Mann · meine Frau · Frau Schulz", "detail": "mein Mann is my husband, meine Frau is my wife. Frau Schulz is Ms or Mrs Schulz; Herr Öztürk is Mr Öztürk. Context does all the work." },
           { "id": "a1-25.know.more", "label": "More examples", "de": "Meine Oma ist 92 und spielt noch Tennis!", "detail": "Meine Oma ist 92 und spielt noch Tennis! Hast du Kinder? Ja, eine Tochter. Sie ist drei. Mein Onkel wohnt in Kanada. Seine Kinder sprechen Englisch und Französisch." }
         ]
+      }
+    },
+    {
+      "id": "a1-25.s.think",
+      "type": "walkthrough",
+      "title": "Build: Meine Tante hat zwei Töchter",
+      "goal": "My aunt has two daughters.",
+      "board": {
+        "moves": [
+          {
+            "at": "a1-25.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s1",
+                "text": "T",
+                "at": [
+                  150,
+                  40
+                ],
+                "lang": "de",
+                "size": 70
+              },
+              {
+                "do": "write",
+                "id": "s2",
+                "text": "o",
+                "at": {
+                  "after": "s1",
+                  "gap": 0
+                },
+                "lang": "de",
+                "size": 70
+              },
+              {
+                "do": "write",
+                "id": "s3",
+                "text": "chter",
+                "at": {
+                  "after": "s2",
+                  "gap": 0
+                },
+                "lang": "de",
+                "size": 70
+              },
+              {
+                "do": "write",
+                "id": "one",
+                "text": "= die Tochter (one)",
+                "at": {
+                  "below": "s1",
+                  "gap": 4
+                },
+                "lang": "de",
+                "size": 34,
+                "tone": "muted"
+              }
+            ]
+          },
+          {
+            "at": "a1-25.think.4",
+            "draw": [
+              {
+                "do": "circle",
+                "target": "s2"
+              },
+              {
+                "do": "write",
+                "id": "p1",
+                "text": "T",
+                "at": [
+                  150,
+                  175
+                ],
+                "lang": "de",
+                "size": 70
+              },
+              {
+                "do": "write",
+                "id": "p2",
+                "text": "ö",
+                "at": {
+                  "after": "p1",
+                  "gap": 0
+                },
+                "lang": "de",
+                "size": 70,
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "p3",
+                "text": "chter",
+                "at": {
+                  "after": "p2",
+                  "gap": 0
+                },
+                "lang": "de",
+                "size": 70
+              },
+              {
+                "do": "circle",
+                "target": "p2"
+              },
+              {
+                "do": "write",
+                "id": "rule",
+                "text": "umlaut: o becomes ö",
+                "at": [
+                  150,
+                  270
+                ],
+                "lang": "en",
+                "size": 32,
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a1-25.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "pl",
+                "text": "zwei Töchter",
+                "at": [
+                  150,
+                  325
+                ],
+                "lang": "de",
+                "size": 48,
+                "tone": "accent"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a1-25.think.1",
+          "ask": "Who is the doer, and which verb?",
+          "answer": "Your aunt: meine Tante (die Tante). One person, so sie, and haben becomes hat.",
+          "why": "Haben changes for sie: hat.",
+          "build": "Meine Tante hat"
+        },
+        {
+          "kind": "step",
+          "id": "a1-25.think.2",
+          "ask": "What does she have?",
+          "answer": "Two daughters. After a number you need the plural, so the noun changes.",
+          "why": "One daughter is singular. Two or more is plural."
+        },
+        {
+          "kind": "step",
+          "id": "a1-25.think.3",
+          "ask": "What is the singular?",
+          "answer": "Die Tochter.",
+          "why": "Look at the word before you change it: which letter will get the two dots?"
+        },
+        {
+          "kind": "try",
+          "id": "a1-25.think.4",
+          "prompt": "What is the plural of die Tochter?",
+          "options": [
+            "Tochters",
+            "Töchter",
+            "Tochtern"
+          ],
+          "answer": 1,
+          "explain": "Töchter. Nouns ending in -er often only get an umlaut: o becomes ö. (die Mutter, die Mütter.)",
+          "whyNot": [
+            "An English-style -s is not used here: Tochter only changes its vowel.",
+            "",
+            "-n is not the ending here: Tochter only gets the umlaut."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a1-25.think.5",
+          "ask": "Which number?",
+          "answer": "Zwei. A number goes before the plural noun, with no article.",
+          "why": "The noun after the number is plural: zwei Töchter, not zwei Tochter.",
+          "build": "Meine Tante hat **zwei Töchter.**"
+        }
+      ],
+      "finish": {
+        "de": "Meine Tante hat zwei Töchter.",
+        "who": "narrator"
       }
     },
     {

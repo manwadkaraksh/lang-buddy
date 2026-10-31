@@ -9,6 +9,7 @@ import { BLANK_MARK, type QuizQuestion as Question, type WordQuestion } from "@/
 import { UmlautKeys } from "@/components/UmlautKeys";
 import { useFocusOnMount } from "@/hooks/use-focus-on-mount";
 import { cn } from "@/lib/utils";
+import { hideGender } from "@/lib/quiz/hide-gender";
 
 const LABEL_CLASS = "text-label uppercase text-ink-2";
 
@@ -99,8 +100,9 @@ function Prompt({ question }: { question: Question }) {
 
 /** A small English line under the question, so a new word is never a guessing game. */
 function hintFor(question: Question): string | null {
-  if (question.kind === "article" || question.kind === "plural") return question.english;
-  if (question.kind === "blank") return `The missing word is a form of ${question.lemma} (${question.english}).`;
+  // Gender markers such as "(f)" are removed: under an article question they would be the answer.
+  if (question.kind === "article" || question.kind === "plural") return hideGender(question.english) || null;
+  if (question.kind === "blank") return `The missing word is a form of ${question.lemma} (${hideGender(question.english)}).`;
   if (question.kind === "note_blank") return question.hint || null;
   return null;
 }

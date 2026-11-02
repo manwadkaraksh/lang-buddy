@@ -5,9 +5,9 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Search } from "lucide-react";
 import { DictionaryEntryCard } from "@/components/DictionaryEntryCard";
+import { SearchInput } from "@/components/SearchInput";
 import { UmlautKeys } from "@/components/UmlautKeys";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { MAX_TRANSLATE_CHARS, type Direction } from "@/lib/translator/config";
 import { MAX_WORD_CHARS } from "@/lib/words/config";
@@ -84,10 +84,9 @@ export function DictionaryView({ query }: { query: string }) {
       <form role="search" aria-label="Dictionary" onSubmit={handleSubmit} className="space-y-2">
         <Label htmlFor="dictionary-search">Look up a German word</Label>
         <div className="flex gap-2">
-          <Input
+          <SearchInput
             ref={searchRef}
             id="dictionary-search"
-            type="search"
             lang="de"
             autoComplete="off"
             autoCapitalize="off"
@@ -97,6 +96,7 @@ export function DictionaryView({ query }: { query: string }) {
             maxLength={MAX_WORD_CHARS}
             value={text}
             onChange={(event) => setText(event.target.value)}
+            onClear={() => setText("")}
             placeholder="For example Zeitung"
           />
           <Button type="submit" variant="outline">

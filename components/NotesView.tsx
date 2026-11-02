@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Plus, Search } from "lucide-react";
+import { Plus } from "lucide-react";
 import { toast } from "sonner";
 import { deleteNote, restoreNote } from "@/app/(app)/collection/actions";
 import { FilterChips } from "@/components/FilterChips";
@@ -11,9 +11,9 @@ import { NoteDialog } from "@/components/NoteDialog";
 import { NoteEditor } from "@/components/NoteEditor";
 import { NoteFilters } from "@/components/NoteFilters";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { NoteListRow } from "@/components/NoteListRow";
+import { SearchInput } from "@/components/SearchInput";
 import { ShowMore } from "@/components/ShowMore";
 import { VIEW_MODES, ViewToggle } from "@/components/ViewToggle";
 import { Select } from "@/components/ui/select";
@@ -175,19 +175,18 @@ export function NotesView({
       </header>
 
       <div className="flex items-center gap-2 md:max-lg:flex-wrap md:gap-3">
-        <div className="relative min-w-0 flex-1 md:max-lg:basis-full">
+        <div className="min-w-0 flex-1 md:max-lg:basis-full">
           <Label htmlFor="note-search" className="sr-only">
             Search notes
           </Label>
-          <Search aria-hidden className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-ink-2" />
-          <Input
+          <SearchInput
             id="note-search"
-            type="search"
+            hasIcon
             autoComplete="off"
             value={browse.query}
             onChange={(e) => setBrowse((prev) => ({ ...prev, query: e.target.value }))}
+            onClear={() => setBrowse((prev) => ({ ...prev, query: "" }))}
             placeholder={isDesktop ? "Search notes, for example dative or plural" : "Search notes"}
-            className="pl-11"
           />
         </div>
         <NoteFilters

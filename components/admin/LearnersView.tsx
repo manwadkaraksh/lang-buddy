@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ChevronDown, Search } from "lucide-react";
+import { ChevronDown, Search, X } from "lucide-react";
 import { Meter } from "@/components/admin/Meter";
 import { PageHeader } from "@/components/admin/PageHeader";
 import { Pagination } from "@/components/admin/Pagination";
@@ -99,7 +99,19 @@ export function LearnersView({
           <label htmlFor="learner-search" className="sr-only">
             Search by name or email
           </label>
-          <input id="learner-search" name="q" type="search" defaultValue={params.filters.q} placeholder="Search by name or email" className={cn(FIELD, "min-w-0 flex-1")} />
+          <div className="relative min-w-0 flex-1">
+            <input id="learner-search" name="q" type="search" defaultValue={params.filters.q} placeholder="Search by name or email" className={cn(FIELD, "w-full", params.filters.q && "pr-12")} />
+            {/* The page is rendered on the server, so clearing is a link back to the list without the search. */}
+            {params.filters.q && (
+              <Link
+                href={href({ q: undefined })}
+                aria-label="Clear search"
+                className={cn("absolute right-0 top-1/2 flex size-11 -translate-y-1/2 items-center justify-center rounded-full text-[var(--a-ink-2)]", FOCUS)}
+              >
+                <X size={16} aria-hidden />
+              </Link>
+            )}
+          </div>
           <button type="submit" className={cn(BUTTON_OUTLINE, FOCUS)}>
             <Search size={16} aria-hidden />
             <span className="max-sm:sr-only">Search</span>

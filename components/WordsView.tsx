@@ -2,7 +2,6 @@
 
 import { useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { Search } from "lucide-react";
 import { toast } from "sonner";
 import { deleteWord, restoreWord } from "@/app/(app)/words/actions";
 import { FilterChips } from "@/components/FilterChips";
@@ -11,8 +10,8 @@ import { SegmentedControl } from "@/components/SegmentedControl";
 import { SORT_OPTIONS, WordFilters } from "@/components/WordFilters";
 import { WordGridCard } from "@/components/WordGridCard";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { SearchInput } from "@/components/SearchInput";
 import { ShowMore } from "@/components/ShowMore";
 import { VIEW_MODES, ViewToggle } from "@/components/ViewToggle";
 import { WordListRow } from "@/components/WordListRow";
@@ -138,19 +137,18 @@ export function WordsView({ initialWords, course, switcher }: { initialWords: Sa
       ) : (
         <>
           <div className="flex items-center gap-2 md:max-lg:flex-wrap md:gap-3">
-            <div className="relative min-w-0 flex-1 md:max-lg:basis-full">
+            <div className="min-w-0 flex-1 md:max-lg:basis-full">
               <Label htmlFor="word-search" className="sr-only">
                 Search your words
               </Label>
-              <Search aria-hidden className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-ink-2" />
-              <Input
+              <SearchInput
                 id="word-search"
-                type="search"
+                hasIcon
                 autoComplete="off"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
+                onClear={() => setQuery("")}
                 placeholder="Search German or English"
-                className="pl-11"
               />
             </div>
             <WordFilters

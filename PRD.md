@@ -415,6 +415,7 @@ Calm, friendly, modern, mobile first, light and dark mode. shadcn/ui components 
 - Radius: cards 28, inner boxes, menus and multi-line fields 16, buttons, text fields, selects and the view switch are pills, sheets 28.
 - Cards are white on the page background with a 1px border. Shadows only on floating elements (sheets, popovers, "Jump to latest").
 - **Focus:** a 1px ring on buttons and links; bordered fields (inputs, selects, the message box) turn their border green instead, because a ring would blend with their grey border.
+- Search fields (Dictionary, Collection words and notes, admin Learners) have a 44px clear button (an × labelled "Clear search") while they hold text, and Escape clears them too; clearing keeps the cursor in the field. The browser's own × is hidden so it looks the same everywhere. In the Dictionary, clearing empties the box but leaves the last result on screen until the next search.
 - Tap targets at least 44×44px; quiz answer buttons full width. Words inside running text (tappable German) are the exception: they keep the line height and get a taller hit area, an underline and a focus ring.
 - Hover styles (soft background on navigation rows and buttons) apply on desktop only.
 - Motion 200–300ms ease-out; sheets rise from the tapped element. Respect `prefers-reduced-motion`.

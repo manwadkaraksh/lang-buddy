@@ -46,7 +46,16 @@ function countBy<K extends string>(rows: A1Row[], keys: K[], keyOf: (row: A1Row)
  * dictionary; a search looks through every letter. Type, theme and saved filters; choices are kept in the address bar.
  * A row opens the word's card. The Dictionary itself is separate and has every German word.
  */
-export function A1WordList({ rows, initialBrowse }: { rows: A1Row[]; initialBrowse: A1Browse }) {
+export function A1WordList({
+  rows,
+  initialBrowse,
+  knownIds,
+}: {
+  rows: A1Row[];
+  initialBrowse: A1Browse;
+  /** Items known from the A1 quiz; null before the quiz can run. */
+  knownIds: string[] | null;
+}) {
   const saved = useSavedWords();
   const isDesktop = useMediaQuery("(min-width: 768px)");
   const [browse, setBrowse] = useState(initialBrowse);
@@ -58,7 +67,9 @@ export function A1WordList({ rows, initialBrowse }: { rows: A1Row[]; initialBrow
 
   const letters = useMemo(() => lettersOf(rows), [rows]);
   const isSavedRow = useCallback((row: A1Row) => !!row.lemma && saved.isSaved(row.lemma), [saved]);
-  const filtered = useMemo(() => filterRows(rows, browse, isSavedRow), [rows, browse, isSavedRow]);
+  const known = useMemo(() => new Set(knownIds ?? []), [knownIds]);
+  const isKnownRow = useCallback((row: A1Row) => known.has(row.id), [known]);
+  const filtered = useMemo(() => filterRows(rows, browse, isSavedRow, isKnownRow), [rows, browse, isSavedRow, isKnownRow]);
   const visible = useMemo(() => visibleRows(filtered, browse), [filtered, browse]);
   const applied = appliedA1Filters(browse);
   const isSearching = browse.query.trim() !== "";
@@ -143,6 +154,7 @@ export function A1WordList({ rows, initialBrowse }: { rows: A1Row[]; initialBrow
           typeCounts={typeCounts}
           themeCounts={themeCounts}
           savedCounts={savedCounts}
+          knownCounts={knownIds ? { all: rows.length, unknown: rows.length - known.size } : null}
           resultCount={visible.length}
         />
       </div>
@@ -173,7 +185,7 @@ export function A1WordList({ rows, initialBrowse }: { rows: A1Row[]; initialBrow
           // and stretch the whole page below it.
           <ul ref={listRef} className="relative min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-lg border border-line bg-surface">
             {visible.map((row) => (
-              <A1WordRow key={row.id} row={row} isSaved={isSavedRow(row)} onOpen={open} />
+              <A1WordRow key={row.id} row={row} isSaved={isSavedRow(row)} isKnown={isKnownRow(row)} onOpen={open} />
             ))}
           </ul>
         ) : (

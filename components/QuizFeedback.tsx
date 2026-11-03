@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { CircleCheck, CircleX } from "lucide-react";
+import { A1WordAnswer } from "@/components/A1WordAnswer";
 import { ArticlePill } from "@/components/ArticlePill";
 import { Button } from "@/components/ui/button";
 import { pluralSpellingNote } from "@/lib/quiz/check-plural";
@@ -14,6 +15,17 @@ const LABEL = "text-label uppercase text-ink-2";
 
 /** The right answer, written out the way the learner should remember it. */
 function CorrectAnswer({ question }: { question: QuizQuestion }) {
+  if (question.kind === "a1_choice") {
+    if (!question.sentence) return <p lang={question.optionsAre === "en" ? undefined : "de"} className="font-german text-german font-bold">{question.answer}</p>;
+    const [before, after] = question.sentence.split(BLANK_MARK);
+    return (
+      <p lang="de" className="font-german text-german">
+        {before}
+        <strong className="font-bold">{question.answer}</strong>
+        {after}
+      </p>
+    );
+  }
   if (question.kind === "note_blank" && question.format && question.format !== "gap") {
     return (
       <p lang={question.optionsAre === "en" ? undefined : "de"} className="font-german text-german font-bold">
@@ -90,7 +102,8 @@ export function QuizFeedback({
   }, [question]);
 
   // A multiple-choice answer already shows in the options (green check), so only typed and fill-in answers repeat it.
-  const showsAnswer = question !== null && question.kind !== "meaning" && question.kind !== "article";
+  const showsAnswer =
+    question !== null && question.kind !== "meaning" && question.kind !== "article" && !(question.kind === "a1_choice" && !question.sentence);
   // A right plural typed with ae/oe/ue/ss ("Buecher"): say so kindly and show the real spelling (PRD 8.5).
   const spellingNote = question !== null && question.kind === "plural" && isCorrect ? pluralSpellingNote(given, question.answer) : null;
 
@@ -140,6 +153,8 @@ export function QuizFeedback({
               <p>{question.optionNotes[given]}</p>
             </div>
           )}
+          {/* An A1 word-list question always shows the word and what it means, right or wrong. */}
+          {question.a1 && <A1WordAnswer about={question.a1} />}
           <Button ref={continueRef} type="button" className="w-full" onClick={onContinue}>
             {isLast ? "See results" : "Continue"}
           </Button>

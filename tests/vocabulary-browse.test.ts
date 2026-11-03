@@ -80,6 +80,11 @@ describe("filterRows", () => {
     expect(filterRows(rows, { ...NO_A1_BROWSE, theme: "communication" }, nothingSaved).map((r) => r.de)).toEqual(["Bis bald"]);
   });
 
+  it("shows only what is not known yet", () => {
+    const isKnown = (r: A1Row) => r.de === "bauen";
+    expect(filterRows(rows, { ...NO_A1_BROWSE, isUnknownOnly: true }, nothingSaved, isKnown).map((r) => r.de)).toEqual(["Bank", "Bis bald"]);
+  });
+
   it("shows only words not saved yet, and leaves out phrases, which cannot be saved", () => {
     const isSaved = (r: A1Row) => r.de === "Bank";
     expect(filterRows(rows, { ...NO_A1_BROWSE, isUnsavedOnly: true }, isSaved).map((r) => r.de)).toEqual(["bauen"]);
@@ -96,6 +101,7 @@ describe("address bar", () => {
       type: "verb",
       theme: "home",
       isUnsavedOnly: true,
+      isUnknownOnly: false,
     });
     expect(parseA1Browse({ letter: "Q", type: "spaceship", theme: "mars" }, letters)).toEqual({ ...NO_A1_BROWSE, letter: "A" });
   });

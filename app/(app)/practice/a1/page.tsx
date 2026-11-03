@@ -1,7 +1,10 @@
 import { A1WordList } from "@/components/A1WordList";
 import { PageContainer } from "@/components/PageContainer";
+import { isKnown } from "@/lib/quiz/a1-select";
+import { createClient } from "@/lib/supabase/server";
 import { lettersOf, parseA1Browse } from "@/lib/vocabulary/browse";
 import { getA1Rows } from "@/lib/vocabulary/list";
+import { loadA1Progress } from "@/lib/vocabulary/progress";
 
 export const metadata = { title: "A1 word list" };
 
@@ -9,9 +12,12 @@ export const metadata = { title: "A1 word list" };
 export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const rows = getA1Rows();
   const initialBrowse = parseA1Browse(await searchParams, lettersOf(rows));
+  // Without the progress table (migration 0030) the list simply has no "known" marks.
+  const loaded = await loadA1Progress(await createClient()).catch(() => ({ isReady: false as const }));
+  const knownIds = loaded.isReady ? [...loaded.progress.values()].filter(isKnown).map((row) => row.itemId) : null;
   return (
     <PageContainer className="flex min-h-0 flex-col">
-      <A1WordList rows={rows} initialBrowse={initialBrowse} />
+      <A1WordList rows={rows} initialBrowse={initialBrowse} knownIds={knownIds} />
     </PageContainer>
   );
 }

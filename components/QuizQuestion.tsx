@@ -19,6 +19,7 @@ const KIND_LABEL: Record<Question["kind"], string> = {
   blank: "Fill in the blank",
   note_blank: "Fill in the blank",
   plural: "Plural",
+  a1_choice: "Choose",
 };
 
 const NOTE_FORMAT_LABEL = {
@@ -30,6 +31,7 @@ const NOTE_FORMAT_LABEL = {
 } as const;
 
 function labelFor(question: Question): string {
+  if (question.kind === "a1_choice") return question.label;
   return question.kind === "note_blank" ? NOTE_FORMAT_LABEL[question.format ?? "gap"] : KIND_LABEL[question.kind];
 }
 
@@ -81,6 +83,8 @@ function Prompt({ question }: { question: Question }) {
       );
     case "blank":
       return <BlankSentence sentence={question.sentence} />;
+    case "a1_choice":
+      return question.sentence ? <BlankSentence sentence={question.sentence} /> : <>{question.prompt}</>;
     case "note_blank":
       // A gap in a new sentence, or an English question (with the German phrase under it for "meaning").
       return question.format && question.format !== "gap" ? (
@@ -103,7 +107,7 @@ function hintFor(question: Question): string | null {
   // Gender markers such as "(f)" are removed: under an article question they would be the answer.
   if (question.kind === "article" || question.kind === "plural") return hideGender(question.english) || null;
   if (question.kind === "blank") return `The missing word is a form of ${question.lemma} (${hideGender(question.english)}).`;
-  if (question.kind === "note_blank") return question.hint || null;
+  if (question.kind === "note_blank" || question.kind === "a1_choice") return question.hint || null;
   return null;
 }
 
@@ -117,7 +121,9 @@ function OptionButtons({
   onAnswer: (given: string) => void;
 }) {
   const isDone = given !== null;
-  const isGerman = question.kind !== "meaning" && !(question.kind === "note_blank" && question.optionsAre === "en");
+  const isGerman =
+    question.kind !== "meaning" &&
+    !((question.kind === "note_blank" || question.kind === "a1_choice") && question.optionsAre === "en");
   return (
     <div className={cn("grid gap-3", question.kind === "article" ? "grid-cols-3" : "grid-cols-1 sm:grid-cols-2")}>
       {question.options.map((option, index) => {

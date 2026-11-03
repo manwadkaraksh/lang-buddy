@@ -13,6 +13,7 @@ export function A1WordFilters({
   typeCounts,
   themeCounts,
   savedCounts,
+  knownCounts,
   resultCount,
 }: {
   open: boolean;
@@ -24,6 +25,8 @@ export function A1WordFilters({
   themeCounts: Record<A1Theme, number>;
   /** Every item, and the words not in the Collection yet (phrases cannot be saved, so they are not counted there). */
   savedCounts: { all: number; unsaved: number };
+  /** Null when the A1 quiz cannot run yet: the Learning section is left out. */
+  knownCounts: { all: number; unknown: number } | null;
   /** How many the list will show with these filters, for the footer button. */
   resultCount: number;
 }) {
@@ -32,7 +35,7 @@ export function A1WordFilters({
       open={open}
       onOpenChange={onOpenChange}
       activeCount={activeCount}
-      onReset={() => onChange({ ...browse, type: null, theme: null, isUnsavedOnly: false })}
+      onReset={() => onChange({ ...browse, type: null, theme: null, isUnsavedOnly: false, isUnknownOnly: false })}
       doneLabel={`Show ${resultCount} ${resultCount === 1 ? "word" : "words"}`}
     >
       {() => (
@@ -84,6 +87,26 @@ export function A1WordFilters({
               />
             </div>
           </fieldset>
+
+          {knownCounts && (
+            <fieldset>
+              <legend className={`${sectionLabel} mb-2`}>Learning</legend>
+              <div className="grid grid-cols-2 gap-2">
+                <FilterOptionButton
+                  label="All"
+                  count={knownCounts.all}
+                  isSelected={!browse.isUnknownOnly}
+                  onClick={() => onChange({ ...browse, isUnknownOnly: false })}
+                />
+                <FilterOptionButton
+                  label="Not known yet"
+                  count={knownCounts.unknown}
+                  isSelected={browse.isUnknownOnly}
+                  onClick={() => onChange({ ...browse, isUnknownOnly: true })}
+                />
+              </div>
+            </fieldset>
+          )}
         </>
       )}
     </FilterPopover>

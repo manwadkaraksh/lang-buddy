@@ -12,7 +12,8 @@ import { Cast, Course } from "../lib/content/course-schema";
 import { Lesson } from "../lib/content/schema";
 import { validateBoard } from "../lib/board/validate";
 import { seedNoteSchema } from "../lib/notes/note-schema";
-import { Vocabulary } from "../lib/content/vocabulary-schema";
+import { checkGap } from "../lib/content/vocabulary-checks";
+import { Vocabulary, VocabularyGaps } from "../lib/content/vocabulary-schema";
 
 const root = process.cwd();
 const courseDir = join(root, "content", "a1");
@@ -250,6 +251,19 @@ if (vocabulary) {
   });
   for (const id of wordSpelling.keys()) {
     if (!listIds.has(id)) fail(vocabularyFile, "items", `lesson word "${id}" is not in the A1 word list (npm run vocab)`);
+  }
+
+  // The quiz's fill-the-gap questions: one per list word at most, each passing the same checks as when it was made.
+  const gapsFile = join(courseDir, "vocabulary-gaps.json");
+  const gaps = existsSync(gapsFile) ? parseWith(VocabularyGaps, gapsFile) : undefined;
+  for (const [id, gap] of Object.entries(gaps?.gaps ?? {})) {
+    const item = vocabulary.items.find((candidate) => candidate.id === id);
+    const entry = item?.entry && vocabulary.spellings[item.spelling!]?.find((e) => e.lemma === item.entry!.lemma && e.partOfSpeech === item.entry!.partOfSpeech);
+    if (!entry) {
+      fail(gapsFile, `gaps.${id}`, "is not a word of the A1 word list");
+      continue;
+    }
+    for (const problem of checkGap(gap, entry)) fail(gapsFile, `gaps.${id}`, problem);
   }
 }
 

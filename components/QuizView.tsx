@@ -60,6 +60,7 @@ export function QuizView({
   linked,
   sayLessonCount,
   a1WordCount,
+  a1KnownCount,
   weakTopics,
   availability,
 }: {
@@ -70,6 +71,8 @@ export function QuizView({
   sayLessonCount: number;
   /** How many words and phrases the A1 word list has. */
   a1WordCount: number;
+  /** How many of them the learner knows from the A1 quiz; null before the quiz can run. */
+  a1KnownCount: number | null;
   weakTopics: WeakTopicRow[];
   availability: Record<PracticeTopic, TopicAvailability>;
 }) {
@@ -230,10 +233,17 @@ export function QuizView({
               </h2>
               <p className="text-title">Every word you need for A1, from A to Z.</p>
               <p className="text-ink-2">
-                All {a1WordCount.toLocaleString("en")} words and phrases of the A1 level, with their meaning and an example. Open to you
-                whichever lesson you are on.
+                {a1KnownCount
+                  ? `You know ${a1KnownCount.toLocaleString("en")} of the ${a1WordCount.toLocaleString("en")} A1 words and phrases. `
+                  : `All ${a1WordCount.toLocaleString("en")} words and phrases of the A1 level, with their meaning and an example. `}
+                Open to you whichever lesson you are on.
               </p>
-              <div>
+              <div className="flex flex-wrap gap-3">
+                {a1KnownCount !== null && (
+                  <Button asChild variant="outline">
+                    <Link href="/practice/a1/quiz">Quiz me on A1 words</Link>
+                  </Button>
+                )}
                 <Button asChild variant="outline">
                   <Link href="/practice/a1">Browse the A1 word list</Link>
                 </Button>

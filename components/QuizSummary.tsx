@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Check, X } from "lucide-react";
+import { A1WordAnswer } from "@/components/A1WordAnswer";
 import { ArticlePill } from "@/components/ArticlePill";
 import { Button } from "@/components/ui/button";
 import type { QuizResult } from "@/components/QuizSession";
@@ -65,7 +66,9 @@ function ScoreRing({ correct, total }: { correct: number; total: number }) {
 
 /**
  * The end of a quiz, in one centred column: the score card (ring, one kind sentence, the answers and the next steps,
- * so the buttons are never below the fold), then what to look at again, grouped by topic.
+ * so the buttons are never below the fold), then what to look at again, grouped by topic. After an A1 word-list round
+ * every word is shown with its meaning and an example (missed ones with Save to Collection), and the ones the learner
+ * knew follow; the Collection's "Practice articles" buttons are left out there, since they would start a different quiz.
  */
 export function QuizSummary({
   results,
@@ -77,14 +80,17 @@ export function QuizSummary({
 }: {
   results: QuizResult[];
   unsavedCount: number;
-  availability: Record<PracticeTopic, TopicAvailability>;
-  onPractice: (topic: PracticeTopic) => void;
+  /** Left out after an A1 round: no topic buttons. */
+  availability?: Record<PracticeTopic, TopicAvailability>;
+  onPractice?: (topic: PracticeTopic) => void;
   onAgain: () => void;
   onBack: () => void;
 }) {
   const correct = results.filter((result) => result.correct).length;
   const missed = groupMissed(results);
   const { title, text } = wordingFor(correct, results.length, results.some((r) => r.question.kind !== "note_blank"));
+  const isA1 = results.some((result) => result.question.a1);
+  const knew = isA1 ? [...new Map(results.filter((r) => r.correct && r.question.a1).map((r) => [r.question.a1!.itemId, r.question.a1!])).values()] : [];
 
   return (
     <section aria-label="Quiz results" className="space-y-6">
@@ -139,21 +145,25 @@ export function QuizSummary({
           <h3 className={LABEL}>To look at again</h3>
           <div className="mt-3 divide-y divide-line">
             {missed.map(({ topic, questions }) => {
-              const practice = practicableTopic(topic, availability);
+              const practice = availability && onPractice ? practicableTopic(topic, availability) : null;
               return (
                 <section key={topic} aria-label={quizTopicLabel(topic)} className="py-3 first:pt-0 last:pb-0">
                   <div className="flex items-center justify-between gap-3">
                     <h4 className="font-semibold">{quizTopicLabel(topic)}</h4>
                     {practice && (
-                      <Button type="button" variant="outline" size="sm" onClick={() => onPractice(practice)}>
+                      <Button type="button" variant="outline" size="sm" onClick={() => onPractice?.(practice)}>
                         Practice {practice.toLowerCase()}
                       </Button>
                     )}
                   </div>
-                  <ul className="mt-2 space-y-2">
+                  <ul className={cn("mt-2", isA1 ? "space-y-4" : "space-y-2")}>
                     {questions.map((question) => (
                       <li key={questionKey(question)} className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                        {question.kind === "note_blank" ? (
+                        {question.a1 ? (
+                          <div className="w-full">
+                            <A1WordAnswer about={question.a1} look="compact" canSave />
+                          </div>
+                        ) : question.kind === "a1_choice" ? null : question.kind === "note_blank" ? (
                           <>
                             <span lang={question.optionsAre === "en" ? undefined : "de"} className="text-german font-semibold">
                               {question.format && question.format !== "gap" ? `${question.german ?? question.prompt}: ${question.answer}` : question.sentence.replace(BLANK_MARK, question.answer)}
@@ -176,6 +186,19 @@ export function QuizSummary({
               );
             })}
           </div>
+        </div>
+      )}
+
+      {knew.length > 0 && (
+        <div className={CARD}>
+          <h3 className={LABEL}>You knew these</h3>
+          <ul className="mt-3 space-y-4">
+            {knew.map((about) => (
+              <li key={about.itemId}>
+                <A1WordAnswer about={about} look="compact" />
+              </li>
+            ))}
+          </ul>
         </div>
       )}
     </section>

@@ -1,4 +1,4 @@
-import { BookmarkCheck, ChevronRight } from "lucide-react";
+import { BookmarkCheck, ChevronRight, CircleCheck } from "lucide-react";
 import { ArticlePill } from "@/components/ArticlePill";
 import type { A1Row } from "@/lib/vocabulary/browse";
 
@@ -6,7 +6,18 @@ import type { A1Row } from "@/lib/vocabulary/browse";
  * One word or phrase of the A1 list. The whole row is the button that opens it. The meaning sits beside the word on
  * wider screens and under it on phones; a saved word carries the same mark as everywhere else.
  */
-export function A1WordRow({ row, isSaved, onOpen }: { row: A1Row; isSaved: boolean; onOpen: (row: A1Row, button: HTMLButtonElement) => void }) {
+export function A1WordRow({
+  row,
+  isSaved,
+  isKnown,
+  onOpen,
+}: {
+  row: A1Row;
+  isSaved: boolean;
+  /** Known from the A1 quiz: a check and the word "Known", never colour alone. */
+  isKnown: boolean;
+  onOpen: (row: A1Row, button: HTMLButtonElement) => void;
+}) {
   return (
     <li className="border-b border-line last:border-b-0">
       <button
@@ -28,6 +39,11 @@ export function A1WordRow({ row, isSaved, onOpen }: { row: A1Row; isSaved: boole
             )}
             {row.type === "phrase" && (
               <span className="ml-2 inline-flex rounded-full border border-line px-2 align-middle text-xs font-semibold text-ink-2">Phrase</span>
+            )}
+            {isKnown && (
+              <span className="ml-2 inline-flex items-center gap-1 rounded-full bg-brand-wash px-2 align-middle text-xs font-semibold text-brand-ink">
+                <CircleCheck aria-hidden className="size-3" /> Known
+              </span>
             )}
           </span>
           <span className="mt-0.5 block break-words text-ink-2 md:mt-0">{row.english}</span>

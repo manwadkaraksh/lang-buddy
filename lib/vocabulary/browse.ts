@@ -87,9 +87,11 @@ export type A1Browse = {
   theme: A1Theme | null;
   /** True to show only words not yet in the Collection. */
   isUnsavedOnly: boolean;
+  /** True to show only items the learner does not know yet from the A1 quiz. */
+  isUnknownOnly: boolean;
 };
 
-export const NO_A1_BROWSE: A1Browse = { letter: "A", query: "", type: null, theme: null, isUnsavedOnly: false };
+export const NO_A1_BROWSE: A1Browse = { letter: "A", query: "", type: null, theme: null, isUnsavedOnly: false, isUnknownOnly: false };
 
 /** Search in German (the word, its base form or its plural) or English, the same way as the Collection: capitals and accents ignored, ae/oe/ue/ss for ä/ö/ü/ß. */
 export function searchRows(rows: A1Row[], query: string): A1Row[] {
@@ -103,13 +105,19 @@ export function searchRows(rows: A1Row[], query: string): A1Row[] {
   );
 }
 
-/** The type, theme and saved filters, before the letter or the search. */
-export function filterRows(rows: A1Row[], browse: A1Browse, isSaved: (row: A1Row) => boolean): A1Row[] {
+/** The type, theme, saved and known filters, before the letter or the search. */
+export function filterRows(
+  rows: A1Row[],
+  browse: A1Browse,
+  isSaved: (row: A1Row) => boolean,
+  isKnown: (row: A1Row) => boolean = () => false,
+): A1Row[] {
   return rows.filter(
     (row) =>
       (!browse.type || row.type === browse.type) &&
       (!browse.theme || row.theme === browse.theme) &&
-      (!browse.isUnsavedOnly || (row.type !== "phrase" && !isSaved(row))),
+      (!browse.isUnsavedOnly || (row.type !== "phrase" && !isSaved(row))) &&
+      (!browse.isUnknownOnly || !isKnown(row)),
   );
 }
 
@@ -118,11 +126,12 @@ export function visibleRows(filtered: A1Row[], browse: A1Browse): A1Row[] {
   return browse.query.trim() ? searchRows(filtered, browse.query) : filtered.filter((row) => letterOf(row.de) === browse.letter);
 }
 
-export function appliedA1Filters(browse: A1Browse): { key: "type" | "theme" | "saved"; label: string }[] {
-  const applied: { key: "type" | "theme" | "saved"; label: string }[] = [];
+export function appliedA1Filters(browse: A1Browse): { key: "type" | "theme" | "saved" | "known"; label: string }[] {
+  const applied: { key: "type" | "theme" | "saved" | "known"; label: string }[] = [];
   if (browse.type) applied.push({ key: "type", label: TYPE_LABELS[browse.type] });
   if (browse.theme) applied.push({ key: "theme", label: THEME_LABELS[browse.theme] });
   if (browse.isUnsavedOnly) applied.push({ key: "saved", label: "Not saved yet" });
+  if (browse.isUnknownOnly) applied.push({ key: "known", label: "Not known yet" });
   return applied;
 }
 
@@ -130,13 +139,14 @@ export function withoutA1Filter(browse: A1Browse, key: string): A1Browse {
   if (key === "type") return { ...browse, type: null };
   if (key === "theme") return { ...browse, theme: null };
   if (key === "saved") return { ...browse, isUnsavedOnly: false };
+  if (key === "known") return { ...browse, isUnknownOnly: false };
   return browse;
 }
 
 const isType = (value: string | undefined): value is A1Type => !!value && value in TYPE_LABELS;
 const isTheme = (value: string | undefined): value is A1Theme => !!value && value in THEME_LABELS;
 
-/** The choices from the address bar (?letter=B&q=&type=noun&theme=home&saved=no); anything unknown is ignored. */
+/** The choices from the address bar (?letter=B&q=&type=noun&theme=home&saved=no&known=no); anything unknown is ignored. */
 export function parseA1Browse(params: Record<string, string | undefined>, letters: string[]): A1Browse {
   const letter = params.letter?.toUpperCase();
   return {
@@ -145,6 +155,7 @@ export function parseA1Browse(params: Record<string, string | undefined>, letter
     type: isType(params.type) ? params.type : null,
     theme: isTheme(params.theme) ? params.theme : null,
     isUnsavedOnly: params.saved === "no",
+    isUnknownOnly: params.known === "no",
   };
 }
 
@@ -155,5 +166,6 @@ export function a1BrowseParams(browse: A1Browse): Record<string, string> {
     ...(browse.type ? { type: browse.type } : {}),
     ...(browse.theme ? { theme: browse.theme } : {}),
     ...(browse.isUnsavedOnly ? { saved: "no" } : {}),
+    ...(browse.isUnknownOnly ? { known: "no" } : {}),
   };
 }

@@ -13,7 +13,8 @@
     "seed:vocabulary": "tsx --env-file=.env.local scripts/seed-vocabulary.ts",
     "eval:notes": "tsx --env-file=.env.local scripts/eval-note-suggestions.ts",
     "content:validate": "tsx scripts/validate-content.ts",
-    "vocab": "tsx --env-file=.env.local scripts/build-vocabulary.ts"
+    "vocab": "tsx --env-file=.env.local scripts/build-vocabulary.ts",
+    "vocab:gaps": "tsx --env-file=.env.local scripts/build-vocabulary-gaps.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.135.0",

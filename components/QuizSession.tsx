@@ -14,15 +14,26 @@ export type QuizResult = { question: Question; correct: boolean };
  * Runs one quiz: a question at a time, instant feedback after each answer, and each answer saved as it is given
  * (so ending early keeps what was answered). The answer is checked here for instant feedback; the server records it.
  */
+/** Saves one answer: the Collection quiz's by default; the A1 quiz passes its own. */
+type RecordAnswer = (question: Question, correct: boolean) => Promise<{ ok: boolean }>;
+
+const recordWordAnswer: RecordAnswer = (question, correct) => {
+  const subject = question.kind === "note_blank" ? { noteId: question.noteId } : { wordId: question.wordId };
+  // The Collection quiz has no a1_choice questions; the A1 quiz always passes its own recorder.
+  return recordAnswer({ ...subject, questionType: question.kind as Exclude<Question["kind"], "a1_choice">, topic: question.topic, correct });
+};
+
 export function QuizSession({
   questions,
   onFinish,
   onExit,
+  onRecord = recordWordAnswer,
 }: {
   questions: Question[];
   /** `unsavedCount` is how many answers could not be saved. */
   onFinish: (results: QuizResult[], unsavedCount: number) => void;
   onExit: () => void;
+  onRecord?: RecordAnswer;
 }) {
   const [index, setIndex] = useState(0);
   const [given, setGiven] = useState<string | null>(null);
@@ -46,8 +57,7 @@ export function QuizSession({
     const correct = question.kind === "plural" ? isPluralCorrect(value, question.answer) : value === question.answer;
     setGiven(value);
     setResults((previous) => [...previous, { question, correct }]);
-    const subject = question.kind === "note_blank" ? { noteId: question.noteId } : { wordId: question.wordId };
-    void recordAnswer({ ...subject, questionType: question.kind, topic: question.topic, correct })
+    void onRecord(question, correct)
       .then((outcome) => !outcome.ok && setUnsavedCount((count) => count + 1))
       .catch(() => setUnsavedCount((count) => count + 1));
   }

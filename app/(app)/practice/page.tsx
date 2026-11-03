@@ -10,6 +10,7 @@ import { createClient } from "@/lib/supabase/server";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { getWordCounts } from "@/lib/words/word-counts";
 import { topicName } from "@/lib/notes/config";
+import { getA1Rows } from "@/lib/vocabulary/list";
 
 export const metadata = { title: "Practice" };
 
@@ -45,6 +46,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
       dueCount={counts.due}
       linked={linked}
       sayLessonCount={progress.filter((row) => row.status === "completed").length}
+      a1WordCount={getA1Rows().length}
       weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
       availability={topicAvailability(counts, notes)}
     />

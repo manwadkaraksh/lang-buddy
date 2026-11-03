@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BackLink } from "@/components/BackLink";
 import { redirect } from "next/navigation";
 import { BetaTag, SPEAKING_BETA_NOTE } from "@/components/BetaTag";
 import { PageContainer } from "@/components/PageContainer";
@@ -30,6 +31,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
 
   return (
     <PageContainer className="max-w-2xl space-y-6">
+      <BackLink href="/practice">Practice</BackLink>
       <header className="space-y-2">
         <h1 className="flex flex-wrap items-center gap-3 font-german text-title-lg">
           Say it <BetaTag />

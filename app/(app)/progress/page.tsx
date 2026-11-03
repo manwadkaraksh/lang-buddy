@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
 import { AccuracyByTopic } from "@/components/AccuracyByTopic";
+import { BackLink } from "@/components/BackLink";
 import { SpeakingProgress } from "@/components/SpeakingProgress";
 import { FocusNext } from "@/components/FocusNext";
 import { LessonRings } from "@/components/LessonRings";
@@ -74,12 +74,7 @@ export default async function Page() {
 
   return (
     <PageContainer className="max-w-6xl space-y-6">
-      <Link
-        href="/today"
-        className="-ml-2 inline-flex min-h-11 items-center gap-2 rounded-md px-2 text-sm font-semibold text-brand-ink hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
-      >
-        <ArrowLeft size={16} aria-hidden /> Today
-      </Link>
+      <BackLink href="/today">Today</BackLink>
 
       <header className="space-y-2">
         <h1 className="font-german text-title-lg">Progress</h1>

@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import { useSaveWord } from "@/hooks/use-save-word";
 import { conjugationHref } from "@/lib/words/conjugation-link";
 import { entryLabel, inflectionsFor, sensesFor } from "@/lib/words/entry-content";
+import { cn } from "@/lib/utils";
 import type { WordEntry } from "@/lib/words/types";
 
 const SECTION = "p-5 md:p-6";
@@ -22,7 +23,7 @@ const SECTION_LABEL = "text-label uppercase text-ink-2";
  * a step smaller and bold, and examples are plain text under each meaning. Several cards can appear for a search
  * (essen the verb and Essen the noun); each is a separate word with its own filled Save button.
  */
-export function DictionaryEntryCard({ entry }: { entry: WordEntry }) {
+export function DictionaryEntryCard({ entry, className }: { entry: WordEntry; className?: string }) {
   const saved = useSavedWords();
   const { save, isSaving, saveFailed } = useSaveWord();
   const id = useId();
@@ -33,7 +34,7 @@ export function DictionaryEntryCard({ entry }: { entry: WordEntry }) {
   const hasForms = inflections.length > 0 || Boolean(entry.note) || isVerb;
 
   return (
-    <article className="divide-y divide-line overflow-hidden rounded-lg border bg-surface">
+    <article className={cn("divide-y divide-line overflow-hidden rounded-lg border bg-surface", className)}>
       <header className={`${SECTION} flex items-start justify-between gap-3`}>
         <div className="min-w-0 space-y-1">
           <p className={SECTION_LABEL}>{entryLabel(entry)}</p>

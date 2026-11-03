@@ -59,6 +59,7 @@ export function QuizView({
   dueCount,
   linked,
   sayLessonCount,
+  a1WordCount,
   weakTopics,
   availability,
 }: {
@@ -67,6 +68,8 @@ export function QuizView({
   linked: LinkedTarget | null;
   /** How many lessons are finished: "Say it" needs at least one, since it uses their sentences. */
   sayLessonCount: number;
+  /** How many words and phrases the A1 word list has. */
+  a1WordCount: number;
   weakTopics: WeakTopicRow[];
   availability: Record<PracticeTopic, TopicAvailability>;
 }) {
@@ -221,6 +224,22 @@ export function QuizView({
               )}
             </section>
 
+            <section aria-labelledby="a1-words" className={`${CARD} lg:col-start-1`}>
+              <h2 id="a1-words" className={LABEL}>
+                A1 words
+              </h2>
+              <p className="text-title">Every word you need for A1, from A to Z.</p>
+              <p className="text-ink-2">
+                All {a1WordCount.toLocaleString("en")} words and phrases of the A1 level, with their meaning and an example. Open to you
+                whichever lesson you are on.
+              </p>
+              <div>
+                <Button asChild variant="outline">
+                  <Link href="/practice/a1">Browse the A1 word list</Link>
+                </Button>
+              </div>
+            </section>
+
             <section aria-labelledby="say-it" className={`${CARD} lg:col-start-1`}>
               <h2 id="say-it" className={`${LABEL} flex items-center gap-2`}>
                 Say it <BetaTag />
@@ -242,7 +261,7 @@ export function QuizView({
 
             <aside
               aria-label="Suggestions"
-              className={`lg:col-start-2 lg:row-start-1 ${hasFilledLinked ? "lg:row-span-4" : "lg:row-span-3"}`}
+              className={`lg:col-start-2 lg:row-start-1 ${hasFilledLinked ? "lg:row-span-5" : "lg:row-span-4"}`}
             >
               {hasFocus ? (
                 <FocusNext

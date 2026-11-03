@@ -5,13 +5,14 @@
  *
  * Run: npm run content:validate
  */
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import type { ZodType } from "zod";
 import { Cast, Course } from "../lib/content/course-schema";
 import { Lesson } from "../lib/content/schema";
 import { validateBoard } from "../lib/board/validate";
 import { seedNoteSchema } from "../lib/notes/note-schema";
+import { Vocabulary } from "../lib/content/vocabulary-schema";
 
 const root = process.cwd();
 const courseDir = join(root, "content", "a1");
@@ -229,6 +230,27 @@ for (const name of readdirSync(notesDir).filter((file) => file.endsWith(".json")
 }
 for (const id of lessons.keys()) {
   if (!noteOf.has(id)) fail(notesDir, "", `lesson ${id} has no note`);
+}
+
+// The A1 word list: every lesson word is in it, ids are unique, and every word points to a real entry.
+const vocabularyFile = join(courseDir, "vocabulary.json");
+const vocabulary = existsSync(vocabularyFile) ? parseWith(Vocabulary, vocabularyFile) : undefined;
+if (vocabulary) {
+  const listIds = new Set<string>();
+  vocabulary.items.forEach((item, i) => {
+    if (listIds.has(item.id)) fail(vocabularyFile, `items[${i}].id`, `"${item.id}" is used twice`);
+    listIds.add(item.id);
+    if (item.firstLesson && !lessons.has(item.firstLesson)) fail(vocabularyFile, `items[${i}].firstLesson`, `"${item.firstLesson}" is not a lesson`);
+    if (item.kind === "word") {
+      const entries = vocabulary.spellings[item.spelling!];
+      if (!entries?.some((entry) => entry.lemma === item.entry!.lemma && entry.partOfSpeech === item.entry!.partOfSpeech)) {
+        fail(vocabularyFile, `items[${i}].entry`, `no entry ${item.entry!.lemma} (${item.entry!.partOfSpeech}) under "${item.spelling}"`);
+      }
+    }
+  });
+  for (const id of wordSpelling.keys()) {
+    if (!listIds.has(id)) fail(vocabularyFile, "items", `lesson word "${id}" is not in the A1 word list (npm run vocab)`);
+  }
 }
 
 if (errors.length > 0) {

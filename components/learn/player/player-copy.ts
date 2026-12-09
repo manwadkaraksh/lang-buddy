@@ -32,9 +32,22 @@ export function stepHint(lesson: Lesson, step: Step): string {
       return "Tap a card to flip it";
     case "walkthrough":
       return "Take it one move at a time";
+    case "exercise":
+      if (step.source.kind === "listen") return "Listen first, then answer";
+      return step.source.kind === "sign" ? "Read the sign, then answer" : "Read the text, then answer";
+    case "yourTurn":
+      if (step.skill === "bild") return step.picture ? `Tap the ${step.picture.spots.length} numbers on the photo, then describe it` : "Describe the picture, then compare";
+      return step.skill === "schreiben" ? "Write your answer, then compare it with the model" : "Say your answer out loud, then compare it with the model";
     case "mistakes":
     case "fact":
     case "quiz":
       return "";
   }
+}
+
+const SKILL_LABELS = { hoeren: "Hören", lesen: "Lesen", schreiben: "Schreiben", sprechen: "Sprechen", bild: "Bild beschreiben" } as const;
+
+/** The small label over an A2 skills step: "Lesen · Teil 4", or the skill alone. German, as in the exam. */
+export function skillLabel(skill: keyof typeof SKILL_LABELS, part?: string): string {
+  return part ? `${SKILL_LABELS[skill]} · ${part}` : SKILL_LABELS[skill];
 }

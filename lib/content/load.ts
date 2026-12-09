@@ -242,6 +242,10 @@ function mixAnswerPositions(lesson: Lesson): Lesson {
           ),
         };
       }
+      if (step.type === "exercise") {
+        // a/b/c questions are listed right answer first like the quiz; true/false statements keep richtig, falsch.
+        return { ...step, questions: step.questions.map((question) => (question.kind === "choice" ? shuffleChoice(question) : question)) };
+      }
       if (step.type === "walkthrough") {
         return {
           ...step,

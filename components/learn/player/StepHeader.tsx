@@ -8,6 +8,7 @@ import { LABEL } from "@/components/learn/styles";
  */
 export function StepHeader({
   eyebrow,
+  eyebrowLang,
   title,
   headingRef,
   hint,
@@ -16,6 +17,8 @@ export function StepHeader({
   children,
 }: {
   eyebrow: string;
+  /** "de" when the label is German ("Lesen · Teil 4"), so screen readers switch voice. */
+  eyebrowLang?: string;
   title: string;
   headingRef: RefObject<HTMLHeadingElement | null>;
   hint?: string;
@@ -27,7 +30,9 @@ export function StepHeader({
   const Icon = hintIcon === "clock" ? Clock : Info;
   return (
     <header className={compact ? "space-y-1" : "space-y-2"}>
-      <p className={LABEL}>{eyebrow}</p>
+      <p className={LABEL} lang={eyebrowLang}>
+        {eyebrow}
+      </p>
       <h1 ref={headingRef} tabIndex={-1} className={compact ? "text-title outline-none" : "text-title-lg outline-none"}>
         {title}
       </h1>

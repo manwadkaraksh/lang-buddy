@@ -5,10 +5,11 @@
  *
  * Run: npm run content:validate
  */
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import type { ZodType } from "zod";
 import { Cast, Course } from "../lib/content/course-schema";
+import { Pictures } from "../lib/content/picture-schema";
 import { DEFAULT_LEVEL, LEVEL_IDS, levelOf, type LevelId } from "../lib/content/levels";
 import { Lesson } from "../lib/content/schema";
 import { validateBoard } from "../lib/board/validate";
@@ -140,6 +141,18 @@ for (const level of LEVEL_IDS) {
 }
 
 const wordSpelling = new Map<string, { de: string; where: string }>();
+
+// Photos used by lessons, and the ones only the /dev/a2-steps preview uses (content/dev/a2-steps-preview.json), which count as used.
+const usedPictures = new Map<string, { file: string; path: string }>();
+function usePicture(id: string, file: string, path: string) {
+  if (!usedPictures.has(id)) usedPictures.set(id, { file, path });
+}
+const previewFile = join(root, "content", "dev", "a2-steps-preview.json");
+const preview = existsSync(previewFile) ? parseWith(Lesson, previewFile) : undefined;
+const PREVIEW_PICTURES = new Set<string>(
+  (preview?.steps ?? []).flatMap((step) => [step.type === "exercise" && step.source.kind === "sign" ? step.source.picture : "", step.type === "yourTurn" ? (step.picture?.id ?? "") : ""]).filter(Boolean),
+);
+PREVIEW_PICTURES.forEach((id) => usePicture(id, previewFile, "steps"));
 const a1WordIds = new Set<string>(); // the A1 word list covers A1 lesson words only
 
 for (const { file, lesson } of lessons.values()) {
@@ -238,8 +251,46 @@ for (const { file, lesson } of lessons.values()) {
           if (sorted.length !== n || sorted.some((value, i) => value !== i)) fail(file, `${qAt}.answer`, `answer must use each token index 0 to ${n - 1} exactly once`);
         }
       });
+    } else if (step.type === "exercise") {
+      if (step.source.kind === "listen") step.source.lines.forEach((line, l) => checkSpeaker(line.who, `${at}.source.lines[${l}].who`, line));
+      if (step.source.kind === "sign") usePicture(step.source.picture, file, `${at}.source.picture`);
+      step.questions.forEach((question, q) => {
+        if (question.kind !== "choice") return;
+        const qAt = `${at}.questions[${q}]`;
+        if (question.answer >= question.options.length) fail(file, `${qAt}.answer`, `answer ${question.answer} is outside the ${question.options.length} options`);
+        if (question.whyNot && question.whyNot.length !== question.options.length) fail(file, `${qAt}.whyNot`, "needs one line per option (empty for the right one)");
+      });
+    } else if (step.type === "yourTurn") {
+      if (step.model.who !== "narrator") checkSpeaker(step.model.who, `${at}.model.who`);
+      if (step.wordTarget && step.wordTarget.min > step.wordTarget.max) fail(file, `${at}.wordTarget`, "min must not be more than max");
+      if (step.picture) usePicture(step.picture.id, file, `${at}.picture.id`);
+      if (step.skill === "bild" && !step.picture) fail(file, `${at}.picture`, "a Bild beschreiben step needs a photo");
+      const spotIds = new Set<string>();
+      step.picture?.spots.forEach((spot, i) => {
+        if (spotIds.has(spot.id)) fail(file, `${at}.picture.spots[${i}].id`, `spot id "${spot.id}" is used twice`);
+        spotIds.add(spot.id);
+      });
     }
   });
+}
+
+// Photos (PRD 8.17): every photo a lesson uses is in content/pictures.json with an allowed licence (the schema checks it), its
+// file exists in public/ and is under 200 KB, and no listed photo is left unused.
+const picturesFile = join(root, "content", "pictures.json");
+const pictures = parseWith(Pictures, picturesFile);
+const pictureIds = new Set<string>();
+pictures?.pictures.forEach((picture, p) => {
+  if (pictureIds.has(picture.id)) fail(picturesFile, `pictures[${p}].id`, `"${picture.id}" is listed twice`);
+  pictureIds.add(picture.id);
+  const path = join(root, "public", picture.file);
+  if (!existsSync(path)) fail(picturesFile, `pictures[${p}].file`, `no file public${picture.file}`);
+  else if (statSync(path).size > 200 * 1024) fail(picturesFile, `pictures[${p}].file`, `public${picture.file} is over 200 KB`);
+});
+for (const [id, where] of usedPictures) {
+  if (!pictureIds.has(id)) fail(where.file, where.path, `photo "${id}" is not in content/pictures.json (npm run photo:add)`);
+}
+for (const id of pictureIds) {
+  if (!usedPictures.has(id) && !PREVIEW_PICTURES.has(id)) fail(picturesFile, "pictures", `photo "${id}" is not used by any lesson`);
 }
 
 // Curated notes: one per lesson, every one with example sentences (the quizzes from notes need them).

@@ -35,6 +35,11 @@ export function collectCourseClips(lessons: LessonData[], noteExamples: string[]
           if (question.kind === "listen") add(question.audio.text, { who: question.audio.who });
         });
       }
+      if (step.type === "exercise" && step.source.kind === "listen") step.source.lines.forEach((item) => !item.mistake && line(item));
+      if (step.type === "yourTurn") {
+        step.model.lines.forEach((sentence) => add(sentence.de, { who: step.model.who }));
+        step.picture?.spots.forEach((spot) => add(spot.article ? `${spot.article} ${spot.de}` : spot.de, { who: "narrator" }));
+      }
       if (step.type === "mistakes") {
         step.items.forEach((item) => {
           // The slip (said) is shown in the lesson but never voiced; only the reply is.

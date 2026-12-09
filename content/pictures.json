@@ -1,0 +1,26 @@
+{
+  "pictures": [
+    {
+      "id": "classroom-lesson",
+      "file": "/learn/photos/classroom-lesson.webp",
+      "alt": "A teacher stands at a large digital board with a formula on it. Two adult learners sit at white tables and listen. There is a clock on the wall, a door, a laptop and a yellow mug.",
+      "width": 1200,
+      "height": 800,
+      "author": "Charanjitmannu",
+      "source": "https://commons.wikimedia.org/wiki/File:ELEC_Tutor_Answering_Question_Adult_Learner_Classroom_Session.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "opening-hours-lounge",
+      "file": "/learn/photos/opening-hours-lounge.webp",
+      "alt": "A dark sign with white letters titled Öffnungszeiten. It lists opening times for each day of the week and for public holidays, and says that only entitled customers may enter.",
+      "width": 1200,
+      "height": 848,
+      "author": "Ousw",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%96ffnungszeiten_DB-Lounge_M%C3%BCnchen_2026-07-18.jpg",
+      "licence": "CC0",
+      "site": "Wikimedia Commons"
+    }
+  ]
+}

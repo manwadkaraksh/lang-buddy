@@ -23,6 +23,8 @@ export function lessonSpeakers(lesson: Lesson): CastSpeaker[] {
       });
     } else if (step.type === "explore" && step.body.widget === "timeSlider") {
       add(step.body.who);
+    } else if (step.type === "exercise" && step.source.kind === "listen") {
+      step.source.lines.forEach((line) => add(line.who));
     } else if (step.type === "explore" && step.body.widget === "map") {
       step.body.pins.forEach((pin) => add(pin.line?.who));
     }

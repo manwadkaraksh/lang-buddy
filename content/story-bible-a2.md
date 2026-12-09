@@ -72,7 +72,7 @@ Existing A1 backdrops are reused wherever they fit. Seven new ones are approved.
 - **Hotspots:** each photo has 5–9 tappable spots for the useful words (the article and a Listen button).
 - **Lesen can use photos of real German signs and notices** (opening hours, a Hausordnung, a station display) as the reading text, with the text also written out for screen readers.
 - **Allowed sources:** Unsplash, Pexels, and Wikimedia Commons files under CC0, CC BY or CC BY-SA. Never Google Images, AI-generated photos, photos where a brand logo is the main subject, or close-ups of identifiable people in sensitive situations (illness, a doctor's visit).
-- **Every photo is recorded** in `content/a2/pictures.json` with its source link, author, licence and alt text, and gets a credit line under it.
+- **Every photo is recorded** in `content/pictures.json` (added with `npm run photo:add`) with its source link, author, licence and alt text, and gets a credit line under it.
 
 ## Priya's timeline
 

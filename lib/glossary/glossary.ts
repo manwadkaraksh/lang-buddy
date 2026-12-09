@@ -94,6 +94,12 @@ export function stepTextBlocks(step: Step): TextBlock[] {
     });
   }
   if (step.type === "mistakes") step.items.forEach((item) => add(`fix:${item.id}`, item.fix));
+  if (step.type === "exercise") add("intro", step.intro);
+  if (step.type === "yourTurn") {
+    add("task", step.task);
+    step.points.forEach((point, index) => add(`point:${index}`, point));
+    add("tip", step.tip);
+  }
   if (step.type === "explore") {
     add("intro", step.intro);
     const body = step.body;

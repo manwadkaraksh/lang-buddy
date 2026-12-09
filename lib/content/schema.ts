@@ -72,6 +72,36 @@ const WalkMove = z.discriminatedUnion('kind', [
              explain: z.string(), whyNot: z.array(z.string()).optional(), build: z.string().optional() }),
 ]);
 
+// ---- A2 skills steps ----
+// Exercise questions (Hören and Lesen, exam style). They are saved and checked on the server like quiz questions, but never
+// count towards the lesson score. `trueFalse` is a German statement marked richtig or falsch; `choice` is a/b/c.
+export const ExerciseQuestion = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('trueFalse'), id: Id, statement: z.string().min(1), answer: z.boolean(), why: z.string(), explain: z.string().optional() }),
+  z.object({ kind: z.literal('choice'), id: Id, q: z.string().min(1), options: z.array(z.string()).min(2).max(4),
+             answer: z.number().int().min(0), why: z.string(), ...Detail }),
+]);
+
+// What the learner listens to or reads. `listen` is a transcript voiced line by line (hidden until the questions are answered,
+// or on request); `read` is a German text shaped like the real thing; `sign` is a real photo of a sign or notice, with its text
+// written out for anyone who cannot read the photo.
+export const ExerciseSource = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('listen'), place: z.string().optional(), lines: z.array(Line).min(1) }),
+  z.object({ kind: z.literal('read'), format: z.enum(['email', 'letter', 'ad', 'notice', 'chat', 'article', 'text']),
+             heading: z.string().optional(), from: z.string().optional(), to: z.string().optional(), subject: z.string().optional(),
+             text: z.string().min(1) }),
+  z.object({ kind: z.literal('sign'), picture: Id, text: z.string().min(1) }),
+]);
+
+// A tappable spot on a photo, placed in percent of the photo's width and height so it lines up at any size.
+export const Hotspot = z.object({
+  id: Id,
+  x: z.number().min(0).max(100),
+  y: z.number().min(0).max(100),
+  de: z.string().min(1),                    // the word without its article: "Tafel"
+  article: z.enum(['der', 'die', 'das']).optional(),
+  en: z.string().min(1),
+});
+
 const base = { id: Id, title: z.string() };
 export const Step = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('cast') }),
@@ -88,6 +118,17 @@ export const Step = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('walkthrough'), goal: z.string(), moves: z.array(WalkMove).min(5).max(12), board: Board.optional(),
              finish: z.object({ de: z.string(), who: CharId.default('narrator') }) }),
   z.object({ ...base, type: z.literal('quiz'), questions: z.array(Question).min(4).max(10) }),
+  // Hören or Lesen, exam style: a source and 1 to 8 questions on one screen, so the text stays in view while answering.
+  z.object({ ...base, type: z.literal('exercise'), skill: z.enum(['hoeren', 'lesen']), part: z.string().optional(), intro: z.string().optional(),
+             source: ExerciseSource, questions: z.array(ExerciseQuestion).min(1).max(8) }),
+  // Schreiben, Sprechen or Bild beschreiben: the task, its points and useful words, an optional photo with hotspots, and a model
+  // answer revealed on request. Self-checked: what the learner writes stays in the browser and is never scored or saved.
+  z.object({ ...base, type: z.literal('yourTurn'), skill: z.enum(['schreiben', 'sprechen', 'bild']), part: z.string().optional(),
+             task: z.string().min(1), points: z.array(z.string()).default([]), words: z.array(z.string()).default([]),
+             picture: z.object({ id: Id, spots: z.array(Hotspot).min(1).max(9) }).optional(),
+             wordTarget: z.object({ min: z.number().int().min(1), max: z.number().int().min(1) }).optional(),
+             model: z.object({ who: CharId.default('narrator'), lines: z.array(z.object({ de: z.string().min(1), en: z.string().optional() })).min(1) }),
+             tip: z.string().optional() }),
 ]);
 
 export const Lesson = z.object({
@@ -110,3 +151,6 @@ export const Lesson = z.object({
 export type Lesson = z.infer<typeof Lesson>;
 export type Step = z.infer<typeof Step>;
 export type Line = z.infer<typeof Line>;
+export type ExerciseQuestion = z.infer<typeof ExerciseQuestion>;
+export type ExerciseSource = z.infer<typeof ExerciseSource>;
+export type Hotspot = z.infer<typeof Hotspot>;

@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { allQuestions } from "@/lib/content/player-reducer";
 import { isCorrect, type Given } from "@/lib/content/check-answer";
+import { allExerciseQuestions } from "@/lib/content/exercise";
 import type { Lesson } from "@/lib/content/schema";
 
 /** The longest typed answer we accept (the longest accepted answers in the course are under 100 characters). */
@@ -16,14 +17,17 @@ export const GivenSchema = z.discriminatedUnion("kind", [
 /** An answer as stored in `lesson_progress.answers`: what was given and whether the server found it right. */
 export type StoredAnswer = Given & { correct: boolean };
 
-/** Looks a question up in the lesson and checks the answer. Returns null when the question is not in the lesson. */
+/** Every question that can be answered and saved: the quiz first, then the Hören and Lesen exercises (which are never scored). */
+const answerableQuestions = (lesson: Lesson) => [...allQuestions(lesson), ...allExerciseQuestions(lesson)];
+
+/** Looks a question up in the lesson (quiz or exercise) and checks the answer. Returns null when the question is not in the lesson. */
 export function checkStoredAnswer(lesson: Lesson, questionId: string, given: Given): StoredAnswer | null {
-  const question = allQuestions(lesson).find((q) => q.id === questionId);
+  const question = answerableQuestions(lesson).find((q) => q.id === questionId);
   if (!question) return null;
   return { ...given, correct: isCorrect(question, given) };
 }
 
-/** The score from the stored answers: how many of the lesson's quiz questions are marked right. Unknown ids are ignored. */
+/** The score from the stored answers: how many of the lesson's quiz questions are marked right. Exercise answers and unknown ids are ignored. */
 export function scoreFromStored(lesson: Lesson, answers: Record<string, { correct?: boolean } | undefined>): number {
   return allQuestions(lesson).filter((q) => answers[q.id]?.correct === true).length;
 }
@@ -31,7 +35,7 @@ export function scoreFromStored(lesson: Lesson, answers: Record<string, { correc
 /** Turns the stored answers back into what the player keeps in its state, dropping anything that is not in the lesson. */
 export function answersForPlayer(lesson: Lesson, stored: Record<string, unknown>): Record<string, Given> {
   const result: Record<string, Given> = {};
-  for (const question of allQuestions(lesson)) {
+  for (const question of answerableQuestions(lesson)) {
     const parsed = GivenSchema.safeParse(stored[question.id]);
     if (parsed.success) result[question.id] = parsed.data;
   }

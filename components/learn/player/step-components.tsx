@@ -3,12 +3,14 @@ import type { Step } from "@/lib/content/schema";
 import type { StepProps } from "./player-types";
 import { CastStep } from "./steps/CastStep";
 import { DialogueStep } from "./steps/DialogueStep";
+import { ExerciseStep } from "./steps/ExerciseStep";
 import { ExploreStep } from "./steps/ExploreStep";
 import { FactStep } from "./steps/FactStep";
 import { FlipCardsStep } from "./steps/FlipCardsStep";
 import { MistakesStep } from "./steps/MistakesStep";
 import { QuizStep } from "./steps/QuizStep";
 import { WalkthroughStep } from "./steps/WalkthroughStep";
+import { YourTurnStep } from "./steps/YourTurnStep";
 
 // Adding a step type to the schema without a component is a type error.
 export const STEP_COMPONENTS: { [K in Step["type"]]: ComponentType<StepProps<K>> } = {
@@ -20,4 +22,6 @@ export const STEP_COMPONENTS: { [K in Step["type"]]: ComponentType<StepProps<K>>
   fact: FactStep,
   quiz: QuizStep,
   walkthrough: WalkthroughStep,
+  exercise: ExerciseStep,
+  yourTurn: YourTurnStep,
 };

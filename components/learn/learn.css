@@ -75,6 +75,49 @@
   --av-bg-ozturk: #f0ddcb;
   --av-bg-lena: #fbdde8;
   --av-bg-sophie: #d9eeee;
+  /* the A2 cast */
+  --av-gold: #d9a63a;
+  --av-bindi: #c2362f;
+  --av-hair-grey: #c9c3bb;
+  --av-skin-priya: #c98d64;
+  --av-hair-priya: #1e1513;
+  --av-top-priya: #3f9a93;
+  --av-top-priya-2: #f4eee2;
+  --av-bg-priya: #d8efe9;
+  --av-skin-brandt: #efc6a8;
+  --av-hair-brandt: #bdb8b1;
+  --av-hair-brandt-2: #8f8a84;
+  --av-top-brandt: #6b819c;
+  --av-bg-brandt: #e1e7f0;
+  --av-skin-carlos: #b77c55;
+  --av-hair-carlos: #231613;
+  --av-top-carlos: #e0663f;
+  --av-top-carlos-2: #c4512e;
+  --av-bg-carlos: #fbe2d2;
+  --av-skin-aylin: #dba57d;
+  --av-hair-aylin: #2e1d17;
+  --av-top-aylin: #8a4f7d;
+  --av-bg-aylin: #efe0ec;
+  --av-skin-amma: #b47853;
+  --av-hair-amma: #261a16;
+  --av-top-amma: #d9768c;
+  --av-top-amma-2: #f1d9c2;
+  --av-bg-amma: #f9e4e2;
+  --av-skin-stefan: #efc3a2;
+  --av-hair-stefan: #6b4a32;
+  --av-top-stefan: #9dbfe0;
+  --av-top-stefan-2: #7da3c9;
+  --av-bg-stefan: #e2edf6;
+  --av-skin-ute: #f0cbb0;
+  --av-hair-ute: #d8d4ce;
+  --av-top-ute: #4f9a6a;
+  --av-top-ute-2: #3e8058;
+  --av-bg-ute: #e1f0e3;
+  --av-skin-kowalski: #f1cbaf;
+  --av-hair-kowalski: #7b3f26;
+  --av-top-kowalski: #3d4a69;
+  --av-top-kowalski-2: #323e5a;
+  --av-bg-kowalski: #e4e3ef;
 
   --av-skin-x0: #f0c2a0;
   --av-hair-x0: #5a3b2a;
@@ -117,6 +160,14 @@
   --av-bg-ozturk: #4a382b;
   --av-bg-lena: #4d2f3b;
   --av-bg-sophie: #25413f;
+  --av-bg-priya: #20403b;
+  --av-bg-brandt: #2c3747;
+  --av-bg-carlos: #4a3026;
+  --av-bg-aylin: #3d2c3a;
+  --av-bg-amma: #4a2e30;
+  --av-bg-stefan: #2a3a4a;
+  --av-bg-ute: #274030;
+  --av-bg-kowalski: #33324a;
   --bd-wood: #8a7452;
   --bd-wood-2: #6f5b3f;
   --bd-metal: #6c737a;
@@ -150,6 +201,13 @@
 .lb-scene[data-scene="gym"]          { --bd-wall: #e4e8ee; --bd-floor: #8f9298; }
 .lb-scene[data-scene="post-office"]  { --bd-wall: #f1ecdc; --bd-floor: #cfc7b3; }
 .lb-scene[data-scene="station"]      { --bd-wall: #dfe3e6; --bd-floor: #b9babb; }
+.lb-scene[data-scene="classroom"]    { --bd-wall: #eef0e8; --bd-floor: #c9cdc4; }
+.lb-scene[data-scene="living-room"]  { --bd-wall: #f3e9dc; --bd-floor: #c9a77c; }
+.lb-scene[data-scene="christmas-market"] { --bd-wall: #e8d9c0; --bd-floor: #b8b2a8; }
+.lb-scene[data-scene="hairdresser"]  { --bd-wall: #f1e6e8; --bd-floor: #d8d2cc; }
+.lb-scene[data-scene="amt"]          { --bd-wall: #e8e8e2; --bd-floor: #c6c3b8; }
+.lb-scene[data-scene="seaside"]      { --bd-wall: #ece6d8; --bd-floor: #ead9b0; }
+.lb-scene[data-scene="hospital"]     { --bd-wall: #eef3f2; --bd-floor: #d4dbd8; }
 .dark .lb-scene[data-scene="kitchen"]   { --bd-wall: #cdbf9c; --bd-floor: #a89774; }
 .dark .lb-scene[data-scene="stairwell"] { --bd-wall: #bfb8aa; --bd-floor: #968d7e; }
 .dark .lb-scene[data-scene="office"]    { --bd-wall: #b3bcc1; --bd-floor: #968f84; }
@@ -169,6 +227,13 @@
 .dark .lb-scene[data-scene="gym"]          { --bd-wall: #b0b6c0; --bd-floor: #62656b; }
 .dark .lb-scene[data-scene="post-office"]  { --bd-wall: #c1b99f; --bd-floor: #968e7a; }
 .dark .lb-scene[data-scene="station"]      { --bd-wall: #b0b5b9; --bd-floor: #85868a; }
+.dark .lb-scene[data-scene="classroom"]    { --bd-wall: #bcbfb5; --bd-floor: #96998f; }
+.dark .lb-scene[data-scene="living-room"]  { --bd-wall: #c6baa9; --bd-floor: #94795a; }
+.dark .lb-scene[data-scene="christmas-market"] { --bd-wall: #b5a790; --bd-floor: #87827a; }
+.dark .lb-scene[data-scene="hairdresser"]  { --bd-wall: #c2b6b8; --bd-floor: #a39d97; }
+.dark .lb-scene[data-scene="amt"]          { --bd-wall: #b8b8b1; --bd-floor: #95928a; }
+.dark .lb-scene[data-scene="seaside"]      { --bd-wall: #bab4a6; --bd-floor: #b3a37f; }
+.dark .lb-scene[data-scene="hospital"]     { --bd-wall: #bcc3c1; --bd-floor: #a0a8a4; }
 
 .lb-scene[data-time="morning"] { --bd-sky: #cde5f2; --bd-sun: #f5b93a; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: -16px; --bd-sun-y: 12px; --bd-tint: #ffe2b0; --bd-tint-o: 0.12; --bd-lamp-o: 0; }
 .lb-scene[data-time="day"]     { --bd-sky: #bfe0f5; --bd-sun: #f7c948; --bd-sun-o: 1; --bd-moon-o: 0; --bd-sun-x: 0px;   --bd-sun-y: -10px; --bd-tint: #ffffff; --bd-tint-o: 0; --bd-lamp-o: 0; }

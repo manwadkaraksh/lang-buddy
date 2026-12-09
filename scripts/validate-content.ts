@@ -92,6 +92,7 @@ for (const level of LEVEL_IDS) {
   moduleCount += course?.modules.length ?? 0;
   characterCount += cast?.characters.length ?? 0;
   if (course && course.id !== level) fail(courseFile, "id", `must be "${level}", the name of its folder`);
+  if (cast && !castIds.has(cast.lead)) fail(castFile, "lead", `"${cast.lead}" is not in this level's cast`);
   course?.modules.forEach((module, m) => {
     if (levelOf(module.id) !== level) fail(courseFile, `modules[${m}].id`, `"${module.id}" must start with "${level}-"`);
   });

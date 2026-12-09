@@ -3,9 +3,9 @@ import { Board } from './board-schema';
 
 // Stable ids: never renamed once live. Progress, audio and saved words depend on them.
 const Id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
-export const CharId = z.enum(['maya', 'jonas', 'schulz', 'ozturk', 'lena', 'sophie', 'extra', 'narrator']);
+export const CharId = z.enum(['maya', 'jonas', 'schulz', 'ozturk', 'lena', 'sophie', 'priya', 'brandt', 'carlos', 'aylin', 'amma', 'stefan', 'ute', 'kowalski', 'extra', 'narrator']);
 export const Mood = z.enum(['neutral', 'happy', 'confused', 'surprised']);
-export const Scene = z.enum(['kitchen', 'stairwell', 'spaeti', 'office', 'street', 'ubahn', 'bakery', 'cafe', 'waiting-room', 'park', 'gasthaus', 'flea-market', 'bedroom', 'supermarket', 'department-store', 'taxi', 'pharmacy', 'gym', 'post-office', 'station']);
+export const Scene = z.enum(['kitchen', 'stairwell', 'spaeti', 'office', 'street', 'ubahn', 'bakery', 'cafe', 'waiting-room', 'park', 'gasthaus', 'flea-market', 'bedroom', 'supermarket', 'department-store', 'taxi', 'pharmacy', 'gym', 'post-office', 'station', 'classroom', 'living-room', 'christmas-market', 'hairdresser', 'amt', 'seaside', 'hospital']);
 export const TimeOfDay = z.enum(['morning', 'day', 'evening', 'night']);
 
 export const Line = z.object({

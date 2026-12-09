@@ -4,7 +4,8 @@ import { Line } from "./schema";
 // Companion to schema.ts: the shapes of cast.json and course.json (lessons live in schema.ts).
 const Id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
 
-export const CastCharId = z.enum(["maya", "jonas", "schulz", "ozturk", "lena", "sophie"]);
+// The A1 cast, then the eight who join in A2. One list for every level: a level's cast.json says who is in it.
+export const CastCharId = z.enum(["maya", "jonas", "schulz", "ozturk", "lena", "sophie", "priya", "brandt", "carlos", "aylin", "amma", "stefan", "ute", "kowalski"]);
 
 export const Character = z.object({
   id: CastCharId,
@@ -17,6 +18,8 @@ export const Character = z.object({
 });
 
 export const Cast = z.object({
+  // The learner's stand-in in this level's story (Maya in A1, Priya in A2): their bubbles sit on the right, and they mark the next lesson on the course map.
+  lead: CastCharId,
   characters: z.array(Character).min(1),
 });
 

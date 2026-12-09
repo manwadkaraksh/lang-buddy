@@ -1,6 +1,6 @@
 import { CourseView } from "@/components/learn/course/CourseView";
 import { PageContainer } from "@/components/PageContainer";
-import { getCourse, getLesson } from "@/lib/content/load";
+import { getCast, getCourse, getLesson } from "@/lib/content/load";
 import { buildCourseView } from "@/lib/learn/course-view";
 import { levelOptions, resolveLevel } from "@/lib/learn/learner-level";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
@@ -13,7 +13,7 @@ export default async function Page() {
   const { profile } = await requireProfile();
   const progress = await getLessonProgress(await createClient());
   const levelId = resolveLevel(profile?.level);
-  const course = buildCourseView(getCourse(levelId), getLesson, progress);
+  const course = buildCourseView(getCourse(levelId), getLesson, progress, getCast(levelId).lead);
   const levels = levelOptions(progress);
   const level = levels.find((option) => option.id === levelId) ?? levels[0];
   return (

@@ -64,7 +64,7 @@ export function CourseView({ course, level, levels }: { course: CourseViewData; 
       <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-[minmax(0,1fr)_20rem] min-[1300px]:grid-cols-[17rem_minmax(0,1fr)_21rem] min-[1300px]:gap-5">
         <ModuleDropdown modules={course.modules} current={current} onChoose={chooseModule} />
         <ModuleList modules={course.modules} currentId={current.id} onChoose={chooseModule} />
-        <ModulePanel module={current} nextLessonId={course.nextLessonId} selectedId={lesson?.id ?? CHECKPOINT_ID} onSelect={setSelectedId} showDone={showDone} onToggleDone={() => setShowDone((open) => !open)} />
+        <ModulePanel module={current} lead={course.lead} nextLessonId={course.nextLessonId} selectedId={lesson?.id ?? CHECKPOINT_ID} onSelect={setSelectedId} showDone={showDone} onToggleDone={() => setShowDone((open) => !open)} />
         <aside className="hidden lg:sticky lg:top-6 lg:block">{lesson ? <LessonCard lesson={lesson} isNext={lesson.id === course.nextLessonId} /> : <CheckpointCard module={current} />}</aside>
       </div>
 

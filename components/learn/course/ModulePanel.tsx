@@ -4,6 +4,7 @@ import { Avatar } from "@/components/learn/Avatar";
 import { German } from "@/components/learn/German";
 import { Button } from "@/components/ui/button";
 import { FOCUS_RING, LABEL } from "@/components/learn/styles";
+import type { AvatarWho } from "@/components/learn/avatar/avatar-types";
 import type { LessonView, ModuleView } from "@/lib/learn/course-view";
 import { cn } from "@/lib/utils";
 import { checkpointTitle, foldableLessons, lessonLabel, moduleCounts } from "./course-helpers";
@@ -40,6 +41,7 @@ function Node({ lesson, isNext }: { lesson: LessonView | null; isNext: boolean }
 /** The chosen module: its numbers, its description and the winding path of its lessons ending in the checkpoint. */
 export function ModulePanel({
   module,
+  lead,
   nextLessonId,
   selectedId,
   onSelect,
@@ -47,6 +49,7 @@ export function ModulePanel({
   onToggleDone,
 }: {
   module: ModuleView;
+  lead: AvatarWho;
   nextLessonId: string | null;
   selectedId: string | null;
   onSelect: (id: string) => void;
@@ -162,7 +165,7 @@ export function ModulePanel({
                     )}
                   </span>
                 </span>
-                {isNext && <Avatar who="maya" mood="happy" size={32} decorative className="hidden shrink-0 sm:block" />}
+                {isNext && <Avatar who={lead} mood="happy" size={32} decorative className="hidden shrink-0 sm:block" />}
               </button>
             </li>
           );

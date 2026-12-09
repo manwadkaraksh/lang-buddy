@@ -10,10 +10,13 @@ export const MIN_AVATAR_SIZE = 24;
 export const MAX_AVATAR_SIZE = 400;
 
 // Spreads the idle bob and blink, so a group of avatars never moves in step.
-const PHASE: Record<AvatarWho, number> = { maya: 0, jonas: 0.9, schulz: 1.7, ozturk: 2.4, lena: 3.1, sophie: 3.8 };
+const PHASE: Record<AvatarWho, number> = {
+  maya: 0, jonas: 0.9, schulz: 1.7, ozturk: 2.4, lena: 3.1, sophie: 3.8,
+  priya: 0.3, brandt: 1.2, carlos: 2, aylin: 2.7, amma: 3.4, stefan: 0.6, ute: 1.5, kowalski: 2.2,
+};
 
 /**
- * One of the five characters as a round SVG avatar. Each has their own head, hair, skin and clothes; all share the
+ * One of the cast (A1 and A2) as a round SVG avatar. Each has their own head, hair, skin and clothes; all share the
  * same eyes, mouths and eyebrows, which change with `mood`. With `motion` on, it bobs and blinks, and plays a short
  * reaction when the mood changes (happy hops, surprised pops, confused tilts); `reactionDelay` (seconds) times that
  * reaction to when the character speaks. `decorative` hides it from screen readers where the name is printed beside it.

@@ -70,7 +70,7 @@ describe("Backdrop", () => {
   });
 
   it("has artwork for every scene", () => {
-    expect(BUILT_SCENES).toEqual(["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market", "ubahn", "bedroom", "supermarket", "department-store", "taxi", "pharmacy", "gym", "post-office", "station"]);
+    expect(BUILT_SCENES).toEqual(["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market", "ubahn", "bedroom", "supermarket", "department-store", "taxi", "pharmacy", "gym", "post-office", "station", "classroom", "living-room", "christmas-market", "hairdresser", "amt", "seaside", "hospital"]);
   });
 
   it.each(Scene.options.flatMap((scene) => TimeOfDay.options.map((time) => [scene, time] as const)))("renders %s at %s", (scene, time) => {

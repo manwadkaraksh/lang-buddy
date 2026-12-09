@@ -1,12 +1,34 @@
 {
+  "lead": "priya",
   "characters": [
+    {
+      "id": "priya",
+      "name": "Priya",
+      "role": "You, basically",
+      "bio": "A software tester from Pune, new in Berlin with A1 German. Brave, practical and a little formal at first.",
+      "howTheyTalk": "Learning. Translates from English word for word, like you might, and gets better every month.",
+      "sample": {
+        "id": "a2-cast.priya.sample",
+        "who": "priya",
+        "mood": "happy",
+        "de": "Hallo! Ich bin Priya und komme aus Pune.",
+        "en": "Hello! I'm Priya and I'm from Pune."
+      },
+      "introducedIn": "a2-00"
+    },
     {
       "id": "jonas",
       "name": "Jonas",
       "role": "Her flatmate",
       "bio": "Priya's flatmate, from Hamburg. A sound technician who has lived in the flat for years.",
       "howTheyTalk": "Very casual: Moin, Na?, Komm rein! Says du to everyone.",
-      "sample": { "id": "a2-cast.jonas.sample", "who": "jonas", "mood": "happy", "de": "Moin! Komm rein!", "en": "Hi! Come in!" },
+      "sample": {
+        "id": "a2-cast.jonas.sample",
+        "who": "jonas",
+        "mood": "happy",
+        "de": "Moin! Komm rein!",
+        "en": "Hi! Come in!"
+      },
       "introducedIn": "a2-00"
     },
     {
@@ -15,7 +37,13 @@
       "role": "The neighbour downstairs",
       "bio": "The retired neighbour who lives directly below the flat and knows every house rule.",
       "howTheyTalk": "Polite and formal, always Sie.",
-      "sample": { "id": "a2-cast.schulz.sample", "who": "schulz", "mood": "neutral", "de": "Wenn Sie etwas brauchen, klingeln Sie einfach.", "en": "If you need anything, just ring." },
+      "sample": {
+        "id": "a2-cast.schulz.sample",
+        "who": "schulz",
+        "mood": "neutral",
+        "de": "Wenn Sie etwas brauchen, klingeln Sie einfach.",
+        "en": "If you need anything, just ring."
+      },
       "introducedIn": "a2-00"
     },
     {
@@ -24,7 +52,13 @@
       "role": "Runs the Späti",
       "bio": "Runs the Späti, the small corner shop on the street, and knows everyone.",
       "howTheyTalk": "Warm and chatty, calls everyone Chef or Chefin.",
-      "sample": { "id": "a2-cast.ozturk.sample", "who": "ozturk", "mood": "happy", "de": "Willkommen im Kiez, Chefin!", "en": "Welcome to the neighbourhood, boss!" },
+      "sample": {
+        "id": "a2-cast.ozturk.sample",
+        "who": "ozturk",
+        "mood": "happy",
+        "de": "Willkommen im Kiez, Chefin!",
+        "en": "Welcome to the neighbourhood, boss!"
+      },
       "introducedIn": "a2-00"
     },
     {
@@ -33,7 +67,13 @@
       "role": "Her work buddy",
       "bio": "A designer from Leeds at Priya's company. She lived in Priya's room before her and learned German in Berlin herself.",
       "howTheyTalk": "Friendly and calm, with tips from her own mistakes.",
-      "sample": { "id": "a2-cast.maya.sample", "who": "maya", "mood": "happy", "de": "Den Fehler habe ich auch gemacht.", "en": "I made that mistake too." },
+      "sample": {
+        "id": "a2-cast.maya.sample",
+        "who": "maya",
+        "mood": "happy",
+        "de": "Den Fehler habe ich auch gemacht.",
+        "en": "I made that mistake too."
+      },
       "introducedIn": "a2-00"
     },
     {
@@ -42,8 +82,119 @@
       "role": "Her colleague",
       "bio": "A colleague from Munich who loves explaining rules.",
       "howTheyTalk": "Servus! Explains grammar with passion, a little bossy.",
-      "sample": { "id": "a2-cast.lena.sample", "who": "lena", "mood": "happy", "de": "Servus! Die Regel ist ganz einfach.", "en": "Hi! The rule is really simple." },
+      "sample": {
+        "id": "a2-cast.lena.sample",
+        "who": "lena",
+        "mood": "happy",
+        "de": "Servus! Die Regel ist ganz einfach.",
+        "en": "Hi! The rule is really simple."
+      },
       "introducedIn": "a2-00"
+    },
+    {
+      "id": "brandt",
+      "name": "Herr Brandt",
+      "role": "Her German teacher",
+      "bio": "Teaches the A2 evening class at the Volkshochschule, the adult education centre, in room 2.14.",
+      "howTheyTalk": "Patient, uses Sie with his students and explains grammar out loud.",
+      "sample": {
+        "id": "a2-cast.brandt.sample",
+        "who": "brandt",
+        "mood": "happy",
+        "de": "Guten Abend! Bitte setzen Sie sich.",
+        "en": "Good evening! Please sit down."
+      },
+      "introducedIn": "a2-01"
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos",
+      "role": "Her classmate",
+      "bio": "A chef from Brazil who works in a Berlin restaurant. Cheerful, loud and always a little late.",
+      "howTheyTalk": "Says du to everyone and adds one Portuguese word: Olá!, Perfeito!",
+      "sample": {
+        "id": "a2-cast.carlos.sample",
+        "who": "carlos",
+        "mood": "surprised",
+        "de": "Olá! Bin ich zu spät?",
+        "en": "Hello! Am I late?"
+      },
+      "introducedIn": "a2-01"
+    },
+    {
+      "id": "aylin",
+      "name": "Aylin",
+      "role": "Her classmate",
+      "bio": "Grew up in Turkey and works as a nurse in a Berlin hospital. Calm and precise.",
+      "howTheyTalk": "Says du, and corrects everyone kindly.",
+      "sample": {
+        "id": "a2-cast.aylin.sample",
+        "who": "aylin",
+        "mood": "neutral",
+        "de": "Fast richtig! Das Verb steht am Ende.",
+        "en": "Almost right! The verb goes at the end."
+      },
+      "introducedIn": "a2-01"
+    },
+    {
+      "id": "amma",
+      "name": "Amma",
+      "role": "Her mother",
+      "bio": "Priya's mother in Pune, on video calls. Warm, curious and very proud. Amma means mother in many Indian languages.",
+      "howTheyTalk": "Short German sentences, and English when she gets stuck.",
+      "sample": {
+        "id": "a2-cast.amma.sample",
+        "who": "amma",
+        "mood": "happy",
+        "de": "Hallo, mein Kind! Wie geht es dir?",
+        "en": "Hello, my child! How are you?"
+      },
+      "introducedIn": "a2-02"
+    },
+    {
+      "id": "stefan",
+      "name": "Stefan",
+      "role": "Her team lead",
+      "bio": "Priya's team lead at work. Direct and honest.",
+      "howTheyTalk": "Du with everyone, and feedback in very few words.",
+      "sample": {
+        "id": "a2-cast.stefan.sample",
+        "who": "stefan",
+        "mood": "neutral",
+        "de": "Gut. Nächster Punkt.",
+        "en": "Good. Next point."
+      },
+      "introducedIn": "a2-03"
+    },
+    {
+      "id": "ute",
+      "name": "Ute",
+      "role": "Badminton club chair",
+      "bio": "Runs the neighbourhood badminton club. From a village in Swabia, in the south-west of Germany.",
+      "howTheyTalk": "Grüß Gott! Speaks Swabian: ned for nicht, a bissle for ein bisschen.",
+      "sample": {
+        "id": "a2-cast.ute.sample",
+        "who": "ute",
+        "mood": "happy",
+        "de": "Grüß Gott! Spielst du a bissle Badminton?",
+        "en": "Hello! Do you play a little badminton?"
+      },
+      "introducedIn": "a2-13"
+    },
+    {
+      "id": "kowalski",
+      "name": "Frau Kowalski",
+      "role": "The property manager",
+      "bio": "Works for the Hausverwaltung, the company that looks after the building.",
+      "howTheyTalk": "Always Sie, and even her friendly emails sound like an official letter.",
+      "sample": {
+        "id": "a2-cast.kowalski.sample",
+        "who": "kowalski",
+        "mood": "neutral",
+        "de": "Vielen Dank für Ihre Nachricht.",
+        "en": "Thank you for your message."
+      },
+      "introducedIn": "a2-e1"
     }
   ]
 }

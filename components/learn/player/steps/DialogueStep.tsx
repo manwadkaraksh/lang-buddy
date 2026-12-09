@@ -123,7 +123,7 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
               key={line.id}
               line={line}
               speaker={speakerLabel(line)}
-              side={line.who === "maya" ? "right" : "left"}
+              side={line.who === ctx.cast.lead ? "right" : "left"}
               showEnglish={state.showEnglish}
               className="lb-bubble"
               style={{ "--i": i } as React.CSSProperties}

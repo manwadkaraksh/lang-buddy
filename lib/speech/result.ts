@@ -19,7 +19,7 @@ export type SpeechResult = {
 };
 
 /** The story's names are scored but never shown as mistakes: a German voice says "Maya" differently from an English speaker. */
-export const NAMES = new Set(["maya", "jonas", "lena", "sophie", "schulz", "öztürk", "brooks", "ali"]);
+export const NAMES = new Set(["maya", "jonas", "lena", "sophie", "schulz", "öztürk", "brooks", "ali", "priya", "nair", "brandt", "carlos", "aylin", "amma", "stefan", "krüger", "ute", "maier", "kowalski"]);
 
 type AzureWord = { Word?: string; AccuracyScore?: number; ErrorType?: string };
 type AzureBest = { Display?: string; Lexical?: string; AccuracyScore?: number; FluencyScore?: number; CompletenessScore?: number; PronScore?: number; Words?: AzureWord[] };

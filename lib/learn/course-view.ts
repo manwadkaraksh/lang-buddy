@@ -46,6 +46,8 @@ export type ModuleView = {
 
 export type CourseView = {
   level: string;
+  /** The story's lead (Maya, Priya), who marks the next lesson. */
+  lead: AvatarWho;
   title: string;
   completed: number;
   total: number;
@@ -57,7 +59,7 @@ export type CourseView = {
 const WORD_CHIPS = 7;
 
 /** Builds what the course map screen needs from the course, the lessons and the learner's progress rows. */
-export function buildCourseView(course: Course, getLesson: (id: string) => Lesson | null, progress: LessonProgress[]): CourseView {
+export function buildCourseView(course: Course, getLesson: (id: string) => Lesson | null, progress: LessonProgress[], lead: AvatarWho = "maya"): CourseView {
   const path = buildCoursePath(course, progress);
   const lessonOf = new Map<string, Lesson>();
   for (const entry of path.lessons) {
@@ -111,5 +113,5 @@ export function buildCourseView(course: Course, getLesson: (id: string) => Lesso
     }),
   }));
 
-  return { level: course.level, title: course.title, completed: path.completed, total: path.total, modules, nextLessonId: path.next?.lessonId ?? null };
+  return { level: course.level, lead, title: course.title, completed: path.completed, total: path.total, modules, nextLessonId: path.next?.lessonId ?? null };
 }

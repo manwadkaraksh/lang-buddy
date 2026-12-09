@@ -7,9 +7,9 @@ export type AvatarWho = z.infer<typeof CastCharId>;
 
 export const EXTRA_LOOK_COUNT = 4;
 export const MOODS: Mood[] = ["neutral", "happy", "confused", "surprised"];
-export const AVATAR_WHO: AvatarWho[] = ["maya", "jonas", "schulz", "ozturk", "lena", "sophie"];
+export const AVATAR_WHO: AvatarWho[] = ["maya", "jonas", "schulz", "ozturk", "lena", "sophie", "priya", "brandt", "carlos", "aylin", "amma", "stefan", "ute", "kowalski"];
 
-/** True for the five cast members; the narrator has no avatar. */
+/** True for a cast member (A1 or A2); the narrator has no avatar. */
 export function isAvatarWho(who: string): who is AvatarWho {
   return (AVATAR_WHO as string[]).includes(who);
 }

@@ -21,6 +21,13 @@ import { TaxiScene } from "./TaxiScene";
 import { SupermarketScene } from "./SupermarketScene";
 import { StairwellScene } from "./StairwellScene";
 import { WaitingRoomScene } from "./WaitingRoomScene";
+import { AmtScene } from "./AmtScene";
+import { ChristmasMarketScene } from "./ChristmasMarketScene";
+import { ClassroomScene } from "./ClassroomScene";
+import { HairdresserScene } from "./HairdresserScene";
+import { HospitalScene } from "./HospitalScene";
+import { LivingRoomScene } from "./LivingRoomScene";
+import { SeasideScene } from "./SeasideScene";
 
 export type SceneName = z.infer<typeof Scene>;
 
@@ -47,6 +54,13 @@ export const SCENE_COMPONENTS: Record<SceneName, ComponentType> = {
   gym: GymScene,
   "post-office": PostOfficeScene,
   station: StationScene,
+  classroom: ClassroomScene,
+  "living-room": LivingRoomScene,
+  "christmas-market": ChristmasMarketScene,
+  hairdresser: HairdresserScene,
+  amt: AmtScene,
+  seaside: SeasideScene,
+  hospital: HospitalScene,
 };
 
 /** How each scene is written for people (German places keep their real spelling; the ids stay ASCII). Used on /dev/visuals. */
@@ -71,6 +85,13 @@ export const SCENE_LABELS: Record<SceneName, string> = {
   gym: "Gym",
   "post-office": "Post office",
   station: "Station",
+  classroom: "Classroom",
+  "living-room": "Living room",
+  "christmas-market": "Christmas market",
+  hairdresser: "Hairdresser",
+  amt: "Government office",
+  seaside: "Seaside",
+  hospital: "Hospital",
 };
 
 /** Where a scene is set. Indoors (enclosed, with or without windows) night comes through the window and the lights, and the room stays readable; outdoors (and open-sided places like the platform) the whole scene darkens. */
@@ -95,7 +116,14 @@ export const SCENE_SETTING: Record<SceneName, "indoor" | "outdoor"> = {
   gym: "indoor",
   "post-office": "indoor",
   station: "outdoor",
+  classroom: "indoor",
+  "living-room": "indoor",
+  "christmas-market": "outdoor",
+  hairdresser: "indoor",
+  amt: "indoor",
+  seaside: "outdoor",
+  hospital: "indoor",
 };
 
 /** The scenes that have their own artwork, for /dev/visuals. */
-export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market", "ubahn", "bedroom", "supermarket", "department-store", "taxi", "pharmacy", "gym", "post-office", "station"];
+export const BUILT_SCENES: SceneName[] = ["kitchen", "stairwell", "office", "spaeti", "park", "waiting-room", "cafe", "street", "bakery", "gasthaus", "flea-market", "ubahn", "bedroom", "supermarket", "department-store", "taxi", "pharmacy", "gym", "post-office", "station", "classroom", "living-room", "christmas-market", "hairdresser", "amt", "seaside", "hospital"];

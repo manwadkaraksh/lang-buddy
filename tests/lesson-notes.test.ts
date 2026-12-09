@@ -20,6 +20,7 @@ const asNote = (seed: (typeof notes)[number], index: number): Note => ({
   exceptions: seed.exceptions,
   topic: seed.topic,
   tags: seed.tags,
+  written: [],
   lessonKey: seed.lessonId ?? null,
   lessonNumber: seed.lessonId ? seed.lessonId.replace(/^a1-/, "").replace(/^0/, "").toUpperCase() : null,
   moduleNumber: seed.lessonId ? getCourse().modules.findIndex((m) => m.lessonIds.includes(seed.lessonId as string)) + 1 : null,

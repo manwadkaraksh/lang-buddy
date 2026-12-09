@@ -9,11 +9,14 @@ import { NoteBody } from "@/components/NoteBody";
 import { NoteModal, NoteModalTitle } from "@/components/NoteModal";
 import { NoteTypeTag } from "@/components/NoteTypeTag";
 import { TappableText } from "@/components/TappableText";
+import { WrittenText } from "@/components/learn/WrittenText";
 import { Button } from "@/components/ui/button";
 import { formatNoteDate, lessonTag, readMinutes, topicLabel } from "@/lib/notes/browse";
 import { isNoteQuizzable } from "@/lib/quiz/note-questions";
+import { castName, leadOf } from "@/lib/content/cast-names";
 import type { Note } from "@/lib/notes/types";
 import { cn } from "@/lib/utils";
+import { useState } from "react";
 
 /**
  * An open note: a fixed header (type, topic, date, reading time, close), the full note in a scrolling body, and a
@@ -117,6 +120,8 @@ export function NoteDialog({
           </div>
         )}
 
+        {note.written.length > 0 && <ExamTexts note={note} />}
+
         {note.examples.length > 0 && (
           <section aria-label="Examples" className="space-y-1">
             <h3 className="text-label uppercase text-ink-2">Examples</h3>
@@ -158,5 +163,29 @@ function NoteExample({ german, english, lessonId }: { german: string; english?: 
       </div>
       <SayItPanel sayIt={sayIt} text={german} />
     </li>
+  );
+}
+
+/**
+ * The lesson's email, letter, text messages or form in its real shape, to revise for the exam's writing part. English is
+ * hidden at first, so the learner can test their reading; Listen reads each text in the writer's voice.
+ */
+function ExamTexts({ note }: { note: Note }) {
+  const [showEnglish, setShowEnglish] = useState(false);
+  return (
+    <section aria-labelledby={`${note.id}-texts`} className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-x-4">
+        <h3 id={`${note.id}-texts`} className="text-label uppercase text-ink-2">
+          The text from the lesson
+        </h3>
+        <label className="flex min-h-11 cursor-pointer items-center gap-2 text-sm font-semibold">
+          <input type="checkbox" checked={showEnglish} onChange={() => setShowEnglish((value) => !value)} className="size-5 accent-brand" />
+          Show English
+        </label>
+      </div>
+      {note.written.map((written, index) => (
+        <WrittenText key={index} written={written} showEnglish={showEnglish} nameOf={castName} lead={leadOf(note.lessonKey)} canListen />
+      ))}
+    </section>
   );
 }

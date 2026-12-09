@@ -25,6 +25,7 @@ const note = (overrides: Partial<Note> = {}): Note => ({
   exceptions: "Nouns add -n.",
   topic: "Cases",
   tags: [],
+  written: [],
   lessonKey: null,
   lessonNumber: null,
   moduleNumber: null,

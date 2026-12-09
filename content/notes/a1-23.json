@@ -6,10 +6,11 @@
   "tags": [
     "time",
     "halb",
-    "punctuality"
+    "punctuality",
+    "exam writing"
   ],
   "rule": "halb looks forward to the next hour: halb acht is 7:30, not 8:30. Viertel nach is quarter past and Viertel vor is quarter to.",
-  "body": "| Time | German |\n| --- | --- |\n| 3:00 | drei (Uhr) |\n| 3:05 | fünf nach drei |\n| 3:10 | zehn nach drei |\n| 3:15 | Viertel nach drei |\n| 3:20 | zwanzig nach drei |\n| 3:25 | fünf vor halb vier |\n| 3:30 | halb vier |\n| 3:35 | fünf nach halb vier |\n| 3:40 | zwanzig vor vier |\n| 3:45 | Viertel vor vier |\n| 3:55 | fünf vor vier |\n\n**The halb rule**: halb means \"half on the way to\" the next hour. Picture a glass half full of the hour that is coming: *halb vier* is 3:30.\n\n**Friendly extras**\n\n- **kurz nach drei** (just after three), **kurz vor vier** (just before four)\n- **gleich** (in a moment), **pünktlich** (on time), **zu spät** (too late)\n- **morgens**, **mittags**, **nachmittags**, **abends**, **nachts**: in the morning, at midday, in the afternoon, in the evening, at night\n\nMake plans with **Treffen wir uns ...?** (Shall we meet ...?)",
+  "body": "| Time | German |\n| --- | --- |\n| 3:00 | drei (Uhr) |\n| 3:05 | fünf nach drei |\n| 3:10 | zehn nach drei |\n| 3:15 | Viertel nach drei |\n| 3:20 | zwanzig nach drei |\n| 3:25 | fünf vor halb vier |\n| 3:30 | halb vier |\n| 3:35 | fünf nach halb vier |\n| 3:40 | zwanzig vor vier |\n| 3:45 | Viertel vor vier |\n| 3:55 | fünf vor vier |\n\n**The halb rule**: halb means \"half on the way to\" the next hour. Picture a glass half full of the hour that is coming: *halb vier* is 3:30.\n\n**Friendly extras**\n\n- **kurz nach drei** (just after three), **kurz vor vier** (just before four)\n- **gleich** (in a moment), **pünktlich** (on time), **zu spät** (too late)\n- **morgens**, **mittags**, **nachmittags**, **abends**, **nachts**: in the morning, at midday, in the afternoon, in the evening, at night\n\nMake plans with **Treffen wir uns ...?** (Shall we meet ...?)\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A2 asks for a short text message (SMS) to a friend: about **20 to 30 words**, with *du*.\n- Answer **all three points**, for example: say sorry, give the reason, suggest a new time and place.\n- No Betreff and no formal greeting: *Hallo Jonas,* ... *Bis später! Maya* is enough.\n- Times are often part of the task, so watch the halb trap: *um halb acht* is 7:30.",
   "examples": [
     {
       "german": "Treffen wir uns morgen um halb acht am Kino?",

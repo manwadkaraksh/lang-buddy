@@ -1,7 +1,8 @@
 /**
  * Seeds the curated notes: reads every file in content/notes/ and upserts it as a system note (no owner), matched by
  * its `key`. Each file belongs to a lesson; the lesson's number and its module's number come from the course files,
- * so they can never disagree with the course. Safe to run again: it updates notes in place, and it removes curated
+ * so they can never disagree with the course. The lesson's exam-style texts (email, letter, text messages, form) are
+ * copied from the lesson file in the same way. Safe to run again: it updates notes in place, and it removes curated
  * notes whose file no longer exists (it prints their titles first).
  *
  * Run: npm run seed:notes   (needs NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SECRET_KEY in .env.local)
@@ -10,6 +11,8 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { createClient } from "@supabase/supabase-js";
 import { Course } from "../lib/content/course-schema";
+import { Lesson } from "../lib/content/schema";
+import { examTextsOf } from "../lib/notes/exam-texts";
 import { seedNoteSchema } from "../lib/notes/note-schema";
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -24,10 +27,7 @@ const files = readdirSync(folder).filter((name) => name.endsWith(".json"));
 
 const course = Course.parse(JSON.parse(readFileSync(join(process.cwd(), "content", "a1", "course.json"), "utf-8")));
 const moduleOf = new Map(course.modules.flatMap((module, index) => module.lessonIds.map((id) => [id, index + 1] as const)));
-const lessonNumber = (id: string): string => {
-  const lesson = JSON.parse(readFileSync(join(process.cwd(), "content", "a1", "lessons", `${id}.json`), "utf-8")) as { number: string };
-  return lesson.number;
-};
+const readLesson = (id: string) => Lesson.parse(JSON.parse(readFileSync(join(process.cwd(), "content", id.slice(0, 2), "lessons", `${id}.json`), "utf-8")));
 
 const rows = files.map((name) => {
   const parsed = seedNoteSchema.safeParse(JSON.parse(readFileSync(join(folder, name), "utf-8")));
@@ -37,6 +37,7 @@ const rows = files.map((name) => {
   }
   const { key, lessonId, ...content } = parsed.data;
   const moduleNumber = lessonId ? moduleOf.get(lessonId) : null;
+  const lesson = lessonId ? readLesson(lessonId) : null;
   if (lessonId && !moduleNumber) {
     process.stderr.write(`${name}: lesson ${lessonId} is not in course.json.\n`);
     process.exit(1);
@@ -48,7 +49,9 @@ const rows = files.map((name) => {
     source: "system",
     level: "A1",
     lesson_key: lessonId ?? null,
-    lesson_number: lessonId ? lessonNumber(lessonId) : null,
+    lesson_number: lesson ? lesson.number : null,
+    // The lesson's email, letter, text messages or form, copied so the note shows them exactly as the lesson does.
+    written: lesson ? examTextsOf(lesson) : [],
     module_number: moduleNumber ?? null,
     updated_at: new Date().toISOString(),
   };

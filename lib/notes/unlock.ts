@@ -22,6 +22,6 @@ export function unlockedNotes(notes: Note[], completed: Set<string>): Note[] {
  */
 export function lockNotes(notes: Note[], completed: Set<string>): Note[] {
   return notes.map((note) =>
-    isNoteUnlocked(note, completed) ? note : { ...note, isLocked: true, rule: "", body: "", examples: [], exceptions: "", tags: [] },
+    isNoteUnlocked(note, completed) ? note : { ...note, isLocked: true, rule: "", body: "", examples: [], exceptions: "", tags: [], written: [] },
   );
 }

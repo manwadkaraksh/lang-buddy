@@ -17,6 +17,7 @@ const note = (overrides: Partial<Note> = {}): Note => ({
   exceptions: "Some stay the same.",
   topic: "Plurals",
   tags: ["plural"],
+  written: [],
   lessonKey: "a1-05",
   lessonNumber: "5",
   moduleNumber: 1,

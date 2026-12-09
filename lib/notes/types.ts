@@ -1,3 +1,4 @@
+import type { Written } from "@/lib/content/schema";
 import type { NoteTopic } from "@/lib/notes/config";
 
 export type NoteExample = { german: string; english: string };
@@ -16,6 +17,8 @@ export type Note = {
   topic: NoteTopic;
   /** Finer themes than the topic ("greetings"), set on curated notes. */
   tags: string[];
+  /** The lesson's exam-style texts (an email, letter, text messages or form) in their real shape; curated lesson notes only. */
+  written: Written[];
   /** The lesson a curated lesson note belongs to ("a1-05"), with its number ("5", "E1") and its module number; null for other notes. */
   lessonKey: string | null;
   lessonNumber: string | null;

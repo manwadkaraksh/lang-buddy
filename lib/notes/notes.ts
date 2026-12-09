@@ -1,4 +1,6 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { z } from "zod";
+import { Written } from "@/lib/content/schema";
 import { GUIDE_SEARCH_LIMIT, NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
 import { logger } from "@/lib/logger";
 import { fetchAllRows } from "@/lib/supabase/fetch-all";
@@ -25,6 +27,7 @@ export type NoteRow = {
   exceptions: string;
   topic: NoteTopic;
   tags: string[] | null;
+  written?: unknown;
   lesson_key: string | null;
   lesson_number: string | null;
   module_number: number | null;
@@ -33,7 +36,13 @@ export type NoteRow = {
   updated_at: string;
 };
 
-export const NOTE_SELECT = "id, owner_id, title, rule, body, examples, exceptions, topic, tags, lesson_key, lesson_number, module_number, source, created_at, updated_at";
+export const NOTE_SELECT = "id, owner_id, title, rule, body, examples, exceptions, topic, tags, written, lesson_key, lesson_number, module_number, source, created_at, updated_at";
+
+/** Texts that do not match the current shape are dropped rather than breaking the note. */
+function parseWritten(value: unknown): Written[] {
+  const parsed = z.array(Written).safeParse(value ?? []);
+  return parsed.success ? parsed.data : [];
+}
 
 /** `addedAt` is when the learner bookmarked a system note; for other notes it is when they were written. */
 export function toNote(row: NoteRow, addedAt?: string): Note {
@@ -46,6 +55,7 @@ export function toNote(row: NoteRow, addedAt?: string): Note {
     exceptions: row.exceptions,
     topic: row.topic,
     tags: row.tags ?? [],
+    written: parseWritten(row.written),
     lessonKey: row.lesson_key,
     lessonNumber: row.lesson_number,
     moduleNumber: row.module_number,

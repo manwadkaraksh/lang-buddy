@@ -37,6 +37,7 @@ function note(overrides: Partial<Note> = {}): Note {
     exceptions: "",
     topic: "Cases",
     tags: [],
+    written: [],
     lessonKey: null,
     lessonNumber: null,
     moduleNumber: null,

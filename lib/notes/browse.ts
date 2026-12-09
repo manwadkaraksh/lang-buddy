@@ -2,6 +2,7 @@ import { isLessonId } from "@/lib/content/lesson-id";
 import { NOTE_TOPICS, type NoteTopic, topicName } from "@/lib/notes/config";
 import type { Note, NoteOrigin } from "@/lib/notes/types";
 import { normalizeForSearch, type AppliedFilter } from "@/lib/words/list";
+import { voicedParts } from "@/lib/content/written";
 
 // How the Notes screen searches, filters, sorts and describes notes. Pure functions, so they are easy to test.
 
@@ -124,6 +125,7 @@ export function browseNotes(notes: Note[], browse: NoteBrowse, now = Date.now())
         lessonTag(note) ?? "",
         ...note.tags,
         ...note.examples.map((e) => `${e.german} ${e.english}`),
+        ...note.written.flatMap((written) => voicedParts(written).map((part) => part.text)),
       ].join(" "),
     );
     return needles.every((needle) => haystack.includes(needle));

@@ -6,10 +6,11 @@
   "tags": [
     "forms",
     "compound nouns",
-    "personal details"
+    "personal details",
+    "exam writing"
   ],
   "rule": "Read compound nouns from the end: Geburtsdatum is a kind of Datum, so it is das Geburtsdatum. German dates go day.month.year: 03.11.1998.",
-  "body": "| Field | Means | Maya writes |\n| --- | --- | --- |\n| Nachname | surname | Brooks |\n| Vorname | first name | Maya |\n| Geburtsdatum | date of birth | 03.11.1998 |\n| Geburtsort | place of birth | Leeds |\n| Staatsangehörigkeit | nationality | britisch |\n| Straße, Hausnummer | street, number | Kastanienallee 12 |\n| PLZ, Wohnort | postcode, town | 10435 Berlin |\n| Familienstand | marital status | ledig |\n| Beruf | job | Designerin |\n| Unterschrift | signature | Maya Brooks |\n\n**Familienstand**: **ledig** (single), **verheiratet** (married), **geschieden** (divorced), **verwitwet** (widowed), **in einer Partnerschaft**.\n\n**Compound nouns**: *Geburts + datum*, *Post + leit + zahl*, *Familien + stand*. The gender comes from the last word: *das Datum → das Geburtsdatum*.\n\n**Form instructions**: *Bitte in Druckbuchstaben ausfüllen.* · *Zutreffendes ankreuzen.* · *Pflichtfeld (*)* · *Ort, Datum, Unterschrift.*",
+  "body": "| Field | Means | Maya writes |\n| --- | --- | --- |\n| Nachname | surname | Brooks |\n| Vorname | first name | Maya |\n| Geburtsdatum | date of birth | 03.11.1998 |\n| Geburtsort | place of birth | Leeds |\n| Staatsangehörigkeit | nationality | britisch |\n| Straße, Hausnummer | street, number | Kastanienallee 12 |\n| PLZ, Wohnort | postcode, town | 10435 Berlin |\n| Familienstand | marital status | ledig |\n| Beruf | job | Designerin |\n| Unterschrift | signature | Maya Brooks |\n\n**Familienstand**: **ledig** (single), **verheiratet** (married), **geschieden** (divorced), **verwitwet** (widowed), **in einer Partnerschaft**.\n\n**Compound nouns**: *Geburts + datum*, *Post + leit + zahl*, *Familien + stand*. The gender comes from the last word: *das Datum → das Geburtsdatum*.\n\n**Form instructions**: *Bitte in Druckbuchstaben ausfüllen.* · *Zutreffendes ankreuzen.* · *Pflichtfeld (*)* · *Ort, Datum, Unterschrift.*\n\n**For the exam** (A1 Schreiben, Teil 1)\n\n- You fill in **five** missing details in a form for someone else. A short text gives you everything you need.\n- Copy names, numbers and dates exactly as they are written, and write dates day first: *03.11.1998*.\n- Read the whole text: one detail often rules out a box (no credit card means you do not tick *Kreditkarte*).\n- Write a word or a number on each line, not a sentence.",
   "examples": [
     {
       "german": "Füllen Sie bitte das Formular aus.",

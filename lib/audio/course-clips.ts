@@ -2,6 +2,7 @@ import { normalizeClipText, speakerClipHash } from "@/lib/audio/clip-key";
 import { speakerOfLine } from "@/lib/audio/speaker";
 import type { Speaker } from "@/lib/audio/voices";
 import type { Lesson } from "@/lib/content/schema";
+import { voicedParts } from "@/lib/content/written";
 
 type LessonData = Lesson;
 type LineData = { de: string; who: string; look?: number; voice?: string };
@@ -28,7 +29,12 @@ export function collectCourseClips(lessons: LessonData[], noteExamples: string[]
   for (const lesson of lessons) {
     for (const word of lesson.words) add(word.de, { who: "narrator" });
     for (const step of lesson.steps) {
-      if (step.type === "dialogue") step.moments.forEach((moment) => moment.lines.forEach((item) => !item.mistake && line(item)));
+      if (step.type === "dialogue") {
+        step.moments.forEach((moment) => {
+          moment.lines.forEach((item) => !item.mistake && line(item));
+          if (moment.written) voicedParts(moment.written).forEach((part) => add(part.text, part.speaker));
+        });
+      }
       if (step.type === "walkthrough") add(step.finish.de, { who: step.finish.who });
       if (step.type === "quiz") {
         step.questions.forEach((question) => {
@@ -38,6 +44,7 @@ export function collectCourseClips(lessons: LessonData[], noteExamples: string[]
       if (step.type === "exercise" && step.source.kind === "listen") step.source.lines.forEach((item) => !item.mistake && line(item));
       if (step.type === "yourTurn") {
         step.model.lines.forEach((sentence) => add(sentence.de, { who: step.model.who }));
+        if (step.model.written) voicedParts(step.model.written).forEach((part) => add(part.text, part.speaker));
         step.picture?.spots.forEach((spot) => add(spot.article ? `${spot.article} ${spot.de}` : spot.de, { who: "narrator" }));
       }
       if (step.type === "mistakes") {

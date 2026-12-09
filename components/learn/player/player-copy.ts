@@ -34,6 +34,7 @@ export function stepHint(lesson: Lesson, step: Step): string {
       return "Take it one move at a time";
     case "exercise":
       if (step.source.kind === "listen") return "Listen first, then answer";
+      if (step.source.kind === "written") return `Read the ${WRITTEN_NOUN[step.source.written.format]}, then answer`;
       return step.source.kind === "sign" ? "Read the sign, then answer" : "Read the text, then answer";
     case "yourTurn":
       if (step.skill === "bild") return step.picture ? `Tap the ${step.picture.spots.length} numbers on the photo, then describe it` : "Describe the picture, then compare";
@@ -44,6 +45,8 @@ export function stepHint(lesson: Lesson, step: Step): string {
       return "";
   }
 }
+
+const WRITTEN_NOUN = { email: "email", letter: "letter", note: "note", card: "card", form: "form", screen: "display", chat: "messages" } as const;
 
 const SKILL_LABELS = { hoeren: "Hören", lesen: "Lesen", schreiben: "Schreiben", sprechen: "Sprechen", bild: "Bild beschreiben" } as const;
 

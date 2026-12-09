@@ -11,7 +11,7 @@ import type { ZodType } from "zod";
 import { Cast, Course } from "../lib/content/course-schema";
 import { Pictures } from "../lib/content/picture-schema";
 import { DEFAULT_LEVEL, LEVEL_IDS, levelOf, type LevelId } from "../lib/content/levels";
-import { Lesson } from "../lib/content/schema";
+import { Lesson, type Written } from "../lib/content/schema";
 import { validateBoard } from "../lib/board/validate";
 import { seedNoteSchema } from "../lib/notes/note-schema";
 import { checkGap } from "../lib/content/vocabulary-checks";
@@ -199,11 +199,24 @@ for (const { file, lesson } of lessons.values()) {
     } else if (who !== "narrator" && !castIds.has(who as never)) fail(file, path, `speaker "${who}" is not in cast.json`);
   };
 
+  // A written text (PRD 8.9): the writer and every chat sender are speakers of this level; a ticked box is one of its options.
+  function checkWritten(written: Written, path: string) {
+    if (written.format === "chat") written.messages.forEach((message, i) => checkSpeaker(message.who, `${path}.messages[${i}].who`, message));
+    else if (written.format !== "screen" && written.who !== "narrator") checkSpeaker(written.who, `${path}.who`);
+    if (written.format === "form") {
+      written.choices.forEach((choice, i) => {
+        if (choice.chosen >= choice.options.length) fail(file, `${path}.choices[${i}].chosen`, `${choice.chosen} is outside the ${choice.options.length} options`);
+      });
+    }
+  }
+
   lesson.steps.forEach((step, s) => {
     const at = `steps[${s}]`;
     if (step.type === "dialogue") {
       step.moments.forEach((moment, m) => {
         moment.lines.forEach((line, l) => checkSpeaker(line.who, `${at}.moments[${m}].lines[${l}].who`, line));
+        if (moment.lines.length === 0 && !moment.written) fail(file, `${at}.moments[${m}]`, "a moment needs lines, a written text, or both");
+        if (moment.written) checkWritten(moment.written, `${at}.moments[${m}].written`);
         moment.collects.forEach((wordId, c) => {
           if (!wordIds.has(wordId)) fail(file, `${at}.moments[${m}].collects[${c}]`, `"${wordId}" is not in this lesson's words`);
         });
@@ -255,6 +268,7 @@ for (const { file, lesson } of lessons.values()) {
     } else if (step.type === "exercise") {
       if (step.source.kind === "listen") step.source.lines.forEach((line, l) => checkSpeaker(line.who, `${at}.source.lines[${l}].who`, line));
       if (step.source.kind === "sign") usePicture(step.source.picture, file, `${at}.source.picture`);
+      if (step.source.kind === "written") checkWritten(step.source.written, `${at}.source.written`);
       step.questions.forEach((question, q) => {
         if (question.kind !== "choice") return;
         const qAt = `${at}.questions[${q}]`;
@@ -263,6 +277,8 @@ for (const { file, lesson } of lessons.values()) {
       });
     } else if (step.type === "yourTurn") {
       if (step.model.who !== "narrator") checkSpeaker(step.model.who, `${at}.model.who`);
+      if (step.model.lines.length === 0 && !step.model.written) fail(file, `${at}.model`, "a model answer needs lines or a written text");
+      if (step.model.written) checkWritten(step.model.written, `${at}.model.written`);
       if (step.wordTarget && step.wordTarget.min > step.wordTarget.max) fail(file, `${at}.wordTarget`, "min must not be more than max");
       if (step.picture) usePicture(step.picture.id, file, `${at}.picture.id`);
       if (step.skill === "bild" && !step.picture) fail(file, `${at}.picture`, "a Bild beschreiben step needs a photo");

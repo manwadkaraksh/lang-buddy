@@ -131,40 +131,26 @@
           "id": "a1-51.scene.m1",
           "scene": "kitchen",
           "time": "evening",
-          "place": "The message to Lena",
+          "place": "The email to Lena",
           "lines": [
-            {
-              "id": "a1-51.scene.m1.1",
-              "who": "narrator",
-              "mood": "neutral",
-              "de": "Maya und Jonas möchten eine Einweihungsparty machen. Maya schreibt zuerst an Lena.",
-              "en": "Maya and Jonas want to throw a housewarming party. Maya writes to Lena first."
-            },
-            {
-              "id": "a1-51.scene.m1.2",
-              "who": "maya",
-              "mood": "neutral",
-              "stage": "(writing)",
-              "de": "Liebe Lena, am Samstag, den 14. Juni, machen Jonas und ich eine Einweihungsparty. Wir fangen um 19 Uhr an.",
-              "en": "Dear Lena, on Saturday, 14 June, Jonas and I are having a housewarming party. We start at 7 pm."
-            },
-            {
-              "id": "a1-51.scene.m1.3",
-              "who": "maya",
-              "mood": "happy",
-              "stage": "(writing)",
-              "de": "Es gibt Pizza und Getränke. Hast du Lust zu kommen? Du kannst gern auch deinen Freund mitbringen!",
-              "en": "There will be pizza and drinks. Do you fancy coming? You're welcome to bring your boyfriend too!"
-            },
-            {
-              "id": "a1-51.scene.m1.4",
-              "who": "maya",
-              "mood": "neutral",
-              "stage": "(writing)",
-              "de": "Bitte antworte bis Mittwoch. Liebe Grüße, Maya",
-              "en": "Please reply by Wednesday. Best wishes, Maya"
-            }
+            { "id": "a1-51.scene.m1.1", "who": "narrator", "mood": "neutral", "de": "Maya und Jonas möchten eine Einweihungsparty machen. Maya schreibt zuerst an Lena.", "en": "Maya and Jonas want to throw a housewarming party. Maya writes to Lena first." }
           ],
+          "written": {
+            "format": "email",
+            "who": "maya",
+            "from": "Maya Brooks",
+            "to": "Lena",
+            "subject": "Einweihungsparty am 14. Juni",
+            "subjectEn": "Housewarming party on 14 June",
+            "greeting": { "id": "a1-51.mail.greeting", "de": "Liebe Lena,", "en": "Dear Lena," },
+            "body": [
+              { "id": "a1-51.mail.1", "de": "am Samstag, den 14. Juni, machen Jonas und ich eine Einweihungsparty. Wir fangen um 19 Uhr an.", "en": "on Saturday, 14 June, Jonas and I are having a housewarming party. We start at 7 pm." },
+              { "id": "a1-51.mail.2", "de": "Es gibt Pizza und Getränke. Hast du Lust zu kommen? Du kannst gern auch deinen Freund mitbringen!", "en": "There will be pizza and drinks. Do you fancy coming? You're welcome to bring your boyfriend too!" },
+              { "id": "a1-51.mail.3", "de": "Bitte antworte bis Mittwoch.", "en": "Please reply by Wednesday." }
+            ],
+            "closing": { "id": "a1-51.mail.closing", "de": "Liebe Grüße", "en": "Best wishes" },
+            "signature": "Maya"
+          },
           "collects": [
             "w.einweihungsparty",
             "w.getraenk",
@@ -178,25 +164,21 @@
           "id": "a1-51.scene.m2",
           "scene": "kitchen",
           "time": "evening",
-          "place": "The note to Frau Schulz",
-          "lines": [
-            {
-              "id": "a1-51.scene.m2.1",
-              "who": "maya",
-              "mood": "neutral",
-              "stage": "(writing)",
-              "de": "Sehr geehrte Frau Schulz, am Samstag, den 14. Juni, feiern wir unsere Einweihungsparty. Es wird vielleicht etwas laut. Das tut uns leid!",
-              "en": "Dear Frau Schulz, on Saturday, 14 June, we are celebrating our housewarming party. It might get a bit loud. We are sorry!"
-            },
-            {
-              "id": "a1-51.scene.m2.2",
-              "who": "maya",
-              "mood": "happy",
-              "stage": "(writing)",
-              "de": "Wir möchten Sie herzlich einladen. Kommen Sie doch auf ein Glas Sekt vorbei! Mit freundlichen Grüßen, Maya Brooks und Jonas",
-              "en": "We would like to invite you warmly. Do drop by for a glass of sparkling wine! Kind regards, Maya Brooks and Jonas"
-            }
-          ],
+          "place": "The letter to Frau Schulz",
+          "lines": [],
+          "written": {
+            "format": "letter",
+            "who": "maya",
+            "place": "Berlin",
+            "date": "9. Juni",
+            "greeting": { "id": "a1-51.letter.greeting", "de": "Sehr geehrte Frau Schulz,", "en": "Dear Frau Schulz," },
+            "body": [
+              { "id": "a1-51.letter.1", "de": "am Samstag, den 14. Juni, feiern wir unsere Einweihungsparty. Es wird vielleicht etwas laut. Das tut uns leid!", "en": "on Saturday, 14 June, we are celebrating our housewarming party. It might get a bit loud. We are sorry!" },
+              { "id": "a1-51.letter.2", "de": "Wir möchten Sie herzlich einladen. Kommen Sie doch auf ein Glas Sekt vorbei!", "en": "We would like to invite you warmly. Do drop by for a glass of sparkling wine!" }
+            ],
+            "closing": { "id": "a1-51.letter.closing", "de": "Mit freundlichen Grüßen", "en": "Kind regards" },
+            "signature": "Maya Brooks und Jonas"
+          },
           "collects": [
             "w.sehr-geehrte",
             "w.feiern",

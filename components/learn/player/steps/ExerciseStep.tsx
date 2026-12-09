@@ -5,6 +5,7 @@ import { Check, CircleCheck, CircleX, Square, Volume2, X } from "lucide-react";
 import { German } from "@/components/learn/German";
 import { RichGloss } from "@/components/learn/GlossaryText";
 import { PhotoFigure } from "@/components/learn/PhotoFigure";
+import { WrittenText } from "@/components/learn/WrittenText";
 import { FOCUS_RING, LABEL, OPTION_IDLE, OPTION_LOCKED, OPTION_RIGHT, OPTION_WRONG } from "@/components/learn/styles";
 import { Button } from "@/components/ui/button";
 import { speakAll, stopSpeaking, useSceneSpeaking } from "@/hooks/use-speak";
@@ -12,7 +13,7 @@ import { speakerOfLine } from "@/lib/audio/speaker";
 import { isCorrect, type Given } from "@/lib/content/check-answer";
 import { exerciseAsQuestion } from "@/lib/content/exercise";
 import { getPicture } from "@/lib/content/pictures";
-import type { ExerciseQuestion, ExerciseSource } from "@/lib/content/schema";
+import type { ExerciseQuestion, ExerciseSource, Line } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
 import { skillLabel, stepHint } from "../player-copy";
@@ -225,6 +226,8 @@ export function ExerciseStep({ step, ctx }: StepProps<"exercise">) {
       {step.source.kind === "listen" && <ListenSource source={step.source} ctx={ctx} isDone={isDone} />}
       {step.source.kind === "read" && <ReadSource source={step.source} />}
       {step.source.kind === "sign" && <SignSource source={step.source} />}
+      {/* A reading text that is an email, letter, note or form is shown as one. No English: this is the reading test. */}
+      {step.source.kind === "written" && <WrittenText written={step.source.written} showEnglish={false} nameOf={(who, name) => ctx.speakerLabel({ who, name } as Line)} lead={ctx.cast.lead} />}
 
       <ol aria-label="Questions" className="space-y-3">
         {step.questions.map((item, index) => (

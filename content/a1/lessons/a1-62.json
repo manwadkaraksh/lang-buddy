@@ -187,14 +187,19 @@
           "time": "day",
           "place": "The yellow card",
           "lines": [
-            {
-              "id": "a1-62.scene.m1.1",
-              "who": "narrator",
-              "mood": "neutral",
-              "de": "Maya findet eine gelbe Karte im Briefkasten: „Benachrichtigungskarte. Wir haben Sie leider nicht angetroffen.“ Sie geht zur Post.",
-              "en": "Maya finds a yellow card in her letterbox: \"Notification card. Unfortunately we did not find you in.\" She goes to the post office."
-            }
+            { "id": "a1-62.scene.m1.1", "who": "narrator", "mood": "neutral", "de": "Maya findet eine gelbe Karte im Briefkasten.", "en": "Maya finds a yellow card in her letterbox." }
           ],
+          "written": {
+            "format": "card",
+            "who": "narrator",
+            "heading": "Benachrichtigungskarte",
+            "headingEn": "Notification card",
+            "body": [
+              { "id": "a1-62.notice.1", "de": "Wir haben Sie leider nicht angetroffen.", "en": "Unfortunately we did not find you in." },
+              { "id": "a1-62.notice.2", "de": "Sie können Ihr Paket ab morgen in der Filiale abholen. Bitte bringen Sie diese Karte und Ihren Ausweis mit.", "en": "You can collect your parcel from the branch from tomorrow. Please bring this card and your ID." }
+            ],
+            "signature": "Ihre Post"
+          },
           "collects": [
             "w.briefkasten"
           ]

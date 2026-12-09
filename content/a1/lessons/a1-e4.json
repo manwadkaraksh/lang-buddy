@@ -172,47 +172,19 @@
           "time": "morning",
           "place": "Ticket A217",
           "lines": [
-            {
-              "id": "a1-e4.scene.m1.1",
-              "who": "narrator",
-              "mood": "neutral",
-              "stage": "(on the display)",
-              "de": "Wartenummer A217 – Platz 6",
-              "en": "Ticket A217 – Desk 6"
-            },
-            {
-              "id": "a1-e4.scene.m1.2",
-              "who": "extra",
-              "name": "Officer",
-              "look": 2,
-              "mood": "neutral",
-              "de": "Guten Morgen. Was kann ich für Sie tun?",
-              "en": "Good morning. What can I do for you?"
-            },
-            {
-              "id": "a1-e4.scene.m1.3",
-              "who": "maya",
-              "mood": "neutral",
-              "de": "Guten Morgen. Ich möchte mich anmelden.",
-              "en": "Good morning. I'd like to register my address."
-            },
-            {
-              "id": "a1-e4.scene.m1.4",
-              "who": "extra",
-              "name": "Officer",
-              "look": 2,
-              "mood": "neutral",
-              "de": "Haben Sie Ihren Pass und die Wohnungsgeberbestätigung?",
-              "en": "Do you have your passport and the landlord's confirmation?"
-            },
-            {
-              "id": "a1-e4.scene.m1.5",
-              "who": "maya",
-              "mood": "happy",
-              "de": "Ja, hier. Und das Anmeldeformular habe ich schon ausgefüllt.",
-              "en": "Yes, here. And I've already filled in the registration form."
-            }
+            { "id": "a1-e4.scene.m1.2", "who": "extra", "name": "Officer", "look": 2, "mood": "neutral", "de": "Guten Morgen. Was kann ich für Sie tun?", "en": "Good morning. What can I do for you?" },
+            { "id": "a1-e4.scene.m1.3", "who": "maya", "mood": "neutral", "de": "Guten Morgen. Ich möchte mich anmelden.", "en": "Good morning. I'd like to register my address." },
+            { "id": "a1-e4.scene.m1.4", "who": "extra", "name": "Officer", "look": 2, "mood": "neutral", "de": "Haben Sie Ihren Pass und die Wohnungsgeberbestätigung?", "en": "Do you have your passport and the landlord's confirmation?" },
+            { "id": "a1-e4.scene.m1.5", "who": "maya", "mood": "happy", "de": "Ja, hier. Und das Anmeldeformular habe ich schon ausgefüllt.", "en": "Yes, here. And I've already filled in the registration form." }
           ],
+          "writtenFirst": true,
+          "written": {
+            "format": "screen",
+            "heading": "Wartenummer",
+            "lines": [
+              { "id": "a1-e4.screen.1", "de": "A217 – Platz 6", "en": "Ticket A217 – Desk 6" }
+            ]
+          },
           "collects": [
             "w.buergeramt",
             "w.was-kann-ich-fuer-sie-tun",

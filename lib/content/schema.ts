@@ -21,6 +21,39 @@ export const Line = z.object({
   look: z.number().int().min(0).max(3).optional(), // which of the 4 generic avatars a walk-on uses; a recurring one keeps its number
 });
 
+// Writing shown as itself, never as speech bubbles: an email, a letter, a note, a printed card, a form, a display or a phone chat.
+// Each German part has its own id, so it can be glossed and voiced; `who` is the writer, whose voice reads it.
+const WrittenPart = z.object({ id: Id, de: z.string().min(1), en: z.string().optional() });
+const LetterParts = {
+  who: CharId.default('narrator'),
+  greeting: WrittenPart,
+  body: z.array(WrittenPart).min(1),
+  closing: WrittenPart,
+  signature: z.string().min(1),
+};
+const NoteParts = {
+  who: CharId.default('narrator'),
+  heading: z.string().optional(),
+  headingEn: z.string().optional(),
+  greeting: WrittenPart.optional(),
+  body: z.array(WrittenPart).min(1),
+  closing: WrittenPart.optional(),
+  signature: z.string().optional(),
+};
+export const Written = z.discriminatedUnion('format', [
+  z.object({ format: z.literal('email'), ...LetterParts, from: z.string().min(1), to: z.string().min(1), subject: z.string().min(1), subjectEn: z.string().optional() }),
+  z.object({ format: z.literal('letter'), ...LetterParts, place: z.string().optional(), date: z.string().optional() }),
+  z.object({ format: z.literal('note'), ...NoteParts }),            // a Zettel, a notice on the door, the Hausordnung
+  z.object({ format: z.literal('card'), ...NoteParts, heading: z.string().min(1) }), // a printed card, such as the post office's
+  z.object({ format: z.literal('form'), who: CharId.default('narrator'), heading: z.string().min(1), headingEn: z.string().optional(),
+             issuer: z.string().optional(),                           // who the form is from: "Fitnessstudio Prenzlauer Berg"
+             fields: z.array(z.object({ id: Id, label: z.string().min(1), value: z.string().min(1), en: z.string().optional() })).min(1),
+             choices: z.array(z.object({ id: Id, label: z.string().min(1), en: z.string().optional(), options: z.array(z.string().min(1)).min(2), chosen: z.number().int().min(0) })).default([]),
+             place: z.string().optional(), date: z.string().optional(), signature: z.string().optional() }),
+  z.object({ format: z.literal('screen'), heading: z.string().optional(), lines: z.array(WrittenPart).min(1) }), // a ticket display, a departure board
+  z.object({ format: z.literal('chat'), messages: z.array(Line.extend({ time: z.string().optional() })).min(1) }), // text messages on a phone
+]);
+
 export const Word = z.object({
   id: Id,                                  // "w.guten-morgen", shared across lessons
   de: z.string(),
@@ -90,6 +123,7 @@ export const ExerciseSource = z.discriminatedUnion('kind', [
              heading: z.string().optional(), from: z.string().optional(), to: z.string().optional(), subject: z.string().optional(),
              text: z.string().min(1) }),
   z.object({ kind: z.literal('sign'), picture: Id, text: z.string().min(1) }),
+  z.object({ kind: z.literal('written'), written: Written }), // an email, letter, note or form in its real shape
 ]);
 
 // A tappable spot on a photo, placed in percent of the photo's width and height so it lines up at any size.
@@ -107,7 +141,9 @@ export const Step = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('cast') }),
   z.object({ ...base, type: z.literal('dialogue'), caption: z.string().optional(),
              moments: z.array(z.object({ id: Id, scene: Scene, time: TimeOfDay, place: z.string(),
-                                         lines: z.array(Line).min(1), collects: z.array(z.string()).default([]) })).min(1) }),
+                                         lines: z.array(Line).default([]), written: Written.optional(), // a moment has lines, a written text, or both
+                                         writtenFirst: z.boolean().default(false), // the written text comes before the lines (a display, then talk)
+                                         collects: z.array(z.string()).default([]) })).min(1) }),
   z.object({ ...base, type: z.literal('explore'), intro: z.string().optional(), body: ExploreBody,
              fact: z.string().optional() }),
   z.object({ ...base, type: z.literal('flipCards'), prompt: z.string(),
@@ -127,7 +163,8 @@ export const Step = z.discriminatedUnion('type', [
              task: z.string().min(1), points: z.array(z.string()).default([]), words: z.array(z.string()).default([]),
              picture: z.object({ id: Id, spots: z.array(Hotspot).min(1).max(9) }).optional(),
              wordTarget: z.object({ min: z.number().int().min(1), max: z.number().int().min(1) }).optional(),
-             model: z.object({ who: CharId.default('narrator'), lines: z.array(z.object({ de: z.string().min(1), en: z.string().optional() })).min(1) }),
+             model: z.object({ who: CharId.default('narrator'), lines: z.array(z.object({ de: z.string().min(1), en: z.string().optional() })).default([]),
+                              written: Written.optional() }), // a model email or letter is shown as one; otherwise sentence by sentence
              tip: z.string().optional() }),
 ]);
 
@@ -154,3 +191,4 @@ export type Line = z.infer<typeof Line>;
 export type ExerciseQuestion = z.infer<typeof ExerciseQuestion>;
 export type ExerciseSource = z.infer<typeof ExerciseSource>;
 export type Hotspot = z.infer<typeof Hotspot>;
+export type Written = z.infer<typeof Written>;

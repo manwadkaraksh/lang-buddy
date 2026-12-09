@@ -9,6 +9,92 @@
   "words": [],
   "steps": [
     {
+      "id": "dev-a2-steps.scene",
+      "type": "dialogue",
+      "title": "Notes and messages",
+      "caption": "Writing in the story looks like the real thing: a note on the door, messages on a phone.",
+      "moments": [
+        {
+          "id": "dev-a2-steps.scene.m1",
+          "scene": "stairwell",
+          "time": "morning",
+          "place": "The front door · Monday",
+          "lines": [
+            {
+              "id": "dev-a2-steps.scene.m1.1",
+              "who": "narrator",
+              "mood": "neutral",
+              "de": "Am Montag hängt ein Zettel an der Haustür.",
+              "en": "On Monday there is a note on the front door."
+            }
+          ],
+          "written": {
+            "format": "note",
+            "who": "schulz",
+            "greeting": {
+              "id": "dev-a2-steps.note.greeting",
+              "de": "Liebe Hausbewohner,",
+              "en": "Dear residents,"
+            },
+            "body": [
+              {
+                "id": "dev-a2-steps.note.1",
+                "de": "am Samstag kommt der Schornsteinfeger zwischen 9 und 11 Uhr.",
+                "en": "on Saturday the chimney sweep is coming between 9 and 11."
+              },
+              {
+                "id": "dev-a2-steps.note.2",
+                "de": "Bitte seien Sie zu Hause oder geben Sie mir Ihren Schlüssel.",
+                "en": "Please be at home or give me your key."
+              }
+            ],
+            "closing": {
+              "id": "dev-a2-steps.note.closing",
+              "de": "Danke!",
+              "en": "Thank you!"
+            },
+            "signature": "I. Schulz, EG"
+          }
+        },
+        {
+          "id": "dev-a2-steps.scene.m2",
+          "scene": "office",
+          "time": "day",
+          "place": "Priya's phone · 12:10",
+          "lines": [],
+          "written": {
+            "format": "chat",
+            "messages": [
+              {
+                "id": "dev-a2-steps.chat.1",
+                "who": "jonas",
+                "mood": "neutral",
+                "de": "Hast du den Zettel gesehen? Samstag kommt der Schornsteinfeger.",
+                "en": "Did you see the note? The chimney sweep is coming on Saturday.",
+                "time": "12:04"
+              },
+              {
+                "id": "dev-a2-steps.chat.2",
+                "who": "priya",
+                "mood": "confused",
+                "de": "Der Schornsteinfeger? Was macht er?",
+                "en": "The chimney sweep? What does he do?",
+                "time": "12:09"
+              },
+              {
+                "id": "dev-a2-steps.chat.3",
+                "who": "jonas",
+                "mood": "happy",
+                "de": "Er prüft die Heizung. Und er bringt Glück!",
+                "en": "He checks the heating. And he brings good luck!",
+                "time": "12:10"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "dev-a2-steps.hoeren",
       "type": "exercise",
       "title": "First day in the house",
@@ -19,19 +105,117 @@
         "kind": "listen",
         "place": "Saturday afternoon: in the flat, on the stairs and at the Späti",
         "lines": [
-          { "id": "dev-a2-steps.hoeren.l1", "who": "jonas", "de": "Wie war der Flug?", "en": "How was the flight?" },
-          { "id": "dev-a2-steps.hoeren.l2", "who": "extra", "name": "Priya", "look": 1, "de": "Lang! Ich bin in Dubai umgestiegen.", "en": "Long! I changed planes in Dubai." },
-          { "id": "dev-a2-steps.hoeren.l3", "who": "jonas", "de": "Hier ist dein Schlüssel. Der große ist für die Haustür, der kleine für die Wohnung.", "en": "Here's your key. The big one is for the front door, the small one for the flat." },
-          { "id": "dev-a2-steps.hoeren.l4", "who": "schulz", "de": "Ich bin Frau Schulz. Ich wohne direkt unter Ihnen.", "en": "I'm Frau Schulz. I live right below you." },
-          { "id": "dev-a2-steps.hoeren.l5", "who": "extra", "name": "Priya", "look": 1, "de": "Eine Cola und eine SIM-Karte, bitte.", "en": "A cola and a SIM card, please." },
-          { "id": "dev-a2-steps.hoeren.l6", "who": "ozturk", "de": "Das macht zwölf Euro neunzig.", "en": "That's twelve euros ninety." }
+          {
+            "id": "dev-a2-steps.hoeren.l1",
+            "who": "jonas",
+            "de": "Wie war der Flug?",
+            "en": "How was the flight?"
+          },
+          {
+            "id": "dev-a2-steps.hoeren.l2",
+            "who": "extra",
+            "name": "Priya",
+            "look": 1,
+            "de": "Lang! Ich bin in Dubai umgestiegen.",
+            "en": "Long! I changed planes in Dubai."
+          },
+          {
+            "id": "dev-a2-steps.hoeren.l3",
+            "who": "jonas",
+            "de": "Hier ist dein Schlüssel. Der große ist für die Haustür, der kleine für die Wohnung.",
+            "en": "Here's your key. The big one is for the front door, the small one for the flat."
+          },
+          {
+            "id": "dev-a2-steps.hoeren.l4",
+            "who": "schulz",
+            "de": "Ich bin Frau Schulz. Ich wohne direkt unter Ihnen.",
+            "en": "I'm Frau Schulz. I live right below you."
+          },
+          {
+            "id": "dev-a2-steps.hoeren.l5",
+            "who": "extra",
+            "name": "Priya",
+            "look": 1,
+            "de": "Eine Cola und eine SIM-Karte, bitte.",
+            "en": "A cola and a SIM card, please."
+          },
+          {
+            "id": "dev-a2-steps.hoeren.l6",
+            "who": "ozturk",
+            "de": "Das macht zwölf Euro neunzig.",
+            "en": "That's twelve euros ninety."
+          }
         ]
       },
       "questions": [
-        { "kind": "choice", "id": "dev-a2-steps.hoeren.q1", "q": "Where did Priya change planes?", "options": ["Dubai", "Frankfurt", "Istanbul"], "answer": 0, "why": "She says: Ich bin in Dubai umgestiegen.", "whyNot": ["", "Frankfurt is not mentioned.", "Istanbul is not mentioned."] },
-        { "kind": "choice", "id": "dev-a2-steps.hoeren.q2", "q": "Which key is for the flat?", "options": ["the small one", "the big one", "the red one"], "answer": 0, "why": "Jonas says: der kleine für die Wohnung.", "whyNot": ["", "The big one is for the front door (die Haustür).", "Nobody talks about a colour."] },
-        { "kind": "choice", "id": "dev-a2-steps.hoeren.q3", "q": "Where does Frau Schulz live?", "options": ["directly below Priya", "above Priya", "next door"], "answer": 0, "why": "She says: Ich wohne direkt unter Ihnen. Unter means below.", "whyNot": ["", "Above would be über.", "Next door would be nebenan."] },
-        { "kind": "choice", "id": "dev-a2-steps.hoeren.q4", "q": "How much does Priya pay at the Späti?", "options": ["12,90 €", "2,90 €", "12,09 €"], "answer": 0, "why": "Zwölf Euro neunzig is 12,90 €.", "whyNot": ["", "Zwei would be 2. He says zwölf, 12.", "Neun would be 9 cents. He says neunzig, 90."] }
+        {
+          "kind": "choice",
+          "id": "dev-a2-steps.hoeren.q1",
+          "q": "Where did Priya change planes?",
+          "options": [
+            "Dubai",
+            "Frankfurt",
+            "Istanbul"
+          ],
+          "answer": 0,
+          "why": "She says: Ich bin in Dubai umgestiegen.",
+          "whyNot": [
+            "",
+            "Frankfurt is not mentioned.",
+            "Istanbul is not mentioned."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "dev-a2-steps.hoeren.q2",
+          "q": "Which key is for the flat?",
+          "options": [
+            "the small one",
+            "the big one",
+            "the red one"
+          ],
+          "answer": 0,
+          "why": "Jonas says: der kleine für die Wohnung.",
+          "whyNot": [
+            "",
+            "The big one is for the front door (die Haustür).",
+            "Nobody talks about a colour."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "dev-a2-steps.hoeren.q3",
+          "q": "Where does Frau Schulz live?",
+          "options": [
+            "directly below Priya",
+            "above Priya",
+            "next door"
+          ],
+          "answer": 0,
+          "why": "She says: Ich wohne direkt unter Ihnen. Unter means below.",
+          "whyNot": [
+            "",
+            "Above would be über.",
+            "Next door would be nebenan."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "dev-a2-steps.hoeren.q4",
+          "q": "How much does Priya pay at the Späti?",
+          "options": [
+            "12,90 €",
+            "2,90 €",
+            "12,09 €"
+          ],
+          "answer": 0,
+          "why": "Zwölf Euro neunzig is 12,90 €.",
+          "whyNot": [
+            "",
+            "Zwei would be 2. He says zwölf, 12.",
+            "Neun would be 9 cents. He says neunzig, 90."
+          ]
+        }
       ]
     },
     {
@@ -48,10 +232,34 @@
         "text": "Ich heiße Mia, bin 27 und studiere Informatik an der TU Berlin. Ich möchte mein Englisch verbessern, weil ich nächstes Jahr ein Praktikum in Kanada mache. Ich biete Deutsch, natürlich! Ich koche gern und interessiere mich für Filme.\n\nTreffen am liebsten abends oder am Wochenende in Kreuzberg. Schreib mir: mia.tandem@mail.de"
       },
       "questions": [
-        { "kind": "trueFalse", "id": "dev-a2-steps.lesen.q1", "statement": "Mia möchte Deutsch lernen.", "answer": false, "why": "Mia wants to improve her English. She offers German." },
-        { "kind": "trueFalse", "id": "dev-a2-steps.lesen.q2", "statement": "Mia geht nächstes Jahr ins Ausland.", "answer": true, "why": "She is doing an internship in Canada next year. Ausland means abroad." },
-        { "kind": "trueFalse", "id": "dev-a2-steps.lesen.q3", "statement": "Mia hat nur am Vormittag Zeit.", "answer": false, "why": "She prefers evenings or weekends: abends oder am Wochenende." },
-        { "kind": "trueFalse", "id": "dev-a2-steps.lesen.q4", "statement": "Priya kann Mia Englisch beibringen und Deutsch üben.", "answer": true, "why": "Mia wants English and offers German, so it works both ways. Beibringen means to teach." }
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.lesen.q1",
+          "statement": "Mia möchte Deutsch lernen.",
+          "answer": false,
+          "why": "Mia wants to improve her English. She offers German."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.lesen.q2",
+          "statement": "Mia geht nächstes Jahr ins Ausland.",
+          "answer": true,
+          "why": "She is doing an internship in Canada next year. Ausland means abroad."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.lesen.q3",
+          "statement": "Mia hat nur am Vormittag Zeit.",
+          "answer": false,
+          "why": "She prefers evenings or weekends: abends oder am Wochenende."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.lesen.q4",
+          "statement": "Priya kann Mia Englisch beibringen und Deutsch üben.",
+          "answer": true,
+          "why": "Mia wants English and offers German, so it works both ways. Beibringen means to teach."
+        }
       ]
     },
     {
@@ -67,10 +275,154 @@
         "text": "Öffnungszeiten\nMo – Mi 6.30 – 21.00 Uhr\nDo, Fr 6.30 – 22.00 Uhr\nSa 8.00 – 20.00 Uhr\nSo 8.00 – 22.00 Uhr\nFeiertage 8.00 – 20.00 Uhr\n\nZutritt nur für berechtigte Kund:innen. Nutzungsbestimmungen unter www.bahn.de/lounge"
       },
       "questions": [
-        { "kind": "trueFalse", "id": "dev-a2-steps.schild.q1", "statement": "Am Samstag ist die Lounge bis 22 Uhr offen.", "answer": false, "why": "Sa means Samstag: it closes at 20.00 Uhr." },
-        { "kind": "trueFalse", "id": "dev-a2-steps.schild.q2", "statement": "Am Donnerstag öffnet die Lounge um 6.30 Uhr.", "answer": true, "why": "Do means Donnerstag: 6.30 to 22.00 Uhr." },
-        { "kind": "trueFalse", "id": "dev-a2-steps.schild.q3", "statement": "Alle Reisenden dürfen in die Lounge.", "answer": false, "why": "Zutritt nur für berechtigte Kund:innen: only customers with the right ticket may go in." },
-        { "kind": "choice", "id": "dev-a2-steps.schild.q4", "q": "Wann schließt die Lounge am Sonntag?", "options": ["um 22 Uhr", "um 20 Uhr", "um 21 Uhr"], "answer": 0, "why": "So means Sonntag: 8.00 to 22.00 Uhr.", "whyNot": ["", "20 Uhr is Saturday and public holidays.", "21 Uhr is Monday to Wednesday."] }
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.schild.q1",
+          "statement": "Am Samstag ist die Lounge bis 22 Uhr offen.",
+          "answer": false,
+          "why": "Sa means Samstag: it closes at 20.00 Uhr."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.schild.q2",
+          "statement": "Am Donnerstag öffnet die Lounge um 6.30 Uhr.",
+          "answer": true,
+          "why": "Do means Donnerstag: 6.30 to 22.00 Uhr."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.schild.q3",
+          "statement": "Alle Reisenden dürfen in die Lounge.",
+          "answer": false,
+          "why": "Zutritt nur für berechtigte Kund:innen: only customers with the right ticket may go in."
+        },
+        {
+          "kind": "choice",
+          "id": "dev-a2-steps.schild.q4",
+          "q": "Wann schließt die Lounge am Sonntag?",
+          "options": [
+            "um 22 Uhr",
+            "um 20 Uhr",
+            "um 21 Uhr"
+          ],
+          "answer": 0,
+          "why": "So means Sonntag: 8.00 to 22.00 Uhr.",
+          "whyNot": [
+            "",
+            "20 Uhr is Saturday and public holidays.",
+            "21 Uhr is Monday to Wednesday."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev-a2-steps.formular",
+      "type": "exercise",
+      "title": "Priya joins a club",
+      "skill": "lesen",
+      "intro": "Priya fills in a form at the badminton club. Read it. Is each sentence richtig or falsch?",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "form",
+          "who": "priya",
+          "issuer": "Badmintonverein Kreuzberg 1990 e. V.",
+          "heading": "Mitgliedsantrag",
+          "headingEn": "Membership application",
+          "fields": [
+            {
+              "id": "dev-a2-steps.form.name",
+              "label": "Name, Vorname",
+              "value": "Nair, Priya",
+              "en": "Surname, first name"
+            },
+            {
+              "id": "dev-a2-steps.form.geburtsdatum",
+              "label": "Geburtsdatum",
+              "value": "14.02.1999",
+              "en": "Date of birth"
+            },
+            {
+              "id": "dev-a2-steps.form.adresse",
+              "label": "Straße, Hausnummer",
+              "value": "Wiener Straße 21",
+              "en": "Street, house number"
+            },
+            {
+              "id": "dev-a2-steps.form.ort",
+              "label": "PLZ, Wohnort",
+              "value": "10999 Berlin",
+              "en": "Postcode, town"
+            },
+            {
+              "id": "dev-a2-steps.form.email",
+              "label": "E-Mail",
+              "value": "priya.nair@email.de",
+              "en": "Email"
+            }
+          ],
+          "choices": [
+            {
+              "id": "dev-a2-steps.form.mitglied",
+              "label": "Mitgliedschaft",
+              "en": "Membership",
+              "options": [
+                "Erwachsene",
+                "Studierende",
+                "Familie"
+              ],
+              "chosen": 0
+            },
+            {
+              "id": "dev-a2-steps.form.erfahrung",
+              "label": "Erfahrung",
+              "en": "Experience",
+              "options": [
+                "keine",
+                "ein bisschen",
+                "viel"
+              ],
+              "chosen": 1
+            },
+            {
+              "id": "dev-a2-steps.form.training",
+              "label": "Training am",
+              "en": "Training on",
+              "options": [
+                "Dienstag",
+                "Donnerstag",
+                "Samstag"
+              ],
+              "chosen": 2
+            }
+          ],
+          "place": "Berlin",
+          "date": "12.11.",
+          "signature": "Priya Nair"
+        }
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.formular.q1",
+          "statement": "Priya hat noch nie Badminton gespielt.",
+          "answer": false,
+          "why": "Under Erfahrung she ticked ein bisschen: she has played a little."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.formular.q2",
+          "statement": "Priya möchte am Wochenende trainieren.",
+          "answer": true,
+          "why": "She ticked Samstag, and Saturday is at the weekend."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "dev-a2-steps.formular.q3",
+          "statement": "Priya ist Studentin.",
+          "answer": false,
+          "why": "She ticked Erwachsene (adults), not Studierende (students)."
+        }
       ]
     },
     {
@@ -80,19 +432,60 @@
       "skill": "schreiben",
       "part": "Teil 2",
       "task": "Write an email to Mia (30 to 40 words).",
-      "points": ["Introduce yourself: where you are from, since when you live in Berlin, your job.", "Say why you want a tandem.", "Suggest a time and a place."],
-      "words": ["das Tandem", "seit zwei Wochen", "weil", "Hast du Zeit?", "Viele Grüße"],
-      "wordTarget": { "min": 30, "max": 40 },
+      "points": [
+        "Introduce yourself: where you are from, since when you live in Berlin, your job.",
+        "Say why you want a tandem.",
+        "Suggest a time and a place."
+      ],
+      "words": [
+        "das Tandem",
+        "seit zwei Wochen",
+        "weil",
+        "Hast du Zeit?",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
       "model": {
-        "who": "narrator",
-        "lines": [
-          { "de": "Liebe Mia,", "en": "Dear Mia," },
-          { "de": "ich heiße Priya und komme aus Indien.", "en": "my name is Priya and I'm from India." },
-          { "de": "Ich wohne seit zwei Wochen in Berlin und arbeite als Softwaretesterin.", "en": "I've been living in Berlin for two weeks and I work as a software tester." },
-          { "de": "Ich suche ein Tandem, weil ich mehr Deutsch sprechen möchte.", "en": "I'm looking for a tandem because I want to speak more German." },
-          { "de": "Hast du am Samstag Zeit? Vielleicht in einem Café in Kreuzberg?", "en": "Are you free on Saturday? Maybe in a café in Kreuzberg?" },
-          { "de": "Viele Grüße, Priya", "en": "Best wishes, Priya" }
-        ]
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "who": "priya",
+          "from": "Priya Nair",
+          "to": "Mia",
+          "subject": "Tandem",
+          "subjectEn": "Tandem",
+          "greeting": {
+            "id": "dev-a2-steps.mail.greeting",
+            "de": "Liebe Mia,",
+            "en": "Dear Mia,"
+          },
+          "body": [
+            {
+              "id": "dev-a2-steps.mail.1",
+              "de": "ich heiße Priya und komme aus Indien. Ich wohne seit zwei Wochen in Berlin und arbeite als Softwaretesterin.",
+              "en": "my name is Priya and I'm from India. I've been living in Berlin for two weeks and I work as a software tester."
+            },
+            {
+              "id": "dev-a2-steps.mail.2",
+              "de": "Ich suche ein Tandem, weil ich mehr Deutsch sprechen möchte.",
+              "en": "I'm looking for a tandem because I want to speak more German."
+            },
+            {
+              "id": "dev-a2-steps.mail.3",
+              "de": "Hast du am Samstag Zeit? Vielleicht in einem Café in Kreuzberg?",
+              "en": "Are you free on Saturday? Maybe in a café in Kreuzberg?"
+            }
+          ],
+          "closing": {
+            "id": "dev-a2-steps.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya"
+        }
       },
       "tip": "Use seit with the present tense for something that started in the past and is still true: Ich wohne seit zwei Wochen in Berlin."
     },
@@ -102,31 +495,122 @@
       "title": "A course in the evening",
       "skill": "bild",
       "task": "Describe the photo. Say where it is, who you can see and what they are doing. Use Ich glaube, dass ... twice.",
-      "points": ["Where is it?", "Who can you see, and what are they doing?", "Two guesses with Ich glaube, dass ..."],
-      "words": ["der Kursraum", "an der Tafel stehen", "zuhören", "müde", "Auf dem Bild sieht man ..."],
+      "points": [
+        "Where is it?",
+        "Who can you see, and what are they doing?",
+        "Two guesses with Ich glaube, dass ..."
+      ],
+      "words": [
+        "der Kursraum",
+        "an der Tafel stehen",
+        "zuhören",
+        "müde",
+        "Auf dem Bild sieht man ..."
+      ],
       "picture": {
         "id": "classroom-lesson",
         "spots": [
-          { "id": "tafel", "x": 70, "y": 30, "article": "die", "de": "Tafel", "en": "the board" },
-          { "id": "lehrer", "x": 44, "y": 30, "article": "der", "de": "Lehrer", "en": "the teacher" },
-          { "id": "uhr", "x": 65.5, "y": 4, "article": "die", "de": "Uhr", "en": "the clock" },
-          { "id": "tuer", "x": 27, "y": 40, "article": "die", "de": "Tür", "en": "the door" },
-          { "id": "heft", "x": 29, "y": 59, "article": "das", "de": "Heft", "en": "the notebook" },
-          { "id": "laptop", "x": 55, "y": 65, "article": "der", "de": "Laptop", "en": "the laptop" },
-          { "id": "tasse", "x": 66, "y": 62, "article": "die", "de": "Tasse", "en": "the mug" },
-          { "id": "tisch", "x": 86, "y": 64, "article": "der", "de": "Tisch", "en": "the table" },
-          { "id": "stuhl", "x": 57, "y": 89, "article": "der", "de": "Stuhl", "en": "the chair" }
+          {
+            "id": "tafel",
+            "x": 70,
+            "y": 30,
+            "article": "die",
+            "de": "Tafel",
+            "en": "the board"
+          },
+          {
+            "id": "lehrer",
+            "x": 44,
+            "y": 30,
+            "article": "der",
+            "de": "Lehrer",
+            "en": "the teacher"
+          },
+          {
+            "id": "uhr",
+            "x": 65.5,
+            "y": 4,
+            "article": "die",
+            "de": "Uhr",
+            "en": "the clock"
+          },
+          {
+            "id": "tuer",
+            "x": 27,
+            "y": 40,
+            "article": "die",
+            "de": "Tür",
+            "en": "the door"
+          },
+          {
+            "id": "heft",
+            "x": 29,
+            "y": 59,
+            "article": "das",
+            "de": "Heft",
+            "en": "the notebook"
+          },
+          {
+            "id": "laptop",
+            "x": 55,
+            "y": 65,
+            "article": "der",
+            "de": "Laptop",
+            "en": "the laptop"
+          },
+          {
+            "id": "tasse",
+            "x": 66,
+            "y": 62,
+            "article": "die",
+            "de": "Tasse",
+            "en": "the mug"
+          },
+          {
+            "id": "tisch",
+            "x": 86,
+            "y": 64,
+            "article": "der",
+            "de": "Tisch",
+            "en": "the table"
+          },
+          {
+            "id": "stuhl",
+            "x": 57,
+            "y": 89,
+            "article": "der",
+            "de": "Stuhl",
+            "en": "the chair"
+          }
         ]
       },
       "model": {
         "who": "narrator",
         "lines": [
-          { "de": "Auf dem Bild sieht man einen Kursraum.", "en": "In the picture you can see a classroom." },
-          { "de": "Ein Lehrer steht an der Tafel und erklärt etwas.", "en": "A teacher is standing at the board and explaining something." },
-          { "de": "Zwei Männer sitzen an weißen Tischen und hören zu.", "en": "Two men are sitting at white tables and listening." },
-          { "de": "Auf dem Tisch stehen ein Laptop und eine gelbe Tasse.", "en": "There is a laptop and a yellow mug on the table." },
-          { "de": "Ich glaube, dass das ein Kurs über Elektrik ist.", "en": "I think that it's a course about electrics." },
-          { "de": "Ich glaube, dass der Mann links ein bisschen müde ist.", "en": "I think that the man on the left is a bit tired." }
+          {
+            "de": "Auf dem Bild sieht man einen Kursraum.",
+            "en": "In the picture you can see a classroom."
+          },
+          {
+            "de": "Ein Lehrer steht an der Tafel und erklärt etwas.",
+            "en": "A teacher is standing at the board and explaining something."
+          },
+          {
+            "de": "Zwei Männer sitzen an weißen Tischen und hören zu.",
+            "en": "Two men are sitting at white tables and listening."
+          },
+          {
+            "de": "Auf dem Tisch stehen ein Laptop und eine gelbe Tasse.",
+            "en": "There is a laptop and a yellow mug on the table."
+          },
+          {
+            "de": "Ich glaube, dass das ein Kurs über Elektrik ist.",
+            "en": "I think that it's a course about electrics."
+          },
+          {
+            "de": "Ich glaube, dass der Mann links ein bisschen müde ist.",
+            "en": "I think that the man on the left is a bit tired."
+          }
         ]
       }
     },
@@ -137,19 +621,58 @@
       "skill": "sprechen",
       "part": "Teil 2",
       "task": "Talk for about one minute about yourself. Use the four words on the card.",
-      "points": ["Herkunft: where you are from", "Wohnort: where you live, and since when", "Arbeit: your job", "Freizeit: what you do in your free time"],
-      "words": ["Ich komme aus ...", "Ich wohne seit ... in ...", "Ich arbeite als ...", "In meiner Freizeit ..."],
+      "points": [
+        "Herkunft: where you are from",
+        "Wohnort: where you live, and since when",
+        "Arbeit: your job",
+        "Freizeit: what you do in your free time"
+      ],
+      "words": [
+        "Ich komme aus ...",
+        "Ich wohne seit ... in ...",
+        "Ich arbeite als ...",
+        "In meiner Freizeit ..."
+      ],
       "model": {
         "who": "narrator",
         "lines": [
-          { "de": "Ich heiße Sam und komme aus Manchester.", "en": "My name is Sam and I'm from Manchester." },
-          { "de": "Ich wohne seit sechs Monaten in Leipzig.", "en": "I've been living in Leipzig for six months." },
-          { "de": "Ich arbeite als Ingenieur bei einer Autofirma.", "en": "I work as an engineer at a car company." },
-          { "de": "In meiner Freizeit laufe ich gern.", "en": "In my free time I like running." }
+          {
+            "de": "Ich heiße Sam und komme aus Manchester.",
+            "en": "My name is Sam and I'm from Manchester."
+          },
+          {
+            "de": "Ich wohne seit sechs Monaten in Leipzig.",
+            "en": "I've been living in Leipzig for six months."
+          },
+          {
+            "de": "Ich arbeite als Ingenieur bei einer Autofirma.",
+            "en": "I work as an engineer at a car company."
+          },
+          {
+            "de": "In meiner Freizeit laufe ich gern.",
+            "en": "In my free time I like running."
+          }
         ]
       }
     }
   ],
-  "scoreBands": [{ "min": 0, "text": "This preview has no quiz." }],
-  "task": { "text": "Check every new step in light and dark, on a phone and on a laptop.", "checklist": ["Listening", "Reading", "Sign", "Writing", "Picture", "Speaking"] }
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "This preview has no quiz."
+    }
+  ],
+  "task": {
+    "text": "Check every new step in light and dark, on a phone and on a laptop.",
+    "checklist": [
+      "Notes and messages",
+      "Listening",
+      "Reading",
+      "Sign",
+      "Form",
+      "Writing",
+      "Picture",
+      "Speaking"
+    ]
+  }
 }

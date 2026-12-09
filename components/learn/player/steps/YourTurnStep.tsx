@@ -8,11 +8,13 @@ import { SayItButton, SayItPanel } from "@/components/SayIt";
 import { German } from "@/components/learn/German";
 import { RichGloss } from "@/components/learn/GlossaryText";
 import { PhotoHotspots } from "@/components/learn/PhotoHotspots";
+import { WrittenText } from "@/components/learn/WrittenText";
 import { LABEL } from "@/components/learn/styles";
 import { Button } from "@/components/ui/button";
 import { useSayIt } from "@/hooks/use-say-it";
 import { lessonIdFromItemId } from "@/lib/content/lesson-id";
 import { getPicture } from "@/lib/content/pictures";
+import type { Line } from "@/lib/content/schema";
 import { countWords, splitArticle, wordTargetText } from "@/lib/content/your-turn";
 import { StepHeader } from "../StepHeader";
 import { skillLabel, stepHint } from "../player-copy";
@@ -129,7 +131,15 @@ export function YourTurnStep({ step, ctx }: StepProps<"yourTurn">) {
         </aside>
       )}
 
-      {isModelShown ? (
+      {isModelShown && step.model.written ? (
+        <section aria-labelledby={`${step.id}-model`} className="space-y-3 lb-reply">
+          <p id={`${step.id}-model`} className={LABEL}>
+            A model answer
+          </p>
+          <WrittenText written={step.model.written} showEnglish={state.showEnglish} nameOf={(who, name) => ctx.speakerLabel({ who, name } as Line)} lead={ctx.cast.lead} canListen />
+          <p className="text-sm text-ink-2">Yours can be different and still be right. Check that you covered every point.</p>
+        </section>
+      ) : isModelShown ? (
         <section aria-labelledby={`${step.id}-model`} className="space-y-3 rounded-lg border border-line bg-surface p-5 lb-reply">
           <p id={`${step.id}-model`} className={LABEL}>
             A model answer

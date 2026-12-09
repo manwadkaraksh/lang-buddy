@@ -216,31 +216,34 @@
           "time": "day",
           "place": "Filling it in",
           "lines": [
-            {
-              "id": "a1-61.scene.m2.1",
-              "who": "maya",
-              "mood": "neutral",
-              "stage": "(writing)",
-              "de": "Nachname: Brooks. Vorname: Maya. Geburtsdatum: 03.11.1998. Geburtsort: Leeds. Staatsangehörigkeit: britisch.",
-              "en": "Surname: Brooks. First name: Maya. Date of birth: 03.11.1998. Place of birth: Leeds. Nationality: British."
-            },
-            {
-              "id": "a1-61.scene.m2.2",
-              "who": "maya",
-              "mood": "neutral",
-              "stage": "(writing)",
-              "de": "Straße, Hausnummer: Kastanienallee 12. PLZ, Wohnort: 10435 Berlin. Telefon: 0151 23456789. E-Mail: maya.b@email.de.",
-              "en": "Street, house number: Kastanienallee 12. Postcode, town: 10435 Berlin. Phone: 0151 23456789. Email: maya.b@email.de."
-            },
-            {
-              "id": "a1-61.scene.m2.3",
-              "who": "maya",
-              "mood": "happy",
-              "stage": "(writing)",
-              "de": "Familienstand: ledig. Beruf: Designerin. Unterschrift ... und Datum: 03.10. Fertig!",
-              "en": "Marital status: single. Job: designer. Signature ... and date: 03.10. Done!"
-            }
+            { "id": "a1-61.scene.m2.1", "who": "maya", "mood": "happy", "de": "Fertig!", "en": "Done!" }
           ],
+          "writtenFirst": true,
+          "written": {
+            "format": "form",
+            "who": "maya",
+            "issuer": "Fitnessstudio Prenzlauer Berg",
+            "heading": "Anmeldung",
+            "headingEn": "Membership form",
+            "fields": [
+              { "id": "a1-61.form.nachname", "label": "Nachname", "value": "Brooks", "en": "Surname" },
+              { "id": "a1-61.form.vorname", "label": "Vorname", "value": "Maya", "en": "First name" },
+              { "id": "a1-61.form.geburtsdatum", "label": "Geburtsdatum", "value": "03.11.1998", "en": "Date of birth" },
+              { "id": "a1-61.form.geburtsort", "label": "Geburtsort", "value": "Leeds", "en": "Place of birth" },
+              { "id": "a1-61.form.staatsangehoerigkeit", "label": "Staatsangehörigkeit", "value": "britisch", "en": "Nationality" },
+              { "id": "a1-61.form.strasse", "label": "Straße, Hausnummer", "value": "Kastanienallee 12", "en": "Street, house number" },
+              { "id": "a1-61.form.plz", "label": "PLZ, Wohnort", "value": "10435 Berlin", "en": "Postcode, town" },
+              { "id": "a1-61.form.telefon", "label": "Telefon", "value": "0151 23456789", "en": "Phone" },
+              { "id": "a1-61.form.email", "label": "E-Mail", "value": "maya.b@email.de", "en": "Email" },
+              { "id": "a1-61.form.beruf", "label": "Beruf", "value": "Designerin", "en": "Job" }
+            ],
+            "choices": [
+              { "id": "a1-61.form.familienstand", "label": "Familienstand", "en": "Marital status", "options": ["ledig","verheiratet","geschieden","verwitwet"], "chosen": 0 }
+            ],
+            "place": "Berlin",
+            "date": "03.10.",
+            "signature": "Maya Brooks"
+          },
           "collects": [
             "w.nachname",
             "w.vorname",

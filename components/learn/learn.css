@@ -75,6 +75,9 @@
   --av-bg-ozturk: #f0ddcb;
   --av-bg-lena: #fbdde8;
   --av-bg-sophie: #d9eeee;
+  /* the post office's yellow notification card (a written text), not the sticky-note yellow of personal notes */
+  --lb-postcard: #fbe7a1;
+  --lb-postcard-edge: #b08a1e;
   /* the A2 cast */
   --av-gold: #d9a63a;
   --av-bindi: #c2362f;
@@ -149,6 +152,8 @@
   --bd-dim: 0;
 }
 .dark {
+  --lb-postcard: #3a3014;
+  --lb-postcard-edge: #a8862a;
   --av-qmark: #f0e6d8;
   --av-bg-x0: #2b3744;
   --av-bg-x1: #38402a;
@@ -301,3 +306,6 @@
   100% { transform: none; }
 }
 @media (prefers-reduced-motion: reduce) { .lb-board *, .lb-board *::before { animation: none !important; } }
+
+/* Written texts in their real shape (WrittenText). */
+.lb-postcard { background: var(--lb-postcard); border-color: var(--lb-postcard-edge); }

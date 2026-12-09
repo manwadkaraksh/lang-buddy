@@ -40,10 +40,14 @@
           "scene": "kitchen",
           "time": "evening",
           "place": "The text · Friday",
-          "lines": [
-            { "id": "a1-23.scene.m1.1", "who": "jonas", "mood": "happy", "stage": "(text)", "de": "Treffen wir uns morgen um halb acht am Kino?", "en": "Shall we meet tomorrow at half seven at the cinema?" },
-            { "id": "a1-23.scene.m1.2", "who": "maya", "mood": "happy", "stage": "(text)", "de": "Klar! Bis morgen!", "en": "Sure! See you tomorrow!" }
-          ],
+          "lines": [],
+          "written": {
+            "format": "chat",
+            "messages": [
+              { "id": "a1-23.chat.1", "who": "jonas", "mood": "happy", "de": "Treffen wir uns morgen um halb acht am Kino?", "en": "Shall we meet tomorrow at half seven at the cinema?", "time": "18:42" },
+              { "id": "a1-23.chat.2", "who": "maya", "mood": "happy", "de": "Klar! Bis morgen!", "en": "Sure! See you tomorrow!", "time": "18:45" }
+            ]
+          },
           "collects": ["w.treffen-wir-uns", "w.halb-acht", "w.kino"]
         },
         {

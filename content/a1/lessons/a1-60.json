@@ -165,38 +165,24 @@
           "time": "evening",
           "place": "The email",
           "lines": [
-            {
-              "id": "a1-60.scene.m1.1",
-              "who": "narrator",
-              "mood": "neutral",
-              "de": "Maya und Sophie möchten Lena in München besuchen. Maya schreibt an ein Hotel.",
-              "en": "Maya and Sophie want to visit Lena in Munich. Maya writes to a hotel."
-            },
-            {
-              "id": "a1-60.scene.m1.2",
-              "who": "maya",
-              "mood": "neutral",
-              "stage": "(writing)",
-              "de": "Betreff: Zimmerreservierung vom 11. bis 13. Juli. Sehr geehrte Damen und Herren, ich möchte vom 11. bis zum 13. Juli ein Doppelzimmer reservieren. Wir sind zwei Personen.",
-              "en": "Subject: Room reservation from 11 to 13 July. Dear Sir or Madam, I'd like to reserve a double room from 11 to 13 July. There are two of us."
-            },
-            {
-              "id": "a1-60.scene.m1.3",
-              "who": "maya",
-              "mood": "neutral",
-              "stage": "(writing)",
-              "de": "Haben Sie noch ein Zimmer frei? Was kostet das Zimmer pro Nacht mit Frühstück? Und gibt es einen Parkplatz?",
-              "en": "Do you have a room free? What does the room cost per night with breakfast? And is there a parking space?"
-            },
-            {
-              "id": "a1-60.scene.m1.4",
-              "who": "maya",
-              "mood": "happy",
-              "stage": "(writing)",
-              "de": "Bitte antworten Sie mir bis Freitag. Mit freundlichen Grüßen, Maya Brooks",
-              "en": "Please reply to me by Friday. Kind regards, Maya Brooks"
-            }
+            { "id": "a1-60.scene.m1.1", "who": "narrator", "mood": "neutral", "de": "Maya und Sophie möchten Lena in München besuchen. Maya schreibt an ein Hotel.", "en": "Maya and Sophie want to visit Lena in Munich. Maya writes to a hotel." }
           ],
+          "written": {
+            "format": "email",
+            "who": "maya",
+            "from": "Maya Brooks",
+            "to": "Hotel Lindenhof, München",
+            "subject": "Zimmerreservierung vom 11. bis 13. Juli",
+            "subjectEn": "Room reservation from 11 to 13 July",
+            "greeting": { "id": "a1-60.mail.greeting", "de": "Sehr geehrte Damen und Herren,", "en": "Dear Sir or Madam," },
+            "body": [
+              { "id": "a1-60.mail.1", "de": "ich möchte vom 11. bis zum 13. Juli ein Doppelzimmer reservieren. Wir sind zwei Personen.", "en": "I'd like to reserve a double room from 11 to 13 July. There are two of us." },
+              { "id": "a1-60.mail.2", "de": "Haben Sie noch ein Zimmer frei? Was kostet das Zimmer pro Nacht mit Frühstück? Und gibt es einen Parkplatz?", "en": "Do you have a room free? What does the room cost per night with breakfast? And is there a parking space?" },
+              { "id": "a1-60.mail.3", "de": "Bitte antworten Sie mir bis Freitag.", "en": "Please reply to me by Friday." }
+            ],
+            "closing": { "id": "a1-60.mail.closing", "de": "Mit freundlichen Grüßen", "en": "Kind regards" },
+            "signature": "Maya Brooks"
+          },
           "collects": [
             "w.zimmerreservierung",
             "w.betreff",

@@ -6,17 +6,20 @@ import { isAvatarWho } from "@/components/learn/avatar/avatar-types";
 import { Gloss } from "@/components/learn/GlossaryText";
 import { Bubble } from "@/components/learn/Bubble";
 import { SceneStage, type StageSpeaker } from "@/components/learn/SceneStage";
+import { WrittenText } from "@/components/learn/WrittenText";
 import { German } from "@/components/learn/German";
 import { FOCUS_RING } from "@/components/learn/styles";
 import { Button } from "@/components/ui/button";
 import { speakAll, stopSpeaking, useSceneSpeaking } from "@/hooks/use-speak";
 import { speakerOfLine } from "@/lib/audio/speaker";
+import type { Line } from "@/lib/content/schema";
+import { voicedParts, writtenSpeakers } from "@/lib/content/written";
 import { cn } from "@/lib/utils";
 import { StepHeader } from "../StepHeader";
 import { stepHint } from "../player-copy";
 import type { StepProps } from "../player-types";
 
-/** The story scene: moment tabs, chat bubbles that pop in one after another, and the phrases collected so far. */
+/** The story scene: moment tabs, chat bubbles that pop in one after another, any letter, email, form or message shown in its real shape, and the phrases collected so far. */
 export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
   const { lesson, state, dispatch, speakerLabel } = ctx;
   const index = Math.min(state.momentIndex[step.id] ?? 0, step.moments.length - 1);
@@ -37,13 +40,24 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
   const chipIds = [...new Set(step.moments.flatMap((m) => m.collects))];
   // Each speaker shows the mood of their first line and reacts when that bubble pops in (the bubbles are 0.6s apart).
   const speakers: StageSpeaker[] = [];
+  const nameOf = (who: string, name?: string) => speakerLabel({ who, name } as Line);
+  // The writer of a letter or form, and the people in a chat, stand on the stage too.
+  const writers = moment.written ? writtenSpeakers(moment.written) : [];
   moment.lines.forEach((line, i) => {
     if (isAvatarWho(line.who) && !speakers.some((s) => s.who === line.who)) speakers.push({ who: line.who, mood: line.mood, delay: i * 0.6 });
     else if (line.who === "extra" && !speakers.some((s) => s.who === "extra" && s.name === line.name)) {
       speakers.push({ who: "extra", name: line.name, look: line.look, mood: line.mood, delay: i * 0.6 });
     }
   });
+  writers.forEach((writer) => {
+    const delay = moment.writtenFirst ? 0 : moment.lines.length * 0.6;
+    if (isAvatarWho(writer.who) && !speakers.some((s) => s.who === writer.who)) speakers.push({ who: writer.who, mood: "neutral", delay });
+    else if (writer.who === "extra" && !speakers.some((s) => s.who === "extra" && s.name === writer.name)) speakers.push({ who: "extra", name: writer.name, look: writer.look, mood: "neutral", delay });
+  });
   const isLast = index === step.moments.length - 1;
+  const spoken = moment.lines.filter((line) => !line.mistake).map((line) => ({ text: line.de, ...speakerOfLine(line) }));
+  const read = moment.written ? voicedParts(moment.written).map((part) => ({ text: part.text, ...part.speaker })) : [];
+  const sceneAudio = moment.writtenFirst ? [...read, ...spoken] : [...spoken, ...read];
 
   function selectMoment(next: number) {
     dispatch({ type: "setMoment", stepId: step.id, index: next });
@@ -72,7 +86,7 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
           variant="outline"
           size="sm"
           className="min-h-11"
-          onClick={() => (isSceneSpeaking ? stopSpeaking() : void speakAll(moment.lines.filter((line) => !line.mistake).map((line) => ({ text: line.de, ...speakerOfLine(line) }))))}
+          onClick={() => (isSceneSpeaking ? stopSpeaking() : void speakAll(sceneAudio))}
         >
           {isSceneSpeaking ? <Square aria-hidden className="fill-current" /> : <Volume2 aria-hidden />}
           {isSceneSpeaking ? "Stop the scene" : "Play the scene"}
@@ -117,6 +131,8 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
       >
         <SceneStage scene={moment.scene} time={moment.time} place={moment.place} speakers={speakers} />
 
+        <div className={cn("flex min-w-0 gap-4", moment.writtenFirst ? "flex-col-reverse" : "flex-col")}>
+        {moment.lines.length > 0 && (
         <ol className="space-y-4">
           {moment.lines.map((line, i) => (
             <Bubble
@@ -130,6 +146,19 @@ export function DialogueStep({ step, ctx }: StepProps<"dialogue">) {
             />
           ))}
         </ol>
+        )}
+        {/* A letter, email, form or message is shown as itself, after the lines that lead up to it. */}
+        {moment.written && (
+          <WrittenText
+            written={moment.written}
+            showEnglish={state.showEnglish}
+            nameOf={nameOf}
+            lead={ctx.cast.lead}
+            className="lb-bubble"
+            style={{ "--i": moment.writtenFirst ? 0 : moment.lines.length } as React.CSSProperties}
+          />
+        )}
+        </div>
       </div>
 
       {isLast && step.caption && <p className="rounded-md bg-brand-wash p-4 font-semibold"><Gloss id="caption" text={step.caption} /></p>}

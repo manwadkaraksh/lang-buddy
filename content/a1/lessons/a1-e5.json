@@ -194,16 +194,18 @@
           "scene": "stairwell",
           "time": "evening",
           "place": "The note",
-          "lines": [
-            {
-              "id": "a1-e5.scene.m1.1",
-              "who": "narrator",
-              "mood": "neutral",
-              "stage": "(the note)",
-              "de": "Liebe Nachbarn, bitte beachten Sie die Ruhezeiten: Mo–Sa 22–6 Uhr und sonntags den ganzen Tag. Bitte trennen Sie den Müll richtig! Glas gehört NICHT in die gelbe Tonne. Vielen Dank! Die Hausverwaltung",
-              "en": "Dear neighbours, please observe the quiet hours: Mon–Sat 10 pm–6 am and all day on Sundays. Please sort the rubbish correctly! Glass does NOT go in the yellow bin. Thank you! The property management"
-            }
-          ],
+          "lines": [],
+          "written": {
+            "format": "note",
+            "who": "narrator",
+            "greeting": { "id": "a1-e5.note.greeting", "de": "Liebe Nachbarn,", "en": "Dear neighbours," },
+            "body": [
+              { "id": "a1-e5.note.1", "de": "bitte beachten Sie die Ruhezeiten: Mo–Sa 22–6 Uhr und sonntags den ganzen Tag.", "en": "please observe the quiet hours: Mon–Sat 10 pm–6 am and all day on Sundays." },
+              { "id": "a1-e5.note.2", "de": "Bitte trennen Sie den Müll richtig! Glas gehört NICHT in die gelbe Tonne.", "en": "Please sort the rubbish correctly! Glass does NOT go in the yellow bin." }
+            ],
+            "closing": { "id": "a1-e5.note.closing", "de": "Vielen Dank!", "en": "Thank you!" },
+            "signature": "Die Hausverwaltung"
+          },
           "collects": [
             "w.hausverwaltung",
             "w.ruhezeit",

@@ -35,7 +35,9 @@ export function sentencesOf(lesson: Lesson): PracticeSentence[] {
   for (const step of lesson.steps) {
     if (step.type !== "dialogue") continue;
     for (const moment of step.moments) {
-      for (const line of moment.lines) {
+      // Text messages are everyday sentences too; letters, forms and notices are read, not said.
+      const messages = moment.written?.format === "chat" ? moment.written.messages : [];
+      for (const line of [...moment.lines, ...messages]) {
         if (line.who === "narrator" || line.mistake || !isSayable(line.de) || seen.has(line.de)) continue;
         seen.add(line.de);
         result.push({ id: line.id, lessonId: lesson.id, lessonNumber: lesson.number, lessonTitle: lesson.title, de: line.de, en: line.en });

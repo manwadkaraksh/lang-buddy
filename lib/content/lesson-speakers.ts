@@ -1,4 +1,5 @@
 import type { Lesson, Line } from "./schema";
+import { writtenSpeakers } from "./written";
 
 type CastSpeaker = Exclude<Line["who"], "narrator" | "extra">;
 
@@ -10,7 +11,10 @@ export function lessonSpeakers(lesson: Lesson): CastSpeaker[] {
   };
   for (const step of lesson.steps) {
     if (step.type === "dialogue") {
-      step.moments.forEach((moment) => moment.lines.forEach((line) => add(line.who)));
+      step.moments.forEach((moment) => {
+        moment.lines.forEach((line) => add(line.who));
+        if (moment.written) writtenSpeakers(moment.written).forEach((speaker) => add(speaker.who as Line["who"]));
+      });
     } else if (step.type === "mistakes") {
       step.items.forEach((item) => {
         add(item.said.who);

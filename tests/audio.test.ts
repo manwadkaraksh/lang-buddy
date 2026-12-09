@@ -16,8 +16,8 @@ const lessons = readdirSync(lessonFolder)
 
 describe("voices", () => {
   it("gives every character in the cast one voice, and no two characters share one", () => {
-    // The A2 cast gets its voices with the A2 audio (PRD 8.17, Phase 7); until then this covers the narrator and the A1 cast.
-    const A2_WITHOUT_VOICES = ["priya", "brandt", "carlos", "aylin", "amma", "stefan", "ute", "kowalski"];
+    // Ute and Frau Kowalski get their voices with the modules they first appear in (PRD 8.17).
+    const A2_WITHOUT_VOICES = ["ute", "kowalski"];
     const people = CharId.options.filter((who) => who !== "extra" && !A2_WITHOUT_VOICES.includes(who));
     const voices = people.map((who) => voiceFor({ who }));
     expect(voices).not.toContain(FALLBACK_VOICE);
@@ -49,11 +49,16 @@ describe("voices", () => {
 });
 
 describe("delivery", () => {
-  it("changes only Frau Schulz, who is Elke spoken slower and lower", () => {
-    expect(Object.keys(CAST_DELIVERY)).toEqual(["schulz"]);
+  it("changes only Frau Schulz (Elke spoken slower and lower) and Amma (slower, in a language she is learning)", () => {
+    expect(Object.keys(CAST_DELIVERY)).toEqual(["schulz", "amma"]);
     expect(deliveryFor({ who: "schulz" })).toEqual({ rate: "-12%", pitch: "-8%" });
     expect(deliveryFor({ who: "maya" })).toBeUndefined();
     expect(voiceFor({ who: "schulz" })).toBe("de-DE-ElkeNeural");
+  });
+
+  it("tells a multilingual voice from another language that the text is German, and leaves German voices as they were", () => {
+    expect(buildSsml("Hallo", "en-US-AvaMultilingualNeural")).toContain('<lang xml:lang="de-DE">Hallo</lang>');
+    expect(buildSsml("Hallo", "de-DE-KatjaNeural")).not.toContain("<lang");
   });
 
   it("puts the delivery in the SSML and in the cache key, and leaves other clips' keys as they were", () => {

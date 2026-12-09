@@ -234,7 +234,7 @@ function mixAnswerPositions(lesson: Lesson): Lesson {
   return {
     ...lesson,
     steps: lesson.steps.map((step) => {
-      if (step.type === "quiz") {
+      if (step.type === "quiz" || step.type === "practice") {
         return {
           ...step,
           questions: step.questions.map((question) =>

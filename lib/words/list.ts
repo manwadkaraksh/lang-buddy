@@ -1,4 +1,6 @@
-import type { CourseIndex } from "@/lib/notes/browse";
+import { lessonTagText, levelKeyOf, moduleChipLabel, moduleKeyOf, type CourseIndex } from "@/lib/content/course-index";
+import { isLevelId, levelCode } from "@/lib/content/levels";
+import { lessonChipLabel } from "@/lib/notes/browse";
 import type { SavedWord } from "@/lib/words/snapshot";
 import { foldUmlauts } from "@/lib/words/umlaut-spellings";
 
@@ -16,19 +18,18 @@ export type WordFilters = {
   /** Empty means every source. */
   sources: Source[];
   saved: SavedPeriod;
-  /** "all" or a module number ("3"): only words saved from a lesson of that module. */
+  /** "all" or a level id ("a2"): only words saved from a lesson of that level. */
+  level: string;
+  /** "all" or a module id ("a2-m1"): only words saved from a lesson of that module. */
   module: string;
   /** "all" or a lesson id ("a1-12"): only words saved from that lesson. */
   lesson: string;
 };
 
-export const NO_FILTERS: WordFilters = { type: "all", article: "all", sources: [], saved: "any", module: "all", lesson: "all" };
+export const NO_FILTERS: WordFilters = { type: "all", article: "all", sources: [], saved: "any", level: "all", module: "all", lesson: "all" };
 
-/** "Lesson 12 · Module 2" for a word saved from a lesson, or null for any other word. */
-export function wordLessonTag(word: Pick<SavedWord, "lessonNumber" | "moduleNumber">): string | null {
-  if (!word.lessonNumber || !word.moduleNumber) return null;
-  return `Lesson ${word.lessonNumber} · Module ${word.moduleNumber}`;
-}
+/** "A1 · Lesson 12 · Module 2" for a word saved from a lesson, or null for any other word. */
+export const wordLessonTag = (word: Pick<SavedWord, "lessonKey" | "lessonNumber" | "moduleNumber">): string | null => lessonTagText(word);
 
 /** How many words know their lesson: the Module and Lesson filters only appear when this is above zero. */
 export const countLessonWords = (words: SavedWord[]) => words.filter((word) => word.lessonKey).length;
@@ -95,14 +96,12 @@ export type AppliedFilter = { key: string; label: string };
 export function appliedFilters(filters: WordFilters, course: CourseIndex = []): AppliedFilter[] {
   const applied: AppliedFilter[] = [];
   if (filters.type !== "all") applied.push({ key: "type", label: typeLabel(filters.type) });
+  if (filters.level !== "all" && isLevelId(filters.level)) applied.push({ key: "level", label: levelCode(filters.level) });
   if (filters.module !== "all") {
-    const entry = course.find((module) => String(module.number) === filters.module);
-    applied.push({ key: "module", label: entry ? `Module ${entry.number} · ${entry.shortTitle}` : `Module ${filters.module}` });
+    const entry = course.find((module) => module.id === filters.module);
+    applied.push({ key: "module", label: entry ? moduleChipLabel(entry) : "One module" });
   }
-  if (filters.lesson !== "all") {
-    const entry = course.flatMap((module) => module.lessons).find((lesson) => lesson.key === filters.lesson);
-    applied.push({ key: "lesson", label: entry ? `Lesson ${entry.number}` : "One lesson" });
-  }
+  if (filters.lesson !== "all") applied.push({ key: "lesson", label: lessonChipLabel(filters.lesson, course) });
   for (const source of Object.keys(SOURCE_LABELS) as Source[]) {
     if (filters.sources.includes(source)) applied.push({ key: `source:${source}`, label: SOURCE_LABELS[source] });
   }
@@ -119,6 +118,7 @@ export function withType(filters: WordFilters, type: string): WordFilters {
 export function withoutFilter(filters: WordFilters, key: string): WordFilters {
   if (key === "type") return withType(filters, "all");
   if (key === "saved") return { ...filters, saved: "any" };
+  if (key === "level") return { ...filters, level: "all", module: "all", lesson: "all" };
   if (key === "module") return { ...filters, module: "all", lesson: "all" };
   if (key === "lesson") return { ...filters, lesson: "all" };
   if (key.startsWith("source:")) return { ...filters, sources: filters.sources.filter((s) => `source:${s}` !== key) };
@@ -165,7 +165,8 @@ export function filterWords(words: SavedWord[], filters: WordFilters, now = Date
     if (filters.type !== "all" && typeKey(word) !== filters.type) return false;
     if (filters.article !== "all" && word.article !== filters.article) return false;
     if (filters.sources.length > 0 && !filters.sources.includes(word.source)) return false;
-    if (filters.module !== "all" && String(word.moduleNumber ?? "") !== filters.module) return false;
+    if (filters.level !== "all" && levelKeyOf(word) !== filters.level) return false;
+    if (filters.module !== "all" && moduleKeyOf(word) !== filters.module) return false;
     if (filters.lesson !== "all" && word.lessonKey !== filters.lesson) return false;
     if (since !== null && Date.parse(word.createdAt) < since) return false;
     return true;

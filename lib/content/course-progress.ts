@@ -12,9 +12,9 @@ export type LessonProgress = {
 
 export type LessonStatus = "locked" | "available" | "started" | "completed";
 
-/** Extras (a1-e1 and so on) are not in the playlist: they are optional and never block the next lesson. */
+/** Extras (a1-e1) and a module's exam practice (a2-p1, last in its module) are not in the playlist: optional, never blocking the next lesson. */
 export function isExtraLesson(lessonId: string): boolean {
-  return /-e\d+$/.test(lessonId);
+  return /-[ep]\d+$/.test(lessonId);
 }
 
 /**

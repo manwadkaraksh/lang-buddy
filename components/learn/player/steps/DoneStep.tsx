@@ -15,6 +15,7 @@ import { scoreMessage } from "@/lib/content/score-tone";
 import { lessonWordRows } from "@/lib/learn/lesson-words";
 import { cn } from "@/lib/utils";
 import type { PlayerContext } from "../player-types";
+import { lessonName } from "@/lib/content/lesson-id";
 
 // Confetti in brand and neutral colours only: red, blue and article green keep their one job elsewhere.
 const CONFETTI_COLOURS = ["bg-brand", "bg-brand-ink", "bg-ink-2", "bg-sticky-tag-bg"];
@@ -56,7 +57,7 @@ export function DoneStep({ ctx }: { ctx: PlayerContext }) {
       </div>
 
       <header className="space-y-2 text-center">
-        <p className={LABEL}>Lesson {lesson.number} complete</p>
+        <p className={LABEL}>{lessonName(lesson)} complete</p>
         <h1 ref={headingRef} tabIndex={-1} className="text-title-lg outline-none">
           <German>{tone.heading}</German>
         </h1>

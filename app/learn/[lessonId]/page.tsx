@@ -10,6 +10,7 @@ import { followingLesson } from "@/lib/learn/following-lesson";
 import { getLessonNote } from "@/lib/learn/lesson-note";
 import { createClient } from "@/lib/supabase/server";
 import { getSavedMarks } from "@/lib/words/saved-forms";
+import { lessonName } from "@/lib/content/lesson-id";
 
 export const dynamicParams = false; // unknown ids are 404s
 
@@ -19,7 +20,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ lessonId: string }> }) {
   const lesson = getLesson((await params).lessonId);
-  return { title: lesson ? `Lesson ${lesson.number}: ${lesson.title}` : "Lesson" };
+  return { title: lesson ? `${lessonName(lesson)}: ${lesson.title}` : "Lesson" };
 }
 
 export default async function LessonPage({ params }: { params: Promise<{ lessonId: string }> }) {

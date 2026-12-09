@@ -1,4 +1,5 @@
 import type { LessonView, ModuleView } from "@/lib/learn/course-view";
+import { lessonName } from "@/lib/content/lesson-id";
 
 /** The numbers the module list and the module card show: main lessons only; extras and the optional lesson 0 are counted apart. */
 export function moduleCounts(module: ModuleView) {
@@ -27,5 +28,5 @@ export function startLabel(lesson: LessonView, short = false): string {
 
 export function lessonLabel(lesson: LessonView): string {
   const state = { locked: "Locked", available: "Ready to start", started: "In progress", completed: "Completed" }[lesson.status];
-  return `${lesson.isExtra ? "Extra" : "Lesson"} ${lesson.number}: ${lesson.title}. ${state}.`;
+  return `${lessonName(lesson)}: ${lesson.title}. ${state}.`;
 }

@@ -8,6 +8,7 @@ import type { AvatarWho } from "@/components/learn/avatar/avatar-types";
 import type { LessonView, ModuleView } from "@/lib/learn/course-view";
 import { cn } from "@/lib/utils";
 import { checkpointTitle, foldableLessons, lessonLabel, moduleCounts } from "./course-helpers";
+import { isExamPracticeId } from "@/lib/content/lesson-id";
 
 export const CHECKPOINT_ID = "checkpoint";
 
@@ -154,7 +155,7 @@ export function ModulePanel({
                     {isNext && <span className="rounded-full bg-brand-wash px-2 py-0.5 font-bold text-brand-ink">Up next</span>}
                     {lesson ? (
                       <span>
-                        {lesson.isExtra && "Extra · "}
+                        {lesson.isExtra && (isExamPracticeId(lesson.id) ? "Exam practice · " : "Extra · ")}
                         {lesson.status === "started" && !isNext && "In progress · "}
                         {lesson.minutes} min
                         {lesson.status === "locked" && " · Locked"}

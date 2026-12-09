@@ -39,6 +39,8 @@ export function stepHint(lesson: Lesson, step: Step): string {
     case "yourTurn":
       if (step.skill === "bild") return step.picture ? `Tap the ${step.picture.spots.length} numbers on the photo, then describe it` : "Describe the picture, then compare";
       return step.skill === "schreiben" ? "Write your answer, then compare it with the model" : "Say your answer out loud, then compare it with the model";
+    case "practice":
+      return "Practice only: it doesn't count towards your score";
     case "mistakes":
     case "fact":
     case "quiz":

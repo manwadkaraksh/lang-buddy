@@ -2,19 +2,22 @@ import { PageContainer } from "@/components/PageContainer";
 import { NotesView } from "@/components/NotesView";
 import { ViewSwitch } from "@/components/ViewSwitch";
 import { WordsView } from "@/components/WordsView";
-import { getCourse, getLesson } from "@/lib/content/load";
+import { getCourse, getLesson, getOpenLevels } from "@/lib/content/load";
 import { parseNoteBrowse, type CourseIndex } from "@/lib/notes/browse";
 import { getAllNotes } from "@/lib/notes/notes";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
-import { completedLessonIds, lockNotes } from "@/lib/notes/unlock";
+import { lockNotes, noteUnlock } from "@/lib/notes/unlock";
+import { requireProfile } from "@/lib/profile/queries";
 import { createClient } from "@/lib/supabase/server";
 import { getSavedWords } from "@/lib/words/saved-words";
 
 export const metadata = { title: "Collection" };
 
-/** The modules and lessons for the Notes filters, from course.json and the lesson files. */
+/** The modules and lessons of every open level for the Words and Notes filters, from course.json and the lesson files. */
 function courseIndex(): CourseIndex {
-  return getCourse().modules.map((module, index) => ({
+  return getOpenLevels().flatMap((level) => getCourse(level).modules.map((module, index) => ({
+    id: module.id,
+    level,
     number: index + 1,
     title: module.title,
     shortTitle: module.shortTitle,
@@ -22,7 +25,7 @@ function courseIndex(): CourseIndex {
       const lesson = getLesson(id);
       return lesson ? [{ key: id, number: lesson.number, title: lesson.title }] : [];
     }),
-  }));
+  })));
 }
 
 const VIEWS = [
@@ -39,7 +42,9 @@ export default async function Page({
   const current = params.view === "notes" ? "notes" : "words";
   const supabase = await createClient();
   // Notes for lessons not finished yet come back without their content, so it never reaches the browser.
-  const notes = current === "notes" ? lockNotes(await getAllNotes(supabase), completedLessonIds(await getLessonProgress(supabase))) : [];
+  // Choosing A2 (or starting an A2 lesson) opens every A1 note.
+  const notes =
+    current === "notes" ? lockNotes(await getAllNotes(supabase), noteUnlock(await getLessonProgress(supabase), (await requireProfile()).profile?.level)) : [];
   const switcher = <ViewSwitch label="Collection view" basePath="/collection" views={VIEWS} current={current} />;
 
   // Words and Notes are grids that use the whole width of the page.

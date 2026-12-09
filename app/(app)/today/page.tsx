@@ -11,7 +11,7 @@ import { nextLessonFor } from "@/lib/learn/next-lesson";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
-import { completedLessonIds, unlockedNotes } from "@/lib/notes/unlock";
+import { noteUnlock, unlockedNotes } from "@/lib/notes/unlock";
 import { buildFirstWeekItems, isWithinFirstWeek, loadFirstWeekActivity, shouldShowFirstWeek } from "@/lib/onboarding/first-week";
 import { weakTopicInsight } from "@/lib/progress/insight";
 import { loadActivity, type Activity } from "@/lib/progress/load-progress";
@@ -59,7 +59,7 @@ export default async function TodayPage() {
     : [];
 
   // The most important weak topic that can be practiced today.
-  const availability = topicAvailability(counts, unlockedNotes(allNotes, completedLessonIds(lessonProgress)));
+  const availability = topicAvailability(counts, unlockedNotes(allNotes, noteUnlock(lessonProgress, profile?.level)));
   const focus = weak.find((entry) => isPracticeTopic(entry.topic) && availability[entry.topic].available);
 
   return (

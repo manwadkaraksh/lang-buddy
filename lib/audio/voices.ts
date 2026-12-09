@@ -22,6 +22,14 @@ export const CAST_VOICES: Record<string, string> = {
   ozturk: "de-DE-ConradNeural",
   lena: "de-DE-AmalaNeural",
   sophie: "de-DE-SeraphinaMultilingualNeural",
+  // The A2 Module 1 cast (PRD 8.17). Native German voices, so the course always models correct pronunciation; Amma, who is
+  // only learning German, has a multilingual voice that speaks it with a light foreign accent. To be approved by ear.
+  priya: "de-DE-KlarissaNeural",
+  brandt: "de-DE-KlausNeural",
+  carlos: "de-DE-KasperNeural",
+  aylin: "de-AT-IngridNeural",
+  amma: "en-US-AvaMultilingualNeural",
+  stefan: "de-DE-RalfNeural",
 };
 
 /** Walk-ons by face. Faces 1 and 3 are drawn as women, 0 and 2 as men (see EXTRA_LOOKS). */
@@ -37,6 +45,7 @@ export const SWISS_VOICES = { man: "de-CH-JanNeural", woman: "de-CH-LeniNeural" 
 export type Delivery = { rate: string; pitch: string };
 export const CAST_DELIVERY: Record<string, Delivery> = {
   schulz: { rate: "-12%", pitch: "-8%" },
+  amma: { rate: "-10%", pitch: "-4%" }, // a mother in her fifties, speaking slowly in a language she is still learning
 };
 
 /** Anyone not listed gets this voice, so a new character is never silent. */

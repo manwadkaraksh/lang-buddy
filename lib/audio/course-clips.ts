@@ -36,7 +36,7 @@ export function collectCourseClips(lessons: LessonData[], noteExamples: string[]
         });
       }
       if (step.type === "walkthrough") add(step.finish.de, { who: step.finish.who });
-      if (step.type === "quiz") {
+      if (step.type === "quiz" || step.type === "practice") {
         step.questions.forEach((question) => {
           if (question.kind === "listen") add(question.audio.text, { who: question.audio.who });
         });

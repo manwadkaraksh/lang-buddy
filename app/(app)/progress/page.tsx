@@ -16,7 +16,7 @@ import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { requireProfile } from "@/lib/profile/queries";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
-import { completedLessonIds, unlockedNotes } from "@/lib/notes/unlock";
+import { noteUnlock, unlockedNotes } from "@/lib/notes/unlock";
 import { buildCalendar, weekSentence } from "@/lib/progress/activity";
 import { CALENDAR_WEEKS } from "@/lib/progress/config";
 import { weakTopicInsight } from "@/lib/progress/insight";
@@ -100,7 +100,7 @@ export default async function Page() {
 
           <FocusNext
             weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
-            availability={topicAvailability(counts, unlockedNotes(allNotes, completedLessonIds(lessonProgress)))}
+            availability={topicAvailability(counts, unlockedNotes(allNotes, noteUnlock(lessonProgress, profile?.level)))}
             speakingHref="/practice/say"
             action={(topic) => (
               <Button asChild variant="outline" size="sm">

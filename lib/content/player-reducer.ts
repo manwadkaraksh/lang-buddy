@@ -30,6 +30,7 @@ export type PlayerAction =
   | { type: "toggleMotion" }
   | { type: "retakeQuiz" }
   | { type: "replayScene" }
+  | { type: "retryAnswers"; questionIds: string[] }
   | { type: "restore"; stepIndex: number; answers: Record<string, Given>; tasksDone: boolean[] };
 
 export function initialPlayerState(lesson: Lesson, startStep = 0): PlayerState {
@@ -91,6 +92,9 @@ export function playerReducer(state: PlayerState, action: PlayerAction, lesson: 
       const answers = Object.fromEntries(Object.entries(state.answers).filter(([id]) => !ids.includes(id)));
       return { ...state, answers, quizIndex: 0, stepIndex: index };
     }
+    case "retryAnswers":
+      // Practice only: the missed questions are cleared so they can be answered again (the new answer is saved over the old one).
+      return { ...state, answers: Object.fromEntries(Object.entries(state.answers).filter(([id]) => !action.questionIds.includes(id))) };
     case "restore": {
       const stepIndex = Math.min(Math.max(action.stepIndex, 0), lesson.steps.length);
       const target = lesson.steps[stepIndex];

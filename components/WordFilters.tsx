@@ -15,6 +15,8 @@ import {
   type WordFilters as Filters,
 } from "@/lib/words/list";
 import type { SavedWord } from "@/lib/words/snapshot";
+import { levelsIn, moduleOptionLabel } from "@/lib/content/course-index";
+import { levelCode } from "@/lib/content/levels";
 
 export const SORT_OPTIONS: { value: SortMode; label: string }[] = [
   { value: "newest", label: "Newest first" },
@@ -61,8 +63,13 @@ export function WordFilters({
   const sortId = useId();
   const moduleId = useId();
   const lessonId = useId();
-  const moduleOptions = [{ value: "all", label: "All modules" }, ...course.map((module) => ({ value: String(module.number), label: `${module.number}. ${module.shortTitle}` }))];
-  const lessonsInScope = (filters.module === "all" ? course : course.filter((module) => String(module.number) === filters.module)).flatMap((module) => module.lessons);
+  const levelSelectId = useId();
+  const levels = levelsIn(course);
+  const levelOptions = [{ value: "all", label: "All levels" }, ...levels.map((level) => ({ value: level, label: levelCode(level) }))];
+  // With a level chosen, the Module and Lesson lists only offer that level's modules (every level has a Module 1).
+  const modulesInLevel = filters.level === "all" ? course : course.filter((module) => module.level === filters.level);
+  const moduleOptions = [{ value: "all", label: "All modules" }, ...modulesInLevel.map((module) => ({ value: module.id, label: moduleOptionLabel(module, course) }))];
+  const lessonsInScope = (filters.module === "all" ? modulesInLevel : course.filter((module) => module.id === filters.module)).flatMap((module) => module.lessons);
   const lessonOptions = [{ value: "all", label: "All lessons" }, ...lessonsInScope.map((lesson) => ({ value: lesson.key, label: `${lesson.number}. ${lesson.title}` }))];
 
   function toggleSource(source: Source, isOn: boolean) {
@@ -102,7 +109,21 @@ export function WordFilters({
           </fieldset>
 
           {course.length > 0 && lessonWordCount > 0 && (
-            <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-1">
+            <div className="space-y-4">
+              {levels.length > 1 && (
+                <div className="space-y-2">
+                  <label htmlFor={levelSelectId} className={`${sectionLabel} block`}>
+                    Level
+                  </label>
+                  <Select
+                    id={levelSelectId}
+                    value={filters.level}
+                    options={levelOptions}
+                    onValueChange={(value) => onChange({ ...filters, level: value, module: "all", lesson: "all" })}
+                  />
+                </div>
+              )}
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-1">
               <div className="space-y-2">
                 <label htmlFor={moduleId} className={`${sectionLabel} block`}>
                   Module
@@ -112,7 +133,7 @@ export function WordFilters({
                   value={filters.module}
                   options={moduleOptions}
                   onValueChange={(value) => {
-                    const stillInside = value === "all" || course.find((module) => String(module.number) === value)?.lessons.some((lesson) => lesson.key === filters.lesson);
+                    const stillInside = value === "all" || course.find((module) => module.id === value)?.lessons.some((lesson) => lesson.key === filters.lesson);
                     onChange({ ...filters, module: value, lesson: stillInside ? filters.lesson : "all" });
                   }}
                 />
@@ -123,6 +144,7 @@ export function WordFilters({
                 </label>
                 <Select id={lessonId} value={filters.lesson} options={lessonOptions} onValueChange={(value) => onChange({ ...filters, lesson: value })} />
               </div>
+            </div>
             </div>
           )}
 

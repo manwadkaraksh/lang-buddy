@@ -18,6 +18,8 @@ import {
 } from "@/lib/notes/browse";
 import type { NoteTopic } from "@/lib/notes/config";
 import type { NoteOrigin } from "@/lib/notes/types";
+import { levelsIn, moduleOptionLabel } from "@/lib/content/course-index";
+import { levelCode } from "@/lib/content/levels";
 import { cn } from "@/lib/utils";
 
 const KIND_OPTIONS: { value: NoteKind; label: string }[] = [
@@ -60,8 +62,13 @@ export function NoteFilters({
     ...(Object.keys(ORIGIN_LABELS) as NoteOrigin[]).map((origin) => ({ value: origin, label: `${ORIGIN_LABELS[origin]} (${originCounts[origin]})` })),
   ];
   const lessonId = useId();
-  const moduleOptions = [{ value: "all", label: "All modules" }, ...course.map((module) => ({ value: String(module.number), label: `${module.number}. ${module.shortTitle}` }))];
-  const lessonsInScope = (browse.module === "all" ? course : course.filter((module) => String(module.number) === browse.module)).flatMap((module) => module.lessons);
+  const levelSelectId = useId();
+  const levels = levelsIn(course);
+  const levelOptions = [{ value: "all", label: "All levels" }, ...levels.map((level) => ({ value: level, label: levelCode(level) }))];
+  // With a level chosen, the Module and Lesson lists only offer that level's modules (every level has a Module 1).
+  const modulesInLevel = browse.level === "all" ? course : course.filter((module) => module.level === browse.level);
+  const moduleOptions = [{ value: "all", label: "All modules" }, ...modulesInLevel.map((module) => ({ value: module.id, label: moduleOptionLabel(module, course) }))];
+  const lessonsInScope = (browse.module === "all" ? modulesInLevel : course.filter((module) => module.id === browse.module)).flatMap((module) => module.lessons);
   const lessonOptions = [{ value: "all", label: "All lessons" }, ...lessonsInScope.map((lesson) => ({ value: lesson.key, label: `${lesson.number}. ${lesson.title}` }))];
 
   return (
@@ -115,7 +122,21 @@ export function NoteFilters({
           </div>
 
           {course.length > 0 && (
-            <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-1">
+            <div className="space-y-4">
+              {levels.length > 1 && (
+                <div className="space-y-2">
+                  <label htmlFor={levelSelectId} className={`${sectionLabel} block`}>
+                    Level
+                  </label>
+                  <Select
+                    id={levelSelectId}
+                    value={browse.level}
+                    options={levelOptions}
+                    onValueChange={(value) => onChange({ ...browse, level: value, module: "all", lesson: "all" })}
+                  />
+                </div>
+              )}
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-1">
               <div className="space-y-2">
                 <label htmlFor={moduleId} className={`${sectionLabel} block`}>
                   Module
@@ -125,7 +146,7 @@ export function NoteFilters({
                   value={browse.module}
                   options={moduleOptions}
                   onValueChange={(value) => {
-                    const stillInside = value === "all" || course.find((module) => String(module.number) === value)?.lessons.some((lesson) => lesson.key === browse.lesson);
+                    const stillInside = value === "all" || course.find((module) => module.id === value)?.lessons.some((lesson) => lesson.key === browse.lesson);
                     onChange({ ...browse, module: value, lesson: stillInside ? browse.lesson : "all" });
                   }}
                 />
@@ -136,6 +157,7 @@ export function NoteFilters({
                 </label>
                 <Select id={lessonId} value={browse.lesson} options={lessonOptions} onValueChange={(value) => onChange({ ...browse, lesson: value })} />
               </div>
+            </div>
             </div>
           )}
 

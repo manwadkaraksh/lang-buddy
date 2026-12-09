@@ -8,6 +8,7 @@ import { ExploreStep } from "./steps/ExploreStep";
 import { FactStep } from "./steps/FactStep";
 import { FlipCardsStep } from "./steps/FlipCardsStep";
 import { MistakesStep } from "./steps/MistakesStep";
+import { PracticeStep } from "./steps/PracticeStep";
 import { QuizStep } from "./steps/QuizStep";
 import { WalkthroughStep } from "./steps/WalkthroughStep";
 import { YourTurnStep } from "./steps/YourTurnStep";
@@ -21,6 +22,7 @@ export const STEP_COMPONENTS: { [K in Step["type"]]: ComponentType<StepProps<K>>
   mistakes: MistakesStep,
   fact: FactStep,
   quiz: QuizStep,
+  practice: PracticeStep,
   walkthrough: WalkthroughStep,
   exercise: ExerciseStep,
   yourTurn: YourTurnStep,

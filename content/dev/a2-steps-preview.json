@@ -95,6 +95,105 @@
       ]
     },
     {
+      "id": "dev-a2-steps.weil",
+      "type": "practice",
+      "title": "weil sends the verb to the end",
+      "rule": "After weil, the conjugated verb moves to the very end of its part of the sentence: Ich lerne Deutsch, weil ich in Berlin wohne.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "dev-a2-steps.weil.q1",
+          "q": "Ich lerne Deutsch, weil ich in Berlin ___.",
+          "options": [
+            "wohne",
+            "wohnen",
+            "ich wohne"
+          ],
+          "answer": 0,
+          "why": "After weil the verb goes to the end, and with ich it is wohne."
+        },
+        {
+          "kind": "order",
+          "id": "dev-a2-steps.weil.q2",
+          "q": "Put the words in order: Priya is happy because she has a new key.",
+          "tokens": [
+            "hat.",
+            "sie",
+            "Priya ist froh,",
+            "einen neuen Schlüssel",
+            "weil"
+          ],
+          "answer": [
+            2,
+            4,
+            1,
+            3,
+            0
+          ],
+          "why": "weil, then the subject (sie), then everything else, and the verb hat comes last."
+        },
+        {
+          "kind": "choice",
+          "id": "dev-a2-steps.weil.q3",
+          "q": "Which sentence is right?",
+          "options": [
+            "Ich bin müde, weil ich habe viel gearbeitet.",
+            "Ich bin müde, weil ich viel gearbeitet habe.",
+            "Ich bin müde, weil habe ich viel gearbeitet."
+          ],
+          "answer": 1,
+          "why": "In the Perfekt after weil, the helper verb habe goes last, after the participle: gearbeitet habe.",
+          "whyNot": [
+            "",
+            "",
+            "This is the word order after a time word like dann, not after weil."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "dev-a2-steps.weil.q4",
+          "q": "Finish the sentence with weil: Jonas kommt nicht. (er / krank / sein)",
+          "accept": [
+            "Jonas kommt nicht, weil er krank ist.",
+            "weil er krank ist"
+          ],
+          "why": "weil er krank ist: the verb ist moves to the end."
+        },
+        {
+          "kind": "order",
+          "id": "dev-a2-steps.weil.q5",
+          "q": "Put the words in order: I am taking the course because I want to speak better.",
+          "tokens": [
+            "will.",
+            "besser sprechen",
+            "weil",
+            "Ich mache den Kurs,",
+            "ich"
+          ],
+          "answer": [
+            3,
+            2,
+            4,
+            1,
+            0
+          ],
+          "why": "With a modal verb, the modal (will) goes to the very end, after the infinitive."
+        },
+        {
+          "kind": "choice",
+          "id": "dev-a2-steps.weil.q6",
+          "q": "Warum wohnt Priya in Berlin? — ___ sie hier arbeitet.",
+          "options": [
+            "Weil",
+            "Denn",
+            "Deshalb"
+          ],
+          "answer": 0,
+          "why": "The verb arbeitet is at the end, so only weil fits. After denn the verb would stay in position 2: Denn sie arbeitet hier."
+        }
+      ]
+    },
+    {
       "id": "dev-a2-steps.hoeren",
       "type": "exercise",
       "title": "First day in the house",
@@ -666,6 +765,7 @@
     "text": "Check every new step in light and dark, on a phone and on a laptop.",
     "checklist": [
       "Notes and messages",
+      "Practise weil",
       "Listening",
       "Reading",
       "Sign",

@@ -1,4 +1,6 @@
 import { isLessonId } from "@/lib/content/lesson-id";
+import { isLevelId, levelCode } from "@/lib/content/levels";
+import { lessonTagText, levelKeyOf, moduleChipLabel, moduleKeyOf, parseModuleKey, type CourseIndex } from "@/lib/content/course-index";
 import { NOTE_TOPICS, type NoteTopic, topicName } from "@/lib/notes/config";
 import type { Note, NoteOrigin } from "@/lib/notes/types";
 import { normalizeForSearch, type AppliedFilter } from "@/lib/words/list";
@@ -19,7 +21,9 @@ export type NoteBrowse = {
   topic: string;
   /** "all", or where the notes come from: lessons, the general notes, written by me, or saved from Ask. */
   origin: NoteOriginFilter;
-  /** "all" or a module number ("3"): only the curated notes of that module. */
+  /** "all" or a level id ("a2"): only the lesson notes of that level. */
+  level: string;
+  /** "all" or a module id ("a2-m1"): only the curated notes of that module. */
   module: string;
   /** "all" or a lesson id ("a1-12"): only the note of that lesson. */
   lesson: string;
@@ -27,7 +31,7 @@ export type NoteBrowse = {
   sort: NoteSort;
 };
 
-export const NO_NOTE_BROWSE: NoteBrowse = { query: "", kind: "all", topic: "all", origin: "all", module: "all", lesson: "all", date: "any", sort: "newest" };
+export const NO_NOTE_BROWSE: NoteBrowse = { query: "", kind: "all", topic: "all", origin: "all", level: "all", module: "all", lesson: "all", date: "any", sort: "newest" };
 
 export const NOTE_SORT_OPTIONS: { value: NoteSort; label: string }[] = [
   { value: "newest", label: "Newest first" },
@@ -76,7 +80,8 @@ export function parseNoteBrowse(params: Record<string, string | undefined>): Not
     kind,
     topic: NOTE_TOPICS.find((topic) => topic === params.topic) ?? "all",
     origin: (Object.keys(ORIGIN_LABELS) as NoteOrigin[]).find((origin) => origin === params.from) ?? "all",
-    module: /^[1-9]$/.test(params.module ?? "") ? (params.module as string) : "all",
+    level: isLevelId(params.level) ? params.level : "all",
+    module: parseModuleKey(params.module),
     lesson: isLessonId(params.lesson) ? params.lesson : "all",
     date: params.date === "7" || params.date === "30" ? params.date : "any",
     sort: params.sort === "oldest" || params.sort === "title" ? params.sort : "newest",
@@ -90,6 +95,7 @@ export function noteBrowseParams(browse: NoteBrowse): Record<string, string> {
   if (browse.kind !== "all") params.type = browse.kind;
   if (browse.topic !== "all") params.topic = browse.topic;
   if (browse.origin !== "all") params.from = browse.origin;
+  if (browse.level !== "all") params.level = browse.level;
   if (browse.module !== "all") params.module = browse.module;
   if (browse.lesson !== "all") params.lesson = browse.lesson;
   if (browse.date !== "any") params.date = browse.date;
@@ -111,7 +117,8 @@ export function browseNotes(notes: Note[], browse: NoteBrowse, now = Date.now())
     if (browse.kind === "personal" && note.isSystem) return false;
     if (browse.topic !== "all" && note.topic !== browse.topic) return false;
     if (browse.origin !== "all" && note.origin !== browse.origin) return false;
-    if (browse.module !== "all" && String(note.moduleNumber) !== browse.module) return false;
+    if (browse.level !== "all" && levelKeyOf(note) !== browse.level) return false;
+    if (browse.module !== "all" && moduleKeyOf(note) !== browse.module) return false;
     if (browse.lesson !== "all" && note.lessonKey !== browse.lesson) return false;
     if (since !== null && addedAt(note) < since) return false;
     if (needles.length === 0) return true;
@@ -148,14 +155,10 @@ export function noteTopics(notes: Note[]): { topic: NoteTopic; count: number }[]
   );
 }
 
-/** "Lesson 12 · Module 2" for a curated lesson note, or null for any other note. */
-export function lessonTag(note: Pick<Note, "lessonNumber" | "moduleNumber">): string | null {
-  if (note.lessonNumber === null || note.moduleNumber === null) return null;
-  return `Lesson ${note.lessonNumber} · Module ${note.moduleNumber}`;
-}
+/** "A1 · Lesson 12 · Module 2" for a curated lesson note, or null for any other note. */
+export const lessonTag = (note: Pick<Note, "lessonKey" | "lessonNumber" | "moduleNumber">): string | null => lessonTagText(note);
 
-/** The course as the Notes filters need it: modules with their lessons, from course.json. */
-export type CourseIndex = { number: number; title: string; shortTitle: string; lessons: { key: string; number: string; title: string }[] }[];
+export type { CourseIndex };
 
 /** One chip per active filter (the search is not a chip). */
 export function appliedNoteFilters(browse: NoteBrowse, course: CourseIndex = []): AppliedFilter[] {
@@ -163,14 +166,12 @@ export function appliedNoteFilters(browse: NoteBrowse, course: CourseIndex = [])
   if (browse.kind !== "all") applied.push({ key: "kind", label: KIND_LABELS[browse.kind] });
   if (browse.topic !== "all") applied.push({ key: "topic", label: topicLabel(browse.topic) });
   if (browse.origin !== "all") applied.push({ key: "origin", label: ORIGIN_LABELS[browse.origin] });
+  if (browse.level !== "all" && isLevelId(browse.level)) applied.push({ key: "level", label: levelCode(browse.level) });
   if (browse.module !== "all") {
-    const entry = course.find((module) => String(module.number) === browse.module);
-    applied.push({ key: "module", label: entry ? `Module ${entry.number} · ${entry.shortTitle}` : `Module ${browse.module}` });
+    const entry = course.find((module) => module.id === browse.module);
+    applied.push({ key: "module", label: entry ? moduleChipLabel(entry) : "One module" });
   }
-  if (browse.lesson !== "all") {
-    const entry = course.flatMap((module) => module.lessons).find((lesson) => lesson.key === browse.lesson);
-    applied.push({ key: "lesson", label: entry ? `Lesson ${entry.number}` : "One lesson" });
-  }
+  if (browse.lesson !== "all") applied.push({ key: "lesson", label: lessonChipLabel(browse.lesson, course) });
   if (browse.date !== "any") applied.push({ key: "date", label: NOTE_DATE_LABELS[browse.date] });
   return applied;
 }
@@ -179,6 +180,7 @@ export function withoutNoteFilter(browse: NoteBrowse, key: string): NoteBrowse {
   if (key === "kind") return { ...browse, kind: "all" };
   if (key === "topic") return { ...browse, topic: "all" };
   if (key === "origin") return { ...browse, origin: "all" };
+  if (key === "level") return { ...browse, level: "all", module: "all", lesson: "all" };
   if (key === "module") return { ...browse, module: "all", lesson: "all" };
   if (key === "lesson") return { ...browse, lesson: "all" };
   if (key === "date") return { ...browse, date: "any" };
@@ -191,10 +193,19 @@ export const clearNoteFilters = (browse: NoteBrowse): NoteBrowse => ({
   kind: "all",
   topic: "all",
   origin: "all",
+  level: "all",
   module: "all",
   lesson: "all",
   date: "any",
 });
+
+/** A lesson on a filter chip: "A2 · Lesson 3", or "A2 · Exam practice". */
+export function lessonChipLabel(lessonKey: string, course: CourseIndex): string {
+  const owner = course.find((module) => module.lessons.some((lesson) => lesson.key === lessonKey));
+  const lesson = owner?.lessons.find((entry) => entry.key === lessonKey);
+  if (!owner || !lesson) return "One lesson";
+  return `${levelCode(owner.level)} · ${/-p\d+$/.test(lessonKey) ? "Exam practice" : `Lesson ${lesson.number}`}`;
+}
 
 const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 

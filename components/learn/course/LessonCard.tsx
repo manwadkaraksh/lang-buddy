@@ -7,6 +7,7 @@ import { buttonVariants } from "@/components/ui/button";
 import type { LessonView, ModuleView } from "@/lib/learn/course-view";
 import { cn } from "@/lib/utils";
 import { checkpointTitle, startLabel } from "./course-helpers";
+import { lessonName } from "@/lib/content/lesson-id";
 
 /** The one filled button on the screen. A locked lesson shows it disabled, with the word "Locked". */
 export function StartButton({ lesson, short = false, className }: { lesson: LessonView; short?: boolean; className?: string }) {
@@ -32,8 +33,7 @@ export function LessonCard({ lesson, isNext }: { lesson: LessonView; isNext: boo
       <div className="space-y-2 bg-brand-wash p-5">
         <p className="text-label uppercase text-brand-ink">
           {isNext ? "Up next · " : ""}
-          {lesson.isExtra ? "Extra " : "Lesson "}
-          {lesson.number}
+          {lessonName(lesson)}
         </p>
         <h2 id="lesson-heading" className="text-title">
           <German>{lesson.title}</German>
@@ -113,8 +113,7 @@ export function MobileBar({ lesson, module, isNext }: { lesson: LessonView | nul
             <>
               <p className={LABEL}>
                 {isNext ? "Up next · " : ""}
-                {lesson.isExtra ? "Extra " : "Lesson "}
-                {lesson.number}
+                {lessonName(lesson)}
               </p>
               <p className="truncate font-bold">
                 <German>{lesson.title}</German>

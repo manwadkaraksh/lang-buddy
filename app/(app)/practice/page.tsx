@@ -1,7 +1,8 @@
 import { QuizView, type LinkedTarget } from "@/components/QuizView";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
-import { completedLessonIds, unlockedNotes } from "@/lib/notes/unlock";
+import { noteUnlock, unlockedNotes } from "@/lib/notes/unlock";
+import { requireProfile } from "@/lib/profile/queries";
 import { weakTopicInsight } from "@/lib/progress/insight";
 import { loadWeakTopics } from "@/lib/progress/load-weak-topics";
 import { isNoteQuizzable } from "@/lib/quiz/note-questions";
@@ -31,7 +32,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
   ]);
 
   // Quizzes only draw on notes for lessons the learner has finished.
-  const notes = unlockedNotes(allNotes, completedLessonIds(progress));
+  const notes = unlockedNotes(allNotes, noteUnlock(progress, (await requireProfile()).profile?.level));
 
   // A topic or note named in the link is offered first, never started on its own.
   let linked: LinkedTarget | null = null;

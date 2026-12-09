@@ -25,8 +25,14 @@ if (!url || !secret) {
 const folder = join(process.cwd(), "content", "notes");
 const files = readdirSync(folder).filter((name) => name.endsWith(".json"));
 
-const course = Course.parse(JSON.parse(readFileSync(join(process.cwd(), "content", "a1", "course.json"), "utf-8")));
-const moduleOf = new Map(course.modules.flatMap((module, index) => module.lessonIds.map((id) => [id, index + 1] as const)));
+// Each lesson's module number comes from its own level's course ("a2-03" is in A2's Module 1).
+const levels = readdirSync(join(process.cwd(), "content")).filter((name) => /^[a-z]d$/.test(name));
+const moduleOf = new Map(
+  levels.flatMap((level) => {
+    const course = Course.parse(JSON.parse(readFileSync(join(process.cwd(), "content", level, "course.json"), "utf-8")));
+    return course.modules.flatMap((module, index) => module.lessonIds.map((id) => [id, index + 1] as const));
+  }),
+);
 const readLesson = (id: string) => Lesson.parse(JSON.parse(readFileSync(join(process.cwd(), "content", id.slice(0, 2), "lessons", `${id}.json`), "utf-8")));
 
 const rows = files.map((name) => {
@@ -47,7 +53,7 @@ const rows = files.map((name) => {
     seed_key: key,
     owner_id: null,
     source: "system",
-    level: "A1",
+    level: (lessonId ?? "a1").slice(0, 2).toUpperCase(), // "A2" for an A2 lesson note; general notes count as A1
     lesson_key: lessonId ?? null,
     lesson_number: lesson ? lesson.number : null,
     // The lesson's email, letter, text messages or form, copied so the note shows them exactly as the lesson does.

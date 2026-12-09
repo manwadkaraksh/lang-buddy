@@ -71,10 +71,10 @@ describe("the lesson notes", () => {
 
   it("filters by module and lesson and shows a tag", () => {
     const all = notes.map(asNote);
-    expect(browseNotes(all, { ...NO_NOTE_BROWSE, module: "1" }).length).toBe(9);
+    expect(browseNotes(all, { ...NO_NOTE_BROWSE, module: "a1-m1" }).length).toBe(9);
     const one = browseNotes(all, { ...NO_NOTE_BROWSE, lesson: "a1-e1" });
     expect(one).toHaveLength(1);
-    expect(lessonTag(one[0])).toBe("Lesson E1 · Module 6");
+    expect(lessonTag(one[0])).toBe("A1 · Lesson E1 · Module 6");
     expect(browseNotes(all, { ...NO_NOTE_BROWSE, query: "Lesson 12" }).map((n) => n.lessonKey)).toContain("a1-12");
   });
 });

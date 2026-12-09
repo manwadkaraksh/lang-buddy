@@ -5,7 +5,7 @@ import { NoteCard } from "@/components/NoteCard";
 import { browseNotes, NO_NOTE_BROWSE } from "@/lib/notes/browse";
 import type { LessonProgress } from "@/lib/content/course-progress";
 import type { Note } from "@/lib/notes/types";
-import { completedLessonIds, isNoteUnlocked, lockNotes, unlockedNotes } from "@/lib/notes/unlock";
+import { completedLessonIds, isNoteUnlocked, lockNotes, noteUnlock, unlockedNotes } from "@/lib/notes/unlock";
 import { noteQuestionSupply, topicAvailability } from "@/lib/quiz/targets";
 
 const note = (overrides: Partial<Note> = {}): Note => ({
@@ -90,5 +90,25 @@ describe("practice only draws on unlocked notes", () => {
 
   it("tells the learner to finish more lessons", () => {
     expect(topicAvailability(counts, []).Cases.reason).toContain("Finish more lessons");
+  });
+});
+
+describe("choosing a higher level opens the notes below it", () => {
+  const a1Note = note({ id: "a1", lessonKey: "a1-40", lessonNumber: "40" });
+  const a2Note = note({ id: "a2", lessonKey: "a2-03", lessonNumber: "3" });
+
+  it("keeps A1 notes lesson by lesson for an A1 learner", () => {
+    expect(isNoteUnlocked(a1Note, noteUnlock([], "A1"))).toBe(false);
+  });
+
+  it("opens every A1 note once the learner chooses A2, but not the A2 notes", () => {
+    const unlock = noteUnlock([], "A2");
+    expect(isNoteUnlocked(a1Note, unlock)).toBe(true);
+    expect(isNoteUnlocked(a2Note, unlock)).toBe(false);
+  });
+
+  it("keeps them open after starting an A2 lesson, even back at A1", () => {
+    expect(isNoteUnlocked(a1Note, noteUnlock([row("a2-00", "started")], "A1"))).toBe(true);
+    expect(lockNotes([a1Note], noteUnlock([], "A1"))[0].isLocked).toBe(true);
   });
 });

@@ -7,7 +7,7 @@ import { writeQuiz } from "@/lib/ai/write-quiz";
 import { logger } from "@/lib/logger";
 import { NOTE_TOPICS, type NoteTopic } from "@/lib/notes/config";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
-import { completedLessonIds, unlockedNotes } from "@/lib/notes/unlock";
+import { noteUnlock, unlockedNotes } from "@/lib/notes/unlock";
 import { getAllNotes, NOTE_SELECT, toNote, type NoteRow } from "@/lib/notes/notes";
 import {
   buildQuestions,
@@ -85,11 +85,11 @@ export async function startQuiz(input: unknown = MIXED_TARGET): Promise<StartQui
           .eq("id", target.data.noteId)
           .returns<NoteRow[]>()
           .maybeSingle();
-        const completed = completedLessonIds(await getLessonProgress(supabase));
-        notes = row ? unlockedNotes([toNote(row)], completed).filter(isNoteQuizzable) : [];
+        const unlock = noteUnlock(await getLessonProgress(supabase), profile?.level);
+        notes = row ? unlockedNotes([toNote(row)], unlock).filter(isNoteQuizzable) : [];
       } else {
-        const completed = completedLessonIds(await getLessonProgress(supabase));
-        notes = notesForTopic(unlockedNotes(await getAllNotes(supabase), completed), target.data.topic as NoteTopic);
+        const unlock = noteUnlock(await getLessonProgress(supabase), profile?.level);
+        notes = notesForTopic(unlockedNotes(await getAllNotes(supabase), unlock), target.data.topic as NoteTopic);
       }
 
       // Topic quizzes need Claude; while it rests, say so rather than fail quietly.

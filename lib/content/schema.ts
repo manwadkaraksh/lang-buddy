@@ -154,6 +154,9 @@ export const Step = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('walkthrough'), goal: z.string(), moves: z.array(WalkMove).min(5).max(12), board: Board.optional(),
              finish: z.object({ de: z.string(), who: CharId.default('narrator') }) }),
   z.object({ ...base, type: z.literal('quiz'), questions: z.array(Question).min(4).max(10) }),
+  // Grammar practice right after the grammar is taught: the rule in one line, then drills with the quiz's question kinds.
+  // Saved and checked like quiz answers, never scored; the learner can retry the ones they missed.
+  z.object({ ...base, type: z.literal('practice'), rule: z.string().min(1), questions: z.array(Question).min(4).max(12) }),
   // Hören or Lesen, exam style: a source and 1 to 8 questions on one screen, so the text stays in view while answering.
   z.object({ ...base, type: z.literal('exercise'), skill: z.enum(['hoeren', 'lesen']), part: z.string().optional(), intro: z.string().optional(),
              source: ExerciseSource, questions: z.array(ExerciseQuestion).min(1).max(8) }),

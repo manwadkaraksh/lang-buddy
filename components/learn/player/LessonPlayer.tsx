@@ -25,6 +25,7 @@ import type { PlayerContext } from "./player-types";
 import { StepProgress } from "./StepProgress";
 import { STEP_COMPONENTS } from "./step-components";
 import { DoneStep } from "./steps/DoneStep";
+import { lessonName } from "@/lib/content/lesson-id";
 
 /**
  * Full-screen focus mode for one lesson: a top bar with progress, one step at a time and one filled Continue button.
@@ -184,7 +185,7 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
       {persist && <AppToaster />}
       {persist && isFeedbackOpen && (
         <FeedbackDialog
-          lesson={{ label: `Lesson ${lesson.number} · ${lesson.title}` }}
+          lesson={{ label: `${lessonName(lesson)} · ${lesson.title}` }}
           onClose={() => {
             setFeedbackOpen(false);
             setTimeout(() => feedbackButton.current?.focus(), 50);
@@ -202,7 +203,7 @@ export function LessonPlayer({ lesson, cast, devTools = false, initialStep = 0, 
           </Link>
           <div className="min-w-0 flex-1">
             <p className="truncate text-sm font-bold">
-              Lesson {lesson.number} · {lesson.title}
+              {lessonName(lesson)} · {lesson.title}
             </p>
             <p className="truncate text-sm text-ink-2">
               {isDone ? "Done" : `Step ${state.stepIndex + 1} of ${lesson.steps.length} · ${step.title}`}

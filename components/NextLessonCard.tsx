@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { German } from "@/components/learn/German";
 import { Button } from "@/components/ui/button";
 import type { NextLesson } from "@/lib/learn/next-lesson";
+import { lessonName } from "@/lib/content/lesson-id";
 
 // Joined as a plain string: twMerge (inside cn) would drop the custom text-label size when a colour follows it.
 const LABEL = "text-label uppercase text-ink-2";
@@ -16,8 +17,7 @@ export function NextLessonCard({ lesson }: { lesson: NextLesson }) {
         {resuming ? "Pick up where you left off" : "Your next lesson"}
       </h2>
       <p className="text-title">
-        {lesson.isExtra ? "Extra " : "Lesson "}
-        {lesson.number}: <German>{lesson.title}</German>
+        {lessonName(lesson)}: <German>{lesson.title}</German>
       </p>
       <p className="text-ink-2">{lesson.goal}</p>
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">

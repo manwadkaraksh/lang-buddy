@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { allQuestions } from "@/lib/content/player-reducer";
 import { isCorrect, type Given } from "@/lib/content/check-answer";
-import { allExerciseQuestions } from "@/lib/content/exercise";
+import { allExerciseQuestions, allPracticeQuestions } from "@/lib/content/exercise";
 import type { Lesson } from "@/lib/content/schema";
 
 /** The longest typed answer we accept (the longest accepted answers in the course are under 100 characters). */
@@ -17,8 +17,8 @@ export const GivenSchema = z.discriminatedUnion("kind", [
 /** An answer as stored in `lesson_progress.answers`: what was given and whether the server found it right. */
 export type StoredAnswer = Given & { correct: boolean };
 
-/** Every question that can be answered and saved: the quiz first, then the Hören and Lesen exercises (which are never scored). */
-const answerableQuestions = (lesson: Lesson) => [...allQuestions(lesson), ...allExerciseQuestions(lesson)];
+/** Every question that can be answered and saved: the quiz first, then the exercises and the grammar practice (never scored). */
+const answerableQuestions = (lesson: Lesson) => [...allQuestions(lesson), ...allExerciseQuestions(lesson), ...allPracticeQuestions(lesson)];
 
 /** Looks a question up in the lesson (quiz or exercise) and checks the answer. Returns null when the question is not in the lesson. */
 export function checkStoredAnswer(lesson: Lesson, questionId: string, given: Given): StoredAnswer | null {

@@ -147,17 +147,22 @@ describe("filter helpers", () => {
     const other = word({ lemma: "Brot", source: "lesson", lessonKey: "a1-48", lessonNumber: "48", moduleNumber: 7 });
     const none = word({ lemma: "Hund", source: "dictionary" });
     const all = [fromLesson, other, none];
-    expect(filterWords(all, { ...NO_FILTERS, module: "7" })).toEqual([other]);
+    expect(filterWords(all, { ...NO_FILTERS, module: "a1-m7" })).toEqual([other]);
+    expect(filterWords(all, { ...NO_FILTERS, module: "a2-m7" })).toEqual([]);
+    expect(filterWords(all, { ...NO_FILTERS, level: "a1" })).toEqual([fromLesson, other]);
+    expect(filterWords(all, { ...NO_FILTERS, level: "a2" })).toEqual([]);
     expect(filterWords(all, { ...NO_FILTERS, lesson: "a1-01" })).toEqual([fromLesson]);
     expect(countLessonWords(all)).toBe(2);
-    expect(wordLessonTag(other)).toBe("Lesson 48 · Module 7");
+    expect(wordLessonTag(other)).toBe("A1 · Lesson 48 · Module 7");
     expect(wordLessonTag(none)).toBeNull();
-    const course = [{ number: 7, title: "Perfekt and Daily Life", shortTitle: "Perfekt", lessons: [{ key: "a1-48", number: "48", title: "The great supermarket mission" }] }];
-    expect(appliedFilters({ ...NO_FILTERS, module: "7", lesson: "a1-48" }, course)).toEqual([
-      { key: "module", label: "Module 7 · Perfekt" },
-      { key: "lesson", label: "Lesson 48" },
+    const course = [{ id: "a1-m7", level: "a1" as const, number: 7, title: "Perfekt and Daily Life", shortTitle: "Perfekt", lessons: [{ key: "a1-48", number: "48", title: "The great supermarket mission" }] }];
+    expect(appliedFilters({ ...NO_FILTERS, level: "a1", module: "a1-m7", lesson: "a1-48" }, course)).toEqual([
+      { key: "level", label: "A1" },
+      { key: "module", label: "A1 · Module 7 · Perfekt" },
+      { key: "lesson", label: "A1 · Lesson 48" },
     ]);
-    expect(withoutFilter({ ...NO_FILTERS, module: "7", lesson: "a1-48" }, "module")).toMatchObject({ module: "all", lesson: "all" });
+    expect(withoutFilter({ ...NO_FILTERS, level: "a1", module: "a1-m7", lesson: "a1-48" }, "level")).toMatchObject({ level: "all", module: "all", lesson: "all" });
+    expect(withoutFilter({ ...NO_FILTERS, module: "a1-m7", lesson: "a1-48" }, "module")).toMatchObject({ module: "all", lesson: "all" });
   });
 
   it("removes only the filter of the chip, and resets the article with the type", () => {

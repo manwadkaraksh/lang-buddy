@@ -254,7 +254,7 @@ for (const { file, lesson } of lessons.values()) {
       step.moves.forEach((move, m) => {
         if (move.kind === "try" && move.answer >= move.options.length) fail(file, `${at}.moves[${m}].answer`, `answer ${move.answer} is outside the ${move.options.length} options`);
       });
-    } else if (step.type === "quiz") {
+    } else if (step.type === "quiz" || step.type === "practice") {
       step.questions.forEach((question, q) => {
         const qAt = `${at}.questions[${q}]`;
         if (question.kind === "choice" || question.kind === "listen") {
@@ -263,6 +263,8 @@ for (const { file, lesson } of lessons.values()) {
           const n = question.tokens.length;
           const sorted = [...question.answer].sort((a, b) => a - b);
           if (sorted.length !== n || sorted.some((value, i) => value !== i)) fail(file, `${qAt}.answer`, `answer must use each token index 0 to ${n - 1} exactly once`);
+          // The words are shown as listed, so a list already in the right order would give the answer away.
+          if (question.answer.every((value, i) => value === i)) fail(file, `${qAt}.tokens`, "list the words scrambled: they are shown in this order");
         }
       });
     } else if (step.type === "exercise") {

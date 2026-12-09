@@ -98,6 +98,7 @@ describe("URL choices", () => {
       kind: "personal",
       topic: "Cases",
       origin: "all",
+      level: "all",
       module: "all",
       lesson: "all",
       date: "7",
@@ -107,9 +108,12 @@ describe("URL choices", () => {
   });
 
   it("reads module and lesson choices and ignores bad ones", () => {
+    // An older link with a bare module number means that A1 module.
     const browse = parseNoteBrowse({ module: "3", lesson: "a1-e1" });
-    expect(browse).toMatchObject({ module: "3", lesson: "a1-e1" });
-    expect(noteBrowseParams(browse)).toMatchObject({ module: "3", lesson: "a1-e1" });
+    expect(browse).toMatchObject({ module: "a1-m3", lesson: "a1-e1" });
+    expect(noteBrowseParams(browse)).toMatchObject({ module: "a1-m3", lesson: "a1-e1" });
+    expect(parseNoteBrowse({ level: "a2", module: "a2-m1" })).toMatchObject({ level: "a2", module: "a2-m1" });
+    expect(parseNoteBrowse({ level: "b7", module: "zz" })).toMatchObject({ level: "all", module: "all" });
     expect(parseNoteBrowse({ module: "12", lesson: "lesson-1" })).toMatchObject({ module: "all", lesson: "all" });
   });
 

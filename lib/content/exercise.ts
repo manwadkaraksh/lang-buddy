@@ -13,6 +13,11 @@ export function exerciseAsQuestion(question: ExerciseQuestion): Extract<Question
   return { kind: "choice", id: question.id, q: question.statement, options: [...TRUE_FALSE], answer: question.answer ? 0 : 1, why: question.why, explain: question.explain };
 }
 
+/** Every grammar practice question in lesson order. Saved and checked like quiz answers, never scored. */
+export function allPracticeQuestions(lesson: Lesson): Question[] {
+  return lesson.steps.flatMap((step) => (step.type === "practice" ? step.questions : []));
+}
+
 /** Every Hören and Lesen exercise question in lesson order, as choice questions. Saved and checked like quiz answers, never scored. */
 export function allExerciseQuestions(lesson: Lesson): Extract<Question, { kind: "choice" }>[] {
   return lesson.steps.flatMap((step) => (step.type === "exercise" ? step.questions.map(exerciseAsQuestion) : []));

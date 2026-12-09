@@ -9,6 +9,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import type { ZodType } from "zod";
 import { Cast, Course } from "../lib/content/course-schema";
+import { DEFAULT_LEVEL, LEVEL_IDS, levelOf, type LevelId } from "../lib/content/levels";
 import { Lesson } from "../lib/content/schema";
 import { validateBoard } from "../lib/board/validate";
 import { seedNoteSchema } from "../lib/notes/note-schema";
@@ -16,8 +17,6 @@ import { checkGap } from "../lib/content/vocabulary-checks";
 import { Vocabulary, VocabularyGaps } from "../lib/content/vocabulary-schema";
 
 const root = process.cwd();
-const courseDir = join(root, "content", "a1");
-const lessonsDir = join(courseDir, "lessons");
 const loaderFile = join(root, "lib", "content", "load.ts");
 
 const errors: string[] = [];
@@ -59,68 +58,99 @@ function walkIds(node: unknown, path: string, visit: (id: string, path: string) 
   }
 }
 
-// ---- cast and course ----
-const castFile = join(courseDir, "cast.json");
-const courseFile = join(courseDir, "course.json");
-const cast = parseWith(Cast, castFile);
-const course = parseWith(Course, courseFile);
-const castIds = new Set(cast?.characters.map((c) => c.id));
-
-// ---- lessons ----
-const lessonFiles = readdirSync(lessonsDir)
-  .filter((name) => name.endsWith(".json"))
-  .sort();
+// Everything below is checked for every level (content/a1, content/a2 ...). Lessons of all levels go into one map, so notes and
+// shared word spellings are checked across the levels; ids only have to be unique within their own level, because each
+// level's cast lists the same returning characters (jonas, schulz ...).
 const lessons = new Map<string, { file: string; lesson: Lesson }>();
-for (const name of lessonFiles) {
-  const file = join(lessonsDir, name);
-  const lesson = parseWith(Lesson, file);
-  if (!lesson) continue;
-  if (`${lesson.id}.json` !== name) fail(file, "id", `"${lesson.id}" must match the file name ${name}`);
-  lessons.set(lesson.id, { file, lesson });
-}
-
-// every lesson in course.json has a file, and every file is in course.json
 const listedIds = new Map<string, string>(); // lesson id -> module id
-course?.modules.forEach((module, m) => {
-  module.lessonIds.forEach((lessonId, l) => {
-    const where = `modules[${m}].lessonIds[${l}]`;
-    if (listedIds.has(lessonId)) fail(courseFile, where, `"${lessonId}" is listed twice`);
-    listedIds.set(lessonId, module.id);
-    if (!lessonFiles.includes(`${lessonId}.json`)) fail(courseFile, where, `no file content/a1/lessons/${lessonId}.json`);
-  });
-});
-if (course) {
-  for (const { file, lesson } of lessons.values()) {
-    if (!listedIds.has(lesson.id)) fail(file, "id", `"${lesson.id}" is not listed in course.json`);
-    else if (listedIds.get(lesson.id) !== lesson.module) fail(file, "module", `course.json lists it under ${listedIds.get(lesson.id)}, not ${lesson.module}`);
-  }
-}
-
-// the loader imports every lesson file
+const castIdsOf = new Map<string, Set<string>>(); // lesson id -> the speakers allowed in it (its level's cast)
+const seenIdsOf = new Map<LevelId, Map<string, string>>(); // level -> (id -> "file › path")
 const loaderSource = readFileSync(loaderFile, "utf-8");
-for (const name of lessonFiles) {
-  if (!loaderSource.includes(`lessons/${name}`)) fail(loaderFile, "LESSON_FILES", `${name} is not imported in lib/content/load.ts`);
-}
 
-// ids unique across the whole course (word ids are shared between lessons, so only checked per lesson)
-const seenIds = new Map<string, string>(); // id -> "file › path"
-function claimId(file: string, id: string, path: string) {
+function claimId(level: LevelId, file: string, id: string, path: string) {
+  const seenIds = seenIdsOf.get(level) ?? new Map<string, string>();
+  seenIdsOf.set(level, seenIds);
   const here = `${relative(root, file).replaceAll("\\", "/")} › ${path}`;
   const first = seenIds.get(id);
   if (first) fail(file, path, `id "${id}" is already used at ${first}`);
   else seenIds.set(id, here);
 }
-if (cast) walkIds(cast, "", (id, path) => claimId(castFile, id, path));
-if (course) walkIds(course, "", (id, path) => claimId(courseFile, id, path));
+
+let moduleCount = 0;
+let characterCount = 0;
+for (const level of LEVEL_IDS) {
+  const courseDir = join(root, "content", level);
+  const lessonsDir = join(courseDir, "lessons");
+
+  // ---- cast and course ----
+  const castFile = join(courseDir, "cast.json");
+  const courseFile = join(courseDir, "course.json");
+  const cast = parseWith(Cast, castFile);
+  const course = parseWith(Course, courseFile);
+  const castIds = new Set<string>(cast?.characters.map((c) => c.id));
+  moduleCount += course?.modules.length ?? 0;
+  characterCount += cast?.characters.length ?? 0;
+  if (course && course.id !== level) fail(courseFile, "id", `must be "${level}", the name of its folder`);
+  course?.modules.forEach((module, m) => {
+    if (levelOf(module.id) !== level) fail(courseFile, `modules[${m}].id`, `"${module.id}" must start with "${level}-"`);
+  });
+
+  // ---- lessons ----
+  const lessonFiles = existsSync(lessonsDir)
+    ? readdirSync(lessonsDir)
+        .filter((name) => name.endsWith(".json"))
+        .sort()
+    : [];
+  const levelLessons = new Map<string, { file: string; lesson: Lesson }>();
+  for (const name of lessonFiles) {
+    const file = join(lessonsDir, name);
+    const lesson = parseWith(Lesson, file);
+    if (!lesson) continue;
+    if (`${lesson.id}.json` !== name) fail(file, "id", `"${lesson.id}" must match the file name ${name}`);
+    if (levelOf(lesson.id) !== level) fail(file, "id", `"${lesson.id}" must start with "${level}-" to live in content/${level}`);
+    levelLessons.set(lesson.id, { file, lesson });
+    lessons.set(lesson.id, { file, lesson });
+    castIdsOf.set(lesson.id, castIds);
+  }
+
+  // every lesson in course.json has a file, and every file is in course.json
+  course?.modules.forEach((module, m) => {
+    module.lessonIds.forEach((lessonId, l) => {
+      const where = `modules[${m}].lessonIds[${l}]`;
+      if (listedIds.has(lessonId)) fail(courseFile, where, `"${lessonId}" is listed twice`);
+      listedIds.set(lessonId, module.id);
+      if (!lessonFiles.includes(`${lessonId}.json`)) fail(courseFile, where, `no file content/${level}/lessons/${lessonId}.json`);
+    });
+  });
+  if (course) {
+    for (const { file, lesson } of levelLessons.values()) {
+      if (!listedIds.has(lesson.id)) fail(file, "id", `"${lesson.id}" is not listed in course.json`);
+      else if (listedIds.get(lesson.id) !== lesson.module) fail(file, "module", `course.json lists it under ${listedIds.get(lesson.id)}, not ${lesson.module}`);
+    }
+  }
+
+  // the loader imports every lesson file
+  for (const name of lessonFiles) {
+    if (!loaderSource.includes(`${level}/lessons/${name}`)) fail(loaderFile, "LESSON_FILES", `${name} is not imported in lib/content/load.ts`);
+  }
+
+  // ids unique across the level (word ids are shared between lessons, so only checked per lesson)
+  if (cast) walkIds(cast, "", (id, path) => claimId(level, castFile, id, path));
+  if (course) walkIds(course, "", (id, path) => claimId(level, courseFile, id, path));
+}
 
 const wordSpelling = new Map<string, { de: string; where: string }>();
+const a1WordIds = new Set<string>(); // the A1 word list covers A1 lesson words only
 
 for (const { file, lesson } of lessons.values()) {
+  const level = levelOf(lesson.id) ?? DEFAULT_LEVEL;
+  const castIds = castIdsOf.get(lesson.id) ?? new Set<string>();
+  if (level === "a1") lesson.words.forEach((word) => a1WordIds.add(word.id));
   const raw = readJson(file) as Record<string, unknown>;
   const { words, ...rest } = raw;
   // Board item ids are local to one board (checked by validateBoard), so they stay out of the course-wide id check.
   for (const step of (rest.steps as Record<string, unknown>[]) ?? []) delete step.board;
-  walkIds(rest, "", (id, path) => claimId(file, id, path));
+  walkIds(rest, "", (id, path) => claimId(level, file, id, path));
 
   const wordIds = new Set<string>();
   lesson.words.forEach((word, w) => {
@@ -234,7 +264,8 @@ for (const id of lessons.keys()) {
 }
 
 // The A1 word list: every lesson word is in it, ids are unique, and every word points to a real entry.
-const vocabularyFile = join(courseDir, "vocabulary.json");
+const a1Dir = join(root, "content", "a1");
+const vocabularyFile = join(a1Dir, "vocabulary.json");
 const vocabulary = existsSync(vocabularyFile) ? parseWith(Vocabulary, vocabularyFile) : undefined;
 if (vocabulary) {
   const listIds = new Set<string>();
@@ -249,12 +280,12 @@ if (vocabulary) {
       }
     }
   });
-  for (const id of wordSpelling.keys()) {
+  for (const id of a1WordIds) {
     if (!listIds.has(id)) fail(vocabularyFile, "items", `lesson word "${id}" is not in the A1 word list (npm run vocab)`);
   }
 
   // The quiz's fill-the-gap questions: one per list word at most, each passing the same checks as when it was made.
-  const gapsFile = join(courseDir, "vocabulary-gaps.json");
+  const gapsFile = join(a1Dir, "vocabulary-gaps.json");
   const gaps = existsSync(gapsFile) ? parseWith(VocabularyGaps, gapsFile) : undefined;
   for (const [id, gap] of Object.entries(gaps?.gaps ?? {})) {
     const item = vocabulary.items.find((candidate) => candidate.id === id);
@@ -271,4 +302,4 @@ if (errors.length > 0) {
   process.stderr.write(`${errors.join("\n")}\n\n${errors.length} content error${errors.length === 1 ? "" : "s"}.\n`);
   process.exit(1);
 }
-process.stdout.write(`Content OK: ${lessons.size} lesson${lessons.size === 1 ? "" : "s"}, ${course?.modules.length ?? 0} modules, ${cast?.characters.length ?? 0} characters.\n`);
+process.stdout.write(`Content OK: ${lessons.size} lesson${lessons.size === 1 ? "" : "s"}, ${moduleCount} modules, ${characterCount} characters.\n`);

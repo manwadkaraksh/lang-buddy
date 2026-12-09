@@ -1,7 +1,7 @@
 import { isExtraLesson, isOptionalLesson } from "@/lib/content/course-progress";
 
 const isMainLesson = (id: string) => !isExtraLesson(id) && !isOptionalLesson(id);
-import { getCourse, getLesson } from "@/lib/content/load";
+import { getCourse, getCourseOf, getLesson } from "@/lib/content/load";
 
 /** What the Done screen offers after a lesson: the next main lesson, and the module checkpoint if this lesson ends a module. */
 export type FollowingLesson = {
@@ -16,7 +16,7 @@ export type FollowingLesson = {
  * main lesson before it, and an extra is only reachable after its own main lesson. Extras are never offered as "next".
  */
 export function followingLesson(lessonId: string): FollowingLesson {
-  const modules = getCourse().modules;
+  const modules = (getCourseOf(lessonId) ?? getCourse()).modules;
   const order = modules.flatMap((module) => module.lessonIds);
   const here = order.indexOf(lessonId);
   const nextId = order.slice(here + 1).find(isMainLesson) ?? null;

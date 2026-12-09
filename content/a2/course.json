@@ -1,0 +1,90 @@
+{
+  "id": "a2",
+  "level": "A2",
+  "levelName": "Elementary",
+  "published": false,
+  "title": "Your A2 course",
+  "modules": [
+    {
+      "id": "a2-m1",
+      "title": "Moving in",
+      "shortTitle": "Moving in",
+      "subtitle": "Connected speech: weil, dass and your A1 toolkit",
+      "description": "Priya moves into a shared flat in Berlin, meets her neighbours, starts a new job and joins an evening German class. By the end you can introduce yourself in more detail, describe people and give opinions and reasons with the verb at the end.",
+      "task": "Introduce yourself in six sentences and say why you are learning German.",
+      "lessonIds": []
+    },
+    {
+      "id": "a2-m2",
+      "title": "Making it home",
+      "shortTitle": "Home",
+      "subtitle": "Adjective endings, wenn and house rules",
+      "description": "Priya furnishes her empty room, finds free furniture, learns the house rules and reports a broken heating. By the end you can describe things with the right adjective endings and write a polite complaint email.",
+      "task": "Describe your room and write a short email about a problem in your flat.",
+      "lessonIds": []
+    },
+    {
+      "id": "a2-m3",
+      "title": "Work and belonging",
+      "shortTitle": "Work",
+      "subtitle": "Genitive, comparing, obwohl, deshalb and trotzdem",
+      "description": "A borrowed laptop, a housewarming, a team event, a badminton club and a visit to the immigration office. By the end you can compare things, give reasons and contrasts, and handle an appointment at an office.",
+      "task": "Compare two places you know and say which one you prefer and why.",
+      "lessonIds": []
+    },
+    {
+      "id": "a2-m4",
+      "title": "Plans, doctors and Diwali",
+      "shortTitle": "Plans",
+      "subtitle": "werden, indirect questions, bevor and während",
+      "description": "Dark afternoons, phone calls to doctors and the property manager, a Diwali party and a first visit to a German doctor. By the end you can ask politely on the phone, talk about change and plans, and put actions in order.",
+      "task": "Make a phone call to book an appointment, using one polite indirect question.",
+      "lessonIds": []
+    },
+    {
+      "id": "a2-m5",
+      "title": "People who ...",
+      "shortTitle": "Relative clauses",
+      "subtitle": "Relative clauses and words like jemand and niemand",
+      "description": "A Christmas market, a video call with Amma, a party list, baking with Frau Schulz and the office Secret Santa. By the end you can describe people and things in one smooth sentence.",
+      "task": "Describe three people you know with a relative clause each.",
+      "lessonIds": []
+    },
+    {
+      "id": "a2-m6",
+      "title": "Stories from the past",
+      "shortTitle": "Past stories",
+      "subtitle": "Perfekt or Präteritum, als and wenn",
+      "description": "Christmas Eve downstairs, an old photo album, a fairy tale, New Year's Eve and a weekend in a village. By the end you can tell a story about your past and choose the right past tense.",
+      "task": "Tell someone about a day you remember from your childhood.",
+      "lessonIds": []
+    },
+    {
+      "id": "a2-m7",
+      "title": "Getting things done",
+      "shortTitle": "Getting things done",
+      "subtitle": "zu, lassen, Plusquamperfekt and two-way prepositions",
+      "description": "Goals at work, a haircut, a train strike, moving office and a costume quiz. By the end you can talk about plans, have things done, tell events in order and say where things are put.",
+      "task": "Tell someone about a trip that did not go to plan, in the right order.",
+      "lessonIds": []
+    },
+    {
+      "id": "a2-m8",
+      "title": "Polite, practical and passive",
+      "shortTitle": "Polite",
+      "subtitle": "Konjunktiv II, describing a picture and the passive",
+      "description": "Polite requests at work, a hospital visit, a new client, new windows, a recipe evening and cancelling a gym contract. By the end you can ask and advise politely, describe a picture and explain how things are done.",
+      "task": "Write a polite email asking for something you need.",
+      "lessonIds": []
+    },
+    {
+      "id": "a2-m9",
+      "title": "One year in Berlin",
+      "shortTitle": "Exam ready",
+      "subtitle": "Feelings, jobs, weather, travel and planning together",
+      "description": "Priya's first year ends with a new role, a weekend on Rügen and a party. By the end you can write short messages and emails, talk about feelings, jobs, weather and travel, and plan something together, as in the A2 exam.",
+      "task": "Plan a party with a friend: agree on a day, a time and who brings what.",
+      "lessonIds": []
+    }
+  ]
+}

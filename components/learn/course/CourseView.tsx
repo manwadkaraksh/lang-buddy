@@ -3,7 +3,9 @@
 import { useState } from "react";
 import "@/components/learn/learn.css"; // the avatar colours
 import type { CourseView as CourseViewData, ModuleView } from "@/lib/learn/course-view";
+import type { LevelOption } from "@/lib/learn/learner-level";
 import { CheckpointCard, LessonCard, MobileBar } from "./LessonCard";
+import { LevelMenu } from "./LevelMenu";
 import { ModuleDropdown } from "./ModuleDropdown";
 import { ModuleList } from "./ModuleList";
 import { CHECKPOINT_ID, ModulePanel } from "./ModulePanel";
@@ -12,7 +14,7 @@ import { CHECKPOINT_ID, ModulePanel } from "./ModulePanel";
  * The course map. Wide screens show three columns (module list, the chosen module, the chosen lesson); tablets swap the list
  * for a dropdown; phones stack everything and pin the chosen lesson above the tab bar. The DOM order is the phone order.
  */
-export function CourseView({ course }: { course: CourseViewData }) {
+export function CourseView({ course, level, levels }: { course: CourseViewData; level: LevelOption; levels: LevelOption[] }) {
   const nextLesson = course.modules.flatMap((module) => module.lessons).find((lesson) => lesson.id === course.nextLessonId) ?? null;
   const startModule = course.modules.find((module) => module.lessons.some((lesson) => lesson.id === nextLesson?.id)) ?? course.modules[course.modules.length - 1];
   const [moduleId, setModuleId] = useState(startModule.id);
@@ -36,7 +38,7 @@ export function CourseView({ course }: { course: CourseViewData }) {
       <div className="space-y-5 max-lg:min-h-0 max-lg:flex-1 max-lg:overflow-y-auto max-lg:pb-4">
       <header className="flex flex-wrap items-center gap-x-4 gap-y-2">
         <h1 className="text-title-lg">{course.title}</h1>
-        <span className="rounded-full bg-brand-wash px-3 py-1 text-label uppercase text-brand-ink">{course.level} · Beginner</span>
+        <LevelMenu current={level} options={levels} />
         <div className="flex w-full items-center gap-3 text-sm text-ink-2 md:ml-auto md:w-auto">
           <span>
             <span className="md:hidden">

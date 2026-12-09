@@ -1,7 +1,7 @@
 "use server";
 
 import { z } from "zod";
-import { getCourse, getLesson } from "@/lib/content/load";
+import { getCourseOf, getLesson } from "@/lib/content/load";
 import { REVIEW_MAX } from "@/lib/learn/review";
 import { checkStoredAnswer, GivenSchema } from "@/lib/learn/saved-answer";
 import { logger } from "@/lib/logger";
@@ -20,7 +20,7 @@ const input = z.object({
 export async function recordReview(raw: z.input<typeof input>): Promise<{ ok: boolean }> {
   const parsed = input.safeParse(raw);
   if (!parsed.success) return { ok: false };
-  const courseModule = getCourse().modules.find((m) => m.id === parsed.data.moduleId);
+  const courseModule = getCourseOf(parsed.data.moduleId)?.modules.find((m) => m.id === parsed.data.moduleId);
   if (!courseModule) return { ok: false };
 
   const supabase = await createClient();

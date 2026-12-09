@@ -1,6 +1,8 @@
 import "server-only";
 import castJson from "@/content/a1/cast.json";
 import courseJson from "@/content/a1/course.json";
+import a2CastJson from "@/content/a2/cast.json";
+import a2CourseJson from "@/content/a2/course.json";
 import a100 from "@/content/a1/lessons/a1-00.json";
 import a101 from "@/content/a1/lessons/a1-01.json";
 import a102 from "@/content/a1/lessons/a1-02.json";
@@ -73,11 +75,12 @@ import a164 from "@/content/a1/lessons/a1-64.json";
 import a1E5 from "@/content/a1/lessons/a1-e5.json";
 import a165 from "@/content/a1/lessons/a1-65.json";
 import { Cast, Course } from "./course-schema";
+import { DEFAULT_LEVEL, LEVEL_IDS, levelOf, type LevelId } from "./levels";
 import { Lesson } from "./schema";
 
 // Every lesson file is imported here so Next bundles it at build time.
-// scripts/validate-content.ts fails if a file in content/a1/lessons/ is missing from this map.
-const LESSON_FILES: Record<string, unknown> = {
+// scripts/validate-content.ts fails if a file in content/<level>/lessons/ is missing from these maps.
+const A1_LESSON_FILES: Record<string, unknown> = {
   "a1-00": a100,
   "a1-01": a101,
   "a1-02": a102,
@@ -151,20 +154,50 @@ const LESSON_FILES: Record<string, unknown> = {
   "a1-65": a165,
 };
 
-const course = Course.parse(courseJson);
-const cast = Cast.parse(castJson);
+// A2 lessons are added here as modules are converted.
+const A2_LESSON_FILES: Record<string, unknown> = {};
+
+type Level = { course: Course; cast: Cast; files: Record<string, unknown> };
+
+const LEVELS: Record<LevelId, Level> = {
+  a1: { course: Course.parse(courseJson), cast: Cast.parse(castJson), files: A1_LESSON_FILES },
+  a2: { course: Course.parse(a2CourseJson), cast: Cast.parse(a2CastJson), files: A2_LESSON_FILES },
+};
 const lessons = new Map<string, Lesson>();
 
-export function getCourse(): Course {
-  return course;
+/**
+ * A level is open when its course is published. In development and tests every level is open, so an unpublished course
+ * (A2 until its Module 1 is converted) can be checked in /dev/lessons without learners seeing it in production.
+ */
+export function isLevelOpen(level: LevelId): boolean {
+  return LEVELS[level].course.published || process.env.NODE_ENV !== "production";
 }
 
-export function getCast(): Cast {
-  return cast;
+/** The open levels in course order (A1 first). */
+export function getOpenLevels(): LevelId[] {
+  return LEVEL_IDS.filter(isLevelOpen);
 }
 
-export function getAllLessonIds(): string[] {
-  return course.modules.flatMap((module) => module.lessonIds);
+/** The course of a level; A1 when none is given. */
+export function getCourse(level: LevelId = DEFAULT_LEVEL): Course {
+  return LEVELS[level].course;
+}
+
+/** The cast of a level; A1 when none is given. */
+export function getCast(level: LevelId = DEFAULT_LEVEL): Cast {
+  return LEVELS[level].cast;
+}
+
+/** The course a lesson or module id belongs to ("a2-05", "a2-m1"), or null for an unknown prefix. */
+export function getCourseOf(id: string): Course | null {
+  const level = levelOf(id);
+  return level ? LEVELS[level].course : null;
+}
+
+/** The lesson ids of one level in course order, or of every open level when none is given. */
+export function getAllLessonIds(level?: LevelId): string[] {
+  const levels = level ? [level] : getOpenLevels();
+  return levels.flatMap((id) => LEVELS[id].course.modules.flatMap((module) => module.lessonIds));
 }
 
 /** A small seeded random number generator (mulberry32), so the same question always shuffles the same way. */
@@ -220,12 +253,15 @@ function mixAnswerPositions(lesson: Lesson): Lesson {
   };
 }
 
-/** Returns the parsed lesson, or null when the id is not in the course. */
+/** Returns the parsed lesson, or null when the id is not in an open course. */
 export function getLesson(id: string): Lesson | null {
   const cached = lessons.get(id);
   if (cached) return cached;
-  if (!getAllLessonIds().includes(id) || !(id in LESSON_FILES)) return null;
-  const lesson = mixAnswerPositions(Lesson.parse(LESSON_FILES[id]));
+  const level = levelOf(id);
+  if (!level || !isLevelOpen(level)) return null;
+  const { files } = LEVELS[level];
+  if (!getAllLessonIds(level).includes(id) || !(id in files)) return null;
+  const lesson = mixAnswerPositions(Lesson.parse(files[id]));
   lessons.set(id, lesson);
   return lesson;
 }

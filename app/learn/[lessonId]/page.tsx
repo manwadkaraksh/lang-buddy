@@ -1,3 +1,4 @@
+import { levelOf } from "@/lib/content/levels";
 import { notFound } from "next/navigation";
 import { after } from "next/server";
 import { LessonPlayer } from "@/components/learn/player/LessonPlayer";
@@ -35,7 +36,7 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
   return (
     <SavedWordsProvider initialForms={savedMarks.forms} initialEntryIds={savedMarks.entryIds}>
       <WordCardHost>
-        <LessonPlayer lesson={lesson} cast={getCast()} persist following={followingLesson(lessonId)} lessonNote={getLessonNote(lessonId)} />
+        <LessonPlayer lesson={lesson} cast={getCast(levelOf(lesson.id) ?? undefined)} persist following={followingLesson(lessonId)} lessonNote={getLessonNote(lessonId)} />
       </WordCardHost>
     </SavedWordsProvider>
   );

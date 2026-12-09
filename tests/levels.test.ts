@@ -1,0 +1,92 @@
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { isLessonId } from "@/lib/content/lesson-id";
+import { DEFAULT_LEVEL, levelCode, levelFromProfile, levelOf } from "@/lib/content/levels";
+import { getAllLessonIds, getCast, getCourse, getCourseOf, getLesson, getOpenLevels, isLevelOpen } from "@/lib/content/load";
+import { followingLesson } from "@/lib/learn/following-lesson";
+import { levelOptions, resolveLevel } from "@/lib/learn/learner-level";
+import { moduleNumberOf } from "@/lib/learn/lesson-tag";
+
+afterEach(() => vi.unstubAllEnvs());
+
+describe("level ids", () => {
+  it("reads the level from a lesson or module id", () => {
+    expect(levelOf("a1-05")).toBe("a1");
+    expect(levelOf("a2-e3")).toBe("a2");
+    expect(levelOf("a2-m1")).toBe("a2");
+    expect(levelOf("b1-01")).toBeNull();
+    expect(levelOf("cast.maya.sample")).toBeNull();
+  });
+
+  it("turns the profile's level into a level id and back", () => {
+    expect(levelFromProfile("A2")).toBe("a2");
+    expect(levelFromProfile(" a1 ")).toBe("a1");
+    expect(levelFromProfile("C2")).toBeNull();
+    expect(levelFromProfile(null)).toBeNull();
+    expect(levelCode("a2")).toBe("A2");
+  });
+
+  it("accepts exam-practice lesson ids", () => {
+    expect(isLessonId("a2-p1")).toBe(true);
+    expect(isLessonId("a2-e5")).toBe(true);
+    expect(isLessonId("a2-x1")).toBe(false);
+  });
+});
+
+describe("loading by level", () => {
+  it("keeps A1 as the default course and cast", () => {
+    expect(getCourse().id).toBe("a1");
+    expect(getCourse("a2").id).toBe("a2");
+    expect(getCast().characters.map((c) => c.id)).toContain("sophie");
+    expect(getCast("a2").characters.map((c) => c.id)).not.toContain("sophie");
+  });
+
+  it("finds a lesson's or module's course from its id", () => {
+    expect(getCourseOf("a2-m1")?.level).toBe("A2");
+    expect(getCourseOf("a1-12")?.level).toBe("A1");
+    expect(getCourseOf("x9-01")).toBeNull();
+  });
+
+  it("lists the lesson ids of one level, or of every open level", () => {
+    expect(getAllLessonIds("a1")).toHaveLength(71);
+    expect(getAllLessonIds("a1").every((id) => levelOf(id) === "a1")).toBe(true);
+    expect(getAllLessonIds("a2")).toEqual([]); // no A2 lesson is converted yet
+    expect(getAllLessonIds()).toEqual([...getAllLessonIds("a1"), ...getAllLessonIds("a2")]);
+  });
+
+  it("works out module numbers and the next lesson within the lesson's own level", () => {
+    expect(moduleNumberOf("a1-09")).toBe(2);
+    expect(followingLesson("a1-08").next?.id).toBe("a1-09");
+  });
+});
+
+describe("unpublished levels", () => {
+  it("hides an unpublished course in production only", () => {
+    expect(getCourse("a2").published).toBe(false);
+    expect(isLevelOpen("a2")).toBe(true); // tests and development see it
+    vi.stubEnv("NODE_ENV", "production");
+    expect(isLevelOpen("a2")).toBe(false);
+    expect(isLevelOpen("a1")).toBe(true);
+    expect(getOpenLevels()).toEqual(["a1"]);
+    expect(getLesson("a1-01")?.id).toBe("a1-01");
+  });
+});
+
+describe("the learner's level", () => {
+  it("uses the saved level when it is open, otherwise A1", () => {
+    expect(resolveLevel("A2", ["a1", "a2"])).toBe("a2");
+    expect(resolveLevel("A2", ["a1"])).toBe(DEFAULT_LEVEL);
+    expect(resolveLevel("B1", ["a1", "a2"])).toBe(DEFAULT_LEVEL);
+    expect(resolveLevel(null, ["a1", "a2"])).toBe(DEFAULT_LEVEL);
+  });
+
+  it("gives one menu row per open level with the learner's progress", () => {
+    const done = { status: "completed" as const, lastStepId: null, score: 8, bestScore: 8, updatedAt: null };
+    const rows = levelOptions([{ lessonId: "a1-01", ...done }, { lessonId: "a1-02", ...done }], ["a1", "a2"]);
+    expect(rows.map((row) => [row.code, row.name])).toEqual([
+      ["A1", "Beginner"],
+      ["A2", "Elementary"],
+    ]);
+    expect(rows[0]).toMatchObject({ completed: 2, total: 71 });
+    expect(rows[1]).toMatchObject({ completed: 0, total: 0 });
+  });
+});

@@ -1,0 +1,49 @@
+{
+  "characters": [
+    {
+      "id": "jonas",
+      "name": "Jonas",
+      "role": "Her flatmate",
+      "bio": "Priya's flatmate, from Hamburg. A sound technician who has lived in the flat for years.",
+      "howTheyTalk": "Very casual: Moin, Na?, Komm rein! Says du to everyone.",
+      "sample": { "id": "a2-cast.jonas.sample", "who": "jonas", "mood": "happy", "de": "Moin! Komm rein!", "en": "Hi! Come in!" },
+      "introducedIn": "a2-00"
+    },
+    {
+      "id": "schulz",
+      "name": "Frau Schulz",
+      "role": "The neighbour downstairs",
+      "bio": "The retired neighbour who lives directly below the flat and knows every house rule.",
+      "howTheyTalk": "Polite and formal, always Sie.",
+      "sample": { "id": "a2-cast.schulz.sample", "who": "schulz", "mood": "neutral", "de": "Wenn Sie etwas brauchen, klingeln Sie einfach.", "en": "If you need anything, just ring." },
+      "introducedIn": "a2-00"
+    },
+    {
+      "id": "ozturk",
+      "name": "Herr Öztürk",
+      "role": "Runs the Späti",
+      "bio": "Runs the Späti, the small corner shop on the street, and knows everyone.",
+      "howTheyTalk": "Warm and chatty, calls everyone Chef or Chefin.",
+      "sample": { "id": "a2-cast.ozturk.sample", "who": "ozturk", "mood": "happy", "de": "Willkommen im Kiez, Chefin!", "en": "Welcome to the neighbourhood, boss!" },
+      "introducedIn": "a2-00"
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "role": "Her work buddy",
+      "bio": "A designer from Leeds at Priya's company. She lived in Priya's room before her and learned German in Berlin herself.",
+      "howTheyTalk": "Friendly and calm, with tips from her own mistakes.",
+      "sample": { "id": "a2-cast.maya.sample", "who": "maya", "mood": "happy", "de": "Den Fehler habe ich auch gemacht.", "en": "I made that mistake too." },
+      "introducedIn": "a2-00"
+    },
+    {
+      "id": "lena",
+      "name": "Lena",
+      "role": "Her colleague",
+      "bio": "A colleague from Munich who loves explaining rules.",
+      "howTheyTalk": "Servus! Explains grammar with passion, a little bossy.",
+      "sample": { "id": "a2-cast.lena.sample", "who": "lena", "mood": "happy", "de": "Servus! Die Regel ist ganz einfach.", "en": "Hi! The rule is really simple." },
+      "introducedIn": "a2-00"
+    }
+  ]
+}

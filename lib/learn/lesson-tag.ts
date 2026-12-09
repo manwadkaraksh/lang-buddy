@@ -1,8 +1,8 @@
-import { getCourse, getLesson } from "@/lib/content/load";
+import { getCourse, getCourseOf, getLesson } from "@/lib/content/load";
 
-/** The module (1 to 9) a lesson belongs to, from course.json. */
+/** The module (1 to 9) a lesson belongs to, within its own level, from that level's course.json. */
 export function moduleNumberOf(lessonId: string): number | null {
-  const index = getCourse().modules.findIndex((module) => module.lessonIds.includes(lessonId));
+  const index = (getCourseOf(lessonId) ?? getCourse()).modules.findIndex((module) => module.lessonIds.includes(lessonId));
   return index === -1 ? null : index + 1;
 }
 

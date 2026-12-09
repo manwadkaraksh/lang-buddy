@@ -1,6 +1,6 @@
 import { notFound, redirect } from "next/navigation";
 import { ModuleReview } from "@/components/learn/review/ModuleReview";
-import { getCourse, getLesson } from "@/lib/content/load";
+import { getCourseOf, getLesson } from "@/lib/content/load";
 import { buildReview, canReviewModule, reviewDay } from "@/lib/learn/review";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { createClient } from "@/lib/supabase/server";
@@ -10,9 +10,9 @@ export const metadata = { title: "Module review" };
 
 export default async function ReviewPage({ params }: { params: Promise<{ moduleId: string }> }) {
   const { moduleId } = await params;
-  const course = getCourse();
-  const index = course.modules.findIndex((m) => m.id === moduleId);
-  if (index < 0) notFound();
+  const course = getCourseOf(moduleId);
+  const index = course ? course.modules.findIndex((m) => m.id === moduleId) : -1;
+  if (!course || index < 0) notFound();
   const courseModule = course.modules[index];
 
   const supabase = await createClient();

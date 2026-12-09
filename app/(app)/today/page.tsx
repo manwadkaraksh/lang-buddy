@@ -6,6 +6,7 @@ import { PageContainer } from "@/components/PageContainer";
 import { ProgressSummaryCard } from "@/components/ProgressSummaryCard";
 import { RecentlySavedCard } from "@/components/RecentlySavedCard";
 import { Button } from "@/components/ui/button";
+import { resolveLevel } from "@/lib/learn/learner-level";
 import { nextLessonFor } from "@/lib/learn/next-lesson";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
 import { logger } from "@/lib/logger";
@@ -52,7 +53,7 @@ export default async function TodayPage() {
     getLessonProgress(supabase),
     isNewLearner ? loadFirstWeekActivity(supabase) : null,
   ]);
-  const nextLesson = nextLessonFor(lessonProgress);
+  const nextLesson = nextLessonFor(lessonProgress, resolveLevel(profile?.level));
   const firstWeekItems = firstWeekActivity
     ? buildFirstWeekItems({ ...firstWeekActivity, hasStartedLesson: lessonProgress.length > 0, savedWords: counts.total }, nextLesson?.id ?? null)
     : [];

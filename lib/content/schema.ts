@@ -97,7 +97,7 @@ export const Lesson = z.object({
   module: Id,                              // "a1-m1"
   title: z.string(),
   goal: z.string(),
-  minutes: z.number().int().min(5).max(20),
+  minutes: z.number().int().min(5).max(30),         // A2 lessons train all five skills, so up to 30
   videoUrl: z.string().url().optional(),
   dependsOn: z.array(Id).default([]),
   story: z.object({ previously: z.string().optional(), teaser: z.string().optional() }),

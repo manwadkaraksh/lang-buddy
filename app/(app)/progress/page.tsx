@@ -11,7 +11,9 @@ import { ProgressSummaryCard } from "@/components/ProgressSummaryCard";
 import { Button } from "@/components/ui/button";
 import { buildCoursePath } from "@/lib/content/course-progress";
 import { getCourse } from "@/lib/content/load";
+import { resolveLevel } from "@/lib/learn/learner-level";
 import { getLessonProgress } from "@/lib/learn/progress-rows";
+import { requireProfile } from "@/lib/profile/queries";
 import { logger } from "@/lib/logger";
 import { getAllNotes } from "@/lib/notes/notes";
 import { completedLessonIds, unlockedNotes } from "@/lib/notes/unlock";
@@ -70,7 +72,8 @@ export default async function Page() {
     }),
   ]);
   const speaking = summariseSpeaking(speakingRows, timeZone, progress.today);
-  const coursePath = buildCoursePath(getCourse(), lessonProgress);
+  const { profile } = await requireProfile();
+  const coursePath = buildCoursePath(getCourse(resolveLevel(profile?.level)), lessonProgress);
 
   return (
     <PageContainer className="max-w-6xl space-y-6">

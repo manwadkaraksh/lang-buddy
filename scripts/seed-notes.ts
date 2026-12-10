@@ -26,7 +26,7 @@ const folder = join(process.cwd(), "content", "notes");
 const files = readdirSync(folder).filter((name) => name.endsWith(".json"));
 
 // Each lesson's module number comes from its own level's course ("a2-03" is in A2's Module 1).
-const levels = readdirSync(join(process.cwd(), "content")).filter((name) => /^[a-z]d$/.test(name));
+const levels = readdirSync(join(process.cwd(), "content")).filter((name) => /^[a-z]\d$/.test(name));
 const moduleOf = new Map(
   levels.flatMap((level) => {
     const course = Course.parse(JSON.parse(readFileSync(join(process.cwd(), "content", level, "course.json"), "utf-8")));

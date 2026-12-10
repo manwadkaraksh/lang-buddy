@@ -10,6 +10,12 @@ import { StepHeader } from "../StepHeader";
 import { stepHint } from "../player-copy";
 import type { StepProps } from "../player-types";
 
+// How each level's story starts, shown when the lesson introduces its lead.
+const FIRST_MEETING: Record<string, string> = {
+  maya: "Every lesson follows Maya, who has just moved to Berlin for a new job.",
+  priya: "Every A2 lesson follows Priya, who has just moved from Pune to Berlin with A1 German, into Maya's old room.",
+};
+
 /** Meet the people this lesson introduces (the five in Lesson 1): tap each one for who they are, how they talk and a sample line. Never gated. */
 export function CastStep({ step, ctx }: StepProps<"cast">) {
   const { lesson, state, dispatch } = ctx;
@@ -18,15 +24,17 @@ export function CastStep({ step, ctx }: StepProps<"cast">) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const met = state.explored[step.id] ?? [];
   const selected = characters.find((c) => c.id === selectedId);
-  const isFirstMeeting = characters.some((c) => c.id === "maya");
+  const story = characters.some((c) => c.id === ctx.cast.lead) ? FIRST_MEETING[ctx.cast.lead] : undefined;
 
   return (
     <div className="space-y-6">
       <StepHeader eyebrow="Before we start" title={step.title} headingRef={ctx.headingRef} hint={stepHint(lesson, step)} hintIcon="clock">
         <p className="text-ink-2">
-          {isFirstMeeting
-            ? "Every lesson follows Maya, who has just moved to Berlin for a new job. You'll meet these people again and again. Tap someone to say hello."
-            : "Someone new joins the story. Tap to say hello."}
+          {story
+            ? `${story} You'll meet these people again and again. Tap someone to say hello.`
+            : characters.length > 1
+              ? "New people join the story. Tap each one to say hello."
+              : "Someone new joins the story. Tap to say hello."}
         </p>
       </StepHeader>
 

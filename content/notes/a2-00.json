@@ -1,0 +1,41 @@
+{
+  "key": "a2-00",
+  "lessonId": "a2-00",
+  "title": "Your A1 toolkit: the five boxes A2 builds on",
+  "topic": "Word order",
+  "tags": [
+    "A1 review",
+    "word order",
+    "articles",
+    "kein and nicht",
+    "Perfekt",
+    "du and Sie",
+    "separable verbs",
+    "exam writing"
+  ],
+  "rule": "The verb is in slot 2; the article shows the noun's job (only der changes to den in the accusative); kein replaces ein; the Perfekt is haben or sein plus a participle at the end; start with Sie.",
+  "body": "| Box | The rule | Example |\n| --- | --- | --- |\n| 1. Verb second | The conjugated verb sits in slot 2, whatever comes first. In a yes/no question it comes first. | *Seit heute **wohne** ich hier.* |\n| 2. der, die, das | Accusative: only der becomes den. Dative (after mit, bei, and for where?): dem, der, dem, den + n. | *Ich nehme **den** Schlüssel.* · *mit **dem** Taxi* |\n| 3. kein or nicht | kein where you could say a or some; nicht with adjectives, verbs and nouns with der or mein. | *Ich habe **keine** Nummer.* · *Das ist **nicht** teuer.* |\n| 4. Perfekt | haben or sein in slot 2, the participle at the end. Movement from A to B and change take sein. | *Ich **bin** in Dubai **umgestiegen**.* |\n| 5. du or Sie | Friends, flatmates and young people: du. Neighbours, officials, older people: Sie. When in doubt, Sie. | *Guten Tag, Frau Schulz! Wie geht es **Ihnen**?* |\n\n**Separable verbs**: the prefix goes to the end (*Ich **fange** am Montag **an***), stays on the infinitive after a modal (*Ich muss **anfangen***), and takes ge in the middle in the Perfekt (*an**ge**fangen*).\n\n**What A2 adds**: the verb at the end after *weil, dass, wenn, ob*; the dative everywhere and adjective endings; *nicht* in longer sentences; the Präteritum of *sein, haben* and the modals; and offering *du* (*Wollen wir uns duzen?*).\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- You write a short **message** (an SMS or chat message) of **20 to 30 words** to a friend or colleague.\n- The task gives **three points**. Write at least one sentence for each one, in the order given.\n- Start with a greeting (*Hallo Jonas,* or *Liebe Anna,*) and end with *Liebe Grüße* or *Viele Grüße* and your name.\n- Use *du* with a friend. A time or place in slot 1 is an easy way to vary your sentences: *Heute Abend packe ich meinen Koffer aus.*",
+  "examples": [
+    {
+      "german": "Seit heute wohne ich hier.",
+      "english": "I've lived here since today."
+    },
+    {
+      "german": "Im Kühlschrank findet Priya den Käse.",
+      "english": "Priya finds the cheese in the fridge."
+    },
+    {
+      "german": "Ich habe keine deutsche Nummer.",
+      "english": "I don't have a German number."
+    },
+    {
+      "german": "Ich bin in Dubai umgestiegen.",
+      "english": "I changed planes in Dubai."
+    },
+    {
+      "german": "Wenn Sie etwas brauchen, klingeln Sie einfach.",
+      "english": "If you need anything, just ring."
+    }
+  ],
+  "exceptions": "Movement verbs take sein in the Perfekt, including separable ones: Ich bin umgestiegen, not Ich habe umgestiegen. In + dem is always shortened to im: im Kühlschrank. nicht wahr? at the end of a sentence is polite and a little old-fashioned; younger people say oder? or ne?."
+}

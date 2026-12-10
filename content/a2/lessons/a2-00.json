@@ -1,0 +1,2018 @@
+{
+  "id": "a2-00",
+  "number": "0",
+  "module": "a2-m1",
+  "title": "Welcome to the house",
+  "goal": "Meet the people in Priya's new life, and find out which A1 skills you can use without thinking and which need a quick polish.",
+  "minutes": 30,
+  "story": {
+    "previously": "Maya, from the A1 course, has moved out of the flat. Her room is free.",
+    "teaser": "Two weeks later, Priya's A2 evening class begins."
+  },
+  "words": [
+    {
+      "id": "w.komm-rein",
+      "de": "Komm rein!",
+      "en": "Come in!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.endlich",
+      "de": "endlich",
+      "en": "finally",
+      "pos": "adv"
+    },
+    {
+      "id": "w.umsteigen",
+      "de": "umsteigen",
+      "en": "to change (trains)",
+      "pos": "verb",
+      "thirdPerson": "steigt um"
+    },
+    {
+      "id": "w.kuehlschrank",
+      "de": "Kühlschrank",
+      "en": "fridge",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kühlschränke"
+    },
+    {
+      "id": "w.schluessel",
+      "de": "Schlüssel",
+      "en": "key",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schlüssel"
+    },
+    {
+      "id": "w.haustuer",
+      "de": "Haustür",
+      "en": "front door",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Haustüren"
+    },
+    {
+      "id": "w.zettel",
+      "de": "Zettel",
+      "en": "note, slip of paper",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Zettel"
+    },
+    {
+      "id": "w.mitbewohnerin",
+      "de": "Mitbewohnerin",
+      "en": "flatmate (f)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mitbewohnerinnen"
+    },
+    {
+      "id": "w.freut-mich",
+      "de": "Freut mich!",
+      "en": "Nice to meet you!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.klingeln",
+      "de": "klingeln",
+      "en": "to ring",
+      "pos": "verb",
+      "thirdPerson": "klingelt"
+    },
+    {
+      "id": "w.kiez",
+      "de": "Kiez",
+      "en": "neighbourhood (Berlin)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kieze"
+    },
+    {
+      "id": "w.was-darfs-sein",
+      "de": "Was darf's sein?",
+      "en": "What can I get you?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.sim-karte",
+      "de": "SIM-Karte",
+      "en": "SIM card",
+      "pos": "noun",
+      "article": "die",
+      "plural": "SIM-Karten"
+    },
+    {
+      "id": "w.ich-bin-neu-hier",
+      "de": "Ich bin neu hier.",
+      "en": "I'm new here.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.sag-einfach-bescheid",
+      "de": "Sag einfach Bescheid!",
+      "en": "Just let me know!",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-00.s.cast",
+      "type": "cast",
+      "title": "Meet the people"
+    },
+    {
+      "id": "a2-00.s.scene",
+      "type": "dialogue",
+      "title": "Two suitcases and a new key",
+      "caption": "Listen first without reading. Then listen again and read along. Notice who says du and who says Sie.",
+      "moments": [
+        {
+          "id": "a2-00.scene.m1",
+          "scene": "kitchen",
+          "time": "day",
+          "place": "The flat · Saturday afternoon",
+          "lines": [
+            {
+              "id": "a2-00.scene.m1.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Moin! Du bist bestimmt Priya, oder? Komm rein!",
+              "en": "Hi! You must be Priya, right? Come in!",
+              "stage": "(opens the door)"
+            },
+            {
+              "id": "a2-00.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Hallo! Ja, genau. Endlich bin ich da!",
+              "en": "Hi! Yes, exactly. I'm finally here!"
+            },
+            {
+              "id": "a2-00.scene.m1.3",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Wie war der Flug?",
+              "en": "How was the flight?"
+            },
+            {
+              "id": "a2-00.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Lang! Ich habe in Dubai umgestiegen.",
+              "en": "Long! I changed planes in Dubai.",
+              "mistake": true
+            },
+            {
+              "id": "a2-00.scene.m1.5",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Oh je. Hast du Hunger? Im Kühlschrank sind Brezeln und Käse.",
+              "en": "Oh dear. Are you hungry? There are pretzels and cheese in the fridge."
+            },
+            {
+              "id": "a2-00.scene.m1.6",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Hier ist dein Schlüssel. Der große ist für die Haustür, der kleine für die Wohnung.",
+              "en": "Here's your key. The big one is for the front door, the small one for the flat."
+            },
+            {
+              "id": "a2-00.scene.m1.7",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Danke! Und wo ist mein Zimmer?",
+              "en": "Thanks! And where's my room?"
+            },
+            {
+              "id": "a2-00.scene.m1.8",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Da hinten links. Maya hat da früher gewohnt. Ihre Zettel hängen noch in der Küche.",
+              "en": "Back there on the left. Maya used to live there. Her notes are still up in the kitchen."
+            },
+            {
+              "id": "a2-00.scene.m1.9",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Zettel?",
+              "en": "Notes?"
+            },
+            {
+              "id": "a2-00.scene.m1.10",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Sie hat hier Deutsch gelernt und überall Zettel geklebt: der Kühlschrank, die Tür ... Du kannst sie behalten!",
+              "en": "She learned German here and stuck notes everywhere: the fridge, the door ... You can keep them!"
+            }
+          ],
+          "collects": [
+            "w.komm-rein",
+            "w.endlich",
+            "w.kuehlschrank",
+            "w.schluessel",
+            "w.haustuer",
+            "w.zettel"
+          ]
+        },
+        {
+          "id": "a2-00.scene.m2",
+          "scene": "stairwell",
+          "time": "day",
+          "place": "The stairs · a little later",
+          "lines": [
+            {
+              "id": "a2-00.scene.m2.1",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Guten Tag! Sie sind die neue Mitbewohnerin, nicht wahr? Ich bin Frau Schulz. Ich wohne direkt unter Ihnen.",
+              "en": "Good afternoon! You're the new flatmate, aren't you? I'm Frau Schulz. I live right below you."
+            },
+            {
+              "id": "a2-00.scene.m2.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Guten Tag, Frau Schulz! Ich heiße Priya Nair. Freut mich!",
+              "en": "Good afternoon, Frau Schulz! My name is Priya Nair. Nice to meet you!"
+            },
+            {
+              "id": "a2-00.scene.m2.3",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Freut mich auch. Wenn Sie etwas brauchen, klingeln Sie einfach.",
+              "en": "Nice to meet you too. If you need anything, just ring."
+            }
+          ],
+          "collects": [
+            "w.mitbewohnerin",
+            "w.freut-mich",
+            "w.klingeln"
+          ]
+        },
+        {
+          "id": "a2-00.scene.m3",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "The Späti on the corner · evening",
+          "lines": [
+            {
+              "id": "a2-00.scene.m3.1",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Hallo, Chefin! Neu hier?",
+              "en": "Hello, boss! New here?"
+            },
+            {
+              "id": "a2-00.scene.m3.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ja, ich wohne seit heute in der Nummer zwölf.",
+              "en": "Yes, I've lived at number twelve since today."
+            },
+            {
+              "id": "a2-00.scene.m3.3",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Willkommen im Kiez! Was darf's sein?",
+              "en": "Welcome to the neighbourhood! What can I get you?"
+            },
+            {
+              "id": "a2-00.scene.m3.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Eine Cola und eine SIM-Karte, bitte. Ich habe keine deutsche Nummer.",
+              "en": "A cola and a SIM card, please. I don't have a German number."
+            },
+            {
+              "id": "a2-00.scene.m3.5",
+              "who": "ozturk",
+              "mood": "neutral",
+              "de": "Kein Problem. Das macht zwölf Euro neunzig.",
+              "en": "No problem. That's twelve euros ninety."
+            }
+          ],
+          "collects": [
+            "w.kiez",
+            "w.was-darfs-sein",
+            "w.sim-karte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.hoeren",
+      "type": "exercise",
+      "title": "First day in the house",
+      "skill": "hoeren",
+      "intro": "Read the questions first and find the key word in each: Flug, Schlüssel, wohnt, kostet. Then listen without reading, and choose a, b or c. At A2 people don't slow down for you, so the key word tells you what to listen for.",
+      "source": {
+        "kind": "listen",
+        "place": "The flat, the stairs and the Späti",
+        "lines": [
+          {
+            "id": "a2-00.hoeren.1",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Wie war der Flug?",
+            "en": "How was the flight?"
+          },
+          {
+            "id": "a2-00.hoeren.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Lang! Ich bin in Dubai umgestiegen.",
+            "en": "Long! I changed planes in Dubai."
+          },
+          {
+            "id": "a2-00.hoeren.3",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Hier ist dein Schlüssel. Der große ist für die Haustür, der kleine für die Wohnung.",
+            "en": "Here's your key. The big one is for the front door, the small one for the flat."
+          },
+          {
+            "id": "a2-00.hoeren.4",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Ich bin Frau Schulz. Ich wohne direkt unter Ihnen.",
+            "en": "I'm Frau Schulz. I live right below you."
+          },
+          {
+            "id": "a2-00.hoeren.5",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Eine Cola und eine SIM-Karte, bitte.",
+            "en": "A cola and a SIM card, please."
+          },
+          {
+            "id": "a2-00.hoeren.6",
+            "who": "ozturk",
+            "mood": "neutral",
+            "de": "Das macht zwölf Euro neunzig.",
+            "en": "That's twelve euros ninety."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-00.hoeren.q1",
+          "q": "Where did Priya change planes?",
+          "options": [
+            "in Frankfurt",
+            "in Dubai",
+            "in Istanbul"
+          ],
+          "answer": 1,
+          "why": "Ich bin in Dubai umgestiegen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.hoeren.q2",
+          "q": "Which key is for the flat?",
+          "options": [
+            "the big one",
+            "the small one",
+            "the red one"
+          ],
+          "answer": 1,
+          "why": "Der kleine (Schlüssel) ist für die Wohnung. The big one is for the front door."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.hoeren.q3",
+          "q": "Where does Frau Schulz live?",
+          "options": [
+            "above Priya",
+            "next door",
+            "directly below Priya"
+          ],
+          "answer": 2,
+          "why": "Ich wohne direkt unter Ihnen: unter means below."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.hoeren.q4",
+          "q": "How much does Priya pay at the Späti?",
+          "options": [
+            "2,90 €",
+            "12,09 €",
+            "12,90 €"
+          ],
+          "answer": 2,
+          "why": "Zwölf Euro neunzig is 12,90 €. Germans write a comma where English has a point."
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.verb2",
+      "type": "explore",
+      "title": "Box 1: the verb comes second",
+      "intro": "Everything in the scene is A1 German. These five boxes are what A2 builds on. In a normal sentence the conjugated verb sits in slot 2, whatever comes first. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-00.verb2.subject",
+            "label": "The subject first",
+            "de": "Ich wohne seit heute hier.",
+            "detail": "Ich in slot 1, the verb wohne in slot 2.",
+            "listen": true
+          },
+          {
+            "id": "a2-00.verb2.time",
+            "label": "A time first",
+            "de": "Seit heute wohne ich hier.",
+            "detail": "Seit heute takes slot 1, so the verb still comes second and ich moves behind it.",
+            "listen": true
+          },
+          {
+            "id": "a2-00.verb2.place",
+            "label": "A place first",
+            "de": "Im Kühlschrank sind Brezeln.",
+            "detail": "Im Kühlschrank in slot 1, sind in slot 2, the subject (Brezeln) after it.",
+            "listen": true
+          },
+          {
+            "id": "a2-00.verb2.question",
+            "label": "Yes/no questions: the verb first",
+            "de": "Hast du Hunger?",
+            "detail": "In a question you answer with ja or nein, the verb moves to slot 1. A1 Lessons 9 and 10 if this feels shaky.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-00.s.verb2-practice",
+      "type": "practice",
+      "title": "The verb in slot 2",
+      "rule": "In a statement the conjugated verb is in slot 2, whatever comes first. In a yes/no question it comes first.",
+      "questions": [
+        {
+          "kind": "order",
+          "id": "a2-00.verb2.q1",
+          "q": "Start with Seit heute: I have lived here since today.",
+          "tokens": [
+            "wohne",
+            "hier.",
+            "ich",
+            "Seit heute"
+          ],
+          "answer": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "why": "Seit heute fills slot 1, so wohne comes second and ich follows it."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.verb2.q2",
+          "q": "Im Kühlschrank ___ Brezeln und Käse.",
+          "options": [
+            "sind",
+            "ist",
+            "sein"
+          ],
+          "answer": 0,
+          "why": "The subject is Brezeln und Käse, more than one thing, so sind. It sits in slot 2 after Im Kühlschrank.",
+          "whyNot": [
+            "",
+            "ist is for one thing. Brezeln und Käse are two.",
+            "sein is the infinitive. The verb in slot 2 is always conjugated."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.verb2.q3",
+          "q": "Which sentence is right?",
+          "options": [
+            "Am Samstag Priya kommt nach Berlin.",
+            "Am Samstag kommt Priya nach Berlin.",
+            "Am Samstag Priya nach Berlin kommt."
+          ],
+          "answer": 1,
+          "why": "Am Samstag takes slot 1, so the verb kommt takes slot 2 and Priya comes after it.",
+          "whyNot": [
+            "This is English word order. In German the verb must come straight after Am Samstag.",
+            "",
+            "The verb goes to the end only after words like weil and dass, which come in Lesson 3."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-00.verb2.q4",
+          "q": "Make it a yes/no question: Du hast Hunger.",
+          "accept": [
+            "Hast du Hunger?"
+          ],
+          "why": "Hast du Hunger? The verb moves to slot 1."
+        },
+        {
+          "kind": "order",
+          "id": "a2-00.verb2.q5",
+          "q": "Start with Morgen: I'm buying a SIM card tomorrow.",
+          "tokens": [
+            "eine SIM-Karte.",
+            "kaufe",
+            "Morgen",
+            "ich"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "why": "Morgen kaufe ich eine SIM-Karte. Morgen in slot 1, the verb in slot 2."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.verb2.q6",
+          "q": "Da hinten links ___ dein Zimmer.",
+          "options": [
+            "ist",
+            "bist",
+            "sind"
+          ],
+          "answer": 0,
+          "why": "Da hinten links fills slot 1, and the subject is dein Zimmer (one thing), so ist.",
+          "whyNot": [
+            "",
+            "bist goes with du.",
+            "sind is for more than one thing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.articles",
+      "type": "explore",
+      "title": "Box 2: der, die, das at work",
+      "intro": "Every noun has a gender, and the article changes with the noun's job in the sentence. The good news: in the accusative, only masculine changes (der becomes den). A1 Lessons 19, 26, 27, 32 and 35 if this feels shaky.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Job",
+          "Masc.",
+          "Fem.",
+          "Neut.",
+          "Plural"
+        ],
+        "deColumns": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Subject",
+            "der",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Direct object",
+            "den",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Dative: after mit, bei, and for where?",
+            "dem",
+            "der",
+            "dem",
+            "den"
+          ]
+        ]
+      },
+      "fact": "With nouns: der Schlüssel, ich nehme den Schlüssel, mit dem Schlüssel. In the scene, in der Küche answers where? so it is dative, and Ich nehme den Schlüssel would be accusative: the key is what I take. In the dative plural the noun also gets -n: mit den Zetteln."
+    },
+    {
+      "id": "a2-00.s.think",
+      "type": "walkthrough",
+      "title": "Build: Im Kühlschrank findet Priya den Käse",
+      "goal": "In the fridge, Priya finds the cheese.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-00.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "p",
+                "text": "Im Kühlschrank",
+                "at": [
+                  30,
+                  120
+                ],
+                "size": 34,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "n1",
+                "text": "1: where?",
+                "at": {
+                  "below": "p",
+                  "gap": 12
+                },
+                "size": 22,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-00.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "v",
+                "text": "findet",
+                "at": {
+                  "after": "p",
+                  "gap": 12
+                },
+                "size": 34,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "v",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "n2",
+                "text": "2: verb",
+                "at": {
+                  "below": "v",
+                  "gap": 12
+                },
+                "size": 22,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-00.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s",
+                "text": "Priya",
+                "at": {
+                  "after": "v",
+                  "gap": 12
+                },
+                "size": 34,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "n3",
+                "text": "3: who?",
+                "at": {
+                  "below": "s",
+                  "gap": 12
+                },
+                "size": 22,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-00.think.4",
+            "draw": [
+              {
+                "do": "pill",
+                "id": "pd",
+                "article": "der",
+                "at": [
+                  30,
+                  250
+                ]
+              },
+              {
+                "do": "write",
+                "id": "k",
+                "text": "Käse",
+                "at": {
+                  "after": "pd",
+                  "gap": 10
+                },
+                "size": 34,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "m",
+                "text": "masculine",
+                "at": {
+                  "after": "k",
+                  "gap": 14
+                },
+                "size": 22,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-00.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "den",
+                "at": {
+                  "after": "s",
+                  "gap": 20
+                },
+                "size": 34,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "k2",
+                "text": "Käse.",
+                "at": {
+                  "after": "d",
+                  "gap": 16
+                },
+                "size": 34,
+                "lang": "de"
+              },
+              {
+                "do": "circle",
+                "target": "d"
+              },
+              {
+                "do": "write",
+                "id": "n4",
+                "text": "der → den",
+                "at": {
+                  "below": "d",
+                  "gap": 12
+                },
+                "size": 22,
+                "tone": "accent",
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-00.think.6",
+            "draw": [
+              {
+                "do": "write",
+                "id": "f",
+                "text": "die Brezel → die Brezel",
+                "at": [
+                  30,
+                  330
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "fn",
+                "text": "only der changes",
+                "at": {
+                  "after": "f",
+                  "gap": 14
+                },
+                "size": 22,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-00.think.1",
+          "ask": "Where does it happen?",
+          "answer": "Im Kühlschrank",
+          "why": "der Kühlschrank answers where? so it is dative: in dem Kühlschrank, which is always shortened to im Kühlschrank.",
+          "build": "**Im Kühlschrank**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-00.think.2",
+          "prompt": "The verb is finden and the subject is Priya. Which form, and where does it go?",
+          "options": [
+            "findet, straight after Im Kühlschrank",
+            "finden, at the end",
+            "findet, after Priya"
+          ],
+          "answer": 0,
+          "explain": "Im Kühlschrank fills slot 1, so the verb comes second. Priya is she, so findet.",
+          "whyNot": [
+            "",
+            "The infinitive at the end is for sentences with a modal verb or the Perfekt. Here the verb is in slot 2.",
+            "That would put the verb in slot 3. After Im Kühlschrank, the verb comes first, then the subject."
+          ],
+          "build": "Im Kühlschrank **findet**"
+        },
+        {
+          "kind": "step",
+          "id": "a2-00.think.3",
+          "ask": "Where does the subject go?",
+          "answer": "Straight after the verb: Priya.",
+          "why": "Slot 1 is taken by the place, so the subject moves behind the verb.",
+          "build": "Im Kühlschrank findet **Priya**"
+        },
+        {
+          "kind": "step",
+          "id": "a2-00.think.4",
+          "ask": "What does she find, and what is its article?",
+          "answer": "der Käse. It is masculine.",
+          "why": "You need the gender first: the article changes from it."
+        },
+        {
+          "kind": "try",
+          "id": "a2-00.think.5",
+          "prompt": "The cheese is what she finds: the direct object. Which article?",
+          "options": [
+            "der Käse",
+            "den Käse",
+            "dem Käse"
+          ],
+          "answer": 1,
+          "explain": "The direct object is accusative, and masculine der becomes den. It is the only article that changes in the accusative.",
+          "whyNot": [
+            "der is the subject form, and the subject here is Priya.",
+            "",
+            "dem is the dative: after mit or bei, or for where?"
+          ],
+          "build": "Im Kühlschrank findet Priya **den Käse**."
+        },
+        {
+          "kind": "step",
+          "id": "a2-00.think.6",
+          "ask": "And with die Brezel, a feminine noun?",
+          "answer": "Im Kühlschrank findet Priya die Brezel.",
+          "why": "Feminine, neuter and plural stay the same in the accusative. Only der changes."
+        }
+      ],
+      "finish": {
+        "de": "Im Kühlschrank findet Priya den Käse.",
+        "who": "narrator"
+      }
+    },
+    {
+      "id": "a2-00.s.articles-practice",
+      "type": "practice",
+      "title": "The article does a job",
+      "rule": "The direct object turns der into den. After mit or bei, and for where?, der and das become dem, and die becomes der.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-00.articles.q1",
+          "q": "Jonas gibt Priya ___ Schlüssel. (der Schlüssel)",
+          "options": [
+            "den",
+            "der",
+            "dem"
+          ],
+          "answer": 0,
+          "why": "The key is what Jonas gives: the direct object, so der becomes den.",
+          "whyNot": [
+            "",
+            "der is the subject form. The subject is Jonas.",
+            "dem is for the dative. The person who gets something (Priya) is the dative here, not the key."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.articles.q2",
+          "q": "Mayas Zettel hängen in ___ Küche. (die Küche)",
+          "options": [
+            "der",
+            "die",
+            "den"
+          ],
+          "answer": 0,
+          "why": "in ___ Küche answers where? so it is dative, and feminine die becomes der.",
+          "whyNot": [
+            "",
+            "die is for the subject or the direct object. Where? needs the dative.",
+            "den is masculine (accusative) or the dative plural."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.articles.q3",
+          "q": "Priya fährt mit ___ Taxi zur Wohnung. (das Taxi)",
+          "options": [
+            "dem",
+            "das",
+            "den"
+          ],
+          "answer": 0,
+          "why": "mit always takes the dative, and neuter das becomes dem.",
+          "whyNot": [
+            "",
+            "das does not change in the accusative, but mit needs the dative.",
+            "den is masculine. Taxi is neuter."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-00.articles.q4",
+          "q": "Fill in the article: Priya nimmt ___ Koffer. (der Koffer)",
+          "accept": [
+            "den"
+          ],
+          "why": "den Koffer: the suitcase is what she takes, the direct object."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.articles.q5",
+          "q": "Frau Schulz wohnt in ___ Wohnung unter Priya. (die Wohnung)",
+          "options": [
+            "der",
+            "die",
+            "dem"
+          ],
+          "answer": 0,
+          "why": "Where? needs the dative, and feminine die becomes der.",
+          "whyNot": [
+            "",
+            "die would be the subject or direct object.",
+            "dem is for masculine and neuter nouns."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.articles.q6",
+          "q": "Priya liest ___ Zettel. (die Zettel, more than one)",
+          "options": [
+            "die",
+            "den",
+            "der"
+          ],
+          "answer": 0,
+          "why": "The plural stays die as the direct object. Only masculine changes in the accusative.",
+          "whyNot": [
+            "",
+            "den would be masculine singular. Here there are many notes.",
+            "der is the dative feminine, not the plural object."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.kein",
+      "type": "explore",
+      "title": "Box 3: kein or nicht?",
+      "intro": "If you could say a, an or some in the positive sentence, use kein. Otherwise use nicht. A1 Lesson 21 if this feels shaky.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-00.kein.noun",
+            "label": "A noun with ein or without an article: kein",
+            "de": "Ich habe keine deutsche Nummer.",
+            "detail": "The positive is Ich habe eine deutsche Nummer, so the negative is keine. kein takes the same ending as ein would: keinen Hunger, keine Nummer, kein Zimmer.",
+            "listen": true
+          },
+          {
+            "id": "a2-00.kein.adj",
+            "label": "An adjective: nicht",
+            "de": "Das ist nicht teuer.",
+            "detail": "teuer is an adjective, so nicht goes in front of it.",
+            "listen": true
+          },
+          {
+            "id": "a2-00.kein.the",
+            "label": "A noun with der, die, das or mein: nicht",
+            "de": "Ich finde den Schlüssel nicht.",
+            "detail": "den Schlüssel is one particular key, so you use nicht, and it goes at the end.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-00.s.kein-practice",
+      "type": "practice",
+      "title": "kein or nicht",
+      "rule": "kein replaces ein or no article; nicht goes with adjectives, verbs and nouns with der, die, das or mein.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-00.kein.q1",
+          "q": "Priya hat ___ deutsche Nummer.",
+          "options": [
+            "keine",
+            "nicht",
+            "kein"
+          ],
+          "answer": 0,
+          "why": "The positive is eine deutsche Nummer, so keine, with the same ending as eine.",
+          "whyNot": [
+            "",
+            "nicht does not go in front of a noun with ein. That needs kein.",
+            "kein is for masculine or neuter. Nummer is feminine: keine."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.kein.q2",
+          "q": "Das Zimmer ist ___ groß.",
+          "options": [
+            "nicht",
+            "kein",
+            "keine"
+          ],
+          "answer": 0,
+          "why": "groß is an adjective, so nicht.",
+          "whyNot": [
+            "",
+            "kein goes with nouns, not adjectives.",
+            "keine goes with nouns, not adjectives."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-00.kein.q3",
+          "q": "Say no: Hast du einen Schlüssel? — Nein, ich habe ___ Schlüssel.",
+          "accept": [
+            "keinen"
+          ],
+          "why": "einen Schlüssel becomes keinen Schlüssel: kein with the same ending as einen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.kein.q4",
+          "q": "Ich finde den Schlüssel ___.",
+          "options": [
+            "nicht",
+            "keinen",
+            "kein"
+          ],
+          "answer": 0,
+          "why": "den Schlüssel is one particular key, so nicht, at the end.",
+          "whyNot": [
+            "",
+            "keinen replaces einen, not den.",
+            "kein replaces ein, not den."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.kein.q5",
+          "q": "Jonas ist heute Abend ___ zu Hause.",
+          "options": [
+            "nicht",
+            "kein",
+            "keine"
+          ],
+          "answer": 0,
+          "why": "zu Hause is not a noun with ein, so nicht.",
+          "whyNot": [
+            "",
+            "There is no ein in the positive sentence (Jonas ist zu Hause), so not kein.",
+            "There is no eine in the positive sentence, so not keine."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.perfekt",
+      "type": "explore",
+      "title": "Box 4: the Perfekt for the past",
+      "intro": "Spoken German talks about the past with haben or sein in slot 2 and the past participle at the very end. A1 Lessons 44 to 46 if this feels shaky.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Sentence",
+          "Why"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "Maya hat hier Deutsch gelernt.",
+            "Most verbs take haben. A regular participle is ge + stem + t."
+          ],
+          [
+            "Priya hat eine SIM-Karte gekauft.",
+            "kaufen is regular: ge + kauf + t."
+          ],
+          [
+            "Ich bin nach Berlin geflogen.",
+            "Movement from A to B takes sein."
+          ],
+          [
+            "Ich bin in Dubai umgestiegen.",
+            "umsteigen is movement too, so sein. With a separable verb, ge goes between the two parts."
+          ],
+          [
+            "Jonas ist heute früh aufgestanden.",
+            "A change of state (from lying to standing) also takes sein."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a2-00.s.perfekt-practice",
+      "type": "practice",
+      "title": "haben or sein?",
+      "rule": "Perfekt: haben or sein in slot 2, the participle at the end. Movement from A to B and a change of state take sein; everything else takes haben.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-00.perfekt.q1",
+          "q": "Ich ___ nach Berlin geflogen.",
+          "options": [
+            "bin",
+            "habe"
+          ],
+          "answer": 0,
+          "why": "Flying from A to B is movement, so sein: Ich bin geflogen.",
+          "whyNot": [
+            "",
+            "fliegen is movement from A to B, so it takes sein."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.perfekt.q2",
+          "q": "Maya ___ hier Deutsch gelernt.",
+          "options": [
+            "hat",
+            "ist"
+          ],
+          "answer": 0,
+          "why": "lernen is not movement or a change, so haben.",
+          "whyNot": [
+            "",
+            "sein is only for movement and change. Learning is neither."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-00.perfekt.q3",
+          "q": "Put into the Perfekt: Jonas kocht Pasta.",
+          "accept": [
+            "Jonas hat Pasta gekocht."
+          ],
+          "why": "Jonas hat Pasta gekocht: haben in slot 2, the participle gekocht at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.perfekt.q4",
+          "q": "Which sentence is right?",
+          "options": [
+            "Ich habe in Dubai umgestiegen.",
+            "Ich bin in Dubai umgestiegen.",
+            "Ich bin in Dubai geumstiegen."
+          ],
+          "answer": 1,
+          "why": "umsteigen is movement, so sein, and ge goes between um and stiegen.",
+          "whyNot": [
+            "This was Priya's mistake in the scene. umsteigen is movement, so it takes sein.",
+            "",
+            "With a separable verb, ge goes between the two parts: um-ge-stiegen."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-00.perfekt.q5",
+          "q": "Put in order: Priya arrived on Saturday.",
+          "tokens": [
+            "angekommen.",
+            "ist",
+            "Am Samstag",
+            "Priya"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "why": "Am Samstag ist Priya angekommen. ankommen is movement, so ist, and the participle goes last."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.perfekt.q6",
+          "q": "Jonas ___ Priya den Schlüssel gegeben.",
+          "options": [
+            "hat",
+            "ist"
+          ],
+          "answer": 0,
+          "why": "geben is not movement or a change, so haben.",
+          "whyNot": [
+            "",
+            "Giving is not movement from A to B, so it takes haben."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.register",
+      "type": "explore",
+      "title": "Box 5: du or Sie?",
+      "intro": "Who says du and who says Sie tells you a lot about people. When in doubt, start with Sie and wait to be offered du. A1 Lesson 7 if this feels shaky. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-00.register.jonas",
+            "label": "Jonas: du",
+            "de": "Komm rein!",
+            "detail": "Jonas is young and they share a flat, so du from the first second. Komm rein! is the du command.",
+            "who": "jonas",
+            "listen": true
+          },
+          {
+            "id": "a2-00.register.schulz",
+            "label": "Frau Schulz: Sie",
+            "de": "Wenn Sie etwas brauchen, klingeln Sie einfach.",
+            "detail": "Frau Schulz says Sie to everyone, and Priya says Sie back. Klingeln Sie! is the Sie command.",
+            "who": "schulz",
+            "listen": true
+          },
+          {
+            "id": "a2-00.register.ozturk",
+            "label": "Herr Öztürk: Chef and Chefin",
+            "de": "Hallo, Chefin! Neu hier?",
+            "detail": "Herr Öztürk calls every customer Chef or Chefin (boss). It is friendly, not a real title, and he says du to people who come often.",
+            "who": "ozturk",
+            "listen": true
+          },
+          {
+            "id": "a2-00.register.wahr",
+            "label": "nicht wahr? oder? ne?",
+            "de": "Sie sind die neue Mitbewohnerin, nicht wahr?",
+            "detail": "nicht wahr? at the end means isn't it? or aren't you?. It sounds polite and a little old-fashioned, which is very Frau Schulz. Younger people say oder? (like Jonas: Du bist bestimmt Priya, oder?) or ne?.",
+            "who": "schulz",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-00.s.separable",
+      "type": "explore",
+      "title": "Separable verbs, the A2 workhorse",
+      "intro": "You will meet them in every lesson: anfangen, aufstehen, umsteigen, einkaufen. The prefix goes to the end in a normal sentence, but stays on the verb when the verb itself goes to the end.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Sentence",
+          "What happens"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "Ich fange am Montag an.",
+            "Normal sentence: the verb in slot 2, the prefix an at the very end."
+          ],
+          [
+            "Ich muss am Montag anfangen.",
+            "With a modal verb: the whole infinitive at the end, in one piece."
+          ],
+          [
+            "Ich habe am Montag angefangen.",
+            "Perfekt: ge goes between the parts, an-ge-fangen."
+          ],
+          [
+            "..., weil ich am Montag anfange.",
+            "After weil or dass (Lesson 3): the verb goes to the end and joins its prefix again."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a2-00.s.separable-practice",
+      "type": "practice",
+      "title": "Where does the prefix go?",
+      "rule": "Normal sentence: the prefix goes to the end. With a modal: one piece at the end (anfangen). Perfekt: ge in the middle (angefangen).",
+      "questions": [
+        {
+          "kind": "order",
+          "id": "a2-00.separable.q1",
+          "q": "Put in order: Priya starts on Monday.",
+          "tokens": [
+            "an.",
+            "Priya",
+            "fängt",
+            "am Montag"
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "why": "Priya fängt am Montag an: fängt in slot 2, an at the very end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.separable.q2",
+          "q": "Heute muss ich meinen Koffer ___.",
+          "options": [
+            "auspacken",
+            "packe aus",
+            "ausgepackt"
+          ],
+          "answer": 0,
+          "why": "With a modal verb (muss), the infinitive goes to the end in one piece.",
+          "whyNot": [
+            "",
+            "packe aus is the normal present tense. After muss you need the infinitive.",
+            "ausgepackt is the participle, for the Perfekt."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.separable.q3",
+          "q": "Gestern habe ich meinen Koffer ___.",
+          "options": [
+            "ausgepackt",
+            "geauspackt",
+            "auspacken"
+          ],
+          "answer": 0,
+          "why": "In the Perfekt, ge goes between the parts: aus-ge-packt.",
+          "whyNot": [
+            "",
+            "ge never goes in front of the prefix. It goes between aus and packt.",
+            "auspacken is the infinitive. After habe you need the participle."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-00.separable.q4",
+          "q": "Present tense: Jonas (aufstehen) heute früh.",
+          "accept": [
+            "Jonas steht heute früh auf."
+          ],
+          "why": "Jonas steht heute früh auf: steht in slot 2, auf at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.separable.q5",
+          "q": "Der Zug kommt um 18 Uhr ___.",
+          "options": [
+            "an",
+            "auf",
+            "um"
+          ],
+          "answer": 0,
+          "why": "ankommen means to arrive. The prefix an goes to the end.",
+          "whyNot": [
+            "",
+            "aufkommen is a different verb. To arrive is ankommen.",
+            "umkommen is a different verb. To arrive is ankommen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.cards",
+      "type": "flipCards",
+      "title": "First meetings",
+      "prompt": "Say each phrase out loud, then flip the card to see who you say it to: du or Sie.",
+      "cards": [
+        {
+          "id": "a2-00.card.1",
+          "de": "Hallo! / Hi!",
+          "back": "Friends, flatmates and people your age (du). In the north, Jonas says Moin!"
+        },
+        {
+          "id": "a2-00.card.2",
+          "de": "Guten Tag!",
+          "back": "Neighbours, officials and anyone you say Sie to."
+        },
+        {
+          "id": "a2-00.card.3",
+          "de": "Mein Name ist Priya Nair.",
+          "back": "Introducing yourself formally (Sie). With people your age: Ich bin Priya."
+        },
+        {
+          "id": "a2-00.card.4",
+          "de": "Ich bin neu hier.",
+          "back": "Anyone: at work, in a shop, in a class, in the house.",
+          "wordId": "w.ich-bin-neu-hier"
+        },
+        {
+          "id": "a2-00.card.5",
+          "de": "Freut mich, Sie kennenzulernen.",
+          "back": "Meeting someone formally (Sie). With friends, just Freut mich!"
+        },
+        {
+          "id": "a2-00.card.6",
+          "de": "Sag einfach Bescheid!",
+          "back": "Offering help to a friend or flatmate (du).",
+          "wordId": "w.sag-einfach-bescheid"
+        },
+        {
+          "id": "a2-00.card.7",
+          "de": "Wenn Sie etwas brauchen, klingeln Sie einfach.",
+          "back": "Offering help to a neighbour (Sie), like Frau Schulz."
+        },
+        {
+          "id": "a2-00.card.8",
+          "de": "Was darf's sein?",
+          "back": "What a shop assistant asks you. Answer with what you want plus bitte.",
+          "wordId": "w.was-darfs-sein"
+        },
+        {
+          "id": "a2-00.card.9",
+          "de": "Tschüss! Bis später!",
+          "back": "Saying goodbye to friends and flatmates (du)."
+        },
+        {
+          "id": "a2-00.card.10",
+          "de": "Auf Wiedersehen! Einen schönen Tag noch!",
+          "back": "Saying goodbye to a neighbour or in a shop (Sie)."
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.lesen-jonas",
+      "type": "exercise",
+      "title": "A note on the fridge",
+      "skill": "lesen",
+      "intro": "Jonas left Priya a note. Read it, then choose richtig (true) or falsch (false).",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "jonas",
+          "greeting": {
+            "id": "a2-00.zettel1.greeting",
+            "de": "Willkommen, Priya!",
+            "en": "Welcome, Priya!"
+          },
+          "body": [
+            {
+              "id": "a2-00.zettel1.1",
+              "de": "Milch und Brot sind im Kühlschrank.",
+              "en": "Milk and bread are in the fridge."
+            },
+            {
+              "id": "a2-00.zettel1.2",
+              "de": "Die Müllabfuhr kommt am Donnerstag, die gelbe Tonne steht im Hof.",
+              "en": "The bin collection comes on Thursday, the yellow bin is in the courtyard."
+            },
+            {
+              "id": "a2-00.zettel1.3",
+              "de": "Ich bin heute bis 22 Uhr im Café.",
+              "en": "I'm at the café until 10 pm today."
+            }
+          ],
+          "closing": {
+            "id": "a2-00.zettel1.closing",
+            "de": "LG",
+            "en": "Best wishes (Liebe Grüße)"
+          },
+          "signature": "Jonas"
+        }
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-00.lesen1.q1",
+          "statement": "Jonas ist am Abend nicht zu Hause.",
+          "answer": true,
+          "why": "Richtig: he is at the café until 22 Uhr (10 pm)."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-00.lesen1.q2",
+          "statement": "Die Müllabfuhr kommt am Samstag.",
+          "answer": false,
+          "why": "Falsch: it comes am Donnerstag, on Thursday."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-00.lesen1.q3",
+          "statement": "Im Kühlschrank sind Milch und Brot.",
+          "answer": true,
+          "why": "Richtig: Milch und Brot sind im Kühlschrank."
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.lesen-schulz",
+      "type": "exercise",
+      "title": "A notice at the front door",
+      "skill": "lesen",
+      "intro": "Frau Schulz put a notice on the front door. Read it, then choose richtig or falsch.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "schulz",
+          "greeting": {
+            "id": "a2-00.zettel2.greeting",
+            "de": "Liebe Hausbewohner,",
+            "en": "Dear residents,"
+          },
+          "body": [
+            {
+              "id": "a2-00.zettel2.1",
+              "de": "am Samstag kommt der Schornsteinfeger zwischen 9 und 11 Uhr.",
+              "en": "on Saturday the chimney sweep is coming between 9 and 11."
+            },
+            {
+              "id": "a2-00.zettel2.2",
+              "de": "Bitte seien Sie zu Hause oder geben Sie mir Ihren Schlüssel.",
+              "en": "Please be at home or give me your key."
+            }
+          ],
+          "closing": {
+            "id": "a2-00.zettel2.closing",
+            "de": "Danke!",
+            "en": "Thank you!"
+          },
+          "signature": "I. Schulz, EG"
+        }
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-00.lesen2.q1",
+          "statement": "Der Schornsteinfeger kommt am Samstagnachmittag.",
+          "answer": false,
+          "why": "Falsch: he comes between 9 and 11, in the morning."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-00.lesen2.q2",
+          "statement": "Wenn Priya am Samstag nicht da ist, kann sie Frau Schulz ihren Schlüssel geben.",
+          "answer": true,
+          "why": "Richtig: Bitte seien Sie zu Hause oder geben Sie mir Ihren Schlüssel."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-00.lesen2.q3",
+          "statement": "Frau Schulz wohnt im Erdgeschoss.",
+          "answer": true,
+          "why": "Richtig: EG after her name is short for Erdgeschoss, the ground floor."
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.schreiben",
+      "type": "yourTurn",
+      "title": "A message to Jonas",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "You arrived while Jonas was out. Write him a short message (20 to 30 words).",
+      "points": [
+        "Thank him for the food.",
+        "Say what you are doing tonight.",
+        "Ask a question about the flat."
+      ],
+      "words": [
+        "Vielen Dank für ...",
+        "Heute Abend ...",
+        "auspacken",
+        "Wo kann ich ...?",
+        "Liebe Grüße"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-00.sms.1",
+              "who": "priya",
+              "mood": "happy",
+              "time": "18:42",
+              "de": "Hallo Jonas, vielen Dank für die Brezeln und den Käse! Heute Abend packe ich meinen Koffer aus. Wo kann ich meine Wäsche waschen? Liebe Grüße, Priya",
+              "en": "Hi Jonas, thanks a lot for the pretzels and the cheese! Tonight I'm unpacking my suitcase. Where can I wash my laundry? Best wishes, Priya"
+            }
+          ]
+        }
+      },
+      "tip": "In the exam a message has three points, and each one needs at least one sentence. Heute Abend packe ich ... aus: a time in slot 1, the verb in slot 2, the prefix at the end."
+    },
+    {
+      "id": "a2-00.s.sprechen",
+      "type": "yourTurn",
+      "title": "Getting to know you",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Ask a question with each card, then answer it about yourself. With a partner, take turns.",
+      "points": [
+        "Wohnung?",
+        "Nachbarn?",
+        "Einkaufen?",
+        "Wochenende?"
+      ],
+      "words": [
+        "Wie groß ist ...?",
+        "Wie sind ...?",
+        "Wo kaufst du ...?",
+        "Was machst du am ...?",
+        "Wie viele ...?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Wie groß ist deine Wohnung? — Sie hat drei Zimmer, aber mein Zimmer ist klein.",
+            "en": "How big is your flat? — It has three rooms, but my room is small."
+          },
+          {
+            "de": "Wie sind deine Nachbarn? — Frau Schulz wohnt unter mir. Sie ist sehr nett.",
+            "en": "What are your neighbours like? — Frau Schulz lives below me. She's very nice."
+          },
+          {
+            "de": "Wo kaufst du ein? — Im Späti an der Ecke und im Supermarkt.",
+            "en": "Where do you shop? — At the Späti on the corner and at the supermarket."
+          },
+          {
+            "de": "Was machst du am Wochenende? — Am Samstag packe ich meinen Koffer aus.",
+            "en": "What are you doing at the weekend? — On Saturday I'm unpacking my suitcase."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 1: you get word cards and ask your partner a question with each one. A W-question (wie, wo, was) works with every card."
+    },
+    {
+      "id": "a2-00.s.bild",
+      "type": "yourTurn",
+      "title": "A kitchen full of notes",
+      "skill": "bild",
+      "task": "Describe the photo in five or six sentences: what you can see and where it is. Then make two guesses with Vielleicht ...",
+      "points": [
+        "Where is it?",
+        "What can you see, and where is it in the picture?",
+        "Two guesses with Vielleicht ..."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Rechts / Links / Hinten ...",
+        "Auf dem Kühlschrank ...",
+        "Vielleicht ...",
+        "die WG"
+      ],
+      "picture": {
+        "id": "kitchen-notes",
+        "spots": [
+          {
+            "id": "kuehlschrank",
+            "x": 73,
+            "y": 62,
+            "article": "der",
+            "de": "Kühlschrank",
+            "en": "the fridge"
+          },
+          {
+            "id": "zettel",
+            "x": 80,
+            "y": 33,
+            "article": "der",
+            "de": "Zettel",
+            "en": "the note"
+          },
+          {
+            "id": "wasserkessel",
+            "x": 53,
+            "y": 44,
+            "article": "der",
+            "de": "Wasserkessel",
+            "en": "the kettle"
+          },
+          {
+            "id": "herd",
+            "x": 45,
+            "y": 66,
+            "article": "der",
+            "de": "Herd",
+            "en": "the cooker"
+          },
+          {
+            "id": "muelleimer",
+            "x": 23,
+            "y": 63,
+            "article": "der",
+            "de": "Mülleimer",
+            "en": "the bin"
+          },
+          {
+            "id": "regal",
+            "x": 29,
+            "y": 21,
+            "article": "das",
+            "de": "Regal",
+            "en": "the shelf"
+          },
+          {
+            "id": "vorhang",
+            "x": 16,
+            "y": 36,
+            "article": "der",
+            "de": "Vorhang",
+            "en": "the curtain"
+          },
+          {
+            "id": "schrank",
+            "x": 32,
+            "y": 56,
+            "article": "der",
+            "de": "Schrank",
+            "en": "the cupboard"
+          },
+          {
+            "id": "boden",
+            "x": 30,
+            "y": 86,
+            "article": "der",
+            "de": "Boden",
+            "en": "the floor"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man eine kleine Küche.",
+            "en": "In the picture you can see a small kitchen."
+          },
+          {
+            "de": "Rechts steht ein großer Kühlschrank.",
+            "en": "On the right there's a big fridge."
+          },
+          {
+            "de": "Auf dem Kühlschrank hängen viele Zettel und Bilder.",
+            "en": "There are lots of notes and pictures on the fridge."
+          },
+          {
+            "de": "Hinten ist ein Herd, und auf dem Herd steht ein Wasserkessel.",
+            "en": "At the back there's a cooker, and there's a kettle on the cooker."
+          },
+          {
+            "de": "Links steht ein Mülleimer, und im Regal sind viele Gewürze.",
+            "en": "On the left there's a bin, and there are lots of spices on the shelf."
+          },
+          {
+            "de": "Vielleicht wohnen hier drei oder vier Leute. Vielleicht ist das eine WG.",
+            "en": "Maybe three or four people live here. Maybe it's a shared flat."
+          }
+        ]
+      },
+      "tip": "Every sentence starts with a place (Rechts, Auf dem Kühlschrank, Hinten), so the verb comes second and the subject follows. That is Box 1 at work."
+    },
+    {
+      "id": "a2-00.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-00.mistake.1",
+          "when": "Saturday, the flat",
+          "setup": "Did you spot Priya's mistake in the scene? Jonas asks about her flight.",
+          "said": {
+            "id": "a2-00.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich habe in Dubai umgestiegen.",
+            "en": "I changed planes in Dubai."
+          },
+          "reply": {
+            "id": "a2-00.mistake.1.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Du bist in Dubai umgestiegen? Oh je, das ist lang!",
+            "en": "You changed planes in Dubai? Oh dear, that's long!"
+          },
+          "fix": "umsteigen (to change planes or trains) is movement, so it takes sein: Ich bin in Dubai umgestiegen. Jonas understood her perfectly and nobody minded. That is the A2 mindset: mistakes are fine, and you learn to catch them."
+        },
+        {
+          "id": "a2-00.mistake.2",
+          "when": "Monday, the stairs",
+          "setup": "Priya meets Frau Schulz again and wants to ask how she is.",
+          "said": {
+            "id": "a2-00.mistake.2.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Hallo, Frau Schulz! Wie geht's dir?",
+            "en": "Hi, Frau Schulz! How are you? (du)"
+          },
+          "reply": {
+            "id": "a2-00.mistake.2.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Guten Tag, Frau Nair. Danke, gut. Und Ihnen?",
+            "en": "Hello, Frau Nair. Fine, thank you. And you? (Sie)"
+          },
+          "fix": "Frau Schulz says Sie, so Priya should too: Guten Tag, Frau Schulz! Wie geht es Ihnen? Frau Schulz answers kindly, and her Und Ihnen? shows the polite form. Wait until someone offers you du."
+        },
+        {
+          "id": "a2-00.mistake.3",
+          "when": "Saturday evening, the Späti",
+          "setup": "Priya wants to say she has no German number.",
+          "said": {
+            "id": "a2-00.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich habe nicht eine deutsche Nummer.",
+            "en": "I don't have a German number."
+          },
+          "reply": {
+            "id": "a2-00.mistake.3.reply",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Keine deutsche Nummer? Kein Problem, Chefin!",
+            "en": "No German number? No problem, boss!"
+          },
+          "fix": "nicht ein becomes kein: Ich habe keine deutsche Nummer. If you could say a or an in the positive sentence, use kein."
+        }
+      ]
+    },
+    {
+      "id": "a2-00.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Kiez is the Berlin word for your neighbourhood: the few streets around your home with your Späti, your bakery and your favourite Döner place. A Späti is a small corner shop that stays open late. Berliners are very loyal to their Kiez, and many hardly leave it at the weekend. In the rest of Germany people usually say Viertel (quarter) or Stadtteil (district) instead."
+    },
+    {
+      "id": "a2-00.s.quiz",
+      "type": "quiz",
+      "title": "Your A1 check",
+      "questions": [
+        {
+          "kind": "order",
+          "id": "a2-00.q1",
+          "q": "Put the words in order, starting with Heute.",
+          "tokens": [
+            "nach Berlin.",
+            "kommt",
+            "Heute",
+            "Priya"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "why": "Heute kommt Priya nach Berlin.",
+          "explain": "Heute takes slot 1, so the verb jumps into slot 2 and the subject follows it. (Box 1)"
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.q2",
+          "q": "der, die or das? Which line is right?",
+          "options": [
+            "der Schlüssel, die Küche, das Zimmer",
+            "die Schlüssel, der Küche, das Zimmer",
+            "der Schlüssel, das Küche, die Zimmer"
+          ],
+          "answer": 0,
+          "why": "der Schlüssel, die Küche, das Zimmer.",
+          "explain": "Most nouns ending in -e are feminine, like die Küche. Zimmer simply has to be learned with its article. (Box 2)",
+          "whyNot": [
+            "",
+            "die Schlüssel is the plural, and der Küche is the dative. The question asks for one of each.",
+            "Küche ends in -e and is feminine: die Küche. Zimmer is neuter: das Zimmer."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.q3",
+          "q": "Fill in the article: Ich habe ___ Schlüssel. (der Schlüssel)",
+          "options": [
+            "den",
+            "der",
+            "dem"
+          ],
+          "answer": 0,
+          "why": "den Schlüssel.",
+          "explain": "Schlüssel is the direct object, and masculine is the only gender that changes in the accusative. (Box 2)",
+          "whyNot": [
+            "",
+            "der is the subject form. The subject here is ich.",
+            "dem is the dative: after mit or bei, or for where?."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-00.q4",
+          "q": "Fill in the article: Priya wohnt mit ___ Mitbewohner zusammen. (der Mitbewohner)",
+          "accept": [
+            "dem"
+          ],
+          "why": "dem Mitbewohner.",
+          "explain": "mit always takes the dative, and masculine der becomes dem. (Box 2)"
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.q5",
+          "q": "kein or nicht? Ich habe ___ Hunger. Die Wohnung ist ___ groß.",
+          "options": [
+            "keinen … nicht",
+            "nicht … keine",
+            "kein … nicht"
+          ],
+          "answer": 0,
+          "why": "keinen Hunger, nicht groß.",
+          "explain": "Hunger is a masculine noun you have, so it takes kein in the accusative: keinen. groß is an adjective, so it takes nicht. (Box 3)",
+          "whyNot": [
+            "",
+            "It is the other way round: kein goes with the noun, nicht with the adjective.",
+            "Hunger is masculine and the direct object, so kein needs the accusative ending: keinen."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-00.q6",
+          "q": "Put into the Perfekt: Ich fliege nach Berlin.",
+          "accept": [
+            "Ich bin nach Berlin geflogen."
+          ],
+          "why": "Ich bin nach Berlin geflogen.",
+          "explain": "Movement from A to B takes sein, and the participle geflogen goes to the end. (Box 4)"
+        },
+        {
+          "kind": "typed",
+          "id": "a2-00.q7",
+          "q": "Put into the Perfekt: Priya kauft eine SIM-Karte.",
+          "accept": [
+            "Priya hat eine SIM-Karte gekauft."
+          ],
+          "why": "Priya hat eine SIM-Karte gekauft.",
+          "explain": "A regular verb: ge + stem + t, with haben. (Box 4)"
+        },
+        {
+          "kind": "choice",
+          "id": "a2-00.q8",
+          "q": "Ask Frau Schulz: Do you live here?",
+          "options": [
+            "Wohnen Sie hier?",
+            "Wohnst du hier?",
+            "Sie wohnen hier?"
+          ],
+          "answer": 0,
+          "why": "Wohnen Sie hier?",
+          "explain": "Frau Schulz gets Sie, and in a yes/no question the verb comes first. (Boxes 1 and 5)",
+          "whyNot": [
+            "",
+            "Frau Schulz says Sie to everyone, so du would sound too familiar.",
+            "The verb comes first in a yes/no question. This word order only works as a surprised question in speech."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Spend a week with the A1 lessons named in the boxes first, especially Box 2 and Box 4. A2 will feel much easier with them in place.",
+      "revisit": "a2-00.s.articles"
+    },
+    {
+      "min": 5,
+      "text": "You're ready for A2. Polish the box you missed before Module 2: questions 1 and 8 point to Boxes 1 and 5, 2 to 4 to Box 2, 5 to Box 3, and 6 and 7 to Box 4.",
+      "revisit": "a2-00.s.perfekt"
+    },
+    {
+      "min": 7,
+      "text": "Your A1 is solid. Start Lesson 1 with confidence."
+    }
+  ],
+  "task": {
+    "text": "Introduce yourself to a neighbour, a shop owner or a colleague in German today: your name, where you're from, and since when you've lived where you live (Ich wohne seit ... in ...). Then record a 30-second voice note in the Perfekt telling a friend how you got to where you live now.",
+    "checklist": [
+      "Your name and where you're from",
+      "Ich wohne seit ... in ...",
+      "A voice note in the Perfekt"
+    ]
+  }
+}

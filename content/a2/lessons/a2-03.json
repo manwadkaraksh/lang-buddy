@@ -1,0 +1,1640 @@
+{
+  "id": "a2-03",
+  "number": "3",
+  "module": "a2-m1",
+  "title": "I think that the verb goes ... where?",
+  "goal": "Say what you think, hope, know and believe with dass, and send the verb to the end without thinking twice.",
+  "minutes": 30,
+  "story": {
+    "previously": "On a Sunday video call, Priya told Amma about Jonas, Frau Schulz and her new team.",
+    "teaser": "On Friday, Stefan has a coffee with Priya and asks: why Berlin?"
+  },
+  "words": [
+    {
+      "id": "w.dass",
+      "de": "dass",
+      "en": "that (joins two clauses)",
+      "pos": "other"
+    },
+    {
+      "id": "w.glauben",
+      "de": "glauben",
+      "en": "to believe, to think (not sure)",
+      "pos": "verb",
+      "thirdPerson": "glaubt"
+    },
+    {
+      "id": "w.hoffen",
+      "de": "hoffen",
+      "en": "to hope",
+      "pos": "verb",
+      "thirdPerson": "hofft"
+    },
+    {
+      "id": "w.froh",
+      "de": "froh",
+      "en": "glad",
+      "pos": "adj"
+    },
+    {
+      "id": "w.stressig",
+      "de": "stressig",
+      "en": "stressful",
+      "pos": "adj"
+    },
+    {
+      "id": "w.schreibtisch",
+      "de": "Schreibtisch",
+      "en": "desk",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schreibtische"
+    },
+    {
+      "id": "w.daily",
+      "de": "Daily",
+      "en": "daily team meeting",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Dailys"
+    },
+    {
+      "id": "w.keine-sorge",
+      "de": "Keine Sorge!",
+      "en": "Don't worry!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.stimmt",
+      "de": "Stimmt!",
+      "en": "That's right!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ich-bin-sicher",
+      "de": "Ich bin sicher, dass ...",
+      "en": "I'm sure that ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.meinung",
+      "de": "Meinung",
+      "en": "opinion",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Meinungen"
+    },
+    {
+      "id": "w.ich-glaube-schon",
+      "de": "Ich glaube schon.",
+      "en": "I think so.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.das-sehe-ich-anders",
+      "de": "Das sehe ich anders.",
+      "en": "I see it differently.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.da-hast-du-recht",
+      "de": "Da hast du recht.",
+      "en": "You're right there.",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-03.s.cast",
+      "type": "cast",
+      "title": "Meet the team lead"
+    },
+    {
+      "id": "a2-03.s.scene",
+      "type": "dialogue",
+      "title": "First day, first desk",
+      "caption": "Listen first without reading. Then listen again and read along. Every time you hear dass, wait for the verb at the end.",
+      "moments": [
+        {
+          "id": "a2-03.scene.m1",
+          "scene": "office",
+          "time": "morning",
+          "place": "The office · Monday, 9:05",
+          "lines": [
+            {
+              "id": "a2-03.scene.m1.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Hi Priya! Willkommen! Ich bin Maya. Wir haben im Videocall gesprochen.",
+              "en": "Hi Priya! Welcome! I'm Maya. We talked on the video call."
+            },
+            {
+              "id": "a2-03.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Hallo Maya! Ich bin so froh, dass du hier bist. Ich bin total nervös.",
+              "en": "Hi Maya! I'm so glad you're here. I'm really nervous."
+            },
+            {
+              "id": "a2-03.scene.m1.3",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Keine Sorge. Ich weiß, dass der erste Tag stressig ist. Ich war auch mal neu.",
+              "en": "Don't worry. I know the first day is stressful. I was new once too."
+            },
+            {
+              "id": "a2-03.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Jonas hat gesagt, dass du früher in meinem Zimmer gewohnt hast.",
+              "en": "Jonas said that you used to live in my room."
+            },
+            {
+              "id": "a2-03.scene.m1.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Stimmt! Ich hoffe, dass meine Zettel noch in der Küche hängen.",
+              "en": "That's right! I hope my notes are still up in the kitchen."
+            },
+            {
+              "id": "a2-03.scene.m1.6",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Servus! Ich bin die Lena. Du bist Priya, oder? Ganz wichtig: Ich finde, dass man hier pünktlich sein muss. Das Daily ist um halb zehn.",
+              "en": "Hi! I'm Lena. You're Priya, right? Really important: I think you have to be on time here. The daily meeting is at half past nine."
+            },
+            {
+              "id": "a2-03.scene.m1.7",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Okay! Ich glaube, dass das ist mein Schreibtisch?",
+              "en": "Okay! I think that this is my desk?",
+              "mistake": true
+            },
+            {
+              "id": "a2-03.scene.m1.8",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Fast! Nach dass kommt das Verb ans Ende: Ich glaube, dass das mein Schreibtisch ist. Und ja, das ist er.",
+              "en": "Almost! After dass the verb goes to the end: Ich glaube, dass das mein Schreibtisch ist. And yes, it is."
+            },
+            {
+              "id": "a2-03.scene.m1.9",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Oder du sagst einfach: Ich glaube, das ist mein Schreibtisch. Ohne dass. Das ist auch richtig.",
+              "en": "Or you just say: Ich glaube, das ist mein Schreibtisch. Without dass. That's correct too.",
+              "stage": "(quietly to Priya)"
+            },
+            {
+              "id": "a2-03.scene.m1.10",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Okay, danke! Ich bin sicher, dass ich heute viel lerne.",
+              "en": "Okay, thanks! I'm sure I'll learn a lot today."
+            }
+          ],
+          "collects": [
+            "w.froh",
+            "w.dass",
+            "w.keine-sorge",
+            "w.stressig",
+            "w.stimmt",
+            "w.hoffen",
+            "w.glauben",
+            "w.schreibtisch",
+            "w.ich-bin-sicher"
+          ]
+        },
+        {
+          "id": "a2-03.scene.m2",
+          "scene": "office",
+          "time": "morning",
+          "place": "The meeting room · 9:31",
+          "lines": [
+            {
+              "id": "a2-03.scene.m2.1",
+              "who": "lena",
+              "mood": "surprised",
+              "de": "Es ist 9:31! Ich habe doch gesagt, dass das Daily um halb zehn anfängt!",
+              "en": "It's 9:31! I did say that the daily starts at half past nine!"
+            },
+            {
+              "id": "a2-03.scene.m2.2",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Lena, sie ist heute neu.",
+              "en": "Lena, it's her first day."
+            },
+            {
+              "id": "a2-03.scene.m2.3",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Morgen. Priya, willkommen. Kaffee ist da hinten.",
+              "en": "Morning. Priya, welcome. Coffee's back there."
+            },
+            {
+              "id": "a2-03.scene.m2.4",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Okay. Es ist schön, dass du da bist, Priya. Aber morgen um 9:29!",
+              "en": "Okay. It's nice that you're here, Priya. But tomorrow at 9:29!",
+              "stage": "(smiling)"
+            }
+          ],
+          "collects": [
+            "w.daily"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-03.s.hoeren",
+      "type": "exercise",
+      "title": "Opinions in the office",
+      "skill": "hoeren",
+      "part": "Teil 4",
+      "intro": "The company podcast interviews Lena about working in a team. Read the statements first. Listen for contradictions like Das glaube ich nicht: they often turn the obvious answer around. Then choose richtig or falsch.",
+      "source": {
+        "kind": "listen",
+        "place": "The company podcast",
+        "lines": [
+          {
+            "id": "a2-03.hoeren.1",
+            "who": "extra",
+            "mood": "neutral",
+            "de": "Lena, was ist für dich im Team wichtig?",
+            "en": "Lena, what's important for you in a team?",
+            "name": "Podcast host",
+            "look": 1
+          },
+          {
+            "id": "a2-03.hoeren.2",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Ganz klar: Ich finde, dass man pünktlich sein muss. Wenn einer zu spät kommt, warten zehn Leute.",
+            "en": "Quite clearly: I think you have to be on time. If one person is late, ten people wait."
+          },
+          {
+            "id": "a2-03.hoeren.3",
+            "who": "extra",
+            "mood": "neutral",
+            "de": "Viele sagen, dass es zu viele Meetings gibt.",
+            "en": "Lots of people say there are too many meetings.",
+            "name": "Podcast host",
+            "look": 1
+          },
+          {
+            "id": "a2-03.hoeren.4",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Das glaube ich nicht. Wir haben ein kurzes Daily, und das reicht.",
+            "en": "I don't think so. We have a short daily, and that's enough."
+          },
+          {
+            "id": "a2-03.hoeren.5",
+            "who": "extra",
+            "mood": "neutral",
+            "de": "Und was wünschst du dir von neuen Kollegen?",
+            "en": "And what do you wish for from new colleagues?",
+            "name": "Podcast host",
+            "look": 1
+          },
+          {
+            "id": "a2-03.hoeren.6",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Ich hoffe, dass sie viel fragen! Fragen ist besser als Fehler machen.",
+            "en": "I hope they ask a lot! Asking is better than making mistakes."
+          },
+          {
+            "id": "a2-03.hoeren.7",
+            "who": "extra",
+            "mood": "neutral",
+            "de": "Spricht im Team jeder Deutsch?",
+            "en": "Does everyone in the team speak German?",
+            "name": "Podcast host",
+            "look": 1
+          },
+          {
+            "id": "a2-03.hoeren.8",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Nein, wir sprechen oft Englisch. Aber ich finde es toll, dass Priya Deutsch lernt.",
+            "en": "No, we often speak English. But I think it's great that Priya is learning German."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-03.hoeren.q1",
+          "statement": "Lena findet, dass Pünktlichkeit wichtig ist.",
+          "answer": true,
+          "why": "Richtig: Ich finde, dass man pünktlich sein muss."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-03.hoeren.q2",
+          "statement": "Lena glaubt, dass das Team zu viele Meetings hat.",
+          "answer": false,
+          "why": "Falsch: other people say that. Lena says Das glaube ich nicht."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-03.hoeren.q3",
+          "statement": "Lena hofft, dass neue Kollegen Fragen stellen.",
+          "answer": true,
+          "why": "Richtig: Ich hoffe, dass sie viel fragen!"
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-03.hoeren.q4",
+          "statement": "Lena weiß, dass alle im Team Deutsch sprechen.",
+          "answer": false,
+          "why": "Falsch: Nein, wir sprechen oft Englisch."
+        }
+      ]
+    },
+    {
+      "id": "a2-03.s.clause",
+      "type": "explore",
+      "title": "dass sends the verb to the end",
+      "intro": "In a normal sentence the verb is in slot 2: Das ist mein Schreibtisch. dass (that) glues a second clause onto the first, and in that clause the conjugated verb goes to the very end.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Main clause",
+          "dass",
+          "Subject",
+          "Middle",
+          "Verb (end)"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Ich glaube,",
+            "dass",
+            "das",
+            "mein Schreibtisch",
+            "ist."
+          ],
+          [
+            "Maya weiß,",
+            "dass",
+            "der erste Tag",
+            "stressig",
+            "ist."
+          ],
+          [
+            "Ich hoffe,",
+            "dass",
+            "meine Zettel",
+            "noch in der Küche",
+            "hängen."
+          ]
+        ]
+      },
+      "fact": "Think of dass as a clamp: it opens the clause, and the verb closes it. German always puts a comma before dass, even where English needs no that at all (I think it's fine)."
+    },
+    {
+      "id": "a2-03.s.think",
+      "type": "walkthrough",
+      "title": "Build: Ich weiß, dass das Daily um halb zehn anfängt",
+      "goal": "I know that the daily starts at half past nine.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-03.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d1",
+                "text": "Das Daily",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 30,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "f",
+                "text": "fängt",
+                "at": {
+                  "after": "d1",
+                  "gap": 10
+                },
+                "size": 30,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "r1",
+                "text": "um halb zehn",
+                "at": {
+                  "after": "f",
+                  "gap": 10
+                },
+                "size": 30,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "a",
+                "text": "an.",
+                "at": {
+                  "after": "r1",
+                  "gap": 10
+                },
+                "size": 30,
+                "tone": "accent",
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-03.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "iw",
+                "text": "Ich weiß,",
+                "at": [
+                  30,
+                  220
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "ds",
+                "text": "dass",
+                "at": {
+                  "after": "iw",
+                  "gap": 26
+                },
+                "size": 28,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "circle",
+                "target": "ds"
+              }
+            ]
+          },
+          {
+            "at": "a2-03.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d2",
+                "text": "das Daily",
+                "at": {
+                  "after": "ds",
+                  "gap": 26
+                },
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "r2",
+                "text": "um halb zehn",
+                "at": {
+                  "after": "d2",
+                  "gap": 10
+                },
+                "size": 28,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-03.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "v",
+                "text": "anfängt.",
+                "at": {
+                  "after": "r2",
+                  "gap": 10
+                },
+                "size": 28,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "v",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-03.think.5",
+            "draw": [
+              {
+                "do": "strike",
+                "target": "f",
+                "tone": "muted"
+              },
+              {
+                "do": "strike",
+                "target": "a",
+                "tone": "muted"
+              },
+              {
+                "do": "write",
+                "id": "j",
+                "text": "an + fängt = anfängt",
+                "at": [
+                  30,
+                  300
+                ],
+                "size": 24,
+                "tone": "accent",
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-03.think.6",
+            "draw": [
+              {
+                "do": "write",
+                "id": "alt",
+                "text": "Ich weiß, das Daily fängt um halb zehn an.",
+                "at": [
+                  30,
+                  360
+                ],
+                "size": 22,
+                "tone": "muted",
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-03.think.1",
+          "ask": "Start with the plain fact. Where are the verb and its prefix?",
+          "answer": "Das Daily fängt um halb zehn an.",
+          "why": "A normal sentence: fängt in slot 2, the prefix an at the very end."
+        },
+        {
+          "kind": "step",
+          "id": "a2-03.think.2",
+          "ask": "Now put Ich weiß in front. What joins the two parts?",
+          "answer": "Ich weiß, dass ...",
+          "why": "A comma, then dass. German always puts a comma before dass.",
+          "build": "**Ich weiß, dass**"
+        },
+        {
+          "kind": "step",
+          "id": "a2-03.think.3",
+          "ask": "What comes straight after dass?",
+          "answer": "The subject, then the rest: das Daily um halb zehn.",
+          "why": "After dass the subject comes first. Everything else follows in the same order as before.",
+          "build": "Ich weiß, dass **das Daily um halb zehn**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-03.think.4",
+          "prompt": "Where does the verb go now?",
+          "options": [
+            "anfängt, at the very end",
+            "fängt after das Daily, an at the end",
+            "fängt straight after dass"
+          ],
+          "answer": 0,
+          "explain": "dass sends the conjugated verb to the very end of its clause, and the prefix joins it again: anfängt.",
+          "whyNot": [
+            "",
+            "That is the order of a normal sentence. After dass the verb goes to the end.",
+            "After dass the subject comes first, and the verb goes last."
+          ],
+          "build": "Ich weiß, dass das Daily um halb zehn **anfängt**."
+        },
+        {
+          "kind": "step",
+          "id": "a2-03.think.5",
+          "ask": "What happened to the an?",
+          "answer": "It joined fängt again: anfängt.",
+          "why": "A separable verb splits only when the verb sits in slot 2. At the end of a dass-clause it's one word: anfängt, aufsteht, einkauft."
+        },
+        {
+          "kind": "step",
+          "id": "a2-03.think.6",
+          "ask": "Can you say it without dass?",
+          "answer": "Yes: Ich weiß, das Daily fängt um halb zehn an.",
+          "why": "Without dass the second part is a normal sentence, with the verb in slot 2. Both are correct. Just never mix them: dass with the verb in slot 2 is wrong."
+        }
+      ],
+      "finish": {
+        "de": "Ich weiß, dass das Daily um halb zehn anfängt.",
+        "who": "maya"
+      }
+    },
+    {
+      "id": "a2-03.s.clause-practice",
+      "type": "practice",
+      "title": "The verb at the end",
+      "rule": "Comma, dass, the subject, the rest, and the conjugated verb at the very end. Separable verbs join up again: anfängt.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-03.clause.q1",
+          "q": "Join with dass: Ich glaube. Maya ist sehr nett.",
+          "accept": [
+            "Ich glaube, dass Maya sehr nett ist."
+          ],
+          "why": "Ich glaube, dass Maya sehr nett ist: comma, dass, and ist at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.clause.q2",
+          "q": "Which sentence is right?",
+          "options": [
+            "Ich hoffe, dass du kommst.",
+            "Ich hoffe, dass du kommst morgen.",
+            "Ich hoffe, dass kommst du."
+          ],
+          "answer": 0,
+          "why": "After dass the conjugated verb is the very last word.",
+          "whyNot": [
+            "",
+            "kommst must be the last word: dass du morgen kommst.",
+            "After dass the subject comes first, and the verb goes last."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-03.clause.q3",
+          "q": "Put in order: I know that the first day is stressful.",
+          "tokens": [
+            "stressig ist.",
+            "dass",
+            "Ich weiß,",
+            "der erste Tag"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "why": "Ich weiß, dass der erste Tag stressig ist."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.clause.q4",
+          "q": "Lena sagt, dass das Daily um halb zehn ___.",
+          "options": [
+            "anfängt",
+            "fängt an",
+            "an fängt"
+          ],
+          "answer": 0,
+          "why": "At the end of a dass-clause the separable verb is one word again: anfängt.",
+          "whyNot": [
+            "",
+            "fängt an is the order of a normal sentence.",
+            "The prefix joins the verb as one word: anfängt."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-03.clause.q5",
+          "q": "Join with dass: Ich weiß. Das Meeting fängt um zehn an.",
+          "accept": [
+            "Ich weiß, dass das Meeting um zehn anfängt."
+          ],
+          "why": "Ich weiß, dass das Meeting um zehn anfängt. The separable verb joins up at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.clause.q6",
+          "q": "Where does the comma go?",
+          "options": [
+            "Ich hoffe, dass es klappt.",
+            "Ich hoffe dass, es klappt.",
+            "Ich hoffe dass es klappt."
+          ],
+          "answer": 0,
+          "why": "The comma always goes before dass.",
+          "whyNot": [
+            "",
+            "The comma goes before dass, not after it.",
+            "German always puts a comma before dass. Leaving it out is a mistake."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-03.s.two-verbs",
+      "type": "explore",
+      "title": "When there's more than one verb",
+      "intro": "The conjugated verb, the one that matches the subject, is always the very last word. Anything else that belongs to it lines up just before it.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Type",
+          "Normal sentence",
+          "dass-clause"
+        ],
+        "deColumns": [
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "One verb",
+            "Das Daily beginnt um halb zehn.",
+            "..., dass das Daily um halb zehn beginnt."
+          ],
+          [
+            "Modal verb",
+            "Man muss pünktlich sein.",
+            "..., dass man pünktlich sein muss."
+          ],
+          [
+            "Perfekt",
+            "Du hast hier gewohnt.",
+            "..., dass du hier gewohnt hast."
+          ],
+          [
+            "Perfekt with sein",
+            "Er ist gut angekommen.",
+            "..., dass er gut angekommen ist."
+          ],
+          [
+            "Separable verb",
+            "Das Daily fängt um halb zehn an.",
+            "..., dass das Daily um halb zehn anfängt."
+          ],
+          [
+            "Reflexive verb",
+            "Ich habe mich vorgestellt.",
+            "..., dass ich mich schon vorgestellt habe."
+          ]
+        ]
+      },
+      "fact": "Small pronouns stay near the front: the reflexive pronoun (mich, dich, sich) and short pronouns like es or mir sit right after the subject, never at the end: ..., dass ich mich morgen bei Stefan vorstelle."
+    },
+    {
+      "id": "a2-03.s.two-verbs-practice",
+      "type": "practice",
+      "title": "The conjugated verb goes last",
+      "rule": "With two verbs the conjugated one is the very last word: sein muss, gewohnt hast, angekommen ist.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-03.two.q1",
+          "q": "Join with dass: Lena sagt. Man muss pünktlich sein.",
+          "accept": [
+            "Lena sagt, dass man pünktlich sein muss."
+          ],
+          "why": "Lena sagt, dass man pünktlich sein muss. The modal muss is last, the infinitive sein just before it."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-03.two.q2",
+          "q": "Join with dass: Ich hoffe. Du hast gut geschlafen.",
+          "accept": [
+            "Ich hoffe, dass du gut geschlafen hast."
+          ],
+          "why": "Ich hoffe, dass du gut geschlafen hast. In the Perfekt the helper hast goes to the very end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.two.q3",
+          "q": "Jonas hat gesagt, dass Maya früher hier ___.",
+          "options": [
+            "gewohnt hat",
+            "hat gewohnt",
+            "gewohnt"
+          ],
+          "answer": 0,
+          "why": "The helper hat is the conjugated verb, so it is the very last word.",
+          "whyNot": [
+            "",
+            "In a dass-clause the helper goes after the participle.",
+            "The helper hat is missing. The Perfekt needs both parts."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.two.q4",
+          "q": "Ich bin froh, dass Priya gut ___.",
+          "options": [
+            "angekommen ist",
+            "ist angekommen",
+            "ankommt ist"
+          ],
+          "answer": 0,
+          "why": "angekommen, then the conjugated helper ist at the very end.",
+          "whyNot": [
+            "",
+            "In a dass-clause the conjugated verb ist goes last.",
+            "The Perfekt uses the participle angekommen, not ankommt."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-03.two.q5",
+          "q": "Put in order: It's a shame you can't come along today.",
+          "tokens": [
+            "mitkommen kannst.",
+            "heute nicht",
+            "Schade,",
+            "du",
+            "dass"
+          ],
+          "answer": [
+            2,
+            4,
+            3,
+            1,
+            0
+          ],
+          "why": "Schade, dass du heute nicht mitkommen kannst. kannst is conjugated, so it goes last."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.two.q6",
+          "q": "Which is right?",
+          "options": [
+            "Ich weiß, dass ich mich morgen bei Stefan vorstelle.",
+            "Ich weiß, dass ich morgen bei Stefan vorstelle mich.",
+            "Ich weiß, dass ich stelle mich morgen bei Stefan vor."
+          ],
+          "answer": 0,
+          "why": "The reflexive pronoun stays near the front, right after the subject, and the verb goes last: dass ich mich morgen bei Stefan vorstelle.",
+          "whyNot": [
+            "",
+            "The verb must be the very last word, so mich can't come after it.",
+            "This is the order of a normal sentence. After dass the verb goes to the end and joins its prefix: vorstelle."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-03.s.options",
+      "type": "explore",
+      "title": "Without dass, das or dass, and dass first",
+      "intro": "Three things you'll meet every day. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-03.options.drop",
+            "label": "Dropping dass in speech",
+            "de": "Ich glaube, das ist mein Schreibtisch.",
+            "detail": "After glauben, denken, finden, meinen, sagen and hoffen, spoken German often leaves out dass. Then the second part is a normal sentence with the verb in slot 2. Both are correct. Never mix them: dass plus the verb in slot 2 is wrong. After Es ist wichtig or Ich bin froh, keep dass.",
+            "listen": true
+          },
+          {
+            "id": "a2-03.options.spell",
+            "label": "das or dass?",
+            "de": "Ich finde, dass das Büro schön ist.",
+            "detail": "They sound the same. If you can replace it with dieses or welches, it's das. If you can't, it's the conjunction dass. Here the first one joins the clauses, the second is the article of das Büro.",
+            "listen": true
+          },
+          {
+            "id": "a2-03.options.first",
+            "label": "The dass-clause first",
+            "de": "Dass du hier bist, ist super.",
+            "detail": "The whole dass-clause takes slot 1, so the main verb comes straight after the comma: verb, comma, verb. More common in writing. In speech: Es ist super, dass du hier bist.",
+            "listen": true
+          },
+          {
+            "id": "a2-03.options.future",
+            "label": "Present tense for the future",
+            "de": "Ich bin sicher, dass ich viel lerne.",
+            "detail": "German often uses the present tense where English uses will: I'm sure I'll learn a lot.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-03.s.options-practice",
+      "type": "practice",
+      "title": "dass or no dass, das or dass",
+      "rule": "With dass, the verb goes to the end; without dass, it stays in slot 2. Never mix the two. das can be replaced by dieses; dass can't.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-03.options.q1",
+          "q": "Correct the mistake: Ich bin sicher, dass Stefan ist heute im Büro.",
+          "accept": [
+            "Ich bin sicher, dass Stefan heute im Büro ist."
+          ],
+          "why": "Ich bin sicher, dass Stefan heute im Büro ist. After dass the verb goes to the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.options.q2",
+          "q": "Which is correct?",
+          "options": [
+            "Ich glaube, das ist richtig.",
+            "Ich glaube, dass das ist richtig.",
+            "Ich glaube, das richtig ist."
+          ],
+          "answer": 0,
+          "why": "Without dass, the second part is a normal sentence: das ist richtig.",
+          "whyNot": [
+            "",
+            "This mixes the two: dass needs the verb at the end (dass das richtig ist).",
+            "Without dass the verb stays in slot 2. Only dass sends it to the end."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.options.q3",
+          "q": "das or dass? Ich finde, ___ ___ Büro schön ist.",
+          "options": [
+            "dass das",
+            "das dass",
+            "das das"
+          ],
+          "answer": 0,
+          "why": "The first joins the clauses (dass), the second is the article of das Büro (you could say dieses Büro).",
+          "whyNot": [
+            "",
+            "The order is the other way round: first the conjunction, then the article.",
+            "The first one can't be replaced by dieses, so it must be dass."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-03.options.q4",
+          "q": "Start with Dass: Es ist toll, dass Priya schon Deutsch spricht.",
+          "accept": [
+            "Dass Priya schon Deutsch spricht, ist toll."
+          ],
+          "why": "Dass Priya schon Deutsch spricht, ist toll. The dass-clause is slot 1, so ist comes straight after the comma."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.options.q5",
+          "q": "How do you say I think so?",
+          "options": [
+            "Ich glaube schon.",
+            "Ich denke so.",
+            "Ich glaube so."
+          ],
+          "answer": 0,
+          "why": "Ich glaube schon, or Ich denke schon.",
+          "whyNot": [
+            "",
+            "Ich denke so sounds like That's the way I think.",
+            "Ich glaube so isn't what Germans say. Use schon."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.options.q6",
+          "q": "Es ist wichtig, ___ du dein Passwort nicht vergisst.",
+          "options": [
+            "dass",
+            "das"
+          ],
+          "answer": 0,
+          "why": "It joins two clauses and can't be replaced by dieses, so dass. After Es ist wichtig you always keep dass.",
+          "whyNot": [
+            "",
+            "das is an article or means this or that thing. Here you need the conjunction dass."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-03.s.verbs",
+      "type": "explore",
+      "title": "finden or glauben?",
+      "intro": "Both translate as think, but they're not the same. Maya's tip: use finden for real experience and glauben for guesses. Tap each verb.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-03.verbs.finden",
+            "label": "finden: your opinion, from experience",
+            "de": "Ich finde, dass das Büro sehr schön ist.",
+            "detail": "You've seen it and you like it.",
+            "listen": true
+          },
+          {
+            "id": "a2-03.verbs.glauben",
+            "label": "glauben: you're not 100% sure",
+            "de": "Ich glaube, dass Stefan heute im Homeoffice ist.",
+            "detail": "You think so, but you haven't checked.",
+            "listen": true
+          },
+          {
+            "id": "a2-03.verbs.wissen",
+            "label": "wissen: a fact",
+            "de": "Ich weiß, dass du müde bist.",
+            "detail": "wissen is for facts: ich weiß, du weißt, er weiß.",
+            "listen": true
+          },
+          {
+            "id": "a2-03.verbs.hoffen",
+            "label": "hoffen: a hope",
+            "de": "Ich hoffe, dass es morgen nicht regnet.",
+            "detail": "Hoffentlich! means Let's hope so!",
+            "listen": true
+          },
+          {
+            "id": "a2-03.verbs.sagen",
+            "label": "sagen: reporting what someone said",
+            "de": "Jonas sagt, dass er heute kocht.",
+            "detail": "Also Ich habe gehört, dass ... (I've heard that) and Ich habe gelesen, dass ... (I've read that).",
+            "listen": true
+          },
+          {
+            "id": "a2-03.verbs.es-ist",
+            "label": "Feelings and comments",
+            "de": "Es ist schön, dass du da bist.",
+            "detail": "Also Ich bin froh, dass ..., Schade, dass ..., Gut, dass ... These always keep dass.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-03.s.cards",
+      "type": "flipCards",
+      "title": "Opinions and reactions",
+      "prompt": "Say each phrase out loud, then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-03.card.1",
+          "de": "Ich finde, dass ...",
+          "back": "Giving your opinion. Or: Meiner Meinung nach ..."
+        },
+        {
+          "id": "a2-03.card.2",
+          "de": "Da hast du recht.",
+          "back": "Agreeing: You're right there. Also Das finde ich auch, or simply Genau!",
+          "wordId": "w.da-hast-du-recht"
+        },
+        {
+          "id": "a2-03.card.3",
+          "de": "Ja, schon, aber ...",
+          "back": "Partly agreeing. Also Das stimmt, aber ..."
+        },
+        {
+          "id": "a2-03.card.4",
+          "de": "Das sehe ich anders.",
+          "back": "Disagreeing politely. Also Ich glaube nicht, dass ...",
+          "wordId": "w.das-sehe-ich-anders"
+        },
+        {
+          "id": "a2-03.card.5",
+          "de": "Was meinst du? / Wie findest du das?",
+          "back": "Asking for someone's opinion."
+        },
+        {
+          "id": "a2-03.card.6",
+          "de": "Ich glaube schon.",
+          "back": "I think so. Never Ich denke so.",
+          "wordId": "w.ich-glaube-schon"
+        },
+        {
+          "id": "a2-03.card.7",
+          "de": "Ich glaube nicht.",
+          "back": "I don't think so."
+        },
+        {
+          "id": "a2-03.card.8",
+          "de": "Hoffentlich!",
+          "back": "I hope so! Its opposite: Ich hoffe nicht."
+        }
+      ]
+    },
+    {
+      "id": "a2-03.s.lesen",
+      "type": "exercise",
+      "title": "A forum about office life",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "Three people answer a question in an online forum. Read the posts, then choose who says what.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Forum · Thema: Englisch im Büro?",
+          "headingEn": "Forum · Topic: English at the office?",
+          "body": [
+            {
+              "id": "a2-03.forum.1",
+              "de": "Tom_B: Ich arbeite in einem internationalen Team. Ich finde, dass wir im Büro Englisch sprechen sollen, weil das alle verstehen.",
+              "en": "Tom_B: I work in an international team. I think we should speak English at the office, because everyone understands it."
+            },
+            {
+              "id": "a2-03.forum.2",
+              "de": "Sonja78: Ich glaube, dass neue Kollegen in Deutschland auch Deutsch lernen sollen. Sonst bleiben sie immer Gäste.",
+              "en": "Sonja78: I think new colleagues in Germany should learn German too. Otherwise they always stay guests."
+            },
+            {
+              "id": "a2-03.forum.3",
+              "de": "Ravi_Berlin: Ich weiß, dass Deutsch schwer ist. Aber ich hoffe, dass die Kollegen langsam mit mir sprechen. So lerne ich am besten.",
+              "en": "Ravi_Berlin: I know German is hard. But I hope my colleagues speak slowly with me. That's how I learn best."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-03.lesen.q1",
+          "q": "Who wants colleagues to speak slowly?",
+          "options": [
+            "Tom",
+            "Sonja",
+            "Ravi"
+          ],
+          "answer": 2,
+          "why": "Ravi: Ich hoffe, dass die Kollegen langsam mit mir sprechen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.lesen.q2",
+          "q": "Who thinks English is the best office language?",
+          "options": [
+            "Tom",
+            "Sonja",
+            "Ravi"
+          ],
+          "answer": 0,
+          "why": "Tom: Ich finde, dass wir im Büro Englisch sprechen sollen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.lesen.q3",
+          "q": "Who thinks learning German helps you belong?",
+          "options": [
+            "Tom",
+            "Sonja",
+            "Ravi"
+          ],
+          "answer": 1,
+          "why": "Sonja: without German, new colleagues always stay guests."
+        }
+      ]
+    },
+    {
+      "id": "a2-03.s.schreiben",
+      "type": "yourTurn",
+      "title": "Your opinion for Aylin",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Aylin asks in the class chat: Sollen wir im Kurs mehr Hausaufgaben machen? Answer her (20 to 30 words).",
+      "points": [
+        "Say what you think, with Ich finde, dass ...",
+        "Give one reason.",
+        "Ask what she thinks."
+      ],
+      "words": [
+        "Hallo Aylin,",
+        "Ich finde, dass ...",
+        "Dann ...",
+        "Aber ...",
+        "Was meinst du?",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-03.sms.1",
+              "who": "aylin",
+              "mood": "neutral",
+              "time": "20:14",
+              "de": "Sollen wir im Kurs mehr Hausaufgaben machen?",
+              "en": "Should we do more homework in the course?"
+            },
+            {
+              "id": "a2-03.sms.2",
+              "who": "priya",
+              "mood": "happy",
+              "time": "20:31",
+              "de": "Hallo Aylin, ich finde, dass wir mehr Hausaufgaben machen sollen. Dann lerne ich zu Hause mehr Wörter. Aber nicht zu viele! Was meinst du? Viele Grüße, Priya",
+              "en": "Hi Aylin, I think we should do more homework. Then I learn more words at home. But not too much! What do you think? Best wishes, Priya"
+            }
+          ]
+        }
+      },
+      "tip": "Check each dass-clause: a comma before dass, and the conjugated verb (sollen) as the very last word."
+    },
+    {
+      "id": "a2-03.s.sprechen",
+      "type": "yourTurn",
+      "title": "What do you think?",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Ask a question with each card, then answer it about yourself. Give your opinion with a dass-clause at least twice.",
+      "points": [
+        "Arbeit?",
+        "Kollegen?",
+        "Pause?",
+        "Büro?"
+      ],
+      "words": [
+        "Wie findest du ...?",
+        "Ich finde, dass ...",
+        "Ich glaube, dass ...",
+        "Was machst du in der ...?",
+        "Ich hoffe, dass ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Wie findest du deine Arbeit? — Ich finde, dass sie sehr interessant ist.",
+            "en": "What do you think of your work? — I think it's very interesting."
+          },
+          {
+            "de": "Wie sind deine Kollegen? — Sie sind total nett. Ich glaube, dass ich Glück habe.",
+            "en": "What are your colleagues like? — They're really nice. I think I'm lucky."
+          },
+          {
+            "de": "Was machst du in der Pause? — Ich trinke Chai mit Maya.",
+            "en": "What do you do in your break? — I drink chai with Maya."
+          },
+          {
+            "de": "Wie ist dein Büro? — Es ist hell. Ich hoffe, dass ich bald einen Platz am Fenster bekomme.",
+            "en": "What's your office like? — It's bright. I hope I get a place by the window soon."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 1: you ask and answer with word cards. Wie findest du ...? is a question that works with almost every card."
+    },
+    {
+      "id": "a2-03.s.bild",
+      "type": "yourTurn",
+      "title": "A meeting room",
+      "skill": "bild",
+      "task": "Describe the photo in five or six sentences: what you can see and where it is. Then give two opinions or guesses with dass: Ich finde, dass ... and Ich glaube, dass ...",
+      "points": [
+        "Where is it?",
+        "What can you see, and where is it in the picture?",
+        "Ich finde, dass ... and Ich glaube, dass ..."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Links / In der Mitte / Hinten ...",
+        "der Besprechungsraum",
+        "Ich finde, dass der Raum ... ist.",
+        "Ich glaube, dass hier gleich ..."
+      ],
+      "picture": {
+        "id": "meeting-room",
+        "spots": [
+          {
+            "id": "room-whiteboard",
+            "x": 9,
+            "y": 45,
+            "article": "das",
+            "de": "Whiteboard",
+            "en": "the whiteboard"
+          },
+          {
+            "id": "room-bildschirm",
+            "x": 26,
+            "y": 47,
+            "article": "der",
+            "de": "Bildschirm",
+            "en": "the screen"
+          },
+          {
+            "id": "room-fenster",
+            "x": 60,
+            "y": 35,
+            "article": "das",
+            "de": "Fenster",
+            "en": "the window"
+          },
+          {
+            "id": "room-tisch",
+            "x": 42,
+            "y": 61,
+            "article": "der",
+            "de": "Tisch",
+            "en": "the table"
+          },
+          {
+            "id": "room-hocker",
+            "x": 51,
+            "y": 73,
+            "article": "der",
+            "de": "Hocker",
+            "en": "the stool"
+          },
+          {
+            "id": "room-wasserflasche",
+            "x": 37,
+            "y": 54,
+            "article": "die",
+            "de": "Wasserflasche",
+            "en": "the water bottle"
+          },
+          {
+            "id": "room-laptop",
+            "x": 18,
+            "y": 87,
+            "article": "der",
+            "de": "Laptop",
+            "en": "the laptop"
+          },
+          {
+            "id": "room-muelleimer",
+            "x": 75,
+            "y": 79,
+            "article": "der",
+            "de": "Mülleimer",
+            "en": "the bin"
+          },
+          {
+            "id": "room-sofa",
+            "x": 93,
+            "y": 88,
+            "article": "das",
+            "de": "Sofa",
+            "en": "the sofa"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen kleinen Besprechungsraum.",
+            "en": "In the picture you can see a small meeting room."
+          },
+          {
+            "de": "Links ist ein großes Whiteboard, und an der blauen Wand hängt ein Bildschirm.",
+            "en": "On the left there's a big whiteboard, and a screen hangs on the blue wall."
+          },
+          {
+            "de": "In der Mitte steht ein runder Tisch mit Wasserflaschen, und um den Tisch stehen Hocker.",
+            "en": "In the middle there's a round table with water bottles, and there are stools around the table."
+          },
+          {
+            "de": "Hinten ist ein großes Fenster. Es ist offen.",
+            "en": "At the back there's a big window. It's open."
+          },
+          {
+            "de": "Ich finde, dass der Raum hell und modern ist.",
+            "en": "I think the room is bright and modern."
+          },
+          {
+            "de": "Ich glaube, dass hier gleich ein Meeting anfängt. Die Wasserflaschen stehen schon da.",
+            "en": "I think a meeting is about to start here. The water bottles are already there."
+          }
+        ]
+      },
+      "tip": "ich finde for what you can see (the room is bright), ich glaube for your guess (a meeting is about to start). The separable anfangen joins up at the end of the dass-clause: anfängt."
+    },
+    {
+      "id": "a2-03.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-03.mistake.1",
+          "when": "Monday, 9:05",
+          "setup": "Did you spot Priya's slip? She asks if this is her desk.",
+          "said": {
+            "id": "a2-03.mistake.1.said",
+            "who": "priya",
+            "mood": "confused",
+            "de": "Ich glaube, dass das ist mein Schreibtisch?",
+            "en": "I think that this is my desk?"
+          },
+          "reply": {
+            "id": "a2-03.mistake.1.reply",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Fast! Nach dass kommt das Verb ans Ende.",
+            "en": "Almost! After dass the verb goes to the end."
+          },
+          "fix": "This is the classic A2 mistake: dass with the verb in slot 2. Either Ich glaube, dass das mein Schreibtisch ist, with the verb at the end, or Ich glaube, das ist mein Schreibtisch, without dass. Never a mix."
+        },
+        {
+          "id": "a2-03.mistake.2",
+          "when": "Monday lunchtime",
+          "setup": "Maya asks Priya if the canteen has pizza on Mondays. Priya thinks so.",
+          "said": {
+            "id": "a2-03.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich denke so.",
+            "en": "I think so."
+          },
+          "reply": {
+            "id": "a2-03.mistake.2.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Du meinst: Ich glaube schon. Ich habe früher auch Ich denke so gesagt!",
+            "en": "You mean: Ich glaube schon. I used to say Ich denke so too!"
+          },
+          "fix": "English I think so is Ich glaube schon or Ich denke schon. Ich denke so sounds like That's the way I think."
+        },
+        {
+          "id": "a2-03.mistake.3",
+          "when": "Monday afternoon",
+          "setup": "Priya tells Maya that she likes the sauerkraut in the canteen. She has never tried it.",
+          "said": {
+            "id": "a2-03.mistake.3.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Ich finde, dass Sauerkraut gut ist.",
+            "en": "I think sauerkraut is good."
+          },
+          "reply": {
+            "id": "a2-03.mistake.3.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Hast du es schon mal gegessen?",
+            "en": "Have you ever eaten it?"
+          },
+          "fix": "Maya made this mistake too. finden is for opinions from real experience. For a guess, use glauben: Ich glaube, dass Sauerkraut gut ist."
+        }
+      ]
+    },
+    {
+      "id": "a2-03.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Until the spelling reform of 1996, dass was written daß. The reform brought a simple rule: after a short vowel you write ss, after a long vowel or a sound like ei or au you write ß. So daß became dass and muß became muss, but Straße and heißen kept their ß. You'll still see daß in older books and on old shop signs. And Swiss Standard German doesn't use ß at all."
+    },
+    {
+      "id": "a2-03.s.quiz",
+      "type": "quiz",
+      "title": "Check your dass-clauses",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-03.q1",
+          "q": "Join with dass: Ich glaube. Maya ist sehr nett.",
+          "accept": [
+            "Ich glaube, dass Maya sehr nett ist."
+          ],
+          "why": "Ich glaube, dass Maya sehr nett ist.",
+          "explain": "Comma, dass, and the verb ist goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-03.q2",
+          "q": "Join with dass: Lena sagt. Man muss pünktlich sein.",
+          "accept": [
+            "Lena sagt, dass man pünktlich sein muss."
+          ],
+          "why": "Lena sagt, dass man pünktlich sein muss.",
+          "explain": "The conjugated modal muss is last, the infinitive sein just before it."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-03.q3",
+          "q": "Join with dass: Ich hoffe. Du hast gut geschlafen.",
+          "accept": [
+            "Ich hoffe, dass du gut geschlafen hast."
+          ],
+          "why": "Ich hoffe, dass du gut geschlafen hast.",
+          "explain": "In the Perfekt the helper hast goes to the very end, after the participle."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.q4",
+          "q": "Ich weiß, dass das Meeting um zehn ___.",
+          "options": [
+            "anfängt",
+            "fängt an",
+            "an fängt"
+          ],
+          "answer": 0,
+          "why": "anfängt.",
+          "explain": "The separable verb joins up again at the end of the dass-clause.",
+          "whyNot": [
+            "",
+            "fängt an is the order of a normal sentence.",
+            "The prefix joins the verb as one word."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.q5",
+          "q": "das or dass? Ich finde, ___ ___ Büro schön ist.",
+          "options": [
+            "dass das",
+            "das dass",
+            "dass dass"
+          ],
+          "answer": 0,
+          "why": "dass das.",
+          "explain": "The first connects the clauses, the second is the article of das Büro (you could say dieses Büro).",
+          "whyNot": [
+            "",
+            "The conjunction comes first, then the article.",
+            "The second one is the article of das Büro, so das."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-03.q6",
+          "q": "Correct the mistake: Ich bin sicher, dass Stefan ist heute im Büro.",
+          "accept": [
+            "Ich bin sicher, dass Stefan heute im Büro ist."
+          ],
+          "why": "Ich bin sicher, dass Stefan heute im Büro ist.",
+          "explain": "After dass the verb goes to the end. Without dass you could say Ich bin sicher, Stefan ist heute im Büro, but never mix the two."
+        },
+        {
+          "kind": "order",
+          "id": "a2-03.q7",
+          "q": "Start with Dass: It's great that Priya already speaks German.",
+          "tokens": [
+            "ist toll.",
+            "Dass",
+            "schon Deutsch spricht,",
+            "Priya"
+          ],
+          "answer": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "why": "Dass Priya schon Deutsch spricht, ist toll.",
+          "explain": "The dass-clause is slot 1, so the main verb ist comes straight after the comma."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-03.q8",
+          "q": "You haven't checked, but you think Stefan is working from home. Which fits?",
+          "options": [
+            "Ich glaube, dass Stefan im Homeoffice ist.",
+            "Ich finde, dass Stefan im Homeoffice ist.",
+            "Ich weiß, dass Stefan im Homeoffice ist."
+          ],
+          "answer": 0,
+          "why": "Ich glaube, dass Stefan im Homeoffice ist.",
+          "explain": "glauben is for guesses. finden is for opinions from experience, and wissen is for facts.",
+          "whyNot": [
+            "",
+            "finden is for an opinion, like the office is nice. Here you are guessing.",
+            "wissen is for facts you're sure of. You haven't checked."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn two frames and fill them with anything: Ich glaube, dass ... ist. and Ich finde, dass ... ist. Use only ist and sind at the end for a few days, then add other verbs.",
+      "revisit": "a2-03.s.clause"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 6? dass opens, the verb closes. Missed 2, 3 or 4? With two verbs, the conjugated one is the very last word. Missed 5 or 7? Use the dieses test, and remember: verb, comma, verb.",
+      "revisit": "a2-03.s.two-verbs"
+    },
+    {
+      "min": 7,
+      "text": "Your verbs know where they live. Lesson 4 uses the same rule with weil, so you're already halfway there."
+    }
+  ],
+  "task": {
+    "text": "Each evening this week, say or write three dass-sentences about your day: Ich bin froh, dass ..., Ich finde, dass ..., Ich hoffe, dass ... morgen ... If someone asks you a question in German, answer once with Ich glaube schon or Ich glaube nicht instead of a plain ja or nein.",
+    "checklist": [
+      "Three dass-sentences each evening",
+      "The verb last in each one",
+      "Ich glaube schon once"
+    ]
+  }
+}

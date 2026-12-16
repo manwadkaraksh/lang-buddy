@@ -1,0 +1,39 @@
+{
+  "key": "a2-02",
+  "lessonId": "a2-02",
+  "title": "Describing people: traits, opposites and volume words",
+  "topic": "Adjectives",
+  "tags": [
+    "character traits",
+    "opposites",
+    "un-",
+    "intensifiers",
+    "false friends",
+    "exam writing"
+  ],
+  "rule": "After sein, werden, bleiben and wirken an adjective has no ending. Learn traits in pairs, and set the volume with ein bisschen, ziemlich, sehr or total.",
+  "body": "**No ending after sein**: *Jonas ist lustig. Frau Schulz ist höflich. Die Kollegen sind nett.* After *finden* the person is the object: *Ich finde **ihn** direkt.*\n\n| Positive | Opposite |\n| --- | --- |\n| *fleißig* | *faul* |\n| *ruhig* | *laut* |\n| *offen* | *schüchtern* |\n| *entspannt* | *gestresst* |\n| *ordentlich* | *chaotisch* |\n| *höflich* | *unhöflich* |\n\n***un-*** flips many adjectives (*unfreundlich, ungeduldig, unpünktlich*), but not *nett, lustig, faul* or *mutig*. When unsure: *nicht so nett*.\n\n**Word detective**: noun + *-ig* (*mutig*), *-lich* (*freundlich*), *-isch* (*chaotisch*), *-los* (*humorlos*). *-ig* sounds like *-ich*, but find the noun inside: *die Neugier*, so *neugierig*.\n\n**Volume**: *gar nicht* · *nicht so* · *ein bisschen* · *ziemlich* · *sehr* · *total* · *zu*. Polite criticism: a positive, *aber*, a softened negative: *Er ist total nett, aber ein bisschen chaotisch.*\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **message** of **20 to 30 words** to a friend: three points, one sentence each.\n- Describing a person? Two adjectives with volume words, one good thing and one small criticism.\n- End with an invitation or a question: *Komm doch am Samstag vorbei!*",
+  "examples": [
+    {
+      "german": "Jonas ist total nett, aber ein bisschen chaotisch.",
+      "english": "Jonas is really nice, but a bit chaotic."
+    },
+    {
+      "german": "Sie wirkt streng, aber sie ist eigentlich nett.",
+      "english": "She seems strict, but she's actually nice."
+    },
+    {
+      "german": "Frau Schulz ist sehr hilfsbereit und ziemlich neugierig.",
+      "english": "Frau Schulz is very helpful and pretty nosy."
+    },
+    {
+      "german": "Er ist nicht so pünktlich.",
+      "english": "He's not that punctual."
+    },
+    {
+      "german": "Maya ist super sympathisch.",
+      "english": "Maya is really likeable."
+    }
+  ],
+  "exceptions": "False friends: sympathisch = likeable; brav = well-behaved (brave is mutig); sensibel = sensitive. Ich bin langweilig means I'm boring; I'm bored is Mir ist langweilig. Before a noun adjectives do take endings (ein netter Mann): Module 2."
+}

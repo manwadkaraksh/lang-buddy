@@ -75,6 +75,11 @@ import a164 from "@/content/a1/lessons/a1-64.json";
 import a1E5 from "@/content/a1/lessons/a1-e5.json";
 import a165 from "@/content/a1/lessons/a1-65.json";
 import a200 from "@/content/a2/lessons/a2-00.json";
+import a201 from "@/content/a2/lessons/a2-01.json";
+import a202 from "@/content/a2/lessons/a2-02.json";
+import a203 from "@/content/a2/lessons/a2-03.json";
+import a204 from "@/content/a2/lessons/a2-04.json";
+import a2p1 from "@/content/a2/lessons/a2-p1.json";
 import { Cast, Course } from "./course-schema";
 import { DEFAULT_LEVEL, LEVEL_IDS, levelOf, type LevelId } from "./levels";
 import { Lesson } from "./schema";
@@ -158,6 +163,11 @@ const A1_LESSON_FILES: Record<string, unknown> = {
 // A2 lessons are added here as modules are converted.
 const A2_LESSON_FILES: Record<string, unknown> = {
   "a2-00": a200,
+  "a2-01": a201,
+  "a2-02": a202,
+  "a2-03": a203,
+  "a2-04": a204,
+  "a2-p1": a2p1,
 };
 
 type Level = { course: Course; cast: Cast; files: Record<string, unknown> };

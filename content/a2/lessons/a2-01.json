@@ -1,0 +1,1714 @@
+{
+  "id": "a2-01",
+  "number": "1",
+  "module": "a2-m1",
+  "title": "Hello, my name is ... and a bit more",
+  "goal": "Introduce yourself at A2 level, with how long you've been here, your job, your free time and why you're learning German, and use sich vorstellen correctly.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya has moved into Maya's old room and bought a SIM card at the Späti.",
+    "teaser": "On Sunday, Amma wants to hear all about the people in Priya's new life."
+  },
+  "words": [
+    {
+      "id": "w.sich-vorstellen",
+      "de": "sich vorstellen",
+      "en": "to introduce yourself",
+      "pos": "verb",
+      "thirdPerson": "stellt sich vor"
+    },
+    {
+      "id": "w.seit",
+      "de": "seit",
+      "en": "since, for (still true now)",
+      "pos": "other"
+    },
+    {
+      "id": "w.koch",
+      "de": "Koch",
+      "en": "cook, chef",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Köche"
+    },
+    {
+      "id": "w.chef",
+      "de": "Chef",
+      "en": "boss",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Chefs"
+    },
+    {
+      "id": "w.krankenschwester",
+      "de": "Krankenschwester",
+      "en": "nurse (f)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Krankenschwestern"
+    },
+    {
+      "id": "w.aufwachsen",
+      "de": "aufwachsen",
+      "en": "to grow up",
+      "pos": "verb",
+      "thirdPerson": "wächst auf"
+    },
+    {
+      "id": "w.freizeit",
+      "de": "Freizeit",
+      "en": "free time",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.sich-interessieren-fuer",
+      "de": "sich interessieren für",
+      "en": "to be interested in",
+      "pos": "verb",
+      "thirdPerson": "interessiert sich für"
+    },
+    {
+      "id": "w.kurs",
+      "de": "Kurs",
+      "en": "course, class",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kurse"
+    },
+    {
+      "id": "w.volkshochschule",
+      "de": "Volkshochschule",
+      "en": "adult education centre",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Volkshochschulen"
+    },
+    {
+      "id": "w.darf-ich-mich-vorstellen",
+      "de": "Darf ich mich kurz vorstellen?",
+      "en": "May I briefly introduce myself?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.stell-dir-vor",
+      "de": "Stell dir vor!",
+      "en": "Imagine! / Guess what!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.sich-anmelden",
+      "de": "sich anmelden",
+      "en": "to register, to sign up",
+      "pos": "verb",
+      "thirdPerson": "meldet sich an"
+    },
+    {
+      "id": "w.sich-freuen-auf",
+      "de": "sich freuen auf",
+      "en": "to look forward to",
+      "pos": "verb",
+      "thirdPerson": "freut sich auf"
+    },
+    {
+      "id": "w.muttersprache",
+      "de": "Muttersprache",
+      "en": "mother tongue",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Muttersprachen"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-01.s.cast",
+      "type": "cast",
+      "title": "Meet the class"
+    },
+    {
+      "id": "a2-01.s.scene",
+      "type": "dialogue",
+      "title": "Room 2.14, the first evening",
+      "caption": "Listen first without reading. Then listen again and read along. Notice who says Sie and who says du.",
+      "moments": [
+        {
+          "id": "a2-01.scene.m1",
+          "scene": "classroom",
+          "time": "evening",
+          "place": "Volkshochschule, room 2.14 · a Monday evening, two weeks later",
+          "lines": [
+            {
+              "id": "a2-01.scene.m1.1",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Guten Abend, alle zusammen! Ich bin Herr Brandt, Ihr Lehrer. Heute stellen wir uns vor. Wer fängt an?",
+              "en": "Good evening, everyone! I'm Herr Brandt, your teacher. Today we're introducing ourselves. Who wants to start?"
+            },
+            {
+              "id": "a2-01.scene.m1.2",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Olá! Also, ich stelle mich vor: Ich heiße Carlos und komme aus Salvador in Brasilien. Ich bin Chef in einem Restaurant.",
+              "en": "Hi! So, let me introduce myself: my name's Carlos and I'm from Salvador in Brazil. I'm a Chef in a restaurant."
+            },
+            {
+              "id": "a2-01.scene.m1.3",
+              "who": "aylin",
+              "mood": "neutral",
+              "de": "Du meinst Koch, oder? Ein Chef ist auf Deutsch der Boss.",
+              "en": "You mean cook, right? In German a Chef is the boss."
+            },
+            {
+              "id": "a2-01.scene.m1.4",
+              "who": "carlos",
+              "mood": "surprised",
+              "de": "Ah, Koch! Desculpa! Ich bin Koch. Der Chef bin ich leider nicht!",
+              "en": "Ah, cook! Sorry! I'm a cook. Sadly I'm not the boss!"
+            },
+            {
+              "id": "a2-01.scene.m1.5",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Und seit wann sind Sie in Deutschland, Carlos?",
+              "en": "And how long have you been in Germany, Carlos?",
+              "stage": "(laughs)"
+            },
+            {
+              "id": "a2-01.scene.m1.6",
+              "who": "carlos",
+              "mood": "neutral",
+              "de": "Seit vier Jahren. Und ich lerne seit einem Jahr Deutsch. Mit Pausen!",
+              "en": "For four years. And I've been learning German for a year. With breaks!"
+            },
+            {
+              "id": "a2-01.scene.m1.7",
+              "who": "aylin",
+              "mood": "neutral",
+              "de": "Ich bin Aylin. Ich bin in Izmir aufgewachsen und wohne seit zwei Jahren in Berlin. Ich bin Krankenschwester.",
+              "en": "I'm Aylin. I grew up in Izmir and I've been living in Berlin for two years. I'm a nurse."
+            }
+          ],
+          "collects": [
+            "w.sich-vorstellen",
+            "w.koch",
+            "w.chef",
+            "w.seit",
+            "w.aufwachsen",
+            "w.krankenschwester"
+          ]
+        },
+        {
+          "id": "a2-01.scene.m2",
+          "scene": "classroom",
+          "time": "evening",
+          "place": "Room 2.14 · Priya's turn",
+          "lines": [
+            {
+              "id": "a2-01.scene.m2.1",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Ich möchte auch vorstellen ... äh ...",
+              "en": "I'd also like to introduce ... er ...",
+              "mistake": true
+            },
+            {
+              "id": "a2-01.scene.m2.2",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Fast! Ich möchte mich vorstellen. Sie stellen sich ja selbst vor.",
+              "en": "Almost! Ich möchte mich vorstellen. You're introducing yourself, after all."
+            },
+            {
+              "id": "a2-01.scene.m2.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Ich wohne in Berlin für zwei Wochen.",
+              "en": "I've been living in Berlin for two weeks.",
+              "mistake": true,
+              "stage": "(after her name, her job and her new company)"
+            },
+            {
+              "id": "a2-01.scene.m2.4",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Seit zwei Wochen. Für zwei Wochen heißt: Du fährst bald wieder nach Hause!",
+              "en": "Seit zwei Wochen. Für zwei Wochen means you're going home again soon!",
+              "stage": "(kindly)"
+            },
+            {
+              "id": "a2-01.scene.m2.5",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Oh nein, ich bleibe! Also: Ich wohne seit zwei Wochen in Berlin. Ich lerne seit einem Jahr Deutsch, für meine Arbeit und für mich.",
+              "en": "Oh no, I'm staying! So: I've been living in Berlin for two weeks. I've been learning German for a year, for my job and for me."
+            },
+            {
+              "id": "a2-01.scene.m2.6",
+              "who": "brandt",
+              "mood": "neutral",
+              "de": "Und was machen Sie in Ihrer Freizeit?",
+              "en": "And what do you do in your free time?"
+            },
+            {
+              "id": "a2-01.scene.m2.7",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ich spiele gern Badminton und ich koche viel. Und ich interessiere mich für Fotografie.",
+              "en": "I like playing badminton and I cook a lot. And I'm interested in photography."
+            },
+            {
+              "id": "a2-01.scene.m2.8",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Kochen? Perfeito! Dann kochen wir mal zusammen!",
+              "en": "Cooking? Perfect! Then we'll cook together some time!"
+            }
+          ],
+          "collects": [
+            "w.freizeit",
+            "w.sich-interessieren-fuer",
+            "w.kurs",
+            "w.volkshochschule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-01.s.hoeren",
+      "type": "exercise",
+      "title": "The new course",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Read the questions first. They test numbers that sound alike, so note every number next to the name it belongs to. Then listen without reading and choose a, b or c.",
+      "source": {
+        "kind": "listen",
+        "place": "Volkshochschule, room 2.14",
+        "lines": [
+          {
+            "id": "a2-01.hoeren.1",
+            "who": "carlos",
+            "mood": "neutral",
+            "de": "Ich heiße Carlos, ich komme aus Salvador in Brasilien. Ich bin seit vier Jahren in Deutschland und lerne seit einem Jahr Deutsch.",
+            "en": "My name's Carlos, I'm from Salvador in Brazil. I've been in Germany for four years and I've been learning German for a year."
+          },
+          {
+            "id": "a2-01.hoeren.2",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Ich bin Aylin, ich wohne seit zwei Jahren in Berlin und bin Krankenschwester.",
+            "en": "I'm Aylin, I've been living in Berlin for two years and I'm a nurse."
+          },
+          {
+            "id": "a2-01.hoeren.3",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich heiße Priya Nair und komme aus Pune. Nächsten Montag fange ich bei einer Softwarefirma an. Ich spiele gern Badminton und ich interessiere mich für Fotografie.",
+            "en": "My name is Priya Nair and I'm from Pune. Next Monday I start at a software company. I like playing badminton and I'm interested in photography."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-01.hoeren.q1",
+          "q": "How long has Carlos been in Germany?",
+          "options": [
+            "one year",
+            "two years",
+            "four years"
+          ],
+          "answer": 2,
+          "why": "Ich bin seit vier Jahren in Deutschland. The one year is how long he has been learning German."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.hoeren.q2",
+          "q": "What is Aylin's job?",
+          "options": [
+            "doctor",
+            "nurse",
+            "teacher"
+          ],
+          "answer": 1,
+          "why": "Ich bin Krankenschwester: a nurse."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.hoeren.q3",
+          "q": "When does Priya start her new job?",
+          "options": [
+            "today",
+            "next Monday",
+            "in two weeks"
+          ],
+          "answer": 1,
+          "why": "Nächsten Montag fange ich ... an: next Monday."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.hoeren.q4",
+          "q": "What is Priya interested in?",
+          "options": [
+            "football",
+            "photography",
+            "music"
+          ],
+          "answer": 1,
+          "why": "Ich interessiere mich für Fotografie."
+        }
+      ]
+    },
+    {
+      "id": "a2-01.s.reflexive",
+      "type": "explore",
+      "title": "sich vorstellen: introduce yourself",
+      "intro": "sich vorstellen is a reflexive verb: you do it to yourself, like English introduce myself. The small pronoun changes with the person. mich, dich, uns and euch are the accusative pronouns you know from A1. The only new word is sich.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Person",
+          "Verb",
+          "Pronoun",
+          "Prefix"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "ich",
+            "stelle",
+            "mich",
+            "vor"
+          ],
+          [
+            "du",
+            "stellst",
+            "dich",
+            "vor"
+          ],
+          [
+            "er / sie / es",
+            "stellt",
+            "sich",
+            "vor"
+          ],
+          [
+            "wir",
+            "stellen",
+            "uns",
+            "vor"
+          ],
+          [
+            "ihr",
+            "stellt",
+            "euch",
+            "vor"
+          ],
+          [
+            "sie / Sie",
+            "stellen",
+            "sich",
+            "vor"
+          ]
+        ]
+      },
+      "fact": "vorstellen is also separable, so vor goes to the end: Ich stelle mich kurz vor. With a modal verb it stays in one piece at the end: Darf ich mich vorstellen? In the Perfekt reflexive verbs always take haben: Ich habe mich vorgestellt."
+    },
+    {
+      "id": "a2-01.s.think",
+      "type": "walkthrough",
+      "title": "Build: Heute stellen wir uns vor",
+      "goal": "Today we're introducing ourselves.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-01.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "h",
+                "text": "Heute",
+                "at": [
+                  30,
+                  120
+                ],
+                "size": 36,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "n1",
+                "text": "1: when?",
+                "at": {
+                  "below": "h",
+                  "gap": 12
+                },
+                "size": 22,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-01.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "v",
+                "text": "stellen",
+                "at": {
+                  "after": "h",
+                  "gap": 14
+                },
+                "size": 36,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "v",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "n2",
+                "text": "2: verb",
+                "at": {
+                  "below": "v",
+                  "gap": 12
+                },
+                "size": 22,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-01.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "wir",
+                "at": {
+                  "after": "v",
+                  "gap": 14
+                },
+                "size": 36,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "n3",
+                "text": "who?",
+                "at": {
+                  "below": "w",
+                  "gap": 12
+                },
+                "size": 22,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-01.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "u",
+                "text": "uns",
+                "at": {
+                  "after": "w",
+                  "gap": 28
+                },
+                "size": 36,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "circle",
+                "target": "u"
+              },
+              {
+                "do": "write",
+                "id": "n4",
+                "text": "wir → uns",
+                "at": [
+                  30,
+                  250
+                ],
+                "size": 26,
+                "tone": "accent",
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-01.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "p",
+                "text": "vor.",
+                "at": {
+                  "after": "u",
+                  "gap": 28
+                },
+                "size": 36,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "p",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "n5",
+                "text": "the prefix goes to the end",
+                "at": {
+                  "after": "n4",
+                  "gap": 24
+                },
+                "size": 22,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-01.think.6",
+            "draw": [
+              {
+                "do": "write",
+                "id": "perf",
+                "text": "Heute haben wir uns vorgestellt.",
+                "at": [
+                  30,
+                  330
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "perf"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-01.think.1",
+          "ask": "What goes first?",
+          "answer": "Heute",
+          "why": "Herr Brandt starts with the time. Any part of the sentence can take slot 1.",
+          "build": "**Heute**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-01.think.2",
+          "prompt": "The verb is vorstellen and the subject is wir. What comes straight after Heute?",
+          "options": [
+            "stellen",
+            "vorstellen",
+            "wir"
+          ],
+          "answer": 0,
+          "explain": "Heute fills slot 1, so the verb comes second. vorstellen is separable, so only stellen goes there.",
+          "whyNot": [
+            "",
+            "The prefix vor splits off and goes to the end. Only stellen sits in slot 2.",
+            "That would put the verb in slot 3. After Heute the verb comes first, then the subject."
+          ],
+          "build": "Heute **stellen**"
+        },
+        {
+          "kind": "step",
+          "id": "a2-01.think.3",
+          "ask": "Where does the subject go?",
+          "answer": "Straight after the verb: wir.",
+          "why": "Slot 1 is taken by Heute, so the subject moves behind the verb.",
+          "build": "Heute stellen **wir**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-01.think.4",
+          "prompt": "We introduce ourselves. Which pronoun goes with wir?",
+          "options": [
+            "uns",
+            "sich",
+            "mich"
+          ],
+          "answer": 0,
+          "explain": "wir goes with uns, the same word as in Er sieht uns. Only er, sie, es, sie and Sie use sich.",
+          "whyNot": [
+            "",
+            "sich is for er, sie, es, sie and Sie. wir has its own pronoun: uns.",
+            "mich goes with ich."
+          ],
+          "build": "Heute stellen wir **uns**"
+        },
+        {
+          "kind": "step",
+          "id": "a2-01.think.5",
+          "ask": "And the prefix vor?",
+          "answer": "At the very end: Heute stellen wir uns vor.",
+          "why": "Separable verbs send their prefix to the end of the sentence. The reflexive pronoun stays close to the verb, never at the end.",
+          "build": "Heute stellen wir uns **vor**."
+        },
+        {
+          "kind": "step",
+          "id": "a2-01.think.6",
+          "ask": "And after class, in the Perfekt?",
+          "answer": "Heute haben wir uns vorgestellt.",
+          "why": "Reflexive verbs always take haben, and ge goes between vor and stellt: vor-ge-stellt."
+        }
+      ],
+      "finish": {
+        "de": "Heute stellen wir uns vor.",
+        "who": "brandt"
+      }
+    },
+    {
+      "id": "a2-01.s.reflexive-practice",
+      "type": "practice",
+      "title": "mich, dich, sich, uns, euch",
+      "rule": "ich mich, du dich, wir uns, ihr euch; er, sie, es, sie and Sie all take sich. The pronoun stays close to the verb, and vor goes to the end.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-01.reflexive.q1",
+          "q": "Darf ich ___ kurz vorstellen?",
+          "options": [
+            "mich",
+            "sich",
+            "mir"
+          ],
+          "answer": 0,
+          "why": "ich goes with mich.",
+          "whyNot": [
+            "",
+            "sich is for er, sie, es, sie and Sie.",
+            "mir is the dative. To introduce yourself you need the accusative mich."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.reflexive.q2",
+          "q": "Stellt ___ bitte kurz vor! (to the whole class, ihr)",
+          "options": [
+            "euch",
+            "sich",
+            "uns"
+          ],
+          "answer": 0,
+          "why": "ihr goes with euch.",
+          "whyNot": [
+            "",
+            "sich is for er, sie, es, sie and Sie, not ihr.",
+            "uns goes with wir."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.reflexive.q3",
+          "q": "Jetzt stellt ___ Carlos vor.",
+          "options": [
+            "sich",
+            "ihn",
+            "er"
+          ],
+          "answer": 0,
+          "why": "Carlos is he, so sich. When the subject is a name, sich usually jumps in front of it.",
+          "whyNot": [
+            "",
+            "ihn would mean someone else: he introduces him (another man).",
+            "er is the subject form. Carlos is already the subject."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-01.reflexive.q4",
+          "q": "Put in order: I'm introducing myself.",
+          "tokens": [
+            "vor.",
+            "mich",
+            "Ich",
+            "stelle"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "why": "Ich stelle mich vor: the verb in slot 2, mich straight after it, vor at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-01.reflexive.q5",
+          "q": "Fill in the pronoun: Stellen Sie ___ bitte vor!",
+          "accept": [
+            "sich"
+          ],
+          "why": "Sie (formal) goes with sich, just like er and sie."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-01.reflexive.q6",
+          "q": "Put into the Perfekt: Carlos stellt sich vor.",
+          "accept": [
+            "Carlos hat sich vorgestellt."
+          ],
+          "why": "Carlos hat sich vorgestellt. Reflexive verbs take haben, and ge goes between vor and stellt."
+        }
+      ]
+    },
+    {
+      "id": "a2-01.s.reflexive-more",
+      "type": "explore",
+      "title": "More verbs that work the same way",
+      "intro": "Many everyday verbs have the same little pronoun. Learn them with sich, like sich vorstellen. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-01.more.anmelden",
+            "label": "sich anmelden: to register",
+            "de": "Ich muss mich noch beim Bürgeramt anmelden.",
+            "detail": "Everyone who moves in Germany registers their address (Anmeldung). With the modal muss, anmelden goes to the end in one piece.",
+            "listen": true
+          },
+          {
+            "id": "a2-01.more.beeilen",
+            "label": "sich beeilen: to hurry",
+            "de": "Beeil dich, der Kurs fängt an!",
+            "detail": "A du command: the verb first, then dich.",
+            "listen": true
+          },
+          {
+            "id": "a2-01.more.treffen",
+            "label": "sich treffen: to meet up",
+            "de": "Wir treffen uns am Freitag.",
+            "detail": "wir goes with uns.",
+            "listen": true
+          },
+          {
+            "id": "a2-01.more.interessieren",
+            "label": "sich interessieren für: to be interested in",
+            "de": "Ich interessiere mich für Fotografie.",
+            "detail": "This verb always comes with für and the accusative: für den Film, für die Musik, für das Kochen.",
+            "listen": true
+          },
+          {
+            "id": "a2-01.more.freuen",
+            "label": "sich freuen auf: to look forward to",
+            "de": "Ich freue mich auf den Kurs.",
+            "detail": "auf is for the future. For something that is already here, it is über: Ich freue mich über dein Geschenk.",
+            "listen": true
+          },
+          {
+            "id": "a2-01.more.imagine",
+            "label": "Stell dir vor!: imagine!",
+            "de": "Stell dir vor, ich habe ein Zimmer gefunden!",
+            "detail": "vorstellen also means to imagine. Germans use Stell dir vor! all the time to announce news. Here the pronoun is dir, not dich.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-01.s.prep-practice",
+      "type": "practice",
+      "title": "Verbs with a fixed preposition",
+      "rule": "Learn the preposition with the verb: sich interessieren für, sich freuen auf (future) or über (now), sich anmelden für.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-01.prep.q1",
+          "q": "Ich interessiere mich ___ Fotografie.",
+          "options": [
+            "für",
+            "auf",
+            "an"
+          ],
+          "answer": 0,
+          "why": "sich interessieren always takes für.",
+          "whyNot": [
+            "",
+            "auf goes with sich freuen (on something in the future).",
+            "an is not used with this verb."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.prep.q2",
+          "q": "Priya freut sich ___ den Kurs. (It starts next week.)",
+          "options": [
+            "auf",
+            "über",
+            "für"
+          ],
+          "answer": 0,
+          "why": "The course is still in the future, so auf.",
+          "whyNot": [
+            "",
+            "über is for something that is already here, like a present.",
+            "für goes with sich interessieren and sich anmelden."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.prep.q3",
+          "q": "Carlos freut sich ___ das Geschenk. (He's holding it now.)",
+          "options": [
+            "über",
+            "auf",
+            "für"
+          ],
+          "answer": 0,
+          "why": "The present is already here, so über.",
+          "whyNot": [
+            "",
+            "auf is for something still to come.",
+            "für is not used with sich freuen here."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-01.prep.q4",
+          "q": "Fill in the pronoun: Wir treffen ___ am Freitag.",
+          "accept": [
+            "uns"
+          ],
+          "why": "wir goes with uns."
+        },
+        {
+          "kind": "order",
+          "id": "a2-01.prep.q5",
+          "q": "Put in order: I'm signing up for the A2 course.",
+          "tokens": [
+            "für den A2-Kurs",
+            "an.",
+            "Ich",
+            "melde",
+            "mich"
+          ],
+          "answer": [
+            2,
+            3,
+            4,
+            0,
+            1
+          ],
+          "why": "Ich melde mich für den A2-Kurs an: the pronoun right after the verb, the prefix an at the very end."
+        }
+      ]
+    },
+    {
+      "id": "a2-01.s.seit",
+      "type": "explore",
+      "title": "seit, vor or für?",
+      "intro": "English says I have been living here for two weeks. German says I live here since two weeks: Ich wohne seit zwei Wochen hier. If it started in the past and is still true, use seit with the present tense.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Word",
+          "Question",
+          "Example"
+        ],
+        "deColumns": [
+          0,
+          2
+        ],
+        "rows": [
+          [
+            "seit + dative",
+            "How long, and still true now? (present tense)",
+            "Ich wohne seit einem Monat hier."
+          ],
+          [
+            "vor + dative",
+            "How long ago? A finished moment (Perfekt)",
+            "Ich bin vor einem Monat angekommen."
+          ],
+          [
+            "für + accusative",
+            "For how long, planned (often the future)",
+            "Ich fahre für eine Woche nach Pune."
+          ]
+        ]
+      },
+      "fact": "seit and vor take the dative: seit einem Jahr, seit einer Woche, and in the plural the noun adds -n: seit zwei Wochen, seit drei Jahren. Picture a timeline: vor points back to one moment, seit is a line from that moment up to now, für is a planned length ahead."
+    },
+    {
+      "id": "a2-01.s.seit-practice",
+      "type": "practice",
+      "title": "seit, vor or für",
+      "rule": "Still true now: seit + present tense. A finished moment: vor + Perfekt. A planned length: für. seit and vor take the dative.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-01.seit.q1",
+          "q": "Ich wohne ___ zwei Wochen in Berlin. (and I'm staying)",
+          "options": [
+            "seit",
+            "für",
+            "vor"
+          ],
+          "answer": 0,
+          "why": "It started two weeks ago and is still true, so seit with the present tense.",
+          "whyNot": [
+            "",
+            "für sounds like a planned stay with a return ticket. That was Priya's slip.",
+            "vor is for a finished moment: Ich bin vor zwei Wochen gekommen."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.seit.q2",
+          "q": "Ich bin ___ zwei Jahren nach Deutschland gekommen.",
+          "options": [
+            "vor",
+            "seit",
+            "für"
+          ],
+          "answer": 0,
+          "why": "The arrival is one finished moment in the past, so vor + Perfekt.",
+          "whyNot": [
+            "",
+            "seit needs something still going on, with the present tense. Arriving is over.",
+            "für is for a planned length, not a point in the past."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.seit.q3",
+          "q": "Nächsten Sommer fahre ich ___ drei Wochen nach Pune.",
+          "options": [
+            "für",
+            "seit",
+            "vor"
+          ],
+          "answer": 0,
+          "why": "A planned length in the future, so für.",
+          "whyNot": [
+            "",
+            "seit is for something that started in the past and is still going on.",
+            "vor points back into the past."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-01.seit.q4",
+          "q": "Translate: I've been learning German for a year.",
+          "accept": [
+            "Ich lerne seit einem Jahr Deutsch."
+          ],
+          "why": "Ich lerne seit einem Jahr Deutsch: present tense with seit, and seit takes the dative, einem Jahr."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.seit.q5",
+          "q": "Aylin wohnt seit zwei ___ in Berlin.",
+          "options": [
+            "Jahren",
+            "Jahre",
+            "Jahr"
+          ],
+          "answer": 0,
+          "why": "seit takes the dative, and in the dative plural the noun adds -n: Jahren.",
+          "whyNot": [
+            "",
+            "Jahre is the plural without the dative -n.",
+            "Jahr is singular. Two years is plural."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.seit.q6",
+          "q": "Carlos works in a restaurant kitchen. Carlos ist ___.",
+          "options": [
+            "Koch",
+            "ein Koch",
+            "Chef"
+          ],
+          "answer": 0,
+          "why": "After sein, German drops the article with jobs: Ich bin Koch, sie ist Krankenschwester.",
+          "whyNot": [
+            "",
+            "English needs a, but German leaves the article out with jobs after sein.",
+            "A Chef is the boss. Someone who cooks is a Koch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-01.s.blocks",
+      "type": "explore",
+      "title": "An introduction in five chapters",
+      "intro": "At A1 an introduction is a list: name, country, job. At A2 people expect a little story, with one extra detail in each chapter that someone can ask about. Tap each chapter.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-01.blocks.who",
+            "label": "Who and where from",
+            "de": "Ich heiße Priya und komme aus Pune, das liegt in Westindien.",
+            "detail": "Join two facts with und, and add where your town is.",
+            "listen": true
+          },
+          {
+            "id": "a2-01.blocks.since",
+            "label": "Since when",
+            "de": "Ich wohne seit zwei Wochen in Berlin.",
+            "detail": "seit + the present tense: still true now.",
+            "listen": true
+          },
+          {
+            "id": "a2-01.blocks.work",
+            "label": "Work",
+            "de": "Ich arbeite als Softwaretesterin bei einer Firma in Kreuzberg.",
+            "detail": "arbeiten als (the job) bei (the company). Women's job titles usually add -in: der Tester, die Testerin; der Koch, die Köchin.",
+            "listen": true
+          },
+          {
+            "id": "a2-01.blocks.free",
+            "label": "Free time",
+            "de": "In meiner Freizeit spiele ich Badminton, und ich interessiere mich für Fotografie.",
+            "detail": "In meiner Freizeit takes slot 1, so the verb comes next.",
+            "listen": true
+          },
+          {
+            "id": "a2-01.blocks.why",
+            "label": "Why German",
+            "de": "Ich lerne Deutsch für meine Arbeit und für mich.",
+            "detail": "Lesson 4 adds weil: Ich lerne Deutsch, weil ich hier richtig leben möchte.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-01.s.cards",
+      "type": "flipCards",
+      "title": "Talking about yourself",
+      "prompt": "Say each phrase out loud and finish it about yourself. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-01.card.1",
+          "de": "Darf ich mich kurz vorstellen?",
+          "back": "A polite start: at work, in a course, in an exam.",
+          "wordId": "w.darf-ich-mich-vorstellen"
+        },
+        {
+          "id": "a2-01.card.2",
+          "de": "Ich komme aus ... Das liegt im Norden von ...",
+          "back": "Your home town, and where it is. Most people won't know it."
+        },
+        {
+          "id": "a2-01.card.3",
+          "de": "Ich lebe seit ... in ...",
+          "back": "How long you've lived here. seit + present tense."
+        },
+        {
+          "id": "a2-01.card.4",
+          "de": "Ich bin vor ... nach ... gekommen.",
+          "back": "When you arrived: vor + Perfekt."
+        },
+        {
+          "id": "a2-01.card.5",
+          "de": "Ich arbeite als ... bei ...",
+          "back": "Your job (als) and your company (bei)."
+        },
+        {
+          "id": "a2-01.card.6",
+          "de": "Meine Muttersprache ist ... Ich spreche auch ...",
+          "back": "Your languages. Muttersprache is your first language."
+        },
+        {
+          "id": "a2-01.card.7",
+          "de": "In meiner Freizeit ...",
+          "back": "What you do in your free time. The verb comes next: In meiner Freizeit koche ich."
+        },
+        {
+          "id": "a2-01.card.8",
+          "de": "Ich interessiere mich für ...",
+          "back": "Your interests. Always with für.",
+          "wordId": "w.sich-interessieren-fuer"
+        },
+        {
+          "id": "a2-01.card.9",
+          "de": "Stell dir vor!",
+          "back": "To a friend, when you have news: Stell dir vor, ich habe einen Job!",
+          "wordId": "w.stell-dir-vor"
+        }
+      ]
+    },
+    {
+      "id": "a2-01.s.lesen",
+      "type": "exercise",
+      "title": "A tandem ad",
+      "skill": "lesen",
+      "part": "Teil 4",
+      "intro": "In a language tandem two people teach each other their languages. Priya finds this ad on the noticeboard at the Volkshochschule. Read it, then choose richtig or falsch.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Tandempartnerin gesucht!",
+          "headingEn": "Tandem partner wanted!",
+          "body": [
+            {
+              "id": "a2-01.ad.1",
+              "de": "Ich heiße Mia, bin 27 und studiere Informatik an der TU Berlin.",
+              "en": "My name is Mia, I'm 27 and I study computer science at the TU Berlin."
+            },
+            {
+              "id": "a2-01.ad.2",
+              "de": "Ich möchte mein Englisch verbessern, weil ich nächstes Jahr ein Praktikum in Kanada mache.",
+              "en": "I'd like to improve my English, because next year I'm doing an internship in Canada."
+            },
+            {
+              "id": "a2-01.ad.3",
+              "de": "Ich biete Deutsch, natürlich!",
+              "en": "I offer German, of course!"
+            },
+            {
+              "id": "a2-01.ad.4",
+              "de": "Ich koche gern und interessiere mich für Filme.",
+              "en": "I like cooking and I'm interested in films."
+            },
+            {
+              "id": "a2-01.ad.5",
+              "de": "Treffen am liebsten abends oder am Wochenende in Kreuzberg.",
+              "en": "Meeting preferably in the evening or at the weekend in Kreuzberg."
+            },
+            {
+              "id": "a2-01.ad.6",
+              "de": "Schreib mir: mia.tandem@mail.de",
+              "en": "Write to me: mia.tandem@mail.de"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-01.lesen.q1",
+          "statement": "Mia möchte Deutsch lernen.",
+          "answer": false,
+          "why": "Falsch: she wants to improve her English. She offers German."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-01.lesen.q2",
+          "statement": "Mia geht nächstes Jahr ins Ausland.",
+          "answer": true,
+          "why": "Richtig: she is doing an internship in Canada next year. Ins Ausland means abroad."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-01.lesen.q3",
+          "statement": "Mia hat nur am Vormittag Zeit.",
+          "answer": false,
+          "why": "Falsch: she prefers evenings or weekends."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-01.lesen.q4",
+          "statement": "Priya kann Mia Englisch beibringen und Deutsch üben.",
+          "answer": true,
+          "why": "Richtig: Mia wants English and offers German. Beibringen means to teach."
+        }
+      ]
+    },
+    {
+      "id": "a2-01.s.schreiben",
+      "type": "yourTurn",
+      "title": "An email to Mia",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Write an email to Mia about the tandem (30 to 40 words).",
+      "points": [
+        "Introduce yourself: where from, since when in Berlin, your job.",
+        "Say why you want a tandem.",
+        "Suggest a time and a place."
+      ],
+      "words": [
+        "Liebe Mia,",
+        "Ich wohne seit ...",
+        "Ich arbeite als ...",
+        "Ich möchte mehr ...",
+        "Hast du am ... Zeit?",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "who": "priya",
+          "from": "Priya Nair",
+          "to": "mia.tandem@mail.de",
+          "subject": "Dein Tandem-Zettel",
+          "subjectEn": "Your tandem note",
+          "greeting": {
+            "id": "a2-01.mail.greeting",
+            "de": "Liebe Mia,",
+            "en": "Dear Mia,"
+          },
+          "body": [
+            {
+              "id": "a2-01.mail.1",
+              "de": "ich heiße Priya und komme aus Indien.",
+              "en": "my name is Priya and I'm from India."
+            },
+            {
+              "id": "a2-01.mail.2",
+              "de": "Ich wohne seit zwei Wochen in Berlin und arbeite als Softwaretesterin.",
+              "en": "I've been living in Berlin for two weeks and I work as a software tester."
+            },
+            {
+              "id": "a2-01.mail.3",
+              "de": "Ich suche ein Tandem. Ich möchte mehr Deutsch sprechen.",
+              "en": "I'm looking for a tandem. I want to speak more German."
+            },
+            {
+              "id": "a2-01.mail.4",
+              "de": "Hast du am Samstag Zeit? Vielleicht in Kreuzberg?",
+              "en": "Are you free on Saturday? Maybe in Kreuzberg?"
+            }
+          ],
+          "closing": {
+            "id": "a2-01.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya"
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 2: an email of 30 to 40 words with three points. After the greeting with a comma, the email starts with a small letter: Liebe Mia, ich heiße ..."
+    },
+    {
+      "id": "a2-01.s.sprechen",
+      "type": "yourTurn",
+      "title": "About yourself",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Talk for about one minute about yourself, with one or two sentences for each point on the card. Then think of a question someone might ask you, and answer it.",
+      "points": [
+        "Herkunft",
+        "Wohnort (seit wann?)",
+        "Arbeit",
+        "Freizeit"
+      ],
+      "words": [
+        "Ich komme aus ...",
+        "Ich wohne seit ...",
+        "Ich bin vor ... gekommen.",
+        "Ich arbeite als ...",
+        "In meiner Freizeit ...",
+        "Ich interessiere mich für ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich komme aus Pune, das liegt in Westindien.",
+            "en": "I'm from Pune, that's in western India."
+          },
+          {
+            "de": "Ich bin vor zwei Wochen nach Berlin gekommen. Ich wohne jetzt in einer WG in Kreuzberg.",
+            "en": "I came to Berlin two weeks ago. Now I live in a shared flat in Kreuzberg."
+          },
+          {
+            "de": "Ich arbeite als Softwaretesterin bei einer Firma in Berlin.",
+            "en": "I work as a software tester at a company in Berlin."
+          },
+          {
+            "de": "In meiner Freizeit spiele ich Badminton, und ich interessiere mich für Fotografie.",
+            "en": "In my free time I play badminton, and I'm interested in photography."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: you talk about yourself for about a minute, then the examiner asks a question. Use seit once and vor once."
+    },
+    {
+      "id": "a2-01.s.bild",
+      "type": "yourTurn",
+      "title": "An evening class",
+      "skill": "bild",
+      "task": "Describe the photo in five or six sentences: the room, the people and what they are doing. Then guess what is happening, with Vielleicht ...",
+      "points": [
+        "Where is it?",
+        "Who can you see, and what are they doing?",
+        "Two guesses with Vielleicht ..."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Vorne / Hinten ...",
+        "Der Lehrer steht ...",
+        "Vielleicht stellt sich ... vor.",
+        "Vielleicht ist das ein Abendkurs."
+      ],
+      "picture": {
+        "id": "classroom-lesson",
+        "spots": [
+          {
+            "id": "tafel",
+            "x": 70,
+            "y": 30,
+            "article": "die",
+            "de": "Tafel",
+            "en": "the board"
+          },
+          {
+            "id": "lehrer",
+            "x": 44,
+            "y": 30,
+            "article": "der",
+            "de": "Lehrer",
+            "en": "the teacher"
+          },
+          {
+            "id": "uhr",
+            "x": 65.5,
+            "y": 4,
+            "article": "die",
+            "de": "Uhr",
+            "en": "the clock"
+          },
+          {
+            "id": "tuer",
+            "x": 27,
+            "y": 40,
+            "article": "die",
+            "de": "Tür",
+            "en": "the door"
+          },
+          {
+            "id": "heft",
+            "x": 29,
+            "y": 59,
+            "article": "das",
+            "de": "Heft",
+            "en": "the notebook"
+          },
+          {
+            "id": "laptop",
+            "x": 55,
+            "y": 65,
+            "article": "der",
+            "de": "Laptop",
+            "en": "the laptop"
+          },
+          {
+            "id": "tasse",
+            "x": 66,
+            "y": 62,
+            "article": "die",
+            "de": "Tasse",
+            "en": "the mug"
+          },
+          {
+            "id": "tisch",
+            "x": 86,
+            "y": 64,
+            "article": "der",
+            "de": "Tisch",
+            "en": "the table"
+          },
+          {
+            "id": "stuhl",
+            "x": 57,
+            "y": 89,
+            "article": "der",
+            "de": "Stuhl",
+            "en": "the chair"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen Kursraum.",
+            "en": "In the picture you can see a classroom."
+          },
+          {
+            "de": "Hinten steht ein Lehrer an der Tafel und erklärt etwas.",
+            "en": "At the back a teacher stands at the board and explains something."
+          },
+          {
+            "de": "Zwei Männer sitzen an den Tischen und hören zu.",
+            "en": "Two men sit at the tables and listen."
+          },
+          {
+            "de": "Auf dem Tisch stehen ein Laptop und eine gelbe Tasse.",
+            "en": "On the table there are a laptop and a yellow mug."
+          },
+          {
+            "de": "Vielleicht ist das ein Abendkurs an der Volkshochschule.",
+            "en": "Maybe it's an evening class at the Volkshochschule."
+          },
+          {
+            "de": "Vielleicht stellt sich der Mann vorne gleich vor.",
+            "en": "Maybe the man at the front is about to introduce himself."
+          }
+        ]
+      },
+      "tip": "Vielleicht takes slot 1, so the verb stellt comes second. The reflexive sich stays close to the verb, and vor goes to the very end, just like in the walkthrough."
+    },
+    {
+      "id": "a2-01.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-01.mistake.1",
+          "when": "Monday evening, the course",
+          "setup": "Did you spot Priya's first slip? She starts her introduction.",
+          "said": {
+            "id": "a2-01.mistake.1.said",
+            "who": "priya",
+            "mood": "confused",
+            "de": "Ich möchte vorstellen ...",
+            "en": "I'd like to introduce ..."
+          },
+          "reply": {
+            "id": "a2-01.mistake.1.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Wen denn? Sich selbst? Dann: Ich möchte mich vorstellen.",
+            "en": "Whom? Yourself? Then: Ich möchte mich vorstellen."
+          },
+          "fix": "Without mich, Germans wait for the object: introduce whom? When you introduce yourself, the pronoun is part of the verb: Ich möchte mich vorstellen."
+        },
+        {
+          "id": "a2-01.mistake.2",
+          "when": "Monday evening, the course",
+          "setup": "Priya says how long she has lived in Berlin.",
+          "said": {
+            "id": "a2-01.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich wohne in Berlin für zwei Wochen.",
+            "en": "I've been living in Berlin for two weeks."
+          },
+          "reply": {
+            "id": "a2-01.mistake.2.reply",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Für zwei Wochen? Fährst du bald wieder nach Hause?",
+            "en": "For two weeks? Are you going home again soon?"
+          },
+          "fix": "This copies English for. If it started in the past and is still true, it is seit with the present tense: Ich wohne seit zwei Wochen in Berlin. Für sounds like a planned stay with a return ticket."
+        },
+        {
+          "id": "a2-01.mistake.3",
+          "when": "Monday evening, the course",
+          "setup": "Carlos tells the class what he does.",
+          "said": {
+            "id": "a2-01.mistake.3.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Ich bin Chef in einem Restaurant.",
+            "en": "I'm a Chef in a restaurant."
+          },
+          "reply": {
+            "id": "a2-01.mistake.3.reply",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Du meinst Koch, oder? Ein Chef ist der Boss.",
+            "en": "You mean cook, right? A Chef is the boss."
+          },
+          "fix": "A Chef or Chefin is your boss. Someone who cooks is a Koch or Köchin. So when Herr Öztürk calls you Chefin, he is joking that you are the boss."
+        },
+        {
+          "id": "a2-01.mistake.4",
+          "when": "After class",
+          "setup": "Carlos tells Priya how long he has lived in Berlin.",
+          "said": {
+            "id": "a2-01.mistake.4.said",
+            "who": "carlos",
+            "mood": "neutral",
+            "de": "Ich habe seit vier Jahren in Berlin gewohnt.",
+            "en": "I've lived in Berlin for four years."
+          },
+          "reply": {
+            "id": "a2-01.mistake.4.reply",
+            "who": "priya",
+            "mood": "surprised",
+            "de": "Und jetzt? Wohnst du nicht mehr hier?",
+            "en": "And now? Don't you live here any more?"
+          },
+          "fix": "The Perfekt with seit sounds as if you have moved out. If you still live there, use the present tense: Ich wohne seit vier Jahren in Berlin."
+        }
+      ]
+    },
+    {
+      "id": "a2-01.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Volkshochschulen (people's high schools) are public adult education centres in almost every German town. Many were founded around 1919, when the new Weimar constitution said the state should support adult education. Today they offer German and integration courses, but also pottery, yoga and programming. Many teachers say Sie to their adult students, while the students say du to each other from the first evening. If you're unsure, copy what the teacher does."
+    },
+    {
+      "id": "a2-01.s.quiz",
+      "type": "quiz",
+      "title": "Check your introduction",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-01.q1",
+          "q": "Fill the gap (ich): Darf ich ___ vorstellen?",
+          "accept": [
+            "mich"
+          ],
+          "why": "mich.",
+          "explain": "ich goes with mich, the same as the accusative pronoun you know."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.q2",
+          "q": "Fill the gap (ihr): Stellt ___ bitte kurz vor!",
+          "options": [
+            "euch",
+            "sich",
+            "dich"
+          ],
+          "answer": 0,
+          "why": "euch.",
+          "explain": "ihr goes with euch. Only er, sie, es, sie and Sie use sich.",
+          "whyNot": [
+            "",
+            "sich is for er, sie, es, sie and Sie.",
+            "dich is for one person (du). Stellt is the ihr form."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-01.q3",
+          "q": "Correct the mistake: Ich wohne in Berlin für drei Monate.",
+          "accept": [
+            "Ich wohne seit drei Monaten in Berlin."
+          ],
+          "why": "Ich wohne seit drei Monaten in Berlin.",
+          "explain": "It started in the past and is still true, so seit with the present tense. seit takes the dative, and the dative plural adds -n: Monaten."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.q4",
+          "q": "seit or vor? Ich bin ___ zwei Jahren nach Deutschland gekommen.",
+          "options": [
+            "vor",
+            "seit"
+          ],
+          "answer": 0,
+          "why": "vor.",
+          "explain": "The arrival is a finished moment in the past (two years ago), so vor with the Perfekt.",
+          "whyNot": [
+            "",
+            "seit needs something still going on, in the present tense."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-01.q5",
+          "q": "Put into the Perfekt: Carlos stellt sich vor.",
+          "accept": [
+            "Carlos hat sich vorgestellt."
+          ],
+          "why": "Carlos hat sich vorgestellt.",
+          "explain": "Reflexive verbs take haben, and vorgestellt keeps ge between vor and stellt."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-01.q6",
+          "q": "Carlos works in a restaurant kitchen. Carlos ist ...",
+          "options": [
+            "Chef.",
+            "Koch.",
+            "Köchin."
+          ],
+          "answer": 1,
+          "why": "Koch.",
+          "explain": "A Chef is the boss. Köchin is the female form of Koch.",
+          "whyNot": [
+            "Chef means boss in German.",
+            "",
+            "Köchin is for a woman. Carlos is a man."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-01.q7",
+          "q": "Translate: I've been learning German for a year.",
+          "accept": [
+            "Ich lerne seit einem Jahr Deutsch."
+          ],
+          "why": "Ich lerne seit einem Jahr Deutsch.",
+          "explain": "Present tense with seit, and seit takes the dative: einem Jahr."
+        },
+        {
+          "kind": "order",
+          "id": "a2-01.q8",
+          "q": "Put in order: In my free time I'm interested in photography.",
+          "tokens": [
+            "für Fotografie.",
+            "mich",
+            "In meiner Freizeit",
+            "interessiere",
+            "ich"
+          ],
+          "answer": [
+            2,
+            3,
+            4,
+            1,
+            0
+          ],
+          "why": "In meiner Freizeit interessiere ich mich für Fotografie.",
+          "explain": "In meiner Freizeit takes slot 1, the verb slot 2, then the subject and the reflexive pronoun close behind it."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three sentences by heart first: Darf ich mich vorstellen? Ich heiße ... Ich wohne seit ... in ... Say them every morning this week, then come back to the tables.",
+      "revisit": "a2-01.s.reflexive"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 2 or 5? Say the six reflexive pronouns aloud twice. Missed 3, 4 or 7? Still true now means seit with the present tense.",
+      "revisit": "a2-01.s.seit"
+    },
+    {
+      "min": 7,
+      "text": "You can introduce yourself like a real resident. On to Lesson 2."
+    }
+  ],
+  "task": {
+    "text": "Prepare your own six-line A2 introduction with the five chapters, and say it out loud until you don't need the paper. Then use it for real: in a course, at a sports club, at work or with a neighbour. Bonus: use Stell dir vor! once this week when you tell someone your news.",
+    "checklist": [
+      "Six lines: who, since when, work, free time, why German",
+      "seit with the present tense",
+      "Stell dir vor! once this week"
+    ]
+  }
+}

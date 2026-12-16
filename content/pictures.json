@@ -32,6 +32,39 @@
       "source": "https://commons.wikimedia.org/wiki/File:Home_kitchen,_New_Orleans_July_2025.jpg",
       "licence": "CC BY-SA 4.0",
       "site": "Wikimedia Commons"
+    },
+    {
+      "id": "video-call-kitchen",
+      "file": "/learn/photos/video-call-kitchen.webp",
+      "alt": "A smiling woman with curly hair and glasses sits at a round white table in her kitchen. She holds a white mug and waves at her open laptop. Behind her are a clothes rail, a cooker hood, a white fridge and a small plant.",
+      "width": 1200,
+      "height": 801,
+      "author": "Matilda Wormwood",
+      "source": "https://www.pexels.com/photo/woman-using-laptop-doing-a-video-call-4099096/",
+      "licence": "Pexels",
+      "site": "Pexels"
+    },
+    {
+      "id": "meeting-room",
+      "file": "/learn/photos/meeting-room.webp",
+      "alt": "A small meeting room in an office. On the left a large whiteboard on a stand and a screen on a blue wall. In the middle a round white table with water bottles and a laptop, and black stools around it. Behind it a big window, open, with a building outside.",
+      "width": 1200,
+      "height": 900,
+      "author": "Conny",
+      "source": "https://commons.wikimedia.org/wiki/File:Besprechungsraum_Pulmo_Impact_Loft_Dresden.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "office-kitchen",
+      "file": "/learn/photos/office-kitchen.webp",
+      "alt": "A small office kitchen. A man in a jacket holds a mug and watches a colleague, who stands at the counter by the kettle. There are wooden cupboards, a microwave, a blue recycling bin, and in front a round blue table with mugs, a tin of coffee and a box of food.",
+      "width": 1200,
+      "height": 1080,
+      "author": "Mike Peel",
+      "source": "https://commons.wikimedia.org/wiki/File:WMUK_office_-_kitchen_1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
     }
   ]
 }

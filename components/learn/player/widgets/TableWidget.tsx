@@ -2,10 +2,20 @@ import { Gloss } from "@/components/learn/GlossaryText";
 import { German } from "@/components/learn/German";
 import type { WidgetProps } from "../explore-widgets";
 
-/** A plain grid. Columns listed in deColumns are German and get lang="de"; long German words hyphenate so the table fits a phone. */
+/**
+ * A plain grid. Columns listed in deColumns are German and get lang="de"; long German words hyphenate so the table fits a phone.
+ * A wide table (five slot columns) still scrolls sideways on a phone, so the scroll area is focusable for keyboard users.
+ */
 export function TableWidget({ body }: WidgetProps<"table">) {
   return (
-    <div className="overflow-x-auto rounded-lg border border-line bg-surface">
+    <div
+      role="region"
+      aria-label="Table"
+      // A scroll area must be reachable by keyboard (axe scrollable-region-focusable); the same pattern as SpendCard.
+      // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex
+      tabIndex={0}
+      className="overflow-x-auto rounded-lg border border-line bg-surface focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+    >
       <table className="w-full border-collapse text-left">
         <thead>
           <tr className="border-b border-line">

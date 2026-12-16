@@ -1,0 +1,952 @@
+{
+  "id": "a2-p1",
+  "number": "P1",
+  "module": "a2-m1",
+  "title": "Module 1 exam practice",
+  "goal": "Try every part of the A2 exam on Module 1's topics: Hören, Lesen, Schreiben and Sprechen, in the Goethe and telc format.",
+  "minutes": 30,
+  "story": {},
+  "words": [],
+  "steps": [
+    {
+      "id": "a2-p1.s.intro",
+      "type": "fact",
+      "title": "How this practice works",
+      "text": "This is a mini exam in the Goethe-Zertifikat A2 and telc Deutsch A2 format, on Module 1's topics: moving in, introducing yourself, describing people, opinions and reasons. The real exam has more questions in each part; this version trains the task types. It is optional: you can skip it and it never blocks the next module. In the real exam you need about 60% in each part to pass, so aim for that here too. In the exam you hear each Hören text twice, so listen twice here as well."
+    },
+    {
+      "id": "a2-p1.s.hoeren1",
+      "type": "exercise",
+      "title": "Short texts",
+      "skill": "hoeren",
+      "part": "Hören Teil 1",
+      "intro": "Three short recordings. Read the questions first, then listen and choose a, b or c.",
+      "source": {
+        "kind": "listen",
+        "place": "Voice messages and an announcement",
+        "lines": [
+          {
+            "id": "a2-p1.hoeren1.1",
+            "who": "extra",
+            "mood": "neutral",
+            "de": "Hallo, hier ist die Volkshochschule Kreuzberg. Ihr A2-Kurs beginnt nicht am Montag, sondern am Dienstag, um achtzehn Uhr, nicht um halb sieben. Wir freuen uns auf Sie!",
+            "en": "Hello, this is the Volkshochschule Kreuzberg. Your A2 course doesn't start on Monday, but on Tuesday, at six pm, not half past six. We look forward to seeing you!",
+            "name": "Volkshochschule",
+            "look": 0
+          },
+          {
+            "id": "a2-p1.hoeren1.2",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Priya, für die WG-Party am Samstag: Getränke kaufe ich, Maya bringt einen Salat mit. Du musst gar nichts mitbringen, du bist ja neu hier!",
+            "en": "Priya, for the flat party on Saturday: I'm buying the drinks, Maya's bringing a salad. You don't need to bring anything at all, you're new here after all!"
+          },
+          {
+            "id": "a2-p1.hoeren1.3",
+            "who": "ozturk",
+            "mood": "neutral",
+            "de": "Liebe Leute, wegen der Bauarbeiten ist der Eingang ab morgen um die Ecke, in der Wiener Straße. Danke für eure Geduld!",
+            "en": "Dear all, because of the building work, from tomorrow the entrance is round the corner, in Wiener Straße. Thanks for your patience!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p1.hoeren1.q1",
+          "q": "When does the new course start?",
+          "options": [
+            "Monday 18:00",
+            "Tuesday 18:00",
+            "Tuesday 18:30"
+          ],
+          "answer": 1,
+          "why": "nicht am Montag, sondern am Dienstag, um achtzehn Uhr, nicht um halb sieben. Both wrong answers are mentioned, then corrected."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.hoeren1.q2",
+          "q": "What should Priya bring to the flat party?",
+          "options": [
+            "something to drink",
+            "a salad",
+            "nothing"
+          ],
+          "answer": 2,
+          "why": "Du musst gar nichts mitbringen. Jonas buys the drinks and Maya brings the salad."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.hoeren1.q3",
+          "q": "Where is the Späti's new entrance?",
+          "options": [
+            "on the left",
+            "in the courtyard",
+            "round the corner"
+          ],
+          "answer": 2,
+          "why": "der Eingang ist ab morgen um die Ecke: round the corner."
+        }
+      ]
+    },
+    {
+      "id": "a2-p1.s.hoeren2",
+      "type": "exercise",
+      "title": "Priya's family",
+      "skill": "hoeren",
+      "part": "Hören Teil 2",
+      "intro": "Priya tells Maya what her family are like. People describe; they rarely say the adjective. Choose the word that fits each person. One of the four words is not used.",
+      "source": {
+        "kind": "listen",
+        "place": "A café, after work",
+        "lines": [
+          {
+            "id": "a2-p1.hoeren2.1",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Erzähl mal von deiner Familie!",
+            "en": "Tell me about your family!"
+          },
+          {
+            "id": "a2-p1.hoeren2.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Also, mein Vater redet nicht viel. Er liest gern und sitzt stundenlang im Garten.",
+            "en": "Well, my father doesn't talk much. He likes reading and sits in the garden for hours."
+          },
+          {
+            "id": "a2-p1.hoeren2.3",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Mein Bruder Arjun geht jeden Morgen joggen und spielt dreimal pro Woche Kricket.",
+            "en": "My brother Arjun goes jogging every morning and plays cricket three times a week."
+          },
+          {
+            "id": "a2-p1.hoeren2.4",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Und meine Oma will immer alles wissen: Wer ist Jonas? Was kocht er? Hat er eine Freundin?",
+            "en": "And my grandmother always wants to know everything: Who is Jonas? What does he cook? Does he have a girlfriend?"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p1.hoeren2.q1",
+          "q": "Her father is ...",
+          "options": [
+            "sportlich",
+            "neugierig",
+            "ruhig",
+            "streng"
+          ],
+          "answer": 2,
+          "why": "He doesn't talk much and reads in the garden: ruhig (quiet)."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.hoeren2.q2",
+          "q": "Her brother is ...",
+          "options": [
+            "sportlich",
+            "neugierig",
+            "ruhig",
+            "streng"
+          ],
+          "answer": 0,
+          "why": "Jogging every morning and cricket three times a week: sportlich."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.hoeren2.q3",
+          "q": "Her grandmother is ...",
+          "options": [
+            "sportlich",
+            "neugierig",
+            "ruhig",
+            "streng"
+          ],
+          "answer": 1,
+          "why": "She always wants to know everything: neugierig. streng is the word that isn't used."
+        }
+      ]
+    },
+    {
+      "id": "a2-p1.s.hoeren3",
+      "type": "exercise",
+      "title": "Two short conversations",
+      "skill": "hoeren",
+      "part": "Hören Teil 3",
+      "intro": "Two short conversations. The first answer you hear is not always the right one. Read the questions, then listen.",
+      "source": {
+        "kind": "listen",
+        "place": "The office",
+        "lines": [
+          {
+            "id": "a2-p1.hoeren3.1",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Du siehst müde aus. Lange gearbeitet?",
+            "en": "You look tired. Worked late?"
+          },
+          {
+            "id": "a2-p1.hoeren3.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Nein, ich habe gar nicht lange gearbeitet. Aber oben haben die Nachbarn bis drei Uhr Musik gehört.",
+            "en": "No, I didn't work late at all. But upstairs the neighbours were listening to music until three."
+          },
+          {
+            "id": "a2-p1.hoeren3.3",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Maya, du hast doch auch an der Volkshochschule gelernt. Wie war der Kurs?",
+            "en": "Maya, you studied at the Volkshochschule too, didn't you? How was the course?"
+          },
+          {
+            "id": "a2-p1.hoeren3.4",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Ich finde, dass er super war. Nicht billig, aber die Lehrer sind wirklich gut.",
+            "en": "I think it was great. Not cheap, but the teachers are really good."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p1.hoeren3.q1",
+          "q": "Why is Priya tired?",
+          "options": [
+            "She worked late.",
+            "The neighbours were loud.",
+            "She went to a party."
+          ],
+          "answer": 1,
+          "why": "Ich habe gar nicht lange gearbeitet, but the neighbours played music until three."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.hoeren3.q2",
+          "q": "What does Maya think about the course?",
+          "options": [
+            "too expensive",
+            "very good",
+            "too difficult"
+          ],
+          "answer": 1,
+          "why": "Ich finde, dass er super war. Nicht billig means not cheap, but that's not her opinion of the course."
+        }
+      ]
+    },
+    {
+      "id": "a2-p1.s.hoeren4",
+      "type": "exercise",
+      "title": "A radio interview",
+      "skill": "hoeren",
+      "part": "Hören Teil 4",
+      "intro": "A radio interview with a man who moved to Berlin. Listen for numbers and for Das finde ich nicht. Then choose richtig or falsch.",
+      "source": {
+        "kind": "listen",
+        "place": "A radio programme",
+        "lines": [
+          {
+            "id": "a2-p1.hoeren4.1",
+            "who": "extra",
+            "mood": "neutral",
+            "de": "Herr Costa, seit wann leben Sie in Berlin?",
+            "en": "Herr Costa, how long have you lived in Berlin?",
+            "name": "Radio host",
+            "look": 1
+          },
+          {
+            "id": "a2-p1.hoeren4.2",
+            "who": "extra",
+            "mood": "neutral",
+            "de": "Seit drei Jahren. Vorher war ich fünf Jahre in Lissabon.",
+            "en": "For three years. Before that I was in Lisbon for five years.",
+            "name": "Herr Costa",
+            "look": 3
+          },
+          {
+            "id": "a2-p1.hoeren4.3",
+            "who": "extra",
+            "mood": "neutral",
+            "de": "Und wie finden Sie die Berliner?",
+            "en": "And what do you think of Berliners?",
+            "name": "Radio host",
+            "look": 1
+          },
+          {
+            "id": "a2-p1.hoeren4.4",
+            "who": "extra",
+            "mood": "happy",
+            "de": "Viele sagen, dass sie unfreundlich sind. Das finde ich nicht. Sie sind direkt, aber sehr hilfsbereit.",
+            "en": "Lots of people say they're unfriendly. I don't think so. They're direct, but very helpful.",
+            "name": "Herr Costa",
+            "look": 3
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-p1.hoeren4.q1",
+          "statement": "Er wohnt seit fünf Jahren in Berlin.",
+          "answer": false,
+          "why": "Falsch: seit drei Jahren. The five years were in Lisbon."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-p1.hoeren4.q2",
+          "statement": "Er findet, dass die Berliner unfreundlich sind.",
+          "answer": false,
+          "why": "Falsch: other people say that. He says Das finde ich nicht."
+        }
+      ]
+    },
+    {
+      "id": "a2-p1.s.lesen1",
+      "type": "exercise",
+      "title": "A newspaper text",
+      "skill": "lesen",
+      "part": "Lesen Teil 1",
+      "intro": "Read the article, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Neu in der Stadt? Das Willkommenszentrum hilft!",
+          "headingEn": "New in town? The welcome centre helps!",
+          "body": [
+            {
+              "id": "a2-p1.article.1",
+              "de": "Jedes Jahr ziehen viele Menschen aus dem Ausland nach Berlin. Für sie gibt es seit 2015 das Willkommenszentrum in der Potsdamer Straße.",
+              "en": "Every year many people move to Berlin from abroad. For them there has been the welcome centre in Potsdamer Straße since 2015."
+            },
+            {
+              "id": "a2-p1.article.2",
+              "de": "Die Mitarbeiterinnen und Mitarbeiter beraten auf Deutsch, Englisch, Arabisch und Spanisch, zum Beispiel zu Wohnung, Arbeit und Deutschkursen. Die Beratung ist kostenlos.",
+              "en": "The staff give advice in German, English, Arabic and Spanish, for example on housing, work and German courses. The advice costs nothing."
+            },
+            {
+              "id": "a2-p1.article.3",
+              "de": "Man braucht keinen Termin, aber am Montagvormittag ist es oft sehr voll. Am besten kommt man am Mittwoch oder Donnerstag.",
+              "en": "You don't need an appointment, but on Monday mornings it is often very full. It's best to come on Wednesday or Thursday."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen1.q1",
+          "q": "Das Willkommenszentrum ...",
+          "options": [
+            "ist ganz neu.",
+            "gibt es seit 2015.",
+            "ist nur für Studenten."
+          ],
+          "answer": 1,
+          "why": "seit 2015 das Willkommenszentrum."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen1.q2",
+          "q": "Die Beratung ...",
+          "options": [
+            "kostet etwas.",
+            "ist nur auf Deutsch.",
+            "ist gratis."
+          ],
+          "answer": 2,
+          "why": "kostenlos and gratis both mean it costs nothing."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen1.q3",
+          "q": "Am Montagvormittag ...",
+          "options": [
+            "ist es geschlossen.",
+            "sind viele Leute da.",
+            "braucht man einen Termin."
+          ],
+          "answer": 1,
+          "why": "am Montagvormittag ist es oft sehr voll. You never need an appointment."
+        }
+      ]
+    },
+    {
+      "id": "a2-p1.s.lesen2",
+      "type": "exercise",
+      "title": "An information board",
+      "skill": "lesen",
+      "part": "Lesen Teil 2",
+      "intro": "This board hangs in the entrance hall of the Volkshochschule. EG is the ground floor (Erdgeschoss), 1. OG the first floor (Obergeschoss). Where do you go? Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "screen",
+          "heading": "Volkshochschule Kreuzberg – Wegweiser",
+          "lines": [
+            {
+              "id": "a2-p1.board.1",
+              "de": "EG: Anmeldung, Kasse, Cafeteria",
+              "en": "Ground floor: registration, payment desk, cafeteria"
+            },
+            {
+              "id": "a2-p1.board.2",
+              "de": "1. OG: Deutschkurse A1–A2, Computerraum",
+              "en": "1st floor: German courses A1–A2, computer room"
+            },
+            {
+              "id": "a2-p1.board.3",
+              "de": "2. OG: Deutschkurse B1–C1, Bibliothek",
+              "en": "2nd floor: German courses B1–C1, library"
+            },
+            {
+              "id": "a2-p1.board.4",
+              "de": "3. OG: Kochkurse, Yoga",
+              "en": "3rd floor: cookery courses, yoga"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen2.q1",
+          "q": "You want to pay for your course.",
+          "options": [
+            "EG",
+            "1. OG",
+            "2. OG"
+          ],
+          "answer": 0,
+          "why": "Die Kasse (payment desk) is in the EG."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen2.q2",
+          "q": "You want to borrow a book.",
+          "options": [
+            "1. OG",
+            "2. OG",
+            "3. OG"
+          ],
+          "answer": 1,
+          "why": "Die Bibliothek (library) is in the 2. OG."
+        }
+      ]
+    },
+    {
+      "id": "a2-p1.s.lesen3",
+      "type": "exercise",
+      "title": "An email from a neighbour",
+      "skill": "lesen",
+      "part": "Lesen Teil 3",
+      "intro": "Ben from upstairs writes to Priya. Read the email, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "email",
+          "who": "narrator",
+          "from": "Ben",
+          "to": "Priya Nair",
+          "subject": "Hoffest am Freitag",
+          "subjectEn": "Courtyard party on Friday",
+          "greeting": {
+            "id": "a2-p1.ben.greeting",
+            "de": "Hallo Priya,",
+            "en": "Hi Priya,"
+          },
+          "body": [
+            {
+              "id": "a2-p1.ben.1",
+              "de": "willkommen im Haus! Ich bin Ben aus dem 3. Stock.",
+              "en": "welcome to the building! I'm Ben from the 3rd floor."
+            },
+            {
+              "id": "a2-p1.ben.2",
+              "de": "Am Freitag machen wir ein Hoffest, weil der Sommer zu Ende geht. Jeder bringt etwas zu essen mit.",
+              "en": "On Friday we're having a courtyard party, because the summer is coming to an end. Everyone brings something to eat."
+            },
+            {
+              "id": "a2-p1.ben.3",
+              "de": "Hast du Lust? Wir fangen um 17 Uhr an. Wenn es regnet, feiern wir im Keller.",
+              "en": "Do you fancy it? We start at 5 pm. If it rains, we'll celebrate in the cellar."
+            }
+          ],
+          "closing": {
+            "id": "a2-p1.ben.closing",
+            "de": "Bis dann!",
+            "en": "See you then!"
+          },
+          "signature": "Ben"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen3.q1",
+          "q": "Warum gibt es ein Fest?",
+          "options": [
+            "Ben hat Geburtstag.",
+            "Der Sommer ist vorbei.",
+            "Priya ist neu."
+          ],
+          "answer": 1,
+          "why": "weil der Sommer zu Ende geht: the reason comes with weil."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen3.q2",
+          "q": "Wenn es regnet, ...",
+          "options": [
+            "fällt das Fest aus.",
+            "feiern alle im Keller.",
+            "beginnt das Fest später."
+          ],
+          "answer": 1,
+          "why": "Wenn es regnet, feiern wir im Keller."
+        }
+      ]
+    },
+    {
+      "id": "a2-p1.s.lesen4",
+      "type": "exercise",
+      "title": "Ads",
+      "skill": "lesen",
+      "part": "Lesen Teil 4",
+      "intro": "Read the four ads from the noticeboard. Which ad fits each person? One ad is not used.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Schwarzes Brett",
+          "headingEn": "Noticeboard",
+          "body": [
+            {
+              "id": "a2-p1.ads.a",
+              "de": "a) Internationaler Kochabend: jeden Freitag, jeder bringt ein Rezept aus seiner Heimat mit. Neue Gesichter willkommen!",
+              "en": "a) International cooking evening: every Friday, everyone brings a recipe from home. New faces welcome!"
+            },
+            {
+              "id": "a2-p1.ads.b",
+              "de": "b) Fotografie für Einsteiger: 6 Termine, samstags 10–13 Uhr, Kamera oder Handy reicht.",
+              "en": "b) Photography for beginners: 6 sessions, Saturdays 10 am–1 pm, a camera or phone is enough."
+            },
+            {
+              "id": "a2-p1.ads.c",
+              "de": "c) Badmintonverein Kreuzberg: Training Mo und Do 19–21 Uhr, alle Niveaus.",
+              "en": "c) Kreuzberg badminton club: training Mon and Thu 7–9 pm, all levels."
+            },
+            {
+              "id": "a2-p1.ads.d",
+              "de": "d) Profi-Fotostudio sucht erfahrene Fotografin für Hochzeiten.",
+              "en": "d) Professional photo studio is looking for an experienced photographer for weddings."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen4.q1",
+          "q": "Carlos sucht einen Sportverein, der abends trainiert.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "answer": 2,
+          "why": "c: the badminton club trains in the evening, 19 to 21 Uhr."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen4.q2",
+          "q": "Aylin möchte Leute kennenlernen und zusammen kochen.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "answer": 0,
+          "why": "a: the international cooking evening welcomes new faces."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.lesen4.q3",
+          "q": "Priya sucht einen Fotokurs für Anfänger.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "answer": 1,
+          "why": "b: Fotografie für Einsteiger. d is a job for an experienced photographer, not a course."
+        }
+      ]
+    },
+    {
+      "id": "a2-p1.s.schreiben1",
+      "type": "yourTurn",
+      "title": "A short message",
+      "skill": "schreiben",
+      "part": "Schreiben Teil 1",
+      "task": "You're meeting your classmate Carlos tomorrow before the course, but you'll be late. Write him a message (20 to 30 words).",
+      "points": [
+        "Say that you'll be late and why.",
+        "Say when you'll arrive.",
+        "Suggest where to meet."
+      ],
+      "words": [
+        "Hallo Carlos,",
+        "ich komme leider ... später, weil ...",
+        "Ich bin um ... da.",
+        "Treffen wir uns ...?",
+        "LG"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-p1.sms.1",
+              "who": "priya",
+              "mood": "neutral",
+              "time": "17:20",
+              "de": "Hallo Carlos, ich komme leider 15 Minuten später, weil meine U-Bahn Verspätung hat. Ich bin um 17:45 Uhr da. Treffen wir uns in der Cafeteria? LG Priya",
+              "en": "Hi Carlos, I'm afraid I'll be 15 minutes late, because my underground train is delayed. I'll be there at 5:45. Shall we meet in the cafeteria? Best, Priya"
+            }
+          ]
+        }
+      },
+      "tip": "One sentence for each point, in the order given. A reason with weil is the easiest way to cover the why."
+    },
+    {
+      "id": "a2-p1.s.schreiben2",
+      "type": "yourTurn",
+      "title": "An email",
+      "skill": "schreiben",
+      "part": "Schreiben Teil 2",
+      "task": "Your neighbour Frau Schulz has invited you for coffee on Sunday. Write to her (30 to 40 words).",
+      "points": [
+        "Thank her for the invitation.",
+        "Say you can't come on Sunday, and why.",
+        "Suggest another day."
+      ],
+      "words": [
+        "Liebe Frau Schulz,",
+        "vielen Dank für ...",
+        "Leider kann ich ... nicht kommen, weil ...",
+        "Haben Sie vielleicht am ... Zeit?",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "who": "priya",
+          "from": "Priya Nair",
+          "to": "Frau Schulz",
+          "subject": "Kaffee am Sonntag",
+          "subjectEn": "Coffee on Sunday",
+          "greeting": {
+            "id": "a2-p1.mail.greeting",
+            "de": "Liebe Frau Schulz,",
+            "en": "Dear Frau Schulz,"
+          },
+          "body": [
+            {
+              "id": "a2-p1.mail.1",
+              "de": "vielen Dank für Ihre Einladung zum Kaffee!",
+              "en": "thank you very much for your invitation for coffee!"
+            },
+            {
+              "id": "a2-p1.mail.2",
+              "de": "Leider kann ich am Sonntag nicht kommen, weil meine Freundin Geburtstag hat.",
+              "en": "Unfortunately I can't come on Sunday, because it's my friend's birthday."
+            },
+            {
+              "id": "a2-p1.mail.3",
+              "de": "Haben Sie vielleicht am Samstagnachmittag Zeit? Ich bringe einen Kuchen mit.",
+              "en": "Are you perhaps free on Saturday afternoon? I'll bring a cake."
+            }
+          ],
+          "closing": {
+            "id": "a2-p1.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "Frau Schulz always says Sie, so the whole email uses Sie and Ihre. Bringing a cake to coffee (Kaffee und Kuchen) is a German habit on weekend afternoons."
+    },
+    {
+      "id": "a2-p1.s.sprechen1",
+      "type": "yourTurn",
+      "title": "Questions about yourself",
+      "skill": "sprechen",
+      "part": "Sprechen Teil 1",
+      "task": "Choose four cards. Ask a question with each one, then answer it about yourself. With a partner, take turns.",
+      "points": [
+        "Geburtstag?",
+        "Wohnort?",
+        "Beruf?",
+        "Lieblingsessen?",
+        "Sprachen?",
+        "Wochenende?",
+        "Familie?",
+        "Hobby?"
+      ],
+      "words": [
+        "Wann hast du Geburtstag?",
+        "Wo wohnst du?",
+        "Was bist du von Beruf?",
+        "Was isst du am liebsten?",
+        "Welche Sprachen sprichst du?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Wann hast du Geburtstag? — Am 14. März.",
+            "en": "When is your birthday? — On 14 March."
+          },
+          {
+            "de": "Was bist du von Beruf? — Ich bin Softwaretesterin.",
+            "en": "What do you do for a living? — I'm a software tester."
+          },
+          {
+            "de": "Welche Sprachen sprichst du? — Marathi, Hindi, Englisch und ein bisschen Deutsch.",
+            "en": "Which languages do you speak? — Marathi, Hindi, English and a bit of German."
+          },
+          {
+            "de": "Was machst du am Wochenende? — Ich spiele Badminton, weil ich Sport brauche.",
+            "en": "What do you do at the weekend? — I play badminton, because I need exercise."
+          }
+        ]
+      },
+      "tip": "In Teil 1 the question matters as much as the answer: each card needs a real question with a verb."
+    },
+    {
+      "id": "a2-p1.s.sprechen2",
+      "type": "yourTurn",
+      "title": "Talk about yourself",
+      "skill": "sprechen",
+      "part": "Sprechen Teil 2",
+      "task": "Talk for about one minute about where you live, with a sentence or two for each point. The examiner then asks one or two questions.",
+      "points": [
+        "Wie viele Zimmer?",
+        "Mit wem wohnst du?",
+        "Was gefällt dir (nicht)?",
+        "Wie sind die Nachbarn?"
+      ],
+      "words": [
+        "Meine Wohnung hat ...",
+        "Ich wohne mit ... zusammen.",
+        "Mir gefällt ..., weil ...",
+        "Ich finde, dass ...",
+        "Meine Nachbarin ist ziemlich ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich wohne seit einem Monat in einer WG in Kreuzberg. Die Wohnung hat drei Zimmer.",
+            "en": "I've lived in a shared flat in Kreuzberg for a month. The flat has three rooms."
+          },
+          {
+            "de": "Ich wohne mit Jonas zusammen. Er ist total nett, aber ein bisschen chaotisch.",
+            "en": "I live with Jonas. He's really nice, but a bit chaotic."
+          },
+          {
+            "de": "Mir gefällt die Küche, weil sie groß ist. Aber ich finde, dass mein Zimmer ein bisschen klein ist.",
+            "en": "I like the kitchen, because it's big. But I think my room is a bit small."
+          },
+          {
+            "de": "Meine Nachbarin, Frau Schulz, ist sehr hilfsbereit und ziemlich neugierig.",
+            "en": "My neighbour, Frau Schulz, is very helpful and pretty nosy."
+          }
+        ]
+      },
+      "tip": "This is the whole module in one minute: seit, people with ziemlich and ein bisschen, an opinion with dass and a reason with weil."
+    },
+    {
+      "id": "a2-p1.s.sprechen3",
+      "type": "yourTurn",
+      "title": "Plan something together",
+      "skill": "sprechen",
+      "part": "Sprechen Teil 3",
+      "task": "You and a partner want to welcome a new colleague with breakfast on Wednesday. Find a time when you're both free. Partner A's diary: 8:00 joggen, 11:00 Meeting mit Stefan. Partner B's diary: 9:00 Zahnarzt, 12:00 Mittagessen mit Maya. Each partner looks only at their own diary.",
+      "points": [
+        "Suggest a time.",
+        "Say why you can't, with weil.",
+        "Suggest another time.",
+        "Agree."
+      ],
+      "words": [
+        "Wollen wir ...?",
+        "Hast du um ... Zeit?",
+        "Da kann ich leider nicht, weil ...",
+        "Und wie wäre es um ...?",
+        "Gut, abgemacht!"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "A: Wollen wir um neun Uhr frühstücken?",
+            "en": "A: Shall we have breakfast at nine?"
+          },
+          {
+            "de": "B: Da kann ich leider nicht, weil ich um neun zum Zahnarzt muss. Hast du um acht Zeit?",
+            "en": "B: I can't then, I'm afraid, because I have to go to the dentist at nine. Are you free at eight?"
+          },
+          {
+            "de": "A: Leider nicht, weil ich um acht joggen gehe. Und wie wäre es um zehn?",
+            "en": "A: I'm afraid not, because I go jogging at eight. And how about ten?"
+          },
+          {
+            "de": "B: Um zehn habe ich Zeit. Gut, abgemacht!",
+            "en": "B: I'm free at ten. Good, it's a deal!"
+          }
+        ]
+      },
+      "tip": "The only time free in both diaries is 10:00. In the exam it doesn't matter if you find it quickly: what counts is suggesting, saying no with a reason, and agreeing."
+    },
+    {
+      "id": "a2-p1.s.dialog",
+      "type": "quiz",
+      "title": "Dialogtraining",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p1.dialog.q1",
+          "q": "Herr Brandt: Priya, ___ wann lernen Sie Deutsch?",
+          "options": [
+            "seit",
+            "vor",
+            "für"
+          ],
+          "answer": 0,
+          "why": "seit.",
+          "explain": "Seit wann? asks how long something has been going on: still true now.",
+          "whyNot": [
+            "",
+            "vor asks how long ago a finished moment was: Vor wie vielen Jahren?",
+            "für is for a planned length."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.dialog.q2",
+          "q": "Priya: Seit einem Jahr. Ich lerne, ___ ich hier richtig leben möchte.",
+          "options": [
+            "weil",
+            "denn",
+            "dass"
+          ],
+          "answer": 0,
+          "why": "weil.",
+          "explain": "möchte is at the very end, so the word must be weil.",
+          "whyNot": [
+            "",
+            "After denn the verb would stay in slot 2: denn ich möchte hier richtig leben.",
+            "dass doesn't give a reason. It reports what someone thinks or says."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.dialog.q3",
+          "q": "Herr Brandt: Schön. Und wofür interessieren Sie ___?",
+          "options": [
+            "sich",
+            "Sie",
+            "Ihnen"
+          ],
+          "answer": 0,
+          "why": "sich.",
+          "explain": "sich interessieren für: with Sie, the reflexive pronoun is sich.",
+          "whyNot": [
+            "",
+            "Sie is already the subject. The reflexive pronoun for Sie is sich.",
+            "Ihnen is the dative. The reflexive pronoun here is sich."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.dialog.q4",
+          "q": "Priya: Für Fotografie. Ich finde, ___ Berlin sehr fotogen ist.",
+          "options": [
+            "dass",
+            "das",
+            "weil"
+          ],
+          "answer": 0,
+          "why": "dass.",
+          "explain": "Ich finde, dass ...: the verb ist goes to the end. You can't replace it with dieses, so it's dass.",
+          "whyNot": [
+            "",
+            "das is an article or means this thing. Here it joins two clauses: dass.",
+            "weil gives a reason. After Ich finde you report your opinion with dass."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p1.dialog.q5",
+          "q": "Herr Brandt: Da haben Sie recht. Ich fotografiere auch gern, ___ ich liebe alte Häuser.",
+          "options": [
+            "denn",
+            "weil",
+            "dass"
+          ],
+          "answer": 0,
+          "why": "denn.",
+          "explain": "liebe stays in slot 2 after ich, so the word must be denn.",
+          "whyNot": [
+            "",
+            "After weil the verb would go to the end: weil ich alte Häuser liebe.",
+            "dass would also send the verb to the end, and it doesn't give a reason."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "The Dialogtraining mixes this module's four big rules. Go back to the lesson for each one you missed: seit in Lesson 1, sich in Lesson 1, dass in Lesson 3, weil and denn in Lesson 4.",
+      "revisit": "a2-p1.s.dialog"
+    },
+    {
+      "min": 4,
+      "text": "You know this module's grammar. In the real exam, aim for at least 6 out of 10 in Hören and in Lesen. If you were below that here, redo the Hörübung and Lesen tasks in this module's lessons."
+    }
+  ],
+  "task": {
+    "text": "Write both exam texts again without looking at the models: the message to Carlos and the email to Frau Schulz. Count your words, tick off the three points in each, and check the verb after every weil and dass.",
+    "checklist": [
+      "Message: 20 to 30 words, three points",
+      "Email: 30 to 40 words, three points, Sie",
+      "The verb at the end after weil and dass"
+    ]
+  }
+}

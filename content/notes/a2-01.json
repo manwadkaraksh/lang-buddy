@@ -1,0 +1,41 @@
+{
+  "key": "a2-01",
+  "lessonId": "a2-01",
+  "title": "sich vorstellen, and seit, vor or für",
+  "topic": "Verbs",
+  "tags": [
+    "reflexive verbs",
+    "sich vorstellen",
+    "seit",
+    "vor",
+    "für",
+    "introducing yourself",
+    "jobs",
+    "exam writing"
+  ],
+  "rule": "Reflexive pronouns: mich, dich, sich, uns, euch, sich. Still true now: seit + present tense. A finished moment: vor + Perfekt. A planned length: für.",
+  "body": "| Person | sich vorstellen |\n| --- | --- |\n| ich | *stelle **mich** vor* |\n| du | *stellst **dich** vor* |\n| er / sie / es | *stellt **sich** vor* |\n| wir | *stellen **uns** vor* |\n| ihr | *stellt **euch** vor* |\n| sie / Sie | *stellen **sich** vor* |\n\nThe pronoun stays close to the verb; the prefix *vor* goes to the end. With a modal it stays in one piece (*Darf ich mich vorstellen?*). Reflexive verbs take *haben* in the Perfekt: *Ich habe mich vorgestellt.*\n\n**More reflexive verbs**: *sich anmelden* (register), *sich beeilen* (hurry), *sich treffen* (meet up), *sich interessieren für* (be interested in), *sich freuen auf* (look forward to) and *über* (be pleased about).\n\n**seit, vor or für**\n\n- ***seit*** + dative, present tense: started in the past, still true. *Ich wohne **seit** zwei Woche**n** hier.*\n- ***vor*** + dative, Perfekt: one finished moment. *Ich bin **vor** zwei Wochen gekommen.*\n- ***für*** + accusative: a planned length. *Ich fahre **für** eine Woche nach Pune.*\n\n**Jobs**: no article after *sein*: *Ich bin **Koch**.* Women's titles add *-in*: *die Testerin, die Köchin*. A *Chef* is the boss, not a cook.\n\n**For the exam** (A2 Schreiben, Teil 2)\n\n- You write an **email** of **30 to 40 words**, often to someone you don't know well yet.\n- Cover the **three points** in order, one or two sentences each.\n- Greeting with a comma (*Liebe Mia,*), then start with a small letter. End with *Viele Grüße* and your name.\n- An introduction is a good start: *ich heiße ... und wohne seit ... in ...*",
+  "examples": [
+    {
+      "german": "Darf ich mich kurz vorstellen?",
+      "english": "May I briefly introduce myself?"
+    },
+    {
+      "german": "Heute stellen wir uns vor.",
+      "english": "Today we're introducing ourselves."
+    },
+    {
+      "german": "Ich wohne seit zwei Wochen in Berlin.",
+      "english": "I've been living in Berlin for two weeks."
+    },
+    {
+      "german": "Ich bin vor zwei Jahren nach Deutschland gekommen.",
+      "english": "I came to Germany two years ago."
+    },
+    {
+      "german": "Ich interessiere mich für Fotografie.",
+      "english": "I'm interested in photography."
+    }
+  ],
+  "exceptions": "Never the Perfekt with seit if it's still true: Ich habe seit zwei Jahren hier gewohnt sounds as if you've moved out. In Stell dir vor! (imagine) the pronoun is dative: mir, dir. For er, sie and Sie it is still sich."
+}

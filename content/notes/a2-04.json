@@ -1,0 +1,40 @@
+{
+  "key": "a2-04",
+  "lessonId": "a2-04",
+  "title": "weil, da and denn: giving reasons",
+  "topic": "Word order",
+  "tags": [
+    "weil",
+    "da",
+    "denn",
+    "reasons",
+    "ADUSO",
+    "verb at the end",
+    "exam writing"
+  ],
+  "rule": "weil and da send the conjugated verb to the end; denn keeps normal word order. Only weil can answer Warum? on its own, and denn never starts a sentence.",
+  "body": "| | weil | da | denn |\n| --- | --- | --- | --- |\n| Verb | at the end | at the end | slot 2 |\n| Starts the sentence? | yes | yes, often | no |\n| Answers *Warum?* alone? | yes | no | no |\n| Feel | everyday | formal, emails | a bit written |\n\n- ***weil***: *Ich lerne Deutsch, weil ich hier **lebe**.* Same rules as *dass*: *arbeiten **muss**, geschlafen **habe**, **anfängt***.\n- **weil first**: verb, comma, verb: *Weil es regnet, **bleibe** ich zu Hause.*\n- ***da***: a reason the reader already knows, usually first: *Da Sie neu im Haus sind, habe ich Ihnen eine Liste geschrieben.*\n- ***denn***: slot 0, nothing moves: *..., denn ich **will** hier leben.*\n\n**ADUSO**: *aber, denn, und, sondern, oder* never change the word order.\n\n**For the exam** (A2 Schreiben, Teil 2)\n\n- An **email** of **30 to 40 words**. Can't come? *Leider kann ich ... nicht kommen, weil ...*\n- To a teacher: *Lieber Herr ... / Liebe Frau ...*, *Sie*, your full name at the end.\n- Write the verb at the end after *weil*. Spoken *weil, ich bin ...* counts as a mistake in the exam.",
+  "examples": [
+    {
+      "german": "Ich bin nach Berlin gekommen, weil ich in Europa arbeiten möchte.",
+      "english": "I came to Berlin because I want to work in Europe."
+    },
+    {
+      "german": "Weil ich Hunger habe, bestelle ich eine Pizza.",
+      "english": "Because I'm hungry, I'm ordering a pizza."
+    },
+    {
+      "german": "Da ich krank bin, kann ich heute leider nicht kommen.",
+      "english": "As I'm ill, I'm afraid I can't come today."
+    },
+    {
+      "german": "Ich lerne Deutsch, denn ich will hier richtig leben.",
+      "english": "I'm learning German, because I want to really live here."
+    },
+    {
+      "german": "Warum bist du so müde? — Weil ich schlecht geschlafen habe.",
+      "english": "Why are you so tired? — Because I slept badly."
+    }
+  ],
+  "exceptions": "Spoken German often says weil with the verb in slot 2 (weil, ich bin total platt): understand it, don't write it. Because of + noun is wegen, not weil (Module 3). denn in questions (Was machst du denn?) is a flavour word, not a reason."
+}

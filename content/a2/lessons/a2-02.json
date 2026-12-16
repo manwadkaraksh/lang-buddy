@@ -1,0 +1,1774 @@
+{
+  "id": "a2-02",
+  "number": "2",
+  "module": "a2-m1",
+  "title": "Nice, nosy and a little bit chaotic",
+  "goal": "Describe what people are like, with the right adjective, its opposite and a word like ziemlich or ein bisschen to set the volume.",
+  "minutes": 30,
+  "story": {
+    "previously": "At the Volkshochschule, Priya introduced herself and met Carlos and Aylin.",
+    "teaser": "On Monday, Priya's first day at the office begins."
+  },
+  "words": [
+    {
+      "id": "w.lustig",
+      "de": "lustig",
+      "en": "funny",
+      "pos": "adj"
+    },
+    {
+      "id": "w.chaotisch",
+      "de": "chaotisch",
+      "en": "chaotic",
+      "pos": "adj"
+    },
+    {
+      "id": "w.ordentlich",
+      "de": "ordentlich",
+      "en": "tidy, organised",
+      "pos": "adj"
+    },
+    {
+      "id": "w.hoeflich",
+      "de": "höflich",
+      "en": "polite",
+      "pos": "adj"
+    },
+    {
+      "id": "w.hilfsbereit",
+      "de": "hilfsbereit",
+      "en": "helpful",
+      "pos": "adj"
+    },
+    {
+      "id": "w.neugierig",
+      "de": "neugierig",
+      "en": "curious, nosy",
+      "pos": "adj"
+    },
+    {
+      "id": "w.streng",
+      "de": "streng",
+      "en": "strict",
+      "pos": "adj"
+    },
+    {
+      "id": "w.sympathisch",
+      "de": "sympathisch",
+      "en": "likeable",
+      "pos": "adj"
+    },
+    {
+      "id": "w.mutig",
+      "de": "mutig",
+      "en": "brave",
+      "pos": "adj"
+    },
+    {
+      "id": "w.brav",
+      "de": "brav",
+      "en": "well-behaved (children, dogs)",
+      "pos": "adj"
+    },
+    {
+      "id": "w.ziemlich",
+      "de": "ziemlich",
+      "en": "quite, pretty",
+      "pos": "adv"
+    },
+    {
+      "id": "w.ein-bisschen",
+      "de": "ein bisschen",
+      "en": "a bit",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.geduldig",
+      "de": "geduldig",
+      "en": "patient",
+      "pos": "adj"
+    },
+    {
+      "id": "w.puenktlich",
+      "de": "pünktlich",
+      "en": "punctual, on time",
+      "pos": "adj"
+    },
+    {
+      "id": "w.wirken",
+      "de": "wirken",
+      "en": "to seem, to come across as",
+      "pos": "verb",
+      "thirdPerson": "wirkt"
+    },
+    {
+      "id": "w.mir-ist-langweilig",
+      "de": "Mir ist langweilig.",
+      "en": "I'm bored.",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-02.s.cast",
+      "type": "cast",
+      "title": "Meet Amma"
+    },
+    {
+      "id": "a2-02.s.scene",
+      "type": "dialogue",
+      "title": "Sunday call to Pune",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for the little words before each adjective: total, ziemlich, ein bisschen.",
+      "moments": [
+        {
+          "id": "a2-02.scene.m1",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "Priya's room · Sunday morning, early afternoon in Pune",
+          "lines": [
+            {
+              "id": "a2-02.scene.m1.1",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Hallo, Priya! Ich übe Deutsch! Erzähl! Wie ist Jonas? Ist er nett?",
+              "en": "Hello, Priya! I'm practising German! Tell me! What's Jonas like? Is he nice?",
+              "stage": "(on the laptop screen)"
+            },
+            {
+              "id": "a2-02.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ja, er ist total nett und ziemlich lustig. Aber er ist auch ein bisschen chaotisch. Die Küche ... na ja.",
+              "en": "Yes, he's really nice and pretty funny. But he's also a bit chaotic. The kitchen ... well."
+            },
+            {
+              "id": "a2-02.scene.m1.3",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Chaotisch? Wie du früher!",
+              "en": "Chaotic? Like you used to be!"
+            },
+            {
+              "id": "a2-02.scene.m1.4",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Amma! Ich bin jetzt sehr ordentlich. Und die Nachbarin, Frau Schulz, ist sehr höflich und hilfsbereit.",
+              "en": "Amma! I'm very tidy now. And the neighbour, Frau Schulz, is very polite and helpful."
+            },
+            {
+              "id": "a2-02.scene.m1.5",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Aber sie ist auch ein bisschen neugierlich. Sie weiß alles über das Haus.",
+              "en": "But she's also a bit nosy. She knows everything about the building.",
+              "mistake": true
+            },
+            {
+              "id": "a2-02.scene.m1.6",
+              "who": "amma",
+              "mood": "confused",
+              "de": "Neugier... was? Moment. Mein Wörterbuch sagt: neugierig.",
+              "en": "Nosy ... what? Hang on. My dictionary says: neugierig.",
+              "stage": "(types on her phone)"
+            }
+          ],
+          "collects": [
+            "w.lustig",
+            "w.chaotisch",
+            "w.ordentlich",
+            "w.hoeflich",
+            "w.hilfsbereit",
+            "w.neugierig",
+            "w.ziemlich",
+            "w.ein-bisschen"
+          ]
+        },
+        {
+          "id": "a2-02.scene.m2",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "Still on the call",
+          "lines": [
+            {
+              "id": "a2-02.scene.m2.1",
+              "who": "amma",
+              "mood": "neutral",
+              "de": "Und dein Team? Hast du sie schon kennengelernt?",
+              "en": "And your team? Have you met them yet?"
+            },
+            {
+              "id": "a2-02.scene.m2.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Nur im Videocall. Stefan, mein Teamleiter, ist sehr direkt. Lena ist total organisiert und ziemlich streng. Und Maya ist super sympathisch.",
+              "en": "Only on a video call. Stefan, my team lead, is very direct. Lena is really organised and quite strict. And Maya is really likeable."
+            },
+            {
+              "id": "a2-02.scene.m2.3",
+              "who": "amma",
+              "mood": "confused",
+              "de": "Sympathisch? Hat sie Mitleid mit dir?",
+              "en": "Sympathisch? Does she feel sorry for you?"
+            },
+            {
+              "id": "a2-02.scene.m2.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Nein! Sympathisch heißt: Ich mag sie sofort. Sie ist nett und offen.",
+              "en": "No! Sympathisch means: I like her straight away. She's nice and open."
+            },
+            {
+              "id": "a2-02.scene.m2.5",
+              "who": "amma",
+              "mood": "neutral",
+              "de": "Und du? Bist du nervös? Morgen ist dein erster Tag.",
+              "en": "And you? Are you nervous? Tomorrow is your first day."
+            },
+            {
+              "id": "a2-02.scene.m2.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ein bisschen. Aber ich bin brav!",
+              "en": "A bit. But I'm brave!",
+              "mistake": true
+            },
+            {
+              "id": "a2-02.scene.m2.7",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Brav? Brav sind Kinder und Hunde!",
+              "en": "Brav? Children and dogs are brav (well-behaved)!",
+              "stage": "(laughing)"
+            },
+            {
+              "id": "a2-02.scene.m2.8",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Oh nein. Ich meine: Ich bin mutig!",
+              "en": "Oh no. I mean: I'm brave!"
+            }
+          ],
+          "collects": [
+            "w.streng",
+            "w.sympathisch",
+            "w.brav",
+            "w.mutig"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-02.s.hoeren",
+      "type": "exercise",
+      "title": "Who is who?",
+      "skill": "hoeren",
+      "part": "Teil 2",
+      "intro": "Priya tells Maya about the people in her course. People rarely say the adjective itself: you hear a description and pick the word that fits. Think: what kind of person does that? Read the questions, then listen without reading.",
+      "source": {
+        "kind": "listen",
+        "place": "On the phone, Monday evening",
+        "lines": [
+          {
+            "id": "a2-02.hoeren.1",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Wie ist dein Lehrer?",
+            "en": "What's your teacher like?"
+          },
+          {
+            "id": "a2-02.hoeren.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Herr Brandt? Total nett. Er erklärt alles dreimal und wird nie sauer.",
+            "en": "Herr Brandt? Really nice. He explains everything three times and never gets cross."
+          },
+          {
+            "id": "a2-02.hoeren.3",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Und die anderen?",
+            "en": "And the others?"
+          },
+          {
+            "id": "a2-02.hoeren.4",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Carlos ist super. Er macht die ganze Zeit Witze, wir lachen viel.",
+            "en": "Carlos is great. He makes jokes the whole time, we laugh a lot."
+          },
+          {
+            "id": "a2-02.hoeren.5",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Aylin redet nicht so viel, aber sie hilft allen, wenn sie etwas nicht verstehen.",
+            "en": "Aylin doesn't talk that much, but she helps everyone when they don't understand something."
+          },
+          {
+            "id": "a2-02.hoeren.6",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Und neben mir sitzt ein Mann aus Polen. Der war heute zwanzig Minuten zu spät. Zum dritten Mal!",
+            "en": "And next to me sits a man from Poland. He was twenty minutes late today. For the third time!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-02.hoeren.q1",
+          "q": "Herr Brandt ist ...",
+          "options": [
+            "geduldig (patient)",
+            "streng (strict)",
+            "schüchtern (shy)"
+          ],
+          "answer": 0,
+          "why": "Er erklärt alles dreimal und wird nie sauer: he explains three times and never gets cross. That's patient."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.hoeren.q2",
+          "q": "Carlos ist ...",
+          "options": [
+            "unpünktlich (never on time)",
+            "lustig (funny)",
+            "ruhig (quiet)"
+          ],
+          "answer": 1,
+          "why": "Er macht die ganze Zeit Witze: he jokes all the time."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.hoeren.q3",
+          "q": "Aylin ist ...",
+          "options": [
+            "ruhig und hilfsbereit (quiet and helpful)",
+            "laut (loud)",
+            "streng (strict)"
+          ],
+          "answer": 0,
+          "why": "She doesn't talk much (ruhig), but she helps everyone (hilfsbereit)."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.hoeren.q4",
+          "q": "The man next to Priya ist ...",
+          "options": [
+            "lustig (funny)",
+            "geduldig (patient)",
+            "unpünktlich (never on time)"
+          ],
+          "answer": 2,
+          "why": "Zwanzig Minuten zu spät, zum dritten Mal: he is never on time."
+        }
+      ]
+    },
+    {
+      "id": "a2-02.s.sein",
+      "type": "explore",
+      "title": "sein + adjective: no ending",
+      "intro": "When an adjective comes after sein (or werden, bleiben, wirken), it never changes. Masculine, feminine or plural: always the plain form. Tap each pattern.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-02.sein.plain",
+            "label": "After sein, no ending",
+            "de": "Jonas ist lustig. Frau Schulz ist höflich. Die Kollegen sind nett.",
+            "detail": "lustig, höflich, nett: the same form for him, her and them.",
+            "listen": true
+          },
+          {
+            "id": "a2-02.sein.ask",
+            "label": "Asking what someone is like",
+            "de": "Wie ist Jonas so?",
+            "detail": "so makes the question friendlier and more open: What's Jonas like?",
+            "listen": true
+          },
+          {
+            "id": "a2-02.sein.finden",
+            "label": "finden: your opinion of someone",
+            "de": "Wie findest du Stefan? — Ich finde ihn sehr direkt.",
+            "detail": "After finden the person is the direct object: ihn (Stefan), sie (Lena), sie (the colleagues). The adjective still has no ending.",
+            "listen": true
+          },
+          {
+            "id": "a2-02.sein.wirken",
+            "label": "wirken: how someone comes across",
+            "de": "Sie wirkt streng, aber sie ist eigentlich nett.",
+            "detail": "wirken is your first impression. eigentlich (actually) gives the real story.",
+            "listen": true
+          },
+          {
+            "id": "a2-02.sein.haben",
+            "label": "haben + a noun",
+            "de": "Er hat viel Humor. Sie hat viel Geduld.",
+            "detail": "Some traits are easier with a noun: He has a lot of humour. She has a lot of patience.",
+            "listen": true
+          }
+        ]
+      },
+      "fact": "Adjectives before a noun do take endings: ein netter Mann, eine nette Frau. That's the big topic of Module 2. For now, keep the adjective after the verb and you're always right."
+    },
+    {
+      "id": "a2-02.s.sein-practice",
+      "type": "practice",
+      "title": "No ending after sein",
+      "rule": "After sein, werden, bleiben and wirken the adjective has no ending. After finden, the person is the direct object: ihn, sie.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-02.sein.q1",
+          "q": "Frau Schulz ist sehr ___.",
+          "options": [
+            "hilfsbereit",
+            "hilfsbereite",
+            "hilfsbereiter"
+          ],
+          "answer": 0,
+          "why": "After ist the adjective has no ending.",
+          "whyNot": [
+            "",
+            "An ending only comes before a noun: eine hilfsbereite Nachbarin.",
+            "An ending only comes before a noun: ein hilfsbereiter Nachbar."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.sein.q2",
+          "q": "Wie findest du Stefan? — Ich finde ___ sehr direkt.",
+          "options": [
+            "ihn",
+            "er",
+            "ihm"
+          ],
+          "answer": 0,
+          "why": "After finden, Stefan is the direct object: ihn.",
+          "whyNot": [
+            "",
+            "er is the subject form. The subject here is ich.",
+            "ihm is the dative. finden takes the accusative."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.sein.q3",
+          "q": "Die Kollegen sind ___.",
+          "options": [
+            "nett",
+            "nette",
+            "netten"
+          ],
+          "answer": 0,
+          "why": "After sind, no ending, even in the plural.",
+          "whyNot": [
+            "",
+            "An ending only comes before a noun: die netten Kollegen.",
+            "An ending only comes before a noun."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-02.sein.q4",
+          "q": "Wie findest du Lena? — Ich finde ___ ziemlich streng.",
+          "accept": [
+            "sie"
+          ],
+          "why": "Lena is she: sie, which is the same in the accusative."
+        },
+        {
+          "kind": "order",
+          "id": "a2-02.sein.q5",
+          "q": "Put in order: She seems strict, but she's actually nice.",
+          "tokens": [
+            "aber sie ist eigentlich nett.",
+            "streng,",
+            "Sie",
+            "wirkt"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "why": "Sie wirkt streng, aber sie ist eigentlich nett."
+        }
+      ]
+    },
+    {
+      "id": "a2-02.s.pairs",
+      "type": "explore",
+      "title": "Traits in pairs",
+      "intro": "Learn traits in pairs of opposites. You store two words for the price of one, and you always have a polite opposite ready.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Positive",
+          "Opposite",
+          "English"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "fleißig",
+            "faul",
+            "hard-working / lazy"
+          ],
+          [
+            "ruhig",
+            "laut",
+            "quiet, calm / loud"
+          ],
+          [
+            "offen",
+            "schüchtern",
+            "open, outgoing / shy"
+          ],
+          [
+            "großzügig",
+            "geizig",
+            "generous / stingy"
+          ],
+          [
+            "entspannt",
+            "gestresst",
+            "relaxed / stressed"
+          ],
+          [
+            "lustig",
+            "ernst",
+            "funny / serious"
+          ],
+          [
+            "mutig",
+            "ängstlich",
+            "brave / timid"
+          ],
+          [
+            "ordentlich",
+            "chaotisch",
+            "tidy / chaotic"
+          ],
+          [
+            "höflich",
+            "unhöflich",
+            "polite / rude"
+          ],
+          [
+            "pünktlich",
+            "unpünktlich",
+            "punctual / never on time"
+          ]
+        ]
+      },
+      "fact": "un- flips many adjectives, like English un-: freundlich, unfreundlich; geduldig, ungeduldig; zuverlässig, unzuverlässig (unreliable). But not all of them: nett, lustig, faul and mutig have no un- form. If you're unsure, use nicht so: Er ist nicht so nett. That is always correct, and often more polite."
+    },
+    {
+      "id": "a2-02.s.pairs-practice",
+      "type": "practice",
+      "title": "Opposites and un-",
+      "rule": "Learn traits in pairs. un- flips many adjectives (höflich, unhöflich), but not all: fleißig and faul are a pair to learn.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-02.pairs.q1",
+          "q": "Make the opposite with un-: höflich",
+          "accept": [
+            "unhöflich"
+          ],
+          "why": "unhöflich: rude. höflich is one of the many -lich adjectives that take un-."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.pairs.q2",
+          "q": "The opposite of fleißig is ...",
+          "options": [
+            "faul",
+            "unfleißig",
+            "ruhig"
+          ],
+          "answer": 0,
+          "why": "fleißig and faul are a pair: hard-working and lazy.",
+          "whyNot": [
+            "",
+            "unfleißig doesn't exist. This pair has to be learned.",
+            "ruhig means quiet. Its opposite is laut."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.pairs.q3",
+          "q": "Carlos ist nie gestresst. Er ist immer ___.",
+          "options": [
+            "entspannt",
+            "ernst",
+            "geizig"
+          ],
+          "answer": 0,
+          "why": "entspannt (relaxed) is the opposite of gestresst.",
+          "whyNot": [
+            "",
+            "ernst (serious) is the opposite of lustig.",
+            "geizig (stingy) is the opposite of großzügig."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.pairs.q4",
+          "q": "Which word does NOT exist?",
+          "options": [
+            "unnett",
+            "ungeduldig",
+            "unpünktlich"
+          ],
+          "answer": 0,
+          "why": "nett has no un- form. Say nicht so nett instead.",
+          "whyNot": [
+            "",
+            "ungeduldig (impatient) is a real word.",
+            "unpünktlich (never on time) is a real word."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-02.pairs.q5",
+          "q": "Say it politely with nicht so: Er ist unordentlich.",
+          "accept": [
+            "Er ist nicht so ordentlich."
+          ],
+          "why": "Er ist nicht so ordentlich: the same idea, but kinder."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.pairs.q6",
+          "q": "Aylin redet nicht viel. Sie ist eher ___.",
+          "options": [
+            "ruhig",
+            "laut",
+            "offen"
+          ],
+          "answer": 0,
+          "why": "Someone who doesn't talk much is ruhig. eher means rather.",
+          "whyNot": [
+            "",
+            "laut (loud) is the opposite.",
+            "offen means outgoing, the opposite of shy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-02.s.detective",
+      "type": "explore",
+      "title": "Word detective: -ig, -lich, -isch, -los",
+      "intro": "Many trait adjectives are a noun plus an ending. If you know the noun, you can often guess the adjective, and spell it right.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Ending",
+          "Noun",
+          "Adjective",
+          "English"
+        ],
+        "deColumns": [
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "-ig",
+            "die Geduld, der Mut, die Neugier",
+            "geduldig, mutig, neugierig",
+            "patient, brave, curious"
+          ],
+          [
+            "-lich",
+            "der Freund, die Ordnung, das Herz",
+            "freundlich, ordentlich, herzlich",
+            "friendly, tidy, warm-hearted"
+          ],
+          [
+            "-isch",
+            "das Chaos, der Optimist, die Sympathie",
+            "chaotisch, optimistisch, sympathisch",
+            "chaotic, optimistic, likeable"
+          ],
+          [
+            "-los",
+            "der Humor, die Hilfe, die Sorge",
+            "humorlos, hilflos, sorglos",
+            "humourless, helpless, carefree"
+          ]
+        ]
+      },
+      "fact": "-isch loves foreign words: English -ic often becomes -isch (chaotic, chaotisch; typical, typisch). -los means without, like English -less. And -ig sounds like -ich in northern Germany, which is why Priya wrote neugierlich. Find the noun inside (die Neugier) and you know it's -ig."
+    },
+    {
+      "id": "a2-02.s.detective-practice",
+      "type": "practice",
+      "title": "Noun to adjective",
+      "rule": "Noun + -ig, -lich, -isch or -los. -ig sounds like -ich, but it's written with g: find the noun inside.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-02.detective.q1",
+          "q": "Make an adjective: der Mut",
+          "accept": [
+            "mutig"
+          ],
+          "why": "mutig: brave. Native German nouns often take -ig."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-02.detective.q2",
+          "q": "Make an adjective: das Chaos",
+          "accept": [
+            "chaotisch"
+          ],
+          "why": "chaotisch. Foreign nouns like Chaos often take -isch."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.detective.q3",
+          "q": "Frau Schulz ist sehr ___.",
+          "options": [
+            "neugierig",
+            "neugierlich",
+            "neugierisch"
+          ],
+          "answer": 0,
+          "why": "The noun is die Neugier, so -ig, even though it sounds like -ich.",
+          "whyNot": [
+            "",
+            "This was Priya's slip. It sounds right, but the ending is -ig.",
+            "-isch is mostly for foreign words. Neugier is German."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.detective.q4",
+          "q": "Ein Mensch ohne Humor ist ___.",
+          "options": [
+            "humorlos",
+            "humorig",
+            "humorlich"
+          ],
+          "answer": 0,
+          "why": "-los means without: humorlos, humourless.",
+          "whyNot": [
+            "",
+            "There is no humorig. Without humour is -los.",
+            "There is no humorlich. Without humour is -los."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.detective.q5",
+          "q": "Herr Öztürk kennt alle Leute im Kiez. Er ist total ___. (das Herz)",
+          "options": [
+            "herzlich",
+            "herzig",
+            "herzisch"
+          ],
+          "answer": 0,
+          "why": "das Herz + -lich: herzlich, warm-hearted.",
+          "whyNot": [
+            "",
+            "herzig exists, but it means cute, for small children.",
+            "There is no herzisch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-02.s.volume",
+      "type": "explore",
+      "title": "Set the volume: ziemlich, ein bisschen, total",
+      "intro": "Jonas ist chaotisch sounds like a complaint. Germans soften or sharpen with small words in front of the adjective, and the choice changes the whole message.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Strength",
+          "Word",
+          "Example"
+        ],
+        "deColumns": [
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "not at all",
+            "gar nicht, überhaupt nicht",
+            "Er ist gar nicht streng."
+          ],
+          [
+            "low, polite",
+            "nicht so",
+            "Sie ist nicht so pünktlich."
+          ],
+          [
+            "a little",
+            "ein bisschen, etwas",
+            "Jonas ist ein bisschen chaotisch."
+          ],
+          [
+            "quite, pretty",
+            "ziemlich",
+            "Lena ist ziemlich streng."
+          ],
+          [
+            "very",
+            "sehr, wirklich",
+            "Frau Schulz ist sehr hilfsbereit."
+          ],
+          [
+            "really (casual)",
+            "total, echt, super",
+            "Maya ist total sympathisch."
+          ],
+          [
+            "too",
+            "zu",
+            "Stefan ist manchmal zu direkt."
+          ]
+        ]
+      },
+      "fact": "ein bisschen usually goes with negative traits: Er ist ein bisschen faul is gentle criticism, but Sie ist ein bisschen nett sounds as if you can't find anything good to say. ziemlich gut (pretty good) is a real compliment in German."
+    },
+    {
+      "id": "a2-02.s.think",
+      "type": "walkthrough",
+      "title": "Build: Jonas ist total nett, aber ein bisschen chaotisch",
+      "goal": "Jonas is really nice, but a bit chaotic.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-02.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "j",
+                "text": "Jonas",
+                "at": [
+                  30,
+                  110
+                ],
+                "size": 34,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "i",
+                "text": "ist",
+                "at": {
+                  "after": "j",
+                  "gap": 12
+                },
+                "size": 34,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "i",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-02.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "t",
+                "text": "total",
+                "at": {
+                  "after": "i",
+                  "gap": 12
+                },
+                "size": 34,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "n",
+                "text": "nett,",
+                "at": {
+                  "after": "t",
+                  "gap": 28
+                },
+                "size": 34,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "loud",
+                "text": "strong",
+                "at": {
+                  "below": "t",
+                  "gap": 10
+                },
+                "size": 22,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-02.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "aber",
+                "at": [
+                  30,
+                  230
+                ],
+                "size": 34,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "circle",
+                "target": "a"
+              }
+            ]
+          },
+          {
+            "at": "a2-02.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "ein bisschen",
+                "at": {
+                  "after": "a",
+                  "gap": 28
+                },
+                "size": 34,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "c",
+                "text": "chaotisch.",
+                "at": {
+                  "after": "b",
+                  "gap": 28
+                },
+                "size": 34,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "soft",
+                "text": "softer",
+                "at": {
+                  "below": "b",
+                  "gap": 10
+                },
+                "size": 22,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-02.think.5",
+            "draw": [
+              {
+                "do": "circle",
+                "target": "n"
+              },
+              {
+                "do": "circle",
+                "target": "c"
+              },
+              {
+                "do": "write",
+                "id": "rule",
+                "text": "after ist: no ending",
+                "at": [
+                  30,
+                  340
+                ],
+                "size": 26,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-02.think.1",
+          "ask": "Who are you describing, and which verb links him to the adjective?",
+          "answer": "Jonas ist ...",
+          "why": "sein links a person to a trait: Jonas ist nett.",
+          "build": "**Jonas ist**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-02.think.2",
+          "prompt": "Start with the good news, loud and clear. Which fits best?",
+          "options": [
+            "total nett",
+            "ein bisschen nett",
+            "nicht so nett"
+          ],
+          "answer": 0,
+          "explain": "total turns the volume up: really nice. Start with the positive, then add the criticism.",
+          "whyNot": [
+            "",
+            "ein bisschen with a positive trait sounds as if you can't find anything good to say.",
+            "nicht so nett is a criticism. Here you want the good news first."
+          ],
+          "build": "Jonas ist **total nett**,"
+        },
+        {
+          "kind": "step",
+          "id": "a2-02.think.3",
+          "ask": "How do you add a criticism?",
+          "answer": "With aber: Jonas ist total nett, aber ...",
+          "why": "Positive, aber, softened negative: the German way to criticise politely.",
+          "build": "Jonas ist total nett, **aber**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-02.think.4",
+          "prompt": "Now the kitchen. Which sounds fair, not harsh?",
+          "options": [
+            "ein bisschen chaotisch",
+            "total chaotisch",
+            "sehr chaotisch"
+          ],
+          "answer": 0,
+          "explain": "ein bisschen softens a negative trait. It's a gentle criticism, and Jonas would laugh.",
+          "whyNot": [
+            "",
+            "total chaotisch is a strong complaint. Fine with friends, but not the polite version.",
+            "sehr chaotisch is a strong complaint too."
+          ],
+          "build": "Jonas ist total nett, aber **ein bisschen chaotisch**."
+        },
+        {
+          "kind": "step",
+          "id": "a2-02.think.5",
+          "ask": "Why do nett and chaotisch have no ending?",
+          "answer": "They come after ist.",
+          "why": "After sein the adjective never changes. Before a noun it would: ein chaotischer Mitbewohner (Module 2)."
+        }
+      ],
+      "finish": {
+        "de": "Jonas ist total nett, aber ein bisschen chaotisch.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-02.s.volume-practice",
+      "type": "practice",
+      "title": "Turn the volume up or down",
+      "rule": "ein bisschen softens a negative trait; ziemlich is clear but fair; total and super are strong and casual; nicht so is the polite way to criticise.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-02.volume.q1",
+          "q": "You want to be kind about a colleague who is often late. Er ist ...",
+          "options": [
+            "nicht so pünktlich.",
+            "total unpünktlich.",
+            "ein bisschen pünktlich."
+          ],
+          "answer": 0,
+          "why": "nicht so is the polite way to criticise.",
+          "whyNot": [
+            "",
+            "total unpünktlich is a strong complaint.",
+            "ein bisschen with a positive trait sounds odd: you can't find anything good to say."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.volume.q2",
+          "q": "Which is a real compliment?",
+          "options": [
+            "Das Essen ist ziemlich gut.",
+            "Das Essen ist ein bisschen gut.",
+            "Das Essen ist nicht so gut."
+          ],
+          "answer": 0,
+          "why": "ziemlich gut means pretty good: a real compliment in German.",
+          "whyNot": [
+            "",
+            "ein bisschen goes with negative traits. With gut it sounds like faint praise.",
+            "nicht so gut means not that good."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-02.volume.q3",
+          "q": "Translate: Jonas is pretty funny, but a bit chaotic.",
+          "accept": [
+            "Jonas ist ziemlich lustig, aber ein bisschen chaotisch."
+          ],
+          "why": "Jonas ist ziemlich lustig, aber ein bisschen chaotisch. No endings after ist."
+        },
+        {
+          "kind": "order",
+          "id": "a2-02.volume.q4",
+          "q": "Put in order: He isn't strict at all.",
+          "tokens": [
+            "streng.",
+            "gar nicht",
+            "Er",
+            "ist"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "why": "Er ist gar nicht streng: gar nicht in front of the adjective."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.volume.q5",
+          "q": "Stefan says what he thinks, sometimes more than people like. Stefan ist manchmal ___ direkt.",
+          "options": [
+            "zu",
+            "gar nicht",
+            "nicht so"
+          ],
+          "answer": 0,
+          "why": "zu means too: more than is good.",
+          "whyNot": [
+            "",
+            "gar nicht would mean he is not direct at all.",
+            "nicht so would mean he is not very direct."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.volume.q6",
+          "q": "Maya says, casually: Lena ist ___ organisiert!",
+          "options": [
+            "total",
+            "etwas",
+            "nicht so"
+          ],
+          "answer": 0,
+          "why": "total is strong and casual: really organised.",
+          "whyNot": [
+            "",
+            "etwas means a little. That doesn't match the exclamation.",
+            "nicht so would be a criticism."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-02.s.cards",
+      "type": "flipCards",
+      "title": "False friends and handy phrases",
+      "prompt": "Say each word or phrase out loud. Guess what it means, then flip the card. Some of these look like English but mean something else.",
+      "cards": [
+        {
+          "id": "a2-02.card.1",
+          "de": "sympathisch",
+          "back": "Likeable: someone you warm to at once. Not sympathetic (that's verständnisvoll).",
+          "wordId": "w.sympathisch"
+        },
+        {
+          "id": "a2-02.card.2",
+          "de": "brav",
+          "back": "Well-behaved, for children and dogs. Brave is mutig.",
+          "wordId": "w.brav"
+        },
+        {
+          "id": "a2-02.card.3",
+          "de": "Mir ist langweilig.",
+          "back": "I'm bored. Ich bin langweilig means I am a boring person!",
+          "wordId": "w.mir-ist-langweilig"
+        },
+        {
+          "id": "a2-02.card.4",
+          "de": "sensibel",
+          "back": "Sensitive. Sensible is vernünftig."
+        },
+        {
+          "id": "a2-02.card.5",
+          "de": "neugierig",
+          "back": "Curious, but also nosy. Tone and context decide, so be careful saying it to someone's face.",
+          "wordId": "w.neugierig"
+        },
+        {
+          "id": "a2-02.card.6",
+          "de": "Wie ist er so?",
+          "back": "What's he like? A friendly, open question."
+        },
+        {
+          "id": "a2-02.card.7",
+          "de": "Er ist nett, aber ein bisschen chaotisch.",
+          "back": "The polite German way to criticise: a positive, aber, a softened negative."
+        },
+        {
+          "id": "a2-02.card.8",
+          "de": "Sie wirkt streng, aber sie ist eigentlich nett.",
+          "back": "First impression (wirkt) and the real story (eigentlich).",
+          "wordId": "w.wirken"
+        },
+        {
+          "id": "a2-02.card.9",
+          "de": "Meine Freunde sagen, ich bin ...",
+          "back": "Talking about yourself without sounding boastful."
+        }
+      ]
+    },
+    {
+      "id": "a2-02.s.lesen",
+      "type": "exercise",
+      "title": "An email to Amma",
+      "skill": "lesen",
+      "intro": "After her first week, Priya writes to Amma about her team. Read the email, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "email",
+          "who": "priya",
+          "from": "Priya Nair",
+          "to": "Amma",
+          "subject": "Meine erste Woche",
+          "subjectEn": "My first week",
+          "greeting": {
+            "id": "a2-02.mail.greeting",
+            "de": "Liebe Amma,",
+            "en": "Dear Amma,"
+          },
+          "body": [
+            {
+              "id": "a2-02.mail.1",
+              "de": "die erste Woche ist vorbei! Mein Team ist toll.",
+              "en": "the first week is over! My team is great."
+            },
+            {
+              "id": "a2-02.mail.2",
+              "de": "Stefan, mein Chef, ist sehr direkt. Er sagt immer, was er denkt, aber er ist nie unfreundlich.",
+              "en": "Stefan, my boss, is very direct. He always says what he thinks, but he's never unfriendly."
+            },
+            {
+              "id": "a2-02.mail.3",
+              "de": "Lena ist super organisiert, sie hat für alles eine Liste. Manchmal ist sie ein bisschen streng, aber sie hilft mir viel.",
+              "en": "Lena is really organised, she has a list for everything. Sometimes she's a bit strict, but she helps me a lot."
+            },
+            {
+              "id": "a2-02.mail.4",
+              "de": "Und Maya ist die Beste: Sie ist lustig und geduldig und erklärt mir alles zweimal.",
+              "en": "And Maya is the best: she's funny and patient and explains everything to me twice."
+            },
+            {
+              "id": "a2-02.mail.5",
+              "de": "Ich glaube, ich habe Glück gehabt!",
+              "en": "I think I've been lucky!"
+            }
+          ],
+          "closing": {
+            "id": "a2-02.mail.closing",
+            "de": "Viele Grüße aus Berlin",
+            "en": "Best wishes from Berlin"
+          },
+          "signature": "Priya"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-02.lesen.q1",
+          "q": "Stefan ...",
+          "options": [
+            "ist unfreundlich.",
+            "sagt seine Meinung.",
+            "spricht wenig."
+          ],
+          "answer": 1,
+          "why": "Er sagt immer, was er denkt: he says what he thinks. And he's nie unfreundlich, never unfriendly."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.lesen.q2",
+          "q": "Lena ...",
+          "options": [
+            "hilft Priya oft.",
+            "ist immer streng.",
+            "ist chaotisch."
+          ],
+          "answer": 0,
+          "why": "Sie hilft mir viel. She's only manchmal (sometimes) a bit strict, and she has a list for everything."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.lesen.q3",
+          "q": "Priya findet ihr Team ...",
+          "options": [
+            "schwierig.",
+            "sehr gut.",
+            "langweilig."
+          ],
+          "answer": 1,
+          "why": "Mein Team ist toll, and she thinks she's been lucky."
+        }
+      ]
+    },
+    {
+      "id": "a2-02.s.schreiben",
+      "type": "yourTurn",
+      "title": "A message to Carlos",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Carlos asks: Wie ist dein neuer Mitbewohner? Write him a message (20 to 30 words).",
+      "points": [
+        "Describe your flatmate with two adjectives.",
+        "Say one thing you like and one thing that's a bit annoying.",
+        "Invite Carlos to come and meet him."
+      ],
+      "words": [
+        "Hallo Carlos,",
+        "Er ist total ... und ziemlich ...",
+        "Das finde ich super.",
+        "Aber ... ein bisschen ...",
+        "Komm doch am ... vorbei!",
+        "LG"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-02.sms.1",
+              "who": "carlos",
+              "mood": "happy",
+              "time": "19:05",
+              "de": "Olá! Wie ist dein neuer Mitbewohner?",
+              "en": "Hi! What's your new flatmate like?"
+            },
+            {
+              "id": "a2-02.sms.2",
+              "who": "priya",
+              "mood": "happy",
+              "time": "19:12",
+              "de": "Hallo Carlos, Jonas ist total nett und ziemlich lustig. Er kocht oft für mich, das finde ich super. Aber die Küche ist immer chaotisch! Komm doch am Samstag vorbei! LG Priya",
+              "en": "Hi Carlos, Jonas is really nice and pretty funny. He often cooks for me, I think that's great. But the kitchen is always chaotic! Come round on Saturday! Best, Priya"
+            }
+          ]
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 1: three points, at least one sentence each. Komm doch vorbei! is a friendly invitation: doch makes it warmer."
+    },
+    {
+      "id": "a2-02.s.sprechen",
+      "type": "yourTurn",
+      "title": "People in my life",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Talk for about one minute about your family and friends, with a sentence or two for each point. Give one example for each trait you mention.",
+      "points": [
+        "Wer?",
+        "Wie sind sie?",
+        "Was macht ihr zusammen?",
+        "Wie oft seht ihr euch?"
+      ],
+      "words": [
+        "Meine Schwester ist sehr ...",
+        "Zum Beispiel ...",
+        "Wir ... oft zusammen.",
+        "Wir sehen uns ...",
+        "Mein Freund wirkt ..., aber eigentlich ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich erzähle von meiner Mutter und meinem Bruder Arjun.",
+            "en": "I'll talk about my mother and my brother Arjun."
+          },
+          {
+            "de": "Meine Mutter ist total neugierig und sehr lustig. Zum Beispiel lernt sie jetzt Deutsch!",
+            "en": "My mother is really curious and very funny. For example, she's learning German now!"
+          },
+          {
+            "de": "Arjun ist sehr sportlich, aber ein bisschen unpünktlich.",
+            "en": "Arjun is very sporty, but a bit unpunctual."
+          },
+          {
+            "de": "Wir machen jeden Sonntag einen Videoanruf. Arjun sehe ich nur im Sommer.",
+            "en": "We have a video call every Sunday. I only see Arjun in the summer."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: talk about a card with four points. A trait plus Zum Beispiel ... makes your answer longer and more interesting."
+    },
+    {
+      "id": "a2-02.s.bild",
+      "type": "yourTurn",
+      "title": "A video call in the kitchen",
+      "skill": "bild",
+      "task": "Describe the photo in five or six sentences: where the woman is and what she is doing. Then say what she seems like, with wirkt and two volume words (ziemlich, total, ein bisschen ...).",
+      "points": [
+        "Where is she, and what is she doing?",
+        "What can you see around her?",
+        "What is she like? Use wirkt and two volume words."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Sie macht einen Videoanruf.",
+        "In der Hand hat sie ...",
+        "Sie wirkt total ...",
+        "Vielleicht spricht sie mit ..."
+      ],
+      "picture": {
+        "id": "video-call-kitchen",
+        "spots": [
+          {
+            "id": "call-brille",
+            "x": 40,
+            "y": 32,
+            "article": "die",
+            "de": "Brille",
+            "en": "the glasses"
+          },
+          {
+            "id": "call-tasse",
+            "x": 50,
+            "y": 72,
+            "article": "die",
+            "de": "Tasse",
+            "en": "the mug"
+          },
+          {
+            "id": "call-laptop",
+            "x": 80,
+            "y": 62,
+            "article": "der",
+            "de": "Laptop",
+            "en": "the laptop"
+          },
+          {
+            "id": "call-hand",
+            "x": 21,
+            "y": 52,
+            "article": "die",
+            "de": "Hand",
+            "en": "the hand"
+          },
+          {
+            "id": "call-kuehlschrank",
+            "x": 89,
+            "y": 22,
+            "article": "der",
+            "de": "Kühlschrank",
+            "en": "the fridge"
+          },
+          {
+            "id": "call-backofen",
+            "x": 60,
+            "y": 66,
+            "article": "der",
+            "de": "Backofen",
+            "en": "the oven"
+          },
+          {
+            "id": "call-pflanze",
+            "x": 74,
+            "y": 48,
+            "article": "die",
+            "de": "Pflanze",
+            "en": "the plant"
+          },
+          {
+            "id": "call-armband",
+            "x": 19,
+            "y": 69,
+            "article": "das",
+            "de": "Armband",
+            "en": "the bracelet"
+          },
+          {
+            "id": "call-hemd",
+            "x": 31,
+            "y": 62,
+            "article": "das",
+            "de": "Hemd",
+            "en": "the shirt"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man eine Frau in ihrer Küche.",
+            "en": "In the picture you can see a woman in her kitchen."
+          },
+          {
+            "de": "Sie sitzt an einem runden Tisch und macht einen Videoanruf.",
+            "en": "She is sitting at a round table and making a video call."
+          },
+          {
+            "de": "In der Hand hat sie eine Tasse, und sie winkt.",
+            "en": "She has a mug in her hand, and she's waving."
+          },
+          {
+            "de": "Hinten sieht man einen Kühlschrank und eine Pflanze.",
+            "en": "At the back you can see a fridge and a plant."
+          },
+          {
+            "de": "Sie lacht viel. Sie wirkt total gut gelaunt und ziemlich offen.",
+            "en": "She laughs a lot. She seems really cheerful and pretty outgoing."
+          },
+          {
+            "de": "Vielleicht spricht sie mit ihrer Mutter, wie Priya am Sonntag.",
+            "en": "Maybe she's talking to her mother, like Priya on Sunday."
+          }
+        ]
+      },
+      "tip": "gut gelaunt means in a good mood. After wirkt, as after ist, the adjective has no ending."
+    },
+    {
+      "id": "a2-02.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-02.mistake.1",
+          "when": "Sunday, the video call",
+          "setup": "Did you spot Priya's first slip? She describes Frau Schulz.",
+          "said": {
+            "id": "a2-02.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Sie ist ein bisschen neugierlich.",
+            "en": "She's a bit nosy."
+          },
+          "reply": {
+            "id": "a2-02.mistake.1.reply",
+            "who": "amma",
+            "mood": "confused",
+            "de": "Neugierlich? Mein Wörterbuch sagt: neugierig.",
+            "en": "Neugierlich? My dictionary says: neugierig."
+          },
+          "fix": "-ig sounds like -ich in the north, but it's written with g. Find the noun inside, die Neugier, add -ig: neugierig. The same goes for geduldig and fleißig."
+        },
+        {
+          "id": "a2-02.mistake.2",
+          "when": "Sunday, the video call",
+          "setup": "Amma asks if Priya is nervous about her first day.",
+          "said": {
+            "id": "a2-02.mistake.2.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Ein bisschen. Aber ich bin brav!",
+            "en": "A bit. But I'm brave!"
+          },
+          "reply": {
+            "id": "a2-02.mistake.2.reply",
+            "who": "amma",
+            "mood": "happy",
+            "de": "Brav? Brav sind Kinder und Hunde!",
+            "en": "Brav? Children and dogs are brav!"
+          },
+          "fix": "brav means well-behaved, for children and dogs. Priya sounded like a six-year-old waiting for a sweet. Brave is mutig: Ich bin mutig!"
+        },
+        {
+          "id": "a2-02.mistake.3",
+          "when": "A rainy Sunday afternoon",
+          "setup": "Jonas asks Priya why she's lying on the sofa.",
+          "said": {
+            "id": "a2-02.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich bin langweilig.",
+            "en": "I'm bored."
+          },
+          "reply": {
+            "id": "a2-02.mistake.3.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Nee, du bist doch nicht langweilig! Ist dir langweilig?",
+            "en": "No, you're not boring! Are you bored?"
+          },
+          "fix": "Ich bin langweilig means I am a boring person. To say you're bored: Mir ist langweilig. Many English speakers have announced their own dullness by accident."
+        }
+      ]
+    },
+    {
+      "id": "a2-02.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Germans say there is a lazy animal inside everyone: the innerer Schweinehund, literally the inner pig-dog. It's the voice that tells you to stay on the sofa instead of going for a run. If you get up at 7 for a run anyway, you have überwunden (overcome) your inner Schweinehund. You'll hear it often, for example when someone explains why they didn't go to the gym."
+    },
+    {
+      "id": "a2-02.s.quiz",
+      "type": "quiz",
+      "title": "Describe the people",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-02.q1",
+          "q": "Make the opposite with un-: höflich",
+          "accept": [
+            "unhöflich"
+          ],
+          "why": "unhöflich.",
+          "explain": "höflich is one of the many -lich adjectives that take un-."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.q2",
+          "q": "The opposite of fleißig (no un-) is ...",
+          "options": [
+            "faul",
+            "ruhig",
+            "streng"
+          ],
+          "answer": 0,
+          "why": "faul.",
+          "explain": "Not every adjective has an un- form, so pairs like fleißig and faul are learned together.",
+          "whyNot": [
+            "",
+            "ruhig (quiet) is the opposite of laut.",
+            "streng means strict."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.q3",
+          "q": "Make adjectives from der Mut and das Chaos.",
+          "options": [
+            "mutig, chaotisch",
+            "mutlich, chaosig",
+            "mutisch, chaotlich"
+          ],
+          "answer": 0,
+          "why": "mutig, chaotisch.",
+          "explain": "-ig is common for native German nouns, -isch for foreign ones like Chaos.",
+          "whyNot": [
+            "",
+            "Mut takes -ig, and Chaos, a foreign word, takes -isch.",
+            "Mut takes -ig, and Chaos takes -isch."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-02.q4",
+          "q": "Correct the mistake: Frau Schulz ist sehr neugierlich.",
+          "accept": [
+            "Frau Schulz ist sehr neugierig."
+          ],
+          "why": "Frau Schulz ist sehr neugierig.",
+          "explain": "The noun is die Neugier, so the ending is -ig, even though it sounds like -ich."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.q5",
+          "q": "How do you say I'm bored?",
+          "options": [
+            "Ich bin langweilig.",
+            "Mir ist langweilig."
+          ],
+          "answer": 1,
+          "why": "Mir ist langweilig.",
+          "explain": "Ich bin langweilig says you are a boring person.",
+          "whyNot": [
+            "This says you are a boring person.",
+            ""
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-02.q6",
+          "q": "Translate: Jonas is pretty funny, but a bit chaotic.",
+          "accept": [
+            "Jonas ist ziemlich lustig, aber ein bisschen chaotisch."
+          ],
+          "why": "Jonas ist ziemlich lustig, aber ein bisschen chaotisch.",
+          "explain": "ziemlich means pretty, ein bisschen softens the criticism, and the adjectives have no endings after ist."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.q7",
+          "q": "Watch the false friend: My boss is very likeable.",
+          "options": [
+            "Mein Chef ist sehr sympathisch.",
+            "Mein Chef ist sehr brav.",
+            "Mein Koch ist sehr sympathisch."
+          ],
+          "answer": 0,
+          "why": "Mein Chef ist sehr sympathisch.",
+          "explain": "sympathisch is the German likeable. And from Lesson 1: Chef means boss.",
+          "whyNot": [
+            "",
+            "brav means well-behaved, for children and dogs.",
+            "A Koch is a cook. The boss is the Chef."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-02.q8",
+          "q": "Which is the kindest way to say your colleague is often late?",
+          "options": [
+            "Er ist nicht so pünktlich.",
+            "Er ist total unpünktlich.",
+            "Er ist ein bisschen pünktlich."
+          ],
+          "answer": 0,
+          "why": "Er ist nicht so pünktlich.",
+          "explain": "nicht so is the polite way to criticise in German.",
+          "whyNot": [
+            "",
+            "total unpünktlich is a strong complaint.",
+            "ein bisschen with a positive trait sounds like faint praise."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Start with six adjectives and two softeners: nett, lustig, ruhig, chaotisch, freundlich, unfreundlich, plus ziemlich and ein bisschen. Practise X ist ziemlich ..., aber ein bisschen ... with everyone you know.",
+      "revisit": "a2-02.s.pairs"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 2? Learn traits in pairs. Missed 3 or 4? Find the noun inside the adjective. Missed 5 or 7? Those are false friends: write brav, sympathisch and langweilig on a sticky note, Priya style.",
+      "revisit": "a2-02.s.detective"
+    },
+    {
+      "min": 7,
+      "text": "You can describe your flatmate in German. Use this power kindly. On to Lesson 3."
+    }
+  ],
+  "task": {
+    "text": "This week, describe three people to someone in German: a flatmate or family member, a colleague and a neighbour (or a TV character, if you prefer to stay out of trouble). Use Er/Sie ist ziemlich ..., aber ein bisschen ..., and once, Er/Sie wirkt ..., aber eigentlich ...",
+    "checklist": [
+      "Three people described",
+      "ziemlich ..., aber ein bisschen ...",
+      "wirkt ..., aber eigentlich ..."
+    ]
+  }
+}

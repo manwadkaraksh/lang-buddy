@@ -1,0 +1,39 @@
+{
+  "key": "a2-03",
+  "lessonId": "a2-03",
+  "title": "dass: the verb goes to the end",
+  "topic": "Word order",
+  "tags": [
+    "dass",
+    "subordinate clause",
+    "verb at the end",
+    "opinions",
+    "finden and glauben",
+    "exam writing"
+  ],
+  "rule": "Comma, dass, subject, the rest, and the conjugated verb as the very last word. Separable verbs join up again: anfängt.",
+  "body": "| Main clause | dass-clause |\n| --- | --- |\n| *Das Daily **beginnt** um halb zehn.* | *..., dass das Daily um halb zehn **beginnt**.* |\n| *Man **muss** pünktlich **sein**.* | *..., dass man pünktlich **sein muss**.* |\n| *Du **hast** hier **gewohnt**.* | *..., dass du hier **gewohnt hast**.* |\n| *Das Daily **fängt** um halb zehn **an**.* | *..., dass das Daily um halb zehn **anfängt**.* |\n\n- **Always a comma** before *dass*.\n- **Small pronouns stay near the front**: *..., dass ich **mich** morgen vorstelle.*\n- **dass first**: the clause is slot 1, so verb, comma, verb: *Dass du hier bist, **ist** super.*\n- **Without dass** (after *glauben, finden, sagen, hoffen*): a normal sentence, verb in slot 2. Never mix the two.\n- **das or dass?** If *dieses* fits, it's *das*.\n\n**finden or glauben?** *finden* for an opinion from experience, *glauben* for a guess, *wissen* for a fact. *I think so* is *Ich glaube schon*.\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **message** of **20 to 30 words**. Asked for your opinion? *Ich finde, dass ...* plus one reason.\n- Finish with a question back: *Was meinst du?*\n- Check every *dass*: comma before, verb last.",
+  "examples": [
+    {
+      "german": "Ich glaube, dass das mein Schreibtisch ist.",
+      "english": "I think this is my desk."
+    },
+    {
+      "german": "Ich weiß, dass das Daily um halb zehn anfängt.",
+      "english": "I know the daily starts at half past nine."
+    },
+    {
+      "german": "Lena sagt, dass man pünktlich sein muss.",
+      "english": "Lena says you have to be on time."
+    },
+    {
+      "german": "Ich hoffe, dass du gut geschlafen hast.",
+      "english": "I hope you slept well."
+    },
+    {
+      "german": "Es ist schön, dass du da bist.",
+      "english": "It's nice that you're here."
+    }
+  ],
+  "exceptions": "German often uses the present tense in a dass-clause where English says will: Ich bin sicher, dass ich viel lerne. After Es ist wichtig, Ich bin froh, Schade or Gut, keep dass. Before 1996 dass was spelled daß."
+}

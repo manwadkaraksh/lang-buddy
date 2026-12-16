@@ -1,0 +1,1566 @@
+{
+  "id": "a2-04",
+  "number": "4",
+  "module": "a2-m1",
+  "title": "Why Berlin? Because ...",
+  "goal": "Give reasons with weil, da and denn, put the verb in the right place for each, and recognise the spoken weil you'll hear everywhere.",
+  "minutes": 30,
+  "story": {
+    "previously": "On her first day at the office, Priya met Maya, Lena and Stefan, and learned that dass sends the verb to the end.",
+    "teaser": "Priya's first month is over. Time to tell Amma everything, all in German."
+  },
+  "words": [
+    {
+      "id": "w.weil",
+      "de": "weil",
+      "en": "because (verb at the end)",
+      "pos": "other"
+    },
+    {
+      "id": "w.denn",
+      "de": "denn",
+      "en": "because (normal word order)",
+      "pos": "other"
+    },
+    {
+      "id": "w.warum",
+      "de": "Warum?",
+      "en": "Why?",
+      "pos": "adv"
+    },
+    {
+      "id": "w.erste-woche-geschafft",
+      "de": "Erste Woche geschafft!",
+      "en": "First week done!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.fehler",
+      "de": "Fehler",
+      "en": "mistake, bug",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Fehler"
+    },
+    {
+      "id": "w.genau-richtig",
+      "de": "genau richtig",
+      "en": "exactly right",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.hausverwaltung",
+      "de": "Hausverwaltung",
+      "en": "property management",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Hausverwaltungen"
+    },
+    {
+      "id": "w.hausmeister",
+      "de": "Hausmeister",
+      "en": "caretaker",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Hausmeister"
+    },
+    {
+      "id": "w.platt",
+      "de": "platt",
+      "en": "worn out (casual)",
+      "pos": "adj"
+    },
+    {
+      "id": "w.wieso",
+      "de": "wieso",
+      "en": "why (spoken)",
+      "pos": "adv"
+    },
+    {
+      "id": "w.darum",
+      "de": "Darum!",
+      "en": "Because! (that's why)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.tut-mir-leid",
+      "de": "Tut mir leid",
+      "en": "I'm sorry (a real apology)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ausfallen",
+      "de": "ausfallen",
+      "en": "to be cancelled",
+      "pos": "verb",
+      "thirdPerson": "fällt aus"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-04.s.scene",
+      "type": "dialogue",
+      "title": "Coffee with the boss",
+      "caption": "Listen first without reading. Then listen again and read along. Notice where the verb goes after weil, after da and after denn.",
+      "moments": [
+        {
+          "id": "a2-04.scene.m1",
+          "scene": "office",
+          "time": "day",
+          "place": "The office kitchen · Friday afternoon",
+          "lines": [
+            {
+              "id": "a2-04.scene.m1.1",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "So, Priya, erste Woche geschafft! Ich habe eine Frage an dich: Warum bist du nach Berlin gekommen?",
+              "en": "So, Priya, first week done! I've got a question for you: why did you come to Berlin?"
+            },
+            {
+              "id": "a2-04.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Weil ich möchte in Europa arbeiten.",
+              "en": "Because I want to work in Europe.",
+              "mistake": true
+            },
+            {
+              "id": "a2-04.scene.m1.3",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "Fast. Weil ich in Europa arbeiten möchte. Das Verb geht ans Ende. Ich bin da sehr direkt, sorry!",
+              "en": "Almost. Weil ich in Europa arbeiten möchte. The verb goes to the end. I'm very direct about that, sorry!",
+              "stage": "(grins)"
+            },
+            {
+              "id": "a2-04.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Kein Problem, ich mag das. Also: Ich bin nach Berlin gekommen, weil ich in Europa arbeiten möchte. Und weil Berlin so international ist.",
+              "en": "No problem, I like that. So: I came to Berlin because I want to work in Europe. And because Berlin is so international."
+            },
+            {
+              "id": "a2-04.scene.m1.5",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Und warum lernst du Deutsch? Im Büro sprechen doch alle Englisch.",
+              "en": "And why are you learning German? Everyone in the office speaks English, after all."
+            },
+            {
+              "id": "a2-04.scene.m1.6",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Ich lerne Deutsch, denn ich will hier richtig leben, nicht nur arbeiten.",
+              "en": "I'm learning German because I want to really live here, not just work."
+            },
+            {
+              "id": "a2-04.scene.m1.7",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Gute Antwort. Letzte Frage: Warum bist du Testerin?",
+              "en": "Good answer. Last question: why are you a tester?"
+            },
+            {
+              "id": "a2-04.scene.m1.8",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Weil ich gern Fehler finde!",
+              "en": "Because I like finding mistakes!"
+            },
+            {
+              "id": "a2-04.scene.m1.9",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "Da wir viele Fehler haben, bist du hier genau richtig!",
+              "en": "Since we've got plenty of bugs, you're in exactly the right place!"
+            }
+          ],
+          "collects": [
+            "w.erste-woche-geschafft",
+            "w.warum",
+            "w.weil",
+            "w.denn",
+            "w.fehler",
+            "w.genau-richtig"
+          ]
+        },
+        {
+          "id": "a2-04.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The flat · that evening",
+          "written": {
+            "format": "note",
+            "who": "schulz",
+            "greeting": {
+              "id": "a2-04.scene.note.greeting",
+              "de": "Liebe Frau Nair,",
+              "en": "Dear Ms Nair,"
+            },
+            "body": [
+              {
+                "id": "a2-04.scene.note.1",
+                "de": "da Sie neu im Haus sind, habe ich Ihnen eine Liste mit Telefonnummern geschrieben: Hausverwaltung, Hausmeister, Kinderarzt.",
+                "en": "as you're new in the building, I've written you a list of phone numbers: property management, caretaker, paediatrician."
+              }
+            ],
+            "closing": {
+              "id": "a2-04.scene.note.closing",
+              "de": "Herzliche Grüße",
+              "en": "Kind regards"
+            },
+            "signature": "Ihre Nachbarin I. Schulz"
+          },
+          "writtenFirst": true,
+          "lines": [
+            {
+              "id": "a2-04.scene.m2.1",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Moin! Kinderarzt? Hast du Kinder?",
+              "en": "Hi! A paediatrician? Have you got kids?"
+            },
+            {
+              "id": "a2-04.scene.m2.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Nein! Sie schreibt einfach alles auf. Sie ist so nett.",
+              "en": "No! She just writes everything down. She's so nice."
+            },
+            {
+              "id": "a2-04.scene.m2.3",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Typisch. Du, ich geh heute nicht mehr raus, weil, ich bin total platt. Pizza?",
+              "en": "Typical. Listen, I'm not going out again tonight, because I'm totally worn out. Pizza?"
+            },
+            {
+              "id": "a2-04.scene.m2.4",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Moment! Weil, ich bin? Das Verb muss doch ans Ende!",
+              "en": "Hang on! Weil, ich bin? The verb has to go to the end!"
+            },
+            {
+              "id": "a2-04.scene.m2.5",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Ja, ja, in der Prüfung. Aber so reden alle. Also: Pizza oder nicht?",
+              "en": "Yes, yes, in the exam. But that's how everyone talks. So: pizza or not?"
+            },
+            {
+              "id": "a2-04.scene.m2.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Pizza! Weil ich Hunger habe.",
+              "en": "Pizza! Because I'm hungry.",
+              "stage": "(checks the verb twice)"
+            }
+          ],
+          "collects": [
+            "w.hausverwaltung",
+            "w.hausmeister",
+            "w.platt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-04.s.hoeren",
+      "type": "exercise",
+      "title": "Why?",
+      "skill": "hoeren",
+      "part": "Teil 1",
+      "intro": "Three short recordings: two voice messages and an announcement. The word you hear is not always the answer: in the first one you hear krank twice, but not about the speaker. Read the questions, then listen without reading.",
+      "source": {
+        "kind": "listen",
+        "place": "Priya's phone, and the Volkshochschule",
+        "lines": [
+          {
+            "id": "a2-04.hoeren.1",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Hi Priya, sorry, ich schaffe das heute Abend nicht. Ich bin nicht krank, keine Sorge, aber mein Chef hat gesagt, dass ich bis zehn im Café arbeiten muss. Weil jemand krank ist. Morgen dann?",
+            "en": "Hi Priya, sorry, I can't make it tonight. I'm not ill, don't worry, but my boss said I have to work at the café until ten. Because someone is ill. Tomorrow then?"
+          },
+          {
+            "id": "a2-04.hoeren.2",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Guten Tag, Frau Nair, hier ist Schulz. Da Sie heute Morgen nicht zu Hause waren, hat der Postbote ein Paket für Sie bei mir abgegeben. Sie können es heute Abend abholen. Ich bin ab sechs Uhr da.",
+            "en": "Good afternoon, Ms Nair, it's Schulz. As you weren't at home this morning, the postman left a parcel for you with me. You can collect it this evening. I'm in from six o'clock."
+          },
+          {
+            "id": "a2-04.hoeren.3",
+            "who": "extra",
+            "mood": "neutral",
+            "de": "Liebe Kursteilnehmende, der Kurs Deutsch A2 fällt heute leider aus, denn Herr Brandt ist krank. Der Kurs findet nächsten Montag wie immer statt.",
+            "en": "Dear course participants, unfortunately the German A2 course is cancelled today, because Herr Brandt is ill. The course takes place next Monday as usual.",
+            "name": "Announcement",
+            "look": 2
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-04.hoeren.q1",
+          "q": "Why can't Jonas come to dinner?",
+          "options": [
+            "He's ill.",
+            "He has to work.",
+            "He's too tired."
+          ],
+          "answer": 1,
+          "why": "Ich bin nicht krank ... ich muss bis zehn im Café arbeiten. Someone else is ill, not Jonas."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.hoeren.q2",
+          "q": "Why does Frau Schulz call?",
+          "options": [
+            "Her heating is broken.",
+            "A parcel for Priya has arrived.",
+            "She's going on holiday."
+          ],
+          "answer": 1,
+          "why": "Der Postbote hat ein Paket für Sie bei mir abgegeben."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.hoeren.q3",
+          "q": "Why is the course cancelled today?",
+          "options": [
+            "The teacher is ill.",
+            "The room is closed.",
+            "It's a public holiday."
+          ],
+          "answer": 0,
+          "why": "..., denn Herr Brandt ist krank."
+        }
+      ]
+    },
+    {
+      "id": "a2-04.s.three",
+      "type": "explore",
+      "title": "Three ways to say because",
+      "intro": "weil, da and denn all mean because. The difference is mostly word order, and a little style.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Rule",
+          "weil",
+          "da",
+          "denn"
+        ],
+        "deColumns": [],
+        "rows": [
+          [
+            "Verb position",
+            "at the end",
+            "at the end",
+            "slot 2 (normal)"
+          ],
+          [
+            "Can start the sentence?",
+            "yes",
+            "yes, very often",
+            "no"
+          ],
+          [
+            "Answers Warum? on its own?",
+            "yes",
+            "no",
+            "no"
+          ],
+          [
+            "Feel",
+            "neutral, everyday",
+            "a bit formal, for emails and notes",
+            "a bit written, fine in speech"
+          ]
+        ]
+      },
+      "fact": "Why does denn keep normal word order? It belongs to five connectors that don't change anything: aber, denn, und, sondern, oder. Remember them as ADUSO. They sit in slot 0, before a normal sentence: Ich bin müde, aber ich gehe zum Kurs. weil and da start a clause that sends its verb to the end, just like dass in Lesson 3."
+    },
+    {
+      "id": "a2-04.s.think",
+      "type": "walkthrough",
+      "title": "Build: ..., weil ich in Europa arbeiten möchte",
+      "goal": "I came to Berlin because I want to work in Europe.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-04.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "m",
+                "text": "Ich bin nach Berlin gekommen,",
+                "at": [
+                  30,
+                  110
+                ],
+                "size": 28,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-04.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "weil",
+                "at": [
+                  30,
+                  210
+                ],
+                "size": 28,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "circle",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-04.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s",
+                "text": "ich",
+                "at": {
+                  "after": "w",
+                  "gap": 26
+                },
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "mid",
+                "text": "in Europa",
+                "at": {
+                  "after": "s",
+                  "gap": 10
+                },
+                "size": 28,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-04.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "inf",
+                "text": "arbeiten",
+                "at": {
+                  "after": "mid",
+                  "gap": 10
+                },
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "mo",
+                "text": "möchte.",
+                "at": {
+                  "after": "inf",
+                  "gap": 10
+                },
+                "size": 28,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "mo",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-04.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "rule",
+                "text": "weil sends the conjugated verb to the end",
+                "at": [
+                  30,
+                  290
+                ],
+                "size": 22,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-04.think.6",
+            "draw": [
+              {
+                "do": "write",
+                "id": "dn",
+                "text": "..., denn ich möchte in Europa arbeiten.",
+                "at": [
+                  30,
+                  350
+                ],
+                "size": 22,
+                "tone": "muted",
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-04.think.1",
+          "ask": "Start with the main clause. What did Priya do?",
+          "answer": "Ich bin nach Berlin gekommen,",
+          "why": "A normal Perfekt sentence: bin in slot 2, gekommen at the end. Then a comma, because the reason follows.",
+          "build": "**Ich bin nach Berlin gekommen,**"
+        },
+        {
+          "kind": "step",
+          "id": "a2-04.think.2",
+          "ask": "Which word gives the reason in everyday German?",
+          "answer": "weil",
+          "why": "weil is the everyday because, and the one that works in the exam.",
+          "build": "Ich bin nach Berlin gekommen, **weil**"
+        },
+        {
+          "kind": "step",
+          "id": "a2-04.think.3",
+          "ask": "What comes after weil?",
+          "answer": "The subject, then the rest: ich in Europa.",
+          "why": "Exactly like after dass: the subject comes first.",
+          "build": "Ich bin nach Berlin gekommen, weil **ich in Europa**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-04.think.4",
+          "prompt": "Two verbs are left: möchte and arbeiten. In which order?",
+          "options": [
+            "arbeiten möchte",
+            "möchte arbeiten",
+            "möchte, straight after ich"
+          ],
+          "answer": 0,
+          "explain": "The conjugated verb (möchte, which matches ich) is the very last word. The infinitive lines up just before it.",
+          "whyNot": [
+            "",
+            "That is the order of a normal sentence. After weil the conjugated verb goes last.",
+            "That was Priya's slip: Weil ich möchte in Europa arbeiten. After weil the verb goes to the end."
+          ],
+          "build": "Ich bin nach Berlin gekommen, weil ich in Europa **arbeiten möchte**."
+        },
+        {
+          "kind": "step",
+          "id": "a2-04.think.5",
+          "ask": "Why does möchte go last?",
+          "answer": "weil starts a clause that sends its verb to the end, like dass.",
+          "why": "All the dass rules apply: modal last (arbeiten möchte), Perfekt helper last (geschlafen hat), separable verbs join up (anfängt)."
+        },
+        {
+          "kind": "step",
+          "id": "a2-04.think.6",
+          "ask": "And with denn?",
+          "answer": "..., denn ich möchte in Europa arbeiten.",
+          "why": "denn is a slot 0 word, so nothing moves: the verb stays in slot 2. Useful in a long sentence when you're worried about losing the verb at the end."
+        }
+      ],
+      "finish": {
+        "de": "Ich bin nach Berlin gekommen, weil ich in Europa arbeiten möchte.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-04.s.weil-practice",
+      "type": "practice",
+      "title": "The verb at the end after weil",
+      "rule": "Comma, weil, the subject, the rest, and the conjugated verb last: arbeiten möchte, geschlafen habe, anfängt.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-04.weil.q1",
+          "q": "Join with weil: Priya lernt Deutsch. Sie lebt in Berlin.",
+          "accept": [
+            "Priya lernt Deutsch, weil sie in Berlin lebt."
+          ],
+          "why": "Priya lernt Deutsch, weil sie in Berlin lebt: comma, weil, the verb at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-04.weil.q2",
+          "q": "Join with weil: Ich komme heute nicht. Ich muss arbeiten.",
+          "accept": [
+            "Ich komme heute nicht, weil ich arbeiten muss."
+          ],
+          "why": "Ich komme heute nicht, weil ich arbeiten muss. The modal muss goes last."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.weil.q3",
+          "q": "Ich bin müde, weil ich schlecht ___.",
+          "options": [
+            "geschlafen habe",
+            "habe geschlafen",
+            "schlafe gehabt"
+          ],
+          "answer": 0,
+          "why": "In the Perfekt the helper habe goes to the very end.",
+          "whyNot": [
+            "",
+            "After weil the conjugated helper habe goes last.",
+            "The Perfekt is habe + geschlafen."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-04.weil.q4",
+          "q": "Put in order: Jonas stays at home because the film starts at eight.",
+          "tokens": [
+            "anfängt.",
+            "weil",
+            "Jonas bleibt zu Hause,",
+            "der Film um acht"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "why": "Jonas bleibt zu Hause, weil der Film um acht anfängt. The separable verb joins up at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.weil.q5",
+          "q": "Which is right?",
+          "options": [
+            "..., weil ich mich noch nicht angemeldet habe.",
+            "..., weil ich habe mich noch nicht angemeldet.",
+            "..., weil ich noch nicht angemeldet habe mich."
+          ],
+          "answer": 0,
+          "why": "The reflexive mich stays near the front, and the helper habe goes last.",
+          "whyNot": [
+            "",
+            "This is the order of a normal sentence. After weil, habe goes to the end.",
+            "mich stays near the front, right after the subject."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-04.weil.q6",
+          "q": "Correct the mistake: Weil ich möchte in Europa arbeiten.",
+          "accept": [
+            "Weil ich in Europa arbeiten möchte."
+          ],
+          "why": "Weil ich in Europa arbeiten möchte: the conjugated verb möchte goes last."
+        }
+      ]
+    },
+    {
+      "id": "a2-04.s.first",
+      "type": "explore",
+      "title": "weil first, and weil on its own",
+      "intro": "weil can come first, and it can answer a question on its own. Tap each pattern.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-04.first.answer",
+            "label": "A short answer",
+            "de": "Warum lernst du Deutsch? — Weil ich hier lebe.",
+            "detail": "In conversation, a weil-clause with no main clause is completely normal.",
+            "listen": true
+          },
+          {
+            "id": "a2-04.first.late",
+            "label": "A short answer in the Perfekt",
+            "de": "Warum kommst du so spät? — Weil die S-Bahn nicht gekommen ist.",
+            "detail": "The helper ist goes last.",
+            "listen": true
+          },
+          {
+            "id": "a2-04.first.first",
+            "label": "The reason first: verb, comma, verb",
+            "de": "Weil ich Hunger habe, bestelle ich eine Pizza.",
+            "detail": "The whole weil-clause takes slot 1, so the main verb comes straight after the comma. The same pattern as Dass du hier bist, ist super.",
+            "listen": true
+          },
+          {
+            "id": "a2-04.first.daily",
+            "label": "Another one",
+            "de": "Weil das Daily um halb zehn beginnt, komme ich um neun.",
+            "detail": "beginnt ends the weil-clause, komme starts the main clause.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-04.s.first-practice",
+      "type": "practice",
+      "title": "Verb, comma, verb",
+      "rule": "With the weil-clause first, the main verb comes straight after the comma. weil can also answer Warum? on its own.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-04.first.q1",
+          "q": "Start with the weil-clause: Ich bleibe heute zu Hause. Es regnet.",
+          "accept": [
+            "Weil es regnet, bleibe ich heute zu Hause."
+          ],
+          "why": "Weil es regnet, bleibe ich heute zu Hause. The main verb bleibe comes straight after the comma."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.first.q2",
+          "q": "Weil ich Hunger habe, ___ eine Pizza.",
+          "options": [
+            "bestelle ich",
+            "ich bestelle",
+            "ich eine Pizza bestelle"
+          ],
+          "answer": 0,
+          "why": "The weil-clause is slot 1, so the verb bestelle takes slot 2 and ich follows.",
+          "whyNot": [
+            "",
+            "After the weil-clause the verb comes first: verb, comma, verb.",
+            "Only the weil-clause has the verb at the end. The main clause after it starts with its verb."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.first.q3",
+          "q": "Warum bist du so müde? — ___",
+          "options": [
+            "Weil ich bis zwei Uhr gearbeitet habe.",
+            "Denn ich habe bis zwei Uhr gearbeitet.",
+            "Da ich bis zwei Uhr gearbeitet habe."
+          ],
+          "answer": 0,
+          "why": "Only weil can answer a question on its own.",
+          "whyNot": [
+            "",
+            "denn can't start an answer on its own.",
+            "da can't answer Warum? on its own. It sounds wrong."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-04.first.q4",
+          "q": "Put in order: Because the daily starts at half past nine, I come at nine.",
+          "tokens": [
+            "komme ich um neun.",
+            "um halb zehn beginnt,",
+            "Weil das Daily"
+          ],
+          "answer": [
+            2,
+            1,
+            0
+          ],
+          "why": "Weil das Daily um halb zehn beginnt, komme ich um neun."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-04.first.q5",
+          "q": "Answer with weil: Warum lernst du Deutsch? (ich / hier / leben)",
+          "accept": [
+            "Weil ich hier lebe."
+          ],
+          "why": "Weil ich hier lebe. A short weil-answer is normal in conversation."
+        }
+      ]
+    },
+    {
+      "id": "a2-04.s.da-denn",
+      "type": "explore",
+      "title": "da and denn",
+      "intro": "da has the same word order as weil but a different job. denn keeps normal word order. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-04.dadenn.da",
+            "label": "da: the reason everyone knows",
+            "de": "Da Sie neu im Haus sind, habe ich Ihnen eine Liste geschrieben.",
+            "detail": "da introduces a reason the reader already knows or easily accepts, and it usually starts the sentence. You'll meet it in emails, letters and notices, which is why Frau Schulz uses it.",
+            "who": "schulz",
+            "listen": true
+          },
+          {
+            "id": "a2-04.dadenn.email",
+            "label": "da in an email",
+            "de": "Da ich krank bin, kann ich heute leider nicht kommen.",
+            "detail": "Perfect for an email to your boss or teacher.",
+            "listen": true
+          },
+          {
+            "id": "a2-04.dadenn.denn",
+            "label": "denn: normal word order",
+            "de": "Ich lerne Deutsch, denn ich will hier richtig leben.",
+            "detail": "denn sits in slot 0, so the verb stays in slot 2. It can't start the sentence, and it can't answer a question on its own.",
+            "listen": true
+          },
+          {
+            "id": "a2-04.dadenn.same",
+            "label": "The same reason, three ways",
+            "de": "Ich komme nicht, weil ich krank bin. Da ich krank bin, komme ich nicht. Ich komme nicht, denn ich bin krank.",
+            "detail": "Maya's tip: weil for chatting, denn when a sentence gets long, da for emails.",
+            "listen": true
+          },
+          {
+            "id": "a2-04.dadenn.there",
+            "label": "The other da",
+            "de": "Ich bin da.",
+            "detail": "da also means here or there. At the start of a clause, with a subject and the verb at the end, it means since.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-04.s.da-denn-practice",
+      "type": "practice",
+      "title": "weil, da or denn?",
+      "rule": "weil and da: verb at the end. denn: verb in slot 2, never at the start, never alone as an answer.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-04.dadenn.q1",
+          "q": "Join with denn: Jonas bestellt Pizza. Er ist total müde.",
+          "accept": [
+            "Jonas bestellt Pizza, denn er ist total müde."
+          ],
+          "why": "Jonas bestellt Pizza, denn er ist total müde. denn is slot 0, so ist stays in slot 2."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-04.dadenn.q2",
+          "q": "Correct the mistake: Ich lerne Deutsch, denn ich Berlin liebe.",
+          "accept": [
+            "Ich lerne Deutsch, denn ich liebe Berlin."
+          ],
+          "why": "Ich lerne Deutsch, denn ich liebe Berlin. After denn the verb stays in slot 2. With weil it would be weil ich Berlin liebe."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.dadenn.q3",
+          "q": "Which word does NOT fit? ___ ich krank bin, kann ich heute leider nicht kommen.",
+          "options": [
+            "Denn",
+            "Da",
+            "Weil"
+          ],
+          "answer": 0,
+          "why": "denn can't start a sentence. da is the most natural choice for an email, and weil is also correct.",
+          "whyNot": [
+            "",
+            "da fits well: it's the typical choice for an email.",
+            "weil fits too: it can start the sentence."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.dadenn.q4",
+          "q": "Ich bleibe zu Hause, ___ ich krank bin.",
+          "options": [
+            "weil",
+            "denn"
+          ],
+          "answer": 0,
+          "why": "bin is at the very end, so the word must be weil.",
+          "whyNot": [
+            "",
+            "After denn the verb stays in slot 2: denn ich bin krank."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.dadenn.q5",
+          "q": "Choose the word: ___ der Kurs schon begonnen hat, können Sie sich erst im Januar anmelden. (a letter from the Volkshochschule)",
+          "options": [
+            "Da",
+            "Denn",
+            "Wieso"
+          ],
+          "answer": 0,
+          "why": "A formal reason at the start of a sentence: da.",
+          "whyNot": [
+            "",
+            "denn can't start a sentence.",
+            "wieso asks why. It doesn't give a reason."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-04.dadenn.q6",
+          "q": "Put in order: We're staying at home, because it's raining.",
+          "tokens": [
+            "es regnet.",
+            "denn",
+            "Wir bleiben zu Hause,"
+          ],
+          "answer": [
+            2,
+            1,
+            0
+          ],
+          "why": "Wir bleiben zu Hause, denn es regnet."
+        }
+      ]
+    },
+    {
+      "id": "a2-04.s.why",
+      "type": "explore",
+      "title": "Asking why, and spoken weil",
+      "intro": "Different ways to ask why, and the weil you'll hear in every café. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-04.why.warum",
+            "label": "Warum?",
+            "de": "Warum bist du nach Berlin gekommen?",
+            "detail": "Neutral, the standard word.",
+            "listen": true
+          },
+          {
+            "id": "a2-04.why.wieso",
+            "label": "Wieso?",
+            "de": "Wieso kommst du so spät?",
+            "detail": "Very common in speech, a bit softer.",
+            "listen": true
+          },
+          {
+            "id": "a2-04.why.weshalb",
+            "label": "Weshalb?",
+            "de": "Weshalb haben Sie den Termin abgesagt?",
+            "detail": "A bit more formal.",
+            "listen": true
+          },
+          {
+            "id": "a2-04.why.darum",
+            "label": "Darum!",
+            "de": "Warum? — Darum!",
+            "detail": "Ask a German child Warum? too many times and you may get this: Because! That's why!",
+            "listen": true
+          },
+          {
+            "id": "a2-04.why.spoken",
+            "label": "Spoken weil: the verb stays in slot 2",
+            "de": "Ich geh heute nicht mehr raus, weil, ich bin total platt.",
+            "detail": "Very common in everyday speech, with a small pause after weil. In writing, emails and exams it counts as a mistake. Understand it, but don't copy it into your exam.",
+            "who": "jonas",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-04.s.cards",
+      "type": "flipCards",
+      "title": "Reasons and excuses",
+      "prompt": "Say each phrase out loud and finish it with your own reason. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-04.card.1",
+          "de": "Warum ...? / Wieso ...?",
+          "back": "Asking why. Weshalb is more formal.",
+          "wordId": "w.wieso"
+        },
+        {
+          "id": "a2-04.card.2",
+          "de": "..., weil ...",
+          "back": "Giving a reason, the everyday way. The verb goes last.",
+          "wordId": "w.weil"
+        },
+        {
+          "id": "a2-04.card.3",
+          "de": "Der Grund ist, dass ...",
+          "back": "The reason is that ... Good for longer explanations."
+        },
+        {
+          "id": "a2-04.card.4",
+          "de": "Tut mir leid, ich kann nicht kommen, weil ...",
+          "back": "Apologising with a reason, to a friend or colleague.",
+          "wordId": "w.tut-mir-leid"
+        },
+        {
+          "id": "a2-04.card.5",
+          "de": "Leider kann ich nicht ..., da ...",
+          "back": "A formal excuse, for an email to a teacher or a boss."
+        },
+        {
+          "id": "a2-04.card.6",
+          "de": "Ich habe mich für Berlin entschieden, weil ...",
+          "back": "Explaining a choice: I decided on Berlin because ..."
+        },
+        {
+          "id": "a2-04.card.7",
+          "de": "Darf ich fragen, warum ...?",
+          "back": "Asking for a reason politely (Sie)."
+        },
+        {
+          "id": "a2-04.card.8",
+          "de": "Darum!",
+          "back": "Because! A child's answer. Fine as a joke with friends.",
+          "wordId": "w.darum"
+        }
+      ]
+    },
+    {
+      "id": "a2-04.s.lesen",
+      "type": "exercise",
+      "title": "An email from the Volkshochschule",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "Herr Brandt writes to his class. Read the email, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "email",
+          "who": "brandt",
+          "from": "Thomas Brandt",
+          "to": "Kurs Deutsch A2",
+          "subject": "Raumänderung und Test",
+          "subjectEn": "Room change and test",
+          "greeting": {
+            "id": "a2-04.mail.greeting",
+            "de": "Liebe Teilnehmerinnen und Teilnehmer,",
+            "en": "Dear participants,"
+          },
+          "body": [
+            {
+              "id": "a2-04.mail.1",
+              "de": "da ab nächster Woche Handwerker in Raum 2.14 arbeiten, findet unser Kurs vom 3. bis 24. November in Raum 1.08 im Erdgeschoss statt.",
+              "en": "as workmen are working in room 2.14 from next week, our course takes place in room 1.08 on the ground floor from 3 to 24 November."
+            },
+            {
+              "id": "a2-04.mail.2",
+              "de": "Der Unterricht beginnt wie immer um 18 Uhr.",
+              "en": "Lessons start at 6 pm as usual."
+            },
+            {
+              "id": "a2-04.mail.3",
+              "de": "Bitte bringen Sie am 10. November Ihr Kursbuch mit, denn wir schreiben einen kleinen Test.",
+              "en": "Please bring your coursebook on 10 November, because we're doing a short test."
+            },
+            {
+              "id": "a2-04.mail.4",
+              "de": "Wer an diesem Tag nicht kommen kann, schreibt mir bitte eine kurze E-Mail.",
+              "en": "Anyone who can't come that day, please write me a short email."
+            }
+          ],
+          "closing": {
+            "id": "a2-04.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Thomas Brandt"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-04.lesen.q1",
+          "q": "Warum ändert sich der Raum?",
+          "options": [
+            "Der Raum ist zu klein.",
+            "Im Raum arbeiten Handwerker.",
+            "Der Kurs ist neu."
+          ],
+          "answer": 1,
+          "why": "da ab nächster Woche Handwerker in Raum 2.14 arbeiten: the reason comes with da."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.lesen.q2",
+          "q": "Der Kurs beginnt ...",
+          "options": [
+            "früher.",
+            "später.",
+            "zur gleichen Zeit."
+          ],
+          "answer": 2,
+          "why": "Der Unterricht beginnt wie immer um 18 Uhr: as always."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.lesen.q3",
+          "q": "Am 10. November ...",
+          "options": [
+            "fällt der Kurs aus.",
+            "gibt es einen Test.",
+            "brauchen die Teilnehmenden kein Buch."
+          ],
+          "answer": 1,
+          "why": "denn wir schreiben einen kleinen Test. And they need the book."
+        }
+      ]
+    },
+    {
+      "id": "a2-04.s.schreiben",
+      "type": "yourTurn",
+      "title": "An email to Herr Brandt",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "You can't come to the test on 10 November. Write to Herr Brandt (30 to 40 words).",
+      "points": [
+        "Apologise and give the reason.",
+        "Ask if you can do the test on another day.",
+        "Ask what you should study."
+      ],
+      "words": [
+        "Lieber Herr Brandt,",
+        "leider kann ich ... nicht ..., weil ...",
+        "Kann ich den Test ...?",
+        "Was soll ich ...?",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "who": "priya",
+          "from": "Priya Nair",
+          "to": "Thomas Brandt",
+          "subject": "Test am 10. November",
+          "subjectEn": "Test on 10 November",
+          "greeting": {
+            "id": "a2-04.reply.greeting",
+            "de": "Lieber Herr Brandt,",
+            "en": "Dear Herr Brandt,"
+          },
+          "body": [
+            {
+              "id": "a2-04.reply.1",
+              "de": "leider kann ich am 10. November nicht zum Kurs kommen, weil ich eine Dienstreise nach München habe.",
+              "en": "unfortunately I can't come to the course on 10 November, because I have a business trip to Munich."
+            },
+            {
+              "id": "a2-04.reply.2",
+              "de": "Kann ich den Test an einem anderen Tag schreiben?",
+              "en": "Can I do the test on another day?"
+            },
+            {
+              "id": "a2-04.reply.3",
+              "de": "Und was soll ich für den Test lernen?",
+              "en": "And what should I study for the test?"
+            }
+          ],
+          "closing": {
+            "id": "a2-04.reply.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 2: an email to a teacher uses Sie, Lieber Herr ... or Liebe Frau ..., and your full name at the end. weil sends habe to the end."
+    },
+    {
+      "id": "a2-04.s.sprechen",
+      "type": "yourTurn",
+      "title": "Learning German",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Talk for about one minute about learning German, with a sentence or two for each point. Give at least two reasons with weil, and start one sentence with the weil-clause.",
+      "points": [
+        "Seit wann?",
+        "Warum?",
+        "Was ist schwer?",
+        "Was machst du außerhalb vom Kurs?"
+      ],
+      "words": [
+        "Ich lerne seit ... Deutsch.",
+        "..., weil ...",
+        "Weil ..., ...",
+        "Schwer finde ich ...",
+        "Außerhalb vom Kurs ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich lerne seit einem Jahr Deutsch.",
+            "en": "I've been learning German for a year."
+          },
+          {
+            "de": "Ich lerne Deutsch, weil ich hier richtig leben möchte, nicht nur arbeiten.",
+            "en": "I'm learning German because I want to really live here, not just work."
+          },
+          {
+            "de": "Schwer finde ich die Verben am Ende, weil ich sie oft vergesse!",
+            "en": "I find the verbs at the end hard, because I often forget them!"
+          },
+          {
+            "de": "Weil ich gern koche, lese ich deutsche Rezepte. Und ich spreche viel mit meinem Mitbewohner.",
+            "en": "Because I like cooking, I read German recipes. And I talk a lot with my flatmate."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: a reason with weil makes every answer longer and more natural. Starting with the weil-clause shows the examiner you know verb, comma, verb."
+    },
+    {
+      "id": "a2-04.s.bild",
+      "type": "yourTurn",
+      "title": "The office kitchen",
+      "skill": "bild",
+      "task": "Describe the photo in five or six sentences: where it is, who you can see and what they are doing. Then invent their conversation: one asks three warum-questions, the other answers with weil.",
+      "points": [
+        "Where is it?",
+        "Who can you see, and what are they doing?",
+        "Three warum-questions with weil-answers."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Links steht ...",
+        "der Kollege",
+        "Warum ...?",
+        "Weil ..."
+      ],
+      "picture": {
+        "id": "office-kitchen",
+        "spots": [
+          {
+            "id": "office-becher",
+            "x": 27,
+            "y": 31,
+            "article": "der",
+            "de": "Becher",
+            "en": "the mug"
+          },
+          {
+            "id": "office-mikrowelle",
+            "x": 31,
+            "y": 39,
+            "article": "die",
+            "de": "Mikrowelle",
+            "en": "the microwave"
+          },
+          {
+            "id": "office-wasserkocher",
+            "x": 58,
+            "y": 36,
+            "article": "der",
+            "de": "Wasserkocher",
+            "en": "the kettle"
+          },
+          {
+            "id": "office-schrank",
+            "x": 41,
+            "y": 12,
+            "article": "der",
+            "de": "Schrank",
+            "en": "the cupboard"
+          },
+          {
+            "id": "office-kollege",
+            "x": 68,
+            "y": 30,
+            "article": "der",
+            "de": "Kollege",
+            "en": "the colleague"
+          },
+          {
+            "id": "office-muelleimer",
+            "x": 95,
+            "y": 68,
+            "article": "der",
+            "de": "Mülleimer",
+            "en": "the bin"
+          },
+          {
+            "id": "office-tisch",
+            "x": 55,
+            "y": 85,
+            "article": "der",
+            "de": "Tisch",
+            "en": "the table"
+          },
+          {
+            "id": "office-stuhl",
+            "x": 80,
+            "y": 85,
+            "article": "der",
+            "de": "Stuhl",
+            "en": "the chair"
+          },
+          {
+            "id": "office-kaffee",
+            "x": 39,
+            "y": 87,
+            "article": "der",
+            "de": "Kaffee",
+            "en": "the coffee"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man eine kleine Büroküche.",
+            "en": "In the picture you can see a small office kitchen."
+          },
+          {
+            "de": "Links steht ein Mann mit einem Becher in der Hand.",
+            "en": "On the left there's a man with a mug in his hand."
+          },
+          {
+            "de": "Hinten steht sein Kollege am Wasserkocher und macht vielleicht Tee.",
+            "en": "At the back his colleague is standing at the kettle and maybe making tea."
+          },
+          {
+            "de": "Vorne ist ein blauer Tisch mit Kaffee und Tassen.",
+            "en": "In front there's a blue table with coffee and mugs."
+          },
+          {
+            "de": "Warum trinkst du Tee? — Weil ich Kaffee nicht mag.",
+            "en": "Why are you drinking tea? — Because I don't like coffee."
+          },
+          {
+            "de": "Warum bist du so früh hier? — Weil ich um neun ein Meeting habe. Und warum fragst du so viel? — Weil ich neugierig bin!",
+            "en": "Why are you here so early? — Because I have a meeting at nine. And why are you asking so much? — Because I'm curious!"
+          }
+        ]
+      },
+      "tip": "In every weil-answer, check the last word: it should be the conjugated verb (mag, habe, bin)."
+    },
+    {
+      "id": "a2-04.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-04.mistake.1",
+          "when": "Friday, the office kitchen",
+          "setup": "Did you spot Priya's slip? Stefan asks why she came to Berlin.",
+          "said": {
+            "id": "a2-04.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Weil ich möchte in Europa arbeiten.",
+            "en": "Because I want to work in Europe."
+          },
+          "reply": {
+            "id": "a2-04.mistake.1.reply",
+            "who": "stefan",
+            "mood": "happy",
+            "de": "Fast. Das Verb geht ans Ende.",
+            "en": "Almost. The verb goes to the end."
+          },
+          "fix": "English because doesn't move anything, so every English speaker makes this mistake. After weil, the conjugated verb goes last: Weil ich in Europa arbeiten möchte."
+        },
+        {
+          "id": "a2-04.mistake.2",
+          "when": "Friday, after work",
+          "setup": "Priya explains to Maya why she's learning German.",
+          "said": {
+            "id": "a2-04.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Denn ich will hier richtig leben.",
+            "en": "Because I want to really live here."
+          },
+          "reply": {
+            "id": "a2-04.mistake.2.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Fast! denn kommt nie am Anfang. Sag: Ich lerne Deutsch, denn ich will hier richtig leben.",
+            "en": "Almost! denn never comes at the start. Say: Ich lerne Deutsch, denn ich will hier richtig leben."
+          },
+          "fix": "denn can't start a sentence or answer a question on its own: the reason always comes second. To answer Warum? on its own, use weil: Weil ich hier richtig leben will."
+        },
+        {
+          "id": "a2-04.mistake.3",
+          "when": "Saturday, the Späti",
+          "setup": "Herr Öztürk asks why Priya has an umbrella.",
+          "said": {
+            "id": "a2-04.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Weil der Regen.",
+            "en": "Because of the rain."
+          },
+          "reply": {
+            "id": "a2-04.mistake.3.reply",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Ah, weil es regnet! Ja, Chefin, heute regnet es den ganzen Tag.",
+            "en": "Ah, because it's raining! Yes, boss, it's raining all day today."
+          },
+          "fix": "weil needs a whole clause with a verb: weil es regnet. Because of the rain uses a different word, wegen, which comes in Module 3."
+        }
+      ]
+    },
+    {
+      "id": "a2-04.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Spoken weil with the verb in slot 2 isn't just sloppy German: linguists have studied it for decades. Recordings of everyday talk show it has its own job. With the verb at the end, weil gives the cause: Die Straße ist nass, weil es geregnet hat. With the verb in slot 2 and a small pause, speakers often explain why they are saying something: Es hat geregnet, weil, die Straße ist ganz nass. The wet street didn't cause the rain. It's the evidence."
+    },
+    {
+      "id": "a2-04.s.quiz",
+      "type": "quiz",
+      "title": "Check your reasons",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-04.q1",
+          "q": "Join with weil: Priya lernt Deutsch. Sie lebt in Berlin.",
+          "accept": [
+            "Priya lernt Deutsch, weil sie in Berlin lebt."
+          ],
+          "why": "Priya lernt Deutsch, weil sie in Berlin lebt.",
+          "explain": "Comma, weil, the verb at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-04.q2",
+          "q": "Join with denn: Jonas bestellt Pizza. Er ist total müde.",
+          "accept": [
+            "Jonas bestellt Pizza, denn er ist total müde."
+          ],
+          "why": "Jonas bestellt Pizza, denn er ist total müde.",
+          "explain": "denn is slot 0, so ist stays in slot 2."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-04.q3",
+          "q": "Start with the weil-clause: Ich bleibe heute zu Hause. Es regnet.",
+          "accept": [
+            "Weil es regnet, bleibe ich heute zu Hause."
+          ],
+          "why": "Weil es regnet, bleibe ich heute zu Hause.",
+          "explain": "The weil-clause is slot 1, so the main verb bleibe comes straight after the comma."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.q4",
+          "q": "Ich komme heute nicht, weil ich ___.",
+          "options": [
+            "arbeiten muss",
+            "muss arbeiten",
+            "arbeite muss"
+          ],
+          "answer": 0,
+          "why": "arbeiten muss.",
+          "explain": "The conjugated modal muss goes last, after the infinitive.",
+          "whyNot": [
+            "",
+            "After weil the conjugated verb muss goes to the very end.",
+            "With a modal you need the infinitive: arbeiten muss."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.q5",
+          "q": "Ich bin müde, weil ich schlecht ___.",
+          "options": [
+            "geschlafen habe",
+            "habe geschlafen"
+          ],
+          "answer": 0,
+          "why": "geschlafen habe.",
+          "explain": "In the Perfekt the helper habe goes to the very end.",
+          "whyNot": [
+            "",
+            "After weil the helper habe goes last."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-04.q6",
+          "q": "Correct the mistake: Ich lerne Deutsch, denn ich Berlin liebe.",
+          "accept": [
+            "Ich lerne Deutsch, denn ich liebe Berlin."
+          ],
+          "why": "Ich lerne Deutsch, denn ich liebe Berlin.",
+          "explain": "After denn, normal word order: the verb in slot 2. With weil it would be weil ich Berlin liebe."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.q7",
+          "q": "Which word does NOT fit? ___ ich krank bin, kann ich heute leider nicht kommen.",
+          "options": [
+            "Da",
+            "Weil",
+            "Denn"
+          ],
+          "answer": 2,
+          "why": "Denn.",
+          "explain": "denn can't start a sentence. da is the most natural choice for an email, and weil is also correct.",
+          "whyNot": [
+            "da fits: it's the typical choice for an email.",
+            "weil fits too: it can start the sentence.",
+            ""
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-04.q8",
+          "q": "Stefan asks: Warum lernst du Deutsch? Which answer works on its own?",
+          "options": [
+            "Weil ich hier leben möchte.",
+            "Denn ich möchte hier leben.",
+            "Da ich hier leben möchte."
+          ],
+          "answer": 0,
+          "why": "Weil ich hier leben möchte.",
+          "explain": "Only weil can answer Warum? on its own.",
+          "whyNot": [
+            "",
+            "denn can't answer a question on its own.",
+            "da can't answer Warum? on its own."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Use only weil for now, and only in answers: Warum? Weil ich ... habe / bin / muss. Say five weil-answers aloud every day. Add denn next week.",
+      "revisit": "a2-04.s.three"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 4 or 5? The weil rule is the dass rule: the conjugated verb goes last. Missed 2 or 6? After denn nothing moves (ADUSO). Missed 3? Verb, comma, verb. Missed 7 or 8? denn never starts a sentence.",
+      "revisit": "a2-04.s.da-denn"
+    },
+    {
+      "min": 7,
+      "text": "You can explain yourself in German, which is half of every conversation. Time for the Module 1 task, and the exam practice if you like."
+    }
+  ],
+  "task": {
+    "text": "This week, whenever you make or turn down a plan in German, give a reason with weil: Ich kann nicht, weil ..., Ich komme gern, weil ... Keep your ears open for spoken weil with the verb in slot 2. When you catch one, you know you're listening to real German.",
+    "checklist": [
+      "A reason with weil for every plan",
+      "The verb at the end",
+      "Catch one spoken weil"
+    ]
+  }
+}

@@ -49,7 +49,7 @@ describe("loading by level", () => {
   it("lists the lesson ids of one level, or of every open level", () => {
     expect(getAllLessonIds("a1")).toHaveLength(71);
     expect(getAllLessonIds("a1").every((id) => levelOf(id) === "a1")).toBe(true);
-    expect(getAllLessonIds("a2")).toEqual(["a2-00"]); // A2 lessons are added as they are converted
+    expect(getAllLessonIds("a2")).toEqual(["a2-00", "a2-01", "a2-02", "a2-03", "a2-04", "a2-p1"]); // A2 lessons are added as they are converted
     expect(getAllLessonIds()).toEqual([...getAllLessonIds("a1"), ...getAllLessonIds("a2")]);
   });
 
@@ -87,6 +87,6 @@ describe("the learner's level", () => {
       ["A2", "Elementary"],
     ]);
     expect(rows[0]).toMatchObject({ completed: 2, total: 71 });
-    expect(rows[1]).toMatchObject({ completed: 0, total: 1 });
+    expect(rows[1]).toMatchObject({ completed: 0, total: 6 });
   });
 });

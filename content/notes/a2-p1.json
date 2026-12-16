@@ -1,0 +1,41 @@
+{
+  "key": "a2-p1",
+  "lessonId": "a2-p1",
+  "title": "The A2 exam: the four parts at a glance",
+  "topic": "Other",
+  "tags": [
+    "exam",
+    "Goethe A2",
+    "telc A2",
+    "Hören",
+    "Lesen",
+    "Schreiben",
+    "Sprechen",
+    "exam writing"
+  ],
+  "rule": "Hören and Lesen have four parts each, Schreiben has a message (20 to 30 words) and an email (30 to 40), and Sprechen has three parts in pairs. Aim for 60% in each.",
+  "body": "| Part | What you do |\n| --- | --- |\n| **Hören** (about 30 min) | Teil 1 short texts and announcements · Teil 2 a conversation, match people · Teil 3 short dialogues · Teil 4 an interview, richtig or falsch |\n| **Lesen** (about 30 min) | Teil 1 a newspaper text · Teil 2 a sign or board · Teil 3 an email or letter · Teil 4 match ads to people |\n| **Schreiben** (about 30 min) | Teil 1 a message, 20 to 30 words · Teil 2 an email, 30 to 40 words |\n| **Sprechen** (about 15 min, in pairs) | Teil 1 questions with word cards · Teil 2 talk about yourself for a minute · Teil 3 plan something together |\n\n**Hören tips**: read the questions first. The word you hear is not always the answer, and *nicht ..., sondern ...* often corrects it. Watch for *Das finde ich nicht*.\n\n**For the exam** (Schreiben, Teil 1 and Teil 2)\n\n- Three points in each task: one or two sentences for each, in order.\n- **Message**: *Hallo Carlos,* ... *LG Priya*. **Email** to someone formal: *Liebe Frau Schulz,* ... *Viele Grüße, Priya Nair*, with *Sie* throughout.\n- A reason with *weil* covers a why point quickly. Check every *weil* and *dass*: the verb goes last.\n- Count your words. Too short loses points; a little over is fine.\n\n**Sprechen Teil 3**: suggest (*Wollen wir ...?*), say no with a reason (*Da kann ich leider nicht, weil ...*), suggest again (*Wie wäre es um ...?*), agree (*Gut, abgemacht!*).",
+  "examples": [
+    {
+      "german": "Ich komme leider 15 Minuten später, weil meine U-Bahn Verspätung hat.",
+      "english": "I'm afraid I'll be 15 minutes late, because my underground train is delayed."
+    },
+    {
+      "german": "Vielen Dank für Ihre Einladung zum Kaffee!",
+      "english": "Thank you very much for your invitation for coffee!"
+    },
+    {
+      "german": "Haben Sie vielleicht am Samstagnachmittag Zeit?",
+      "english": "Are you perhaps free on Saturday afternoon?"
+    },
+    {
+      "german": "Da kann ich leider nicht, weil ich zum Zahnarzt muss.",
+      "english": "I can't then, I'm afraid, because I have to go to the dentist."
+    },
+    {
+      "german": "Gut, abgemacht!",
+      "english": "Good, it's a deal!"
+    }
+  ],
+  "exceptions": "Goethe and telc differ in small details (timings, the number of items in each part, how Sprechen is marked). Check the model test of the exam you book. Both use the same skills and task types as this practice."
+}

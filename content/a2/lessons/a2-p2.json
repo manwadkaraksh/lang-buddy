@@ -271,7 +271,7 @@
             "id": "a2-p2.hoeren4.2",
             "who": "extra",
             "name": "Frau Lenz",
-            "look": 2,
+            "look": 3,
             "mood": "happy",
             "de": "Ja, seit sechs Jahren. Vorher habe ich zehn Jahre allein gewohnt.",
             "en": "Yes, for six years. Before that I lived alone for ten years."
@@ -289,7 +289,7 @@
             "id": "a2-p2.hoeren4.4",
             "who": "extra",
             "name": "Frau Lenz",
-            "look": 2,
+            "look": 3,
             "mood": "neutral",
             "de": "Sehr gut. Aber nur, weil wir klare Regeln haben: Putzplan, Einkaufsliste, Ruhezeiten.",
             "en": "Very well. But only because we have clear rules: a cleaning rota, a shopping list, quiet hours."

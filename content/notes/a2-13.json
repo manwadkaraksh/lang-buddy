@@ -1,0 +1,34 @@
+{
+  "key": "a2-13",
+  "lessonId": "a2-13",
+  "title": "obwohl: even though",
+  "topic": "Word order",
+  "tags": [
+    "obwohl",
+    "Nebensatz",
+    "word order",
+    "verb at the end",
+    "exam writing"
+  ],
+  "rule": "obwohl (although) sends the verb to the end of its clause. If the obwohl clause comes first, the main verb comes straight after the comma: Obwohl es regnet, spielen wir.",
+  "body": "**weil** gives the expected reason. **obwohl** gives a reason not to, and it loses.\n\n- *Ich gehe zum Training, **weil** ich fit **bin**.* (expected)\n- *Ich gehe zum Training, **obwohl** ich müde **bin**.* (a surprise)\n\n| Slot 1 | Slot 2 | Rest |\n| --- | --- | --- |\n| Obwohl ich müde **bin**, | **gehe** | ich zum Training. |\n| Obwohl es **regnet**, | **fahren** | wir mit dem Rad. |\n\n- **Verb, comma, verb**: the whole *obwohl* clause fills slot 1, so the main verb comes next.\n- **Perfekt**: the helper verb goes last: *obwohl sie schlecht geschlafen **hat***.\n- **Modal verbs**: *obwohl ich früh aufstehen **muss***.\n- **The same idea three ways**: *Obwohl es regnet, ...* · *Trotz des Regens ...* · *Es regnet, aber ...*\n\n**For the exam** (A2 Schreiben, Teil 2)\n\n- An **email** of **30 to 40 words** that covers all three points.\n- In a sports club people say *du*: *Liebe Ute,* then a small letter on the next line.",
+  "examples": [
+    {
+      "german": "Ich gehe zum Training, obwohl ich müde bin.",
+      "english": "I'm going to training even though I'm tired."
+    },
+    {
+      "german": "Obwohl ich gewonnen habe, bin ich nicht zufrieden.",
+      "english": "Even though I won, I'm not happy."
+    },
+    {
+      "german": "Wir fahren mit dem Rad, obwohl es regnet.",
+      "english": "We're cycling even though it's raining."
+    },
+    {
+      "german": "Priya hat gewonnen, obwohl sie schlecht geschlafen hat.",
+      "english": "Priya won even though she slept badly."
+    }
+  ],
+  "exceptions": "trotzdem is not a conjunction: not trotzdem es regnet, but obwohl es regnet. obwohl is not ob (whether). In speech, obwohl can stand alone as an afterthought: Ich komme mit. Obwohl ... nein, ich bin zu müde."
+}

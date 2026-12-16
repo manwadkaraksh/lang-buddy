@@ -1,0 +1,1491 @@
+{
+  "id": "a2-10",
+  "number": "10",
+  "module": "a2-m3",
+  "title": "The flat of my best friend",
+  "goal": "Add adjectives to genitive phrases without fear: trotz des schlechten Wetters, die Wohnung meines besten Freundes.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya met the genitive in the team chat.",
+    "teaser": "A new Döner shop opens two streets away."
+  },
+  "words": [
+    {
+      "id": "w.einweihungsparty",
+      "de": "Einweihungsparty",
+      "en": "housewarming party",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Einweihungspartys"
+    },
+    {
+      "id": "w.blick",
+      "de": "Blick",
+      "en": "view",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Blicke"
+    },
+    {
+      "id": "w.schenken",
+      "de": "schenken",
+      "en": "to give as a present",
+      "pos": "verb",
+      "thirdPerson": "schenkt"
+    },
+    {
+      "id": "w.geschenk",
+      "de": "Geschenk",
+      "en": "present",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Geschenke"
+    },
+    {
+      "id": "w.mitbewohnerin",
+      "de": "Mitbewohnerin",
+      "en": "flatmate (f)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mitbewohnerinnen"
+    },
+    {
+      "id": "w.ehemalig",
+      "de": "ehemalig",
+      "en": "former",
+      "pos": "adj"
+    },
+    {
+      "id": "w.balkon",
+      "de": "Balkon",
+      "en": "balcony",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Balkone"
+    },
+    {
+      "id": "w.regen",
+      "de": "Regen",
+      "en": "rain",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.nachbar",
+      "de": "Nachbar",
+      "en": "neighbour (m)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Nachbarn"
+    },
+    {
+      "id": "w.planung",
+      "de": "Planung",
+      "en": "planning",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.laune",
+      "de": "Laune",
+      "en": "mood",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Launen"
+    },
+    {
+      "id": "w.kleinigkeit",
+      "de": "Kleinigkeit",
+      "en": "small thing, small gift",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kleinigkeiten"
+    },
+    {
+      "id": "w.anstossen",
+      "de": "anstoßen",
+      "en": "to clink glasses, to toast",
+      "pos": "verb",
+      "thirdPerson": "stößt an"
+    },
+    {
+      "id": "w.eines-tages",
+      "de": "eines Tages",
+      "en": "one day",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.glueckwunsch-wohnung",
+      "de": "Herzlichen Glückwunsch zur neuen Wohnung!",
+      "en": "Congratulations on your new flat!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.danke-abend",
+      "de": "Danke für den schönen Abend!",
+      "en": "Thanks for a lovely evening!",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-10.s.scene",
+      "type": "dialogue",
+      "title": "A housewarming in the rain",
+      "caption": "Listen first without reading. Then listen again and read along. Look for an adjective between a genitive article and its noun: des kleinen Parks, meines netten Nachbarn.",
+      "moments": [
+        {
+          "id": "a2-10.scene.m1",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "Maya's new flat, five minutes from Priya's street · Saturday evening, it's pouring",
+          "lines": [
+            {
+              "id": "a2-10.scene.m1.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Hallo, kommt rein! Wegen des starken Regens feiern wir leider nicht auf dem Balkon.",
+              "en": "Hi, come in! Because of the heavy rain we're not celebrating on the balcony, unfortunately."
+            },
+            {
+              "id": "a2-10.scene.m1.2",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Moin! Krass, schön hier. Und der Blick!",
+              "en": "Hi! Wow, it's nice here. And the view!"
+            },
+            {
+              "id": "a2-10.scene.m1.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ja, vom Fenster sieht man die Bäume des kleinen Parks.",
+              "en": "Yes, from the window you can see the trees of the little park."
+            },
+            {
+              "id": "a2-10.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Und das Sofa ist toll! Ist es neu?",
+              "en": "And the sofa is great! Is it new?"
+            },
+            {
+              "id": "a2-10.scene.m1.5",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Nein, das ist das alte Sofa meines netten Nachbarn. Er hat es mir geschenkt.",
+              "en": "No, it's my nice neighbour's old sofa. He gave it to me."
+            },
+            {
+              "id": "a2-10.scene.m1.6",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Servus! Priya, schau mal: Das Bild da ist ein Geschenk ihrer besten Freundin aus Leeds.",
+              "en": "Hi! Priya, look: that picture is a present from her best friend in Leeds."
+            },
+            {
+              "id": "a2-10.scene.m1.7",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Schön! Und trotz des schlechte Wetters sind so viele Leute da!",
+              "en": "Lovely! And despite the bad weather, so many people are here!",
+              "mistake": true
+            },
+            {
+              "id": "a2-10.scene.m1.8",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Trotz des schlechten Wetters! Im Genitiv ist das ganz einfach: Mit Artikel ist die Endung immer gleich.",
+              "en": "Despite the bad weather! In the genitive it's really easy: with an article, the ending is always the same, -en."
+            },
+            {
+              "id": "a2-10.scene.m1.9",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Immer? Lena, du sagst nie ganz einfach ohne aber.",
+              "en": "Always? Lena, you never say really easy without a but."
+            },
+            {
+              "id": "a2-10.scene.m1.10",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Aber ohne Artikel ist es anders. Zum Beispiel: Wegen schlechter Planung gibt es keine Getränke mehr!",
+              "en": "But without an article it's different. For example: because of bad planning, there are no drinks left!",
+              "stage": "(laughs)"
+            },
+            {
+              "id": "a2-10.scene.m1.11",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Was?!",
+              "en": "What?!"
+            },
+            {
+              "id": "a2-10.scene.m1.12",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Keine Panik, Jonas. Im Kühlschrank ist noch genug. Lena macht nur ein Beispiel.",
+              "en": "Don't panic, Jonas. There's still enough in the fridge. Lena's just giving an example."
+            },
+            {
+              "id": "a2-10.scene.m1.13",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Auf Maya und die neue Wohnung meiner ehemaligen Mitbewohnerin!",
+              "en": "To Maya, and the new flat of my former flatmate!",
+              "stage": "(raises his glass)"
+            },
+            {
+              "id": "a2-10.scene.m1.14",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Danke, dass ihr trotz des Regens gekommen seid! Prost!",
+              "en": "Thanks for coming despite the rain! Cheers!"
+            }
+          ],
+          "collects": [
+            "w.einweihungsparty",
+            "w.blick",
+            "w.schenken",
+            "w.geschenk",
+            "w.mitbewohnerin",
+            "w.ehemalig",
+            "w.balkon",
+            "w.regen",
+            "w.nachbar",
+            "w.planung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-10.s.hoeren",
+      "type": "exercise",
+      "title": "Who brought what?",
+      "skill": "hoeren",
+      "part": "Teil 2",
+      "intro": "Later that evening, Maya looks at the presents. Read the questions first, then listen. A tip: wollte zuerst ... aber dann (first wanted ... but then) signals a change of plan, and the second option is the answer.",
+      "source": {
+        "kind": "listen",
+        "place": "Maya's living room, later that evening",
+        "lines": [
+          {
+            "id": "a2-10.hoeren.1",
+            "who": "priya",
+            "mood": "surprised",
+            "de": "Wow, so viele Geschenke!",
+            "en": "Wow, so many presents!"
+          },
+          {
+            "id": "a2-10.hoeren.2",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Ja! Jonas hat Brot und Salz mitgebracht. Das ist eine deutsche Tradition für eine neue Wohnung.",
+            "en": "Yes! Jonas brought bread and salt. That's a German tradition for a new home."
+          },
+          {
+            "id": "a2-10.hoeren.3",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Von dir habe ich diese schöne Pflanze. Lena wollte zuerst Wein mitbringen, aber dann hat sie Schokolade gekauft, weil ich keinen Alkohol trinke.",
+            "en": "From you I got this lovely plant. Lena first wanted to bring wine, but then she bought chocolate, because I don't drink alcohol."
+          },
+          {
+            "id": "a2-10.hoeren.4",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Und das Sofa ist das alte Sofa meines netten Nachbarn.",
+            "en": "And the sofa is my nice neighbour's old sofa."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-10.hoeren.q1",
+          "q": "What did Jonas bring?",
+          "options": [
+            "bread and salt",
+            "a plant",
+            "a bottle of wine",
+            "chocolate"
+          ],
+          "answer": 0,
+          "why": "Jonas hat Brot und Salz mitgebracht."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.hoeren.q2",
+          "q": "What did Priya give Maya?",
+          "options": [
+            "a picture",
+            "a plant",
+            "chocolate",
+            "bread and salt"
+          ],
+          "answer": 1,
+          "why": "Von dir habe ich diese schöne Pflanze: Maya says it to Priya."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.hoeren.q3",
+          "q": "What did Lena bring in the end?",
+          "options": [
+            "a bottle of wine",
+            "chocolate",
+            "a plant"
+          ],
+          "answer": 1,
+          "why": "wollte zuerst Wein, aber dann ... Schokolade: the second option is the answer."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.hoeren.q4",
+          "q": "Where is the sofa from?",
+          "options": [
+            "It's new.",
+            "Maya's neighbour gave it to her.",
+            "It's from Leeds."
+          ],
+          "answer": 1,
+          "why": "das alte Sofa meines netten Nachbarn. The picture is the present from Leeds."
+        }
+      ]
+    },
+    {
+      "id": "a2-10.s.rule1",
+      "type": "explore",
+      "title": "Rule 1: an article in front? Then -en",
+      "intro": "An adjective in front of a noun takes an ending. In the genitive the rule is the friendliest in German: after any article (des, der, eines, einer, meines, meiner, keines ...) the adjective ends in -en. Always.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "After",
+          "Masculine",
+          "Feminine",
+          "Neuter",
+          "Plural"
+        ],
+        "deColumns": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "des, der",
+            "des netten Nachbarn",
+            "der netten Nachbarin",
+            "des kleinen Parks",
+            "der netten Nachbarn"
+          ],
+          [
+            "eines, meines ...",
+            "eines netten Nachbarn",
+            "einer netten Nachbarin",
+            "meines kleinen Hauses",
+            "meiner netten Nachbarn"
+          ]
+        ]
+      },
+      "fact": "Why so simple? German shows the case once. des, eines and meines can only be genitive, and the noun often carries an -s too, so the adjective relaxes to -en. Just don't forget the noun: des kleinen Parks, meines besten Freundes, and weak nouns keep their -n: meines netten Nachbarn."
+    },
+    {
+      "id": "a2-10.s.rule2",
+      "type": "explore",
+      "title": "Rule 2: no article",
+      "intro": "Without an article, the adjective has to show the case itself. You'll mostly meet this in written German: news, signs, menus and formal letters. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-10.rule2.fem",
+            "label": "Feminine and plural: -er",
+            "de": "wegen schlechter Planung",
+            "detail": "No article to carry the case, so the adjective takes the ending of der: -er. Also: trotz großer Mühe (despite great effort), die Preise neuer Wohnungen (the prices of new flats).",
+            "listen": true
+          },
+          {
+            "id": "a2-10.rule2.masc",
+            "label": "Masculine and neuter: -en",
+            "de": "wegen starken Regens",
+            "detail": "You'd expect -es, from des. But the noun already has its -s, so the adjective falls back to -en: trotz schlechten Wetters.",
+            "listen": true
+          },
+          {
+            "id": "a2-10.rule2.two",
+            "label": "Two adjectives?",
+            "de": "trotz des kalten, nassen Wetters",
+            "detail": "They all take the same ending. Despite the cold, wet weather.",
+            "listen": true
+          },
+          {
+            "id": "a2-10.rule2.speech",
+            "label": "And in speech?",
+            "de": "die Wohnung von meinem besten Freund",
+            "detail": "In speech, von + dative is normal. After an article the dative ending is -en too. Compare the written die Wohnung meines besten Freundes: dative Freund, genitive Freundes.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-10.s.think",
+      "type": "walkthrough",
+      "title": "Fix: trotz des schlechte Wetters",
+      "goal": "Despite the bad weather, so many people are here!",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-10.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "trotz des schlechte Wetters",
+                "at": [
+                  30,
+                  30
+                ],
+                "size": 28,
+                "tone": "muted",
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-10.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "f",
+                "text": "trotz des schlechten Wetters",
+                "at": [
+                  30,
+                  85
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "fn",
+                "text": "article in front: -en",
+                "at": [
+                  30,
+                  125
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-10.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "meines besten Freundes",
+                "at": [
+                  30,
+                  175
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "written",
+                "at": [
+                  420,
+                  183
+                ],
+                "size": 18,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-10.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "v",
+                "text": "von meinem besten Freund",
+                "at": [
+                  30,
+                  230
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "vn",
+                "text": "spoken",
+                "at": [
+                  420,
+                  238
+                ],
+                "size": 18,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-10.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "p",
+                "text": "wegen schlechter Planung",
+                "at": [
+                  30,
+                  295
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "pn",
+                "text": "no article, feminine: -er",
+                "at": [
+                  30,
+                  335
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-10.think.1",
+          "ask": "Priya said trotz des schlechte Wetters. Which part needs work?",
+          "answer": "The adjective schlechte.",
+          "why": "trotz takes the genitive, and des Wetters is right: neuter, des, and the noun's -s. Only the adjective ending is wrong."
+        },
+        {
+          "kind": "try",
+          "id": "a2-10.think.2",
+          "prompt": "After des in the genitive, the adjective ends in ...",
+          "options": [
+            "-en",
+            "-e",
+            "-es"
+          ],
+          "answer": 0,
+          "explain": "After any article in the genitive: -en.",
+          "whyNot": [
+            "",
+            "-e only appears in the nominative singular and in the feminine or neuter accusative.",
+            "-es would show the case a second time, but des already does that."
+          ],
+          "build": "trotz des **schlechten** Wetters"
+        },
+        {
+          "kind": "try",
+          "id": "a2-10.think.3",
+          "prompt": "Now in writing: my best friend's flat.",
+          "options": [
+            "die Wohnung meines besten Freundes",
+            "die Wohnung meines bester Freund",
+            "die Wohnung meinem besten Freund"
+          ],
+          "answer": 0,
+          "explain": "meines, the adjective with -en, and the noun with -es.",
+          "whyNot": [
+            "",
+            "bester is the nominative ending, and the noun is missing its -es.",
+            "meinem is dative. It needs von in front: von meinem besten Freund."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-10.think.4",
+          "prompt": "And the same thing in speech, with von?",
+          "options": [
+            "die Wohnung von meinem besten Freund",
+            "die Wohnung von meines besten Freundes",
+            "die Wohnung von meinem bester Freund"
+          ],
+          "answer": 0,
+          "explain": "von takes the dative: meinem, -en again, and no -es on the noun.",
+          "whyNot": [
+            "",
+            "von never takes the genitive: von meinem.",
+            "After meinem the adjective ends in -en."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-10.think.5",
+          "prompt": "No article, feminine: because of bad planning.",
+          "options": [
+            "wegen schlechter Planung",
+            "wegen schlechten Planung",
+            "wegen schlechte Planung"
+          ],
+          "answer": 0,
+          "explain": "No article, feminine: the adjective takes the ending of der, -er.",
+          "whyNot": [
+            "",
+            "-en is for when there's an article in front, or for masculine and neuter nouns.",
+            "-e is never a genitive ending."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-10.think.6",
+          "ask": "And Jonas's toast?",
+          "answer": "Auf die neue Wohnung meiner ehemaligen Mitbewohnerin!",
+          "why": "meiner is the feminine genitive, ehemaligen has -en after an article, and Mitbewohnerin is feminine, so it takes no ending."
+        }
+      ],
+      "finish": {
+        "de": "Trotz des schlechten Wetters sind so viele Leute da!",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-10.s.practice",
+      "type": "practice",
+      "title": "Adjectives in the genitive",
+      "rule": "After any article in the genitive, the adjective ends in -en. With no article: -en for masculine and neuter, -er for feminine and plural. Masculine and neuter nouns keep their -s.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-10.pr.q1",
+          "q": "Am Ende des lang___ Tages bin ich total müde.",
+          "options": [
+            "en",
+            "e",
+            "es"
+          ],
+          "answer": 0,
+          "why": "After des: -en. des langen Tages.",
+          "whyNot": [
+            "",
+            "-e is never a genitive ending.",
+            "des already shows the case. The adjective takes -en."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-10.pr.q2",
+          "q": "Fill both gaps: Ich wohne in der Nähe des groß___ Bahnhof___.",
+          "accept": [
+            "en s",
+            "großen Bahnhofs",
+            "des großen Bahnhofs"
+          ],
+          "why": "des großen Bahnhofs: -en on the adjective, -s on the masculine noun."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.pr.q3",
+          "q": "Das ist das Büro ___ Teamleiterin.",
+          "options": [
+            "unserer neuen",
+            "unsere neue",
+            "unserer neue"
+          ],
+          "answer": 0,
+          "why": "Feminine genitive: unserer, then -en.",
+          "whyNot": [
+            "",
+            "That's the nominative.",
+            "After unserer the adjective needs -en."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.pr.q4",
+          "q": "Was ist die Meinung der ander___ Kollegen?",
+          "options": [
+            "en",
+            "e",
+            "er"
+          ],
+          "answer": 0,
+          "why": "After der: -en, plural included.",
+          "whyNot": [
+            "",
+            "-e is never a genitive ending.",
+            "-er is only for feminine and plural with no article."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.pr.q5",
+          "q": "No article: Die Preise neu___ Wohnungen sind hoch.",
+          "options": [
+            "er",
+            "en",
+            "e"
+          ],
+          "answer": 0,
+          "why": "Plural with no article: the adjective takes -er, from der.",
+          "whyNot": [
+            "",
+            "-en needs an article in front, or a masculine or neuter noun.",
+            "-e is never a genitive ending."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.pr.q6",
+          "q": "No article: wegen stark___ Verkehrs",
+          "gloss": "der Verkehr = traffic",
+          "options": [
+            "en",
+            "es",
+            "er"
+          ],
+          "answer": 0,
+          "why": "Masculine with no article: -en, because Verkehrs already has its -s.",
+          "whyNot": [
+            "",
+            "You'd expect -es, but the noun's -s is enough.",
+            "-er is for feminine and plural nouns."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-10.pr.q7",
+          "q": "Write it with the genitive: die Katze von meiner netten Nachbarin",
+          "accept": [
+            "die Katze meiner netten Nachbarin"
+          ],
+          "why": "die Katze meiner netten Nachbarin. Feminine: meiner, -en, and no ending on the noun."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.pr.q8",
+          "q": "Two adjectives: trotz des ___ Wetters",
+          "options": [
+            "kalten, nassen",
+            "kalte, nasse",
+            "kalten, nasse"
+          ],
+          "answer": 0,
+          "why": "Every adjective takes the same ending: -en, -en.",
+          "whyNot": [
+            "",
+            "-e is never a genitive ending.",
+            "Both adjectives need the same ending."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-10.s.system",
+      "type": "explore",
+      "title": "All four cases on one page",
+      "intro": "Now that you have the genitive, here's the whole system after der, die and das. The one idea to remember: the dative and genitive rows are pure -en.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Case",
+          "Masculine",
+          "Feminine",
+          "Neuter",
+          "Plural"
+        ],
+        "deColumns": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Nominative",
+            "der alte Tisch",
+            "die alte Lampe",
+            "das alte Sofa",
+            "die alten Stühle"
+          ],
+          [
+            "Accusative",
+            "den alten Tisch",
+            "die alte Lampe",
+            "das alte Sofa",
+            "die alten Stühle"
+          ],
+          [
+            "Dative",
+            "dem alten Tisch",
+            "der alten Lampe",
+            "dem alten Sofa",
+            "den alten Stühlen"
+          ],
+          [
+            "Genitive",
+            "des alten Tisches",
+            "der alten Lampe",
+            "des alten Sofas",
+            "der alten Stühle"
+          ]
+        ]
+      },
+      "fact": "The five e's: after der, die and das, the ending is -e in only five places: the three nominative singulars and the feminine and neuter accusative. Everywhere else it's -en. After ein and mein it works the same way in the dative and genitive: einem alten Tisch, eines alten Tisches."
+    },
+    {
+      "id": "a2-10.s.fixed",
+      "type": "explore",
+      "title": "Old genitives you'll hear every day",
+      "intro": "German has a few old genitive phrases that work like single words. Learn them as chunks.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "Meaning"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "eines Tages",
+            "one day"
+          ],
+          [
+            "meiner Meinung nach",
+            "in my opinion"
+          ],
+          [
+            "guter Laune sein",
+            "to be in a good mood"
+          ],
+          [
+            "am Ende des Tages",
+            "at the end of the day"
+          ],
+          [
+            "Anfang des Monats",
+            "at the start of the month"
+          ],
+          [
+            "trotz allem",
+            "despite everything"
+          ]
+        ]
+      },
+      "fact": "Jonas ist heute guter Laune: Jonas is in a good mood today. And a sentence to keep: Eines Tages spreche ich perfekt Deutsch! One day I'll speak perfect German."
+    },
+    {
+      "id": "a2-10.s.cards",
+      "type": "flipCards",
+      "title": "At a housewarming",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-10.card.1",
+          "de": "Herzlichen Glückwunsch zur neuen Wohnung!",
+          "back": "Say it when you arrive.",
+          "wordId": "w.glueckwunsch-wohnung"
+        },
+        {
+          "id": "a2-10.card.2",
+          "de": "Das ist für dich. Eine Kleinigkeit.",
+          "back": "Give a small present."
+        },
+        {
+          "id": "a2-10.card.3",
+          "de": "Die Wohnung ist wunderschön! Der Blick ist toll!",
+          "back": "Pay a compliment."
+        },
+        {
+          "id": "a2-10.card.4",
+          "de": "Woher hast du das Bild?",
+          "back": "Ask where something is from."
+        },
+        {
+          "id": "a2-10.card.5",
+          "de": "Auf dich und die neue Wohnung! Prost!",
+          "back": "Make a toast."
+        },
+        {
+          "id": "a2-10.card.6",
+          "de": "Danke für den schönen Abend!",
+          "back": "Thank the host when you leave.",
+          "wordId": "w.danke-abend"
+        },
+        {
+          "id": "a2-10.card.7",
+          "de": "Brot und Salz",
+          "back": "A traditional German housewarming present: bread so you never go hungry, and salt so life never loses its taste."
+        }
+      ]
+    },
+    {
+      "id": "a2-10.s.lesen",
+      "type": "exercise",
+      "title": "Maya's invitation",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "Maya's email to her friends a week before the party. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "email",
+          "who": "maya",
+          "from": "Maya Brooks",
+          "to": "Priya, Jonas, Lena",
+          "subject": "Einweihungsparty am Samstag!",
+          "subjectEn": "Housewarming party on Saturday!",
+          "greeting": {
+            "id": "a2-10.invite.greeting",
+            "de": "Hallo ihr Lieben,",
+            "en": "Hi, my dears,"
+          },
+          "body": [
+            {
+              "id": "a2-10.invite.1",
+              "de": "endlich habe ich meine eigene Wohnung, fünf Minuten von meiner alten WG!",
+              "en": "at last I have my own flat, five minutes from my old flatshare!"
+            },
+            {
+              "id": "a2-10.invite.2",
+              "de": "Ich lade euch am Samstag ab 19 Uhr zur Einweihungsparty ein.",
+              "en": "I'm inviting you to my housewarming party on Saturday from 7 pm."
+            },
+            {
+              "id": "a2-10.invite.3",
+              "de": "Wegen des kleinen Balkons können wir leider nicht draußen grillen, aber ich koche ein englisches Curry.",
+              "en": "Because the balcony is small, we can't have a barbecue outside, unfortunately, but I'm cooking an English curry."
+            },
+            {
+              "id": "a2-10.invite.4",
+              "de": "Bitte bringt nur gute Laune mit, keine Geschenke! Wer möchte, kann trotzdem ein Getränk mitbringen.",
+              "en": "Please bring nothing but a good mood, no presents! Anyone who wants to can still bring a drink."
+            }
+          ],
+          "closing": {
+            "id": "a2-10.invite.closing",
+            "de": "Bis Samstag!",
+            "en": "See you on Saturday!"
+          },
+          "signature": "Eure Maya"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-10.lesen.q1",
+          "q": "Maya ...",
+          "options": [
+            "wohnt noch in der WG.",
+            "wohnt jetzt allein in der Nähe.",
+            "zieht nach Leeds."
+          ],
+          "answer": 1,
+          "why": "meine eigene Wohnung, fünf Minuten von meiner alten WG."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.lesen.q2",
+          "q": "Warum gibt es kein Grillen?",
+          "options": [
+            "wegen des Wetters",
+            "wegen des Balkons",
+            "wegen der Nachbarn"
+          ],
+          "answer": 1,
+          "why": "Wegen des kleinen Balkons. The rain came later, on the night itself."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.lesen.q3",
+          "q": "Was sollen die Gäste mitbringen?",
+          "options": [
+            "Geschenke",
+            "Essen",
+            "nichts, vielleicht ein Getränk"
+          ],
+          "answer": 2,
+          "why": "nur gute Laune, keine Geschenke ... trotzdem ein Getränk."
+        }
+      ]
+    },
+    {
+      "id": "a2-10.s.schreiben",
+      "type": "yourTurn",
+      "title": "Thank you for the party",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Write a message to Maya the morning after her party (20 to 30 words).",
+      "points": [
+        "Thank her for the evening.",
+        "Say what you liked best, with a genitive.",
+        "Invite her to your place."
+      ],
+      "words": [
+        "Liebe Maya, danke für ...",
+        "Am besten hat mir ... gefallen.",
+        "die Bäume des Parks",
+        "Komm doch ... zu uns!"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-10.chat.1",
+              "who": "priya",
+              "de": "Liebe Maya, danke für den tollen Abend! Am besten hat mir der Blick auf die Bäume des kleinen Parks gefallen. Komm doch nächste Woche zu uns, ich koche indisch! LG Priya",
+              "en": "Dear Maya, thanks for a great evening! What I liked best was the view of the trees in the little park. Come round to ours next week, I'll cook Indian food! Best, Priya",
+              "time": "10:05"
+            },
+            {
+              "id": "a2-10.chat.2",
+              "who": "maya",
+              "de": "Sehr gerne! Ich bringe den Nachtisch mit.",
+              "en": "I'd love to! I'll bring dessert.",
+              "time": "10:12"
+            }
+          ]
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 1: thank, say what you liked, invite. Am besten hat mir ... gefallen is a useful way to say what you liked best."
+    },
+    {
+      "id": "a2-10.s.sprechen",
+      "type": "yourTurn",
+      "title": "A present for Maya",
+      "skill": "sprechen",
+      "part": "Teil 3",
+      "task": "Exam style: you and a friend want to buy a housewarming present for Maya together. Decide what to buy, how much to spend and when to go shopping.",
+      "points": [
+        "Suggest a present.",
+        "React, and suggest something else.",
+        "Agree on the price.",
+        "Agree on a time."
+      ],
+      "words": [
+        "Was schenken wir ...?",
+        "Wie wäre es mit ...?",
+        "Lieber ..., weil ...",
+        "Hast du am ... Zeit?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "A: Was schenken wir Maya zur neuen Wohnung?",
+            "en": "A: What shall we give Maya for her new flat?"
+          },
+          {
+            "de": "B: Wie wäre es mit einer Pflanze? Sie hat viel Platz am Fenster.",
+            "en": "B: How about a plant? She has lots of space by the window."
+          },
+          {
+            "de": "A: Lieber eine große Kerze. Wegen ihrer vielen Pflanzen hat sie keinen Platz mehr am Fenster.",
+            "en": "A: A big candle would be better. Because of all her plants, she has no room left by the window."
+          },
+          {
+            "de": "B: Gute Idee. Wir zahlen jeder zehn Euro, okay? Hast du am Freitag nach der Arbeit Zeit?",
+            "en": "B: Good idea. We pay ten euros each, OK? Are you free on Friday after work?"
+          },
+          {
+            "de": "A: Ja, um sechs. Abgemacht!",
+            "en": "A: Yes, at six. It's a deal!"
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 3: suggest, react with a reason, then agree. You don't have to agree straight away. A good no with a reason (Lieber ..., weil ...) shows more German."
+    },
+    {
+      "id": "a2-10.s.bild",
+      "type": "yourTurn",
+      "title": "A flat in the evening",
+      "skill": "bild",
+      "task": "Imagine this is Maya's new flat. Describe the photo with at least two genitive phrases with an adjective. Then guess whose flat it really is: Das ist bestimmt die Wohnung eines ... / einer ...",
+      "points": [
+        "Where is everything? In der Mitte des Zimmers, links, rechts, hinter ...",
+        "Two genitives with an adjective: die Lichter der anderen Häuser ...",
+        "A guess: whose flat is it?"
+      ],
+      "words": [
+        "in der Mitte des großen Zimmers",
+        "die Lichter der anderen Häuser",
+        "trotz des alten Fernsehers",
+        "Das ist bestimmt die Wohnung eines ..."
+      ],
+      "picture": {
+        "id": "evening-living-room",
+        "spots": [
+          {
+            "id": "livingroom-sofa",
+            "x": 52,
+            "y": 72,
+            "article": "das",
+            "de": "Sofa",
+            "en": "the sofa"
+          },
+          {
+            "id": "livingroom-fenster",
+            "x": 50,
+            "y": 28,
+            "article": "das",
+            "de": "Fenster",
+            "en": "the window"
+          },
+          {
+            "id": "livingroom-vorhang",
+            "x": 25,
+            "y": 25,
+            "article": "der",
+            "de": "Vorhang",
+            "en": "the curtain"
+          },
+          {
+            "id": "livingroom-fernseher",
+            "x": 13,
+            "y": 50,
+            "article": "der",
+            "de": "Fernseher",
+            "en": "the television"
+          },
+          {
+            "id": "livingroom-stehlampe",
+            "x": 86,
+            "y": 40,
+            "article": "die",
+            "de": "Stehlampe",
+            "en": "the floor lamp"
+          },
+          {
+            "id": "livingroom-sessel",
+            "x": 84,
+            "y": 50,
+            "article": "der",
+            "de": "Sessel",
+            "en": "the armchair"
+          },
+          {
+            "id": "livingroom-laptop",
+            "x": 55,
+            "y": 55,
+            "article": "der",
+            "de": "Laptop",
+            "en": "the laptop"
+          },
+          {
+            "id": "livingroom-spiegel",
+            "x": 7,
+            "y": 25,
+            "article": "der",
+            "de": "Spiegel",
+            "en": "the mirror"
+          },
+          {
+            "id": "livingroom-teppich",
+            "x": 90,
+            "y": 72,
+            "article": "der",
+            "de": "Teppich",
+            "en": "the rug"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man das Wohnzimmer einer modernen Wohnung. Es ist Abend.",
+            "en": "In the picture you can see the living room of a modern flat. It's evening."
+          },
+          {
+            "de": "In der Mitte des großen Zimmers stehen zwei braune Sofas.",
+            "en": "In the middle of the big room there are two brown sofas."
+          },
+          {
+            "de": "Durch das Fenster sieht man die Lichter der anderen Häuser.",
+            "en": "Through the window you can see the lights of the other buildings."
+          },
+          {
+            "de": "Die Vorhänge haben ein lustiges Muster mit großen schwarzen Kreisen.",
+            "en": "The curtains have a funny pattern with big black circles."
+          },
+          {
+            "de": "Links steht ein alter Fernseher, und rechts steht eine Stehlampe neben einem schwarzen Sessel.",
+            "en": "On the left there's an old television, and on the right there's a floor lamp next to a black armchair."
+          },
+          {
+            "de": "Trotz des alten Fernsehers ist das Zimmer sehr gemütlich.",
+            "en": "Despite the old television, the room is very cosy."
+          },
+          {
+            "de": "Ich glaube, das ist die Wohnung eines jungen Designers.",
+            "en": "I think this is a young designer's flat."
+          }
+        ]
+      },
+      "tip": "Check each genitive: after an article the adjective ends in -en (der anderen Häuser, des großen Zimmers), and masculine and neuter nouns keep their -s (des Zimmers, des Fernsehers)."
+    },
+    {
+      "id": "a2-10.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-10.mistake.1",
+          "when": "Saturday evening, Maya's flat",
+          "setup": "Did you spot Priya's slip? She's surprised how many people came.",
+          "said": {
+            "id": "a2-10.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Trotz des schlechte Wetters sind so viele Leute da!",
+            "en": "Despite the bad weather, so many people are here!"
+          },
+          "reply": {
+            "id": "a2-10.mistake.1.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Trotz des schlechten Wetters! Mit Artikel ist die Endung immer gleich.",
+            "en": "Trotz des schlechten Wetters! With an article, the ending is always the same."
+          },
+          "fix": "After any article in the genitive, the adjective ends in -en: trotz des schlechten Wetters. A bare -e only appears in the nominative singular and in the feminine or neuter accusative."
+        },
+        {
+          "id": "a2-10.mistake.2",
+          "when": "Saturday evening, by the sofa",
+          "setup": "Priya tells Jonas where the sofa is from.",
+          "said": {
+            "id": "a2-10.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das ist das alte Sofa ihres netten Nachbar.",
+            "en": "That's her nice neighbour's old sofa."
+          },
+          "reply": {
+            "id": "a2-10.mistake.2.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Nachbarn, mit n. Der Nachbar ist wie der Kollege.",
+            "en": "Nachbarn, with an n. Nachbar works like Kollege."
+          },
+          "fix": "The adjective changes, but the noun still needs its ending: -s or -es for most masculine and neuter nouns (des kleinen Parks, meines besten Freundes) and -n for weak nouns (ihres netten Nachbarn)."
+        },
+        {
+          "id": "a2-10.mistake.3",
+          "when": "Sunday, a message to the team",
+          "setup": "Priya writes about the cancelled barbecue.",
+          "said": {
+            "id": "a2-10.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Wegen starkes Regens haben wir nicht gegrillt.",
+            "en": "Because of heavy rain we didn't have a barbecue."
+          },
+          "reply": {
+            "id": "a2-10.mistake.3.reply",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Fast! Ohne Artikel: wegen starken Regens.",
+            "en": "Almost! With no article: wegen starken Regens."
+          },
+          "fix": "No article, masculine or neuter: -en, not -es. The -s on Regens already shows the case, so the adjective doesn't need to."
+        },
+        {
+          "id": "a2-10.mistake.4",
+          "when": "Monday, the office",
+          "setup": "Priya points at a car in the car park.",
+          "said": {
+            "id": "a2-10.mistake.4.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das ist das Auto meiner neue Kollegin.",
+            "en": "That's my new colleague's car."
+          },
+          "reply": {
+            "id": "a2-10.mistake.4.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Meiner neuen Kollegin. Nach meiner kommt -en.",
+            "en": "Meiner neuen Kollegin. After meiner comes -en."
+          },
+          "fix": "After meiner, the adjective takes -en. And feminine genitive and dative look the same: der netten Nachbarin can be either. Look at what comes before it: mit means dative, another noun means genitive (die Katze der netten Nachbarin)."
+        }
+      ]
+    },
+    {
+      "id": "a2-10.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "German says eines Tages (one day), eines Morgens (one morning) and eines Abends (one evening): all regular masculine genitives. But it also says eines Nachts (one night), even though Nacht is feminine and its genitive is der Nacht. People simply copied the pattern of the other times of day, so a feminine noun ended up with a masculine -s. Fairy tales use it all the time to start a story."
+    },
+    {
+      "id": "a2-10.s.quiz",
+      "type": "quiz",
+      "title": "Check your genitive adjectives",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-10.q1",
+          "q": "Fill the gaps: Das ist die Wohnung mein___ best___ Freund___.",
+          "accept": [
+            "es en es",
+            "meines besten Freundes",
+            "die Wohnung meines besten Freundes",
+            "Das ist die Wohnung meines besten Freundes"
+          ],
+          "why": "meines besten Freundes.",
+          "explain": "Masculine genitive: meines, the adjective takes -en, and the noun adds -es."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.q2",
+          "q": "Trotz des schlecht___ Wetters gehen wir spazieren.",
+          "options": [
+            "en",
+            "e",
+            "es"
+          ],
+          "answer": 0,
+          "why": "schlechten.",
+          "explain": "After des, a genitive adjective always ends in -en.",
+          "whyNot": [
+            "",
+            "-e is never a genitive ending.",
+            "des already shows the case."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.q3",
+          "q": "Am Ende der lang___ Woche bin ich müde.",
+          "options": [
+            "en",
+            "e",
+            "er"
+          ],
+          "answer": 0,
+          "why": "langen.",
+          "explain": "After der in the genitive, here feminine, it's -en again.",
+          "whyNot": [
+            "",
+            "-e is never a genitive ending.",
+            "-er is only for feminine and plural nouns with no article."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.q4",
+          "q": "No article: Wegen stark___ Regens fällt das Spiel aus.",
+          "options": [
+            "en",
+            "es",
+            "er"
+          ],
+          "answer": 0,
+          "why": "starken.",
+          "explain": "No article, masculine: you'd expect -es, but Regens already shows the case, so the adjective takes -en.",
+          "whyNot": [
+            "",
+            "The noun's -s is enough.",
+            "-er is for feminine and plural nouns."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-10.q5",
+          "q": "No article: Trotz groß___ Mühe hat es nicht funktioniert.",
+          "gloss": "die Mühe = effort",
+          "options": [
+            "er",
+            "en",
+            "e"
+          ],
+          "answer": 0,
+          "why": "großer.",
+          "explain": "No article, feminine: the adjective takes the ending of der, -er.",
+          "whyNot": [
+            "",
+            "-en needs an article in front, or a masculine or neuter noun.",
+            "-e is never a genitive ending."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-10.q6",
+          "q": "Correct the mistake: Das ist das Auto meiner neue Kollegin.",
+          "accept": [
+            "Das ist das Auto meiner neuen Kollegin."
+          ],
+          "why": "Das ist das Auto meiner neuen Kollegin.",
+          "explain": "After meiner, the genitive adjective ending is -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-10.q7",
+          "q": "Turn spoken into written German: die Wohnung von meinem besten Freund",
+          "accept": [
+            "die Wohnung meines besten Freundes"
+          ],
+          "why": "die Wohnung meines besten Freundes.",
+          "explain": "von meinem becomes meines, and the noun gains -es."
+        },
+        {
+          "kind": "order",
+          "id": "a2-10.q8",
+          "q": "Put in order: Despite the bad weather, we're celebrating.",
+          "tokens": [
+            "feiern",
+            "Trotz des schlechten Wetters",
+            "wir."
+          ],
+          "answer": [
+            1,
+            0,
+            2
+          ],
+          "why": "Trotz des schlechten Wetters feiern wir.",
+          "explain": "The trotz phrase fills slot 1, so the verb comes second."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three phrases by heart: trotz des schlechten Wetters, am Ende des langen Tages and die Wohnung meines besten Freundes. Say them aloud until they feel automatic. They cover the one rule you really need: after an article, -en.",
+      "revisit": "a2-10.s.rule1"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 2, 3 or 6? Look at Rule 1 again (any article, always -en) and remember the noun's -s. Missed 4 or 5? That's Rule 2, with no article, which you mainly need for reading. Missed 7? Practise switching between von meinem and meines.",
+      "revisit": "a2-10.s.rule2"
+    },
+    {
+      "min": 7,
+      "text": "Brilliant. You've now seen the whole adjective ending system. Keep the four-case table somewhere handy for a few weeks."
+    }
+  ],
+  "task": {
+    "text": "Next time you visit someone, or look at photos of a friend's home, describe three things to yourself in German with a genitive and an adjective: der Balkon meiner besten Freundin, das Bild ihres kleinen Bruders. Then write one sentence that starts with Trotz des ... about this week's weather.",
+    "checklist": [
+      "Three genitives with an adjective",
+      "One sentence with Trotz des ...",
+      "Every masculine or neuter noun has its -s"
+    ]
+  }
+}

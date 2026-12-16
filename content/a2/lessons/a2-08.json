@@ -288,7 +288,7 @@
             "id": "a2-08.hoeren.1",
             "who": "extra",
             "name": "Hausmeister",
-            "look": 1,
+            "look": 2,
             "mood": "neutral",
             "de": "Liebe Mieterinnen und Mieter, hier spricht Ihr Hausmeister. Am Dienstag wird zwischen acht und zwölf Uhr das Wasser abgestellt.",
             "en": "Dear tenants, this is your caretaker speaking. On Tuesday the water will be turned off between eight and twelve."
@@ -297,7 +297,7 @@
             "id": "a2-08.hoeren.2",
             "who": "extra",
             "name": "Hausmeister",
-            "look": 1,
+            "look": 2,
             "mood": "neutral",
             "de": "Wenn Sie in dieser Zeit Wasser brauchen, füllen Sie bitte am Montagabend ein paar Flaschen.",
             "en": "If you need water during that time, please fill a few bottles on Monday evening."
@@ -306,7 +306,7 @@
             "id": "a2-08.hoeren.3",
             "who": "extra",
             "name": "Hausmeister",
-            "look": 1,
+            "look": 2,
             "mood": "neutral",
             "de": "Und noch etwas: Falls der Aufzug wieder nicht funktioniert, rufen Sie bitte direkt Frau Kowalski von der Hausverwaltung an, nicht per E-Mail. Vielen Dank!",
             "en": "And one more thing: if the lift isn't working again, please call Frau Kowalski at the property management office directly, not by email. Thank you!"

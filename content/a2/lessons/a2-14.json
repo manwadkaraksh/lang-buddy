@@ -1,0 +1,174 @@
+{"id":"a2-14","number":"14","module":"a2-m3","title":"That's why I'm nervous","goal":"Link ideas with deshalb (that's why) and trotzdem (anyway), and sort all the because and although words in one table.","minutes":30,
+"story":{"previously":"Priya met Ute and won a Saturday match.","teaser":"Number 247 to counter 12."},
+"words":[
+{"id":"w.deshalb","de":"deshalb","en":"that's why, so (verb next)","pos":"adv"},
+{"id":"w.trotzdem","de":"trotzdem","en":"anyway, still (verb next)","pos":"adv"},
+{"id":"w.deswegen","de":"deswegen","en":"that's why (spoken)","pos":"adv"},
+{"id":"w.darum","de":"Darum!","en":"Because!","pos":"phrase"},
+{"id":"w.nervoes","de":"nervös","en":"nervous","pos":"adj"},
+{"id":"w.angst","de":"Angst","en":"fear","pos":"noun","article":"die"},
+{"id":"w.termin","de":"Termin","en":"appointment","pos":"noun","article":"der","plural":"Termine"},
+{"id":"w.auslaenderbehoerde","de":"Ausländerbehörde","en":"immigration office","pos":"noun","article":"die","plural":"Ausländerbehörden"},
+{"id":"w.spaetschicht","de":"Spätschicht","en":"late shift","pos":"noun","article":"die","plural":"Spätschichten"},
+{"id":"w.nachtdienst","de":"Nachtdienst","en":"night shift (in a hospital)","pos":"noun","article":"der","plural":"Nachtdienste"},
+{"id":"w.kopie","de":"Kopie","en":"copy","pos":"noun","article":"die","plural":"Kopien"},
+{"id":"w.anstrengend","de":"anstrengend","en":"exhausting","pos":"adj"},
+{"id":"w.trotzdem-danke","de":"Trotzdem danke!","en":"Thanks anyway!","pos":"phrase"}
+],
+"steps":[
+{"id":"a2-14.s.scene","type":"dialogue","title":"What was hard this week?","caption":"Listen first without reading. Then listen again and read along. Listen for deshalb and trotzdem, and for the word that comes straight after them.","moments":[
+{"id":"a2-14.scene.m1","scene":"classroom","time":"evening","place":"Room 2.14 at the Volkshochschule · Wednesday evening, Carlos rushes in late","lines":[
+{"id":"a2-14.scene.m1.1","who":"brandt","mood":"happy","de":"Guten Abend! Heute erzählen Sie von Ihrer Woche. Carlos, Sie zuerst.","en":"Good evening! Today you're telling us about your week. Carlos, you first."},
+{"id":"a2-14.scene.m1.2","who":"carlos","mood":"neutral","de":"Anstrengend! Ich habe diese Woche Spätschicht im Restaurant. Deshalb komme ich zu spät. Entschuldigung!","en":"Exhausting! I'm on the late shift at the restaurant this week. That's why I'm late. Sorry!"},
+{"id":"a2-14.scene.m1.3","who":"brandt","mood":"happy","de":"Kein Problem, Carlos. Sie sind da, das zählt. Aylin?","en":"No problem, Carlos. You're here, that's what counts. Aylin?"},
+{"id":"a2-14.scene.m1.4","who":"aylin","mood":"neutral","de":"Ich hatte drei Nachtdienste im Krankenhaus. Ich bin sehr müde. Trotzdem bin ich hier!","en":"I had three night shifts at the hospital. I'm very tired. I'm here anyway!"},
+{"id":"a2-14.scene.m1.5","who":"brandt","mood":"happy","de":"Bravo! Und Sie, Frau Nair?","en":"Bravo! And you, Ms Nair?"},
+{"id":"a2-14.scene.m1.6","who":"priya","mood":"confused","de":"Morgen habe ich einen Termin bei der Ausländerbehörde. Deshalb ich bin nervös.","en":"Tomorrow I've got an appointment at the immigration office. That's why I'm nervous.","mistake":true},
+{"id":"a2-14.scene.m1.7","who":"aylin","mood":"happy","de":"Fast perfekt! Deshalb bin ich nervös. Nach deshalb kommt sofort das Verb.","en":"Almost perfect! Deshalb bin ich nervös. After deshalb, the verb comes straight away."},
+{"id":"a2-14.scene.m1.8","who":"priya","mood":"neutral","de":"Ah, stimmt. Deshalb bin ich nervös. Ich habe alle Dokumente. Trotzdem habe ich ein bisschen Angst.","en":"Ah, right. That's why I'm nervous. I've got all my documents. I'm still a bit scared, though."},
+{"id":"a2-14.scene.m1.9","who":"carlos","mood":"happy","de":"Normal! Ich war auch dort. Es hat lange gedauert, aber die Frau war sehr nett.","en":"That's normal! I went there too. It took ages, but the woman was really nice."}
+],"collects":["w.anstrengend","w.spaetschicht","w.deshalb","w.nachtdienst","w.trotzdem","w.termin","w.auslaenderbehoerde","w.nervoes","w.angst"]},
+{"id":"a2-14.scene.m2","scene":"classroom","time":"evening","place":"A few minutes later, Herr Brandt at the board","lines":[
+{"id":"a2-14.scene.m2.1","who":"brandt","mood":"neutral","de":"Schön. Also, Leute: weil schickt das Verb ans Ende. Deshalb holt das Verb direkt nach vorne.","en":"Good. So, everyone: weil sends the verb to the end. Deshalb pulls the verb straight to the front."},
+{"id":"a2-14.scene.m2.2","who":"carlos","mood":"confused","de":"Und trotzdem?","en":"And trotzdem?"},
+{"id":"a2-14.scene.m2.3","who":"brandt","mood":"happy","de":"Genauso wie deshalb. Ich bin müde. Trotzdem unterrichte ich. Mit Begeisterung!","en":"Just like deshalb. I'm tired. I'm teaching anyway. With enthusiasm!"},
+{"id":"a2-14.scene.m2.4","who":"aylin","mood":"neutral","de":"Priya, nimm Kopien von allem mit. Die Behörde liebt Kopien.","en":"Priya, take copies of everything. The authorities love copies."},
+{"id":"a2-14.scene.m2.5","who":"priya","mood":"happy","de":"Gute Idee. Deswegen habe ich heute schon zwanzig Seiten kopiert.","en":"Good idea. That's why I've already copied twenty pages today."},
+{"id":"a2-14.scene.m2.6","who":"brandt","mood":"happy","de":"Zwanzig? Dann sind Sie besser vorbereitet als ich!","en":"Twenty? Then you're better prepared than I am!"}
+],"collects":["w.kopie","w.deswegen"]}
+]},
+{"id":"a2-14.s.hoeren","type":"exercise","title":"Three weeks","skill":"hoeren","part":"Teil 3","intro":"Three people in the class talk about their week. Read the questions first, then listen. A tip: deshalb introduces the result, so the reason is in the sentence before it. When you hear deshalb, look back.","source":{"kind":"listen","place":"Room 2.14, three short answers","lines":[
+{"id":"a2-14.hoeren.1","who":"carlos","mood":"neutral","de":"Ich habe diese Woche Spätschicht im Restaurant. Deshalb komme ich zu spät. Die U-Bahn war heute sogar pünktlich!","en":"I'm on the late shift at the restaurant this week. That's why I'm late. The U-Bahn was even on time today!"},
+{"id":"a2-14.hoeren.2","who":"aylin","mood":"neutral","de":"Ich hatte drei Nachtdienste im Krankenhaus. Ich bin total müde. Trotzdem bin ich hier.","en":"I had three night shifts at the hospital. I'm totally tired. I'm here anyway."},
+{"id":"a2-14.hoeren.3","who":"priya","mood":"neutral","de":"Morgen habe ich einen Termin bei der Ausländerbehörde. Deshalb bin ich nervös.","en":"Tomorrow I've got an appointment at the immigration office. That's why I'm nervous."}
+]},"questions":[
+{"kind":"choice","id":"a2-14.hoeren.q1","q":"Why is Carlos late?","options":["The U-Bahn was late.","He works the late shift.","He overslept."],"answer":1,"why":"Spätschicht ... Deshalb komme ich zu spät. The U-Bahn was on time."},
+{"kind":"choice","id":"a2-14.hoeren.q2","q":"How does Aylin feel?","options":["very tired","ill","nervous"],"answer":0,"why":"Ich bin total müde."},
+{"kind":"choice","id":"a2-14.hoeren.q3","q":"What does Priya have tomorrow?","options":["a job interview","an exam","an appointment at the immigration office"],"answer":2,"why":"einen Termin bei der Ausländerbehörde."}
+]},
+{"id":"a2-14.s.meaning","type":"explore","title":"deshalb and trotzdem","intro":"Both point back to the sentence before, like arrows. deshalb gives the result. trotzdem gives something that happens despite it. Tap each one.","body":{"widget":"items","items":[
+{"id":"a2-14.meaning.deshalb","label":"deshalb: the result","de":"Ich habe morgen einen Termin. Deshalb bin ich nervös.","detail":"An appointment tomorrow, so I'm nervous. Expected.","listen":true},
+{"id":"a2-14.meaning.trotzdem","label":"trotzdem: despite that","de":"Ich habe alle Dokumente. Trotzdem habe ich Angst.","detail":"All my documents, and still scared. Unexpected.","listen":true},
+{"id":"a2-14.meaning.slot","label":"They take slot 1","de":"Deshalb bin ich nervös.","detail":"deshalb and trotzdem are adverbs, like heute or morgen. At the start they fill slot 1, so the verb comes next, then the subject. Never deshalb ich bin.","listen":true},
+{"id":"a2-14.meaning.middle","label":"Or in the middle","de":"Wir gehen trotzdem spazieren.","detail":"After the verb is fine too, and very common in speech. Ich mache es trotzdem: I'll do it anyway.","listen":true}
+]}},
+{"id":"a2-14.s.family","type":"explore","title":"The deshalb family","intro":"Four words, one meaning: that's why. And one false friend. Tap each one.","body":{"widget":"items","items":[
+{"id":"a2-14.family.deshalb","label":"deshalb: the all-rounder","de":"Die S-Bahn fährt heute nicht. Deshalb nehme ich das Fahrrad.","detail":"Spoken and written, always correct.","listen":true},
+{"id":"a2-14.family.deswegen","label":"deswegen: spoken","de":"Lena kommt aus München. Deswegen sagt sie Servus.","detail":"Very common in speech, a bit more casual.","listen":true},
+{"id":"a2-14.family.darum","label":"darum: the answer to warum?","de":"Wir sind zwölf Leute. Darum brauchen wir einen größeren Tisch.","detail":"Also the famous one-word answer parents give: Warum? Darum! Because I said so.","listen":true},
+{"id":"a2-14.family.also","label":"also means so","de":"Es regnet. Also nehmen wir den Bus.","detail":"A false friend: also means so, not also. For also, say auch: Ich komme auch.","listen":true}
+]}},
+{"id":"a2-14.s.think","type":"walkthrough","title":"Fix: Deshalb ich bin nervös","goal":"Tomorrow I've got an appointment at the immigration office. That's why I'm nervous.","board":{"moves":[
+{"at":"a2-14.think.1","draw":[{"do":"write","id":"w","text":"Deshalb ich bin nervös.","at":[30,40],"size":30,"tone":"muted","lang":"de"},{"do":"strike","target":"w"}]},
+{"at":"a2-14.think.2","draw":[{"do":"write","id":"a","text":"Deshalb bin ich nervös.","at":[30,105],"size":30,"lang":"de"},{"do":"write","id":"an","text":"slot 1, then the verb","at":[30,145],"size":18,"tone":"accent","lang":"en"}]},
+{"at":"a2-14.think.3","draw":[{"do":"write","id":"b","text":"Trotzdem habe ich Angst.","at":[30,195],"size":30,"lang":"de"}]},
+{"at":"a2-14.think.4","draw":[{"do":"write","id":"c","text":"..., weil ich einen Termin habe.","at":[30,265],"size":26,"lang":"de"},{"do":"write","id":"cn","text":"weil: the reason, verb at the end","at":[30,302],"size":18,"tone":"accent","lang":"en"}]},
+{"at":"a2-14.think.6","draw":[{"do":"write","id":"d","text":"weil → end · deshalb → next","at":[30,355],"size":26,"lang":"de"},{"do":"underline","target":"d","tone":"accent"}]}
+]},"moves":[
+{"kind":"step","id":"a2-14.think.1","ask":"Priya said Deshalb ich bin nervös. What's wrong?","answer":"deshalb takes slot 1, so the verb must come next: Deshalb bin ich.","why":"It's the same rule as Morgen habe ich einen Termin. Whatever starts the sentence, the verb comes second."},
+{"kind":"try","id":"a2-14.think.2","prompt":"That's why I'm nervous:","options":["Deshalb bin ich nervös.","Deshalb ich bin nervös.","Deshalb ich nervös bin."],"answer":0,"explain":"deshalb fills slot 1, the verb bin comes next, then ich.","whyNot":["","That's Priya's mistake: the verb must come straight after deshalb.","deshalb isn't weil: it doesn't send the verb to the end."],"build":"Deshalb **bin** ich nervös."},
+{"kind":"try","id":"a2-14.think.3","prompt":"I've got all my documents. I'm still scared:","options":["Trotzdem habe ich Angst.","Trotzdem ich habe Angst.","Obwohl habe ich Angst."],"answer":0,"explain":"trotzdem works just like deshalb: slot 1, then the verb.","whyNot":["","The verb must come straight after trotzdem.","obwohl starts a clause with the verb at the end. Here you need trotzdem."],"build":"Trotzdem **habe** ich Angst."},
+{"kind":"try","id":"a2-14.think.4","prompt":"Same facts with weil: I'm nervous because I have an appointment.","options":["Ich bin nervös, weil ich einen Termin habe.","Ich bin nervös, weil ich habe einen Termin.","Ich bin nervös, deshalb ich habe einen Termin."],"answer":0,"explain":"weil gives the reason and sends the verb to the end.","whyNot":["","weil sends habe to the end.","That gets the logic backwards: deshalb gives the result, not the reason."]},
+{"kind":"try","id":"a2-14.think.5","prompt":"It's raining. ___ I'm cycling.","options":["Trotzdem fahre ich mit dem Fahrrad.","Deshalb fahre ich mit dem Fahrrad."],"answer":0,"explain":"Rain, and still the bike: a surprise, so trotzdem.","whyNot":["","Rain isn't a reason to cycle. deshalb would mean you cycle because it's raining."]},
+{"kind":"step","id":"a2-14.think.6","ask":"Herr Brandt's rule in six words?","answer":"weil sends the verb to the end. deshalb brings it straight to the front.","why":"weil and obwohl: verb at the end. deshalb and trotzdem: verb next."}
+],"finish":{"de":"Morgen habe ich einen Termin. Deshalb bin ich nervös.","who":"priya"}},
+{"id":"a2-14.s.choose","type":"practice","title":"deshalb or trotzdem?","rule":"deshalb: the expected result. trotzdem: a result that goes against expectations. Both take slot 1, so the verb comes next.","questions":[
+{"kind":"choice","id":"a2-14.cho.q1","q":"Ich habe keine Zeit. ___ helfe ich dir.","options":["Deshalb","Trotzdem"],"answer":1,"why":"No time, but I'll help anyway: trotzdem.","whyNot":["Having no time isn't a reason to help.",""]},
+{"kind":"choice","id":"a2-14.cho.q2","q":"Es regnet. ___ nehme ich den Bus.","options":["Deshalb","Trotzdem"],"answer":0,"why":"Rain, so the bus: the logical result.","whyNot":["","Rain is a reason to take the bus, not a reason against it."]},
+{"kind":"choice","id":"a2-14.cho.q3","q":"Das Wetter war schlecht. ___ waren viele Leute auf Mayas Party.","options":["Deshalb","Trotzdem"],"answer":1,"why":"Bad weather, and still lots of people: trotzdem.","whyNot":["Bad weather isn't a reason to come to a party.",""]},
+{"kind":"choice","id":"a2-14.cho.q4","q":"Ich hatte drei Nachtdienste. ___ bin ich total müde.","options":["Deshalb","Trotzdem"],"answer":0,"why":"Night shifts, so tired: deshalb.","whyNot":["","Night shifts are a reason to be tired."]},
+{"kind":"typed","id":"a2-14.cho.q5","q":"Correct the mistake: Ich bin krank. Deshalb ich bleibe zu Hause.","accept":["Ich bin krank. Deshalb bleibe ich zu Hause."],"why":"Ich bin krank. Deshalb bleibe ich zu Hause. The verb comes straight after deshalb."},
+{"kind":"order","id":"a2-14.cho.q6","q":"Put in order: I'm tired. I'm going to the course anyway.","tokens":["ich","zum Kurs.","Trotzdem","gehe"],"answer":[2,3,0,1],"why":"Trotzdem gehe ich zum Kurs. trotzdem, then the verb, then the subject."}
+]},
+{"id":"a2-14.s.table","type":"explore","title":"The great connector table","intro":"All the because, so and although words you've met, sorted by word order. Learn this table once and you can build any A2 sentence.","body":{"widget":"table","columns":["Type","Words","Example"],"deColumns":[1,2],"rows":[
+["Slot 0: changes nothing","aber, denn, und, sondern, oder","Ich bleibe zu Hause, denn ich bin krank."],
+["Slot 1: the verb comes next","deshalb, deswegen, trotzdem, also","Ich bin krank. Deshalb bleibe ich zu Hause."],
+["Verb at the end","weil, obwohl, dass, wenn","Ich bleibe zu Hause, weil ich krank bin."],
+["Before a noun, with the genitive","wegen, trotz","Wegen meiner Erkältung bleibe ich zu Hause."]
+]},"fact":"German teachers love the word ADUSO for slot 0: aber, denn, und, sondern, oder. They stand outside the sentence and change nothing. Everything else that starts a main clause takes slot 1 and pushes the verb into slot 2."},
+{"id":"a2-14.s.six","type":"explore","title":"One situation, six ways","intro":"Priya's situation in every pattern, so you can feel the difference. Tap each one and listen to where the verb goes.","body":{"widget":"items","items":[
+{"id":"a2-14.six.weil","label":"weil","de":"Priya ist nervös, weil sie morgen einen Termin hat.","detail":"The reason, verb at the end.","listen":true},
+{"id":"a2-14.six.denn","label":"denn","de":"Priya ist nervös, denn sie hat morgen einen Termin.","detail":"The reason, normal word order.","listen":true},
+{"id":"a2-14.six.deshalb","label":"deshalb","de":"Priya hat morgen einen Termin. Deshalb ist sie nervös.","detail":"The result, verb next.","listen":true},
+{"id":"a2-14.six.wegen","label":"wegen","de":"Priya ist wegen des Termins nervös.","detail":"The reason as a noun, with the genitive.","listen":true},
+{"id":"a2-14.six.obwohl","label":"obwohl","de":"Priya ist ruhig, obwohl sie morgen einen Termin hat.","detail":"A surprise, verb at the end.","listen":true},
+{"id":"a2-14.six.trotzdem","label":"trotzdem","de":"Priya hat morgen einen Termin. Trotzdem ist sie ruhig.","detail":"A surprise, verb next.","listen":true}
+]}},
+{"id":"a2-14.s.switch","type":"practice","title":"Turn it around","rule":"weil becomes deshalb, and obwohl becomes trotzdem. The reason moves into its own sentence, and the connector goes into slot 1 of the next one.","questions":[
+{"kind":"typed","id":"a2-14.swi.q1","q":"Change weil to deshalb, starting with Ich wohne: Ich lerne Deutsch, weil ich in Berlin wohne.","accept":["Ich wohne in Berlin. Deshalb lerne ich Deutsch."],"why":"Ich wohne in Berlin. Deshalb lerne ich Deutsch. The reason comes first, deshalb introduces the result."},
+{"kind":"typed","id":"a2-14.swi.q2","q":"Change obwohl to trotzdem, starting with Das Wetter: Obwohl das Wetter schlecht ist, gehen wir spazieren.","accept":["Das Wetter ist schlecht. Trotzdem gehen wir spazieren."],"why":"Das Wetter ist schlecht. Trotzdem gehen wir spazieren."},
+{"kind":"choice","id":"a2-14.swi.q3","q":"Ich bin müde, ___ ich habe schlecht geschlafen.","options":["denn","deshalb","weil"],"answer":0,"why":"What follows is the reason, and the word order is normal (ich habe): that's denn.","whyNot":["","deshalb gives the result, and it would need the verb next: deshalb habe ich.","weil would send habe to the end."]},
+{"kind":"typed","id":"a2-14.swi.q4","q":"Say it in German: Thanks anyway!","accept":["Trotzdem danke!","Trotzdem vielen Dank!"],"why":"Trotzdem danke! For when someone tried to help but couldn't."},
+{"kind":"typed","id":"a2-14.swi.q5","q":"Say it in German, formally: That's why I'm writing to you.","accept":["Deshalb schreibe ich Ihnen."],"why":"Deshalb schreibe ich Ihnen. The classic second sentence of a formal email."}
+]},
+{"id":"a2-14.s.cards","type":"flipCards","title":"Talking about your week","prompt":"Say each phrase out loud. Then flip the card to see when to use it.","cards":[
+{"id":"a2-14.card.1","de":"Meine Woche war anstrengend.","back":"Start: say how your week was."},
+{"id":"a2-14.card.2","de":"Am Montag musste ich lange arbeiten.","back":"Give an event."},
+{"id":"a2-14.card.3","de":"Deshalb bin ich jetzt so müde.","back":"Give the consequence."},
+{"id":"a2-14.card.4","de":"Ich war müde. Trotzdem bin ich gekommen.","back":"Say what you did anyway."},
+{"id":"a2-14.card.5","de":"Oh je! Das klingt anstrengend.","back":"React to someone else's week."},
+{"id":"a2-14.card.6","de":"Keine Sorge, das schaffst du!","back":"Encourage someone."},
+{"id":"a2-14.card.7","de":"Trotzdem danke!","back":"Thank someone who tried to help.","wordId":"w.trotzdem-danke"}
+]},
+{"id":"a2-14.s.lesen","type":"exercise","title":"Aylin's week","skill":"lesen","part":"Teil 1","intro":"Aylin writes about her week for the class. Read it, then choose the right ending for each sentence.","source":{"kind":"written","written":{"format":"note","who":"aylin","heading":"Aylins Woche","headingEn":"Aylin's week","body":[
+{"id":"a2-14.diary.1","de":"Diese Woche hatte ich drei Nachtdienste im Krankenhaus. Deshalb habe ich tagsüber viel geschlafen und meine Freunde kaum gesehen.","en":"This week I had three night shifts at the hospital. That's why I slept a lot during the day and hardly saw my friends."},
+{"id":"a2-14.diary.2","de":"Am Mittwoch war ich sehr müde, trotzdem bin ich zum Deutschkurs gegangen, weil wir einen Test geschrieben haben. Ich glaube, er war gar nicht so schlecht!","en":"On Wednesday I was very tired, but I went to the German course anyway, because we had a test. I think it wasn't bad at all!"},
+{"id":"a2-14.diary.3","de":"Am Wochenende habe ich frei. Deshalb fahre ich mit meiner Schwester an die Ostsee.","en":"I'm off at the weekend. So I'm going to the Baltic Sea with my sister."}
+]}},"questions":[
+{"kind":"choice","id":"a2-14.lesen.q1","q":"Aylin hat ihre Freunde kaum gesehen, ...","options":["weil sie krank war.","weil sie tagsüber geschlafen hat.","weil sie verreist war."],"answer":1,"why":"Deshalb habe ich tagsüber viel geschlafen und meine Freunde kaum gesehen."},
+{"kind":"choice","id":"a2-14.lesen.q2","q":"Am Mittwoch ...","options":["ist sie zu Hause geblieben.","hat sie einen Test geschrieben.","hat sie gearbeitet."],"answer":1,"why":"trotzdem bin ich zum Deutschkurs gegangen, weil wir einen Test geschrieben haben."},
+{"kind":"choice","id":"a2-14.lesen.q3","q":"Am Wochenende ...","options":["arbeitet sie.","fährt sie ans Meer.","besucht sie Freunde."],"answer":1,"why":"an die Ostsee: the Baltic Sea is the sea."}
+]},
+{"id":"a2-14.s.schreiben","type":"yourTurn","title":"I missed the class","skill":"schreiben","part":"Teil 1","task":"You missed the German course on Wednesday. Write to the class group chat (20 to 30 words).","points":["Say what happened this week.","Say what the consequence was, with deshalb.","Ask someone for the homework."],"words":["Ich hatte diese Woche ...","Deshalb konnte ich ... nicht ...","Kann mir jemand die Hausaufgaben schicken?","Danke!"],"wordTarget":{"min":20,"max":30},"model":{"who":"priya","written":{"format":"chat","messages":[
+{"id":"a2-14.chat.1","who":"priya","de":"Hallo zusammen, ich hatte diese Woche eine Grippe. Deshalb konnte ich am Mittwoch nicht kommen. Kann mir jemand die Hausaufgaben schicken? Danke! Viele Grüße, Priya","en":"Hi all, I had flu this week. That's why I couldn't come on Wednesday. Can someone send me the homework? Thanks! Best wishes, Priya","time":"18:45"},
+{"id":"a2-14.chat.2","who":"aylin","de":"Gute Besserung! Ich schicke dir gleich ein Foto.","en":"Get well soon! I'll send you a photo in a moment.","time":"18:52"},
+{"id":"a2-14.chat.3","who":"carlos","de":"Es waren nur zwei Seiten. Trotzdem viel Arbeit!","en":"It was only two pages. A lot of work anyway!","time":"19:03"}
+]}},"tip":"Exam link, Schreiben Teil 1: cover all three points. Check the verb after deshalb: Deshalb konnte ich ..."},
+{"id":"a2-14.s.sprechen","type":"yourTurn","title":"My week","skill":"sprechen","part":"Teil 2","task":"Exam style: talk about your everyday life for about a minute. Use weil, deshalb, trotzdem and obwohl at least once each.","points":["When do you get up?","What do you do after work?","What's exhausting this week?","How do you relax?"],"words":["Ich stehe um ... auf.","Nach der Arbeit ...","Deshalb bin ich ...","Trotzdem ...","..., obwohl ..."],"model":{"who":"priya","lines":[
+{"de":"Ich stehe um halb sieben auf, weil ich um acht im Büro sein muss.","en":"I get up at half past six because I have to be in the office at eight."},
+{"de":"Nach der Arbeit gehe ich zweimal pro Woche zum Deutschkurs.","en":"After work I go to the German course twice a week."},
+{"de":"Diese Woche war anstrengend. Morgen habe ich einen Termin bei der Ausländerbehörde. Deshalb bin ich nervös.","en":"This week was exhausting. Tomorrow I've got an appointment at the immigration office. That's why I'm nervous."},
+{"de":"Ich habe alle Dokumente. Trotzdem habe ich ein bisschen Angst.","en":"I've got all my documents. I'm still a bit scared."},
+{"de":"Am Donnerstag spiele ich Badminton, obwohl ich oft müde bin. Das entspannt mich.","en":"On Thursday I play badminton, even though I'm often tired. It relaxes me."}
+]},"tip":"Exam link, Sprechen Teil 2: answer every question on the card. A connector in each answer shows the examiner you can link ideas."},
+{"id":"a2-14.s.bild","type":"yourTurn","title":"After the class","skill":"bild","task":"Room 2.14 after the class: everyone has gone home, and Herr Brandt has cleaned the board. Describe the room. Then say what each person had this week, with deshalb or trotzdem.","points":["What can you see? The board, the sink, the chairs.","Is the room modern or old? Big or small?","Carlos, Aylin, Priya: one sentence each with deshalb or trotzdem."],"words":["Auf dem Bild sieht man ...","Die Tafel ist ...","Carlos hat Spätschicht. Deshalb ...","Aylin ist müde. Trotzdem ..."],"picture":{"id":"seminar-room","spots":[
+{"id":"seminar-tafel","x":55,"y":45,"article":"die","de":"Tafel","en":"the board"},
+{"id":"seminar-leinwand","x":25,"y":12,"article":"die","de":"Leinwand","en":"the projector screen"},
+{"id":"seminar-decke","x":75,"y":10,"article":"die","de":"Decke","en":"the ceiling"},
+{"id":"seminar-wand","x":94,"y":45,"article":"die","de":"Wand","en":"the wall"},
+{"id":"seminar-seifenspender","x":82,"y":59,"article":"der","de":"Seifenspender","en":"the soap dispenser"},
+{"id":"seminar-waschbecken","x":88,"y":69,"article":"das","de":"Waschbecken","en":"the sink"},
+{"id":"seminar-papierkorb","x":82,"y":82,"article":"der","de":"Papierkorb","en":"the wastepaper basket"},
+{"id":"seminar-stuhl","x":46,"y":93,"article":"der","de":"Stuhl","en":"the chair"},
+{"id":"seminar-tisch","x":85,"y":94,"article":"der","de":"Tisch","en":"the table"}
+]},"model":{"who":"narrator","lines":[
+{"de":"Auf dem Bild sieht man einen Kursraum. Vorne ist eine große grüne Tafel.","en":"In the picture you can see a classroom. At the front there's a big green board."},
+{"de":"Die Tafel ist sauber. Herr Brandt hat schon alles weggewischt.","en":"The board is clean. Herr Brandt has already wiped everything off."},
+{"de":"Rechts ist ein kleines Waschbecken, und die Wand ist aus roten Steinen.","en":"On the right there's a small sink, and the wall is made of red bricks."},
+{"de":"Carlos hat diese Woche Spätschicht. Deshalb ist er zu spät gekommen.","en":"Carlos is on the late shift this week. That's why he came late."},
+{"de":"Aylin hatte drei Nachtdienste. Trotzdem war sie im Kurs.","en":"Aylin had three night shifts. She was in class anyway."},
+{"de":"Priya hat morgen einen Termin. Deshalb hat sie zwanzig Seiten kopiert.","en":"Priya has an appointment tomorrow. That's why she copied twenty pages."}
+]},"tip":"Check the verb after each deshalb and trotzdem: it comes straight next, then the subject."},
+{"id":"a2-14.s.mistakes","type":"mistakes","title":"Watch out","items":[
+{"id":"a2-14.mistake.1","when":"Wednesday, room 2.14","setup":"Did you spot Priya's slip?","said":{"id":"a2-14.mistake.1.said","who":"priya","mood":"confused","de":"Deshalb ich bin nervös.","en":"That's why I'm nervous."},"reply":{"id":"a2-14.mistake.1.reply","who":"aylin","mood":"happy","de":"Deshalb bin ich nervös. Nach deshalb kommt sofort das Verb.","en":"Deshalb bin ich nervös. After deshalb, the verb comes straight away."},"fix":"deshalb takes slot 1, so the verb comes next. The same goes for trotzdem, deswegen, darum and also."},
+{"id":"a2-14.mistake.2","when":"Wednesday, the break","setup":"Carlos explains why he's late again.","said":{"id":"a2-14.mistake.2.said","who":"carlos","mood":"neutral","de":"Ich komme zu spät, deshalb ich habe Spätschicht.","en":"I'm late because I'm on the late shift."},"reply":{"id":"a2-14.mistake.2.reply","who":"brandt","mood":"happy","de":"Weil ich Spätschicht habe. Der Grund kommt mit weil.","en":"Weil ich Spätschicht habe. The reason comes with weil."},"fix":"deshalb gives the result, not the reason. For the reason use weil or denn: Ich komme zu spät, weil ich Spätschicht habe."},
+{"id":"a2-14.mistake.3","when":"Wednesday, after the class","setup":"Priya says she's coming to the café as well.","said":{"id":"a2-14.mistake.3.said","who":"priya","mood":"happy","de":"Also komme ich mit!","en":"I'm coming too!"},"reply":{"id":"a2-14.mistake.3.reply","who":"carlos","mood":"happy","de":"Ich komme auch mit. Also heißt so!","en":"Ich komme auch mit. Also means so!"},"fix":"also is a false friend: it means so. For also, say auch: Ich komme auch mit."}
+]},
+{"id":"a2-14.s.fact","type":"fact","title":"Fun fact","text":"The German version of Sesame Street, Sesamstraße, has taught generations of children their question words with its theme song: Der, die, das, wer, wie, was, wieso, weshalb, warum, wer nicht fragt, bleibt dumm! It means: whoever doesn't ask, stays stupid. weshalb is the question that deshalb answers. And when a child asks warum? one time too many, German parents everywhere give the same tired answer: Darum! Because I said so."},
+{"id":"a2-14.s.quiz","type":"quiz","title":"Check the connectors","questions":[
+{"kind":"choice","id":"a2-14.q1","q":"Ich habe keine Zeit. ___ helfe ich dir.","options":["Deshalb","Trotzdem"],"answer":1,"why":"Trotzdem","explain":"No time, but help anyway: a result against expectations.","whyNot":["Having no time isn't a reason to help.",""]},
+{"kind":"choice","id":"a2-14.q2","q":"Es regnet. ___ nehme ich den Bus.","options":["Deshalb","Trotzdem"],"answer":0,"why":"Deshalb","explain":"Rain, so the bus: the logical result.","whyNot":["","Rain is a reason to take the bus."]},
+{"kind":"typed","id":"a2-14.q3","q":"Correct the mistake: Ich bin krank. Deshalb ich bleibe zu Hause.","accept":["Ich bin krank. Deshalb bleibe ich zu Hause."],"why":"Ich bin krank. Deshalb bleibe ich zu Hause.","explain":"deshalb takes slot 1, so the verb bleibe comes next, before the subject."},
+{"kind":"typed","id":"a2-14.q4","q":"Change weil to deshalb, starting with Ich wohne: Ich lerne Deutsch, weil ich in Berlin wohne.","accept":["Ich wohne in Berlin. Deshalb lerne ich Deutsch."],"why":"Ich wohne in Berlin. Deshalb lerne ich Deutsch.","explain":"The reason becomes the first sentence, and deshalb introduces the result."},
+{"kind":"typed","id":"a2-14.q5","q":"Change obwohl to trotzdem, starting with Das Wetter: Obwohl das Wetter schlecht ist, gehen wir spazieren.","accept":["Das Wetter ist schlecht. Trotzdem gehen wir spazieren."],"why":"Das Wetter ist schlecht. Trotzdem gehen wir spazieren.","explain":"The obwohl fact becomes a normal sentence, and trotzdem takes slot 1 of the next one."},
+{"kind":"choice","id":"a2-14.q6","q":"Ich bin müde, ___ ich habe schlecht geschlafen.","options":["denn","deshalb","obwohl"],"answer":0,"why":"denn","explain":"What follows is the reason, and the word order is normal: that's a slot 0 word.","whyNot":["","deshalb gives the result, and the verb would come next.","Bad sleep isn't a surprise here, and obwohl would send habe to the end."]},
+{"kind":"typed","id":"a2-14.q7","q":"Say it in German, formally: That's why I'm writing to you.","accept":["Deshalb schreibe ich Ihnen."],"why":"Deshalb schreibe ich Ihnen.","explain":"Ihnen because it's formal, and the verb comes straight after deshalb."},
+{"kind":"choice","id":"a2-14.q8","q":"Which sentence means I'm coming too?","options":["Ich komme auch.","Ich komme also.","Also ich komme."],"answer":0,"why":"Ich komme auch.","explain":"also means so. For too, say auch.","whyNot":["","Ich komme also means So I'm coming.","also takes slot 1, so it would be Also komme ich, which means So I'm coming."]}
+]}
+],
+"scoreBands":[
+{"min":0,"text":"Learn two sentences by heart: Es regnet. Deshalb nehme ich den Bus. Es regnet. Trotzdem fahre ich mit dem Fahrrad. Notice the verb right after the connector. Then come back to the big table one row at a time.","revisit":"a2-14.s.table"},
+{"min":4,"text":"Nearly there. Missed 1 or 2? deshalb is the expected result, trotzdem the unexpected one. Missed 3 or 7? Connector, verb, subject. Missed 4 or 5? Look at One situation, six ways. Missed 6? Normal word order after the gap means a slot 0 word like denn.","revisit":"a2-14.s.six"},
+{"min":7,"text":"Brilliant. You now control the whole family of because, so and although words. That's a big step towards B1."}
+],
+"task":{"text":"Write a short message to a friend or colleague about a plan that changed: Mein Zug hat Verspätung. Deshalb komme ich später. Or one that didn't: Ich bin erkältet. Trotzdem komme ich zur Party! And next time someone tries to help you but can't, say Trotzdem danke!","checklist":["One sentence with deshalb, verb next","One sentence with trotzdem, verb next","Trotzdem danke! said once, for real"]}}

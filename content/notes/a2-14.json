@@ -1,0 +1,37 @@
+{
+  "key": "a2-14",
+  "lessonId": "a2-14",
+  "title": "deshalb, trotzdem and the connector table",
+  "topic": "Word order",
+  "tags": [
+    "deshalb",
+    "trotzdem",
+    "deswegen",
+    "denn",
+    "weil",
+    "connectors",
+    "word order",
+    "exam writing"
+  ],
+  "rule": "deshalb (that's why) and trotzdem (anyway) take slot 1, so the verb comes next: Deshalb bin ich nervös. weil and obwohl send the verb to the end.",
+  "body": "| Type | Words | Example |\n| --- | --- | --- |\n| Slot 0: changes nothing | aber, denn, und, sondern, oder | *..., **denn** ich **bin** krank.* |\n| Slot 1: verb next | deshalb, deswegen, darum, trotzdem, also | ***Deshalb bleibe** ich zu Hause.* |\n| Verb at the end | weil, obwohl, dass, wenn | *..., **weil** ich krank **bin**.* |\n| + genitive noun | wegen, trotz | ***Wegen** meiner Erkältung ...* |\n\n- **deshalb** gives the expected result, **trotzdem** the unexpected one.\n- **weil → deshalb**: *Ich lerne Deutsch, weil ich in Berlin wohne.* → *Ich wohne in Berlin. **Deshalb lerne** ich Deutsch.*\n- **obwohl → trotzdem**: *Das Wetter ist schlecht. **Trotzdem gehen** wir spazieren.*\n- Useful: *Trotzdem danke!* · *Deshalb schreibe ich Ihnen.*\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **message** of **20 to 30 words**: what happened, the consequence with *deshalb*, a request.\n- Check the verb straight after *deshalb*: *Deshalb **konnte** ich nicht kommen.*",
+  "examples": [
+    {
+      "german": "Morgen habe ich einen Termin. Deshalb bin ich nervös.",
+      "english": "I've got an appointment tomorrow. That's why I'm nervous."
+    },
+    {
+      "german": "Ich habe alle Dokumente. Trotzdem habe ich Angst.",
+      "english": "I've got all my documents. I'm still scared."
+    },
+    {
+      "german": "Es regnet. Also nehmen wir den Bus.",
+      "english": "It's raining. So we'll take the bus."
+    },
+    {
+      "german": "Ich bin müde, denn ich habe schlecht geschlafen.",
+      "english": "I'm tired because I slept badly."
+    }
+  ],
+  "exceptions": "Never deshalb ich bin: the verb comes straight after it. deshalb gives the result, never the reason. also means so: for too, say auch. trotzdem is one word, and it can't start a clause with the verb at the end (that's obwohl)."
+}

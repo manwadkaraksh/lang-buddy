@@ -1,0 +1,1557 @@
+{
+  "id": "a2-e2",
+  "number": "E2",
+  "module": "a2-m3",
+  "title": "Papers, please (and a photo, and a copy)",
+  "goal": "Get through an appointment at the immigration office: understand what you're asked for, fill in the form correctly and ask for help when you don't understand.",
+  "minutes": 30,
+  "story": {
+    "previously": "The class talked about a hard week."
+  },
+  "words": [
+    {
+      "id": "w.behoerde",
+      "de": "Behörde",
+      "en": "public office, authority",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Behörden"
+    },
+    {
+      "id": "w.aufenthaltstitel",
+      "de": "Aufenthaltstitel",
+      "en": "residence permit",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Aufenthaltstitel"
+    },
+    {
+      "id": "w.beantragen",
+      "de": "beantragen",
+      "en": "to apply for",
+      "pos": "verb",
+      "thirdPerson": "beantragt"
+    },
+    {
+      "id": "w.unterlagen",
+      "de": "Unterlagen",
+      "en": "documents, papers",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.reisepass",
+      "de": "Reisepass",
+      "en": "passport",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Reisepässe"
+    },
+    {
+      "id": "w.arbeitsvertrag",
+      "de": "Arbeitsvertrag",
+      "en": "employment contract",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Arbeitsverträge"
+    },
+    {
+      "id": "w.nachweis",
+      "de": "Nachweis",
+      "en": "proof",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Nachweise"
+    },
+    {
+      "id": "w.krankenversicherung",
+      "de": "Krankenversicherung",
+      "en": "health insurance",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Krankenversicherungen"
+    },
+    {
+      "id": "w.meldebescheinigung",
+      "de": "Meldebescheinigung",
+      "en": "registration certificate",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Meldebescheinigungen"
+    },
+    {
+      "id": "w.familienstand",
+      "de": "Familienstand",
+      "en": "marital status",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.ledig",
+      "de": "ledig",
+      "en": "single",
+      "pos": "adj"
+    },
+    {
+      "id": "w.fehlen",
+      "de": "fehlen",
+      "en": "to be missing",
+      "pos": "verb",
+      "thirdPerson": "fehlt"
+    },
+    {
+      "id": "w.unterschreiben",
+      "de": "unterschreiben",
+      "en": "to sign",
+      "pos": "verb",
+      "thirdPerson": "unterschreibt"
+    },
+    {
+      "id": "w.schalter",
+      "de": "Schalter",
+      "en": "counter (in an office)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schalter"
+    },
+    {
+      "id": "w.gebuehr",
+      "de": "Gebühr",
+      "en": "fee",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Gebühren"
+    },
+    {
+      "id": "w.dauern",
+      "de": "dauern",
+      "en": "to take (time)",
+      "pos": "verb",
+      "thirdPerson": "dauert"
+    },
+    {
+      "id": "w.abholen",
+      "de": "abholen",
+      "en": "to pick up",
+      "pos": "verb",
+      "thirdPerson": "holt ab"
+    },
+    {
+      "id": "w.staatsangehoerigkeit",
+      "de": "Staatsangehörigkeit",
+      "en": "nationality",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Staatsangehörigkeiten"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-e2.s.scene",
+      "type": "dialogue",
+      "title": "Number 247 to counter 12",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for what the case worker asks for, and how Priya asks for help.",
+      "moments": [
+        {
+          "id": "a2-e2.scene.m1",
+          "scene": "amt",
+          "time": "morning",
+          "place": "The immigration office · Thursday, 9 am, Priya's number appears on a screen",
+          "lines": [
+            {
+              "id": "a2-e2.scene.m1.0",
+              "who": "extra",
+              "name": "Announcement",
+              "look": 2,
+              "mood": "neutral",
+              "de": "Nummer zweihundertsiebenundvierzig bitte zu Schalter zwölf.",
+              "en": "Number two hundred and forty-seven to counter twelve, please."
+            },
+            {
+              "id": "a2-e2.scene.m1.1",
+              "who": "extra",
+              "name": "Sachbearbeiterin",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Guten Morgen, Frau Nair. Bitte nehmen Sie Platz. Was kann ich für Sie tun?",
+              "en": "Good morning, Ms Nair. Please take a seat. What can I do for you?"
+            },
+            {
+              "id": "a2-e2.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Guten Morgen. Ich habe um neun Uhr einen Termin. Ich möchte einen Aufenthaltstitel beantragen.",
+              "en": "Good morning. I have an appointment at nine. I'd like to apply for a residence permit."
+            },
+            {
+              "id": "a2-e2.scene.m1.3",
+              "who": "extra",
+              "name": "Sachbearbeiterin",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Gut. Ich brauche Ihren Reisepass, ein biometrisches Foto und das Antragsformular.",
+              "en": "Fine. I need your passport, a biometric photo and the application form."
+            },
+            {
+              "id": "a2-e2.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Hier, bitte. Und das ist eine Kopie meines Arbeitsvertrags.",
+              "en": "Here you are. And this is a copy of my employment contract."
+            },
+            {
+              "id": "a2-e2.scene.m1.5",
+              "who": "extra",
+              "name": "Sachbearbeiterin",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Danke. Haben Sie auch einen Nachweis Ihrer Krankenversicherung?",
+              "en": "Thank you. Do you also have proof of your health insurance?"
+            },
+            {
+              "id": "a2-e2.scene.m1.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ja, hier. Die Meldebescheinigung habe ich auch dabei.",
+              "en": "Yes, here. I've brought my registration certificate too."
+            }
+          ],
+          "collects": [
+            "w.schalter",
+            "w.aufenthaltstitel",
+            "w.beantragen",
+            "w.reisepass",
+            "w.arbeitsvertrag",
+            "w.nachweis",
+            "w.krankenversicherung",
+            "w.meldebescheinigung"
+          ]
+        },
+        {
+          "id": "a2-e2.scene.m2",
+          "scene": "amt",
+          "time": "morning",
+          "place": "A few minutes later, the case worker checks the form",
+          "lines": [
+            {
+              "id": "a2-e2.scene.m2.1",
+              "who": "extra",
+              "name": "Sachbearbeiterin",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Sehr schön. Moment ... Beim Familienstand fehlt etwas. Sind Sie verheiratet?",
+              "en": "Very good. Just a moment ... Something's missing under marital status. Are you married?"
+            },
+            {
+              "id": "a2-e2.scene.m2.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Nein, ich bin Single.",
+              "en": "No, I'm single."
+            },
+            {
+              "id": "a2-e2.scene.m2.3",
+              "who": "extra",
+              "name": "Sachbearbeiterin",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Dann schreiben wir ledig. Und hier unten fehlt noch Ihre Unterschrift.",
+              "en": "Then we'll write ledig. And your signature is still missing down here."
+            },
+            {
+              "id": "a2-e2.scene.m2.4",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Entschuldigung, können Sie das bitte noch einmal langsamer sagen?",
+              "en": "Sorry, could you say that again more slowly, please?"
+            },
+            {
+              "id": "a2-e2.scene.m2.5",
+              "who": "extra",
+              "name": "Sachbearbeiterin",
+              "look": 3,
+              "mood": "happy",
+              "de": "Natürlich. Hier unten. Bitte unterschreiben.",
+              "en": "Of course. Down here. Please sign."
+            },
+            {
+              "id": "a2-e2.scene.m2.6",
+              "who": "extra",
+              "name": "Sachbearbeiterin",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Jetzt brauche ich noch Ihre Fingerabdrücke. Legen Sie bitte den linken Zeigefinger auf das Gerät.",
+              "en": "Now I just need your fingerprints. Please put your left index finger on the device."
+            },
+            {
+              "id": "a2-e2.scene.m2.7",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "So? Und wann bekomme ich meine Karte?",
+              "en": "Like this? And when do I get my card?"
+            },
+            {
+              "id": "a2-e2.scene.m2.8",
+              "who": "extra",
+              "name": "Sachbearbeiterin",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Das dauert ein paar Wochen. Sie bekommen einen Brief, und dann holen Sie die Karte hier ab. Die Gebühr bezahlen Sie bitte dort drüben am Automaten.",
+              "en": "It takes a few weeks. You'll get a letter, and then you collect the card here. Please pay the fee at the machine over there."
+            },
+            {
+              "id": "a2-e2.scene.m2.9",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Vielen Dank! Das war ja einfacher als gedacht.",
+              "en": "Thank you so much! That was easier than I thought."
+            },
+            {
+              "id": "a2-e2.scene.m2.10",
+              "who": "extra",
+              "name": "Sachbearbeiterin",
+              "look": 3,
+              "mood": "happy",
+              "de": "Gern. Sie sind besser vorbereitet als die meisten. Schönen Tag noch!",
+              "en": "You're welcome. You're better prepared than most people. Have a nice day!"
+            }
+          ],
+          "collects": [
+            "w.familienstand",
+            "w.ledig",
+            "w.fehlen",
+            "w.unterschreiben",
+            "w.dauern",
+            "w.abholen",
+            "w.gebuehr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-e2.s.hoeren",
+      "type": "exercise",
+      "title": "At the counter",
+      "skill": "hoeren",
+      "part": "Teil 1",
+      "intro": "Three short things Priya hears at the office. Read the questions first, then listen. A tip: German numbers over 100 say the units before the tens: zweihundert-sieben-und-vierzig is 247. Write the hundreds first, then wait.",
+      "source": {
+        "kind": "listen",
+        "place": "The immigration office",
+        "lines": [
+          {
+            "id": "a2-e2.hoeren.1",
+            "who": "extra",
+            "name": "Announcement",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Nummer zweihundertsiebenundvierzig bitte zu Schalter zwölf.",
+            "en": "Number two hundred and forty-seven to counter twelve, please."
+          },
+          {
+            "id": "a2-e2.hoeren.2",
+            "who": "extra",
+            "name": "Sachbearbeiterin",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Hier unten fehlt noch Ihre Unterschrift. Das Foto und die Kopie Ihres Arbeitsvertrags habe ich schon.",
+            "en": "Your signature is still missing down here. I already have the photo and the copy of your employment contract."
+          },
+          {
+            "id": "a2-e2.hoeren.3",
+            "who": "extra",
+            "name": "Sachbearbeiterin",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Das dauert ein paar Wochen. Sie bekommen einen Brief, und dann holen Sie die Karte hier ab.",
+            "en": "It takes a few weeks. You'll get a letter, and then you collect the card here."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-e2.hoeren.q1",
+          "q": "Which counter must number 247 go to?",
+          "options": [
+            "7",
+            "12",
+            "21"
+          ],
+          "answer": 1,
+          "why": "zu Schalter zwölf."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.hoeren.q2",
+          "q": "What does the case worker still need?",
+          "options": [
+            "a photo",
+            "a signature",
+            "a copy of the contract"
+          ],
+          "answer": 1,
+          "why": "Hier unten fehlt noch Ihre Unterschrift. She already has the photo and the copy."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.hoeren.q3",
+          "q": "How long does it take to get the card?",
+          "options": [
+            "a few days",
+            "a few weeks",
+            "a few months"
+          ],
+          "answer": 1,
+          "why": "Das dauert ein paar Wochen."
+        }
+      ]
+    },
+    {
+      "id": "a2-e2.s.docs",
+      "type": "explore",
+      "title": "The documents",
+      "intro": "die Unterlagen are the papers you bring. Rules, fees and documents differ from city to city and from permit to permit, so always check your own office's website and letter. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-e2.docs.pass",
+            "label": "passport",
+            "de": "der Reisepass",
+            "detail": "Often just der Pass.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.docs.foto",
+            "label": "biometric photo",
+            "de": "das biometrische Passfoto",
+            "detail": "There are strict rules for these. Get them taken at a photo shop, or at a photo booth that says biometrisch.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.docs.antrag",
+            "label": "application form",
+            "de": "das Antragsformular",
+            "detail": "der Antrag is the application. A form you fill in is always das Formular, never die Form.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.docs.melde",
+            "label": "registration certificate",
+            "de": "die Meldebescheinigung",
+            "detail": "You get it when you register your address at the Bürgeramt.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.docs.nachweis",
+            "label": "proof",
+            "de": "ein Nachweis der Krankenversicherung",
+            "detail": "Proof of health insurance. Notice the genitive: der Krankenversicherung.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.docs.kopie",
+            "label": "original and copy",
+            "de": "das Original und die Kopie",
+            "detail": "Bring both. A missing document often means a new appointment.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-e2.s.form",
+      "type": "explore",
+      "title": "The form",
+      "intro": "German forms use their own words. These fields are on almost every one. Here's what Priya writes.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Field",
+          "Meaning",
+          "Priya writes"
+        ],
+        "deColumns": [
+          0,
+          2
+        ],
+        "rows": [
+          [
+            "Familienname",
+            "surname",
+            "Nair"
+          ],
+          [
+            "Vorname",
+            "first name",
+            "Priya"
+          ],
+          [
+            "Geburtsdatum",
+            "date of birth",
+            "14.02.1999"
+          ],
+          [
+            "Geburtsort",
+            "place of birth",
+            "Pune"
+          ],
+          [
+            "Staatsangehörigkeit",
+            "nationality",
+            "indisch"
+          ],
+          [
+            "Familienstand",
+            "marital status",
+            "ledig"
+          ],
+          [
+            "PLZ",
+            "postcode",
+            "10997"
+          ],
+          [
+            "Datum, Unterschrift",
+            "date, signature",
+            "at the end, every time"
+          ]
+        ]
+      },
+      "fact": "Dates go day first, with dots: 14.02.1999 is the 14th of February. Nationality takes the adjective: indisch, deutsch, britisch, not the country (Indien) and not the person (Inderin). Familienstand has five options: ledig (never married), verheiratet, geschieden (divorced), verwitwet (widowed) and in eingetragener Lebenspartnerschaft (in a registered civil partnership)."
+    },
+    {
+      "id": "a2-e2.s.think",
+      "type": "walkthrough",
+      "title": "Fill in Priya's form",
+      "goal": "A form the case worker can't send back.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-e2.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Familienstand: ledig",
+                "at": [
+                  30,
+                  45
+                ],
+                "size": 28,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-e2.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Staatsangehörigkeit: indisch",
+                "at": [
+                  30,
+                  110
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "the adjective",
+                "at": [
+                  30,
+                  148
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-e2.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Geburtsdatum: 14.02.1999",
+                "at": [
+                  30,
+                  200
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "day . month . year",
+                "at": [
+                  30,
+                  238
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-e2.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Hier fehlt noch Ihre Unterschrift.",
+                "at": [
+                  30,
+                  290
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "d",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-e2.think.6",
+            "draw": [
+              {
+                "do": "write",
+                "id": "e",
+                "text": "Können Sie das bitte langsamer sagen?",
+                "at": [
+                  30,
+                  355
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-e2.think.1",
+          "ask": "Priya told the case worker Ich bin Single. Is that wrong?",
+          "answer": "Not in speech. But on a form, the official word is ledig.",
+          "why": "Single is fine at a party. On a form or at a counter, write ledig."
+        },
+        {
+          "kind": "try",
+          "id": "a2-e2.think.2",
+          "prompt": "Familienstand: you've never been married.",
+          "options": [
+            "ledig",
+            "Single",
+            "nicht verheiratet"
+          ],
+          "answer": 0,
+          "explain": "ledig is the official word: single, never married.",
+          "whyNot": [
+            "",
+            "Everyday speech only. Forms want ledig.",
+            "Understandable, but forms have a fixed list. Choose ledig."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-e2.think.3",
+          "prompt": "Staatsangehörigkeit, for Priya from India:",
+          "options": [
+            "indisch",
+            "Indien",
+            "Inderin"
+          ],
+          "answer": 0,
+          "explain": "Nationality takes the adjective: indisch, deutsch, britisch.",
+          "whyNot": [
+            "",
+            "That's the country.",
+            "That's the person: an Indian woman."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-e2.think.4",
+          "prompt": "Geburtsdatum: the 14th of February 1999.",
+          "options": [
+            "14.02.1999",
+            "02.14.1999",
+            "1999-14-02"
+          ],
+          "answer": 0,
+          "explain": "Day first, then month, then year, with dots.",
+          "whyNot": [
+            "",
+            "Month first confuses everyone in Germany: there's no 14th month.",
+            "German forms use day, month, year with dots."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-e2.think.5",
+          "prompt": "The case worker says your signature is still missing:",
+          "options": [
+            "Hier fehlt noch Ihre Unterschrift.",
+            "Hier fehlen noch Ihre Unterschrift.",
+            "Hier fehlt noch Sie Unterschrift."
+          ],
+          "answer": 0,
+          "explain": "fehlen means to be missing. The missing thing is the subject: Ihre Unterschrift fehlt.",
+          "whyNot": [
+            "",
+            "One signature, so fehlt. fehlen is for several things: Hier fehlen zwei Fotos.",
+            "Your, formally, is Ihre."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-e2.think.6",
+          "ask": "And if you don't understand the case worker?",
+          "answer": "Don't nod. Ask: Können Sie das bitte noch einmal langsamer sagen?",
+          "why": "Case workers talk to learners of German all day. A calm, polite request almost always gets a slower answer."
+        }
+      ],
+      "finish": {
+        "de": "Können Sie das bitte noch einmal langsamer sagen?",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-e2.s.verbs",
+      "type": "practice",
+      "title": "The key verbs",
+      "rule": "beantragen (apply for), ausfüllen (fill in), unterschreiben (sign), fehlen (be missing), dauern (take time), abholen (collect). At any office, always use Sie.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-e2.verb.q1",
+          "q": "Fill the gap (apply for): Ich möchte einen Aufenthaltstitel ___.",
+          "accept": [
+            "beantragen"
+          ],
+          "why": "beantragen. After möchte, the infinitive goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e2.verb.q2",
+          "q": "Fill the gap (is missing): Hier ___ noch Ihre Unterschrift.",
+          "accept": [
+            "fehlt"
+          ],
+          "why": "fehlt. The missing thing, Ihre Unterschrift, is the subject."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.verb.q3",
+          "q": "Ich habe das Formular schon ___.",
+          "options": [
+            "ausgefüllt",
+            "ausfüllt",
+            "gefüllt aus"
+          ],
+          "answer": 0,
+          "why": "ausfüllen is separable: ausgefüllt, with ge in the middle.",
+          "whyNot": [
+            "",
+            "The Perfekt needs the participle: ausgefüllt.",
+            "The participle stays in one piece: aus + ge + füllt."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.verb.q4",
+          "q": "Wann kann ich die Karte ___?",
+          "options": [
+            "abholen",
+            "holen ab",
+            "abgeholt"
+          ],
+          "answer": 0,
+          "why": "After a modal verb, the infinitive goes to the end in one piece: abholen.",
+          "whyNot": [
+            "",
+            "After kann, the separable verb stays together at the end.",
+            "After kann you need the infinitive."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.verb.q5",
+          "q": "Wie lange ___ das?",
+          "options": [
+            "dauert",
+            "braucht",
+            "nimmt"
+          ],
+          "answer": 0,
+          "why": "dauern is the verb for how long something takes.",
+          "whyNot": [
+            "",
+            "braucht needs a person: Wie lange brauchen Sie?",
+            "nehmen doesn't work for time in German."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e2.verb.q6",
+          "q": "Ask politely where you have to sign. Start with Wo.",
+          "accept": [
+            "Wo muss ich unterschreiben?"
+          ],
+          "why": "Wo muss ich unterschreiben? The infinitive goes to the end."
+        }
+      ]
+    },
+    {
+      "id": "a2-e2.s.genitive",
+      "type": "explore",
+      "title": "Office German loves the genitive",
+      "intro": "Here's where Lessons 9 and 10 pay off. Official German is full of genitives, and now you can read them. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-e2.gen.kopie",
+            "label": "a copy of the contract",
+            "de": "eine Kopie des Arbeitsvertrags",
+            "detail": "des + -s for a masculine noun.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.gen.nachweis",
+            "label": "proof of insurance",
+            "de": "ein Nachweis der Krankenversicherung",
+            "detail": "der for a feminine noun in the genitive.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.gen.zweck",
+            "label": "the purpose of the stay",
+            "de": "der Zweck des Aufenthalts",
+            "detail": "If a form says Zweck des Aufenthalts, it's asking why you're in Germany: Arbeit, Studium, Familie.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.gen.woche",
+            "label": "within a week",
+            "de": "innerhalb einer Woche",
+            "detail": "innerhalb takes the genitive, like wegen and trotz.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.gen.verb",
+            "label": "Long nouns are hidden verbs",
+            "de": "die Verlängerung Ihres Aufenthaltstitels",
+            "detail": "When you see a long noun ending in -ung, turn it back into a verb: Verlängerung, verlängern, to extend.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-e2.s.script",
+      "type": "explore",
+      "title": "The five stages",
+      "intro": "Appointments follow a script. Once you know it, nothing surprises you. Tap each stage to hear what you say.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-e2.script.1",
+            "label": "1. Greeting: Was kann ich für Sie tun?",
+            "de": "Ich habe um neun Uhr einen Termin. Ich möchte einen Aufenthaltstitel beantragen.",
+            "detail": "Say when your appointment is and what you want.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.script.2",
+            "label": "2. Documents: Ihre Unterlagen, bitte.",
+            "de": "Hier, bitte. Das ist eine Kopie meines Arbeitsvertrags.",
+            "detail": "Hand over what they ask for. Brauchen Sie das Original oder eine Kopie?",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.script.3",
+            "label": "3. Checking: Da fehlt noch etwas.",
+            "de": "Entschuldigung, das habe ich vergessen.",
+            "detail": "Something missing? Stay calm and ask: Fehlt noch etwas?",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.script.4",
+            "label": "4. Instructions: Unterschreiben Sie bitte hier.",
+            "de": "Können Sie mir das bitte zeigen?",
+            "detail": "Formal instructions put the verb first: Nehmen Sie bitte Platz.",
+            "listen": true
+          },
+          {
+            "id": "a2-e2.script.5",
+            "label": "5. Next steps: Sie bekommen Post von uns.",
+            "de": "Wie lange dauert das? Muss ich noch einmal kommen?",
+            "detail": "Ask about time, cost and whether you need to come back.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-e2.s.cards",
+      "type": "flipCards",
+      "title": "When you don't understand",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-e2.card.1",
+          "de": "Entschuldigung, das habe ich nicht verstanden.",
+          "back": "First step: say you didn't understand."
+        },
+        {
+          "id": "a2-e2.card.2",
+          "de": "Können Sie das bitte langsamer sagen?",
+          "back": "Ask for a slower answer."
+        },
+        {
+          "id": "a2-e2.card.3",
+          "de": "Können Sie das bitte aufschreiben?",
+          "back": "Ask them to write it down."
+        },
+        {
+          "id": "a2-e2.card.4",
+          "de": "Was bedeutet Nachweis?",
+          "back": "Ask about one word."
+        },
+        {
+          "id": "a2-e2.card.5",
+          "de": "Habe ich das richtig verstanden: Ich muss noch einmal kommen?",
+          "back": "Check that you understood."
+        },
+        {
+          "id": "a2-e2.card.6",
+          "de": "Vielen Dank für Ihre Hilfe!",
+          "back": "Finish politely."
+        }
+      ]
+    },
+    {
+      "id": "a2-e2.s.lesen",
+      "type": "exercise",
+      "title": "The appointment letter",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "Priya's appointment letter. Read it, then answer.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "letter",
+          "who": "narrator",
+          "place": "Berlin",
+          "date": "20.10.",
+          "greeting": {
+            "id": "a2-e2.letter.greeting",
+            "de": "Sehr geehrte Frau Nair,",
+            "en": "Dear Ms Nair,"
+          },
+          "body": [
+            {
+              "id": "a2-e2.letter.1",
+              "de": "Ihr Termin: Donnerstag, 29. Oktober, 9:00 Uhr, Landesamt für Einwanderung, Friedrich-Krause-Ufer 24.",
+              "en": "Your appointment: Thursday 29 October, 9 am, State Office for Immigration, Friedrich-Krause-Ufer 24."
+            },
+            {
+              "id": "a2-e2.letter.2",
+              "de": "Bitte bringen Sie folgende Unterlagen mit: gültiger Reisepass, ein biometrisches Foto, ausgefülltes Antragsformular, Arbeitsvertrag, Nachweis der Krankenversicherung, Meldebescheinigung.",
+              "en": "Please bring these documents: a valid passport, one biometric photo, the completed application form, your employment contract, proof of health insurance, your registration certificate."
+            },
+            {
+              "id": "a2-e2.letter.3",
+              "de": "Die Gebühr können Sie nur mit EC-Karte bezahlen. Wenn Sie den Termin nicht wahrnehmen können, sagen Sie ihn bitte online ab.",
+              "en": "You can only pay the fee by debit card. If you can't keep the appointment, please cancel it online."
+            }
+          ],
+          "closing": {
+            "id": "a2-e2.letter.closing",
+            "de": "Mit freundlichen Grüßen",
+            "en": "Kind regards"
+          },
+          "signature": "Landesamt für Einwanderung"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-e2.lesen.q1",
+          "q": "How many photos must Priya bring?",
+          "options": [
+            "one",
+            "two",
+            "none"
+          ],
+          "answer": 0,
+          "why": "ein biometrisches Foto."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.lesen.q2",
+          "q": "How can she pay?",
+          "options": [
+            "in cash",
+            "by debit card",
+            "by bank transfer"
+          ],
+          "answer": 1,
+          "why": "nur mit EC-Karte. An EC-Karte is a German debit card."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.lesen.q3",
+          "q": "If she can't come, she should ...",
+          "options": [
+            "call",
+            "send an email",
+            "cancel online"
+          ],
+          "answer": 2,
+          "why": "sagen Sie ihn bitte online ab."
+        }
+      ]
+    },
+    {
+      "id": "a2-e2.s.formcheck",
+      "type": "exercise",
+      "title": "Check the practice form",
+      "skill": "lesen",
+      "intro": "Herr Brandt gives the class a practice form, filled in for Erika Mustermann: the made-up name Germans use on every sample form. One field is filled in the wrong way. Find it.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "form",
+          "who": "narrator",
+          "heading": "Antrag auf Verlängerung des Aufenthaltstitels",
+          "headingEn": "Application to extend a residence permit",
+          "issuer": "Landesamt für Einwanderung",
+          "fields": [
+            {
+              "id": "a2-e2.aform.name",
+              "label": "Familienname",
+              "value": "Mustermann",
+              "en": "Surname"
+            },
+            {
+              "id": "a2-e2.aform.vorname",
+              "label": "Vorname",
+              "value": "Erika",
+              "en": "First name"
+            },
+            {
+              "id": "a2-e2.aform.geburt",
+              "label": "Geburtsdatum",
+              "value": "23.06.1995",
+              "en": "Date of birth"
+            },
+            {
+              "id": "a2-e2.aform.staat",
+              "label": "Staatsangehörigkeit",
+              "value": "Brasilien",
+              "en": "Nationality"
+            },
+            {
+              "id": "a2-e2.aform.stand",
+              "label": "Familienstand",
+              "value": "ledig",
+              "en": "Marital status"
+            },
+            {
+              "id": "a2-e2.aform.zweck",
+              "label": "Zweck des Aufenthalts",
+              "value": "Studium",
+              "en": "Purpose of stay"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-e2.aform.q1",
+          "q": "Which field is filled in the wrong way?",
+          "options": [
+            "Geburtsdatum",
+            "Staatsangehörigkeit",
+            "Familienstand",
+            "Zweck des Aufenthalts"
+          ],
+          "answer": 1,
+          "why": "Brasilien is the country. Nationality takes the adjective: brasilianisch."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.aform.q2",
+          "q": "What should go there instead?",
+          "options": [
+            "brasilianisch",
+            "Brasilianerin",
+            "Brasil"
+          ],
+          "answer": 0,
+          "why": "brasilianisch, like indisch, deutsch, britisch."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.aform.q3",
+          "q": "Zweck des Aufenthalts asks ...",
+          "options": [
+            "how long she is staying",
+            "why she is in Germany",
+            "where she lives"
+          ],
+          "answer": 1,
+          "why": "der Zweck is the purpose: work, study or family. The length would be die Dauer des Aufenthalts."
+        }
+      ]
+    },
+    {
+      "id": "a2-e2.s.schreiben",
+      "type": "yourTurn",
+      "title": "A new appointment",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "You have an appointment at the immigration office, but you're ill. Write an email (30 to 40 words).",
+      "points": [
+        "Say why you're writing and when your appointment is.",
+        "Explain why you can't come.",
+        "Ask for a new appointment."
+      ],
+      "words": [
+        "Sehr geehrte Damen und Herren,",
+        "ich habe am ... um ... Uhr einen Termin bei Ihnen.",
+        "Leider bin ich krank.",
+        "Könnten Sie mir bitte einen neuen Termin geben?",
+        "Mit freundlichen Grüßen"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "who": "priya",
+          "from": "Priya Nair",
+          "to": "Landesamt für Einwanderung",
+          "subject": "Neuer Termin",
+          "subjectEn": "New appointment",
+          "greeting": {
+            "id": "a2-e2.mail.greeting",
+            "de": "Sehr geehrte Damen und Herren,",
+            "en": "Dear Sir or Madam,"
+          },
+          "body": [
+            {
+              "id": "a2-e2.mail.1",
+              "de": "ich habe am 29. Oktober um 9 Uhr einen Termin bei Ihnen.",
+              "en": "I have an appointment with you on 29 October at 9 am."
+            },
+            {
+              "id": "a2-e2.mail.2",
+              "de": "Leider bin ich krank und kann nicht kommen. Könnten Sie mir bitte einen neuen Termin geben?",
+              "en": "Unfortunately I'm ill and can't come. Could you please give me a new appointment?"
+            }
+          ],
+          "closing": {
+            "id": "a2-e2.mail.closing",
+            "de": "Mit freundlichen Grüßen",
+            "en": "Kind regards"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 2: a formal email of 30 to 40 words. Sie throughout, a small letter after the comma, and Mit freundlichen Grüßen at the end."
+    },
+    {
+      "id": "a2-e2.s.sprechen",
+      "type": "yourTurn",
+      "title": "The appointment",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Exam style: four word cards about offices. Ask your partner a question with each word, and answer theirs. Then act out the appointment: one of you is the case worker, and something is missing.",
+      "points": [
+        "Dokumente?",
+        "Termin?",
+        "Behörde?",
+        "Warten?",
+        "Role-play: one document is missing. Solve it politely."
+      ],
+      "words": [
+        "Welche Dokumente brauchst du für ...?",
+        "Hast du schon einen Termin?",
+        "Wie lange hast du gewartet?",
+        "Können Sie das bitte wiederholen?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Welche Dokumente brauchst du für die Ausländerbehörde? Den Pass, ein Foto und den Arbeitsvertrag.",
+            "en": "Which documents do you need for the immigration office? Your passport, a photo and your employment contract."
+          },
+          {
+            "de": "Hast du schon einen Termin? Ja, am Donnerstag um neun.",
+            "en": "Have you got an appointment yet? Yes, on Thursday at nine."
+          },
+          {
+            "de": "Welche Behörde findest du am schwierigsten? Das Bürgeramt, weil es so lange dauert.",
+            "en": "Which office do you find the hardest? The Bürgeramt, because it takes so long."
+          },
+          {
+            "de": "Wie lange hast du gewartet? Nur fünfzehn Minuten, obwohl es sehr voll war.",
+            "en": "How long did you wait? Only fifteen minutes, even though it was very full."
+          },
+          {
+            "de": "A: Hier fehlt noch die Meldebescheinigung. B: Oh, die habe ich vergessen. Kann ich sie per E-Mail schicken?",
+            "en": "A: The registration certificate is still missing. B: Oh, I forgot it. Can I send it by email?"
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 1: use the card word in your question. At any office, always Sie, even if the case worker is your age."
+    },
+    {
+      "id": "a2-e2.s.bild",
+      "type": "yourTurn",
+      "title": "The waiting area",
+      "skill": "bild",
+      "task": "Imagine this is the waiting area of the immigration office, at nine in the morning. Describe what you see. Then act it out: what does Priya say at the counter, and what does the case worker say?",
+      "points": [
+        "What can you see? The roof, the chairs, the people, the counter.",
+        "What are the people doing? What is the man holding?",
+        "Two sentences for Priya at the counter, two for the case worker."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Die Leute warten auf ...",
+        "Der Mann hält ... in der Hand.",
+        "Ich habe um ... einen Termin.",
+        "Hier fehlt noch ..."
+      ],
+      "picture": {
+        "id": "office-waiting-area",
+        "spots": [
+          {
+            "id": "waiting-glasdach",
+            "x": 30,
+            "y": 15,
+            "article": "das",
+            "de": "Glasdach",
+            "en": "the glass roof"
+          },
+          {
+            "id": "waiting-saeule",
+            "x": 41,
+            "y": 28,
+            "article": "die",
+            "de": "Säule",
+            "en": "the pillar"
+          },
+          {
+            "id": "waiting-pflanze",
+            "x": 45,
+            "y": 42,
+            "article": "die",
+            "de": "Pflanze",
+            "en": "the plant"
+          },
+          {
+            "id": "waiting-bildschirm",
+            "x": 64,
+            "y": 48,
+            "article": "der",
+            "de": "Bildschirm",
+            "en": "the screen"
+          },
+          {
+            "id": "waiting-schalter",
+            "x": 71,
+            "y": 55,
+            "article": "der",
+            "de": "Schalter",
+            "en": "the counter"
+          },
+          {
+            "id": "waiting-frau",
+            "x": 89,
+            "y": 60,
+            "article": "die",
+            "de": "Frau",
+            "en": "the woman"
+          },
+          {
+            "id": "waiting-mann",
+            "x": 33,
+            "y": 72,
+            "article": "der",
+            "de": "Mann",
+            "en": "the man"
+          },
+          {
+            "id": "waiting-stuhl",
+            "x": 70,
+            "y": 72,
+            "article": "der",
+            "de": "Stuhl",
+            "en": "the chair"
+          },
+          {
+            "id": "waiting-boden",
+            "x": 60,
+            "y": 92,
+            "article": "der",
+            "de": "Boden",
+            "en": "the floor"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen großen, hellen Wartebereich mit einem Glasdach.",
+            "en": "In the picture you can see a large, bright waiting area with a glass roof."
+          },
+          {
+            "de": "Links sitzen ein paar Leute auf weißen Stühlen. Sie warten auf ihre Nummer.",
+            "en": "On the left a few people are sitting on white chairs. They're waiting for their number."
+          },
+          {
+            "de": "Ein Mann hält ein Blatt Papier in der Hand. Vielleicht ist das sein Formular.",
+            "en": "A man is holding a sheet of paper. Maybe it's his form."
+          },
+          {
+            "de": "Hinten ist ein Schalter, und rechts geht eine Frau zum Ausgang.",
+            "en": "At the back there's a counter, and on the right a woman is walking to the exit."
+          },
+          {
+            "de": "Priya sagt: Guten Morgen, ich habe um neun Uhr einen Termin.",
+            "en": "Priya says: Good morning, I have an appointment at nine."
+          },
+          {
+            "de": "Die Sachbearbeiterin sagt: Hier fehlt noch Ihre Unterschrift.",
+            "en": "The case worker says: Your signature is still missing here."
+          }
+        ]
+      },
+      "tip": "der Wartebereich is the waiting area, and die Wartenummer the ticket with your number. At the counter, always Sie."
+    },
+    {
+      "id": "a2-e2.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-e2.mistake.1",
+          "when": "Thursday, counter 12",
+          "setup": "The case worker asks about Priya's marital status.",
+          "said": {
+            "id": "a2-e2.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Nein, ich bin Single.",
+            "en": "No, I'm single."
+          },
+          "reply": {
+            "id": "a2-e2.mistake.1.reply",
+            "who": "extra",
+            "name": "Sachbearbeiterin",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Dann schreiben wir ledig.",
+            "en": "Then we'll write ledig."
+          },
+          "fix": "Single is fine at a party. On an official form or at a counter, the word is ledig."
+        },
+        {
+          "id": "a2-e2.mistake.2",
+          "when": "Wednesday evening, the class",
+          "setup": "Priya tells Herr Brandt she's ready for tomorrow.",
+          "said": {
+            "id": "a2-e2.mistake.2.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Ich habe die Form schon ausgefüllt.",
+            "en": "I've already filled in the form."
+          },
+          "reply": {
+            "id": "a2-e2.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Das Formular, Frau Nair. Die Form ist die Gestalt.",
+            "en": "Das Formular, Ms Nair. Die Form is the shape."
+          },
+          "fix": "A form you fill in is das Formular. die Form means the shape."
+        },
+        {
+          "id": "a2-e2.mistake.3",
+          "when": "Wednesday, the office",
+          "setup": "Priya tells Lena why she's leaving early tomorrow.",
+          "said": {
+            "id": "a2-e2.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Morgen habe ich ein Date mit der Ausländerbehörde.",
+            "en": "Tomorrow I've got an appointment with the immigration office."
+          },
+          "reply": {
+            "id": "a2-e2.mistake.3.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Einen Termin, Priya! Ein Date ist romantisch.",
+            "en": "Einen Termin, Priya! A date is romantic."
+          },
+          "fix": "A Termin is any appointment: doctor, office, hairdresser. In German, ein Date is only romantic."
+        }
+      ]
+    },
+    {
+      "id": "a2-e2.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "In 2020 Berlin gave its Ausländerbehörde, the foreigners' office, a new official name: Landesamt für Einwanderung, the State Office for Immigration, often shortened to LEA. The idea was a friendlier, more welcoming name. Most people, including plenty of Berliners and the characters in this course, still call it the Ausländerbehörde out of habit."
+    },
+    {
+      "id": "a2-e2.s.quiz",
+      "type": "quiz",
+      "title": "Check your office German",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-e2.q1",
+          "q": "You've never been married. What do you write next to Familienstand?",
+          "accept": [
+            "ledig"
+          ],
+          "why": "ledig",
+          "explain": "The official word for single. Single is everyday speech only."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e2.q2",
+          "q": "Write this date of birth the German way: the 3rd of March 1999.",
+          "accept": [
+            "03.03.1999",
+            "3.3.1999"
+          ],
+          "why": "03.03.1999",
+          "explain": "Day, month, year, with dots."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e2.q3",
+          "q": "Fill the gap (apply for): Ich möchte einen Aufenthaltstitel ___.",
+          "accept": [
+            "beantragen"
+          ],
+          "why": "beantragen",
+          "explain": "After möchte, the infinitive goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e2.q4",
+          "q": "Fill the gap (is missing): Hier ___ noch Ihre Unterschrift.",
+          "accept": [
+            "fehlt"
+          ],
+          "why": "fehlt",
+          "explain": "The missing thing, Ihre Unterschrift, is the subject."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e2.q5",
+          "q": "Ask the case worker politely to speak more slowly. Start with Können Sie.",
+          "accept": [
+            "Können Sie bitte langsamer sprechen?",
+            "Können Sie das bitte langsamer sagen?",
+            "Können Sie das bitte noch einmal langsamer sagen?",
+            "Können Sie bitte etwas langsamer sprechen?"
+          ],
+          "why": "Können Sie bitte langsamer sprechen?",
+          "explain": "Sie, because it's an office, and langsamer is a comparative."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e2.q6",
+          "q": "In German, with the genitive: a copy of my employment contract",
+          "accept": [
+            "eine Kopie meines Arbeitsvertrags",
+            "eine Kopie meines Arbeitsvertrages"
+          ],
+          "why": "eine Kopie meines Arbeitsvertrags",
+          "explain": "Masculine genitive: meines + the noun with -s."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e2.q7",
+          "q": "Correct the form: Staatsangehörigkeit: Indien",
+          "accept": [
+            "indisch",
+            "Staatsangehörigkeit: indisch"
+          ],
+          "why": "indisch",
+          "explain": "Nationality takes the adjective, not the country."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e2.q8",
+          "q": "Which sentence fits the start of an appointment?",
+          "options": [
+            "Ich habe um halb zehn einen Termin.",
+            "Ich habe um halb zehn ein Date.",
+            "Ich habe um halb zehn eine Form."
+          ],
+          "answer": 0,
+          "why": "Ich habe um halb zehn einen Termin.",
+          "explain": "A Termin is any appointment.",
+          "whyNot": [
+            "",
+            "ein Date is only romantic.",
+            "die Form is the shape. A form you fill in is das Formular."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Before any appointment, learn three sentences: Ich habe um ... Uhr einen Termin. Ich möchte ... beantragen. Können Sie das bitte langsamer sagen? With those, and your documents in a folder, you can get through almost any counter in Germany.",
+      "revisit": "a2-e2.s.script"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 2 or 7? Look at the form table again: these small details cause big delays. Missed 3 or 4? Learn beantragen, fehlen and unterschreiben. Missed 5? Say the help phrases aloud. Missed 6? Go back to Lesson 9's genitive.",
+      "revisit": "a2-e2.s.form"
+    },
+    {
+      "min": 7,
+      "text": "You're ready. Go to your appointment with a folder, a pen and confidence."
+    }
+  ],
+  "task": {
+    "text": "Look up the website of an office you need, or will need: the Bürgeramt, the immigration office or your health insurer. Find the list of required documents (erforderliche Unterlagen) and translate it. Then fill in a practice copy of a German form in pencil.",
+    "checklist": [
+      "One office website read in German",
+      "The list of documents translated",
+      "One practice form filled in: date day first, nationality as an adjective"
+    ]
+  }
+}

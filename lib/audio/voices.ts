@@ -33,6 +33,9 @@ export const CAST_VOICES: Record<string, string> = {
   stefan: "de-DE-RalfNeural",
   // Module 2 (approved by ear 2026-12-16). Sophie's A1 voice: Sophie is not in A2, and A2 can be started without A1.
   kowalski: "de-DE-SeraphinaMultilingualNeural",
+  // Module 3. Ute is from Swabia in the south-west and says Grüß Gott and ned. Every de-DE woman's voice is taken, so she
+  // has the Swiss Standard German voice: native, correct German with a southern sound (chosen 2026-12-16, to confirm by ear).
+  ute: "de-CH-LeniNeural",
 };
 
 /** Walk-ons by face. Faces 1 and 3 are drawn as women, 0 and 2 as men (see EXTRA_LOOKS). */
@@ -49,6 +52,7 @@ export type Delivery = { rate: string; pitch: string };
 export const CAST_DELIVERY: Record<string, Delivery> = {
   schulz: { rate: "-12%", pitch: "-8%" },
   amma: { rate: "-10%", pitch: "-4%" }, // a mother in her fifties, speaking slowly in a language she is still learning
+  ute: { rate: "-5%", pitch: "-3%" }, // sixty, calm and unhurried
 };
 
 /** Anyone not listed gets this voice, so a new character is never silent. */

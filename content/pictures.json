@@ -120,6 +120,83 @@
       "source": "https://www.pexels.com/photo/old-radiator-near-windowsill-at-home-in-daylight-4819052/",
       "licence": "Pexels",
       "site": "Pexels"
+    },
+    {
+      "id": "open-plan-office",
+      "file": "/learn/photos/open-plan-office.webp",
+      "alt": "A large open-plan office with rows of white desks, black office chairs and computer screens. Red partition panels stand between some desks, plants sit on the left, and long lights hang from a grey ceiling. People work at desks in the background.",
+      "width": 1200,
+      "height": 900,
+      "author": "Mojmir Churavy",
+      "source": "https://commons.wikimedia.org/wiki/File:Open_Plan_Office_of_Editors_in_Seznam_cz.jpg",
+      "licence": "CC0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "new-imbiss",
+      "file": "/learn/photos/new-imbiss.webp",
+      "alt": "A small modern snack kiosk with grey and green tiles on a wet square. It has a big window, a red parasol and a few tables outside. Behind it stands a large old stone building with a dark roof, and pruned trees line the left side. The sky is grey.",
+      "width": 1200,
+      "height": 675,
+      "author": "Armin Pangerl",
+      "source": "https://commons.wikimedia.org/wiki/File:Pascha_D%C3%B6ner_Imbiss.jpg",
+      "licence": "CC0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "evening-living-room",
+      "file": "/learn/photos/evening-living-room.webp",
+      "alt": "A living room in the evening. Two brown leather sofas stand on a rug, with a small old television on the left and a floor lamp on the right. Behind them is a big window with a view of lit-up buildings, framed by white curtains with large black circles.",
+      "width": 1200,
+      "height": 900,
+      "author": "Kotivalo",
+      "source": "https://commons.wikimedia.org/wiki/File:Living_room_with_1960s_objects.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "escape-room",
+      "file": "/learn/photos/escape-room.webp",
+      "alt": "A dim escape room with brick walls. A woman points at a large old map in a wooden frame on the wall. Wall lamps shaped like candles glow on both sides, and there's a wooden door and a shelf with jars on the left.",
+      "width": 1200,
+      "height": 900,
+      "author": "Hudson Bloom",
+      "source": "https://commons.wikimedia.org/wiki/File:Escape_Room_-_%22The_Expedition%22_(Escape_Quest_Bethesda).jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "sports-hall",
+      "file": "/learn/photos/sports-hall.webp",
+      "alt": "An empty school sports hall with tall windows, a green floor with court lines and two small goals",
+      "width": 1200,
+      "height": 900,
+      "author": "Globetrotter19",
+      "source": "https://commons.wikimedia.org/wiki/File:Hevesy_Gy%C3%B6rgy_Stra%C3%9Fe,_Sporthalle,_Inneres,_N,_2024_Tura.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "seminar-room",
+      "file": "/learn/photos/seminar-room.webp",
+      "alt": "A seminar room with a large green fold-out chalkboard, a small sink, a brick wall and orange chairs",
+      "width": 1200,
+      "height": 900,
+      "author": "Schreibwaren-Upload",
+      "source": "https://commons.wikimedia.org/wiki/File:Aufgeklappte_Tafel_in_Seminarraum.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "office-waiting-area",
+      "file": "/learn/photos/office-waiting-area.webp",
+      "alt": "A large, bright waiting area under a glass roof, with people sitting on spaced-out white chairs and a counter at the back",
+      "width": 1200,
+      "height": 760,
+      "author": "StagiaireMGIMO",
+      "source": "https://commons.wikimedia.org/wiki/File:Impfzentrum_Bonn_-_Wartebereich_vor_der_Impfung.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
     }
   ]
 }

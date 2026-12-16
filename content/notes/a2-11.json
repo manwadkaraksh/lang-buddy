@@ -1,0 +1,40 @@
+{
+  "key": "a2-11",
+  "lessonId": "a2-11",
+  "title": "Comparing: -er als, so ... wie, am ...sten",
+  "topic": "Adjectives",
+  "tags": [
+    "comparative",
+    "superlative",
+    "als",
+    "wie",
+    "am besten",
+    "umlaut",
+    "leckerer"
+  ],
+  "rule": "Comparative: adjective + -er + als (billiger als). The same: so + adjective + wie. Superlative after a verb: am + adjective + -sten (am billigsten). Never mehr + adjective.",
+  "body": "| Basic | Comparative | Superlative |\n| --- | --- | --- |\n| billig | billig**er** | **am** billig**sten** |\n| lecker | lecker**er** | **am** lecker**sten** |\n| alt | **ä**lt**er** | **am** **ä**lt**esten** |\n| groß | gr**ö**ß**er** | **am** gr**ö**ß**ten** |\n| teuer | teu**rer** | **am** teuer**sten** |\n\n- **Always -er**, however long the word: *interessanter, gemütlicher*. Never *mehr lecker*.\n- **The umlaut club**: *alt, jung, groß, warm, kalt, lang, kurz, scharf, stark, arm* → *älter, jünger, größer ...*\n- **Extra -e-** in the superlative after *d, t, s, ß, sch, z*: *am kürzesten, am frischesten*. Exception: *am größten*.\n- **als or wie**: an *-er* means **als** (*größer als*); the basic form means **wie** (*genauso groß wie, nicht so groß wie*).\n- **viel, not sehr**, with comparatives: *viel schneller*.\n- **After als and wie**, pronouns stay nominative: *älter als ich*.",
+  "examples": [
+    {
+      "german": "Die Schlange ist länger als bei der Post.",
+      "english": "The queue is longer than at the post office."
+    },
+    {
+      "german": "Bei Ihrem Cousin ist der Döner am leckersten.",
+      "english": "At your cousin's, the doner is the tastiest."
+    },
+    {
+      "german": "Die Portion ist genauso groß wie dort.",
+      "english": "The portion is just as big as there."
+    },
+    {
+      "german": "Der neue Laden ist nicht so gut wie wir.",
+      "english": "The new place isn't as good as us."
+    },
+    {
+      "german": "Im Dezember sind die Tage am kürzesten.",
+      "english": "In December the days are shortest."
+    }
+  ],
+  "exceptions": "Not every short word takes an umlaut: lauter, toller, bunter. teuer and dunkel drop an e: teurer, dunkler. gut, besser, am besten is irregular (Lesson 12)."
+}

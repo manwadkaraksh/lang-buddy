@@ -1,0 +1,170 @@
+{"id":"a2-11","number":"11","module":"a2-m3","title":"The great Döner showdown","goal":"Compare food, prices, places and people: leckerer als, genauso groß wie, am billigsten.","minutes":30,
+"story":{"previously":"Maya moved into her own flat.","teaser":"Stefan has a list of team events."},
+"words":[
+{"id":"w.schlange","de":"Schlange","en":"queue (also: snake)","pos":"noun","article":"die","plural":"Schlangen"},
+{"id":"w.lecker","de":"lecker","en":"tasty","pos":"adj"},
+{"id":"w.frisch","de":"frisch","en":"fresh","pos":"adj"},
+{"id":"w.scharf","de":"scharf","en":"spicy, hot","pos":"adj"},
+{"id":"w.teuer","de":"teuer","en":"expensive","pos":"adj"},
+{"id":"w.billig","de":"billig","en":"cheap (can sound cheap and nasty)","pos":"adj"},
+{"id":"w.portion","de":"Portion","en":"portion","pos":"noun","article":"die","plural":"Portionen"},
+{"id":"w.laden","de":"Laden","en":"shop","pos":"noun","article":"der","plural":"Läden"},
+{"id":"w.sosse","de":"Soße","en":"sauce","pos":"noun","article":"die","plural":"Soßen"},
+{"id":"w.imbiss","de":"Imbiss","en":"snack bar","pos":"noun","article":"der","plural":"Imbisse"},
+{"id":"w.genauso","de":"genauso","en":"just as","pos":"adv"},
+{"id":"w.vergleichen","de":"vergleichen","en":"to compare","pos":"verb","thirdPerson":"vergleicht"},
+{"id":"w.empfehlen","de":"empfehlen","en":"to recommend","pos":"verb","thirdPerson":"empfiehlt"},
+{"id":"w.guenstig","de":"günstig","en":"affordable, good value","pos":"adj"},
+{"id":"w.am-besten-schmeckt","de":"Am besten schmeckt mir der Döner hier.","en":"I like the doner here best.","pos":"phrase"}
+],
+"steps":[
+{"id":"a2-11.s.scene","type":"dialogue","title":"A new shop, a long queue, a loyal shopkeeper","caption":"Listen first without reading. Then listen again and read along. Listen for -er + als (different), so ... wie (the same) and am ...sten (the winner).","moments":[
+{"id":"a2-11.scene.m1","scene":"street","time":"evening","place":"Friday evening · a new Döner shop two streets away, at the end of a very long queue","lines":[
+{"id":"a2-11.scene.m1.1","who":"jonas","mood":"surprised","de":"Krass. Die Schlange ist länger als bei der Post.","en":"Wow. The queue is longer than at the post office."},
+{"id":"a2-11.scene.m1.2","who":"priya","mood":"happy","de":"Aber alle sagen, der Döner hier ist leckerer.","en":"But everyone says the doner here is tastier."},
+{"id":"a2-11.scene.m1.3","who":"jonas","mood":"neutral","de":"Leckerer als bei Öztürks Cousin? Niemals.","en":"Tastier than at Öztürk's cousin's? Never."}
+],"collects":["w.schlange","w.lecker"]},
+{"id":"a2-11.scene.m2","scene":"street","time":"evening","place":"Twenty minutes later, on a bench outside","lines":[
+{"id":"a2-11.scene.m2.1","who":"priya","mood":"neutral","de":"Hmm. Das Brot ist frischer, und die Soße ist schärfer.","en":"Hmm. The bread is fresher, and the sauce is hotter."},
+{"id":"a2-11.scene.m2.2","who":"jonas","mood":"neutral","de":"Ja, aber er ist auch zwei Euro teurer. Und kleiner!","en":"Yes, but it's also two euros more expensive. And smaller!"}
+],"collects":["w.frisch","w.scharf","w.teuer","w.sosse"]},
+{"id":"a2-11.scene.m3","scene":"spaeti","time":"evening","place":"Back at the Späti on their street. Herr Öztürk's cousin runs the Imbiss next door","lines":[
+{"id":"a2-11.scene.m3.1","who":"ozturk","mood":"happy","de":"Na, Chefin? Ich habe gehört, ihr wart im neuen Laden.","en":"Well, boss? I heard you two went to the new place."},
+{"id":"a2-11.scene.m3.2","who":"priya","mood":"neutral","de":"Ja. Der Döner dort ist frischer, aber der Döner von Ihrem Cousin ist mehr lecker.","en":"Yes. The doner there is fresher, but your cousin's doner is more tasty.","mistake":true},
+{"id":"a2-11.scene.m3.3","who":"ozturk","mood":"surprised","de":"Mehr lecker? Chefin, auf Deutsch sagt man leckerer! Lecker, leckerer, am leckersten.","en":"More tasty? Boss, in German you say leckerer! Tasty, tastier, tastiest."},
+{"id":"a2-11.scene.m3.4","who":"priya","mood":"happy","de":"Okay: Bei Ihrem Cousin ist der Döner am leckersten.","en":"OK: at your cousin's, the doner is the tastiest."},
+{"id":"a2-11.scene.m3.5","who":"jonas","mood":"happy","de":"Und am billigsten. Und am schnellsten! Keine Schlange.","en":"And the cheapest. And the fastest! No queue."},
+{"id":"a2-11.scene.m3.6","who":"ozturk","mood":"neutral","de":"Und die Portion?","en":"And the portion?"},
+{"id":"a2-11.scene.m3.7","who":"priya","mood":"neutral","de":"Die Portion ist genauso groß wie dort. Nein, Moment: Hier ist sie größer!","en":"The portion is just as big as there. No, wait: here it's bigger!"},
+{"id":"a2-11.scene.m3.8","who":"ozturk","mood":"happy","de":"Siehst du? Der neue Laden ist nicht so gut wie wir.","en":"See? The new place isn't as good as us."},
+{"id":"a2-11.scene.m3.9","who":"jonas","mood":"neutral","de":"Aber die Soße dort ist schärfer ...","en":"But the sauce there is hotter ..."},
+{"id":"a2-11.scene.m3.10","who":"ozturk","mood":"neutral","de":"Gut. Ich sage es meinem Cousin. Ab morgen ist unsere Soße am schärfsten in ganz Berlin.","en":"Fine. I'll tell my cousin. From tomorrow our sauce is the hottest in all of Berlin.","stage":"(sighs)"}
+],"collects":["w.laden","w.portion","w.imbiss","w.genauso","w.billig"]}
+]},
+{"id":"a2-11.s.hoeren","type":"exercise","title":"Which Döner?","skill":"hoeren","part":"Teil 3","intro":"Three short conversations. Read the questions first, then listen. A tip: comparison questions often turn on mehr or weniger, höher or niedriger, näher or weiter. Note a quick + or − next to each option as you listen.","source":{"kind":"listen","place":"Three short conversations","lines":[
+{"id":"a2-11.hoeren.1","who":"jonas","mood":"neutral","de":"Wie viel hast du bezahlt?","en":"How much did you pay?"},
+{"id":"a2-11.hoeren.2","who":"priya","mood":"neutral","de":"Neun Euro. Beim Cousin kostet er nur sieben.","en":"Nine euros. At the cousin's it's only seven."},
+{"id":"a2-11.hoeren.3","who":"jonas","mood":"surprised","de":"Echt? Zwei Euro mehr?","en":"Really? Two euros more?"},
+{"id":"a2-11.hoeren.4","who":"priya","mood":"neutral","de":"Die Soße ist im neuen Laden schärfer, das stimmt. Aber die Portion ist kleiner, und der Preis ist höher.","en":"The sauce is hotter at the new shop, that's true. But the portion is smaller, and the price is higher."},
+{"id":"a2-11.hoeren.5","who":"maya","mood":"neutral","de":"Wollen wir ins Café Rosa?","en":"Shall we go to Café Rosa?"},
+{"id":"a2-11.hoeren.6","who":"priya","mood":"neutral","de":"Das ist zu weit, fünfzehn Minuten. Café Mondo ist näher, nur fünf Minuten. Und die Bäckerei ist direkt gegenüber!","en":"That's too far, fifteen minutes. Café Mondo is closer, only five minutes. And the bakery is right opposite!"},
+{"id":"a2-11.hoeren.7","who":"maya","mood":"happy","de":"Okay, dann die Bäckerei. Die ist am nächsten.","en":"OK, the bakery then. It's the closest."}
+]},"questions":[
+{"kind":"choice","id":"a2-11.hoeren.q1","q":"Which shop is cheaper?","options":["the new shop","the cousin's Imbiss","both cost the same"],"answer":1,"why":"Neun Euro in the new shop, nur sieben at the cousin's."},
+{"kind":"choice","id":"a2-11.hoeren.q2","q":"What's better at the new shop?","options":["the portion","the sauce","the price"],"answer":1,"why":"Die Soße ist schärfer. The portion is smaller and the price is higher."},
+{"kind":"choice","id":"a2-11.hoeren.q3","q":"Which place is closest to the office?","options":["Café Rosa","Café Mondo","the bakery"],"answer":2,"why":"die Bäckerei ist direkt gegenüber ... am nächsten."}
+]},
+{"id":"a2-11.s.levels","type":"explore","title":"Three levels, one logic","intro":"Every German adjective has three levels, like English cheap, cheaper, cheapest. Today the superlative comes with am, after a verb: Hier ist der Döner am billigsten. The other kind, der billigste Döner, is in Lesson 12.","body":{"widget":"table","columns":["Basic","Comparative","Superlative"],"deColumns":[0,1,2],"rows":[
+["schnell","schneller","am schnellsten"],
+["billig","billiger","am billigsten"],
+["lecker","leckerer","am leckersten"],
+["interessant","interessanter","am interessantesten"],
+["gemütlich","gemütlicher","am gemütlichsten"]
+]},"fact":"Rule 1: always -er, however long the word is. English says cheaper but more delicious; German doesn't care about length. So mehr lecker and mehr interessant don't exist: it's leckerer and interessanter. Yes, leckerer has three e's and sounds like a stutter. Germans say it every day."},
+{"id":"a2-11.s.umlaut","type":"explore","title":"The umlaut club and two spelling rules","intro":"A group of common short adjectives with a, o or u add an umlaut in both forms. Learn them as a set: they describe size, age, temperature and strength, so you'll need them most. Tap each rule.","body":{"widget":"items","items":[
+{"id":"a2-11.umlaut.club","label":"The umlaut club","de":"alt, älter, am ältesten","detail":"Also: jung → jünger, groß → größer, warm → wärmer, kalt → kälter, lang → länger, kurz → kürzer, scharf → schärfer, stark → stärker, arm → ärmer. Not in the club: laut, toll, voll, bunt, klar (lauter, toller).","listen":true},
+{"id":"a2-11.umlaut.e","label":"An extra -e- in the superlative","de":"am heißesten, am frischesten, am nettesten","detail":"After d, t, s, ß, sch, x or z, the superlative gets an extra -e-, so the sounds don't pile up. The big exception: groß → am größten.","listen":true},
+{"id":"a2-11.umlaut.drop","label":"-el and -er drop an e","de":"teuer, teurer; dunkel, dunkler","detail":"In the comparative, teuer becomes teurer and dunkel becomes dunkler. The superlative keeps it: am teuersten, am dunkelsten.","listen":true},
+{"id":"a2-11.umlaut.viel","label":"much bigger: viel, not sehr","de":"Der Laden ist viel größer.","detail":"sehr only goes with the basic form: sehr groß. With a comparative it's viel, etwas or ein bisschen: viel schneller, ein bisschen teurer.","listen":true}
+]}},
+{"id":"a2-11.s.alswie","type":"explore","title":"als or wie?","intro":"The most important little choice. als goes with the -er form, wie goes with the basic form. If you can see an -er on the adjective, reach for als. In English it's than versus as: bigger than, as big as.","body":{"widget":"table","columns":["You mean","Pattern","Example"],"deColumns":[2],"rows":[
+["different","-er + als","Berlin ist größer als Hamburg."],
+["the same","(genau)so ... wie","Mein Zimmer ist genauso groß wie dein Zimmer."],
+["not the same","nicht so ... wie","Der Bus ist nicht so schnell wie die U-Bahn."]
+]},"fact":"After als and wie, a pronoun stays in the nominative: Jonas ist älter als ich (Jonas is older than me). English says than me; German says than I."},
+{"id":"a2-11.s.think","type":"walkthrough","title":"Fix: mehr lecker","goal":"Your cousin's doner is tastier, and the tastiest in Berlin.","board":{"moves":[
+{"at":"a2-11.think.1","draw":[{"do":"write","id":"w","text":"mehr lecker","at":[30,40],"size":32,"tone":"muted","lang":"de"},{"do":"strike","target":"w"}]},
+{"at":"a2-11.think.2","draw":[{"do":"write","id":"c","text":"leckerer","at":[30,110],"size":32,"lang":"de"},{"do":"write","id":"cn","text":"always -er","at":[260,120],"size":20,"tone":"accent","lang":"en"}]},
+{"at":"a2-11.think.3","draw":[{"do":"write","id":"a","text":"leckerer als dort","at":[30,180],"size":32,"lang":"de"},{"do":"write","id":"an","text":"-er + als","at":[330,190],"size":20,"tone":"accent","lang":"en"}]},
+{"at":"a2-11.think.4","draw":[{"do":"write","id":"g","text":"genauso groß wie dort","at":[30,250],"size":32,"lang":"de"},{"do":"write","id":"gn","text":"basic + wie","at":[400,260],"size":20,"tone":"accent","lang":"en"}]},
+{"at":"a2-11.think.5","draw":[{"do":"write","id":"s","text":"am leckersten","at":[30,320],"size":32,"lang":"de"},{"do":"write","id":"sn","text":"am + -sten","at":[300,330],"size":20,"tone":"accent","lang":"en"}]}
+]},"moves":[
+{"kind":"step","id":"a2-11.think.1","ask":"Priya said der Döner ist mehr lecker. Why does Herr Öztürk laugh?","answer":"German doesn't build comparatives with mehr.","why":"English uses more for long words (more delicious). German adds -er to every adjective, however long."},
+{"kind":"try","id":"a2-11.think.2","prompt":"So what's tastier in German?","options":["leckerer","lecker","mehr leckerer"],"answer":0,"explain":"lecker + -er. Three e's, and completely normal.","whyNot":["","That's the basic form: tasty, not tastier.","Never both mehr and -er."],"build":"der Döner ist **leckerer**"},
+{"kind":"try","id":"a2-11.think.3","prompt":"Tastier than there:","options":["leckerer als dort","leckerer wie dort","so lecker als dort"],"answer":0,"explain":"An -er on the adjective means als.","whyNot":["","wie goes with the basic form. You'll hear leckerer wie in some regions, but in standard German it's a mistake.","so ... wie, or -er + als. Don't mix them."],"build":"der Döner ist **leckerer als** dort"},
+{"kind":"try","id":"a2-11.think.4","prompt":"The portion is just as big as there:","options":["genauso groß wie dort","genauso größer als dort","genauso groß als dort"],"answer":0,"explain":"The same: genauso + the basic form + wie.","whyNot":["","For the same, use the basic form, not the -er form.","After genauso ... comes wie."]},
+{"kind":"try","id":"a2-11.think.5","prompt":"And the winner: the tastiest.","options":["am leckersten","leckersten","am leckerer"],"answer":0,"explain":"The superlative after a verb: am + adjective + -sten.","whyNot":["","Don't forget am.","That mixes the comparative with am."]},
+{"kind":"step","id":"a2-11.think.6","ask":"So what does Priya tell Herr Öztürk?","answer":"Bei Ihrem Cousin ist der Döner am leckersten.","why":"bei Ihrem Cousin fills slot 1, ist comes second, and am leckersten names the winner."}
+],"finish":{"de":"Bei Ihrem Cousin ist der Döner am leckersten.","who":"priya"}},
+{"id":"a2-11.s.practice","type":"practice","title":"Comparing","rule":"Comparative: -er + als (often with an umlaut). The same: (genau)so + basic form + wie. Superlative after a verb: am ...sten. Never mehr + adjective.","questions":[
+{"kind":"typed","id":"a2-11.pr.q1","q":"Make one sentence with als, starting with Die U-Bahn: Der Bus ist langsam. Die U-Bahn ist schnell.","accept":["Die U-Bahn ist schneller als der Bus."],"why":"Die U-Bahn ist schneller als der Bus. -er + als for things that are different."},
+{"kind":"choice","id":"a2-11.pr.q2","q":"Im November ist es ___ als im Oktober. (kalt)","options":["kälter","kalter","mehr kalt"],"answer":0,"why":"kalt is in the umlaut club: kälter.","whyNot":["","kalt needs its umlaut: kälter.","Never mehr + adjective."]},
+{"kind":"choice","id":"a2-11.pr.q3","q":"Mein Zimmer ist genauso groß ___ dein Zimmer.","options":["wie","als"],"answer":0,"why":"genauso + basic form + wie.","whyNot":["","als goes with the -er form."]},
+{"kind":"choice","id":"a2-11.pr.q4","q":"Deutsch ist nicht so schwer ___ viele denken.","options":["wie","als"],"answer":0,"why":"nicht so + basic form + wie.","whyNot":["","als goes with the -er form."]},
+{"kind":"choice","id":"a2-11.pr.q5","q":"Die neue Wohnung ist ___, aber auch heller. (teuer)","options":["teurer","teuerer","mehr teuer"],"answer":0,"why":"teuer drops an e in the comparative: teurer.","whyNot":["","You'll find it in some dictionaries, but say and write teurer.","Never mehr + adjective."]},
+{"kind":"choice","id":"a2-11.pr.q6","q":"Im Dezember sind die Tage ___. (kurz)","options":["am kürzesten","am kürzsten","kürzesten"],"answer":0,"why":"Umlaut, an extra -e- after z, and am.","whyNot":["","After z you need the extra -e-.","Don't forget am."]},
+{"kind":"choice","id":"a2-11.pr.q7","q":"The new place is much bigger.","options":["Der neue Laden ist viel größer.","Der neue Laden ist sehr größer.","Der neue Laden ist mehr groß."],"answer":0,"why":"viel + comparative: viel größer.","whyNot":["","sehr only goes with the basic form: sehr groß.","Never mehr + adjective."]},
+{"kind":"typed","id":"a2-11.pr.q8","q":"Translate: Jonas is older than me.","accept":["Jonas ist älter als ich."],"why":"Jonas ist älter als ich. alt has an umlaut, and the pronoun after als stays in the nominative: ich."}
+]},
+{"id":"a2-11.s.cards","type":"flipCards","title":"Comparing and recommending","prompt":"Say each phrase out loud. Then flip the card to see when to use it.","cards":[
+{"id":"a2-11.card.1","de":"Was ist billiger: der Döner oder die Pizza?","back":"Ask someone to compare."},
+{"id":"a2-11.card.2","de":"Die Pizza ist genauso gut wie der Döner.","back":"Say two things are equal."},
+{"id":"a2-11.card.3","de":"Am besten schmeckt mir der Döner hier.","back":"Name your favourite. besser and am besten come in Lesson 12.","wordId":"w.am-besten-schmeckt"},
+{"id":"a2-11.card.4","de":"Einerseits ist es teurer, andererseits ist es frischer.","back":"Weigh up two sides: on the one hand ..., on the other hand ..."},
+{"id":"a2-11.card.5","de":"Ich kann den Laden sehr empfehlen.","back":"Recommend a place."},
+{"id":"a2-11.card.6","de":"Geh lieber zu Öztürks Cousin.","back":"Recommend one place over another, as a friend."},
+{"id":"a2-11.card.7","de":"Der Laden ist viel größer, aber nicht so gemütlich.","back":"Compare in more detail: viel + -er, and nicht so ... wie."}
+]},
+{"id":"a2-11.s.lesen","type":"exercise","title":"Three reviews","skill":"lesen","part":"Teil 4","intro":"Three online reviews of places to eat in Kreuzberg. Which place suits each person? One person finds nothing: choose x.","source":{"kind":"written","written":{"format":"note","who":"narrator","heading":"Bewertungen: Essen in Kreuzberg","headingEn":"Reviews: eating in Kreuzberg","body":[
+{"id":"a2-11.review.a","de":"a) Döner Palast ★★★★☆ – „Riesige Portionen, schneller Service, aber nicht so frisch wie bei Mustafa.“ (Kai)","en":"a) Döner Palast, 4 stars: \"Huge portions, fast service, but not as fresh as at Mustafa's.\" (Kai)"},
+{"id":"a2-11.review.b","de":"b) Mustafas Gemüsekebap ★★★★★ – „Frischer geht’s nicht! Die Schlange ist am längsten in ganz Kreuzberg.“ (Lea)","en":"b) Mustafa's vegetable kebab, 5 stars: \"It doesn't get any fresher! The queue is the longest in all of Kreuzberg.\" (Lea)"},
+{"id":"a2-11.review.c","de":"c) Veggie-Ecke ★★★☆☆ – „Gesünder als Döner, aber teurer, und die Portionen sind kleiner.“ (Tom)","en":"c) Veggie Corner, 3 stars: \"Healthier than doner, but more expensive, and the portions are smaller.\" (Tom)"}
+]}},"questions":[
+{"kind":"choice","id":"a2-11.lesen.q1","q":"Carlos möchte das frischeste Essen und wartet gern.","options":["a","b","c","x"],"answer":1,"why":"b: Frischer geht's nicht, and the long queue doesn't bother him."},
+{"kind":"choice","id":"a2-11.lesen.q2","q":"Jonas hat großen Hunger und wenig Zeit.","options":["a","b","c","x"],"answer":0,"why":"a: riesige Portionen and schneller Service."},
+{"kind":"choice","id":"a2-11.lesen.q3","q":"Aylin möchte etwas Gesundes essen.","options":["a","b","c","x"],"answer":2,"why":"c: gesünder als Döner."},
+{"kind":"choice","id":"a2-11.lesen.q4","q":"Frau Schulz sucht ein Café mit Kuchen.","options":["a","b","c","x"],"answer":3,"why":"x: none of the three is a café with cake. In Teil 4, check the exact thing the person wants."}
+]},
+{"id":"a2-11.s.schreiben","type":"yourTurn","title":"A short review","skill":"schreiben","part":"Teil 1","task":"Write a short online review of a café or restaurant you know (20 to 30 words).","points":["Compare it with another place.","Say what is best there.","Give a recommendation."],"words":["... ist kleiner als ..., aber ...","Am besten ist ...","genauso ... wie","Ich kann ... empfehlen."],"wordTarget":{"min":20,"max":30},"model":{"who":"priya","written":{"format":"note","who":"priya","heading":"Café Mondo ★★★★★","body":[
+{"id":"a2-11.review.model.1","de":"Das Café Mondo ist kleiner als das Café Rosa, aber viel gemütlicher.","en":"Café Mondo is smaller than Café Rosa, but much cosier."},
+{"id":"a2-11.review.model.2","de":"Am leckersten ist der Apfelkuchen. Und der Kaffee ist günstiger!","en":"The apple cake is the tastiest thing. And the coffee is cheaper!"},
+{"id":"a2-11.review.model.3","de":"Ich kann es sehr empfehlen.","en":"I can really recommend it."}
+],"signature":"Priya"}},"tip":"Exam link, Schreiben Teil 1: three points, about 25 words. One -er + als, one am ...sten and a recommendation already show the whole lesson."},
+{"id":"a2-11.s.sprechen","type":"yourTurn","title":"Food","skill":"sprechen","part":"Teil 2","task":"Exam style: talk about the topic Essen for about a minute, using the four questions on the card. Use at least two comparatives and one superlative.","points":["Was isst du gern?","Wo isst du am liebsten?","Kochst du selbst?","Was ist in deinem Land anders?"],"words":["Ich esse gern ...","Am liebsten esse ich ...","... ist schärfer als ...","In ... ist das Essen ..."],"model":{"who":"priya","lines":[
+{"de":"Ich esse gern scharf, zum Beispiel Curry oder Döner mit viel Soße.","en":"I like spicy food, for example curry or doner with lots of sauce."},
+{"de":"Am liebsten esse ich beim Imbiss neben dem Späti, weil es dort am günstigsten ist.","en":"My favourite place to eat is the snack bar next to the Späti, because it's the cheapest there."},
+{"de":"Ich koche oft selbst. Das ist billiger und gesünder als jeden Tag Döner.","en":"I often cook myself. It's cheaper and healthier than doner every day."},
+{"de":"In Indien ist das Essen viel schärfer als hier, und das Frühstück ist wärmer: Wir essen kein kaltes Brot.","en":"In India the food is much spicier than here, and breakfast is warmer: we don't eat cold bread."}
+]},"tip":"Exam link, Sprechen Teil 2: about a minute means four or five sentences. Comparing your country with Germany is an easy way to use -er + als. am liebsten (most of all) comes from gern and is irregular. More in Lesson 12."},
+{"id":"a2-11.s.bild","type":"yourTurn","title":"The new Imbiss","skill":"bild","task":"Imagine this is the new Döner shop from the story. Describe the photo. Compare the Imbiss with the building behind it and with the old Imbiss next to Herr Öztürk's Späti: four comparatives and one superlative.","points":["What can you see? The Imbiss, the building, the weather.","Four comparatives: größer, älter, kürzer ...","One superlative: am ...sten."],"words":["Das Gebäude ist viel größer als ...","Der Imbiss ist moderner, aber ...","Die Schlange ist kürzer als ...","Am ... ist ..."],"picture":{"id":"new-imbiss","spots":[
+{"id":"imbiss-imbiss","x":45,"y":52,"article":"der","de":"Imbiss","en":"the snack bar"},
+{"id":"imbiss-schild","x":47,"y":36,"article":"das","de":"Schild","en":"the sign"},
+{"id":"imbiss-sonnenschirm","x":14,"y":45,"article":"der","de":"Sonnenschirm","en":"the parasol"},
+{"id":"imbiss-tisch","x":27,"y":62,"article":"der","de":"Tisch","en":"the table"},
+{"id":"imbiss-gebaeude","x":82,"y":32,"article":"das","de":"Gebäude","en":"the building"},
+{"id":"imbiss-laterne","x":66,"y":30,"article":"die","de":"Laterne","en":"the street lamp"},
+{"id":"imbiss-muelleimer","x":76,"y":80,"article":"der","de":"Mülleimer","en":"the litter bin"},
+{"id":"imbiss-rasen","x":35,"y":85,"article":"der","de":"Rasen","en":"the lawn"},
+{"id":"imbiss-baum","x":17,"y":22,"article":"der","de":"Baum","en":"the tree"}
+]},"model":{"who":"narrator","lines":[
+{"de":"Auf dem Bild sieht man einen kleinen, modernen Imbiss auf einem Platz.","en":"In the picture you can see a small, modern snack bar on a square."},
+{"de":"Das Gebäude hinter dem Imbiss ist viel größer und älter.","en":"The building behind the snack bar is much bigger and older."},
+{"de":"Es hat geregnet: Der Boden ist nass, und der Himmel ist grau.","en":"It has been raining: the ground is wet and the sky is grey."},
+{"de":"Vor dem Imbiss stehen Tische, aber heute ist niemand da. Die Schlange ist kürzer als bei der Post!","en":"There are tables in front of the snack bar, but nobody's there today. The queue is shorter than at the post office!"},
+{"de":"Der Imbiss ist moderner als der Imbiss neben dem Späti, aber nicht so gemütlich.","en":"The snack bar is more modern than the one next to the Späti, but not as cosy."},
+{"de":"Ich glaube, bei Öztürks Cousin ist der Döner am leckersten.","en":"I think the doner is tastiest at Öztürk's cousin's."}
+]},"tip":"Check every comparison: an -er on the adjective goes with als, the basic form goes with wie. And größer, älter and kürzer need their umlaut."},
+{"id":"a2-11.s.mistakes","type":"mistakes","title":"Watch out","items":[
+{"id":"a2-11.mistake.1","when":"Friday evening, the Späti","setup":"Did you spot Priya's slip? She compares the two Döner shops.","said":{"id":"a2-11.mistake.1.said","who":"priya","mood":"neutral","de":"Der Döner von Ihrem Cousin ist mehr lecker.","en":"Your cousin's doner is more tasty."},"reply":{"id":"a2-11.mistake.1.reply","who":"ozturk","mood":"happy","de":"Leckerer, Chefin! Lecker, leckerer, am leckersten.","en":"Leckerer, boss! Tasty, tastier, tastiest."},"fix":"German never builds comparatives with mehr. Every adjective takes -er, however long: leckerer, interessanter, gemütlicher."},
+{"id":"a2-11.mistake.2","when":"Saturday, the kitchen","setup":"Priya compares Berlin with her home city.","said":{"id":"a2-11.mistake.2.said","who":"priya","mood":"neutral","de":"Berlin ist kälter wie Pune.","en":"Berlin is colder than Pune."},"reply":{"id":"a2-11.mistake.2.reply","who":"jonas","mood":"happy","de":"Kälter als Pune. Viel kälter.","en":"Colder than Pune. Much colder."},"fix":"After a comparative, use als: kälter als. You'll hear kälter wie in parts of the south and in very casual speech, but in standard German it counts as a mistake. wie goes with the basic form: so kalt wie."},
+{"id":"a2-11.mistake.3","when":"Saturday, the supermarket","setup":"Priya compares two brands of rice.","said":{"id":"a2-11.mistake.3.said","who":"priya","mood":"neutral","de":"Hier ist der Reis billigsten.","en":"The rice is cheapest here."},"reply":{"id":"a2-11.mistake.3.reply","who":"jonas","mood":"neutral","de":"Am billigsten. Und am langweiligsten.","en":"Am billigsten. And the most boring."},"fix":"After a verb like sein, the superlative needs am: am billigsten, am schnellsten."},
+{"id":"a2-11.mistake.4","when":"Monday, the office","setup":"Priya talks about the new shop's queue.","said":{"id":"a2-11.mistake.4.said","who":"priya","mood":"neutral","de":"Die Schlange war sehr länger als bei der Post.","en":"The queue was much longer than at the post office."},"reply":{"id":"a2-11.mistake.4.reply","who":"maya","mood":"happy","de":"Viel länger. Sehr geht nur mit lang.","en":"Viel länger. sehr only works with lang."},"fix":"With a comparative, use viel, etwas or ein bisschen: viel länger, ein bisschen teurer. sehr only goes with the basic form: sehr lang."}
+]},
+{"id":"a2-11.s.fact","type":"fact","title":"Fun fact","text":"The Döner kebab as most of the world knows it, sliced meat in flatbread with salad and sauce, is a West Berlin creation of the early 1970s. Turkish immigrants turned the grilled meat from back home into a quick sandwich for busy Berliners. Several people have claimed to be its inventor. The best-known claim comes from Kadir Nurman, who said he started selling Döner in bread near the Bahnhof Zoo station in 1972. Today it's one of the most popular fast foods in Germany."},
+{"id":"a2-11.s.quiz","type":"quiz","title":"Check your comparisons","questions":[
+{"kind":"typed","id":"a2-11.q1","q":"Make one sentence with the comparative and als, starting with Mein Bruder: Ich bin alt. Mein Bruder ist jung.","accept":["Mein Bruder ist jünger als ich."],"why":"Mein Bruder ist jünger als ich.","explain":"jung is in the umlaut club: jünger. And after als the pronoun stays nominative: ich."},
+{"kind":"choice","id":"a2-11.q2","q":"Im Winter ist es in Berlin ___ als in Pune. (kalt)","options":["kälter","kalter","mehr kalt"],"answer":0,"why":"kälter.","explain":"kalt is in the umlaut club: kalt, kälter, am kältesten.","whyNot":["","kalt needs its umlaut.","Never mehr + adjective."]},
+{"kind":"choice","id":"a2-11.q3","q":"Die Portion ist genauso groß ___ dort.","options":["wie","als"],"answer":0,"why":"wie.","explain":"genauso + basic form + wie for things that are the same.","whyNot":["","als goes with the -er form."]},
+{"kind":"choice","id":"a2-11.q4","q":"Berlin ist größer ___ Hamburg.","options":["als","wie"],"answer":0,"why":"als.","explain":"There's an -er on the adjective, so als.","whyNot":["","wie goes with the basic form: so groß wie."]},
+{"kind":"typed","id":"a2-11.q5","q":"Correct the mistake: Der neue Döner ist mehr lecker.","accept":["Der neue Döner ist leckerer."],"why":"Der neue Döner ist leckerer.","explain":"No mehr: German adds -er to every adjective, however long."},
+{"kind":"typed","id":"a2-11.q6","q":"Superlative with am: Im Juli ist es ___. (warm)","accept":["am wärmsten"],"why":"am wärmsten.","explain":"An umlaut, plus am ...sten."},
+{"kind":"typed","id":"a2-11.q7","q":"Superlative with am: Im Dezember sind die Tage ___. (kurz)","accept":["am kürzesten"],"why":"am kürzesten.","explain":"An umlaut, and an extra -e- after z."},
+{"kind":"choice","id":"a2-11.q8","q":"Der Bus ist ___ die U-Bahn.","options":["nicht so schnell wie","nicht so schneller als","nicht schneller wie"],"answer":0,"why":"nicht so schnell wie.","explain":"nicht so + basic form + wie: not as fast as.","whyNot":["","With nicht so, use the basic form and wie.","After an -er form, always als."]}
+]}
+],
+"scoreBands":[
+{"min":0,"text":"Start with three sentences and say them out loud until they're automatic: Der Döner hier ist billiger als dort. Mein Zimmer ist genauso groß wie dein Zimmer. Hier ist es am billigsten. They give you all three patterns.","revisit":"a2-11.s.alswie"},
+{"min":4,"text":"Nearly there. Missed 1 or 5? Always -er, never mehr. Missed 2, 6 or 7? Learn the umlaut club and the extra -e-. Missed 3, 4 or 8? An -er on the adjective means als; the basic form means wie.","revisit":"a2-11.s.umlaut"},
+{"min":7,"text":"Great work. You can now argue about food like a Berliner. Lesson 12 brings the irregular forms: gut, besser, am besten."}
+],
+"task":{"text":"This week, compare two things you actually buy: two bakeries, two supermarkets, two coffees. Say out loud or write down three sentences about price, size and taste. If you chat with a shopkeeper, tell them their shop is am besten: that's the one irregular word you can borrow early.","checklist":["One sentence with -er + als","One sentence with so ... wie or nicht so ... wie","One sentence with am ...sten"]}}

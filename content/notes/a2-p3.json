@@ -1,0 +1,37 @@
+{
+  "key": "a2-p3",
+  "lessonId": "a2-p3",
+  "title": "Module 3 exam practice: work, sport and offices",
+  "topic": "Other",
+  "tags": [
+    "exam",
+    "Goethe A2",
+    "telc A2",
+    "comparative",
+    "obwohl",
+    "deshalb",
+    "trotzdem",
+    "exam writing"
+  ],
+  "rule": "Module 3 in the exam: follow comparisons and superlatives, understand reasons and surprises (wegen, obwohl, deshalb, trotzdem), and write a message or an email that suggests and compares.",
+  "body": "**Hören tips**\n\n- A place or a time is often **mentioned, then changed**: *nicht im dritten Stock, sondern im vierten*. Wait for the final answer.\n- In matching tasks, **superlatives are the key**: *am günstigsten, das beste Essen, am nächsten*. One option is never mentioned.\n- Listen to the whole answer: *Normalerweise Kaffee, aber heute lieber Tee.*\n\n**Lesen tips**\n\n- Building boards: **EG** ground floor, **1. OG** first floor. *die Kasse* is where you pay.\n- Times: *15 Minuten früher* than 20 Uhr is 19:45.\n\n**For the exam** (Schreiben, Teil 1 and Teil 2)\n\n- **Message** (20 to 30 words): say no with *weil*, suggest another day, ask a question.\n- **Email** (30 to 40 words) with a suggestion: *Ich schlage ... vor. Das ist lustiger als ... Am besten passt mir ...*\n\n**Sprechen Teil 3**: two free slots this time, 7:00 and 11:00. Suggest, say no with a reason, agree.",
+  "examples": [
+    {
+      "german": "Wegen unseres Teamevents ist das Büro am Freitag geschlossen.",
+      "english": "Because of our team event, the office is closed on Friday."
+    },
+    {
+      "german": "Am günstigsten ist der Döner Palast.",
+      "english": "The cheapest is Döner Palast."
+    },
+    {
+      "german": "Leider kann ich heute nicht kommen, weil ich total müde bin.",
+      "english": "Unfortunately I can't come today because I'm totally tired."
+    },
+    {
+      "german": "Für das nächste Teamevent schlage ich einen Kochkurs vor.",
+      "english": "For the next team event I suggest a cooking class."
+    }
+  ],
+  "exceptions": "In the Dialogtraining the word order decides: wegen takes a noun, obwohl sends the verb to the end, deshalb and trotzdem bring it straight after them, and gern becomes am liebsten."
+}

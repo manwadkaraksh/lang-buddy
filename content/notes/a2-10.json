@@ -1,0 +1,39 @@
+{
+  "key": "a2-10",
+  "lessonId": "a2-10",
+  "title": "Adjective endings: the genitive",
+  "topic": "Adjectives",
+  "tags": [
+    "adjective endings",
+    "genitive",
+    "trotz des schlechten Wetters",
+    "meines besten Freundes",
+    "eines Tages",
+    "exam writing"
+  ],
+  "rule": "In the genitive, an adjective after any article ends in -en: trotz des schlechten Wetters. With no article: -en for masculine and neuter, -er for feminine and plural.",
+  "body": "| | Masculine | Feminine | Neuter | Plural |\n| --- | --- | --- | --- | --- |\n| des, der | des nett**en** Nachbarn | der nett**en** Nachbarin | des klein**en** Parks | der nett**en** Nachbarn |\n| eines, meines | meines best**en** Freund**es** | einer nett**en** Nachbarin | eines klein**en** Hauses | meiner nett**en** Nachbarn |\n| no article | wegen stark**en** Regens | wegen schlecht**er** Planung | trotz schlecht**en** Wetters | neu**er** Wohnungen |\n\n- **Article in front? Then -en**, and you're done. Two adjectives both take it: *trotz des kalten, nassen Wetters*.\n- **Keep the noun's ending**: *des kleinen Parks*, *meines besten Freundes*, weak nouns *-n*: *meines netten Nachbarn*.\n- **The five e's**: after *der, die, das*, the ending is *-e* only in the nominative singular and the feminine and neuter accusative. Everywhere else it's *-en*.\n- **Old genitives as chunks**: *eines Tages*, *meiner Meinung nach*, *guter Laune sein*, *am Ende des Tages*.\n- **Spoken**: *von* + dative, also *-en*: *die Wohnung von meinem besten Freund*.\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **thank-you message** of **20 to 30 words**: thank, say what you liked, invite.\n- *Am besten hat mir ... gefallen* says what you liked best: *Am besten hat mir der Blick auf die Bäume des kleinen Parks gefallen.*",
+  "examples": [
+    {
+      "german": "Trotz des schlechten Wetters sind so viele Leute da!",
+      "english": "Despite the bad weather, so many people are here!"
+    },
+    {
+      "german": "Vom Fenster sieht man die Bäume des kleinen Parks.",
+      "english": "From the window you can see the trees of the little park."
+    },
+    {
+      "german": "Das ist das alte Sofa meines netten Nachbarn.",
+      "english": "That's my nice neighbour's old sofa."
+    },
+    {
+      "german": "Wegen schlechter Planung gibt es keine Getränke mehr.",
+      "english": "Because of bad planning, there are no drinks left."
+    },
+    {
+      "german": "Eines Tages spreche ich perfekt Deutsch!",
+      "english": "One day I'll speak perfect German!"
+    }
+  ],
+  "exceptions": "No article, masculine or neuter: -en, not -es: wegen starken Regens, because the noun's -s already shows the case. Feminine genitive and dative look the same: der netten Nachbarin."
+}

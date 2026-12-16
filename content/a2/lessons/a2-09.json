@@ -1,0 +1,193 @@
+{"id":"a2-09","number":"9","module":"a2-m3","title":"Whose laptop is this?","goal":"Say whose something is the way Germans write it, and use wegen, trotz and während: der Laptop des Kollegen, wegen des Updates.","minutes":30,
+"story":{"previously":"Priya learned the house rules, all with wenn.","teaser":"Maya's housewarming, in the rain."},
+"words":[
+{"id":"w.kunde","de":"Kunde","en":"customer (m)","pos":"noun","article":"der","plural":"Kunden"},
+{"id":"w.projekt","de":"Projekt","en":"project","pos":"noun","article":"das","plural":"Projekte"},
+{"id":"w.uebernehmen","de":"übernehmen","en":"to take over","pos":"verb","thirdPerson":"übernimmt"},
+{"id":"w.ordner","de":"Ordner","en":"folder","pos":"noun","article":"der","plural":"Ordner"},
+{"id":"w.mittagspause","de":"Mittagspause","en":"lunch break","pos":"noun","article":"die","plural":"Mittagspausen"},
+{"id":"w.kollege","de":"Kollege","en":"colleague (m)","pos":"noun","article":"der","plural":"Kollegen"},
+{"id":"w.urlaub","de":"Urlaub","en":"holiday (from work)","pos":"noun","article":"der","plural":"Urlaube"},
+{"id":"w.wegen","de":"wegen","en":"because of","pos":"other"},
+{"id":"w.trotz","de":"trotz","en":"despite","pos":"other"},
+{"id":"w.waehrend","de":"während","en":"during","pos":"other"},
+{"id":"w.wessen","de":"wessen","en":"whose","pos":"other"},
+{"id":"w.gehoeren","de":"gehören","en":"to belong to","pos":"verb","thirdPerson":"gehört"},
+{"id":"w.anhang","de":"Anhang","en":"attachment (email)","pos":"noun","article":"der","plural":"Anhänge"},
+{"id":"w.kantine","de":"Kantine","en":"canteen","pos":"noun","article":"die","plural":"Kantinen"},
+{"id":"w.grossraumbuero","de":"Großraumbüro","en":"open-plan office","pos":"noun","article":"das","plural":"Großraumbüros"},
+{"id":"w.bildschirm","de":"Bildschirm","en":"screen","pos":"noun","article":"der","plural":"Bildschirme"},
+{"id":"w.wessen-laptop","de":"Wessen Laptop ist das?","en":"Whose laptop is this?","pos":"phrase"}
+],
+"steps":[
+{"id":"a2-09.s.scene","type":"dialogue","title":"A borrowed laptop and a forbidden apostrophe","caption":"Listen first without reading. Then listen again and read along. Many phrases answer one of two questions: whose? or because of, despite, during what? That's the genitive.","moments":[
+{"id":"a2-09.scene.m1","scene":"office","time":"morning","place":"The office · Monday, 9 am, Stefan hands out the week's tasks","lines":[
+{"id":"a2-09.scene.m1.1","who":"stefan","mood":"neutral","de":"Morgen, Leute! Priya, du übernimmst ab heute die Tests des Kunden aus Hamburg.","en":"Morning, everyone! Priya, from today you're taking over the tests for the client from Hamburg."},
+{"id":"a2-09.scene.m1.2","who":"priya","mood":"happy","de":"Super! Aber mein Laptop ist noch nicht da.","en":"Great! But my laptop isn't here yet."},
+{"id":"a2-09.scene.m1.3","who":"stefan","mood":"neutral","de":"Kein Problem. Nimm erst mal den Laptop des Kollegen dort am Fenster. Er ist diese Woche im Urlaub.","en":"No problem. For now, take the laptop of the colleague over there by the window. He's on holiday this week."},
+{"id":"a2-09.scene.m1.4","who":"priya","mood":"neutral","de":"Okay. Und wo finde ich die Dokumente des Projekts?","en":"OK. And where do I find the project documents?"},
+{"id":"a2-09.scene.m1.5","who":"lena","mood":"happy","de":"Servus, Priya! Im Team-Ordner. Schau mal in Stefans Ordner.","en":"Hi, Priya! In the team folder. Have a look in Stefan's folder."},
+{"id":"a2-09.scene.m1.6","who":"stefan","mood":"neutral","de":"Noch was: Wegen des Updates ist das Meeting heute erst um elf. Und während der Mittagspause ist der Server offline.","en":"One more thing: because of the update, the meeting isn't until eleven today. And the server is offline during the lunch break."},
+{"id":"a2-09.scene.m1.7","who":"priya","mood":"surprised","de":"Und trotz des Updates soll ich heute testen?","en":"And I'm supposed to test today despite the update?"},
+{"id":"a2-09.scene.m1.8","who":"stefan","mood":"neutral","de":"Genau. Willkommen im Team!","en":"Exactly. Welcome to the team!"}
+],"collects":["w.kunde","w.projekt","w.uebernehmen","w.ordner","w.mittagspause","w.kollege","w.urlaub","w.wegen","w.trotz","w.waehrend"]},
+{"id":"a2-09.scene.m2","scene":"office","time":"morning","place":"An hour later, the team chat","lines":[],"written":{"format":"chat","messages":[
+{"id":"a2-09.scene.m2.1","who":"priya","mood":"happy","de":"Hallo zusammen, Priya's Testplan ist fertig!","en":"Hi all, Priya's test plan is ready!","time":"10:14","mistake":true},
+{"id":"a2-09.scene.m2.2","who":"lena","mood":"happy","de":"Super, aber ohne Apostroph! Auf Deutsch schreibt man Priyas Testplan.","en":"Great, but no apostrophe! In German you write Priyas Testplan.","time":"10:15"},
+{"id":"a2-09.scene.m2.3","who":"maya","mood":"happy","de":"Keine Panik. Das habe ich auch zwei Jahre lang falsch gemacht.","en":"Don't panic. I got that wrong for two years too.","time":"10:16"}
+]}},
+{"id":"a2-09.scene.m3","scene":"office","time":"morning","place":"The team kitchen, five minutes later","lines":[
+{"id":"a2-09.scene.m3.1","who":"priya","mood":"confused","de":"Und was ist richtig: der Laptop des Kollegen oder der Laptop vom Kollegen?","en":"And which one is right: der Laptop des Kollegen or der Laptop vom Kollegen?"},
+{"id":"a2-09.scene.m3.2","who":"lena","mood":"happy","de":"Beides. Aber in E-Mails schreibst du des Kollegen. Das ist Genitiv: elegant und korrekt!","en":"Both. But in emails you write des Kollegen. That's the genitive: elegant and correct!"},
+{"id":"a2-09.scene.m3.3","who":"maya","mood":"happy","de":"Und in der Küche sagen alle vom Kollegen. Lena auch.","en":"And in the kitchen everyone says vom Kollegen. Lena too."},
+{"id":"a2-09.scene.m3.4","who":"lena","mood":"neutral","de":"... Manchmal.","en":"... Sometimes."},
+{"id":"a2-09.scene.m3.5","who":"priya","mood":"happy","de":"Gut. Dann schreibe ich des Kollegen und sage vom Kollegen.","en":"Good. Then I'll write des Kollegen and say vom Kollegen."}
+]}
+]},
+{"id":"a2-09.s.hoeren","type":"exercise","title":"The office day","skill":"hoeren","part":"Teil 1","intro":"Three short messages from the office. Read the questions first, then listen without reading. wegen, trotz and während are short and easy to miss, but they change the whole meaning.","source":{"kind":"listen","place":"Monday morning in the office","lines":[
+{"id":"a2-09.hoeren.1","who":"stefan","mood":"neutral","de":"Leute, wegen des Updates ist das Meeting heute erst um elf, nicht um zehn.","en":"Everyone, because of the update the meeting is at eleven today, not at ten."},
+{"id":"a2-09.hoeren.2","who":"lena","mood":"neutral","de":"Priya, nimm den Laptop des Kollegen am Fenster. Thomas ist diese Woche im Urlaub.","en":"Priya, take the laptop of the colleague by the window. Thomas is on holiday this week."},
+{"id":"a2-09.hoeren.3","who":"stefan","mood":"neutral","de":"Achtung: Während der Mittagspause ist der Server offline, von zwölf bis eins.","en":"Attention: during the lunch break the server is offline, from twelve to one."}
+]},"questions":[
+{"kind":"choice","id":"a2-09.hoeren.q1","q":"Why is the meeting later today?","options":["because of the update","because Stefan is ill","because of the weather"],"answer":0,"why":"Wegen des Updates: wegen means because of."},
+{"kind":"choice","id":"a2-09.hoeren.q2","q":"Whose laptop does Priya use?","options":["Lena's","a colleague's who is on holiday","Stefan's"],"answer":1,"why":"den Laptop des Kollegen am Fenster: Thomas is on holiday this week."},
+{"kind":"choice","id":"a2-09.hoeren.q3","q":"When is the server offline?","options":["in the morning","during the lunch break","in the evening"],"answer":1,"why":"Während der Mittagspause: während means during."}
+]},
+{"id":"a2-09.s.jobs","type":"explore","title":"The fourth case","intro":"At A1 you used three cases: the nominative, the accusative and the dative. The genitive is the fourth, and it has two jobs. Tap each one.","body":{"widget":"items","items":[
+{"id":"a2-09.jobs.whose","label":"1. Whose: belonging","de":"der Laptop des Kollegen","detail":"The colleague's laptop. German usually puts the owner after the thing: the laptop of the colleague. des squeezes of the into one small word.","listen":true},
+{"id":"a2-09.jobs.preps","label":"2. After wegen, trotz, während","de":"Wegen des Updates ist das Meeting um elf.","detail":"Because of the update, the meeting is at eleven. A handful of prepositions take the genitive. These three you'll use every week.","listen":true},
+{"id":"a2-09.jobs.question","label":"The question: wessen?","de":"Wessen Laptop ist das?","detail":"Whose laptop is that? In speech many people ask Wem gehört der Laptop? instead.","listen":true},
+{"id":"a2-09.jobs.von","label":"What you already know: von","de":"der Laptop vom Kollegen","detail":"At A1 you said whose with von + dative (vom = von dem). It still works, and you'll hear it all the time. The genitive is the neat, written way to say the same thing.","listen":true}
+]}},
+{"id":"a2-09.s.articles","type":"explore","title":"The genitive articles","intro":"Look at the pattern: masculine and neuter share des, feminine and plural share der. ein, kein and the possessives follow the same pattern: eines, einer, meines, meiner.","body":{"widget":"table","columns":["Case","Masculine","Feminine","Neuter","Plural"],"deColumns":[1,2,3,4],"rows":[
+["Nominative","der Kunde","die Firma","das Projekt","die Kunden"],
+["Genitive","des Kunden","der Firma","des Projekts","der Kunden"],
+["ein, kein","eines Kunden","einer Firma","eines Projekts","keiner Kunden"],
+["mein, dein ...","meines Chefs","meiner Kollegin","meines Teams","meiner Kollegen"]
+]},"fact":"Memory trick: the genitive hisses. Masculine and neuter wear an s twice: des Projekts, eines Tages. Feminine and plural stay quiet: der Firma, der Kunden. Don't worry that feminine der looks like masculine der: die Adresse der Firma can only mean the company's address, because der Firma sits right after another noun."},
+{"id":"a2-09.s.endings","type":"explore","title":"The noun gets an ending too","intro":"This is the part English speakers forget. In the genitive, most masculine and neuter nouns add -s or -es. Feminine and plural nouns add nothing.","body":{"widget":"table","columns":["Rule","Examples"],"deColumns":[1],"rows":[
+["-s: most longer nouns, and words from English","des Computers, des Laptops, des Updates, des Monats"],
+["-es: after -s, -ß, -x or -z","des Hauses, des Platzes, des Prozesses"],
+["-es or -s: many short nouns, both correct","des Tages, des Tags, des Jahres"],
+["-n or -en, never -s: weak nouns","des Kollegen, des Kunden, des Nachbarn, des Herrn"],
+["nothing: feminine and plural","der Firma, der Kollegin, der Kollegen"]
+]},"fact":"Weak nouns are a small club: male people or animals ending in -e (der Kollege, der Kunde, der Junge), words ending in -ent, -ant or -ist (der Student, der Praktikant, der Polizist), plus der Herr, der Nachbar and der Mensch. They never get an -s: des Kollegen, never des Kollegens. One oddball, der Name, takes both: des Namens."},
+{"id":"a2-09.s.think","type":"walkthrough","title":"From the kitchen to the email","goal":"Please find attached the project's test plan.","board":{"moves":[
+{"at":"a2-09.think.1","draw":[{"do":"write","id":"s","text":"der Testplan vom Projekt","at":[30,50],"size":30,"tone":"muted","lang":"de"},{"do":"write","id":"sl","text":"spoken","at":[430,58],"size":20,"tone":"muted","lang":"en"}]},
+{"at":"a2-09.think.2","draw":[{"do":"write","id":"d","text":"der Testplan des","at":[30,140],"size":30,"lang":"de"},{"do":"write","id":"dn","text":"masculine and neuter: des","at":[30,185],"size":20,"tone":"muted","lang":"en"}]},
+{"at":"a2-09.think.3","draw":[{"do":"write","id":"p","text":"Projekts","at":{"after":"d","gap":12},"size":30,"tone":"accent","lang":"de"},{"do":"underline","target":"p","tone":"accent"},{"do":"write","id":"pn","text":"+ s","at":[400,185],"size":20,"tone":"accent","lang":"en"}]},
+{"at":"a2-09.think.4","draw":[{"do":"write","id":"k","text":"des Kunden","at":[30,260],"size":30,"lang":"de"},{"do":"write","id":"kn","text":"weak noun: -n, no -s","at":[30,305],"size":20,"tone":"muted","lang":"en"}]},
+{"at":"a2-09.think.5","draw":[{"do":"write","id":"n","text":"Priyas Testplan","at":[320,260],"size":30,"lang":"de"},{"do":"write","id":"nn","text":"no apostrophe, no article","at":[320,305],"size":20,"tone":"muted","lang":"en"}]}
+]},"moves":[
+{"kind":"step","id":"a2-09.think.1","ask":"Priya sends the client in Hamburg her test plan. In the kitchen she'd say der Testplan vom Projekt. What changes in an email?","answer":"vom Projekt becomes the genitive.","why":"vom is von dem: von + dative. Speech uses it all the time, but an email to a client sounds more polished with the genitive."},
+{"kind":"try","id":"a2-09.think.2","prompt":"das Projekt is neuter. Which genitive article?","options":["des","der","dem"],"answer":0,"explain":"Masculine and neuter share des in the genitive.","whyNot":["","der is the genitive for feminine and plural nouns.","dem is dative: that's the case hiding inside vom."],"build":"der Testplan **des**"},
+{"kind":"try","id":"a2-09.think.3","prompt":"And the noun itself?","options":["Projekts","Projekt","Projekten"],"answer":0,"explain":"After des, a masculine or neuter noun adds -s: des Projekts. The genitive hisses.","whyNot":["","Without the -s it's incomplete: a masculine or neuter noun needs its -s after des.","-en is for weak nouns like der Kollege, and Projekt isn't one."],"build":"der Testplan **des Projekts**"},
+{"kind":"try","id":"a2-09.think.4","prompt":"Now the client: der Kunde. Which is right?","options":["des Kunden","des Kundes","des Kundens"],"answer":0,"explain":"Kunde is a weak noun, like Kollege: -n in the genitive, never -s.","whyNot":["","Weak nouns take -n, not -s.","Never both. Weak nouns stop at -n."]},
+{"kind":"try","id":"a2-09.think.5","prompt":"And Priya's own test plan?","options":["Priyas Testplan","Priya's Testplan","der Priyas Testplan"],"answer":0,"explain":"Names go in front, like English, with a plain -s: no apostrophe and no article.","whyNot":["","No apostrophe in German. That's the mistake Priya made in the chat.","No article before a name in the genitive."]},
+{"kind":"step","id":"a2-09.think.6","ask":"So what does Priya write in her email?","answer":"Im Anhang finden Sie den Testplan des Projekts.","why":"Im Anhang finden Sie ... (please find attached ...) is the standard phrase for an attachment. den Testplan is the object; des Projekts says whose."}
+],"finish":{"de":"Im Anhang finden Sie den Testplan des Projekts.","who":"priya"}},
+{"id":"a2-09.s.gen-practice","type":"practice","title":"Whose is it?","rule":"des + -s for masculine and neuter nouns, der + nothing for feminine and plural, -n for weak nouns. Names take a plain -s, with no apostrophe and no article.","questions":[
+{"kind":"choice","id":"a2-09.gen.q1","q":"Das ist das Fahrrad ___ Bruders.","options":["meines","meiner","meinem"],"answer":0,"why":"der Bruder is masculine: meines, and the noun adds -s.","whyNot":["","meiner is for feminine and plural nouns.","meinem is dative."]},
+{"kind":"choice","id":"a2-09.gen.q2","q":"Die Kantine ___ Firma ist klein.","options":["der","des","die"],"answer":0,"why":"die Firma is feminine: der, and the noun takes no ending.","whyNot":["","des is for masculine and neuter nouns.","die is the nominative or accusative."]},
+{"kind":"typed","id":"a2-09.gen.q3","q":"Add the ending: am Ende des Monat___","accept":["s","Monats","des Monats"],"why":"des Monats. der Monat is masculine and adds -s."},
+{"kind":"choice","id":"a2-09.gen.q4","q":"die Telefonnummer des ___ (der Kunde)","options":["Kunden","Kundes","Kundens"],"answer":0,"why":"Kunde is a weak noun: -n, never -s.","whyNot":["","Weak nouns take -n, not -s.","Never both: weak nouns stop at -n."]},
+{"kind":"choice","id":"a2-09.gen.q5","q":"Lena's coffee is always too strong.","options":["Lenas Kaffee ist immer zu stark.","Lena's Kaffee ist immer zu stark.","Der Lenas Kaffee ist immer zu stark."],"answer":0,"why":"A plain -s on the name, no apostrophe, no article.","whyNot":["","No apostrophe in German.","No article before a name in the genitive."]},
+{"kind":"typed","id":"a2-09.gen.q6","q":"Write it with the genitive: das Büro von dem Chef","accept":["das Büro des Chefs"],"why":"das Büro des Chefs. Chef is masculine: des, and the noun adds -s."},
+{"kind":"choice","id":"a2-09.gen.q7","q":"Wessen Zimmer ist das? – Das ist ___ Zimmer.","options":["Jonas'","Jonass","Jonas's"],"answer":0,"why":"A name that already ends in -s gets only an apostrophe: Jonas' Zimmer. In speech people say das Zimmer von Jonas.","whyNot":["","Don't double the s.","That's the English way."]},
+{"kind":"choice","id":"a2-09.gen.q8","q":"Die Hälfte ___ Teams arbeitet heute im Homeoffice.","options":["des","der","dem"],"answer":0,"why":"das Team is neuter: des Teams.","whyNot":["","der is for feminine and plural nouns.","dem is dative."]}
+]},
+{"id":"a2-09.s.spoken","type":"explore","title":"Spoken or written?","intro":"Here's the honest truth. In everyday speech many Germans use von + dative. In emails, reports, anything official and the exam, the genitive is expected. Names are the exception: Priyas Laptop sounds normal in speech too.","body":{"widget":"table","columns":["Spoken, relaxed","Written, emails and letters"],"deColumns":[0,1],"rows":[
+["das Büro vom Chef","das Büro des Chefs"],
+["die Wohnung von meiner Schwester","die Wohnung meiner Schwester"],
+["am Ende von der Woche","am Ende der Woche"],
+["wegen dem Wetter","wegen des Wetters"],
+["das Zimmer von Jonas","Jonas' Zimmer"]
+]},"fact":"A plural with no article has no genitive word to carry the case, so it takes von even in writing: die Preise von Wohnungen in Berlin, the prices of flats in Berlin."},
+{"id":"a2-09.s.preps","type":"explore","title":"wegen, trotz, während","intro":"Three prepositions you'll use every week, plus two you'll see in emails. In speech people often use wegen and trotz with the dative (wegen dem Streik). In an email to your team lead or the Hausverwaltung, use the genitive.","body":{"widget":"table","columns":["Word","Meaning","Example"],"deColumns":[0,2],"rows":[
+["wegen","because of","Wegen des Regens bleiben wir drinnen."],
+["trotz","despite","Trotz des Updates testen wir heute."],
+["während","during","Während der Pause ist der Server aus."],
+["statt","instead of","Statt eines Meetings schreiben wir eine E-Mail."],
+["innerhalb","within","Bitte antworten Sie innerhalb einer Woche."]
+]},"fact":"wegen or weil? Both give a reason. wegen needs a noun: Wegen des Staus komme ich später. weil needs a whole clause with the verb at the end: Ich komme später, weil es Stau gibt."},
+{"id":"a2-09.s.prep-practice","type":"practice","title":"wegen, trotz, während","rule":"wegen, trotz and während take the genitive in writing. wegen needs a noun; weil needs a clause with the verb at the end.","questions":[
+{"kind":"choice","id":"a2-09.prep.q1","q":"Trotz ___ Regens fahre ich mit dem Fahrrad.","options":["des","der","dem"],"answer":0,"why":"der Regen is masculine: des Regens.","whyNot":["","der is for feminine and plural nouns.","dem Regen is the spoken version. In writing, trotz takes the genitive."]},
+{"kind":"choice","id":"a2-09.prep.q2","q":"___ der Besprechung ist das Handy aus.","gloss":"die Besprechung = meeting","options":["Während","Wegen","Trotz"],"answer":0,"why":"During the meeting, phones are off: während.","whyNot":["","Because of the meeting the phone is off? Possible, but during makes much more sense.","Despite the meeting doesn't make sense here."]},
+{"kind":"choice","id":"a2-09.prep.q3","q":"___ des Streiks fährt heute keine S-Bahn.","gloss":"der Streik = strike","options":["Wegen","Trotz","Während"],"answer":0,"why":"Because of the strike there's no S-Bahn today: wegen.","whyNot":["","Despite the strike there's no train? That's the opposite of the logic.","während means during, which doesn't fit a reason."]},
+{"kind":"choice","id":"a2-09.prep.q4","q":"Ich komme später, ___ es Stau gibt.","gloss":"der Stau = traffic jam","options":["weil","wegen"],"answer":0,"why":"A whole clause follows, with the verb gibt at the end: weil.","whyNot":["","wegen needs a noun: wegen des Staus."]},
+{"kind":"typed","id":"a2-09.prep.q5","q":"Translate: Because of the update, the meeting is at eleven.","accept":["Wegen des Updates ist das Meeting um elf.","Wegen des Updates ist das Meeting um 11.","Wegen des Updates ist das Meeting um elf Uhr.","Wegen des Updates ist das Meeting um 11 Uhr."],"why":"Wegen des Updates ist das Meeting um elf. das Update is neuter: des Updates. The phrase takes slot 1, so the verb ist comes next."},
+{"kind":"choice","id":"a2-09.prep.q6","q":"Which one fits an email to your team lead?","options":["Trotz des Regens komme ich pünktlich.","Trotz dem Regen komme ich pünktlich."],"answer":0,"why":"In writing, trotz takes the genitive.","whyNot":["","Fine with friends, but in an email, use the genitive."]},
+{"kind":"order","id":"a2-09.prep.q7","q":"Put in order: During the lunch break the server is offline.","tokens":["ist","Während der Mittagspause","offline.","der Server"],"answer":[1,0,3,2],"why":"Während der Mittagspause ist der Server offline. The phrase fills slot 1, so the verb comes second."}
+]},
+{"id":"a2-09.s.cards","type":"flipCards","title":"Office talk","prompt":"Say each phrase out loud. Then flip the card to see when to use it.","cards":[
+{"id":"a2-09.card.1","de":"Wessen Laptop ist das?","back":"Ask whose something is.","wordId":"w.wessen-laptop"},
+{"id":"a2-09.card.2","de":"Wem gehört der Laptop?","back":"Ask whose, the spoken way: gehören + dative."},
+{"id":"a2-09.card.3","de":"Das ist Stefans Laptop.","back":"Say whose, with a name: just add -s."},
+{"id":"a2-09.card.4","de":"Das ist der Laptop des Kollegen.","back":"Say whose, the written way."},
+{"id":"a2-09.card.5","de":"Wegen des Meetings kann ich nicht kommen.","back":"Give a reason with wegen."},
+{"id":"a2-09.card.6","de":"Im Anhang finden Sie den Testplan.","back":"Point to an attachment in an email."},
+{"id":"a2-09.card.7","de":"Wo finde ich die Dokumente des Kunden?","back":"Ask where to find something at work."}
+]},
+{"id":"a2-09.s.lesen","type":"exercise","title":"A notice for all staff","skill":"lesen","part":"Teil 2","intro":"A notice from the office noticeboard. Read it, then choose a, b or c.","source":{"kind":"written","written":{"format":"note","who":"narrator","heading":"Info für alle Mitarbeitenden","headingEn":"Information for all staff","body":[
+{"id":"a2-09.notice.1","de":"Wegen der Renovierung des Erdgeschosses ist die Kantine vom 20. bis 31. Oktober geschlossen.","en":"Because of the renovation of the ground floor, the canteen is closed from 20 to 31 October."},
+{"id":"a2-09.notice.2","de":"Während dieser Zeit gibt es Mittagessen im Konferenzraum im dritten Stock (12 bis 14 Uhr).","en":"During this time there's lunch in the conference room on the third floor (12 to 2 pm)."},
+{"id":"a2-09.notice.3","de":"Trotz der Bauarbeiten ist der Haupteingang geöffnet.","en":"Despite the building work, the main entrance is open."},
+{"id":"a2-09.notice.4","de":"Fahrräder bitte im Hof abstellen, nicht vor dem Eingang.","en":"Please leave bikes in the courtyard, not in front of the entrance."}
+],"signature":"Die Geschäftsführung"}},"questions":[
+{"kind":"choice","id":"a2-09.lesen.q1","q":"Warum ist die Kantine geschlossen?","options":["wegen des Urlaubs","wegen der Renovierung","wegen zu wenig Personal"],"answer":1,"why":"Wegen der Renovierung des Erdgeschosses: two genitives in a row."},
+{"kind":"choice","id":"a2-09.lesen.q2","q":"Wo kann man in dieser Zeit essen?","options":["im Erdgeschoss","im dritten Stock","im Hof"],"answer":1,"why":"im Konferenzraum im dritten Stock. The ground floor is being renovated, and the courtyard is for bikes."},
+{"kind":"choice","id":"a2-09.lesen.q3","q":"Der Haupteingang ist ...","options":["geschlossen.","offen.","nur am Morgen offen."],"answer":1,"why":"Trotz der Bauarbeiten ist der Haupteingang geöffnet: despite the work, it's open."}
+]},
+{"id":"a2-09.s.schreiben","type":"yourTurn","title":"A message to the team","skill":"schreiben","part":"Teil 1","task":"You're on the S-Bahn and you'll be late for the team meeting. Write a message to your team chat (20 to 30 words).","points":["Say you'll be late today and why (with wegen).","Say where your test plan is.","Ask the team to start the meeting without you."],"words":["Hallo zusammen,","wegen einer Störung ...","Mein Testplan ist ...","Könnt ihr bitte ...?"],"wordTarget":{"min":20,"max":30},"model":{"who":"priya","written":{"format":"chat","messages":[
+{"id":"a2-09.chat.1","who":"priya","de":"Hallo zusammen, wegen einer Störung bei der S-Bahn komme ich heute 20 Minuten später. Mein Testplan ist im Team-Ordner. Könnt ihr bitte ohne mich anfangen? Danke! Priya","en":"Hi all, because of a problem with the S-Bahn I'll be 20 minutes late today. My test plan is in the team folder. Could you start without me, please? Thanks! Priya","time":"9:42"},
+{"id":"a2-09.chat.2","who":"stefan","de":"Kein Problem.","en":"No problem.","time":"9:43"}
+]}},"tip":"Exam link, Schreiben Teil 1: a short message of 20 to 30 words that covers all three points. wegen + genitive is a quick way to show A2 grammar: wegen eines Termins, wegen einer Störung (because of a disruption)."},
+{"id":"a2-09.s.sprechen","type":"yourTurn","title":"Work, colleagues, lunch","skill":"sprechen","part":"Teil 1","task":"Exam style: for each card, ask a question with the word on it, then answer it yourself. Put a genitive in every answer: a name with -s, des or der, or wegen, trotz or während.","points":["Arbeit?","Kollegen?","Büro?","Mittagspause?"],"words":["Was machst du bei der Arbeit?","Wie sind deine Kollegen?","Wie ist dein Büro?","Was machst du in der Mittagspause?"],"model":{"who":"priya","lines":[
+{"de":"Was machst du bei der Arbeit? – Ich teste die Software eines Kunden aus Hamburg.","en":"What do you do at work? – I test the software of a client from Hamburg."},
+{"de":"Wie sind deine Kollegen? – Sehr nett. Aber Lenas Kaffee ist immer zu stark.","en":"What are your colleagues like? – Very nice. But Lena's coffee is always too strong."},
+{"de":"Wie ist dein Büro? – Es ist ein Großraumbüro. Die Küche des Büros ist klein, aber gemütlich.","en":"What's your office like? – It's an open-plan office. The office kitchen is small but cosy."},
+{"de":"Was machst du in der Mittagspause? – Während der Mittagspause gehe ich oft spazieren, auch trotz des Regens.","en":"What do you do in your lunch break? – During the lunch break I often go for a walk, even despite the rain."}
+]},"tip":"Exam link, Sprechen Teil 1: one question per card, and a full answer. In speech, von + dative is always a safe backup: die Küche vom Büro."},
+{"id":"a2-09.s.bild","type":"yourTurn","title":"The open-plan office","skill":"bild","task":"Describe the photo. Use at least three genitives, then make one guess with während: what happens here during the lunch break?","points":["What can you see, and where? Links, rechts, im Hintergrund.","Three genitives: in der Mitte des Bildes, die Farbe des Teppichs ...","One guess: Während der Mittagspause ..."],"words":["Auf dem Bild sieht man ...","in der Mitte des Bildes","im Hintergrund","die Farbe des Teppichs","an der Decke des Büros"],"picture":{"id":"open-plan-office","spots":[
+{"id":"office-trennwand","x":31,"y":55,"article":"die","de":"Trennwand","en":"the partition"},
+{"id":"office-pflanze","x":8,"y":38,"article":"die","de":"Pflanze","en":"the plant"},
+{"id":"office-schreibtisch","x":17,"y":56,"article":"der","de":"Schreibtisch","en":"the desk"},
+{"id":"office-buerostuhl","x":55,"y":52,"article":"der","de":"Bürostuhl","en":"the office chair"},
+{"id":"office-bildschirm","x":62,"y":44,"article":"der","de":"Bildschirm","en":"the screen"},
+{"id":"office-rollcontainer","x":63,"y":58,"article":"der","de":"Rollcontainer","en":"the drawer unit"},
+{"id":"office-lampe","x":50,"y":15,"article":"die","de":"Lampe","en":"the light"},
+{"id":"office-glaswand","x":42,"y":30,"article":"die","de":"Glaswand","en":"the glass wall"},
+{"id":"office-teppich","x":65,"y":85,"article":"der","de":"Teppich","en":"the carpet"}
+]},"model":{"who":"narrator","lines":[
+{"de":"Auf dem Bild sieht man ein großes Großraumbüro.","en":"In the picture you can see a big open-plan office."},
+{"de":"In der Mitte des Bildes stehen zwei rote Trennwände.","en":"In the middle of the picture there are two red partitions."},
+{"de":"Links sitzt eine Frau am Schreibtisch, und neben ihr stehen Pflanzen.","en":"On the left a woman is sitting at a desk, and there are plants next to her."},
+{"de":"Die Lampen hängen an der Decke des Büros.","en":"The lights hang from the office ceiling."},
+{"de":"Im Hintergrund arbeiten viele Leute an ihren Bildschirmen.","en":"In the background lots of people are working at their screens."},
+{"de":"Die Farbe des Teppichs ist dunkelgrau.","en":"The colour of the carpet is dark grey."},
+{"de":"Ich glaube, während der Mittagspause ist es hier ganz ruhig.","en":"I think it's very quiet here during the lunch break."}
+]},"tip":"Masculine and neuter nouns hiss: des Bildes, des Büros, des Teppichs. Feminine nouns stay quiet: in der Mitte der Wand."},
+{"id":"a2-09.s.mistakes","type":"mistakes","title":"Watch out","items":[
+{"id":"a2-09.mistake.1","when":"Monday morning, the team chat","setup":"Did you spot Priya's slip? She posts her first message in the team chat.","said":{"id":"a2-09.mistake.1.said","who":"priya","mood":"neutral","de":"Hallo zusammen, Priya's Testplan ist fertig!","en":"Hi all, Priya's test plan is ready!"},"reply":{"id":"a2-09.mistake.1.reply","who":"lena","mood":"happy","de":"Super, aber ohne Apostroph: Priyas Testplan.","en":"Great, but without an apostrophe: Priyas Testplan."},"fix":"Names take a plain -s with no apostrophe: Priyas Testplan, Stefans Ordner. You'll see the apostrophe on shop signs (Toni's Pizza), but in normal writing leave it out. Only names that already end in an s-sound get one: Jonas' Zimmer."},
+{"id":"a2-09.mistake.2","when":"Monday, the team kitchen","setup":"Priya likes Maya's idea for the client.","said":{"id":"a2-09.mistake.2.said","who":"priya","mood":"happy","de":"Die Mayas Idee ist super!","en":"Maya's idea is great!"},"reply":{"id":"a2-09.mistake.2.reply","who":"maya","mood":"happy","de":"Danke! Aber nur Mayas Idee, ohne die.","en":"Thanks! But just Mayas Idee, without die."},"fix":"No article before a name in the genitive: Mayas Idee, Stefans Ordner. The -s on the name already does the job."},
+{"id":"a2-09.mistake.3","when":"Tuesday, an email to the client","setup":"Lena checks Priya's email before she sends it.","said":{"id":"a2-09.mistake.3.said","who":"priya","mood":"neutral","de":"Im Anhang finden Sie den Bericht des Kollegens.","en":"Please find attached the colleague's report."},"reply":{"id":"a2-09.mistake.3.reply","who":"lena","mood":"neutral","de":"Fast perfekt. Kollege bekommt kein s: des Kollegen.","en":"Almost perfect. Kollege doesn't get an s: des Kollegen."},"fix":"Weak nouns (der Kollege, der Kunde, der Nachbar, der Herr) take -n and never an -s: des Kollegen. Feminine nouns get nothing at all: der Kollegin, never der Kollegins."},
+{"id":"a2-09.mistake.4","when":"Wednesday evening, the kitchen","setup":"Priya tells Jonas her plans for the evening.","said":{"id":"a2-09.mistake.4.said","who":"priya","mood":"neutral","de":"Wegen des Regens bleibe ich heute zu Hause.","en":"Because of the rain I'm staying at home today."},"reply":{"id":"a2-09.mistake.4.reply","who":"jonas","mood":"happy","de":"Wegen des Regens? Du klingst wie eine E-Mail. Sag einfach wegen dem Regen.","en":"Wegen des Regens? You sound like an email. Just say wegen dem Regen."},"fix":"Not wrong, just formal. With friends, wegen dem Regen is completely normal. In an email to your team lead or Frau Kowalski, write wegen des Regens. Each one is right in its place."}
+]},
+{"id":"a2-09.s.fact","type":"fact","title":"Fun fact","text":"In 2004 the journalist Bastian Sick published a book about German grammar mistakes called Der Dativ ist dem Genitiv sein Tod, \"The dative is the death of the genitive\". The title itself is the joke: dem Genitiv sein Tod uses a spoken way of showing whose something is, with the dative instead of the genitive, as in dem Jonas sein Fahrrad for Jonas's bike. The book sold millions of copies, and the genitive, despite the title, is still very much alive in writing."},
+{"id":"a2-09.s.quiz","type":"quiz","title":"Check your genitive","questions":[
+{"kind":"typed","id":"a2-09.q1","q":"Fill the gap: Das ist das Büro ___ Teamleiters. (der Teamleiter)","accept":["des"],"why":"des.","explain":"Teamleiter is masculine, so the genitive article is des, and the noun adds -s: des Teamleiters."},
+{"kind":"typed","id":"a2-09.q2","q":"Fill the gap: Wie ist die Adresse ___ Firma? (die Firma)","accept":["der"],"why":"der.","explain":"Firma is feminine. The feminine genitive is der, and the noun takes no ending."},
+{"kind":"typed","id":"a2-09.q3","q":"Write it in written German, with the genitive: der Laptop von dem Kollegen","accept":["der Laptop des Kollegen"],"why":"der Laptop des Kollegen.","explain":"Kollege is a weak noun: -n instead of -s."},
+{"kind":"typed","id":"a2-09.q4","q":"Correct the mistake: Ich habe Priya's Testplan gelesen.","accept":["Ich habe Priyas Testplan gelesen."],"why":"Ich habe Priyas Testplan gelesen.","explain":"Names take a plain -s, with no apostrophe and no article."},
+{"kind":"choice","id":"a2-09.q5","q":"For an email to your team lead: Trotz ___ komme ich pünktlich.","options":["des Regens","dem Regen"],"answer":0,"why":"des Regens.","explain":"In writing, trotz takes the genitive. trotz dem Regen is common in speech, but not in an email to your boss.","whyNot":["","Fine with friends, but too relaxed for an email to your team lead."]},
+{"kind":"choice","id":"a2-09.q6","q":"Which pair is right?","options":["die Tür des Hauses, das Handy des Kollegen","die Tür des Hauss, das Handy des Kollegens","die Tür des Haus, das Handy des Kolleges"],"answer":0,"why":"des Hauses, des Kollegen.","explain":"After -s you always add -es: des Hauses. Kollege is a weak noun: -n and no -s.","whyNot":["","After -s the ending is -es, and weak nouns never take -s.","Both nouns are missing their endings."]},
+{"kind":"typed","id":"a2-09.q7","q":"Translate: Because of the update, the meeting is at eleven.","accept":["Wegen des Updates ist das Meeting um elf.","Wegen des Updates ist das Meeting um 11.","Wegen des Updates ist das Meeting um elf Uhr.","Wegen des Updates ist das Meeting um 11 Uhr."],"why":"Wegen des Updates ist das Meeting um elf.","explain":"das Update is neuter: des Updates. The phrase takes slot 1, so the verb ist comes next."},
+{"kind":"order","id":"a2-09.q8","q":"Put in order: During the week I rarely cook.","tokens":["koche","Während der Woche","selten.","ich"],"answer":[1,0,3,2],"why":"Während der Woche koche ich selten.","explain":"während + genitive fills slot 1, so the verb koche comes second and ich follows."}
+]}
+],
+"scoreBands":[
+{"min":0,"text":"You can get by with three patterns for now. Learn Das ist Priyas Projekt (a name + s), der Laptop des Kollegen (a noun + des) and wegen des Wetters (a preposition + des). In speech, von + dative is always a safe backup: der Laptop vom Kollegen.","revisit":"a2-09.s.articles"},
+{"min":4,"text":"Nearly there. Missed 1, 2 or 6? Look at the article and ending tables again: des + -s for masculine and neuter, der + nothing for feminine and plural, and the weak -en club. Missed 5 or 7? Go back to wegen, trotz and während.","revisit":"a2-09.s.endings"},
+{"min":7,"text":"Excellent. You know whose is whose, and you can write it like a colleague. Lesson 10 adds adjectives to the genitive."}
+],
+"task":{"text":"This week, find three genitives in real German: a news website, an email from your landlord or bank, the small print on a train ticket, or a sign (Ende der Zone, Ende des Radwegs). Write them down. Then send one message to a friend or colleague with wegen + genitive: Wegen des Wetters bleibe ich heute zu Hause.","checklist":["Three genitives found in real German","One message with wegen + genitive","No apostrophe on a name"]}}

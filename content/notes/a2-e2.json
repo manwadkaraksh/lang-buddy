@@ -1,0 +1,36 @@
+{
+  "key": "a2-e2",
+  "lessonId": "a2-e2",
+  "title": "At the office: documents, forms, help",
+  "topic": "Phrases",
+  "tags": [
+    "Behörde",
+    "Formular",
+    "Termin",
+    "ledig",
+    "beantragen",
+    "fehlen",
+    "exam writing"
+  ],
+  "rule": "At any office, use Sie. Say Ich habe um ... Uhr einen Termin and Ich möchte ... beantragen. If you don't understand: Können Sie das bitte langsamer sagen?",
+  "body": "| Field | Write |\n| --- | --- |\n| Geburtsdatum | day first, with dots: *14.02.1999* |\n| Staatsangehörigkeit | the adjective: *indisch, deutsch, britisch* |\n| Familienstand | *ledig, verheiratet, geschieden, verwitwet* |\n| Datum, Unterschrift | at the end, every time |\n\n- **Key verbs**: *beantragen* (apply for), *ausfüllen* (fill in), *unterschreiben* (sign), *fehlen* (be missing), *dauern* (take time), *abholen* (collect).\n- **Office German loves the genitive**: *eine Kopie des Arbeitsvertrags, ein Nachweis der Krankenversicherung*.\n- **When you don't understand**: *Das habe ich nicht verstanden. Können Sie das bitte langsamer sagen? Können Sie das bitte aufschreiben?*\n\n**For the exam** (A2 Schreiben, Teil 2)\n\n- A **formal email** of **30 to 40 words**: *Sehr geehrte Damen und Herren,* a small letter on the next line, *Mit freundlichen Grüßen* at the end.\n- To move an appointment: *Leider bin ich krank. Könnten Sie mir bitte einen neuen Termin geben?*",
+  "examples": [
+    {
+      "german": "Ich möchte einen Aufenthaltstitel beantragen.",
+      "english": "I'd like to apply for a residence permit."
+    },
+    {
+      "german": "Hier fehlt noch Ihre Unterschrift.",
+      "english": "Your signature is still missing here."
+    },
+    {
+      "german": "Das ist eine Kopie meines Arbeitsvertrags.",
+      "english": "This is a copy of my employment contract."
+    },
+    {
+      "german": "Können Sie das bitte noch einmal langsamer sagen?",
+      "english": "Could you say that again more slowly, please?"
+    }
+  ],
+  "exceptions": "On forms write ledig, not Single. A form you fill in is das Formular, not die Form (the shape). A Termin is any appointment; ein Date is only romantic."
+}

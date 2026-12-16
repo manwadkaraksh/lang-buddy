@@ -16,9 +16,8 @@ const lessons = readdirSync(lessonFolder)
 
 describe("voices", () => {
   it("gives every character in the cast one voice, and no two characters share one", () => {
-    // Ute and Frau Kowalski get their voices with the modules they first appear in (PRD 8.17).
-    const A2_WITHOUT_VOICES = ["ute", "kowalski"];
-    const people = CharId.options.filter((who) => who !== "extra" && !A2_WITHOUT_VOICES.includes(who));
+    // Frau Kowalski shares Sophie's voice: Sophie is not in A2 (PRD 8.17).
+    const people = CharId.options.filter((who) => who !== "extra" && who !== "kowalski");
     const voices = people.map((who) => voiceFor({ who }));
     expect(voices).not.toContain(FALLBACK_VOICE);
     expect(new Set(voices).size).toBe(people.length);
@@ -29,6 +28,26 @@ describe("voices", () => {
       expect(voiceFor({ who, look: 2 })).toBe(CAST_VOICES[who]);
       expect(voiceFor({ who, locale: undefined })).toBe(CAST_VOICES[who]);
     }
+  });
+
+  it("gives a walk-on called Herr a man's face and one called Frau a woman's, so the voice fits the name", () => {
+    const isWomanLook = (look: number | undefined) => look === 1 || look === 3;
+    const mismatches: string[] = [];
+    const walk = (value: unknown, lesson: string): void => {
+      if (Array.isArray(value)) return value.forEach((item) => walk(item, lesson));
+      if (!value || typeof value !== "object") return;
+      const line = value as { who?: string; name?: string; look?: number };
+      if (line.who === "extra" && line.name) {
+        if (/^Herr\b/.test(line.name) && isWomanLook(line.look)) mismatches.push(`${lesson}: ${line.name}`);
+        if (/^Frau\b/.test(line.name) && !isWomanLook(line.look)) mismatches.push(`${lesson}: ${line.name}`);
+      }
+      Object.values(value).forEach((item) => walk(item, lesson));
+    };
+    for (const level of ["a1", "a2"]) {
+      const folder = join(process.cwd(), "content", level, "lessons");
+      for (const name of readdirSync(folder).filter((file) => file.endsWith(".json"))) walk(JSON.parse(readFileSync(join(folder, name), "utf-8")), name);
+    }
+    expect(mismatches).toEqual([]);
   });
 
   it("keeps walk-ons on one voice per face, and uses the Swiss voice only for a de-CH line", () => {
@@ -49,8 +68,9 @@ describe("voices", () => {
 });
 
 describe("delivery", () => {
-  it("changes only Frau Schulz (Elke spoken slower and lower) and Amma (slower, in a language she is learning)", () => {
-    expect(Object.keys(CAST_DELIVERY)).toEqual(["schulz", "amma"]);
+  it("changes only Frau Schulz (Elke spoken slower and lower), Amma (slower, in a language she is learning) and Ute (calm, sixty)", () => {
+    expect(Object.keys(CAST_DELIVERY)).toEqual(["schulz", "amma", "ute"]);
+    expect(voiceFor({ who: "ute" })).toBe("de-CH-LeniNeural");
     expect(deliveryFor({ who: "schulz" })).toEqual({ rate: "-12%", pitch: "-8%" });
     expect(deliveryFor({ who: "maya" })).toBeUndefined();
     expect(voiceFor({ who: "schulz" })).toBe("de-DE-ElkeNeural");

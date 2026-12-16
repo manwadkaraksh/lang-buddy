@@ -1,0 +1,41 @@
+{
+  "key": "a2-09",
+  "lessonId": "a2-09",
+  "title": "The genitive: whose, wegen, trotz, während",
+  "topic": "Cases",
+  "tags": [
+    "genitive",
+    "des Kollegen",
+    "wessen",
+    "wegen",
+    "trotz",
+    "während",
+    "names with -s",
+    "exam writing"
+  ],
+  "rule": "The genitive says whose: der Laptop des Kollegen. Masculine and neuter take des + -s, feminine and plural take der. Names add -s with no apostrophe: Priyas Testplan.",
+  "body": "| | Masculine | Feminine | Neuter | Plural |\n| --- | --- | --- | --- | --- |\n| the | **des** Chef**s** | **der** Firma | **des** Projekt**s** | **der** Kunden |\n| a, my | **eines** Tag**es** | **einer** Kollegin | **meines** Team**s** | **meiner** Kollegen |\n\n- **The genitive hisses**: masculine and neuter wear an *s* twice (*des Projekts*). After *-s, -ß, -x, -z* it's *-es*: *des Hauses*.\n- **Weak nouns** take *-n*, never *-s*: *des Kollegen, des Kunden, des Nachbarn, des Herrn*.\n- **Names** go in front with a plain *-s*: *Stefans Ordner*. Names ending in an s-sound take only an apostrophe: *Jonas' Zimmer*.\n- **Order**: the owner comes after the thing: *die Nummer des Kunden* (the client's number).\n- **wegen, trotz, während** (because of, despite, during) take the genitive in writing: *Wegen des Updates ist das Meeting um elf.*\n- **Spoken**: *von* + dative is normal: *der Laptop vom Kollegen, wegen dem Regen*.\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **message** of **20 to 30 words** to a team or a friend. Cover all three points.\n- *wegen* + genitive gives a reason in three words: *wegen einer Störung, wegen eines Termins*.",
+  "examples": [
+    {
+      "german": "Nimm erst mal den Laptop des Kollegen.",
+      "english": "For now, take the colleague's laptop."
+    },
+    {
+      "german": "Priyas Testplan ist fertig.",
+      "english": "Priya's test plan is ready."
+    },
+    {
+      "german": "Wegen des Updates ist das Meeting heute erst um elf.",
+      "english": "Because of the update, the meeting isn't until eleven today."
+    },
+    {
+      "german": "Während der Mittagspause ist der Server offline.",
+      "english": "The server is offline during the lunch break."
+    },
+    {
+      "german": "Wie ist die Adresse der Firma?",
+      "english": "What's the company's address?"
+    }
+  ],
+  "exceptions": "No apostrophe and no article with names: Mayas Idee, not Maya's Idee or die Mayas Idee. A plural with no article needs von even in writing: die Preise von Wohnungen."
+}

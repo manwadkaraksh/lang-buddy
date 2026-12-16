@@ -1,0 +1,41 @@
+{
+  "key": "a2-12",
+  "lessonId": "a2-12",
+  "title": "The rebels, and superlatives before nouns",
+  "topic": "Adjectives",
+  "tags": [
+    "comparative",
+    "superlative",
+    "besser",
+    "lieber",
+    "am liebsten",
+    "am besten",
+    "der beste",
+    "exam writing"
+  ],
+  "rule": "Five rebels: gut, besser, am besten · viel, mehr, am meisten · gern, lieber, am liebsten · hoch, höher, am höchsten · nah, näher, am nächsten. Before a noun: der beste Plan.",
+  "body": "| Basic | Comparative | Superlative |\n| --- | --- | --- |\n| gut | **besser** | am **besten** |\n| viel | **mehr** | am **meisten** |\n| gern | **lieber** | am **liebsten** |\n| hoch | **höher** | am **höchsten** |\n| nah | **näher** | am **nächsten** |\n\n- **gern, lieber, am liebsten** go with a verb: *Ich spiele lieber Bowling. Am liebsten trinke ich Chai.* Never *gerner*.\n- **Two superlatives**: *am ...sten* after a verb (*Lena denkt am schnellsten*); *der, die, das ...ste* before a noun (*die beste Idee*).\n- **Before a noun**, build the form, then add the normal ending: *einen größeren Tisch, ein höheres Budget*.\n- **hoch** loses its *c* with endings: *der hohe Turm*. **mehr** never changes: *mehr Leute*.\n- **Tips**: *Am besten fährst du mit der S-Bahn.* *Je früher, desto besser.*\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **message** of **20 to 30 words** to a group: suggest, compare, ask who's coming.\n- *Wie wäre es mit ...?* to suggest, *Am besten ...* to give a tip.",
+  "examples": [
+    {
+      "german": "Ich spiele lieber Bowling.",
+      "english": "I'd rather play bowling."
+    },
+    {
+      "german": "Am liebsten möchte ich auf den Fernsehturm.",
+      "english": "Most of all I'd like to go up the TV tower."
+    },
+    {
+      "german": "Er ist das höchste Bauwerk Deutschlands.",
+      "english": "It's the tallest structure in Germany."
+    },
+    {
+      "german": "Wir brauchen einen größeren Tisch.",
+      "english": "We need a bigger table."
+    },
+    {
+      "german": "Am besten fährst du mit der S-Bahn.",
+      "english": "The best thing is to take the S-Bahn."
+    }
+  ],
+  "exceptions": "Never am before a noun: der beste Plan, not der am besten Plan. der nächste means next or nearest: der nächste Bus, die nächste Apotheke. mehrere means several, not more."
+}

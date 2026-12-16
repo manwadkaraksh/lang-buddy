@@ -1,0 +1,35 @@
+{
+  "key": "a2-24",
+  "lessonId": "a2-24",
+  "title": "Modal verbs in the past: konnte, musste, durfte, wollte, sollte",
+  "topic": "Verbs",
+  "tags": [
+    "Präteritum",
+    "modal verbs",
+    "konnte",
+    "musste",
+    "wollte",
+    "exam writing"
+  ],
+  "rule": "Modals use the short past: take away -en, drop the dots, add -te (konnte, musste, durfte, wollte, sollte, mochte). ich = er. möchte becomes wollte.",
+  "body": "| | können | müssen | wollen |\n| --- | --- | --- | --- |\n| ich | konnte | musste | wollte |\n| du | konntest | musstest | wolltest |\n| er, sie, es | konnte | musste | wollte |\n| wir | konnten | mussten | wollten |\n| ihr | konntet | musstet | wolltet |\n| sie, Sie | konnten | mussten | wollten |\n\n- Also *durfte, sollte* and *mochte* (g → ch).\n- Modal in slot 2, infinitive at the end: *Ich **musste** bis gestern **arbeiten**.* After *weil*: *..., weil ich arbeiten **musste**.*\n- Stories mix forms: *Ich **wollte** fliegen, aber die Flüge **waren** teuer. Deshalb **habe** ich hier **gefeiert**.*\n\n**For the exam**\n\nApologies and excuses in Schreiben Teil 1 (a chat or email): *Tut mir leid! Ich wollte ..., aber ich musste ... Wollen wir uns ... treffen?* In emails, read the reality after *aber*.",
+  "examples": [
+    {
+      "german": "Ich wollte nach Hamburg fahren, aber ich musste arbeiten.",
+      "english": "I wanted to go to Hamburg, but I had to work."
+    },
+    {
+      "german": "Wir durften den ganzen Tag nicht ins Wohnzimmer.",
+      "english": "We weren't allowed in the living room all day."
+    },
+    {
+      "german": "Schön, dass Sie kommen konnten.",
+      "english": "How lovely that you could come."
+    },
+    {
+      "german": "Ich wollte nur fragen, ob du morgen Zeit hast.",
+      "english": "I just wanted to ask whether you've got time tomorrow."
+    }
+  ],
+  "exceptions": "Never möchtete: use wollte. musste nicht = didn't have to; durfte nicht = wasn't allowed to. With dots (könnte, müsste) it's a different form (Module 8)."
+}

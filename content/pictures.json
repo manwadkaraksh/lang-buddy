@@ -243,17 +243,6 @@
       "site": "Wikimedia Commons"
     },
     {
-      "id": "market-stalls",
-      "file": "/learn/photos/market-stalls.webp",
-      "alt": "Wooden Christmas market stalls in the evening. Their pointed roofs are covered with fir garlands and strings of warm lights, and stars hang in the gables. Chalkboard signs offer fruit punch without alcohol and white mulled wine. A wooden reindeer stands on one roof.",
-      "width": 1200,
-      "height": 800,
-      "author": "Dietmar Rabich",
-      "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Klemensstra%C3%9Fe,_Weihnachtsmarkt_--_2022_--_5141.jpg",
-      "licence": "CC BY-SA 4.0",
-      "site": "Wikimedia Commons"
-    },
-    {
       "id": "presents-stack",
       "file": "/learn/photos/presents-stack.webp",
       "alt": "A pile of wrapped Christmas presents in a living room: boxes in red, green and purple paper with flowers, a gold present with a ribbon, and a long parcel in brown paper. Behind them stand a lit Christmas tree, a bookshelf and a round paper lamp.",
@@ -305,6 +294,83 @@
       "height": 630,
       "author": "Chris Olszewski",
       "source": "https://commons.wikimedia.org/wiki/File:Christmas_presents_under_Christmas_tree_in_a_private_house_in_Brisbane,_2019.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "market-stalls",
+      "file": "/learn/photos/market-stalls.webp",
+      "alt": "Wooden Christmas market stalls in the evening. Their pointed roofs are covered with fir garlands and strings of warm lights, and stars hang in the gables. Chalkboard signs offer fruit punch without alcohol and white mulled wine. A wooden reindeer stands on one roof.",
+      "width": 1200,
+      "height": 800,
+      "author": "Dietmar Rabich",
+      "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Klemensstra%C3%9Fe,_Weihnachtsmarkt_--_2022_--_5141.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "old-classroom",
+      "file": "/learn/photos/old-classroom.webp",
+      "alt": "An old classroom in a school museum. Wooden school desks with benches stand on a wooden floor. An iron stove with a long pipe heats the room. On the walls hang a map, a clock and a stuffed bird. A life-size figure of a teacher in a black suit stands at the front with a cane, next to an abacus.",
+      "width": 1200,
+      "height": 798,
+      "author": "Korn2012",
+      "source": "https://commons.wikimedia.org/wiki/File:Schulmuseum_Klassenzimmer.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "berlin-street-tram",
+      "file": "/learn/photos/berlin-street-tram.webp",
+      "alt": "A wide street in the centre of Berlin, seen from above. A long yellow tram passes in the middle, and a yellow double-decker bus drives on the right. On the pavement there are bicycles in racks, rental e-scooters, bare trees, street lamps and a few people in winter coats, one pushing a pram. Tall apartment blocks stand behind.",
+      "width": 1200,
+      "height": 800,
+      "author": "Geoprofi Lars",
+      "source": "https://commons.wikimedia.org/wiki/File:Karl-Liebknecht-Stra%C3%9Fe_am_Alexanderplatz_(Berlin-Mitte).jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "bremen-musicians",
+      "file": "/learn/photos/bremen-musicians.webp",
+      "alt": "The bronze statue of the Bremen Town Musicians from the fairy tale: a donkey, with a dog on its back, a cat on the dog and a rooster at the top. The statue stands between old red-brick buildings and a church wall.",
+      "width": 1200,
+      "height": 800,
+      "author": "Alexey Komarov",
+      "source": "https://commons.wikimedia.org/wiki/File:Die_Bremer_Stadtmusikanten,_Bremen,_July_2019.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "spaeti-front",
+      "file": "/learn/photos/spaeti-front.webp",
+      "alt": "The front of a late-night shop in Berlin-Kreuzberg with a big red and yellow sign: Spätkauf. Lists on the window offer coffee, cold drinks, tobacco, sweets and prepaid cards. There is a cash machine next to the open door, a sign for prepaid SIM cards, and shelves of drinks inside.",
+      "width": 1200,
+      "height": 900,
+      "author": "Nicolas Bouliane",
+      "source": "https://commons.wikimedia.org/wiki/File:Sp%C3%A4tkauf_in_Berlin-Kreuzberg.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "fireworks-brandenburg-gate",
+      "file": "/learn/photos/fireworks-brandenburg-gate.webp",
+      "alt": "New Year's Eve in Berlin: fireworks explode in the dark sky above the Brandenburg Gate, which is lit in blue. In front, the street Unter den Linden with street lamps, traffic lights, parked cars and a Christmas tree with lights.",
+      "width": 1200,
+      "height": 801,
+      "author": "Leonhard Lenz",
+      "source": "https://commons.wikimedia.org/wiki/File:ZDF_new_year_TV_show_Brandenburg_gate_for_2021_firework_from_Unter_den_Linden_20.jpg",
+      "licence": "CC0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "swabian-hills",
+      "file": "/learn/photos/swabian-hills.webp",
+      "alt": "A green hill near Tübingen in May, with meadows, fruit trees, small vineyards and woods. At the foot of the hill lies a village with red roofs, and behind it a wide valley with fields and more hills under a cloudy sky.",
+      "width": 1200,
+      "height": 800,
+      "author": "Roman Eisele",
+      "source": "https://commons.wikimedia.org/wiki/File:T%C3%BCbingen_-_Hirschau_-_Spitzberg_-_Ansicht_vom_Kapellenberg_im_Mai_(1).jpg",
       "licence": "CC BY-SA 4.0",
       "site": "Wikimedia Commons"
     }

@@ -1,0 +1,1349 @@
+{
+  "id": "a2-28",
+  "number": "28",
+  "module": "a2-m6",
+  "title": "What were you like as a kid?",
+  "goal": "Talk about your childhood naturally, mixing war, hatte, past modals and the Perfekt the way Germans do, and ask other people about theirs.",
+  "minutes": 30,
+  "story": {
+    "previously": "Herr Öztürk explained why he says Chef.",
+    "teaser": "A weekend in Swabia with Ute."
+  },
+  "words": [
+    {
+      "id": "w.kindheit",
+      "de": "Kindheit",
+      "en": "childhood",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.als-kind",
+      "de": "als Kind",
+      "en": "as a child (verb next)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.schuechtern",
+      "de": "schüchtern",
+      "en": "shy",
+      "pos": "adj"
+    },
+    {
+      "id": "w.frech",
+      "de": "frech",
+      "en": "cheeky",
+      "pos": "adj"
+    },
+    {
+      "id": "w.neugierig",
+      "de": "neugierig",
+      "en": "curious, nosy",
+      "pos": "adj"
+    },
+    {
+      "id": "w.aufwachsen",
+      "de": "aufwachsen",
+      "en": "to grow up",
+      "pos": "verb",
+      "thirdPerson": "wächst auf"
+    },
+    {
+      "id": "w.brille",
+      "de": "Brille",
+      "en": "glasses",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Brillen"
+    },
+    {
+      "id": "w.haustier",
+      "de": "Haustier",
+      "en": "pet",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Haustiere"
+    },
+    {
+      "id": "w.mitternacht",
+      "de": "Mitternacht",
+      "en": "midnight",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.pflegefachfrau",
+      "de": "Pflegefachfrau",
+      "en": "registered nurse (f)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Pflegefachfrauen"
+    },
+    {
+      "id": "w.werden",
+      "de": "werden",
+      "en": "to become",
+      "pos": "verb",
+      "thirdPerson": "wird"
+    },
+    {
+      "id": "w.frohes-neues-jahr",
+      "de": "Frohes neues Jahr!",
+      "en": "Happy New Year! (from 1 January)",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-28.s.scene",
+      "type": "dialogue",
+      "title": "New Year's Eve in the kitchen",
+      "caption": "Listen first without reading. Then listen again and read along. Nobody says ich spielte: listen for war, hatte, the past modals, and the Perfekt for everything else.",
+      "moments": [
+        {
+          "id": "a2-28.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "31 December, 7:30 pm · the flat is full, and the laptop shows Amma in Pune",
+          "lines": [
+            {
+              "id": "a2-28.scene.m1.1",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Frohes neues Jahr! Bei uns ist es schon Mitternacht!",
+              "en": "Happy New Year! It's already midnight here!"
+            },
+            {
+              "id": "a2-28.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Frohes neues Jahr, Amma! Bei uns ist es erst halb acht.",
+              "en": "Happy New Year, Amma! It's only half past seven here."
+            },
+            {
+              "id": "a2-28.scene.m1.3",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Okay, Leute, ein Spiel: Jeder erzählt etwas von früher. Wie warst du als Kind? Aylin, du fängst an.",
+              "en": "Okay, everyone, a game: everybody tells something from back then. What were you like as a kid? Aylin, you start."
+            },
+            {
+              "id": "a2-28.scene.m1.4",
+              "who": "aylin",
+              "mood": "neutral",
+              "de": "Ich war sehr schüchtern. Ich habe den ganzen Tag gelesen und wollte Ärztin werden.",
+              "en": "I was very shy. I read all day long and wanted to become a doctor."
+            },
+            {
+              "id": "a2-28.scene.m1.5",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Und jetzt bist du Krankenschwester. Fast Ärztin!",
+              "en": "And now you're a nurse. Almost a doctor!"
+            },
+            {
+              "id": "a2-28.scene.m1.6",
+              "who": "aylin",
+              "mood": "neutral",
+              "de": "Pflegefachfrau, Carlos. Und das ist kein fast, das ist ein eigener Beruf.",
+              "en": "Registered nurse, Carlos. And that's not almost anything, it's a profession of its own."
+            },
+            {
+              "id": "a2-28.scene.m1.7",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Desculpa! Okay, ich: Ich war total frech. Mit acht habe ich zum ersten Mal für die ganze Familie gekocht.",
+              "en": "Sorry! Okay, me: I was really cheeky. At eight I cooked for the whole family for the first time."
+            },
+            {
+              "id": "a2-28.scene.m1.8",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Ich war genau wie heute. Ich habe allen Kindern die Spielregeln erklärt.",
+              "en": "I was exactly like I am today. I explained the rules of the game to all the other kids."
+            },
+            {
+              "id": "a2-28.scene.m1.9",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ich hatte rote Haare und eine riesige Brille. Früher haben wir in Leeds immer im Regen Fußball gespielt.",
+              "en": "I had red hair and huge glasses. We always used to play football in the rain in Leeds."
+            },
+            {
+              "id": "a2-28.scene.m1.10",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Ich durfte nie lange aufbleiben. Nur an Silvester! Das war der beste Tag im Jahr.",
+              "en": "I was never allowed to stay up late. Only on New Year's Eve! That was the best day of the year."
+            }
+          ],
+          "collects": [
+            "w.mitternacht",
+            "w.frohes-neues-jahr",
+            "w.als-kind",
+            "w.schuechtern",
+            "w.werden",
+            "w.pflegefachfrau",
+            "w.frech",
+            "w.brille"
+          ]
+        },
+        {
+          "id": "a2-28.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Priya's turn",
+          "lines": [
+            {
+              "id": "a2-28.scene.m2.1",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Als Kind ich war sehr neugierig.",
+              "en": "As a kid I was very curious.",
+              "mistake": true
+            },
+            {
+              "id": "a2-28.scene.m2.2",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Als Kind war ich, Priya! Verb an Position zwei. Immer!",
+              "en": "Als Kind war ich, Priya! Verb in position two. Always!"
+            },
+            {
+              "id": "a2-28.scene.m2.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Ja, ja. Als Kind war ich sehr neugierig. Amma, stimmt das?",
+              "en": "Yes, yes. As a kid I was very curious. Amma, is that right?"
+            },
+            {
+              "id": "a2-28.scene.m2.4",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Ja! Du hast immer Fragen gestellt: Warum? Warum? Warum? Und mit zehn wolltest du Astronautin werden.",
+              "en": "Yes! You were always asking questions: Why? Why? Why? And at ten you wanted to be an astronaut."
+            },
+            {
+              "id": "a2-28.scene.m2.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Und jetzt testest du Software. Fast dasselbe!",
+              "en": "And now you test software. Practically the same thing!"
+            },
+            {
+              "id": "a2-28.scene.m2.6",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Siehst du, Carlos? So klingt fast.",
+              "en": "See, Carlos? That's what almost sounds like."
+            }
+          ],
+          "collects": [
+            "w.neugierig",
+            "w.kindheit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-28.s.hoeren",
+      "type": "exercise",
+      "title": "As a child",
+      "skill": "hoeren",
+      "part": "Teil 2",
+      "intro": "Four people talk about their childhood. What was each one like? A tip: in the exam, speakers aren't always named. Listen for clues: gekocht points to the chef.",
+      "source": {
+        "kind": "listen",
+        "place": "The WG kitchen",
+        "lines": [
+          {
+            "id": "a2-28.hoeren.1",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Ich war sehr schüchtern. Ich habe den ganzen Tag gelesen.",
+            "en": "I was very shy. I read all day long."
+          },
+          {
+            "id": "a2-28.hoeren.2",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Ich war total frech. Mit acht habe ich zum ersten Mal für die ganze Familie gekocht.",
+            "en": "I was really cheeky. At eight I cooked for the whole family for the first time."
+          },
+          {
+            "id": "a2-28.hoeren.3",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Ich war genau wie heute. Ich habe allen Kindern die Spielregeln erklärt.",
+            "en": "I was exactly like I am today. I explained the rules of the game to all the other kids."
+          },
+          {
+            "id": "a2-28.hoeren.4",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Als Kind war ich sehr neugierig. Ich habe immer gefragt: Warum? Warum? Warum?",
+            "en": "As a kid I was very curious. I always asked: Why? Why? Why?"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-28.hoeren.q1",
+          "q": "Aylin",
+          "options": [
+            "shy, read a lot",
+            "cheeky, cooked early",
+            "sporty, played football",
+            "loved animals"
+          ],
+          "answer": 0,
+          "why": "Ich war sehr schüchtern. Ich habe den ganzen Tag gelesen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.hoeren.q2",
+          "q": "Carlos",
+          "options": [
+            "explained rules to everyone",
+            "cheeky, cooked early",
+            "shy, read a lot",
+            "loved animals"
+          ],
+          "answer": 1,
+          "why": "Ich war total frech. Mit acht habe ich ... gekocht."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.hoeren.q3",
+          "q": "Lena",
+          "options": [
+            "very curious",
+            "sporty, played football",
+            "explained rules to everyone",
+            "cheeky, cooked early"
+          ],
+          "answer": 2,
+          "why": "Ich habe allen Kindern die Spielregeln erklärt."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.hoeren.q4",
+          "q": "Priya",
+          "options": [
+            "loved animals",
+            "shy, read a lot",
+            "very curious, asked lots of questions",
+            "explained rules to everyone"
+          ],
+          "answer": 2,
+          "why": "Als Kind war ich sehr neugierig."
+        }
+      ]
+    },
+    {
+      "id": "a2-28.s.mix",
+      "type": "explore",
+      "title": "The spoken-past mix",
+      "intro": "Listen to the scene again: nobody said ich las or ich spielte. In conversation, everybody uses this split. It's the recipe for sounding natural, not like a history book.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Verb",
+          "Spoken past",
+          "Example"
+        ],
+        "deColumns": [
+          2
+        ],
+        "rows": [
+          [
+            "sein",
+            "short past",
+            "Ich war schüchtern."
+          ],
+          [
+            "haben",
+            "short past",
+            "Ich hatte rote Haare."
+          ],
+          [
+            "modal verbs",
+            "short past",
+            "Ich durfte nie lange aufbleiben. Ich wollte Ärztin werden."
+          ],
+          [
+            "es gibt",
+            "short past",
+            "Bei uns gab es kein Internet."
+          ],
+          [
+            "everything else",
+            "Perfekt",
+            "Ich habe viel gelesen. Wir sind oft ans Meer gefahren."
+          ]
+        ]
+      },
+      "fact": "Ich spielte jeden Tag is correct, but it sounds like reading your autobiography aloud. Keep it for writing."
+    },
+    {
+      "id": "a2-28.s.slot",
+      "type": "explore",
+      "title": "Time phrase first, then the verb",
+      "intro": "Childhood stories almost always start with a time phrase. It takes slot 1, so the verb comes next. That's where Priya slipped. als Kind is a short phrase; als ich klein war is a whole clause. Either way, the main verb comes next.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Slot 1",
+          "Verb",
+          "Rest"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "Als Kind",
+            "war",
+            "ich sehr neugierig."
+          ],
+          [
+            "Mit zehn",
+            "wollte",
+            "ich Astronautin werden."
+          ],
+          [
+            "Früher",
+            "habe",
+            "ich jeden Tag Fußball gespielt."
+          ],
+          [
+            "In der Grundschule",
+            "hatte",
+            "ich eine tolle Lehrerin."
+          ],
+          [
+            "Als ich klein war,",
+            "hatte",
+            "ich Angst vor Hunden."
+          ]
+        ]
+      },
+      "fact": "früher is general: in the past. damals points to one time you've already mentioned: Ich war 2010 in Berlin. Damals war alles billiger."
+    },
+    {
+      "id": "a2-28.s.usedto",
+      "type": "explore",
+      "title": "Used to, and dream jobs",
+      "intro": "Two things English does differently. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-28.usedto.frueher",
+            "label": "Used to: früher",
+            "de": "Früher habe ich Klavier gespielt.",
+            "detail": "There's no special form for used to. German uses früher or immer with the normal past.",
+            "listen": true
+          },
+          {
+            "id": "a2-28.usedto.immer",
+            "label": "Used to: immer",
+            "de": "Wir sind immer an die Ostsee gefahren.",
+            "detail": "We always used to go to the Baltic coast.",
+            "listen": true
+          },
+          {
+            "id": "a2-28.usedto.mehr",
+            "label": "Not any more",
+            "de": "Heute spiele ich nicht mehr Klavier.",
+            "detail": "nicht mehr in the present.",
+            "listen": true
+          },
+          {
+            "id": "a2-28.usedto.job",
+            "label": "Dream jobs: no article",
+            "de": "Mit zehn wollte ich Astronautin werden.",
+            "detail": "After werden and sein, jobs take no article. Women's job titles end in -in: Astronautin, Lehrerin, Köchin.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-28.s.questions",
+      "type": "explore",
+      "title": "Asking about someone's childhood",
+      "intro": "The same questions with du and with Sie. aufwachsen (to grow up) is separable and takes sein: Ich bin in Pune aufgewachsen.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "du",
+          "Sie"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "Wie warst du als Kind?",
+            "Wie waren Sie als Kind?"
+          ],
+          [
+            "Wo bist du aufgewachsen?",
+            "Wo sind Sie aufgewachsen?"
+          ],
+          [
+            "Was hast du gern gemacht?",
+            "Was haben Sie gern gemacht?"
+          ],
+          [
+            "Was wolltest du werden?",
+            "Was wollten Sie werden?"
+          ],
+          [
+            "Hattest du ein Haustier?",
+            "Hatten Sie ein Haustier?"
+          ],
+          [
+            "Durftest du lange aufbleiben?",
+            "Durften Sie lange aufbleiben?"
+          ]
+        ]
+      },
+      "fact": "Words for kids, and the adults they became: schüchtern, frech, brav (well-behaved), laut, ruhig, neugierig, sportlich, ein Einzelkind (an only child). Früher war ich schüchtern, heute bin ich ziemlich offen."
+    },
+    {
+      "id": "a2-28.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Als Kind ich war",
+      "goal": "As a kid I was very curious.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-28.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Als Kind ich war sehr neugierig.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 26,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-28.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "[Als Kind] [war] ich ...",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "slot 1, then the verb",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-28.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Als Kind war ich sehr neugierig.",
+                "at": [
+                  30,
+                  195
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-28.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Früher habe ich Fußball gespielt.",
+                "at": [
+                  30,
+                  260
+                ],
+                "size": 26,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-28.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Mit zehn wollte ich Astronautin werden.",
+                "at": [
+                  30,
+                  325
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-28.think.1",
+          "ask": "Priya said Als Kind ich war sehr neugierig. What did Lena say?",
+          "answer": "Verb in position two: Als Kind war ich.",
+          "why": "als Kind fills slot 1, so the verb comes straight after it. English word order sneaks in here all the time."
+        },
+        {
+          "kind": "try",
+          "id": "a2-28.think.2",
+          "prompt": "As a kid I was very curious:",
+          "options": [
+            "Als Kind war ich sehr neugierig.",
+            "Als Kind ich war sehr neugierig.",
+            "Als Kind ich bin sehr neugierig gewesen."
+          ],
+          "answer": 0,
+          "explain": "Time phrase in slot 1, then the verb.",
+          "whyNot": [
+            "",
+            "The verb must come second.",
+            "The verb must come second, and with sein, use war."
+          ],
+          "build": "Als Kind **war** ich sehr neugierig."
+        },
+        {
+          "kind": "try",
+          "id": "a2-28.think.3",
+          "prompt": "I used to play football every day:",
+          "options": [
+            "Früher habe ich jeden Tag Fußball gespielt.",
+            "Früher ich habe jeden Tag Fußball gespielt.",
+            "Früher spielte ich jeden Tag Fußball."
+          ],
+          "answer": 0,
+          "explain": "früher for used to, the Perfekt for normal verbs in speech.",
+          "whyNot": [
+            "",
+            "The verb comes second.",
+            "Correct, but it sounds like a book in conversation."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-28.think.4",
+          "prompt": "At ten I wanted to become an astronaut (Priya):",
+          "options": [
+            "Mit zehn wollte ich Astronautin werden.",
+            "Mit zehn wollte ich eine Astronautin werden.",
+            "Mit zehn ich wollte Astronautin werden."
+          ],
+          "answer": 0,
+          "explain": "No article before a job after werden, and wollte in slot 2.",
+          "whyNot": [
+            "",
+            "No article before a job.",
+            "The verb comes second."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-28.think.5",
+          "prompt": "Where did you grow up? (Sie)",
+          "options": [
+            "Wo sind Sie aufgewachsen?",
+            "Wo haben Sie aufgewachsen?",
+            "Wo wuchsen Sie auf?"
+          ],
+          "answer": 0,
+          "explain": "aufwachsen takes sein in the Perfekt.",
+          "whyNot": [
+            "",
+            "aufwachsen takes sein.",
+            "Correct, but bookish in a conversation."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-28.think.6",
+          "ask": "So what's the toolkit?",
+          "answer": "war and hatte for descriptions, past modals for wishes and rules, the Perfekt for actions, a time phrase in slot 1.",
+          "why": "Check the verb comes second after every time phrase."
+        }
+      ],
+      "finish": {
+        "de": "Als Kind war ich sehr neugierig.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-28.s.practice",
+      "type": "practice",
+      "title": "Talking about your childhood",
+      "rule": "war, hatte and modals in the short past; the Perfekt for other verbs. A time phrase in slot 1, then the verb.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-28.prac.q1",
+          "q": "Put the words in order: als Kind / ich / sehr schüchtern / war",
+          "accept": [
+            "Als Kind war ich sehr schüchtern."
+          ],
+          "why": "Als Kind war ich sehr schüchtern. Time phrase first, then the verb."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.prac.q2",
+          "q": "Mit zehn ___ ich Astronautin werden. (wollen)",
+          "options": [
+            "wollte",
+            "wolltest",
+            "habe gewollt"
+          ],
+          "answer": 0,
+          "why": "Past modal, no ending for ich.",
+          "whyNot": [
+            "",
+            "-st is for du.",
+            "Modals use the short past."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-28.prac.q3",
+          "q": "Put into the spoken past with früher: Ich spiele jeden Tag Fußball.",
+          "accept": [
+            "Früher habe ich jeden Tag Fußball gespielt."
+          ],
+          "why": "Früher habe ich jeden Tag Fußball gespielt."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-28.prac.q4",
+          "q": "Ask a friend (du) what they wanted to become as a child.",
+          "accept": [
+            "Was wolltest du werden?",
+            "Was wolltest du als Kind werden?"
+          ],
+          "why": "Was wolltest du (als Kind) werden?"
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.prac.q5",
+          "q": "Which is more natural in speech? Als Kind ___ ich einen Hund.",
+          "options": [
+            "hatte",
+            "habe gehabt"
+          ],
+          "answer": 0,
+          "why": "haben almost always uses the short past, even in speech.",
+          "whyNot": [
+            "",
+            "Possible, but it sounds heavy."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-28.prac.q6",
+          "q": "Correct the mistake: Als ich ein Kind war, ich durfte nie Cola trinken.",
+          "accept": [
+            "Als ich ein Kind war, durfte ich nie Cola trinken."
+          ],
+          "why": "Als ich ein Kind war, durfte ich nie Cola trinken."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-28.prac.q7",
+          "q": "In German, formally (Sie): Where did you grow up?",
+          "accept": [
+            "Wo sind Sie aufgewachsen?"
+          ],
+          "why": "Wo sind Sie aufgewachsen?"
+        }
+      ]
+    },
+    {
+      "id": "a2-28.s.cards",
+      "type": "flipCards",
+      "title": "Childhood",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-28.card.1",
+          "de": "Wie warst du als Kind?",
+          "back": "Ask about someone's childhood."
+        },
+        {
+          "id": "a2-28.card.2",
+          "de": "Als Kind war ich ziemlich schüchtern.",
+          "back": "Describe your character."
+        },
+        {
+          "id": "a2-28.card.3",
+          "de": "Mit zehn wollte ich Pilotin werden.",
+          "back": "Talk about a dream."
+        },
+        {
+          "id": "a2-28.card.4",
+          "de": "Ich durfte nie lange aufbleiben.",
+          "back": "Talk about rules."
+        },
+        {
+          "id": "a2-28.card.5",
+          "de": "Heute bin ich ganz anders.",
+          "back": "Compare with now."
+        },
+        {
+          "id": "a2-28.card.6",
+          "de": "Ich bin in Pune aufgewachsen.",
+          "back": "Say where you grew up.",
+          "wordId": "w.aufwachsen"
+        }
+      ]
+    },
+    {
+      "id": "a2-28.s.lesen",
+      "type": "exercise",
+      "title": "A magazine interview",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "An interview with a cook. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Ich wollte Pilotin werden",
+          "headingEn": "I wanted to be a pilot",
+          "body": [
+            {
+              "id": "a2-28.mag.1",
+              "de": "Frau Lehmann, wie waren Sie als Kind? Sehr laut und sehr hungrig! Ich durfte nie in die Küche, weil meine Mutter Angst hatte, dass ich etwas kaputt mache.",
+              "en": "Ms Lehmann, what were you like as a child? Very loud and very hungry! I was never allowed in the kitchen, because my mother was afraid I'd break something."
+            },
+            {
+              "id": "a2-28.mag.2",
+              "de": "Wollten Sie schon immer Köchin werden? Nein, mit zehn wollte ich Pilotin werden. Aber dann hat meine Oma mir das Backen beigebracht, und mit fünfzehn habe ich meinen ersten Kuchen verkauft.",
+              "en": "Did you always want to be a cook? No, at ten I wanted to be a pilot. But then my grandma taught me to bake, and at fifteen I sold my first cake."
+            },
+            {
+              "id": "a2-28.mag.3",
+              "de": "Was ist heute Ihr Lieblingsessen? Ganz einfach: Omas Apfelkuchen.",
+              "en": "What's your favourite food today? Very simple: Grandma's apple cake."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-28.lesen.q1",
+          "q": "Als Kind ...",
+          "options": [
+            "kochte Mira oft.",
+            "durfte sie nicht in die Küche.",
+            "war sie sehr ruhig."
+          ],
+          "answer": 1,
+          "why": "Ich durfte nie in die Küche."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.lesen.q2",
+          "q": "Wer brachte ihr das Backen bei?",
+          "options": [
+            "ihre Mutter",
+            "ihre Großmutter",
+            "eine Köchin"
+          ],
+          "answer": 1,
+          "why": "meine Oma hat mir das Backen beigebracht."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.lesen.q3",
+          "q": "Mit zehn wollte Mira ... werden.",
+          "options": [
+            "Köchin",
+            "Bäckerin",
+            "Pilotin"
+          ],
+          "answer": 2,
+          "why": "mit zehn wollte ich Pilotin werden."
+        }
+      ]
+    },
+    {
+      "id": "a2-28.s.schreiben",
+      "type": "yourTurn",
+      "title": "My childhood",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Your new tandem partner Mia asks about your childhood. Write an email (30 to 40 words).",
+      "points": [
+        "What were you like?",
+        "What did you want to be?",
+        "What were you allowed or not allowed to do?"
+      ],
+      "words": [
+        "Liebe Mia,",
+        "als Kind war ich ...",
+        "Mit zehn wollte ich ... werden.",
+        "Ich durfte (nicht) ...",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Mia",
+          "subject": "Meine Kindheit",
+          "subjectEn": "My childhood",
+          "greeting": {
+            "id": "a2-28.mail.greeting",
+            "de": "Liebe Mia,",
+            "en": "Dear Mia,"
+          },
+          "body": [
+            {
+              "id": "a2-28.mail.1",
+              "de": "als Kind war ich sehr neugierig und habe immer Fragen gestellt. Mit zehn wollte ich Astronautin werden!",
+              "en": "as a child I was very curious and always asked questions. At ten I wanted to become an astronaut!"
+            },
+            {
+              "id": "a2-28.mail.2",
+              "de": "Ich durfte nicht allein in die Stadt fahren, aber ich durfte jeden Abend lange lesen.",
+              "en": "I wasn't allowed to go into town alone, but I was allowed to read until late every evening."
+            }
+          ],
+          "closing": {
+            "id": "a2-28.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya"
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 2: three points, the spoken-past mix, and the verb in slot 2 after every time phrase."
+    },
+    {
+      "id": "a2-28.s.sprechen",
+      "type": "yourTurn",
+      "title": "Meine Kindheit, out loud",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Exam style: card Meine Kindheit. Talk for about a minute. Answer all four questions.",
+      "points": [
+        "Wo hast du gewohnt?",
+        "Wie warst du?",
+        "Was hast du gern gemacht?",
+        "Was wolltest du werden?"
+      ],
+      "words": [
+        "Ich bin in ... aufgewachsen.",
+        "Als Kind war ich ...",
+        "Am liebsten habe ich ...",
+        "Mit ... wollte ich ... werden."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich bin in Pune aufgewachsen, in einer Wohnung mit meinen Eltern und meinem Bruder.",
+            "en": "I grew up in Pune, in a flat with my parents and my brother."
+          },
+          {
+            "de": "Als Kind war ich sehr neugierig. Ich habe immer Fragen gestellt.",
+            "en": "As a child I was very curious. I always asked questions."
+          },
+          {
+            "de": "Am liebsten habe ich Bücher über Planeten gelesen.",
+            "en": "Most of all I liked reading books about planets."
+          },
+          {
+            "de": "Mit zehn wollte ich Astronautin werden. Heute teste ich Software. Fast dasselbe!",
+            "en": "At ten I wanted to become an astronaut. Today I test software. Practically the same!"
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: answer every question. war, hatte and wollte, plus the Perfekt for actions."
+    },
+    {
+      "id": "a2-28.s.bild",
+      "type": "yourTurn",
+      "title": "Midnight in Berlin",
+      "skill": "bild",
+      "task": "Describe the photo of New Year's Eve at the Brandenburg Gate. Then talk about New Year's Eve when you were a child: what were you allowed to do, and what did you always do?",
+      "points": [
+        "What can you see, and where?",
+        "Als Kind durfte ich ...",
+        "What did your family always do on New Year's Eve?"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "im Himmel, in der Mitte, links",
+        "Als Kind durfte ich (nicht) ...",
+        "An Silvester haben wir immer ...",
+        "Heute ..."
+      ],
+      "picture": {
+        "id": "fireworks-brandenburg-gate",
+        "spots": [
+          {
+            "id": "silvester-tor",
+            "x": 51,
+            "y": 78,
+            "article": "das",
+            "de": "Tor",
+            "en": "the gate"
+          },
+          {
+            "id": "silvester-quadriga",
+            "x": 51,
+            "y": 67,
+            "article": "die",
+            "de": "Quadriga",
+            "en": "the chariot with four horses"
+          },
+          {
+            "id": "silvester-feuerwerk",
+            "x": 58,
+            "y": 42,
+            "article": "das",
+            "de": "Feuerwerk",
+            "en": "the fireworks"
+          },
+          {
+            "id": "silvester-rakete",
+            "x": 81,
+            "y": 42,
+            "article": "die",
+            "de": "Rakete",
+            "en": "the rocket"
+          },
+          {
+            "id": "silvester-himmel",
+            "x": 25,
+            "y": 20,
+            "article": "der",
+            "de": "Himmel",
+            "en": "the sky"
+          },
+          {
+            "id": "silvester-ampel",
+            "x": 7,
+            "y": 78,
+            "article": "die",
+            "de": "Ampel",
+            "en": "the traffic light"
+          },
+          {
+            "id": "silvester-baum",
+            "x": 22,
+            "y": 77,
+            "article": "der",
+            "de": "Weihnachtsbaum",
+            "en": "the Christmas tree"
+          },
+          {
+            "id": "silvester-schirm",
+            "x": 40,
+            "y": 83,
+            "article": "der",
+            "de": "Sonnenschirm",
+            "en": "the umbrella"
+          },
+          {
+            "id": "silvester-auto",
+            "x": 64,
+            "y": 95,
+            "article": "das",
+            "de": "Auto",
+            "en": "the car"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man das Brandenburger Tor in der Nacht.",
+            "en": "In the picture you can see the Brandenburg Gate at night."
+          },
+          {
+            "de": "Das Tor ist blau beleuchtet, und im Himmel explodiert ein Feuerwerk.",
+            "en": "The gate is lit up in blue, and fireworks are exploding in the sky."
+          },
+          {
+            "de": "Links steht noch ein Weihnachtsbaum, und vorne parkt ein Auto.",
+            "en": "On the left there's still a Christmas tree, and at the front a car is parked."
+          },
+          {
+            "de": "Als Kind durfte ich nur an Silvester lange aufbleiben.",
+            "en": "As a child I was only allowed to stay up late on New Year's Eve."
+          },
+          {
+            "de": "Um Mitternacht sind wir immer auf die Straße gegangen und haben das Feuerwerk angeschaut.",
+            "en": "At midnight we always went out into the street and watched the fireworks."
+          },
+          {
+            "de": "Heute feiere ich lieber zu Hause, mit Freunden.",
+            "en": "Today I prefer to celebrate at home, with friends."
+          }
+        ]
+      },
+      "tip": "The spoken-past mix: durfte and war in the short past, everything else in the Perfekt."
+    },
+    {
+      "id": "a2-28.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-28.mistake.1",
+          "when": "New Year's Eve, the WG kitchen",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-28.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Als Kind ich war sehr neugierig.",
+            "en": "As a kid I was very curious."
+          },
+          "reply": {
+            "id": "a2-28.mistake.1.reply",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Als Kind war ich, Priya! Verb an Position zwei. Immer!",
+            "en": "Als Kind war ich, Priya! Verb in position two. Always!"
+          },
+          "fix": "A time phrase takes slot 1, so the verb comes next: Als Kind war ich ..."
+        },
+        {
+          "id": "a2-28.mistake.2",
+          "when": "New Year's Eve, a bit later",
+          "setup": "Carlos talks about Aylin's job.",
+          "said": {
+            "id": "a2-28.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Und jetzt bist du Krankenschwester. Fast Ärztin!",
+            "en": "And now you're a nurse. Almost a doctor!"
+          },
+          "reply": {
+            "id": "a2-28.mistake.2.reply",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Pflegefachfrau, Carlos. Das ist ein eigener Beruf.",
+            "en": "Registered nurse, Carlos. It's a profession of its own."
+          },
+          "fix": "The official title for nurses is now Pflegefachfrau or Pflegefachmann; Krankenschwester is still common in everyday speech. And no job is almost another job."
+        },
+        {
+          "id": "a2-28.mistake.3",
+          "when": "1 January, a voice message to Ute",
+          "setup": "Priya tells Ute about the party.",
+          "said": {
+            "id": "a2-28.mistake.3.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Wir spielten ein Spiel und erzählten von unserer Kindheit.",
+            "en": "We played a game and told each other about our childhood."
+          },
+          "reply": {
+            "id": "a2-28.mistake.3.reply",
+            "who": "ute",
+            "mood": "happy",
+            "de": "Schee! Aber du klingst wie a Buch. Sag: Wir haben gespielt.",
+            "en": "Lovely! But you sound like a book. Say: Wir haben gespielt."
+          },
+          "fix": "In speech, use the Perfekt for normal verbs: Wir haben ein Spiel gespielt. Keep spielte for writing."
+        }
+      ]
+    },
+    {
+      "id": "a2-28.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "On New Year's Eve, Germans give each other small lucky charms, Glücksbringer: a pig made of marzipan, a four-leaf clover in a little pot, or a tiny figure of a chimney sweep with a black top hat. The chimney sweep brings luck because, in the days of coal fires, a clean chimney meant a warm, safe home. Some people still touch a chimney sweep's jacket for luck when they meet one in the street."
+    },
+    {
+      "id": "a2-28.s.quiz",
+      "type": "quiz",
+      "title": "Check talking about your childhood",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-28.q1",
+          "q": "Put the words in order: als Kind / ich / sehr schüchtern / war",
+          "accept": [
+            "Als Kind war ich sehr schüchtern."
+          ],
+          "why": "Als Kind war ich sehr schüchtern.",
+          "explain": "als Kind takes slot 1, so the verb comes next."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.q2",
+          "q": "Mit zehn ___ ich Astronautin werden. (wollen)",
+          "options": [
+            "wollte",
+            "wollten"
+          ],
+          "answer": 0,
+          "why": "wollte",
+          "explain": "Past modal, no ending for ich.",
+          "whyNot": [
+            "",
+            "-en is for wir, sie, Sie."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-28.q3",
+          "q": "Put into the spoken past with früher: Ich spiele jeden Tag Fußball.",
+          "accept": [
+            "Früher habe ich jeden Tag Fußball gespielt."
+          ],
+          "why": "Früher habe ich jeden Tag Fußball gespielt.",
+          "explain": "Normal verbs use the Perfekt in speech, and früher gives the used to meaning."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-28.q4",
+          "q": "Ask a friend (du) what they wanted to become as a child.",
+          "accept": [
+            "Was wolltest du werden?",
+            "Was wolltest du als Kind werden?"
+          ],
+          "why": "Was wolltest du als Kind werden?",
+          "explain": "Past modal wolltest, werden at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.q5",
+          "q": "Which is more natural in speech? Als Kind ___ ich einen Hund.",
+          "options": [
+            "hatte",
+            "habe gehabt"
+          ],
+          "answer": 0,
+          "why": "hatte",
+          "explain": "haben almost always uses the short past, even in speech.",
+          "whyNot": [
+            "",
+            "Possible, but heavy."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-28.q6",
+          "q": "Correct the mistake: Als ich ein Kind war, ich durfte nie Cola trinken.",
+          "accept": [
+            "Als ich ein Kind war, durfte ich nie Cola trinken."
+          ],
+          "why": "Als ich ein Kind war, durfte ich nie Cola trinken.",
+          "explain": "After the als clause, the main clause starts with its verb."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-28.q7",
+          "q": "In German, formally (Sie): Where did you grow up?",
+          "accept": [
+            "Wo sind Sie aufgewachsen?"
+          ],
+          "why": "Wo sind Sie aufgewachsen?",
+          "explain": "aufwachsen is separable and takes sein in the Perfekt."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-28.q8",
+          "q": "Which sentence sounds natural in a conversation?",
+          "options": [
+            "Früher sind wir immer an die Ostsee gefahren.",
+            "Früher fuhren wir immer an die Ostsee.",
+            "Früher wir sind immer an die Ostsee gefahren."
+          ],
+          "answer": 0,
+          "why": "Früher sind wir immer an die Ostsee gefahren.",
+          "explain": "Perfekt for normal verbs in speech, and the verb in slot 2.",
+          "whyNot": [
+            "",
+            "Correct, but bookish in conversation.",
+            "The verb comes second."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn this four-line mini story about yourself and build from there: Ich bin in ... aufgewachsen. Als Kind war ich ... Ich hatte ... Mit zehn wollte ich ... werden.",
+      "revisit": "a2-28.s.mix"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 6? Practise the slot table with five time phrases. Missed 3, 5 or 8? Reread the spoken-past mix. Missed 2 or 4? Go back to the past modals in Lesson 24. Missed 7? aufwachsen takes sein.",
+      "revisit": "a2-28.s.think"
+    },
+    {
+      "min": 7,
+      "text": "Toll. You can now hold a real conversation about your past, one of the most common topics in the exam and in small talk."
+    }
+  ],
+  "task": {
+    "text": "Ask one German speaker (a colleague, classmate, tandem partner or neighbour) Wie warst du als Kind? or Wie waren Sie als Kind? and listen for the mix of tenses. Then answer the same question about yourself.",
+    "checklist": [
+      "One real question about someone's childhood",
+      "Your own answer: war or hatte, one past modal, one Perfekt",
+      "The verb in slot 2 after every time phrase"
+    ]
+  }
+}

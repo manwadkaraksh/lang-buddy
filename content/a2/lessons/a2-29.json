@@ -1,0 +1,1403 @@
+{
+  "id": "a2-29",
+  "number": "29",
+  "module": "a2-m6",
+  "title": "Cows or clubs?",
+  "goal": "Compare two options, give pros and cons, and say clearly what you think, using comparatives and opinion phrases.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya celebrated New Year twice.",
+    "teaser": "The yearly goals meeting."
+  },
+  "words": [
+    {
+      "id": "w.vorteil",
+      "de": "Vorteil",
+      "en": "advantage",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Vorteile"
+    },
+    {
+      "id": "w.nachteil",
+      "de": "Nachteil",
+      "en": "disadvantage",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Nachteile"
+    },
+    {
+      "id": "w.auf-dem-land",
+      "de": "auf dem Land",
+      "en": "in the countryside",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.miete",
+      "de": "Miete",
+      "en": "rent",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mieten"
+    },
+    {
+      "id": "w.sauber",
+      "de": "sauber",
+      "en": "clean",
+      "pos": "adj"
+    },
+    {
+      "id": "w.vermissen",
+      "de": "vermissen",
+      "en": "to miss",
+      "pos": "verb",
+      "thirdPerson": "vermisst"
+    },
+    {
+      "id": "w.laerm",
+      "de": "Lärm",
+      "en": "noise",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.einerseits",
+      "de": "einerseits ..., andererseits ...",
+      "en": "on the one hand ..., on the other hand ... (verb next)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.meiner-meinung-nach",
+      "de": "meiner Meinung nach",
+      "en": "in my opinion (verb next)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.meinung",
+      "de": "Meinung",
+      "en": "opinion",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Meinungen"
+    },
+    {
+      "id": "w.dorf",
+      "de": "Dorf",
+      "en": "village",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Dörfer"
+    },
+    {
+      "id": "w.verkehr",
+      "de": "Verkehr",
+      "en": "traffic",
+      "pos": "noun",
+      "article": "der"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-29.s.scene",
+      "type": "dialogue",
+      "title": "A weekend in Swabia",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for comparisons: ruhiger, billiger, wichtiger als, mehr and weniger. Ute's Swabian slips out a few times: des for das, i for ich, ned for nicht.",
+      "moments": [
+        {
+          "id": "a2-29.scene.m1",
+          "scene": "park",
+          "time": "day",
+          "place": "A Saturday in mid-January · a walk through snowy fields near Ute's home village, close to Tübingen",
+          "lines": [
+            {
+              "id": "a2-29.scene.m1.1",
+              "who": "ute",
+              "mood": "happy",
+              "de": "Grüß Gott, ihr zwei! Willkommen auf dem Land!",
+              "en": "Hello, you two! Welcome to the countryside!"
+            },
+            {
+              "id": "a2-29.scene.m1.2",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Moin! Boah, ist das ruhig hier. Wo sind denn alle Leute?",
+              "en": "Hi! Wow, it's so quiet here. Where is everybody?"
+            },
+            {
+              "id": "a2-29.scene.m1.3",
+              "who": "ute",
+              "mood": "happy",
+              "de": "Die sind zu Hause oder im Wald. Auf dem Land ist das Leben ruhiger als in der Stadt. Das ist ein großer Vorteil.",
+              "en": "They're at home or in the woods. Life in the country is quieter than in the city. That's a big advantage."
+            },
+            {
+              "id": "a2-29.scene.m1.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Ja, aber der Nachteil ist: Der Bus fährt hier nur alle zwei Stunden!",
+              "en": "Yes, but the disadvantage is: the bus here only runs every two hours!"
+            },
+            {
+              "id": "a2-29.scene.m1.5",
+              "who": "ute",
+              "mood": "happy",
+              "de": "Des ist mir egal, ich hab ein Auto. Und die Mieten sind hier viel billiger.",
+              "en": "I don't care, I've got a car. And the rents are much cheaper here."
+            },
+            {
+              "id": "a2-29.scene.m1.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Und die Luft ist mehr sauber als in Berlin.",
+              "en": "And the air is more clean than in Berlin.",
+              "mistake": true
+            },
+            {
+              "id": "a2-29.scene.m1.7",
+              "who": "ute",
+              "mood": "neutral",
+              "de": "Sauberer, Priya. Viel sauberer! Ich hab zehn Jahre in Stuttgart gewohnt, ich kenn den Unterschied.",
+              "en": "Cleaner, Priya. Much cleaner! I lived in Stuttgart for ten years, I know the difference."
+            },
+            {
+              "id": "a2-29.scene.m1.8",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und warum bist du zurückgekommen?",
+              "en": "And why did you come back?"
+            },
+            {
+              "id": "a2-29.scene.m1.9",
+              "who": "ute",
+              "mood": "happy",
+              "de": "Weil ich die Natur vermisst hab. Und meine Familie wohnt hier. Für mich ist Familie wichtiger als Kino und Clubs.",
+              "en": "Because I missed nature. And my family lives here. For me, family is more important than cinemas and clubs."
+            }
+          ],
+          "collects": [
+            "w.auf-dem-land",
+            "w.vorteil",
+            "w.nachteil",
+            "w.miete",
+            "w.sauber",
+            "w.vermissen"
+          ]
+        },
+        {
+          "id": "a2-29.scene.m2",
+          "scene": "park",
+          "time": "day",
+          "place": "Further along the path, past a field of cows",
+          "lines": [
+            {
+              "id": "a2-29.scene.m2.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "In der Stadt gibt es aber mehr Kultur, mehr Jobs und mehr Döner!",
+              "en": "But in the city there's more culture, more jobs and more döner!"
+            },
+            {
+              "id": "a2-29.scene.m2.2",
+              "who": "ute",
+              "mood": "neutral",
+              "de": "Und mehr Lärm, mehr Stress und weniger Platz. Des brauch i ned.",
+              "en": "And more noise, more stress and less space. I don't need that."
+            },
+            {
+              "id": "a2-29.scene.m2.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Einerseits ist es hier wunderschön. Andererseits ist es mir ein bisschen zu still. Und ohne Auto ist es schwierig.",
+              "en": "On the one hand it's beautiful here. On the other hand it's a little too quiet for me. And without a car it's difficult."
+            },
+            {
+              "id": "a2-29.scene.m2.4",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Siehst du!",
+              "en": "You see!"
+            },
+            {
+              "id": "a2-29.scene.m2.5",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ich finde, dass beides Vor- und Nachteile hat. Meiner Meinung nach ist die Stadt besser zum Arbeiten und das Land am besten zum Entspannen.",
+              "en": "I think both have pros and cons. In my opinion the city is better for working, and the country is best for relaxing."
+            },
+            {
+              "id": "a2-29.scene.m2.6",
+              "who": "ute",
+              "mood": "happy",
+              "de": "Des is a gute Antwort. Dann kommt ihr einfach öfter am Wochenende!",
+              "en": "That's a good answer. Then you'll just have to come more often at weekends!"
+            }
+          ],
+          "collects": [
+            "w.laerm",
+            "w.einerseits",
+            "w.meiner-meinung-nach",
+            "w.meinung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-29.s.hoeren",
+      "type": "exercise",
+      "title": "City or countryside?",
+      "skill": "hoeren",
+      "part": "Teil 4",
+      "intro": "A radio interview with a family who moved to a village. Richtig or falsch? A tip: in the last item, both Bus and Auto come up. Listen for the detail after deshalb.",
+      "source": {
+        "kind": "listen",
+        "place": "A radio interview",
+        "lines": [
+          {
+            "id": "a2-29.hoeren.1",
+            "who": "extra",
+            "name": "Radio host",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Herr und Frau Becker, Sie wohnten zehn Jahre in Stuttgart. Warum sind Sie aufs Land gezogen?",
+            "en": "Mr and Mrs Becker, you lived in Stuttgart for ten years. Why did you move to the country?"
+          },
+          {
+            "id": "a2-29.hoeren.2",
+            "who": "extra",
+            "name": "Frau Becker",
+            "look": 3,
+            "mood": "happy",
+            "de": "Wegen der Kinder. Hier haben sie einen Garten und viel Natur. Und wir bezahlen für ein ganzes Haus weniger als früher für eine kleine Wohnung.",
+            "en": "Because of the children. Here they have a garden and lots of nature. And we pay less for a whole house than we used to pay for a small flat."
+          },
+          {
+            "id": "a2-29.hoeren.3",
+            "who": "extra",
+            "name": "Radio host",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Und die Kinder?",
+            "en": "And the children?"
+          },
+          {
+            "id": "a2-29.hoeren.4",
+            "who": "extra",
+            "name": "Frau Becker",
+            "look": 3,
+            "mood": "happy",
+            "de": "Die lieben es! Sie spielen jeden Tag draußen.",
+            "en": "They love it! They play outside every day."
+          },
+          {
+            "id": "a2-29.hoeren.5",
+            "who": "extra",
+            "name": "Radio host",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Gibt es Nachteile?",
+            "en": "Are there any disadvantages?"
+          },
+          {
+            "id": "a2-29.hoeren.6",
+            "who": "extra",
+            "name": "Herr Becker",
+            "look": 0,
+            "mood": "neutral",
+            "de": "Ja, ohne Auto geht hier nichts. Der Bus fährt nur alle zwei Stunden, deshalb fahre ich mit dem Auto ins Büro.",
+            "en": "Yes, nothing works here without a car. The bus only runs every two hours, so I drive to the office."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-29.hoeren.q1",
+          "statement": "Die Familie wohnte früher in Stuttgart.",
+          "answer": true,
+          "why": "Richtig: Sie wohnten zehn Jahre in Stuttgart."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-29.hoeren.q2",
+          "statement": "Die Miete auf dem Land ist billiger.",
+          "answer": true,
+          "why": "Richtig: für ein ganzes Haus weniger als früher für eine kleine Wohnung."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-29.hoeren.q3",
+          "statement": "Die Kinder finden das Leben auf dem Dorf langweilig.",
+          "answer": false,
+          "why": "Falsch: Die lieben es!"
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-29.hoeren.q4",
+          "statement": "Der Vater fährt jeden Tag mit dem Bus zur Arbeit.",
+          "answer": false,
+          "why": "Falsch: deshalb fahre ich mit dem Auto ins Büro."
+        }
+      ]
+    },
+    {
+      "id": "a2-29.s.mehr",
+      "type": "explore",
+      "title": "Never mehr with an adjective",
+      "intro": "Priya's mehr sauber is the classic mistake for English speakers, because English says more beautiful. German never does that, however long the adjective: it always adds -er. Refresher from Module 3: gut, besser; viel, mehr; gern, lieber; groß, größer.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "English",
+          "German"
+        ],
+        "deColumns": [
+          1
+        ],
+        "rows": [
+          [
+            "cleaner, more clean",
+            "sauberer"
+          ],
+          [
+            "more beautiful",
+            "schöner"
+          ],
+          [
+            "more important",
+            "wichtiger"
+          ],
+          [
+            "more interesting",
+            "interessanter"
+          ],
+          [
+            "more expensive",
+            "teurer (the e in teuer drops out)"
+          ],
+          [
+            "more relaxed",
+            "entspannter"
+          ]
+        ]
+      },
+      "fact": "mehr is only for amounts of nouns: mehr Jobs, mehr Platz, mehr Lärm. Its opposite is weniger: weniger Verkehr, weniger Stress."
+    },
+    {
+      "id": "a2-29.s.pros",
+      "type": "explore",
+      "title": "Pros and cons",
+      "intro": "der Vorteil and der Nachteil are the same word with a different start: vor (in front) and nach (behind). Both are masculine. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-29.pros.vorteil",
+            "label": "An advantage",
+            "de": "Ein Vorteil ist, dass die Mieten billiger sind.",
+            "detail": "dass sends the verb to the end.",
+            "listen": true
+          },
+          {
+            "id": "a2-29.pros.groesste",
+            "label": "The biggest advantage",
+            "de": "Der größte Vorteil ist die Ruhe.",
+            "detail": "The biggest advantage is the peace and quiet.",
+            "listen": true
+          },
+          {
+            "id": "a2-29.pros.nachteil",
+            "label": "The downside",
+            "de": "Der Nachteil ist: Der Bus fährt nur alle zwei Stunden.",
+            "detail": "Very common in speech, with a colon and normal word order.",
+            "listen": true
+          },
+          {
+            "id": "a2-29.pros.beides",
+            "label": "Both",
+            "de": "Das hat Vor- und Nachteile.",
+            "detail": "Vor- stands for Vorteile: pros and cons.",
+            "listen": true
+          },
+          {
+            "id": "a2-29.pros.zu",
+            "label": "Too",
+            "de": "Es ist mir ein bisschen zu still.",
+            "detail": "zu is a complaint: too quiet for me. sehr still is just a description.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-29.s.weigh",
+      "type": "explore",
+      "title": "Weighing up, and your opinion",
+      "intro": "einerseits, andererseits and meiner Meinung nach take slot 1, like deshalb and trotzdem. The verb comes straight after them.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Slot 1",
+          "Verb",
+          "Rest"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "Einerseits",
+            "ist",
+            "die Stadt spannend,"
+          ],
+          [
+            "andererseits",
+            "ist",
+            "sie sehr laut."
+          ],
+          [
+            "Meiner Meinung nach",
+            "ist",
+            "die Stadt besser."
+          ],
+          [
+            "Für mich",
+            "ist",
+            "Familie wichtiger als Kino."
+          ],
+          [
+            "Deshalb",
+            "möchte",
+            "ich lieber in der Stadt wohnen."
+          ]
+        ]
+      },
+      "fact": "Ich finde, dass sends the verb to the end: Ich finde, dass die Stadt besser ist. Without dass, keep normal order: Ich finde, die Stadt ist besser."
+    },
+    {
+      "id": "a2-29.s.agree",
+      "type": "explore",
+      "title": "Agreeing and disagreeing",
+      "intro": "Polite ways to agree or disagree. Ich sehe das anders is perfectly polite in German, even with your boss. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-29.agree.recht",
+            "label": "You're right",
+            "de": "Da hast du recht.",
+            "detail": "With Sie: Da haben Sie recht.",
+            "listen": true
+          },
+          {
+            "id": "a2-29.agree.stimmt",
+            "label": "True, but",
+            "de": "Das stimmt, aber ...",
+            "detail": "That's true, but ...",
+            "listen": true
+          },
+          {
+            "id": "a2-29.agree.anders",
+            "label": "I disagree",
+            "de": "Ich sehe das anders.",
+            "detail": "I see it differently.",
+            "listen": true
+          },
+          {
+            "id": "a2-29.agree.meinung",
+            "label": "I (don't) agree",
+            "de": "Ich bin nicht deiner Meinung.",
+            "detail": "I don't agree with you. Without nicht: I agree.",
+            "listen": true
+          },
+          {
+            "id": "a2-29.agree.argument",
+            "label": "Good point",
+            "de": "Das ist ein gutes Argument.",
+            "detail": "That's a good point.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-29.s.vocab",
+      "type": "explore",
+      "title": "City and country",
+      "intro": "Words for both sides. Notice the prepositions: in der Stadt, auf dem Land, and for moving: in die Stadt ziehen, aufs Land ziehen.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "In der Stadt",
+          "Auf dem Land"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "der Lärm",
+            "die Ruhe"
+          ],
+          [
+            "der Verkehr, der Stau",
+            "die Natur, der Wald, die Felder"
+          ],
+          [
+            "die öffentlichen Verkehrsmittel",
+            "Man braucht ein Auto."
+          ],
+          [
+            "viele Arbeitsplätze",
+            "wenige Arbeitsplätze"
+          ],
+          [
+            "hohe Mieten",
+            "günstige Mieten, viel Platz"
+          ],
+          [
+            "anonym",
+            "Jeder kennt jeden."
+          ]
+        ]
+      },
+      "fact": "A full answer in four sentences: your choice (Ich wohne lieber in der Stadt), one advantage, one disadvantage, and your conclusion (Trotzdem finde ich, dass die Stadt für mich besser ist)."
+    },
+    {
+      "id": "a2-29.s.think",
+      "type": "walkthrough",
+      "title": "Fix: mehr sauber",
+      "goal": "And the air is cleaner than in Berlin.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-29.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Die Luft ist mehr sauber als in Berlin.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-29.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "sauber + er → sauberer",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 26,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-29.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Die Luft ist sauberer als in Berlin.",
+                "at": [
+                  30,
+                  160
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-29.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "mehr Jobs, weniger Platz",
+                "at": [
+                  30,
+                  225
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "mehr + noun only",
+                "at": [
+                  30,
+                  263
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-29.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Meiner Meinung nach ist ...",
+                "at": [
+                  30,
+                  325
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-29.think.1",
+          "ask": "Priya said Die Luft ist mehr sauber. What's the English trap?",
+          "answer": "English says more clean or more beautiful. German always adds -er to the adjective, however long it is.",
+          "why": "sauber, sauberer. schön, schöner. interessant, interessanter."
+        },
+        {
+          "kind": "try",
+          "id": "a2-29.think.2",
+          "prompt": "The air is cleaner than in Berlin:",
+          "options": [
+            "Die Luft ist sauberer als in Berlin.",
+            "Die Luft ist mehr sauber als in Berlin.",
+            "Die Luft ist sauberer wie in Berlin."
+          ],
+          "answer": 0,
+          "explain": "-er on the adjective, and als for than.",
+          "whyNot": [
+            "",
+            "Never mehr with an adjective.",
+            "wie is for as: so sauber wie. Than is als."
+          ],
+          "build": "Die Luft ist **sauberer als** in Berlin."
+        },
+        {
+          "kind": "try",
+          "id": "a2-29.think.3",
+          "prompt": "In the city there are more jobs:",
+          "options": [
+            "In der Stadt gibt es mehr Jobs.",
+            "In der Stadt gibt es viel Jobs mehr.",
+            "In der Stadt gibt es mehrere Jobs."
+          ],
+          "answer": 0,
+          "explain": "mehr goes with nouns.",
+          "whyNot": [
+            "",
+            "mehr goes before the noun.",
+            "mehrere means several, not more."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-29.think.4",
+          "prompt": "In my opinion the city is better:",
+          "options": [
+            "Meiner Meinung nach ist die Stadt besser.",
+            "Meiner Meinung nach die Stadt ist besser.",
+            "Meiner Meinung nach ist die Stadt mehr gut."
+          ],
+          "answer": 0,
+          "explain": "The phrase takes slot 1, the verb comes next, and gut becomes besser.",
+          "whyNot": [
+            "",
+            "The verb comes straight after the phrase.",
+            "gut is irregular: besser."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-29.think.5",
+          "prompt": "On the one hand it's quiet, ...",
+          "options": [
+            "Einerseits ist es ruhig, ...",
+            "Einerseits es ist ruhig, ...",
+            "Einerseits ist es mehr ruhig, ..."
+          ],
+          "answer": 0,
+          "explain": "einerseits takes slot 1, so the verb follows.",
+          "whyNot": [
+            "",
+            "The verb comes straight after einerseits.",
+            "ruhig is the plain adjective here; no mehr."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-29.think.6",
+          "ask": "So what are the two rules?",
+          "answer": "Adjectives take -er, never mehr: sauberer. mehr and weniger are for nouns: mehr Jobs.",
+          "why": "And einerseits, andererseits and meiner Meinung nach take slot 1, with the verb right after."
+        }
+      ],
+      "finish": {
+        "de": "Und die Luft ist viel sauberer als in Berlin.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-29.s.practice",
+      "type": "practice",
+      "title": "Comparing and giving your opinion",
+      "rule": "Adjectives take -er (never mehr + adjective): sauberer, billiger. mehr and weniger go with nouns. einerseits and meiner Meinung nach take slot 1, so the verb comes next.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-29.prac.q1",
+          "q": "Auf dem Land ist die Miete ___ als in der Stadt. (billig)",
+          "options": [
+            "billiger",
+            "mehr billig",
+            "billigster"
+          ],
+          "answer": 0,
+          "why": "Regular comparative: -er, no umlaut.",
+          "whyNot": [
+            "",
+            "Never mehr with an adjective.",
+            "That's a superlative form."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-29.prac.q2",
+          "q": "Correct the mistake: Die Luft ist hier mehr sauber.",
+          "accept": [
+            "Die Luft ist hier sauberer."
+          ],
+          "why": "Die Luft ist hier sauberer."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-29.prac.q3",
+          "q": "In der Stadt gibt es ___ Jobs. (viel)",
+          "options": [
+            "mehr",
+            "vieler",
+            "mehrer"
+          ],
+          "answer": 0,
+          "why": "viel has the irregular comparative mehr, used with nouns.",
+          "whyNot": [
+            "",
+            "viel is irregular.",
+            "Not a word."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-29.prac.q4",
+          "q": "Put the words in order: einerseits / es / ruhig / ist",
+          "accept": [
+            "Einerseits ist es ruhig."
+          ],
+          "why": "Einerseits ist es ruhig. The verb comes straight after einerseits."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-29.prac.q5",
+          "q": "Rewrite with dass: Ein Vorteil ist: Man hat viel Platz.",
+          "accept": [
+            "Ein Vorteil ist, dass man viel Platz hat."
+          ],
+          "why": "Ein Vorteil ist, dass man viel Platz hat."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-29.prac.q6",
+          "q": "Der ___ Nachteil ist der Verkehr. (groß)",
+          "options": [
+            "größte",
+            "größer",
+            "großte"
+          ],
+          "answer": 0,
+          "why": "groß, größer, am größten. Before a noun after der: größte.",
+          "whyNot": [
+            "",
+            "größer is the comparative.",
+            "The superlative takes an umlaut."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-29.prac.q7",
+          "q": "In German: In my opinion the city is better for young people.",
+          "accept": [
+            "Meiner Meinung nach ist die Stadt besser für junge Leute.",
+            "Meiner Meinung nach ist die Stadt für junge Leute besser."
+          ],
+          "why": "Meiner Meinung nach ist die Stadt besser für junge Leute."
+        }
+      ]
+    },
+    {
+      "id": "a2-29.s.cards",
+      "type": "flipCards",
+      "title": "Pros, cons and opinions",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-29.card.1",
+          "de": "Ein großer Vorteil ist, dass ...",
+          "back": "Name an advantage."
+        },
+        {
+          "id": "a2-29.card.2",
+          "de": "Der Nachteil ist: ...",
+          "back": "Name a disadvantage."
+        },
+        {
+          "id": "a2-29.card.3",
+          "de": "Einerseits ..., andererseits ...",
+          "back": "Weigh up both sides.",
+          "wordId": "w.einerseits"
+        },
+        {
+          "id": "a2-29.card.4",
+          "de": "Für mich ist die Familie wichtiger als die Arbeit.",
+          "back": "Say what matters more to you."
+        },
+        {
+          "id": "a2-29.card.5",
+          "de": "Ich sehe das anders.",
+          "back": "Disagree, politely."
+        },
+        {
+          "id": "a2-29.card.6",
+          "de": "Deshalb möchte ich lieber in der Stadt wohnen.",
+          "back": "Conclude."
+        }
+      ]
+    },
+    {
+      "id": "a2-29.s.lesen",
+      "type": "exercise",
+      "title": "A forum",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "Three people answer the question Stadt oder Land? Read the posts, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Stadt oder Land: wo lebt ihr lieber?",
+          "headingEn": "City or country: where do you prefer to live?",
+          "body": [
+            {
+              "id": "a2-29.forum.1",
+              "de": "Kira, 24: Ich wohne in Hamburg und liebe es. Hier gibt es Konzerte, Cafés und viele Jobs. Auf dem Land würde ich mich langweilen.",
+              "en": "Kira, 24: I live in Hamburg and love it. There are concerts, cafés and lots of jobs. In the country I'd be bored."
+            },
+            {
+              "id": "a2-29.forum.2",
+              "de": "Bernd, 61: Ich habe 30 Jahre in Köln gewohnt. Seit der Rente lebe ich in einem Dorf in der Eifel. Endlich Ruhe! Ich vermisse nur das Theater.",
+              "en": "Bernd, 61: I lived in Cologne for 30 years. Since I retired I've lived in a village in the Eifel. Peace at last! I only miss the theatre."
+            },
+            {
+              "id": "a2-29.forum.3",
+              "de": "Samira, 35: Einerseits möchte ich für meine Kinder einen Garten, andererseits arbeite ich in der Stadt. Deshalb wohnen wir am Stadtrand. Das ist für uns der beste Kompromiss.",
+              "en": "Samira, 35: On the one hand I want a garden for my children, on the other hand I work in the city. That's why we live on the edge of town. That's the best compromise for us."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-29.lesen.q1",
+          "q": "Kira findet das Leben auf dem Land ...",
+          "options": [
+            "schön.",
+            "langweilig.",
+            "billig."
+          ],
+          "answer": 1,
+          "why": "Auf dem Land würde ich mich langweilen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-29.lesen.q2",
+          "q": "Was vermisst Bernd?",
+          "options": [
+            "seine Arbeit",
+            "das Theater",
+            "die Cafés"
+          ],
+          "answer": 1,
+          "why": "Ich vermisse nur das Theater."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-29.lesen.q3",
+          "q": "Warum wohnt Samira am Stadtrand?",
+          "options": [
+            "Es ist billiger.",
+            "Es ist ein Kompromiss zwischen Garten und Arbeit.",
+            "Ihre Familie wohnt dort."
+          ],
+          "answer": 1,
+          "why": "einen Garten ... arbeite ich in der Stadt. Deshalb wohnen wir am Stadtrand."
+        }
+      ]
+    },
+    {
+      "id": "a2-29.s.schreiben",
+      "type": "yourTurn",
+      "title": "City or country?",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Write a forum post (30 to 40 words): Stadt oder Land, wo möchtest du leben?",
+      "points": [
+        "One advantage of the city and one of the countryside",
+        "What's more important for you",
+        "Where you'd like to live"
+      ],
+      "words": [
+        "Ein Vorteil der Stadt ist, dass ...",
+        "Auf dem Land ist ...",
+        "Für mich ist ... wichtiger als ...",
+        "Deshalb möchte ich lieber ..."
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "note",
+          "who": "priya",
+          "heading": "Stadt oder Land?",
+          "headingEn": "City or country?",
+          "body": [
+            {
+              "id": "a2-29.post.1",
+              "de": "Ein Vorteil der Stadt ist, dass es viele Jobs und Cafés gibt. Auf dem Land ist die Luft sauberer und das Leben ruhiger.",
+              "en": "One advantage of the city is that there are lots of jobs and cafés. In the country the air is cleaner and life is quieter."
+            },
+            {
+              "id": "a2-29.post.2",
+              "de": "Für mich ist meine Arbeit im Moment wichtiger als Natur. Deshalb möchte ich lieber in der Stadt leben.",
+              "en": "For me, my work is more important than nature at the moment. That's why I'd rather live in the city."
+            }
+          ]
+        }
+      },
+      "tip": "Check every comparison: -er on the adjective, als for than, and the verb straight after deshalb."
+    },
+    {
+      "id": "a2-29.s.sprechen",
+      "type": "yourTurn",
+      "title": "Where I live",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Exam style: card Wohnen: Stadt oder Land? Talk for about a minute. Answer all four questions.",
+      "points": [
+        "Wo wohnst du?",
+        "Was gefällt dir?",
+        "Was fehlt dir?",
+        "Wo möchtest du in 10 Jahren wohnen?"
+      ],
+      "words": [
+        "Ich wohne in ...",
+        "Mir gefällt, dass ...",
+        "Mir fehlt ...",
+        "In zehn Jahren möchte ich ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich wohne in Berlin, in einer WG in Kreuzberg.",
+            "en": "I live in Berlin, in a shared flat in Kreuzberg."
+          },
+          {
+            "de": "Mir gefällt, dass es immer etwas Neues gibt: Konzerte, Märkte, Cafés.",
+            "en": "I like that there's always something new: concerts, markets, cafés."
+          },
+          {
+            "de": "Mir fehlt manchmal die Ruhe. Und die Mieten sind teurer als in Pune.",
+            "en": "Sometimes I miss the peace and quiet. And the rents are more expensive than in Pune."
+          },
+          {
+            "de": "In zehn Jahren möchte ich lieber in einer kleinen Stadt wohnen: nicht zu groß, nicht zu klein.",
+            "en": "In ten years I'd rather live in a small town: not too big, not too small."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: use at least two comparatives and one opinion phrase."
+    },
+    {
+      "id": "a2-29.s.bild",
+      "type": "yourTurn",
+      "title": "A village near Tübingen",
+      "skill": "bild",
+      "task": "Describe the photo of a village near Tübingen in spring. Then compare life here with life in a big city: use at least four comparatives, and give your opinion.",
+      "points": [
+        "What can you see, and where?",
+        "Compare: Hier ist es ruhiger als ...",
+        "Where would you rather live, and why?"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "im Vordergrund, im Hintergrund",
+        "Hier ist es ruhiger / grüner als ...",
+        "Ein Nachteil ist, dass ...",
+        "Meiner Meinung nach ..."
+      ],
+      "picture": {
+        "id": "swabian-hills",
+        "spots": [
+          {
+            "id": "land-huegel",
+            "x": 25,
+            "y": 40,
+            "article": "der",
+            "de": "Hügel",
+            "en": "the hill"
+          },
+          {
+            "id": "land-wald",
+            "x": 12,
+            "y": 52,
+            "article": "der",
+            "de": "Wald",
+            "en": "the forest"
+          },
+          {
+            "id": "land-wiese",
+            "x": 30,
+            "y": 60,
+            "article": "die",
+            "de": "Wiese",
+            "en": "the meadow"
+          },
+          {
+            "id": "land-dorf",
+            "x": 73,
+            "y": 57,
+            "article": "das",
+            "de": "Dorf",
+            "en": "the village"
+          },
+          {
+            "id": "land-felder",
+            "x": 76,
+            "y": 48,
+            "article": "die",
+            "de": "Felder",
+            "en": "the fields"
+          },
+          {
+            "id": "land-berge",
+            "x": 86,
+            "y": 38,
+            "article": "die",
+            "de": "Berge",
+            "en": "the mountains"
+          },
+          {
+            "id": "land-weg",
+            "x": 27,
+            "y": 85,
+            "article": "der",
+            "de": "Weg",
+            "en": "the path"
+          },
+          {
+            "id": "land-huette",
+            "x": 15,
+            "y": 76,
+            "article": "die",
+            "de": "Hütte",
+            "en": "the hut"
+          },
+          {
+            "id": "land-wolken",
+            "x": 45,
+            "y": 15,
+            "article": "die",
+            "de": "Wolken",
+            "en": "the clouds"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen grünen Hügel mit Wald und Wiesen.",
+            "en": "In the picture you can see a green hill with forest and meadows."
+          },
+          {
+            "de": "Rechts liegt ein Dorf, und im Hintergrund sieht man Felder und Berge.",
+            "en": "On the right there's a village, and in the background you can see fields and mountains."
+          },
+          {
+            "de": "Hier ist es viel ruhiger und grüner als in Berlin, und die Luft ist sauberer.",
+            "en": "It's much quieter and greener here than in Berlin, and the air is cleaner."
+          },
+          {
+            "de": "Die Mieten sind billiger, aber der Weg zur Arbeit ist länger.",
+            "en": "The rents are cheaper, but the way to work is longer."
+          },
+          {
+            "de": "Ein Nachteil ist, dass der Bus nur alle zwei Stunden fährt.",
+            "en": "One disadvantage is that the bus only runs every two hours."
+          },
+          {
+            "de": "Meiner Meinung nach ist das Land am besten zum Entspannen.",
+            "en": "In my opinion the country is best for relaxing."
+          }
+        ]
+      },
+      "tip": "Never mehr with an adjective: ruhiger, grüner, sauberer. And the verb straight after meiner Meinung nach."
+    },
+    {
+      "id": "a2-29.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-29.mistake.1",
+          "when": "A walk near Ute's village",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-29.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Und die Luft ist mehr sauber als in Berlin.",
+            "en": "And the air is more clean than in Berlin."
+          },
+          "reply": {
+            "id": "a2-29.mistake.1.reply",
+            "who": "ute",
+            "mood": "neutral",
+            "de": "Sauberer, Priya. Viel sauberer!",
+            "en": "Cleaner, Priya. Much cleaner!"
+          },
+          "fix": "Never mehr with an adjective: sauberer. mehr is only for nouns: mehr Platz."
+        },
+        {
+          "id": "a2-29.mistake.2",
+          "when": "The train back to Berlin",
+          "setup": "Jonas sums up the weekend.",
+          "said": {
+            "id": "a2-29.mistake.2.said",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Meiner Meinung nach die Stadt ist besser.",
+            "en": "In my opinion the city is better."
+          },
+          "reply": {
+            "id": "a2-29.mistake.2.reply",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Meiner Meinung nach ist, Jonas! Verb an Position zwei.",
+            "en": "Meiner Meinung nach ist, Jonas! Verb in position two."
+          },
+          "fix": "meiner Meinung nach takes slot 1, so the verb comes straight after it."
+        },
+        {
+          "id": "a2-29.mistake.3",
+          "when": "Monday, the office",
+          "setup": "Priya tells Lena about the village.",
+          "said": {
+            "id": "a2-29.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das Dorf ist so ruhig als ein Friedhof.",
+            "en": "The village is as quiet as a cemetery."
+          },
+          "reply": {
+            "id": "a2-29.mistake.3.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "So ruhig wie ein Friedhof. Ruhiger als Berlin.",
+            "en": "So ruhig wie ein Friedhof. Ruhiger als Berlin."
+          },
+          "fix": "wie for as (so ruhig wie), als for than (ruhiger als). You'll hear ruhiger wie in casual speech, but exams want als."
+        }
+      ]
+    },
+    {
+      "id": "a2-29.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Swabia is famous for the Kehrwoche, sweeping week: a rota in which the people in a building take turns to clean the shared stairwell, the entrance and often the pavement outside. It's a long-standing tradition and still appears in house rules in many buildings around Stuttgart. Swabians also love the little ending -le: Häusle (little house), a bissle (a little bit), and the famous egg noodles, Spätzle."
+    },
+    {
+      "id": "a2-29.s.quiz",
+      "type": "quiz",
+      "title": "Check comparing and giving your opinion",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-29.q1",
+          "q": "Auf dem Land ist die Miete ___ als in der Stadt. (billig)",
+          "options": [
+            "billiger",
+            "mehr billig"
+          ],
+          "answer": 0,
+          "why": "billiger",
+          "explain": "Regular comparative: -er, no umlaut.",
+          "whyNot": [
+            "",
+            "Never mehr with an adjective."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-29.q2",
+          "q": "Correct the mistake: Die Luft ist hier mehr sauber.",
+          "accept": [
+            "Die Luft ist hier sauberer."
+          ],
+          "why": "Die Luft ist hier sauberer.",
+          "explain": "German never uses mehr with adjectives."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-29.q3",
+          "q": "In der Stadt gibt es ___ Jobs. (viel)",
+          "options": [
+            "mehr",
+            "vieler"
+          ],
+          "answer": 0,
+          "why": "mehr",
+          "explain": "viel has the irregular comparative mehr, used with nouns.",
+          "whyNot": [
+            "",
+            "viel is irregular."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-29.q4",
+          "q": "Put the words in order: einerseits / es / ruhig / ist",
+          "accept": [
+            "Einerseits ist es ruhig."
+          ],
+          "why": "Einerseits ist es ruhig.",
+          "explain": "einerseits takes slot 1, so the verb comes straight after it."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-29.q5",
+          "q": "Rewrite with dass: Ein Vorteil ist: Man hat viel Platz.",
+          "accept": [
+            "Ein Vorteil ist, dass man viel Platz hat."
+          ],
+          "why": "Ein Vorteil ist, dass man viel Platz hat.",
+          "explain": "In the dass clause, the verb goes to the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-29.q6",
+          "q": "Der ___ Nachteil ist der Verkehr. (groß)",
+          "options": [
+            "größte",
+            "größer",
+            "großte"
+          ],
+          "answer": 0,
+          "why": "größte",
+          "explain": "groß, größer, am größten, and der größte before a noun.",
+          "whyNot": [
+            "",
+            "größer is the comparative.",
+            "The superlative takes an umlaut."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-29.q7",
+          "q": "In German: In my opinion the city is better for young people.",
+          "accept": [
+            "Meiner Meinung nach ist die Stadt besser für junge Leute.",
+            "Meiner Meinung nach ist die Stadt für junge Leute besser."
+          ],
+          "why": "Meiner Meinung nach ist die Stadt besser für junge Leute.",
+          "explain": "Meiner Meinung nach fills slot 1, then the verb. gut becomes besser."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-29.q8",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Das Dorf ist so ruhig wie ein Friedhof.",
+            "Das Dorf ist so ruhig als ein Friedhof.",
+            "Das Dorf ist mehr ruhig als ein Friedhof."
+          ],
+          "answer": 0,
+          "why": "Das Dorf ist so ruhig wie ein Friedhof.",
+          "explain": "so ... wie for as ... as.",
+          "whyNot": [
+            "",
+            "als is for than, after a comparative.",
+            "Never mehr with an adjective."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise three sentences first, they work for almost any comparison: Ein Vorteil ist, dass ... Der Nachteil ist: ... Meiner Meinung nach ist ... besser.",
+      "revisit": "a2-29.s.mehr"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 2, 3 or 8? Reread Never mehr with an adjective. Missed 4 or 7? Practise the slot 1 rule with einerseits and meiner Meinung nach. Missed 5? dass sends the verb to the end. Missed 6? Superlatives before nouns: der größte.",
+      "revisit": "a2-29.s.think"
+    },
+    {
+      "min": 7,
+      "text": "Sehr stark. You can now argue your case in German, in exams, at work and at every dinner party."
+    }
+  ],
+  "task": {
+    "text": "Pick a real choice in your life this week (train or car, cooking or ordering in, home office or the office) and write a mini list in German with two Vorteile and two Nachteile. Then say your conclusion out loud: Meiner Meinung nach ist ... besser, weil ...",
+    "checklist": [
+      "Two Vorteile and two Nachteile",
+      "Comparatives with -er, never mehr + adjective",
+      "Your conclusion with meiner Meinung nach, said out loud"
+    ]
+  }
+}

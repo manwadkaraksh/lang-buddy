@@ -1,0 +1,1370 @@
+{
+  "id": "a2-25",
+  "number": "25",
+  "module": "a2-m6",
+  "title": "Frau Schulz's photo album",
+  "goal": "Form and understand the Präteritum of regular verbs, and know when Germans actually use it instead of the Perfekt.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya spent Christmas Eve at Frau Schulz's.",
+    "teaser": "Jonas is back with a book of fairy tales."
+  },
+  "words": [
+    {
+      "id": "w.damals",
+      "de": "damals",
+      "en": "back then",
+      "pos": "adv"
+    },
+    {
+      "id": "w.frueher",
+      "de": "früher",
+      "en": "in the past, used to",
+      "pos": "adv"
+    },
+    {
+      "id": "w.heiraten",
+      "de": "heiraten",
+      "en": "to get married, to marry",
+      "pos": "verb",
+      "thirdPerson": "heiratet"
+    },
+    {
+      "id": "w.hochzeit",
+      "de": "Hochzeit",
+      "en": "wedding",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Hochzeiten"
+    },
+    {
+      "id": "w.busfahrer",
+      "de": "Busfahrer",
+      "en": "bus driver",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Busfahrer"
+    },
+    {
+      "id": "w.kennenlernen",
+      "de": "kennenlernen",
+      "en": "to get to know, to meet (for the first time)",
+      "pos": "verb",
+      "thirdPerson": "lernt kennen"
+    },
+    {
+      "id": "w.mieten",
+      "de": "mieten",
+      "en": "to rent",
+      "pos": "verb",
+      "thirdPerson": "mietet"
+    },
+    {
+      "id": "w.miete",
+      "de": "Miete",
+      "en": "rent",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mieten"
+    },
+    {
+      "id": "w.bibliothek",
+      "de": "Bibliothek",
+      "en": "library",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Bibliotheken"
+    },
+    {
+      "id": "w.weinen",
+      "de": "weinen",
+      "en": "to cry",
+      "pos": "verb",
+      "thirdPerson": "weint"
+    },
+    {
+      "id": "w.ausflug",
+      "de": "Ausflug",
+      "en": "day trip, outing",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Ausflüge"
+    },
+    {
+      "id": "w.zelten",
+      "de": "zelten",
+      "en": "to camp (in a tent)",
+      "pos": "verb",
+      "thirdPerson": "zeltet"
+    },
+    {
+      "id": "w.fotoalbum",
+      "de": "Fotoalbum",
+      "en": "photo album",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fotoalben"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-25.s.scene",
+      "type": "dialogue",
+      "title": "Coffee, cake and 1974",
+      "caption": "Listen first without reading. Then listen again and read along. Frau Schulz tells her story like a book, in the Präteritum. Priya asks like a friend, in the Perfekt. Both are right.",
+      "moments": [
+        {
+          "id": "a2-25.scene.m1",
+          "scene": "living-room",
+          "time": "day",
+          "place": "26 December, afternoon · coffee, Stollen and a big photo album",
+          "lines": [
+            {
+              "id": "a2-25.scene.m1.1",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Schauen Sie, das bin ich, 1970. Damals wohnte ich noch bei meinen Eltern.",
+              "en": "Look, that's me, 1970. Back then I was still living with my parents."
+            },
+            {
+              "id": "a2-25.scene.m1.2",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Sie sehen so jung aus! Und wer ist der Mann mit dem Bart?",
+              "en": "You look so young! And who's the man with the beard?"
+            },
+            {
+              "id": "a2-25.scene.m1.3",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Das ist Werner, mein Mann. Er arbeitete als Busfahrer. Ich lernte ihn im Bus kennen!",
+              "en": "That's Werner, my husband. He worked as a bus driver. I met him on the bus!"
+            },
+            {
+              "id": "a2-25.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Wie romantisch! Wann haben Sie geheiratet?",
+              "en": "How romantic! When did you get married?"
+            },
+            {
+              "id": "a2-25.scene.m1.5",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "1974. Wir feierten im Garten meiner Eltern, und es regnete den ganzen Tag.",
+              "en": "In 1974. We celebrated in my parents' garden, and it rained all day."
+            },
+            {
+              "id": "a2-25.scene.m1.6",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Oh nein! Und wie lange wohnte Sie bei Ihren Eltern?",
+              "en": "Oh no! And how long did you live with your parents?",
+              "mistake": true
+            },
+            {
+              "id": "a2-25.scene.m1.7",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Wie lange wohnten Sie, meinen Sie? Nur bis zur Hochzeit. Dann mieteten wir diese Wohnung hier.",
+              "en": "How long did you live, you mean? Only until the wedding. Then we rented this flat here."
+            },
+            {
+              "id": "a2-25.scene.m1.8",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Hier? Wohnen Sie schon so lange in diesem Haus?",
+              "en": "Here? Have you lived in this building that long?"
+            },
+            {
+              "id": "a2-25.scene.m1.9",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Ja. Damals kostete die Miete fast nichts. Ich arbeitete in einer Bibliothek, und ich liebte meine Arbeit.",
+              "en": "Yes. Back then the rent cost almost nothing. I worked in a library, and I loved my job."
+            }
+          ],
+          "collects": [
+            "w.damals",
+            "w.busfahrer",
+            "w.kennenlernen",
+            "w.heiraten",
+            "w.hochzeit",
+            "w.mieten",
+            "w.miete",
+            "w.bibliothek"
+          ]
+        },
+        {
+          "id": "a2-25.scene.m2",
+          "scene": "living-room",
+          "time": "day",
+          "place": "A few pages later",
+          "lines": [
+            {
+              "id": "a2-25.scene.m2.1",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und das Baby hier?",
+              "en": "And the baby here?"
+            },
+            {
+              "id": "a2-25.scene.m2.2",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Das ist meine Tochter Sabine. Sie weinte jede Nacht, wir hatten keine ruhige Minute.",
+              "en": "That's my daughter Sabine. She cried every night, we didn't have a quiet minute."
+            },
+            {
+              "id": "a2-25.scene.m2.3",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Werner fotografierte einfach alles. Jeden Sonntag machten wir einen Ausflug, und im Sommer zelteten wir an der Ostsee.",
+              "en": "Werner photographed simply everything. Every Sunday we went on a day trip, and in summer we went camping on the Baltic coast."
+            },
+            {
+              "id": "a2-25.scene.m2.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und abends? Was haben Sie da gemacht?",
+              "en": "And in the evenings? What did you do then?"
+            },
+            {
+              "id": "a2-25.scene.m2.5",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Ich kochte, er räumte die Küche auf, und manchmal tanzten wir ein bisschen zum Radio.",
+              "en": "I cooked, he tidied up the kitchen, and sometimes we danced a little to the radio."
+            },
+            {
+              "id": "a2-25.scene.m2.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Das ist so schön, Frau Schulz.",
+              "en": "That's so lovely, Frau Schulz."
+            },
+            {
+              "id": "a2-25.scene.m2.7",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Werner ist vor neun Jahren gestorben. Aber in diesem Album ist er immer noch da.",
+              "en": "Werner died nine years ago. But in this album he's still here."
+            }
+          ],
+          "collects": [
+            "w.weinen",
+            "w.ausflug",
+            "w.zelten",
+            "w.fotoalbum",
+            "w.frueher"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-25.s.hoeren",
+      "type": "exercise",
+      "title": "Frau Schulz's life",
+      "skill": "hoeren",
+      "part": "Teil 4",
+      "intro": "Frau Schulz tells her story. Richtig or falsch? A tip: compare every detail. A statement can mix two true facts into a false one.",
+      "source": {
+        "kind": "listen",
+        "place": "Frau Schulz's living room",
+        "lines": [
+          {
+            "id": "a2-25.hoeren.1",
+            "who": "schulz",
+            "mood": "happy",
+            "de": "Werner arbeitete als Busfahrer. Ich lernte ihn im Bus kennen! 1974 heirateten wir. Wir feierten im Garten meiner Eltern, und es regnete den ganzen Tag.",
+            "en": "Werner worked as a bus driver. I met him on the bus! In 1974 we got married. We celebrated in my parents' garden, and it rained all day."
+          },
+          {
+            "id": "a2-25.hoeren.2",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Dann mieteten wir diese Wohnung hier. Damals kostete die Miete fast nichts. Werner ist vor neun Jahren gestorben. Aber in diesem Album ist er immer noch da.",
+            "en": "Then we rented this flat here. Back then the rent cost almost nothing. Werner died nine years ago. But in this album he's still here."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-25.hoeren.q1",
+          "statement": "Frau Schulz lernte ihren Mann bei der Arbeit in der Bibliothek kennen.",
+          "answer": false,
+          "why": "Falsch: she worked in a library, but she met Werner on the bus."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-25.hoeren.q2",
+          "statement": "Bei der Hochzeit regnete es.",
+          "answer": true,
+          "why": "Richtig: es regnete den ganzen Tag."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-25.hoeren.q3",
+          "statement": "Frau Schulz wohnt seit der Hochzeit in derselben Wohnung.",
+          "answer": true,
+          "why": "Richtig: dann mieteten wir diese Wohnung hier."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-25.hoeren.q4",
+          "statement": "Werner lebt nicht mehr.",
+          "answer": true,
+          "why": "Richtig: Werner ist vor neun Jahren gestorben."
+        }
+      ]
+    },
+    {
+      "id": "a2-25.s.forms",
+      "type": "explore",
+      "title": "Stem + te + ending",
+      "intro": "The same pattern as the modals in Lesson 24: stem, then -te, then the ending. Whenever you read a verb with -te glued to its stem (sagte, fragte, spielte), think past. And ich and er, sie, es are the same: ich wohnte, sie wohnte.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "machen",
+          "wohnen",
+          "arbeiten"
+        ],
+        "deColumns": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "ich",
+            "machte",
+            "wohnte",
+            "arbeitete"
+          ],
+          [
+            "du",
+            "machtest",
+            "wohntest",
+            "arbeitetest"
+          ],
+          [
+            "er, sie, es",
+            "machte",
+            "wohnte",
+            "arbeitete"
+          ],
+          [
+            "wir",
+            "machten",
+            "wohnten",
+            "arbeiteten"
+          ],
+          [
+            "ihr",
+            "machtet",
+            "wohntet",
+            "arbeitetet"
+          ],
+          [
+            "sie, Sie",
+            "machten",
+            "wohnten",
+            "arbeiteten"
+          ]
+        ]
+      },
+      "fact": "Formal Sie always takes the plural form: Sie wohnten. That's why Priya's wie lange wohnte Sie sounded wrong."
+    },
+    {
+      "id": "a2-25.s.extra",
+      "type": "explore",
+      "title": "The extra e: arbeitete, not arbeitte",
+      "intro": "Try saying arbeitte or regnte. Impossible! So when the stem ends in t or d, or in m or n after another consonant, German adds an extra e. After l or r the ear needs no help: lernte, filmte. Your mouth is the judge. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-25.extra.t",
+            "label": "Stem ends in t",
+            "de": "arbeitete, kostete, wartete, mietete",
+            "detail": "arbeiten, kosten, warten, mieten.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.extra.d",
+            "label": "Stem ends in d",
+            "de": "redete, badete",
+            "detail": "reden, baden.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.extra.n",
+            "label": "Consonant + n or m",
+            "de": "es regnete, öffnete, zeichnete",
+            "detail": "regnen, öffnen, zeichnen.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.extra.no",
+            "label": "No extra e",
+            "de": "lernte, filmte",
+            "detail": "After l or r, it's easy to say.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-25.s.separable",
+      "type": "explore",
+      "title": "Separable and other verbs",
+      "intro": "Separable verbs split, just like in the present: the prefix goes to the end. Verbs with be-, er- or ver-, and verbs in -ieren, are even easier. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-25.sep.kennen",
+            "label": "kennenlernen",
+            "de": "Ich lernte ihn im Bus kennen.",
+            "detail": "I met him on the bus. One of the most useful verbs in life stories.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.sep.auf",
+            "label": "aufräumen",
+            "de": "Er räumte die Küche auf.",
+            "detail": "He tidied the kitchen.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.sep.ein",
+            "label": "einkaufen",
+            "de": "Wir kauften jeden Samstag auf dem Markt ein.",
+            "detail": "We went shopping at the market every Saturday.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.sep.be",
+            "label": "be-, er-, ver-",
+            "de": "besuchte, erzählte, verkaufte",
+            "detail": "besuchen, erzählen, verkaufen.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.sep.ieren",
+            "label": "-ieren",
+            "de": "fotografierte, studierte, telefonierte",
+            "detail": "fotografieren, studieren, telefonieren.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-25.s.when",
+      "type": "explore",
+      "title": "Präteritum or Perfekt?",
+      "intro": "The question every learner asks. Here's the honest answer: the Präteritum is the storytelling and writing tense, the Perfekt is the talking tense.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Präteritum",
+          "Perfekt"
+        ],
+        "deColumns": [],
+        "rows": [
+          [
+            "books, fairy tales",
+            "talking with friends, family, colleagues"
+          ],
+          [
+            "newspapers, the news",
+            "chat messages and most emails"
+          ],
+          [
+            "CVs, biographies, history",
+            "what you did at the weekend"
+          ],
+          [
+            "a long story told like a book",
+            "questions about someone's past"
+          ],
+          [
+            "always, also in speech: war, hatte, the modals, es gab",
+            "almost everything else in speech"
+          ]
+        ]
+      },
+      "fact": "North and south: the Präteritum is more alive in speech in the north. In Bavaria, Austria and Switzerland people often say even Ich bin krank gewesen instead of Ich war krank. In writing, it's the same everywhere."
+    },
+    {
+      "id": "a2-25.s.time",
+      "type": "explore",
+      "title": "Time words for stories",
+      "intro": "Stories need time words. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-25.time.damals",
+            "label": "damals",
+            "de": "Damals kostete die Miete fast nichts.",
+            "detail": "back then.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.time.frueher",
+            "label": "früher",
+            "de": "Früher arbeitete ich in einer Bibliothek.",
+            "detail": "in the past, I used to.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.time.vor",
+            "label": "vor ... Jahren",
+            "de": "Er ist vor neun Jahren gestorben.",
+            "detail": "... years ago.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.time.eines",
+            "label": "eines Tages",
+            "de": "Eines Tages lernte ich Werner kennen.",
+            "detail": "one day.",
+            "listen": true
+          },
+          {
+            "id": "a2-25.time.year",
+            "label": "A year",
+            "de": "1974 heirateten wir.",
+            "detail": "Just the year, or im Jahr 1974. Never in 1974.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-25.s.think",
+      "type": "walkthrough",
+      "title": "Fix: wie lange wohnte Sie",
+      "goal": "And how long did you live with your parents?",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-25.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Wie lange wohnte Sie bei Ihren Eltern?",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-25.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Sie (formal) = plural: -ten",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-25.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Wie lange wohnten Sie bei Ihren Eltern?",
+                "at": [
+                  30,
+                  160
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-25.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Es regnete den ganzen Tag.",
+                "at": [
+                  30,
+                  225
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "extra e",
+                "at": [
+                  30,
+                  263
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-25.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Ich lernte ihn im Bus kennen.",
+                "at": [
+                  30,
+                  325
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-25.think.1",
+          "ask": "Priya asked Wie lange wohnte Sie? What did Frau Schulz hear?",
+          "answer": "Formal Sie always takes the plural ending: wohnten.",
+          "why": "wohnte is the ich and er form. It's only one letter, but Frau Schulz heard it."
+        },
+        {
+          "kind": "try",
+          "id": "a2-25.think.2",
+          "prompt": "How long did you live with your parents? (Sie)",
+          "options": [
+            "Wie lange wohnten Sie bei Ihren Eltern?",
+            "Wie lange wohnte Sie bei Ihren Eltern?",
+            "Wie lange wohntet Sie bei Ihren Eltern?"
+          ],
+          "answer": 0,
+          "explain": "Sie takes -ten, like wir and sie.",
+          "whyNot": [
+            "",
+            "wohnte is for ich and er, sie, es.",
+            "-tet is for ihr."
+          ],
+          "build": "Wie lange **wohnten** Sie bei Ihren Eltern?"
+        },
+        {
+          "kind": "try",
+          "id": "a2-25.think.3",
+          "prompt": "It rained all day:",
+          "options": [
+            "Es regnete den ganzen Tag.",
+            "Es regnte den ganzen Tag.",
+            "Es regnet den ganzen Tag."
+          ],
+          "answer": 0,
+          "explain": "g + n needs the extra e: regnete.",
+          "whyNot": [
+            "",
+            "regnte is impossible to say.",
+            "regnet is the present."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-25.think.4",
+          "prompt": "I met him on the bus:",
+          "options": [
+            "Ich lernte ihn im Bus kennen.",
+            "Ich kennenlernte ihn im Bus.",
+            "Ich lernte kennen ihn im Bus."
+          ],
+          "answer": 0,
+          "explain": "The separable prefix goes to the end, like in the present.",
+          "whyNot": [
+            "",
+            "kennenlernen splits: lernte ... kennen.",
+            "kennen goes to the very end."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-25.think.5",
+          "prompt": "A message to Jonas: I bought milk yesterday.",
+          "options": [
+            "Ich habe gestern Milch gekauft.",
+            "Ich kaufte gestern Milch."
+          ],
+          "answer": 0,
+          "explain": "In chat, use the Perfekt. The Präteritum is correct, but it sounds like a book.",
+          "whyNot": [
+            "",
+            "Correct, but it sounds like a novel in a chat message."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-25.think.6",
+          "ask": "So what's the recipe?",
+          "answer": "Stem + te + ending. An extra e after t, d, and a consonant + n. Sie takes -ten.",
+          "why": "Use it to read and write stories. In chat, keep the Perfekt."
+        }
+      ],
+      "finish": {
+        "de": "Wie lange wohnten Sie bei Ihren Eltern?",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-25.s.practice",
+      "type": "practice",
+      "title": "Präteritum: regular verbs",
+      "rule": "Stem + te + ending: wohnte, wohnten. An extra e after t, d, or a consonant + n: arbeitete, regnete. Separable prefixes go to the end.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-25.prac.q1",
+          "q": "Früher ___ Frau Schulz bei ihren Eltern. (wohnen)",
+          "options": [
+            "wohnte",
+            "wohnten",
+            "wohntet"
+          ],
+          "answer": 0,
+          "why": "er, sie, es: stem + te, no extra ending.",
+          "whyNot": [
+            "",
+            "-ten is for wir, sie, Sie.",
+            "-tet is for ihr."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-25.prac.q2",
+          "q": "Es ___ den ganzen Tag. (regnen)",
+          "options": [
+            "regnete",
+            "regnte",
+            "regnet"
+          ],
+          "answer": 0,
+          "why": "g + n needs the extra e.",
+          "whyNot": [
+            "",
+            "Without the extra e it's unpronounceable.",
+            "regnet is the present."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-25.prac.q3",
+          "q": "Make a sentence in the Präteritum: wir / damals viel / arbeiten",
+          "accept": [
+            "Wir arbeiteten damals viel.",
+            "Damals arbeiteten wir viel."
+          ],
+          "why": "Wir arbeiteten damals viel. Extra e after t, and -ten for wir."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-25.prac.q4",
+          "q": "Correct the mistake: Wie lange wohnte ihr in Hamburg?",
+          "accept": [
+            "Wie lange wohntet ihr in Hamburg?"
+          ],
+          "why": "Wie lange wohntet ihr in Hamburg? The ihr ending is -tet."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-25.prac.q5",
+          "q": "Put into the Präteritum: Ich räume die Küche auf.",
+          "accept": [
+            "Ich räumte die Küche auf."
+          ],
+          "why": "Ich räumte die Küche auf. The prefix stays at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-25.prac.q6",
+          "q": "Which is more natural in a chat message to Jonas?",
+          "options": [
+            "Ich habe gestern Milch gekauft.",
+            "Ich kaufte gestern Milch."
+          ],
+          "answer": 0,
+          "why": "In chat and speech, Germans use the Perfekt for almost every verb.",
+          "whyNot": [
+            "",
+            "Correct, but it sounds like a book."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-25.prac.q7",
+          "q": "Change into the Präteritum: Er hat 30 Jahre als Busfahrer gearbeitet.",
+          "accept": [
+            "Er arbeitete 30 Jahre als Busfahrer."
+          ],
+          "why": "Er arbeitete 30 Jahre als Busfahrer."
+        }
+      ]
+    },
+    {
+      "id": "a2-25.s.cards",
+      "type": "flipCards",
+      "title": "Listening to someone's story",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-25.card.1",
+          "de": "Wie war das damals?",
+          "back": "Ask about the past."
+        },
+        {
+          "id": "a2-25.card.2",
+          "de": "Wirklich? Erzählen Sie mehr!",
+          "back": "Show interest."
+        },
+        {
+          "id": "a2-25.card.3",
+          "de": "Und was ist dann passiert?",
+          "back": "Ask for details."
+        },
+        {
+          "id": "a2-25.card.4",
+          "de": "Das war bestimmt schwer.",
+          "back": "Show empathy."
+        },
+        {
+          "id": "a2-25.card.5",
+          "de": "Was für eine schöne Geschichte!",
+          "back": "Pay a compliment."
+        }
+      ]
+    },
+    {
+      "id": "a2-25.s.lesen",
+      "type": "exercise",
+      "title": "A short biography",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "An article in the local paper. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Der Mann, der Berlin fotografierte",
+          "headingEn": "The man who photographed Berlin",
+          "body": [
+            {
+              "id": "a2-25.paper.1",
+              "de": "Werner Schulz wurde 1946 in Berlin geboren. Er arbeitete 35 Jahre als Busfahrer bei der BVG. In seiner Freizeit fotografierte er die Stadt: Straßen, Märkte, Menschen.",
+              "en": "Werner Schulz was born in Berlin in 1946. He worked for 35 years as a bus driver for the BVG. In his free time he photographed the city: streets, markets, people."
+            },
+            {
+              "id": "a2-25.paper.2",
+              "de": "Er machte über 20.000 Fotos. Nach seinem Tod fand seine Tochter Sabine die Fotos im Keller.",
+              "en": "He took over 20,000 photos. After his death, his daughter Sabine found the photos in the cellar."
+            },
+            {
+              "id": "a2-25.paper.3",
+              "de": "Jetzt zeigt ein kleines Museum in Kreuzberg seine Bilder. Die Ausstellung dauert noch bis Ende März.",
+              "en": "Now a small museum in Kreuzberg is showing his pictures. The exhibition runs until the end of March."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-25.lesen.q1",
+          "q": "Werner arbeitete als ...",
+          "options": [
+            "Fotograf.",
+            "Busfahrer.",
+            "Museumsführer."
+          ],
+          "answer": 1,
+          "why": "Er arbeitete 35 Jahre als Busfahrer. Photography was his hobby."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-25.lesen.q2",
+          "q": "Wer fand die Fotos?",
+          "options": [
+            "Frau Schulz",
+            "seine Tochter",
+            "ein Museum"
+          ],
+          "answer": 1,
+          "why": "seine Tochter Sabine fand die Fotos im Keller."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-25.lesen.q3",
+          "q": "Bis wann kann man die Ausstellung sehen?",
+          "options": [
+            "bis Ende März",
+            "für immer",
+            "nur im März"
+          ],
+          "answer": 0,
+          "why": "Die Ausstellung dauert noch bis Ende März."
+        }
+      ]
+    },
+    {
+      "id": "a2-25.s.schreiben",
+      "type": "yourTurn",
+      "title": "A biography",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Write a short text about the life of an older person in your family (30 to 40 words). Use the Präteritum at least four times.",
+      "points": [
+        "Where and when did they live?",
+        "What did they work as?",
+        "What did they love?"
+      ],
+      "words": [
+        "Meine Großmutter wohnte ...",
+        "Sie arbeitete als ...",
+        "Sie liebte ...",
+        "Jeden Abend erzählte sie ..."
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "note",
+          "who": "priya",
+          "heading": "Meine Großmutter",
+          "headingEn": "My grandmother",
+          "body": [
+            {
+              "id": "a2-25.bio.1",
+              "de": "Meine Großmutter wohnte 60 Jahre in Pune. Sie arbeitete als Lehrerin in einer kleinen Schule. Sie liebte Bücher und Musik.",
+              "en": "My grandmother lived in Pune for 60 years. She worked as a teacher in a small school. She loved books and music."
+            },
+            {
+              "id": "a2-25.bio.2",
+              "de": "Jeden Abend erzählte sie uns Geschichten. Sie kochte das beste Dal der Welt. Ich vermisse sie sehr.",
+              "en": "Every evening she told us stories. She cooked the best dal in the world. I miss her very much."
+            }
+          ]
+        }
+      },
+      "tip": "A biography is written: the Präteritum fits. Check each verb: -te, the extra e after t (arbeitete), and the verb in slot 2."
+    },
+    {
+      "id": "a2-25.s.sprechen",
+      "type": "yourTurn",
+      "title": "My grandparents",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Exam style: talk for about a minute about your grandparents. Answer all four questions. Use war, hatte and wohnte, and the Perfekt for the rest.",
+      "points": [
+        "Wo wohnten sie?",
+        "Was machten sie beruflich?",
+        "Was hast du mit ihnen gemacht?",
+        "Was hast du von ihnen gelernt?"
+      ],
+      "words": [
+        "Meine Großeltern wohnten in ...",
+        "Mein Großvater arbeitete als ...",
+        "Wir haben oft ... gemacht.",
+        "Von meiner Oma habe ich ... gelernt."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Meine Großeltern wohnten in einem kleinen Haus in Pune.",
+            "en": "My grandparents lived in a small house in Pune."
+          },
+          {
+            "de": "Mein Großvater war Busfahrer, wie Werner! Meine Großmutter arbeitete als Lehrerin.",
+            "en": "My grandfather was a bus driver, like Werner! My grandmother worked as a teacher."
+          },
+          {
+            "de": "Wir haben jeden Sonntag zusammen gekocht und Karten gespielt.",
+            "en": "Every Sunday we cooked together and played cards."
+          },
+          {
+            "de": "Von meiner Großmutter habe ich gelernt, wie man Dal kocht.",
+            "en": "From my grandmother I learned how to cook dal."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: answer all four questions. In speech, the Perfekt is perfectly natural; war, hatte and the modals stay short."
+    },
+    {
+      "id": "a2-25.s.bild",
+      "type": "yourTurn",
+      "title": "Werner's Berlin",
+      "skill": "bild",
+      "task": "Describe the photo of a street in the centre of Berlin today. Then imagine Werner's working day as a bus driver here, in the Präteritum: arbeitete, wartete, parkte, holte ab.",
+      "points": [
+        "What can you see, and where?",
+        "What did Werner do every day? Er arbeitete ...",
+        "What did he photograph? Er fotografierte ..."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "in der Mitte, rechts, vorne",
+        "Werner arbeitete ...",
+        "Er wartete an der Haltestelle ...",
+        "Er fotografierte ..."
+      ],
+      "picture": {
+        "id": "berlin-street-tram",
+        "spots": [
+          {
+            "id": "strasse-tram",
+            "x": 47,
+            "y": 46,
+            "article": "die",
+            "de": "Straßenbahn",
+            "en": "the tram"
+          },
+          {
+            "id": "strasse-bus",
+            "x": 92,
+            "y": 44,
+            "article": "der",
+            "de": "Doppeldeckerbus",
+            "en": "the double-decker bus"
+          },
+          {
+            "id": "strasse-haltestelle",
+            "x": 55,
+            "y": 52,
+            "article": "die",
+            "de": "Haltestelle",
+            "en": "the stop"
+          },
+          {
+            "id": "strasse-fahrraeder",
+            "x": 40,
+            "y": 82,
+            "article": "die",
+            "de": "Fahrräder",
+            "en": "the bicycles"
+          },
+          {
+            "id": "strasse-roller",
+            "x": 18,
+            "y": 74,
+            "article": "die",
+            "de": "E-Roller",
+            "en": "the e-scooters"
+          },
+          {
+            "id": "strasse-laterne",
+            "x": 82,
+            "y": 82,
+            "article": "die",
+            "de": "Laterne",
+            "en": "the street lamp"
+          },
+          {
+            "id": "strasse-kinderwagen",
+            "x": 79,
+            "y": 69,
+            "article": "der",
+            "de": "Kinderwagen",
+            "en": "the pram"
+          },
+          {
+            "id": "strasse-hochhaus",
+            "x": 60,
+            "y": 10,
+            "article": "das",
+            "de": "Hochhaus",
+            "en": "the tower block"
+          },
+          {
+            "id": "strasse-schild",
+            "x": 21,
+            "y": 57,
+            "article": "das",
+            "de": "Verkehrsschild",
+            "en": "the road sign"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man eine breite Straße in Berlin.",
+            "en": "In the picture you can see a wide street in Berlin."
+          },
+          {
+            "de": "In der Mitte fährt eine gelbe Straßenbahn, rechts kommt ein Doppeldeckerbus.",
+            "en": "In the middle a yellow tram is going by, and on the right a double-decker bus is coming."
+          },
+          {
+            "de": "Vorne stehen viele Fahrräder und ein paar E-Roller.",
+            "en": "At the front there are lots of bicycles and a few e-scooters."
+          },
+          {
+            "de": "Werner arbeitete viele Jahre als Busfahrer.",
+            "en": "Werner worked as a bus driver for many years."
+          },
+          {
+            "de": "Jeden Morgen wartete er an der Haltestelle auf die Leute.",
+            "en": "Every morning he waited at the stop for the people."
+          },
+          {
+            "de": "In den Pausen fotografierte er die Straßen und die Menschen.",
+            "en": "In his breaks he photographed the streets and the people."
+          }
+        ]
+      },
+      "tip": "Regular verbs add -te: arbeitete, wartete (with an extra e after t and d), fotografierte."
+    },
+    {
+      "id": "a2-25.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-25.mistake.1",
+          "when": "26 December, Frau Schulz's living room",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-25.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Und wie lange wohnte Sie bei Ihren Eltern?",
+            "en": "And how long did you live with your parents?"
+          },
+          "reply": {
+            "id": "a2-25.mistake.1.reply",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Wie lange wohnten Sie, meinen Sie?",
+            "en": "How long did you live, you mean?"
+          },
+          "fix": "Formal Sie and plural sie take -ten: Sie wohnten."
+        },
+        {
+          "id": "a2-25.mistake.2",
+          "when": "27 December, the WG kitchen",
+          "setup": "Priya texts Jonas from the shop.",
+          "said": {
+            "id": "a2-25.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich kaufte gerade Milch. Brauchst du noch etwas?",
+            "en": "I just bought milk. Do you need anything else?"
+          },
+          "reply": {
+            "id": "a2-25.mistake.2.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Haha, du klingst wie ein Roman. Ich habe Milch gekauft, bitte!",
+            "en": "Haha, you sound like a novel. Ich habe Milch gekauft, please!"
+          },
+          "fix": "In chat and speech, use the Perfekt: Ich habe Milch gekauft. The Präteritum is for writing and stories."
+        },
+        {
+          "id": "a2-25.mistake.3",
+          "when": "28 December, Priya's CV",
+          "setup": "Priya updates her CV in German.",
+          "said": {
+            "id": "a2-25.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Von 2019 bis 2023 arbeitte ich als Softwaretesterin in Pune.",
+            "en": "From 2019 to 2023 I worked as a software tester in Pune."
+          },
+          "reply": {
+            "id": "a2-25.mistake.3.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Arbeitete, mit e in der Mitte. Sonst sehr professionell!",
+            "en": "Arbeitete, with an e in the middle. Otherwise very professional!"
+          },
+          "fix": "After t or d, add an extra e: arbeitete, wartete, redete."
+        }
+      ]
+    },
+    {
+      "id": "a2-25.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Germany has two Christmas Days. 25 December is the erster Weihnachtsfeiertag and 26 December the zweiter Weihnachtsfeiertag, and both are public holidays everywhere. Christmas Eve is not an official holiday, but shops close early, usually by 2 pm, and many people stop work by lunchtime. That's why many Germans do their last Christmas shopping in a slight panic on the morning of the 24th."
+    },
+    {
+      "id": "a2-25.s.quiz",
+      "type": "quiz",
+      "title": "Check the Präteritum",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-25.q1",
+          "q": "Früher ___ Frau Schulz bei ihren Eltern. (wohnen)",
+          "options": [
+            "wohnte",
+            "wohnten"
+          ],
+          "answer": 0,
+          "why": "wohnte",
+          "explain": "Stem + te, and er, sie, es has no extra ending.",
+          "whyNot": [
+            "",
+            "-ten is for wir, sie, Sie."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-25.q2",
+          "q": "Es ___ den ganzen Tag. (regnen)",
+          "options": [
+            "regnete",
+            "regnte"
+          ],
+          "answer": 0,
+          "why": "regnete",
+          "explain": "The stem ends in a consonant + n, so add an extra e.",
+          "whyNot": [
+            "",
+            "Unpronounceable without the extra e."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-25.q3",
+          "q": "Make a sentence in the Präteritum: wir / damals viel / arbeiten",
+          "accept": [
+            "Wir arbeiteten damals viel.",
+            "Damals arbeiteten wir viel."
+          ],
+          "why": "Wir arbeiteten damals viel.",
+          "explain": "Extra e after t, plural ending -ten."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-25.q4",
+          "q": "Correct the mistake: Wie lange wohnte ihr in Hamburg?",
+          "accept": [
+            "Wie lange wohntet ihr in Hamburg?"
+          ],
+          "why": "Wie lange wohntet ihr in Hamburg?",
+          "explain": "The ihr ending is -tet."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-25.q5",
+          "q": "Put into the Präteritum: Ich räume die Küche auf.",
+          "accept": [
+            "Ich räumte die Küche auf."
+          ],
+          "why": "Ich räumte die Küche auf.",
+          "explain": "The separable prefix auf goes to the end, like in the present."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-25.q6",
+          "q": "Which is more natural in a chat message to Jonas?",
+          "options": [
+            "Ich habe gestern Milch gekauft.",
+            "Ich kaufte gestern Milch."
+          ],
+          "answer": 0,
+          "why": "Ich habe gestern Milch gekauft.",
+          "explain": "In chat and speech, Germans use the Perfekt for almost every verb.",
+          "whyNot": [
+            "",
+            "Correct, but it sounds like a book."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-25.q7",
+          "q": "Change into the Präteritum: Er hat 30 Jahre als Busfahrer gearbeitet.",
+          "accept": [
+            "Er arbeitete 30 Jahre als Busfahrer."
+          ],
+          "why": "Er arbeitete 30 Jahre als Busfahrer.",
+          "explain": "arbeiten needs the extra e."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-25.q8",
+          "q": "How long did you live there? (Sie)",
+          "options": [
+            "Wie lange wohnten Sie dort?",
+            "Wie lange wohnte Sie dort?"
+          ],
+          "answer": 0,
+          "why": "Wie lange wohnten Sie dort?",
+          "explain": "Formal Sie takes the plural form.",
+          "whyNot": [
+            "",
+            "wohnte is for ich and er, sie, es."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Start with two forms only: ich wohnte and ich arbeitete. Say five true sentences about your past with them: Ich wohnte in ..., ich arbeitete bei ... Then come back to the table.",
+      "revisit": "a2-25.s.forms"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 2 or 7? Revisit the extra e. Missed 4 or 8? Look at the table again, especially ihr and Sie. Missed 5? Separable prefixes go to the end. Missed 6? Reread Präteritum or Perfekt.",
+      "revisit": "a2-25.s.think"
+    },
+    {
+      "min": 7,
+      "text": "Brilliant. You can now read a German news article or biography without tripping over the past tense."
+    }
+  ],
+  "task": {
+    "text": "Open a German news site or app and read one short article. Find every verb with -te after the stem and work out the infinitive. Then write two lines of your own CV in German: Von ... bis ... arbeitete ich als ... bei ...",
+    "checklist": [
+      "One short German article read",
+      "Every -te verb found, with its infinitive",
+      "Two CV lines in the Präteritum"
+    ]
+  }
+}

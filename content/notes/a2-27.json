@@ -1,0 +1,28 @@
+{
+  "key": "a2-27",
+  "lessonId": "a2-27",
+  "title": "als, wenn or wann",
+  "topic": "Word order",
+  "tags": ["als", "wenn", "wann", "when", "Nebensatz", "past"],
+  "rule": "A question: wann. Once in the past (a moment or a period of life): als. Again and again, now or the future: wenn. als and wenn send the verb to the end.",
+  "body": "| German | When | Example |\n| --- | --- | --- |\n| **als** | once in the past | Als ich in Berlin **ankam**, war es warm. |\n| **wenn** | again and again; now; future | Immer wenn ich nervös **war**, ... / Wenn du **kommst**, koche ich. |\n| **wann** | questions | Wann bist du angekommen? Ich weiß nicht, wann er kommt. |\n\n- *Einmal ist als, immer ist wenn.*\n- A period of life counts as once: *Als ich ein Kind war, ...*\n- **Verb, comma, verb**: *Als ich klein war, **war** ich schüchtern.*\n- *Guten Rutsch!* until 31 December; *Frohes neues Jahr!* from 1 January.",
+  "examples": [
+    {
+      "german": "Als ich ankam, habe ich fast nichts verstanden.",
+      "english": "When I arrived, I understood almost nothing."
+    },
+    {
+      "german": "Immer wenn jemand Zigaretten wollte, habe ich die falsche Marke gegeben.",
+      "english": "Every time someone wanted cigarettes, I gave them the wrong brand."
+    },
+    {
+      "german": "Wann hast du gemerkt, dass du gut bist?",
+      "english": "When did you notice that you were good at it?"
+    },
+    {
+      "german": "Wenn ich morgen Zeit habe, rufe ich dich an.",
+      "english": "When I have time tomorrow, I'll call you."
+    }
+  ],
+  "exceptions": "Never als for the present or future, and never immer als. Never als or wenn in a question. als also means than (größer als) and as (als Kind)."
+}

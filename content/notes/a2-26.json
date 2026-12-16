@@ -1,0 +1,34 @@
+{
+  "key": "a2-26",
+  "lessonId": "a2-26",
+  "title": "Präteritum of strong and mixed verbs: ging, kam, dachte",
+  "topic": "Verbs",
+  "tags": [
+    "Präteritum",
+    "simple past",
+    "strong verbs",
+    "irregular verbs",
+    "Märchen"
+  ],
+  "rule": "Strong verbs change the vowel and add no -te; ich and er have no ending: ging, kam, sah. Mixed verbs change the vowel and add -te: dachte, brachte, wusste, kannte.",
+  "body": "| Change | Präteritum |\n| --- | --- |\n| ei → ie | blieb, schrieb |\n| ie → o | flog, verlor |\n| i → a | fand, trank, sang |\n| e → a | sah, gab, sprach, nahm |\n| a → u | fuhr, trug |\n| → ie, i | schlief, lief, rief, hieß |\n| loners | ging, stand, saß, kam, war |\n\n- **Endings**: ich ging, du gingst, er ging, wir gingen, ihr gingt, sie gingen.\n- **Mixed**: *bringen → brachte, denken → dachte, wissen → wusste, kennen → kannte*.\n- **In speech** people use *war, hatte, es gab, ich wusste, ich dachte, ich fand*; the Perfekt for the rest.\n- **Fairy tales**: *Es war einmal ... Eines Tages ... Und wenn sie nicht gestorben sind, dann leben sie noch heute.*",
+  "examples": [
+    {
+      "german": "Eines Tages nahm sie zwei Koffer und flog nach Berlin.",
+      "english": "One day she took two suitcases and flew to Berlin."
+    },
+    {
+      "german": "Sie ging auf eine Party und trank zu viel Sekt.",
+      "english": "She went to a party and drank too much sparkling wine."
+    },
+    {
+      "german": "Sie brachte allen Nachbarn Süßigkeiten.",
+      "english": "She brought all the neighbours sweets."
+    },
+    {
+      "german": "Ich dachte, du kommst später.",
+      "english": "I thought you were coming later."
+    }
+  ],
+  "exceptions": "Never gehte or trinkte: if the Perfekt is irregular (gegangen), expect an irregular Präteritum. No ending for ich and er: ich kam. wusste for facts, kannte for people and places."
+}

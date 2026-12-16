@@ -1,0 +1,28 @@
+{
+  "key": "a2-25",
+  "lessonId": "a2-25",
+  "title": "Präteritum of regular verbs: wohnte, arbeitete",
+  "topic": "Verbs",
+  "tags": ["Präteritum", "simple past", "regular verbs", "Perfekt", "damals"],
+  "rule": "Stem + te + ending: wohnte, wohnten. Add an extra e after t, d or a consonant + n: arbeitete, regnete. Use it for writing and stories; in speech, use the Perfekt.",
+  "body": "| | wohnen | arbeiten |\n| --- | --- | --- |\n| ich | wohnte | arbeitete |\n| du | wohntest | arbeitetest |\n| er, sie, es | wohnte | arbeitete |\n| wir | wohnten | arbeiteten |\n| ihr | wohntet | arbeitetet |\n| sie, Sie | wohnten | arbeiteten |\n\n- **Separable** verbs split: *Ich lernte ihn im Bus **kennen**.*\n- *be-, er-, ver-* and *-ieren*: *besuchte, erzählte, fotografierte*.\n\n| Präteritum | Perfekt |\n| --- | --- |\n| books, news, CVs, biographies | talking, chat messages, most emails |\n| always: *war, hatte*, modals, *es gab* | almost everything else in speech |",
+  "examples": [
+    {
+      "german": "Damals wohnte ich noch bei meinen Eltern.",
+      "english": "Back then I was still living with my parents."
+    },
+    {
+      "german": "Wir feierten im Garten, und es regnete den ganzen Tag.",
+      "english": "We celebrated in the garden, and it rained all day."
+    },
+    {
+      "german": "Ich lernte ihn im Bus kennen.",
+      "english": "I met him on the bus."
+    },
+    {
+      "german": "Von 2019 bis 2023 arbeitete ich als Softwaretesterin.",
+      "english": "From 2019 to 2023 I worked as a software tester."
+    }
+  ],
+  "exceptions": "Formal Sie takes -ten: Sie wohnten. ich and er are the same (no -t for er). In a chat, Ich habe Milch gekauft sounds natural; Ich kaufte Milch sounds like a novel."
+}

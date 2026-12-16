@@ -1,0 +1,35 @@
+{
+  "key": "a2-28",
+  "lessonId": "a2-28",
+  "title": "Talking about your childhood: the spoken-past mix",
+  "topic": "Verbs",
+  "tags": [
+    "childhood",
+    "Kindheit",
+    "Perfekt",
+    "Präteritum",
+    "word order",
+    "exam writing"
+  ],
+  "rule": "In speech: war, hatte, es gab and modals in the short past; the Perfekt for every other verb. A time phrase like als Kind takes slot 1, so the verb comes next.",
+  "body": "| Verb | Spoken past | Example |\n| --- | --- | --- |\n| sein, haben | short past | Ich **war** schüchtern. Ich **hatte** eine Brille. |\n| modals | short past | Ich **durfte** nie lange aufbleiben. |\n| es gibt | short past | Damals **gab** es kein Internet. |\n| everything else | Perfekt | Ich **habe** viel **gelesen**. |\n\n- **Slot 1, then the verb**: *Als Kind **war** ich ... Mit zehn **wollte** ich ...*\n- **Used to**: *früher* or *immer* with the normal past: *Früher habe ich Klavier gespielt.*\n- **Dream jobs, no article**: *Ich wollte Astronautin werden.*\n- *aufwachsen* takes *sein*: *Ich bin in Pune aufgewachsen.*\n\n**For the exam**\n\nSchreiben Teil 2 often asks about your past. Answer every point, start sentences with a time phrase (*Als Kind, Mit zehn, Früher*) and put the verb straight after it.",
+  "examples": [
+    {
+      "german": "Als Kind war ich sehr neugierig.",
+      "english": "As a child I was very curious."
+    },
+    {
+      "german": "Mit zehn wollte ich Astronautin werden.",
+      "english": "At ten I wanted to become an astronaut."
+    },
+    {
+      "german": "Früher haben wir immer im Regen Fußball gespielt.",
+      "english": "We always used to play football in the rain."
+    },
+    {
+      "german": "Wo sind Sie aufgewachsen?",
+      "english": "Where did you grow up?"
+    }
+  ],
+  "exceptions": "Never Als Kind ich war: the verb comes second. Ich spielte is correct but sounds like a book in conversation. damals points to one time already mentioned; früher is general."
+}

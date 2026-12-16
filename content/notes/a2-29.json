@@ -1,0 +1,35 @@
+{
+  "key": "a2-29",
+  "lessonId": "a2-29",
+  "title": "Pros, cons and your opinion: sauberer, einerseits, meiner Meinung nach",
+  "topic": "Adjectives",
+  "tags": [
+    "comparative",
+    "Vorteil",
+    "Nachteil",
+    "opinion",
+    "einerseits",
+    "mehr"
+  ],
+  "rule": "Adjectives always take -er, never mehr: sauberer, wichtiger. mehr and weniger go with nouns. einerseits, andererseits and meiner Meinung nach take slot 1, so the verb comes next.",
+  "body": "| Step | Phrase |\n| --- | --- |\n| Pro | Ein Vorteil ist, dass die Mieten billiger **sind**. |\n| Con | Der Nachteil ist: Der Bus fährt nur alle zwei Stunden. |\n| Weigh up | Einerseits **ist** es schön, andererseits **ist** es mir zu still. |\n| Opinion | Meiner Meinung nach **ist** die Stadt besser. |\n\n- **Never mehr + adjective**: *sauberer, schöner, interessanter, teurer*.\n- **mehr / weniger + noun**: *mehr Jobs, weniger Lärm*.\n- **als** for than, **wie** for as: *ruhiger als Berlin, so ruhig wie ein Friedhof*.\n- **zu** means too: *Es ist mir zu still.*\n- Disagree politely: *Ich sehe das anders.*",
+  "examples": [
+    {
+      "german": "Auf dem Land ist das Leben ruhiger als in der Stadt.",
+      "english": "Life in the country is quieter than in the city."
+    },
+    {
+      "german": "Für mich ist Familie wichtiger als Kino und Clubs.",
+      "english": "For me, family is more important than cinemas and clubs."
+    },
+    {
+      "german": "Einerseits ist es hier wunderschön, andererseits ist es mir ein bisschen zu still.",
+      "english": "On the one hand it's beautiful here, on the other it's a bit too quiet for me."
+    },
+    {
+      "german": "Meiner Meinung nach ist die Stadt besser zum Arbeiten.",
+      "english": "In my opinion the city is better for working."
+    }
+  ],
+  "exceptions": "Irregular: gut, besser; viel, mehr; gern, lieber; groß, größer. teuer drops its e: teurer. Ute's Swabian (des, i, ned) is for understanding, not copying."
+}

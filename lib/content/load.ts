@@ -180,7 +180,7 @@ const lessons = new Map<string, Lesson>();
 
 /**
  * A level is open when its course is published. In development and tests every level is open, so an unpublished course
- * (A2 until its Module 1 is converted) can be checked in /dev/lessons without learners seeing it in production.
+ * (a new level until its first module is converted) can be checked in /dev/lessons without learners seeing it in production.
  */
 export function isLevelOpen(level: LevelId): boolean {
   return LEVELS[level].course.published || process.env.NODE_ENV !== "production";

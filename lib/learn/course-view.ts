@@ -73,7 +73,9 @@ export function buildCourseView(course: Course, getLesson: (id: string) => Lesso
     return null;
   };
 
-  const modules: ModuleView[] = path.modules.map((entry) => ({
+  // A module with no lessons yet (a level still being built, like A2 while its later modules are written) is left off the
+  // map, so the course grows as modules land and a learner who finishes the last ready module is not shown an empty one.
+  const modules: ModuleView[] = path.modules.filter((entry) => entry.lessons.length > 0).map((entry) => ({
     id: entry.module.id,
     number: entry.number,
     title: entry.module.title,

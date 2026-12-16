@@ -123,4 +123,14 @@ describe("the course view", () => {
     expect(view.nextLessonId).toBe("a1-02");
     expect(view.completed).toBe(1);
   });
+
+  it("leaves out modules with no lessons yet, so a level being built shows only its ready modules", () => {
+    const a2 = getCourse("a2");
+    const ready = a2.modules.filter((m) => m.lessonIds.length > 0);
+    expect(ready.length).toBeLessThan(a2.modules.length); // A2 is still being built
+    const view = buildCourseView(a2, getLesson, [], "priya");
+    expect(view.modules.map((m) => m.id)).toEqual(ready.map((m) => m.id));
+    expect(view.modules.every((m) => m.lessons.length > 0)).toBe(true);
+    expect(view.modules[0].number).toBe(1);
+  });
 });

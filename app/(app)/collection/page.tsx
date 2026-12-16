@@ -13,9 +13,12 @@ import { getSavedWords } from "@/lib/words/saved-words";
 
 export const metadata = { title: "Collection" };
 
-/** The modules and lessons of every open level for the Words and Notes filters, from course.json and the lesson files. */
+/**
+ * The modules and lessons of every open level for the Words and Notes filters, from course.json and the lesson files.
+ * Modules with no lessons yet are left out, as on Learn, so the filter never offers an empty module.
+ */
 function courseIndex(): CourseIndex {
-  return getOpenLevels().flatMap((level) => getCourse(level).modules.map((module, index) => ({
+  return getOpenLevels().flatMap((level) => getCourse(level).modules.flatMap((module, index) => module.lessonIds.length === 0 ? [] : [{
     id: module.id,
     level,
     number: index + 1,
@@ -25,7 +28,7 @@ function courseIndex(): CourseIndex {
       const lesson = getLesson(id);
       return lesson ? [{ key: id, number: lesson.number, title: lesson.title }] : [];
     }),
-  })));
+  }]));
 }
 
 const VIEWS = [

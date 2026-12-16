@@ -45,7 +45,7 @@ export function CourseView({ course, level, levels }: { course: CourseViewData; 
               {course.completed} of {course.total} done
             </span>
             <span className="hidden md:inline">
-              {course.modules.length} modules · {course.total} lessons · {course.completed} done
+              {course.modules.length} {course.modules.length === 1 ? "module" : "modules"} · {course.total} lessons · {course.completed} done
             </span>
           </span>
           <div

@@ -59,15 +59,27 @@ describe("loading by level", () => {
   });
 });
 
-describe("unpublished levels", () => {
-  it("hides an unpublished course in production only", () => {
-    expect(getCourse("a2").published).toBe(false);
-    expect(isLevelOpen("a2")).toBe(true); // tests and development see it
+describe("published levels", () => {
+  it("opens A1 and A2 to learners in production", () => {
     vi.stubEnv("NODE_ENV", "production");
-    expect(isLevelOpen("a2")).toBe(false);
-    expect(isLevelOpen("a1")).toBe(true);
-    expect(getOpenLevels()).toEqual(["a1"]);
-    expect(getLesson("a1-01")?.id).toBe("a1-01");
+    expect(getCourse("a2").published).toBe(true);
+    expect(getOpenLevels()).toEqual(["a1", "a2"]);
+  });
+
+  it("hides an unpublished course in production only", () => {
+    // A future level starts unpublished; A2 stands in for one here by switching its flag off for this test.
+    const a2 = getCourse("a2");
+    a2.published = false;
+    try {
+      expect(isLevelOpen("a2")).toBe(true); // tests and development see it
+      vi.stubEnv("NODE_ENV", "production");
+      expect(isLevelOpen("a2")).toBe(false);
+      expect(isLevelOpen("a1")).toBe(true);
+      expect(getOpenLevels()).toEqual(["a1"]);
+      expect(getLesson("a1-01")?.id).toBe("a1-01");
+    } finally {
+      a2.published = true;
+    }
   });
 });
 

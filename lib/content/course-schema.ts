@@ -38,7 +38,7 @@ export const Course = z.object({
   level: z.string(), // "A1"
   levelName: z.string(), // "Beginner": shown with the level in the pill and the level menu
   // A course that is not published is hidden from learners in production (no menu row, no lesson pages); in development
-  // it shows so its lessons can be checked. A2 stays unpublished until its Module 1 is converted.
+  // it shows so its lessons can be checked. A new level stays unpublished until its first module is converted.
   published: z.boolean().default(true),
   title: z.string(),
   modules: z.array(CourseModule).min(1),

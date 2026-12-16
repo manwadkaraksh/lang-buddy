@@ -133,6 +133,128 @@
       "matches": ["umlaut", "umlauts"],
       "meaning": "The two dots on ä, ö and ü. They change the sound, and often the word.",
       "example": { "de": "schon, schön", "en": "already, nice" }
+    },
+    {
+      "id": "indirectobject",
+      "label": "Indirect object",
+      "matches": ["indirect object", "indirect objects"],
+      "meaning": "The person who receives something or gets something done for them. In German it is in the dative.",
+      "example": { "de": "Ich gebe meiner Mutter Blumen.", "en": "I give my mother (indirect object) flowers." }
+    },
+    {
+      "id": "adjective",
+      "label": "Adjective",
+      "matches": ["adjective", "adjectives"],
+      "meaning": "A word that describes a noun: big, new, blue. In front of a noun it takes an ending in German; after sein it does not.",
+      "example": { "de": "ein großer Tisch, der Tisch ist groß", "en": "a big table, the table is big" }
+    },
+    {
+      "id": "adverb",
+      "label": "Adverb",
+      "matches": ["adverb", "adverbs"],
+      "meaning": "A word that says how, when or where something happens: gern, oft, heute, dort. It never takes an ending.",
+      "example": { "de": "Ich koche gern.", "en": "I like cooking." }
+    },
+    {
+      "id": "conjunction",
+      "label": "Conjunction",
+      "matches": ["conjunction", "conjunctions"],
+      "meaning": "A word that joins two parts of a sentence: und, aber, weil, dass. Some send the verb to the end, others don't.",
+      "example": { "de": "Ich bleibe zu Hause, weil ich müde bin.", "en": "I'm staying at home because I'm tired." }
+    },
+    {
+      "id": "mainclause",
+      "label": "Main clause",
+      "matches": ["main clause", "main clauses"],
+      "meaning": "A part of a sentence that can stand alone. The conjugated verb is in second place.",
+      "example": { "de": "Ich helfe dir, wenn ich Zeit habe.", "en": "I'll help you (main clause) if I have time." }
+    },
+    {
+      "id": "sideclause",
+      "label": "Side clause",
+      "matches": ["side clause", "side clauses", "subordinate clause", "subordinate clauses", "Nebensatz"],
+      "meaning": "A part of a sentence that cannot stand alone. It starts with a word like dass, weil or wenn, and its conjugated verb goes to the end.",
+      "example": { "de": "..., weil ich müde bin.", "en": "..., because I'm tired (side clause)." }
+    },
+    {
+      "id": "genitive",
+      "label": "Genitive",
+      "matches": ["genitive"],
+      "meaning": "The case that shows whose something is: des Kollegen, der Freundin. In speech, von + dative is more common.",
+      "example": { "de": "der Laptop meines Kollegen", "en": "my colleague's laptop" }
+    },
+    {
+      "id": "relativeclause",
+      "label": "Relative clause",
+      "matches": ["relative clause", "relative clauses"],
+      "meaning": "A side clause that describes a noun, like English who or which. It starts with der, die or das, and the verb goes to the end.",
+      "example": { "de": "der Mann, der Glühwein verkauft", "en": "the man who sells mulled wine" }
+    },
+    {
+      "id": "relativepronoun",
+      "label": "Relative pronoun",
+      "matches": ["relative pronoun", "relative pronouns"],
+      "meaning": "The der, die or das that starts a relative clause. Its gender comes from the noun; its case comes from its job in the clause.",
+      "example": { "de": "die Tasse, die ich gekauft habe", "en": "the mug that I bought" }
+    },
+    {
+      "id": "praeteritum",
+      "label": "Präteritum",
+      "caseSensitive": true,
+      "matches": ["Präteritum"],
+      "meaning": "The simple past (ich war, ich ging). Used for sein, haben and modal verbs in speech, and for stories and written texts.",
+      "example": { "de": "Als Kind war ich oft im Garten.", "en": "As a child I was often in the garden." }
+    },
+    {
+      "id": "plusquamperfekt",
+      "label": "Plusquamperfekt",
+      "caseSensitive": true,
+      "matches": ["Plusquamperfekt"],
+      "meaning": "The past before the past (had done): hatte or war plus the past participle.",
+      "example": { "de": "Der Zug war schon abgefahren.", "en": "The train had already left." }
+    },
+    {
+      "id": "passive",
+      "label": "Passive",
+      "matches": ["passive"],
+      "meaning": "A sentence about what is done, not who does it: werden plus the past participle.",
+      "example": { "de": "Die Fenster werden repariert.", "en": "The windows are being repaired." }
+    },
+    {
+      "id": "konjunktiv",
+      "label": "Konjunktiv II",
+      "caseSensitive": true,
+      "matches": ["Konjunktiv II"],
+      "meaning": "The verb form for wishes, polite requests and things that aren't real: würde, hätte, wäre, könnte.",
+      "example": { "de": "Könnten Sie mir helfen?", "en": "Could you help me?" }
+    },
+    {
+      "id": "comparative",
+      "label": "Comparative",
+      "matches": ["comparative", "comparatives"],
+      "meaning": "The form that compares two things: -er plus als (bigger than).",
+      "example": { "de": "Berlin ist größer als Pune.", "en": "Berlin is bigger than Pune." }
+    },
+    {
+      "id": "superlative",
+      "label": "Superlative",
+      "matches": ["superlative", "superlatives"],
+      "meaning": "The form for the most: am größten, der größte.",
+      "example": { "de": "Das ist der beste Döner.", "en": "That's the best doner." }
+    },
+    {
+      "id": "twowayprep",
+      "label": "Two-way preposition",
+      "matches": ["two-way preposition", "two-way prepositions"],
+      "meaning": "A preposition like in, an or auf that takes the dative for where? and the accusative for where to?",
+      "example": { "de": "Ich lege es auf den Tisch. Es liegt auf dem Tisch.", "en": "I put it on the table. It's on the table." }
+    },
+    {
+      "id": "indirectquestion",
+      "label": "Indirect question",
+      "matches": ["indirect question", "indirect questions"],
+      "meaning": "A question inside a sentence: Können Sie mir sagen, ob ...? It is a side clause, so the verb goes to the end.",
+      "example": { "de": "Wissen Sie, wann der Arzt kommt?", "en": "Do you know when the doctor is coming?" }
     }
   ]
 }

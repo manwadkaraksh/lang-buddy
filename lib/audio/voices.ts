@@ -23,7 +23,8 @@ export const CAST_VOICES: Record<string, string> = {
   lena: "de-DE-AmalaNeural",
   sophie: "de-DE-SeraphinaMultilingualNeural",
   // The A2 Module 1 cast (PRD 8.17). Native German voices, so the course always models correct pronunciation; Amma, who is
-  // only learning German, has a multilingual voice that speaks it with a light foreign accent. To be approved by ear.
+  // only learning German, has a multilingual voice that speaks it with a light foreign accent. Approved by ear (2026-12-16).
+  // Priya stays native German: no Indian Azure voice supports German, so an accent would mispronounce words (PRD 8.17).
   priya: "de-DE-KlarissaNeural",
   brandt: "de-DE-KlausNeural",
   carlos: "de-DE-KasperNeural",

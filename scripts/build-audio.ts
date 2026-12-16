@@ -28,10 +28,14 @@ if (missing.length > 0) {
 }
 
 const root = process.cwd();
-const lessonFolder = join(root, "content", "a1", "lessons");
-const lessons = readdirSync(lessonFolder)
-  .filter((name) => name.endsWith(".json"))
-  .map((name) => Lesson.parse(JSON.parse(readFileSync(join(lessonFolder, name), "utf-8"))));
+// Every level's lessons (content/a1, content/a2, ...), found by folder name as in scripts/seed-notes.ts.
+const levels = readdirSync(join(root, "content")).filter((name) => /^[a-z]\d$/.test(name));
+const lessons = levels.flatMap((level) => {
+  const lessonFolder = join(root, "content", level, "lessons");
+  return readdirSync(lessonFolder)
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => Lesson.parse(JSON.parse(readFileSync(join(lessonFolder, name), "utf-8"))));
+});
 const noteFolder = join(root, "content", "notes");
 const noteExamples = readdirSync(noteFolder)
   .filter((name) => name.endsWith(".json"))

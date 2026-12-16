@@ -241,6 +241,72 @@
       "source": "https://commons.wikimedia.org/wiki/File:Horchheim_Jeschek_Eingang.jpg",
       "licence": "CC BY-SA 4.0",
       "site": "Wikimedia Commons"
+    },
+    {
+      "id": "market-stalls",
+      "file": "/learn/photos/market-stalls.webp",
+      "alt": "Wooden Christmas market stalls in the evening. Their pointed roofs are covered with fir garlands and strings of warm lights, and stars hang in the gables. Chalkboard signs offer fruit punch without alcohol and white mulled wine. A wooden reindeer stands on one roof.",
+      "width": 1200,
+      "height": 800,
+      "author": "Dietmar Rabich",
+      "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Klemensstra%C3%9Fe,_Weihnachtsmarkt_--_2022_--_5141.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "presents-stack",
+      "file": "/learn/photos/presents-stack.webp",
+      "alt": "A pile of wrapped Christmas presents in a living room: boxes in red, green and purple paper with flowers, a gold present with a ribbon, and a long parcel in brown paper. Behind them stand a lit Christmas tree, a bookshelf and a round paper lamp.",
+      "width": 1200,
+      "height": 900,
+      "author": "Trogain",
+      "source": "https://commons.wikimedia.org/wiki/File:Christmas_presents_and_a_tree.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "gaststube",
+      "file": "/learn/photos/gaststube.webp",
+      "alt": "The dining room of a traditional German inn. Wooden tables with pink tablecloths, folded napkins and small flowers stand on a wooden floor. Carved wooden chairs, lanterns hanging from the ceiling, a wooden pillar, and plates and a clock on the white walls.",
+      "width": 1200,
+      "height": 866,
+      "author": "GerhardSchuhmacher",
+      "source": "https://commons.wikimedia.org/wiki/File:AR_Gaststube_Adler_2019.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "christmas-biscuits",
+      "file": "/learn/photos/christmas-biscuits.webp",
+      "alt": "A plate full of homemade Christmas biscuits on a dark table: stars, crescents, chocolate biscuits and biscuits with almonds. Behind them stand an orange amaryllis flower in a vase, a bowl of chocolate, a slice of Stollen, cups and a mandarin.",
+      "width": 1200,
+      "height": 900,
+      "author": "Gerda Arendt",
+      "source": "https://commons.wikimedia.org/wiki/File:Amaryllis_and_Christmas_cookies,_Ehrenbach.jpg",
+      "licence": "CC0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "potluck-buffet",
+      "file": "/learn/photos/potluck-buffet.webp",
+      "alt": "A long buffet table covered with dishes that guests brought: bread, pretzels, cheese cubes on sticks, olives, vegetable sticks, sandwiches, small cakes, brownies and dips, with paper napkins between the plates.",
+      "width": 1200,
+      "height": 820,
+      "author": "Marc-Lautenbacher",
+      "source": "https://commons.wikimedia.org/wiki/File:Potluck_Deutschland.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "presents-under-tree",
+      "file": "/learn/photos/presents-under-tree.webp",
+      "alt": "Presents wrapped in red and white checked paper with ribbons lie on a wooden floor under a Christmas tree. The tree has coloured lights, purple and red baubles, straw stars and a small bell.",
+      "width": 1200,
+      "height": 630,
+      "author": "Chris Olszewski",
+      "source": "https://commons.wikimedia.org/wiki/File:Christmas_presents_under_Christmas_tree_in_a_private_house_in_Brisbane,_2019.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "key": "a2-19",
+  "lessonId": "a2-19",
+  "title": "Relative clauses: den, die, das (accusative)",
+  "topic": "Word order",
+  "tags": [
+    "Relativsatz",
+    "relative clause",
+    "accusative",
+    "den",
+    "für den",
+    "exam writing"
+  ],
+  "rule": "When the noun is the object in the relative clause, masculine der becomes den: der Schal, den ich gekauft habe. die, das and die don't change.",
+  "body": "| | Masc. | Fem. | Neut. | Plural |\n| --- | --- | --- | --- | --- |\n| Subject | der | die | das | die |\n| **Object** | **den** | die | das | die |\n\n- **The test**: build the mini sentence. *Ich habe **den** Schal gekauft* → *der Schal, **den** ich gekauft habe*.\n- A second subject right after the pronoun (*ich, du, Carlos*) means the pronoun is the object.\n- **Never drop the pronoun**: *das Buch, **das** ich gekauft habe* (English: the book I bought).\n- **Preposition first**: *der Kollege, **für den** ich das Geschenk kaufe*.\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **message** of **20 to 30 words** recommending something: *Ich habe eine Serie gesehen, die ... Die Musik, die man dort hört, ist toll.*",
+  "examples": [
+    {
+      "german": "Das ist der Becher, den ich auf dem Weihnachtsmarkt bekommen habe.",
+      "english": "That's the mug I got at the Christmas market."
+    },
+    {
+      "german": "Das sind die Plätzchen, die Frau Schulz mir geschenkt hat.",
+      "english": "Those are the biscuits Frau Schulz gave me."
+    },
+    {
+      "german": "Der Film, den du mir empfohlen hast, war super.",
+      "english": "The film you recommended to me was great."
+    },
+    {
+      "german": "Das ist der Kollege, für den ich das Geschenk gekauft habe.",
+      "english": "That's the colleague I bought the present for."
+    }
+  ],
+  "exceptions": "Feminine, neuter and plural look the same as subject and object, so die Frau, die Jonas kennt can mean either; context decides. In the Perfekt, haben or sein goes last: den ich gekauft habe."
+}

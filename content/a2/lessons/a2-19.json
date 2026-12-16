@@ -1,0 +1,1364 @@
+{
+  "id": "a2-19",
+  "number": "19",
+  "module": "a2-m5",
+  "title": "The mug I bought (and kept)",
+  "goal": "Talk about things you bought, saw, made or recommend (the mug I bought, the film you recommended), with den, die, das in the accusative.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya and Maya explored the Christmas market.",
+    "teaser": "Lena waves her party list."
+  },
+  "words": [
+    {
+      "id": "w.becher",
+      "de": "Becher",
+      "en": "cup",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Becher"
+    },
+    {
+      "id": "w.pfand",
+      "de": "Pfand",
+      "en": "deposit (on bottles)",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.behalten",
+      "de": "behalten",
+      "en": "to keep",
+      "pos": "verb",
+      "thirdPerson": "behält"
+    },
+    {
+      "id": "w.kerze",
+      "de": "Kerze",
+      "en": "candle",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kerzen"
+    },
+    {
+      "id": "w.zimt",
+      "de": "Zimt",
+      "en": "cinnamon",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.schal",
+      "de": "Schal",
+      "en": "scarf",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schals"
+    },
+    {
+      "id": "w.tragen",
+      "de": "tragen",
+      "en": "to carry; to wear",
+      "pos": "verb",
+      "thirdPerson": "trägt"
+    },
+    {
+      "id": "w.plaetzchen",
+      "de": "Plätzchen",
+      "en": "Christmas biscuit",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Plätzchen"
+    },
+    {
+      "id": "w.schenken",
+      "de": "schenken",
+      "en": "to give as a present",
+      "pos": "verb",
+      "thirdPerson": "schenkt"
+    },
+    {
+      "id": "w.nachbarin",
+      "de": "Nachbarin",
+      "en": "neighbour (f)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Nachbarinnen"
+    },
+    {
+      "id": "w.empfehlen",
+      "de": "empfehlen",
+      "en": "to recommend",
+      "pos": "verb",
+      "thirdPerson": "empfiehlt"
+    },
+    {
+      "id": "w.langweilig",
+      "de": "langweilig",
+      "en": "boring",
+      "pos": "adj"
+    },
+    {
+      "id": "w.spannend",
+      "de": "spannend",
+      "en": "exciting, gripping",
+      "pos": "adj"
+    },
+    {
+      "id": "w.den-relativ",
+      "de": "den, die, das",
+      "en": "whom, which, that (relative pronoun as the object)",
+      "pos": "other"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-19.s.scene",
+      "type": "dialogue",
+      "title": "Show and tell with Amma",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for den: it's the only form that changes today.",
+      "moments": [
+        {
+          "id": "a2-19.scene.m1",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "Saturday morning · a video call to Pune",
+          "lines": [
+            {
+              "id": "a2-19.scene.m1.1",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Namaste, Priya! Was ist das in deiner Hand?",
+              "en": "Namaste, Priya! What's that in your hand?"
+            },
+            {
+              "id": "a2-19.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Das ist der Becher, den ich gestern auf dem Weihnachtsmarkt bekommen habe. Man bezahlt Pfand, und dann kann man ihn behalten.",
+              "en": "That's the mug I got at the Christmas market yesterday. You pay a deposit, and then you can keep it."
+            },
+            {
+              "id": "a2-19.scene.m1.3",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Ah, ein Souvenir. Und die Kerze da?",
+              "en": "Ah, a souvenir. And the candle there?"
+            },
+            {
+              "id": "a2-19.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Das ist die Kerze, die ich für Frau Schulz gekauft habe. Sie riecht nach Zimt.",
+              "en": "That's the candle I bought for Frau Schulz. It smells of cinnamon."
+            },
+            {
+              "id": "a2-19.scene.m1.5",
+              "who": "amma",
+              "mood": "confused",
+              "de": "Und das Herz? Mit Bester Chef?",
+              "en": "And the heart? With Best Boss?"
+            },
+            {
+              "id": "a2-19.scene.m1.6",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Das ist das Lebkuchenherz, das ich für Stefan gekauft habe. Für das Wichteln.",
+              "en": "That's the gingerbread heart I bought for Stefan. For Secret Santa."
+            },
+            {
+              "id": "a2-19.scene.m1.7",
+              "who": "amma",
+              "mood": "surprised",
+              "de": "Für deinen Chef? Priya!",
+              "en": "For your boss? Priya!"
+            }
+          ],
+          "collects": [
+            "w.becher",
+            "w.pfand",
+            "w.behalten",
+            "w.kerze",
+            "w.zimt",
+            "w.den-relativ"
+          ]
+        },
+        {
+          "id": "a2-19.scene.m2",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "A minute later, Jonas walks past in a Santa hat",
+          "lines": [
+            {
+              "id": "a2-19.scene.m2.1",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Jonas findet es lustig. Und das ist der Schal, der ich für dich gekauft habe!",
+              "en": "Jonas thinks it's funny. And this is the scarf I bought for you!",
+              "mistake": true
+            },
+            {
+              "id": "a2-19.scene.m2.2",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Den, Priya. Der Schal, den du gekauft hast. Moin, Frau Nair!",
+              "en": "Den, Priya. The scarf you bought. Hi, Mrs Nair!"
+            },
+            {
+              "id": "a2-19.scene.m2.3",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Moin, Jonas! Ein Schal für mich? Aber in Pune ist es warm!",
+              "en": "Hi, Jonas! A scarf for me? But it's warm in Pune!"
+            },
+            {
+              "id": "a2-19.scene.m2.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Dann ist es ein Schal, den du in Berlin trägst. Wenn du mich besuchst!",
+              "en": "Then it's a scarf you'll wear in Berlin. When you visit me!"
+            },
+            {
+              "id": "a2-19.scene.m2.5",
+              "who": "amma",
+              "mood": "neutral",
+              "de": "Und die Plätzchen?",
+              "en": "And the biscuits?"
+            },
+            {
+              "id": "a2-19.scene.m2.6",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Das sind die Plätzchen, die Frau Schulz mir geschenkt hat. Sie sind fast alle weg.",
+              "en": "Those are the biscuits Frau Schulz gave me. They're almost all gone."
+            },
+            {
+              "id": "a2-19.scene.m2.7",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Frau Schulz ist eine Nachbarin, die ich gern kennenlernen möchte.",
+              "en": "Frau Schulz is a neighbour I'd love to meet."
+            }
+          ],
+          "collects": [
+            "w.schal",
+            "w.tragen",
+            "w.plaetzchen",
+            "w.schenken",
+            "w.nachbarin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-19.s.hoeren",
+      "type": "exercise",
+      "title": "Gifts and recommendations",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Three short bits. Choose a, b or c. A tip: when you hear two relative clauses one after the other (den Film, den Jonas ... den Film, den ich ...), the second one often carries the real answer.",
+      "source": {
+        "kind": "listen",
+        "place": "Three short conversations",
+        "lines": [
+          {
+            "id": "a2-19.hoeren.1",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das ist die Kerze, die ich für Frau Schulz gekauft habe. Den Schal habe ich für Amma gekauft.",
+            "en": "That's the candle I bought for Frau Schulz. I bought the scarf for Amma."
+          },
+          {
+            "id": "a2-19.hoeren.2",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Den Film, den Jonas so toll fand? Nee, der war langweilig. Aber den Film, den ich gestern gesehen habe, musst du sehen!",
+            "en": "The film Jonas liked so much? Nah, that was boring. But the film I saw yesterday, you have to see!"
+          },
+          {
+            "id": "a2-19.hoeren.3",
+            "who": "amma",
+            "mood": "happy",
+            "de": "Priya, wenn du im Sommer kommst, bring mir doch die Plätzchen mit, die deine Nachbarin backt!",
+            "en": "Priya, when you come in the summer, bring me the biscuits your neighbour bakes!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-19.hoeren.q1",
+          "q": "What did Priya buy for Frau Schulz?",
+          "options": [
+            "a scarf",
+            "a candle",
+            "biscuits"
+          ],
+          "answer": 1,
+          "why": "die Kerze, die ich für Frau Schulz gekauft habe. The scarf is for Amma."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.hoeren.q2",
+          "q": "Which film does Maya recommend?",
+          "options": [
+            "the one she saw yesterday",
+            "the one Jonas liked",
+            "the one with the long title"
+          ],
+          "answer": 0,
+          "why": "den Film, den ich gestern gesehen habe, musst du sehen. The second relative clause carries the answer."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.hoeren.q3",
+          "q": "What does Amma want Priya to bring?",
+          "options": [
+            "the mug",
+            "the scarf",
+            "biscuits from Frau Schulz"
+          ],
+          "answer": 2,
+          "why": "die Plätzchen, die deine Nachbarin backt."
+        }
+      ]
+    },
+    {
+      "id": "a2-19.s.forms",
+      "type": "explore",
+      "title": "Only the masculine changes",
+      "intro": "In Lesson 18 the pronoun was the subject: the one doing the action. Today it's the object: the thing someone buys, sees or recommends. That's the accusative, and only the masculine changes, just like the article.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Masc.",
+          "Fem.",
+          "Neut.",
+          "Plural"
+        ],
+        "deColumns": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Subject (Lesson 18)",
+            "der",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Object (today)",
+            "den",
+            "die",
+            "das",
+            "die"
+          ]
+        ]
+      },
+      "fact": "The test: build the mini sentence with the noun. Ich habe den Schal gekauft. If the noun gets den there, the pronoun is den too: der Schal, den ich gekauft habe."
+    },
+    {
+      "id": "a2-19.s.who",
+      "type": "explore",
+      "title": "Who is doing it?",
+      "intro": "Ask who does the action in the relative clause. Tap each pair.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-19.who.der",
+            "label": "The man knows me",
+            "de": "Das ist der Mann, der mich kennt.",
+            "detail": "The man does the knowing: he's the subject. der.",
+            "listen": true
+          },
+          {
+            "id": "a2-19.who.den",
+            "label": "I know the man",
+            "de": "Das ist der Mann, den ich kenne.",
+            "detail": "I do the knowing; the man is the object. den. A giveaway: another subject (ich) comes right after the pronoun.",
+            "listen": true
+          },
+          {
+            "id": "a2-19.who.trap",
+            "label": "The die trap",
+            "de": "Das ist die Frau, die Jonas kennt.",
+            "detail": "Feminine looks the same both ways, so this could mean she knows Jonas or Jonas knows her. Context decides. With a masculine noun there's no doubt.",
+            "listen": true
+          },
+          {
+            "id": "a2-19.who.names",
+            "label": "die Frau Schulz?",
+            "de": "die Plätzchen, die Frau Schulz mir geschenkt hat",
+            "detail": "Don't read die Frau Schulz as one phrase. die is the pronoun (the biscuits), and Frau Schulz is the subject. Names don't take an article.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-19.s.order",
+      "type": "explore",
+      "title": "Pronoun, subject, the rest, verb",
+      "intro": "The pronoun comes first, but it isn't the subject, so the subject follows right after it. And German never drops the pronoun: English says the mug I bought, German needs the invisible that.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Pronoun",
+          "Subject",
+          "Middle",
+          "Verb(s)"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            ", den",
+            "ich",
+            "gestern auf dem Markt",
+            "gekauft habe"
+          ],
+          [
+            ", die",
+            "Frau Schulz",
+            "mir",
+            "geschenkt hat"
+          ],
+          [
+            ", den",
+            "du",
+            "in Berlin",
+            "trägst"
+          ],
+          [
+            ", das",
+            "wir",
+            "morgen",
+            "abholen müssen"
+          ]
+        ]
+      },
+      "fact": "In the Perfekt, haben or sein goes to the very end, after the participle: den ich gekauft habe, never den ich habe gekauft."
+    },
+    {
+      "id": "a2-19.s.prep",
+      "type": "explore",
+      "title": "für den, ohne die, gegen das",
+      "intro": "If a preposition belongs to the relative clause, it goes at the very front, before the pronoun, and it decides the case. English puts it at the end; German never does.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-19.prep.fuer",
+            "label": "the colleague I bought the present for",
+            "de": "Das ist der Kollege, für den ich das Geschenk gekauft habe.",
+            "detail": "für takes the accusative: für den.",
+            "listen": true
+          },
+          {
+            "id": "a2-19.prep.ohne",
+            "label": "a friend I'm lost without",
+            "de": "Ich habe einen Freund, ohne den ich in Berlin verloren bin.",
+            "detail": "ohne takes the accusative: ohne den.",
+            "listen": true
+          },
+          {
+            "id": "a2-19.prep.durch",
+            "label": "the street we walk through",
+            "de": "Das ist die Straße, durch die wir jeden Tag laufen.",
+            "detail": "durch takes the accusative, and die Straße is feminine: durch die.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-19.s.think",
+      "type": "walkthrough",
+      "title": "Fix: der Schal, der ich gekauft habe",
+      "goal": "This is the scarf I bought for you.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-19.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "der Schal, der ich gekauft habe",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 26,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-19.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Ich habe den Schal gekauft.",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "a",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-19.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "der Schal, den ich gekauft habe",
+                "at": [
+                  30,
+                  165
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "object: den",
+                "at": [
+                  30,
+                  203
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-19.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "die Kerze, die ich gekauft habe",
+                "at": [
+                  30,
+                  260
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "only masculine changes",
+                "at": [
+                  30,
+                  298
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-19.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "der Kollege, für den ich es kaufe",
+                "at": [
+                  30,
+                  355
+                ],
+                "size": 26,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-19.think.1",
+          "ask": "Priya said der Schal, der ich für dich gekauft habe. Why does Jonas say Den?",
+          "answer": "Priya bought the scarf. The scarf is the object, so the pronoun is den.",
+          "why": "The giveaway: another subject, ich, comes right after the pronoun. Then the pronoun is almost never der."
+        },
+        {
+          "kind": "try",
+          "id": "a2-19.think.2",
+          "prompt": "First the mini sentence. I bought the scarf:",
+          "options": [
+            "Ich habe den Schal gekauft.",
+            "Ich habe der Schal gekauft.",
+            "Der Schal hat mich gekauft."
+          ],
+          "answer": 0,
+          "explain": "The scarf is the object of kaufen: den Schal.",
+          "whyNot": [
+            "",
+            "der Schal is the subject form.",
+            "That would mean the scarf bought me."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-19.think.3",
+          "prompt": "This is the scarf I bought for you:",
+          "options": [
+            "Das ist der Schal, den ich für dich gekauft habe.",
+            "Das ist der Schal, der ich für dich gekauft habe.",
+            "Das ist der Schal, ich für dich gekauft habe."
+          ],
+          "answer": 0,
+          "explain": "Copy the article from the mini sentence: den. And habe goes to the end.",
+          "whyNot": [
+            "",
+            "ich is the subject, so the scarf is the object: den.",
+            "German never drops the pronoun."
+          ],
+          "build": "Das ist der Schal, **den** ich für dich gekauft **habe**."
+        },
+        {
+          "kind": "try",
+          "id": "a2-19.think.4",
+          "prompt": "The candle I bought smells of cinnamon:",
+          "options": [
+            "Die Kerze, die ich gekauft habe, riecht nach Zimt.",
+            "Die Kerze, den ich gekauft habe, riecht nach Zimt.",
+            "Die Kerze, die ich habe gekauft, riecht nach Zimt."
+          ],
+          "answer": 0,
+          "explain": "Feminine stays die in the accusative. habe goes after the participle, and riecht follows the second comma.",
+          "whyNot": [
+            "",
+            "den is only for masculine nouns.",
+            "habe goes to the very end, after gekauft."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-19.think.5",
+          "prompt": "That's the colleague I'm buying the present for:",
+          "options": [
+            "Das ist der Kollege, für den ich das Geschenk kaufe.",
+            "Das ist der Kollege, den ich das Geschenk kaufe für.",
+            "Das ist der Kollege, für der ich das Geschenk kaufe."
+          ],
+          "answer": 0,
+          "explain": "The preposition goes first and decides the case: für + accusative = für den.",
+          "whyNot": [
+            "",
+            "German never puts the preposition at the end.",
+            "für always takes the accusative: den."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-19.think.6",
+          "ask": "So what's the one change from Lesson 18?",
+          "answer": "When the noun is the object and masculine, der becomes den.",
+          "why": "Everything else looks exactly like Lesson 18: die, das, die."
+        }
+      ],
+      "finish": {
+        "de": "Das ist der Schal, den ich für dich gekauft habe.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-19.s.practice",
+      "type": "practice",
+      "title": "Relative clauses: accusative",
+      "rule": "Who does the action? If another subject follows the pronoun, the pronoun is the object: den for masculine, die, das, die for the rest.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-19.prac.q1",
+          "q": "Das ist der Becher, ___ ich gekauft habe.",
+          "options": [
+            "den",
+            "der",
+            "dem"
+          ],
+          "answer": 0,
+          "why": "Ich habe den Becher gekauft: den.",
+          "whyNot": [
+            "",
+            "ich is the subject, so the mug is the object.",
+            "dem is the dative (Lesson 20)."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.prac.q2",
+          "q": "Die Kerze, ___ ich für Frau Schulz gekauft habe, riecht nach Zimt.",
+          "options": [
+            "die",
+            "den",
+            "der"
+          ],
+          "answer": 0,
+          "why": "Feminine looks the same as the subject: die.",
+          "whyNot": [
+            "",
+            "den is only for masculine nouns.",
+            "der would be masculine."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.prac.q3",
+          "q": "Das ist der Mann, ___ mich kennt.",
+          "options": [
+            "der",
+            "den"
+          ],
+          "answer": 0,
+          "why": "The man knows me: he's the subject.",
+          "whyNot": [
+            "",
+            "No other subject: the man does the knowing, so der."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-19.prac.q4",
+          "q": "Make one sentence, starting with Der Film: Der Film ist super. Du hast mir den Film empfohlen.",
+          "accept": [
+            "Der Film, den du mir empfohlen hast, ist super."
+          ],
+          "why": "Der Film, den du mir empfohlen hast, ist super."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-19.prac.q5",
+          "q": "Correct the mistake: Das ist der Schal, der ich für dich gekauft habe.",
+          "accept": [
+            "Das ist der Schal, den ich für dich gekauft habe."
+          ],
+          "why": "Das ist der Schal, den ich für dich gekauft habe."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.prac.q6",
+          "q": "Das ist der Kollege, für ___ ich das Geschenk kaufe.",
+          "options": [
+            "den",
+            "dem",
+            "der"
+          ],
+          "answer": 0,
+          "why": "für takes the accusative, and der Kollege is masculine.",
+          "whyNot": [
+            "",
+            "für never takes the dative.",
+            "After für, masculine is den."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-19.prac.q7",
+          "q": "Put in order: Did you get the email I sent you?",
+          "tokens": [
+            "die ich dir geschickt habe?",
+            "Hast du die Mail bekommen,"
+          ],
+          "answer": [
+            1,
+            0
+          ],
+          "why": "Hast du die Mail bekommen, die ich dir geschickt habe?"
+        }
+      ]
+    },
+    {
+      "id": "a2-19.s.cards",
+      "type": "flipCards",
+      "title": "Recommending",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-19.card.1",
+          "de": "Guck mal, das ist der Becher, den ich gekauft habe.",
+          "back": "Show something."
+        },
+        {
+          "id": "a2-19.card.2",
+          "de": "Das ist ein Film, den ich wirklich empfehlen kann.",
+          "back": "Recommend something."
+        },
+        {
+          "id": "a2-19.card.3",
+          "de": "Kennst du ein Buch, das du empfehlen kannst?",
+          "back": "Ask for a recommendation."
+        },
+        {
+          "id": "a2-19.card.4",
+          "de": "Er ist spannend und lustig.",
+          "back": "Say why you like it."
+        },
+        {
+          "id": "a2-19.card.5",
+          "de": "Den fand ich ehrlich gesagt langweilig.",
+          "back": "Disagree, politely."
+        },
+        {
+          "id": "a2-19.card.6",
+          "de": "Der Pullover, den ich online bestellt habe, ist zu klein.",
+          "back": "Complain about a purchase."
+        }
+      ]
+    },
+    {
+      "id": "a2-19.s.lesen",
+      "type": "exercise",
+      "title": "Maya's book tip",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "Priya asked Maya for a book. Read Maya's email, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "email",
+          "who": "maya",
+          "from": "Maya",
+          "to": "Priya Nair",
+          "subject": "Ein Buch für dich",
+          "subjectEn": "A book for you",
+          "greeting": {
+            "id": "a2-19.mail3.greeting",
+            "de": "Hallo Priya!",
+            "en": "Hi Priya!"
+          },
+          "body": [
+            {
+              "id": "a2-19.mail3.1",
+              "de": "Du hast nach einem Buch gefragt, das dir beim Deutschlernen hilft. Ich habe eins, das ich dir sehr empfehlen kann: Ein Winter in Kreuzberg, ein Buch für Deutschlernende auf Niveau A2.",
+              "en": "You asked about a book that helps you learn German. I have one I can really recommend: Ein Winter in Kreuzberg, a book for German learners at A2 level."
+            },
+            {
+              "id": "a2-19.mail3.2",
+              "de": "Es sind kurze Krimis, die man gut in der U-Bahn lesen kann. Die Sprache ist einfach, aber die Geschichten sind sehr interessant.",
+              "en": "They're short crime stories that you can easily read on the U-Bahn. The language is simple, but the stories are very interesting."
+            },
+            {
+              "id": "a2-19.mail3.3",
+              "de": "Das Buch, das du mir geschenkt hast, lese ich gerade auch. Es ist super!",
+              "en": "I'm reading the book you gave me at the moment, too. It's great!"
+            }
+          ],
+          "closing": {
+            "id": "a2-19.mail3.closing",
+            "de": "Liebe Grüße",
+            "en": "Love"
+          },
+          "signature": "Maya"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-19.lesen.q1",
+          "q": "Was für ein Buch empfiehlt Maya?",
+          "options": [
+            "einen langen Roman",
+            "kurze Krimis",
+            "ein Kochbuch"
+          ],
+          "answer": 1,
+          "why": "Es sind kurze Krimis. A Krimi is a crime story."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.lesen.q2",
+          "q": "Wo kann Priya das Buch gut lesen?",
+          "options": [
+            "in der U-Bahn",
+            "im Kurs",
+            "im Bett"
+          ],
+          "answer": 0,
+          "why": "Krimis, die man gut in der U-Bahn lesen kann."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.lesen.q3",
+          "q": "Was liest Maya gerade?",
+          "options": [
+            "nichts",
+            "ein Buch von Priya",
+            "eine Zeitung"
+          ],
+          "answer": 1,
+          "why": "Das Buch, das du mir geschenkt hast, lese ich gerade."
+        }
+      ]
+    },
+    {
+      "id": "a2-19.s.schreiben",
+      "type": "yourTurn",
+      "title": "A recommendation",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Recommend a film or series to your classmate Carlos (20 to 30 words). Use at least two relative clauses.",
+      "points": [
+        "Say what film or series it is.",
+        "Say why you like it.",
+        "Suggest watching it together."
+      ],
+      "words": [
+        "Hi Carlos!",
+        "Ich habe eine Serie gesehen, die ...",
+        "Die Musik, die man dort hört, ...",
+        "Wollen wir sie zusammen schauen?"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-19.chat.1",
+              "who": "priya",
+              "de": "Hi Carlos! Ich habe eine Serie gesehen, die in Berlin in den 1920er-Jahren spielt. Die Musik, die man dort hört, ist toll. Wollen wir sie zusammen schauen? Priya",
+              "en": "Hi Carlos! I've watched a series that's set in Berlin in the 1920s. The music you hear in it is great. Shall we watch it together? Priya",
+              "time": "19:10"
+            },
+            {
+              "id": "a2-19.chat.2",
+              "who": "carlos",
+              "de": "Sim! Ich bringe Popcorn mit, das ich selbst mache.",
+              "en": "Yes! I'll bring popcorn that I make myself.",
+              "time": "19:14"
+            }
+          ]
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 1: one sentence per point. In each relative clause, check the pronoun (den for a masculine object) and the verb at the end."
+    },
+    {
+      "id": "a2-19.s.sprechen",
+      "type": "yourTurn",
+      "title": "Show and tell",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Exam style: four cards. Ask your partner a question with each word, and answer with a relative clause. Then present three things you own, one masculine, one feminine, one neuter.",
+      "points": [
+        "Lieblingsfilm?",
+        "Buch?",
+        "Geschenk?",
+        "Souvenir?"
+      ],
+      "words": [
+        "Was ist der beste Film, den du kennst?",
+        "Das ist ein Buch, das ich ...",
+        "Das ist der Pullover, den ich ...",
+        "Das ist die Tasse, die ich ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Was ist der beste Film, den du kennst? — Ein Film aus Indien, den ich mit Amma gesehen habe.",
+            "en": "What's the best film you know? — A film from India that I watched with Amma."
+          },
+          {
+            "de": "Welches Buch liest du gerade? — Ein Buch, das Maya mir empfohlen hat.",
+            "en": "Which book are you reading at the moment? — A book Maya recommended to me."
+          },
+          {
+            "de": "Das ist der Pullover, den ich in Pune gekauft habe.",
+            "en": "This is the jumper I bought in Pune."
+          },
+          {
+            "de": "Das ist die Tasse, die ich jeden Morgen benutze.",
+            "en": "This is the mug I use every morning."
+          },
+          {
+            "de": "Und das ist das Foto, das Jonas an Diwali gemacht hat.",
+            "en": "And this is the photo Jonas took at Diwali."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 1: a relative clause makes a short answer longer and richer. Only the masculine object changes: den."
+    },
+    {
+      "id": "a2-19.s.bild",
+      "type": "yourTurn",
+      "title": "The pile of presents",
+      "skill": "bild",
+      "task": "Describe the photo. Then imagine these are presents you've bought. Say who each one is for, with den, die or das: Das ist das Geschenk, das ich für ... gekauft habe.",
+      "points": [
+        "What can you see, and where? Vorne, hinten, links, rechts.",
+        "Three presents with an object relative clause.",
+        "Which present would you keep for yourself?"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Vorne liegt ...",
+        "Hinten steht ...",
+        "Das ist das Geschenk, das ich ... gekauft habe.",
+        "Den Weihnachtsbaum, den man hinten sieht, ..."
+      ],
+      "picture": {
+        "id": "presents-stack",
+        "spots": [
+          {
+            "id": "stapel-bild",
+            "x": 27,
+            "y": 9,
+            "article": "das",
+            "de": "Bild",
+            "en": "the painting"
+          },
+          {
+            "id": "stapel-regal",
+            "x": 56,
+            "y": 15,
+            "article": "das",
+            "de": "Bücherregal",
+            "en": "the bookshelf"
+          },
+          {
+            "id": "stapel-baum",
+            "x": 71,
+            "y": 30,
+            "article": "der",
+            "de": "Weihnachtsbaum",
+            "en": "the Christmas tree"
+          },
+          {
+            "id": "stapel-schleife",
+            "x": 49,
+            "y": 25,
+            "article": "die",
+            "de": "Schleife",
+            "en": "the ribbon bow"
+          },
+          {
+            "id": "stapel-lampe",
+            "x": 87,
+            "y": 36,
+            "article": "die",
+            "de": "Lampe",
+            "en": "the lamp"
+          },
+          {
+            "id": "stapel-blumen",
+            "x": 55,
+            "y": 55,
+            "article": "die",
+            "de": "Blumen",
+            "en": "the flowers"
+          },
+          {
+            "id": "stapel-papier",
+            "x": 18,
+            "y": 70,
+            "article": "das",
+            "de": "Geschenkpapier",
+            "en": "the wrapping paper"
+          },
+          {
+            "id": "stapel-paket",
+            "x": 75,
+            "y": 60,
+            "article": "das",
+            "de": "Paket",
+            "en": "the parcel"
+          },
+          {
+            "id": "stapel-stuhl",
+            "x": 96,
+            "y": 53,
+            "article": "der",
+            "de": "Stuhl",
+            "en": "the chair"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man viele Geschenke in einem Wohnzimmer.",
+            "en": "In the picture you can see lots of presents in a living room."
+          },
+          {
+            "de": "Hinten steht ein Weihnachtsbaum mit Lichtern, und links ist ein Bücherregal.",
+            "en": "At the back there's a Christmas tree with lights, and on the left there's a bookshelf."
+          },
+          {
+            "de": "Vorne liegt ein großes Geschenk in lila Papier mit Rosen.",
+            "en": "At the front there's a big present in purple paper with roses."
+          },
+          {
+            "de": "Das ist das Geschenk, das ich für Amma gekauft habe.",
+            "en": "That's the present I bought for Amma."
+          },
+          {
+            "de": "Das rote Geschenk, das oben liegt, ist für Jonas.",
+            "en": "The red present on top is for Jonas."
+          },
+          {
+            "de": "Und das Paket, das man rechts sieht, behalte ich für mich!",
+            "en": "And the parcel you can see on the right, I'm keeping for myself!"
+          }
+        ]
+      },
+      "tip": "In the relative clause, ich or man is the subject, so the present is the object: den for masculine, die and das stay the same."
+    },
+    {
+      "id": "a2-19.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-19.mistake.1",
+          "when": "Saturday, the video call",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-19.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Das ist der Schal, der ich für dich gekauft habe!",
+            "en": "This is the scarf I bought for you!"
+          },
+          "reply": {
+            "id": "a2-19.mistake.1.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Den, Priya. Der Schal, den du gekauft hast.",
+            "en": "Den, Priya. The scarf you bought."
+          },
+          "fix": "You bought the scarf: Ich habe den Schal gekauft. So it's der Schal, den ich gekauft habe."
+        },
+        {
+          "id": "a2-19.mistake.2",
+          "when": "Monday, the office",
+          "setup": "Priya tells Maya about the book.",
+          "said": {
+            "id": "a2-19.mistake.2.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Das Buch ich gekauft habe, ist super.",
+            "en": "The book I bought is great."
+          },
+          "reply": {
+            "id": "a2-19.mistake.2.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Das Buch, das ich gekauft habe. Deutsch braucht das kleine das, immer.",
+            "en": "Das Buch, das ich gekauft habe. German always needs the little das."
+          },
+          "fix": "English drops the that; German never drops the pronoun or the commas: Das Buch, das ich gekauft habe, ist super."
+        },
+        {
+          "id": "a2-19.mistake.3",
+          "when": "Monday, the office",
+          "setup": "Priya explains the gingerbread heart.",
+          "said": {
+            "id": "a2-19.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das ist der Kollege, den ich das Herz gekauft habe für.",
+            "en": "That's the colleague I bought the heart for."
+          },
+          "reply": {
+            "id": "a2-19.mistake.3.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Für den ich das Herz gekauft habe. Die Präposition kommt nach vorne.",
+            "en": "Für den ich das Herz gekauft habe. The preposition goes to the front."
+          },
+          "fix": "The preposition goes first and gives the case: der Kollege, für den ich das Herz gekauft habe."
+        }
+      ]
+    },
+    {
+      "id": "a2-19.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "At most German Christmas markets your Glühwein comes in a real ceramic mug, not a paper cup. You pay a deposit, Pfand, on top of the drink. Bring the mug back and you get the deposit back, or keep it as a souvenir. Many markets print their own design and the year on the mugs, and some people collect them, one from every market they've visited."
+    },
+    {
+      "id": "a2-19.s.quiz",
+      "type": "quiz",
+      "title": "Check accusative relative clauses",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-19.q1",
+          "q": "Das ist der Becher, ___ ich gekauft habe.",
+          "options": [
+            "den",
+            "der"
+          ],
+          "answer": 0,
+          "why": "den",
+          "explain": "You bought the mug: Ich habe den Becher gekauft. Masculine accusative.",
+          "whyNot": [
+            "",
+            "ich is the subject, so the mug is the object."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.q2",
+          "q": "Die Kerze, ___ ich für Frau Schulz gekauft habe, riecht nach Zimt.",
+          "options": [
+            "die",
+            "den"
+          ],
+          "answer": 0,
+          "why": "die",
+          "explain": "Feminine looks the same as the subject form.",
+          "whyNot": [
+            "",
+            "den is only for masculine nouns."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.q3",
+          "q": "Which sentence means: I know the man?",
+          "options": [
+            "Das ist der Mann, den ich kenne.",
+            "Das ist der Mann, der mich kennt."
+          ],
+          "answer": 0,
+          "why": "Das ist der Mann, den ich kenne.",
+          "explain": "I do the knowing, so the man is the object: den.",
+          "whyNot": [
+            "",
+            "That means the man knows me."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-19.q4",
+          "q": "Make one sentence, starting with Der Film: Der Film ist super. Du hast mir den Film empfohlen.",
+          "accept": [
+            "Der Film, den du mir empfohlen hast, ist super."
+          ],
+          "why": "Der Film, den du mir empfohlen hast, ist super.",
+          "explain": "den because you recommended the film, hast at the end, then ist after the second comma."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-19.q5",
+          "q": "Correct the mistake: Das ist der Schal, der ich für dich gekauft habe.",
+          "accept": [
+            "Das ist der Schal, den ich für dich gekauft habe."
+          ],
+          "why": "Das ist der Schal, den ich für dich gekauft habe.",
+          "explain": "ich is the subject, so the scarf is the object."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.q6",
+          "q": "Das ist der Kollege, für ___ ich das Geschenk kaufe.",
+          "options": [
+            "den",
+            "dem",
+            "der"
+          ],
+          "answer": 0,
+          "why": "den",
+          "explain": "für always takes the accusative, and der Kollege is masculine.",
+          "whyNot": [
+            "",
+            "für never takes the dative.",
+            "After für, masculine is den."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-19.q7",
+          "q": "In German: The cake Carlos baked is fantastic.",
+          "gloss": "to bake = backen, baked = gebacken",
+          "accept": [
+            "Der Kuchen, den Carlos gebacken hat, ist fantastisch."
+          ],
+          "why": "Der Kuchen, den Carlos gebacken hat, ist fantastisch.",
+          "explain": "English drops that; German needs den, plus both commas."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-19.q8",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Hast du die Mail bekommen, die ich dir geschickt habe?",
+            "Hast du die Mail bekommen, ich dir geschickt habe?",
+            "Hast du die Mail bekommen, die ich habe dir geschickt?"
+          ],
+          "answer": 0,
+          "why": "Hast du die Mail bekommen, die ich dir geschickt habe?",
+          "explain": "The pronoun stays, and habe goes to the end.",
+          "whyNot": [
+            "",
+            "German never drops the pronoun.",
+            "habe goes after the participle, at the end."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn two models and say them aloud until the difference feels obvious: Das ist der Mann, der mich kennt. Das ist der Mann, den ich kenne. Then redo the quiz.",
+      "revisit": "a2-19.s.who"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 3 or 5? Use the mini-sentence test: Ich habe den ... gekauft, and copy the article. Missed 4, 7 or 8? Check for the missing pronoun or comma, and the verb at the end. Missed 6? The preposition goes first and gives the case.",
+      "revisit": "a2-19.s.think"
+    },
+    {
+      "min": 7,
+      "text": "You've got the one change that matters. Lesson 20 adds the dative."
+    }
+  ],
+  "task": {
+    "text": "Take photos of five things you bought or were given this month, and caption them in German for a friend or for your own notes: Das ist der Becher, den ich ...",
+    "checklist": [
+      "Five captions",
+      "At least one masculine object with den",
+      "No missing pronouns or commas"
+    ]
+  }
+}

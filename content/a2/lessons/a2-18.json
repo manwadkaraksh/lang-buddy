@@ -1,0 +1,1402 @@
+{
+  "id": "a2-18",
+  "number": "18",
+  "module": "a2-m5",
+  "title": "The man who sells the best Glühwein",
+  "goal": "Describe people and things in one smooth sentence (the man who ..., a mug that ...), so you can point things out, ask for things and describe what you're looking for.",
+  "minutes": 30,
+  "story": {
+    "previously": "Diwali was a success.",
+    "teaser": "Priya shows Amma what she bought."
+  },
+  "words": [
+    {
+      "id": "w.weihnachtsmarkt",
+      "de": "Weihnachtsmarkt",
+      "en": "Christmas market",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Weihnachtsmärkte"
+    },
+    {
+      "id": "w.gluehwein",
+      "de": "Glühwein",
+      "en": "mulled wine",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.stand",
+      "de": "Stand",
+      "en": "stall",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Stände"
+    },
+    {
+      "id": "w.verkaufen",
+      "de": "verkaufen",
+      "en": "to sell",
+      "pos": "verb",
+      "thirdPerson": "verkauft"
+    },
+    {
+      "id": "w.riechen",
+      "de": "riechen",
+      "en": "to smell",
+      "pos": "verb",
+      "thirdPerson": "riecht"
+    },
+    {
+      "id": "w.mandel",
+      "de": "Mandel",
+      "en": "almond",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mandeln"
+    },
+    {
+      "id": "w.geschenk",
+      "de": "Geschenk",
+      "en": "present",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Geschenke"
+    },
+    {
+      "id": "w.wichteln",
+      "de": "Wichteln",
+      "en": "Secret Santa",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.lebkuchenherz",
+      "de": "Lebkuchenherz",
+      "en": "gingerbread heart",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Lebkuchenherzen"
+    },
+    {
+      "id": "w.kitschig",
+      "de": "kitschig",
+      "en": "kitsch, tacky",
+      "pos": "adj"
+    },
+    {
+      "id": "w.tasse",
+      "de": "Tasse",
+      "en": "cup, mug",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Tassen"
+    },
+    {
+      "id": "w.passen",
+      "de": "passen",
+      "en": "to suit, to fit",
+      "pos": "verb",
+      "thirdPerson": "passt"
+    },
+    {
+      "id": "w.mensch",
+      "de": "Mensch",
+      "en": "person, human being",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Menschen"
+    },
+    {
+      "id": "w.der-relativ",
+      "de": "der, die, das",
+      "en": "who, which, that (relative pronoun, verb at the end)",
+      "pos": "other"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-18.s.scene",
+      "type": "dialogue",
+      "title": "Christmas market crash course",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for der, die and das in the middle of a sentence, and for the verb at the end.",
+      "moments": [
+        {
+          "id": "a2-18.scene.m1",
+          "scene": "christmas-market",
+          "time": "evening",
+          "place": "Friday evening, a Christmas market in Berlin · lights, music and a smell of cinnamon",
+          "lines": [
+            {
+              "id": "a2-18.scene.m1.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Moin! Okay, Priya, Weihnachtsmarkt-Crashkurs. Siehst du den Mann da? Das ist der Mann, der den besten Glühwein in Berlin verkauft.",
+              "en": "Hi! Okay, Priya, Christmas market crash course. See that man over there? That's the man who sells the best mulled wine in Berlin."
+            },
+            {
+              "id": "a2-18.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Und die Frau neben ihm?",
+              "en": "And the woman next to him?"
+            },
+            {
+              "id": "a2-18.scene.m1.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Das ist die Frau, die die Crêpes macht. Die mit Nutella sind gefährlich.",
+              "en": "That's the woman who makes the crêpes. The Nutella ones are dangerous."
+            },
+            {
+              "id": "a2-18.scene.m1.4",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Und was ist das? Das Ding, das so gut riecht?",
+              "en": "And what's that? The thing that smells so good?"
+            },
+            {
+              "id": "a2-18.scene.m1.5",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Gebrannte Mandeln. Das ist der Snack, der mich jedes Jahr arm macht.",
+              "en": "Candied almonds. That's the snack that makes me poor every year."
+            }
+          ],
+          "collects": [
+            "w.weihnachtsmarkt",
+            "w.gluehwein",
+            "w.verkaufen",
+            "w.riechen",
+            "w.mandel",
+            "w.der-relativ"
+          ]
+        },
+        {
+          "id": "a2-18.scene.m2",
+          "scene": "christmas-market",
+          "time": "evening",
+          "place": "A few stalls further on",
+          "lines": [
+            {
+              "id": "a2-18.scene.m2.1",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Leute, ich brauche Hilfe. Ich habe beim Wichteln Stefan gezogen.",
+              "en": "Guys, I need help. I drew Stefan for Secret Santa."
+            },
+            {
+              "id": "a2-18.scene.m2.2",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Oh nein. Stefan ist ein Mensch, der schon alles hat.",
+              "en": "Oh no. Stefan is a person who already has everything."
+            },
+            {
+              "id": "a2-18.scene.m2.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Genau. Ich suche ein Geschenk für einen Mann, der keine Socken mag und nie lacht.",
+              "en": "Exactly. I'm looking for a present for a man who doesn't like socks and never laughs."
+            },
+            {
+              "id": "a2-18.scene.m2.4",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Da drüben gibt es Lebkuchenherzen, die total kitschig sind.",
+              "en": "Over there they've got gingerbread hearts that are totally kitsch."
+            },
+            {
+              "id": "a2-18.scene.m2.5",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Hmm. Stefan ist ein Chef, der mag Kitsch, glaube ich.",
+              "en": "Hmm. Stefan is a boss who likes kitsch, I think.",
+              "mistake": true
+            },
+            {
+              "id": "a2-18.scene.m2.6",
+              "who": "jonas",
+              "mood": "confused",
+              "de": "Ein Chef, der Kitsch mag? Na, wenn du meinst.",
+              "en": "A boss who likes kitsch? Well, if you say so."
+            },
+            {
+              "id": "a2-18.scene.m2.7",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Oh, Priya, guck mal! Eine Tasse: Keine Panik, ich bin Tester. Das ist eine Tasse, die perfekt zu dir passt!",
+              "en": "Oh, Priya, look! A mug: Don't panic, I'm a tester. That's a mug that suits you perfectly!"
+            },
+            {
+              "id": "a2-18.scene.m2.8",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Die will ich! Aber jetzt erst mal: Stefan.",
+              "en": "I want that one! But first things first: Stefan."
+            }
+          ],
+          "collects": [
+            "w.wichteln",
+            "w.geschenk",
+            "w.mensch",
+            "w.lebkuchenherz",
+            "w.kitschig",
+            "w.tasse",
+            "w.passen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-18.s.wichteln",
+      "type": "fact",
+      "title": "What is Wichteln?",
+      "text": "Wichteln is the German Secret Santa. In December, colleagues, classmates or friends each draw a name from a hat in secret, then buy a small present for that person, often with a price limit of 10 or 15 euros. At the party, everyone gets a present, but nobody knows who gave what. A Wichtel is a small, friendly house spirit from old German stories, who helps people secretly at night. So Priya has drawn her team lead, and she has to find something he'll like without anybody finding out."
+    },
+    {
+      "id": "a2-18.s.hoeren",
+      "type": "exercise",
+      "title": "Which stall sells what?",
+      "skill": "hoeren",
+      "part": "Teil 2",
+      "intro": "Jonas describes the stalls. Which stall sells what? A tip: a relative clause gives the information after the noun. Hold the noun in mind (der Stand) and wait for the verb at the end (verkauft). Careful: one thing is mentioned only to say it isn't there.",
+      "source": {
+        "kind": "listen",
+        "place": "The Christmas market",
+        "lines": [
+          {
+            "id": "a2-18.hoeren.1",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Der Stand, der direkt am Eingang steht, hat den besten Glühwein. Neben dem Karussell ist der Stand, der die Crêpes macht.",
+            "en": "The stall right at the entrance has the best mulled wine. Next to the carousel is the stall that makes the crêpes."
+          },
+          {
+            "id": "a2-18.hoeren.2",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Der mit dem roten Dach? Das ist der Stand, der Kerzen verkauft, nicht Mandeln. Die gibt es woanders.",
+            "en": "The one with the red roof? That's the stall that sells candles, not almonds. You get those somewhere else."
+          },
+          {
+            "id": "a2-18.hoeren.3",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Und ganz hinten gibt es einen kleinen Stand, der Holzspielzeug hat. Super Geschenke für Kinder!",
+            "en": "And right at the back there's a small stall that has wooden toys. Great presents for children!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-18.hoeren.q1",
+          "q": "the stall at the entrance",
+          "options": [
+            "mulled wine",
+            "crêpes",
+            "almonds",
+            "candles"
+          ],
+          "answer": 0,
+          "why": "Der Stand, der direkt am Eingang steht, hat den besten Glühwein."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.hoeren.q2",
+          "q": "the stall next to the carousel",
+          "options": [
+            "mulled wine",
+            "crêpes",
+            "candles",
+            "wooden toys"
+          ],
+          "answer": 1,
+          "why": "Neben dem Karussell ist der Stand, der die Crêpes macht."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.hoeren.q3",
+          "q": "the stall with the red roof",
+          "options": [
+            "crêpes",
+            "almonds",
+            "candles",
+            "wooden toys"
+          ],
+          "answer": 2,
+          "why": "der Stand, der Kerzen verkauft, nicht Mandeln. Almonds are only mentioned to say no."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.hoeren.q4",
+          "q": "the small stall at the back",
+          "options": [
+            "mulled wine",
+            "almonds",
+            "candles",
+            "wooden toys"
+          ],
+          "answer": 3,
+          "why": "ein kleiner Stand, der Holzspielzeug hat. Holz is wood, Spielzeug is toys."
+        }
+      ]
+    },
+    {
+      "id": "a2-18.s.build",
+      "type": "explore",
+      "title": "Two sentences become one",
+      "intro": "A relative clause is a mini sentence that describes a noun. English starts it with who, which or that. German uses one family for all three: der, die, das, and die for plurals. You can build every one in three steps. Tap each step.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-18.build.1",
+            "label": "1. Two sentences",
+            "de": "Das ist der Mann. Der Mann verkauft Glühwein.",
+            "detail": "Two sentences that share a noun: der Mann.",
+            "listen": true
+          },
+          {
+            "id": "a2-18.build.2",
+            "label": "2. Replace the noun",
+            "de": "Das ist der Mann. Der verkauft Glühwein.",
+            "detail": "The second der Mann becomes just der. Spoken German says this a lot: Der verkauft den besten Glühwein. That guy sells the best mulled wine.",
+            "listen": true
+          },
+          {
+            "id": "a2-18.build.3",
+            "label": "3. Comma, verb to the end",
+            "de": "Das ist der Mann, der Glühwein verkauft.",
+            "detail": "A comma before the relative clause, and the verb goes to the very end, as after dass and weil.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-18.s.forms",
+      "type": "explore",
+      "title": "der, die, das, die",
+      "intro": "In this lesson, the relative pronoun is the subject of its clause: the one who sells, makes or smells. Then it looks exactly like the article. If you know the noun's gender, you know the pronoun.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Noun",
+          "Pronoun",
+          "Example"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "der Mann",
+            "der",
+            "der Mann, der Glühwein verkauft"
+          ],
+          [
+            "die Frau",
+            "die",
+            "die Frau, die die Crêpes macht"
+          ],
+          [
+            "das Ding",
+            "das",
+            "das Ding, das so gut riecht"
+          ],
+          [
+            "die Leute (plural)",
+            "die",
+            "die Leute, die da tanzen"
+          ]
+        ]
+      },
+      "fact": "Person or thing doesn't matter, only the grammatical gender: das Mädchen, das singt. die Person, die dort steht, even if the person is a man. der Mensch, der ..., even if the person is a woman."
+    },
+    {
+      "id": "a2-18.s.case",
+      "type": "explore",
+      "title": "The case comes from the relative clause",
+      "intro": "Ask two questions every time. Which noun am I describing? Its gender and number give der, die, das or die. What job does the pronoun do in its own clause? Today it's always the subject, so nominative. Look at this one closely.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-18.case.einen",
+            "label": "einen Mann, der ...",
+            "de": "Ich suche ein Geschenk für einen Mann, der keine Socken mag.",
+            "detail": "einen Mann is accusative in the main clause, after für. But in the relative clause, the man is the one who doesn't like socks: the subject. So der, not den.",
+            "listen": true
+          },
+          {
+            "id": "a2-18.case.tasse",
+            "label": "eine Tasse, die ...",
+            "de": "Das ist eine Tasse, die perfekt zu dir passt.",
+            "detail": "die Tasse is feminine, and the mug is the subject of passt: die.",
+            "listen": true
+          },
+          {
+            "id": "a2-18.case.herzen",
+            "label": "Lebkuchenherzen, die ...",
+            "de": "Es gibt Lebkuchenherzen, die total kitschig sind.",
+            "detail": "Plural, and the hearts are the subject of sind: die.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-18.s.order",
+      "type": "explore",
+      "title": "Word order inside the relative clause",
+      "intro": "Comma, pronoun, the middle, and the verb at the end. Three things to notice.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Pronoun",
+          "Middle",
+          "Verb(s) at the end"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ],
+        "rows": [
+          [
+            ", der",
+            "den besten Glühwein",
+            "verkauft"
+          ],
+          [
+            ", die",
+            "perfekt zu dir",
+            "passt"
+          ],
+          [
+            ", der",
+            "jeden Abend um sechs",
+            "anruft"
+          ],
+          [
+            ", die",
+            "sehr gut",
+            "kochen kann"
+          ],
+          [
+            ", der",
+            "gestern",
+            "angerufen hat"
+          ]
+        ]
+      },
+      "fact": "Separable verbs join up again: der jeden Abend anruft. A modal goes last: die sehr gut kochen kann. In the Perfekt, haben or sein goes last: der gestern angerufen hat."
+    },
+    {
+      "id": "a2-18.s.middle",
+      "type": "explore",
+      "title": "The relative clause in the middle",
+      "intro": "The relative clause comes directly after its noun. If that noun starts the sentence, the relative clause sits in the middle like a sandwich, and the main verb comes right after the second comma.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-18.middle.1",
+            "label": "At the end",
+            "de": "Ich suche ein Geschenk für einen Mann, der schon alles hat.",
+            "detail": "The easiest place. In speech, Germans put it here when they can.",
+            "listen": true
+          },
+          {
+            "id": "a2-18.middle.2",
+            "label": "In the middle",
+            "de": "Der Stand, der am Eingang steht, ist am besten.",
+            "detail": "Noun, comma, relative clause, comma, main verb: steht, ist.",
+            "listen": true
+          },
+          {
+            "id": "a2-18.middle.3",
+            "label": "das or dass?",
+            "de": "Das Ding, das gut riecht. Ich weiß, dass es gut riecht.",
+            "detail": "das with one s refers back to a noun (which). dass with two s joins a whole sentence (that). Test: if you can say which or who in English, it's das.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-18.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Stefan ist ein Chef, der mag Kitsch",
+      "goal": "Stefan is a boss who likes kitsch.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-18.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Stefan ist ein Chef, der mag Kitsch.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 26,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-18.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Stefan ist ein Chef, der Kitsch mag.",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "verb at the end",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-18.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "die Tasse, die perfekt passt",
+                "at": [
+                  30,
+                  195
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "gender from the noun",
+                "at": [
+                  30,
+                  233
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-18.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "das Mädchen, das singt",
+                "at": [
+                  30,
+                  290
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "c",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-18.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Der Bus, der um 18 Uhr abfährt, ist voll.",
+                "at": [
+                  30,
+                  355
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-18.think.1",
+          "ask": "Priya said Stefan ist ein Chef, der mag Kitsch. Why does Jonas repeat it?",
+          "answer": "In a relative clause the verb goes to the end: ein Chef, der Kitsch mag.",
+          "why": "Jonas repeated it correctly, which is the friendliest kind of correction. In speech, der mag Kitsch would be a new main clause: that guy likes kitsch."
+        },
+        {
+          "kind": "try",
+          "id": "a2-18.think.2",
+          "prompt": "Stefan is a boss who likes kitsch:",
+          "options": [
+            "Stefan ist ein Chef, der Kitsch mag.",
+            "Stefan ist ein Chef, der mag Kitsch.",
+            "Stefan ist ein Chef, den Kitsch mag."
+          ],
+          "answer": 0,
+          "explain": "der, because the boss is the one who likes it, and mag at the end.",
+          "whyNot": [
+            "",
+            "The verb must go to the end.",
+            "Stefan is the subject of mag, so der, not den."
+          ],
+          "build": "Stefan ist ein Chef, **der** Kitsch **mag**."
+        },
+        {
+          "kind": "try",
+          "id": "a2-18.think.3",
+          "prompt": "That's a mug that suits you:",
+          "options": [
+            "Das ist eine Tasse, die zu dir passt.",
+            "Das ist eine Tasse, der zu dir passt.",
+            "Das ist eine Tasse, das zu dir passt."
+          ],
+          "answer": 0,
+          "explain": "die Tasse is feminine, so die.",
+          "whyNot": [
+            "",
+            "der is for masculine nouns.",
+            "das is for neuter nouns."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-18.think.4",
+          "prompt": "The girl who is singing is my niece:",
+          "options": [
+            "Das Mädchen, das singt, ist meine Nichte.",
+            "Das Mädchen, die singt, ist meine Nichte.",
+            "Das Mädchen, das ist meine Nichte, singt."
+          ],
+          "answer": 0,
+          "explain": "das Mädchen is grammatically neuter, so das, whoever she is.",
+          "whyNot": [
+            "",
+            "Follow the article, not the person: das Mädchen.",
+            "The relative clause goes right after its noun: das Mädchen, das singt."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-18.think.5",
+          "prompt": "The bus that leaves at 6 pm is always full:",
+          "options": [
+            "Der Bus, der um 18 Uhr abfährt, ist immer voll.",
+            "Der Bus, der fährt um 18 Uhr ab, ist immer voll.",
+            "Der Bus, der um 18 Uhr abfährt, immer voll ist."
+          ],
+          "answer": 0,
+          "explain": "The separable verb joins up at the end, and the main verb ist comes right after the second comma.",
+          "whyNot": [
+            "",
+            "Inside the relative clause, the verb goes to the end: abfährt.",
+            "After the second comma, the main clause continues with its verb: ist."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-18.think.6",
+          "ask": "So what are the three checks?",
+          "answer": "The noun's gender and number, the pronoun's job in its clause, and the verb at the end.",
+          "why": "Today the job is always the subject, so the pronoun looks like the article. In Lesson 19 the job changes."
+        }
+      ],
+      "finish": {
+        "de": "Stefan ist ein Chef, der Kitsch mag.",
+        "who": "jonas"
+      }
+    },
+    {
+      "id": "a2-18.s.practice",
+      "type": "practice",
+      "title": "Relative clauses: nominative",
+      "rule": "The noun gives the gender: der, die, das, or die for plurals. A comma before, and the verb at the end.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-18.prac.q1",
+          "q": "Das ist der Mann, ___ Glühwein verkauft.",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 0,
+          "why": "der Mann: masculine, and he's the one who sells.",
+          "whyNot": [
+            "",
+            "die is for feminine or plural nouns.",
+            "das is for neuter nouns."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.prac.q2",
+          "q": "Siehst du die Leute, ___ da tanzen?",
+          "options": [
+            "die",
+            "der",
+            "das"
+          ],
+          "answer": 0,
+          "why": "die Leute is plural: die.",
+          "whyNot": [
+            "",
+            "Leute is plural, not masculine.",
+            "Leute is plural, not neuter."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.prac.q3",
+          "q": "Das Mädchen, ___ da singt, ist meine Nichte.",
+          "options": [
+            "das",
+            "die",
+            "der"
+          ],
+          "answer": 0,
+          "why": "das Mädchen is neuter.",
+          "whyNot": [
+            "",
+            "Follow the noun's article, not the person.",
+            "Mädchen is neuter."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-18.prac.q4",
+          "q": "Make one sentence: Ich habe eine Kollegin. Die Kollegin kommt aus Leeds.",
+          "accept": [
+            "Ich habe eine Kollegin, die aus Leeds kommt."
+          ],
+          "why": "Ich habe eine Kollegin, die aus Leeds kommt."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-18.prac.q5",
+          "q": "Make one sentence: Das ist ein Café. Das Café ist sonntags immer voll.",
+          "accept": [
+            "Das ist ein Café, das sonntags immer voll ist."
+          ],
+          "why": "Das ist ein Café, das sonntags immer voll ist."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.prac.q6",
+          "q": "Ich suche einen Schal, ___ warm ist.",
+          "options": [
+            "der",
+            "den",
+            "die"
+          ],
+          "answer": 0,
+          "why": "In its own clause, the scarf is the subject of ist: der. einen belongs to the main clause.",
+          "whyNot": [
+            "",
+            "The case comes from the relative clause: the scarf is warm, so nominative.",
+            "der Schal is masculine."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-18.prac.q7",
+          "q": "Put in order: Do you know someone who repairs bikes?",
+          "tokens": [
+            "Fahrräder repariert?",
+            "der",
+            "Kennst du jemanden,"
+          ],
+          "answer": [
+            2,
+            1,
+            0
+          ],
+          "why": "Kennst du jemanden, der Fahrräder repariert?"
+        }
+      ]
+    },
+    {
+      "id": "a2-18.s.cards",
+      "type": "flipCards",
+      "title": "Describing and defining",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-18.card.1",
+          "de": "Siehst du die Frau, die da steht?",
+          "back": "Point someone out."
+        },
+        {
+          "id": "a2-18.card.2",
+          "de": "Ein Wichtel ist eine Person, die heimlich ein Geschenk kauft.",
+          "back": "Define a word."
+        },
+        {
+          "id": "a2-18.card.3",
+          "de": "Ich suche ein Geschenk, das nicht langweilig ist.",
+          "back": "Say what you need."
+        },
+        {
+          "id": "a2-18.card.4",
+          "de": "Das ist ein Stand, der Kinderpunsch verkauft.",
+          "back": "Recommend something. Kinderpunsch is a warm fruit punch with no alcohol."
+        },
+        {
+          "id": "a2-18.card.5",
+          "de": "Stefan ist ein Mensch, der schon alles hat.",
+          "back": "Describe a person."
+        },
+        {
+          "id": "a2-18.card.6",
+          "de": "Kennst du jemanden, der Fahrräder repariert?",
+          "back": "Ask for help."
+        }
+      ]
+    },
+    {
+      "id": "a2-18.s.lesen",
+      "type": "exercise",
+      "title": "Christmas markets in Berlin",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "A short guide from a city magazine. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Weihnachtsmärkte in Berlin",
+          "headingEn": "Christmas markets in Berlin",
+          "body": [
+            {
+              "id": "a2-18.guide.1",
+              "de": "In Berlin gibt es sehr viele Weihnachtsmärkte. Einer der bekanntesten ist ein Markt in der Stadtmitte, der aber Eintritt kostet.",
+              "en": "There are lots of Christmas markets in Berlin. One of the best known is a market in the city centre, but it charges an entrance fee."
+            },
+            {
+              "id": "a2-18.guide.2",
+              "de": "Wer einen kostenlosen Markt sucht, geht zum Beispiel nach Spandau, in die Altstadt. Besonders beliebt bei Familien ist ein Markt, der eine Eisbahn hat.",
+              "en": "If you're looking for a free market, go to the old town in Spandau, for example. Especially popular with families is a market that has an ice rink."
+            },
+            {
+              "id": "a2-18.guide.3",
+              "de": "Und für Leute, die Kunst und Handwerk mögen, gibt es viele kleine Märkte in Kreuzberg und Neukölln.",
+              "en": "And for people who like art and crafts, there are lots of small markets in Kreuzberg and Neukölln."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-18.lesen.q1",
+          "q": "Der bekannte Markt in der Stadtmitte ...",
+          "options": [
+            "ist kostenlos.",
+            "kostet Eintritt.",
+            "ist nur für Kinder."
+          ],
+          "answer": 1,
+          "why": "ein Markt in der Stadtmitte, der aber Eintritt kostet."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.lesen.q2",
+          "q": "Familien mögen besonders ...",
+          "options": [
+            "Märkte mit Eisbahn.",
+            "Märkte in Spandau.",
+            "kleine Märkte."
+          ],
+          "answer": 0,
+          "why": "Besonders beliebt bei Familien ist ein Markt, der eine Eisbahn hat."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.lesen.q3",
+          "q": "Wo findet man Kunst und Handwerk?",
+          "options": [
+            "in der Stadtmitte",
+            "in Kreuzberg und Neukölln",
+            "in Spandau"
+          ],
+          "answer": 1,
+          "why": "für Leute, die Kunst und Handwerk mögen: Kreuzberg und Neukölln."
+        }
+      ]
+    },
+    {
+      "id": "a2-18.s.schreiben",
+      "type": "yourTurn",
+      "title": "A message to Amma",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Tell Amma about the Christmas market (20 to 30 words). Use at least two relative clauses.",
+      "points": [
+        "Describe one stall or food.",
+        "Describe one person you met.",
+        "Say what you bought."
+      ],
+      "words": [
+        "Liebe Amma,",
+        "heute war ich auf einem Weihnachtsmarkt, der ...",
+        "Ich habe einen Mann getroffen, der ...",
+        "Ich habe ... gekauft."
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-18.chat.1",
+              "who": "priya",
+              "de": "Liebe Amma, heute war ich auf einem Weihnachtsmarkt, der wunderschön war. Ich habe einen Mann getroffen, der den besten Glühwein verkauft. Und ich habe ein Geschenk für dich gekauft! Priya",
+              "en": "Dear Amma, today I went to a Christmas market that was beautiful. I met a man who sells the best mulled wine. And I bought a present for you! Priya",
+              "time": "21:30"
+            },
+            {
+              "id": "a2-18.chat.2",
+              "who": "amma",
+              "de": "Ein Geschenk für mich? Was ist es? Ruf mich morgen an!",
+              "en": "A present for me? What is it? Call me tomorrow!",
+              "time": "21:32"
+            }
+          ]
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 1: one sentence for each point. Check each relative clause: comma, der, die or das, and the verb at the end."
+    },
+    {
+      "id": "a2-18.s.sprechen",
+      "type": "yourTurn",
+      "title": "Who's who?",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "First, define four words without translating them: der Weihnachtsmarkt, der Glühwein, der Späti, die WG. Start with Das ist ein ..., der / die / das ... Then talk about the card for about a minute.",
+      "points": [
+        "Was feierst du im Dezember?",
+        "Mit wem?",
+        "Was isst man?",
+        "Gibt es Geschenke?"
+      ],
+      "words": [
+        "Das ist ein Markt, der ...",
+        "Das ist ein Getränk, das ...",
+        "Das ist ein Laden, der ...",
+        "Das ist eine Wohnung, die ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ein Weihnachtsmarkt ist ein Markt, der nur im Dezember offen ist.",
+            "en": "A Christmas market is a market that's only open in December."
+          },
+          {
+            "de": "Glühwein ist ein Getränk, das heiß ist und nach Zimt riecht.",
+            "en": "Glühwein is a drink that's hot and smells of cinnamon."
+          },
+          {
+            "de": "Ein Späti ist ein kleiner Laden, der bis spät in die Nacht offen hat.",
+            "en": "A Späti is a small shop that's open until late at night."
+          },
+          {
+            "de": "Eine WG ist eine Wohnung, die sich mehrere Leute teilen.",
+            "en": "A WG is a flat that several people share."
+          },
+          {
+            "de": "Im Dezember feiere ich mit meinen Freunden, die alle aus verschiedenen Ländern kommen.",
+            "en": "In December I celebrate with my friends, who all come from different countries."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: a relative clause turns a short answer into a rich one: Ich feiere mit Freunden, die ..."
+    },
+    {
+      "id": "a2-18.s.bild",
+      "type": "yourTurn",
+      "title": "At the market stalls",
+      "skill": "bild",
+      "task": "Describe the photo. Then describe three things in it with a relative clause: Das ist ein Stand, der ... / Das ist ein Schild, das ...",
+      "points": [
+        "What can you see, and where? Oben, unten, links, rechts.",
+        "Three relative clauses: der, die or das, and the verb at the end.",
+        "Which stall would you visit, and why?"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Oben auf dem Dach ...",
+        "Das ist ein Stand, der ...",
+        "Das ist ein Schild, das ...",
+        "Ich möchte zu dem Stand gehen, der ..."
+      ],
+      "picture": {
+        "id": "market-stalls",
+        "spots": [
+          {
+            "id": "markt-dach",
+            "x": 18,
+            "y": 22,
+            "article": "das",
+            "de": "Dach",
+            "en": "the roof"
+          },
+          {
+            "id": "markt-reh",
+            "x": 6,
+            "y": 29,
+            "article": "das",
+            "de": "Reh",
+            "en": "the deer"
+          },
+          {
+            "id": "markt-lichterkette",
+            "x": 46,
+            "y": 41,
+            "article": "die",
+            "de": "Lichterkette",
+            "en": "the string of lights"
+          },
+          {
+            "id": "markt-stern",
+            "x": 32,
+            "y": 64,
+            "article": "der",
+            "de": "Stern",
+            "en": "the star"
+          },
+          {
+            "id": "markt-tannenzweige",
+            "x": 6,
+            "y": 50,
+            "article": "die",
+            "de": "Tannenzweige",
+            "en": "the fir branches"
+          },
+          {
+            "id": "markt-schild",
+            "x": 36,
+            "y": 76,
+            "article": "das",
+            "de": "Schild",
+            "en": "the sign"
+          },
+          {
+            "id": "markt-gluehwein",
+            "x": 63,
+            "y": 80,
+            "article": "der",
+            "de": "Glühwein",
+            "en": "the mulled wine (on the sign)"
+          },
+          {
+            "id": "markt-leute",
+            "x": 47,
+            "y": 96,
+            "article": "die",
+            "de": "Leute",
+            "en": "the people"
+          },
+          {
+            "id": "markt-mauer",
+            "x": 82,
+            "y": 12,
+            "article": "die",
+            "de": "Mauer",
+            "en": "the wall"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen Weihnachtsmarkt am Abend.",
+            "en": "In the picture you can see a Christmas market in the evening."
+          },
+          {
+            "de": "Die Stände haben spitze Dächer, und überall hängen Lichterketten.",
+            "en": "The stalls have pointed roofs, and there are strings of lights everywhere."
+          },
+          {
+            "de": "Links oben steht ein Reh aus Holz, das auf das Dach schaut.",
+            "en": "At the top left there's a wooden deer that looks over the roof."
+          },
+          {
+            "de": "In der Mitte hängt ein Schild, das Früchte-Punsch ohne Alkohol anbietet.",
+            "en": "In the middle there's a sign that offers fruit punch without alcohol."
+          },
+          {
+            "de": "Rechts ist ein Stand, der weißen Glühwein verkauft.",
+            "en": "On the right there's a stall that sells white mulled wine."
+          },
+          {
+            "de": "Unten sieht man viele Leute, die vor den Ständen warten.",
+            "en": "At the bottom you can see lots of people who are waiting in front of the stalls."
+          },
+          {
+            "de": "Ich gehe zu dem Stand, der Punsch ohne Alkohol hat. Ich trinke nämlich keinen Wein.",
+            "en": "I'd go to the stall that has punch without alcohol. I don't drink wine, you see."
+          }
+        ]
+      },
+      "tip": "Every relative clause: comma, then der, die or das, and the verb at the end. Ein Stand, der ... verkauft."
+    },
+    {
+      "id": "a2-18.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-18.mistake.1",
+          "when": "Friday, the Christmas market",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-18.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Stefan ist ein Chef, der mag Kitsch.",
+            "en": "Stefan is a boss who likes kitsch."
+          },
+          "reply": {
+            "id": "a2-18.mistake.1.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Ein Chef, der Kitsch mag? Na, wenn du meinst.",
+            "en": "A boss who likes kitsch? Well, if you say so."
+          },
+          "fix": "In a relative clause, the verb goes to the end: ein Chef, der Kitsch mag."
+        },
+        {
+          "id": "a2-18.mistake.2",
+          "when": "Saturday, the office kitchen",
+          "setup": "Priya talks about Maya.",
+          "said": {
+            "id": "a2-18.mistake.2.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Maya ist eine Person, der aus Leeds kommt.",
+            "en": "Maya is a person who comes from Leeds."
+          },
+          "reply": {
+            "id": "a2-18.mistake.2.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Die Person, die. Person ist immer feminin, auch bei Männern!",
+            "en": "Die Person, die. Person is always feminine, even for men!"
+          },
+          "fix": "Use the noun's gender, not the person's: die Person, die ... der Mensch, der ... das Mädchen, das ..."
+        },
+        {
+          "id": "a2-18.mistake.3",
+          "when": "Sunday, a message",
+          "setup": "Priya writes to Jonas.",
+          "said": {
+            "id": "a2-18.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich kaufe die Tasse, dass Maya gut findet.",
+            "en": "I'm buying the mug that Maya likes."
+          },
+          "reply": {
+            "id": "a2-18.mistake.3.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Die Tasse, die. dass ist für ganze Sätze: Ich glaube, dass ...",
+            "en": "Die Tasse, die. dass is for whole sentences: Ich glaube, dass ..."
+          },
+          "fix": "English that has two jobs. The mug that ... is a relative pronoun: die Tasse, die. I think that ... is dass."
+        }
+      ]
+    },
+    {
+      "id": "a2-18.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "The Striezelmarkt in Dresden is one of the oldest Christmas markets in Germany: it is first mentioned in 1434. Its name comes from Striezel, an old word for the Christmas cake now called Stollen. Dresden still celebrates its Stollen every December with a festival, and a gigantic Stollen is carried through the city on a cart."
+    },
+    {
+      "id": "a2-18.s.quiz",
+      "type": "quiz",
+      "title": "Check relative clauses",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-18.q1",
+          "q": "Das ist der Mann, ___ Glühwein verkauft.",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "answer": 0,
+          "why": "der",
+          "explain": "der Mann is masculine, and he's the subject of verkauft.",
+          "whyNot": [
+            "",
+            "die is for feminine or plural nouns.",
+            "das is for neuter nouns."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.q2",
+          "q": "Siehst du die Leute, ___ da tanzen?",
+          "options": [
+            "die",
+            "der",
+            "das"
+          ],
+          "answer": 0,
+          "why": "die",
+          "explain": "Leute is plural: die.",
+          "whyNot": [
+            "",
+            "Leute is plural.",
+            "Leute is plural."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.q3",
+          "q": "Das Mädchen, ___ da singt, ist meine Nichte.",
+          "options": [
+            "das",
+            "die"
+          ],
+          "answer": 0,
+          "why": "das",
+          "explain": "das Mädchen is grammatically neuter, so the pronoun follows the article, not the person.",
+          "whyNot": [
+            "",
+            "Mädchen is neuter."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-18.q4",
+          "q": "Make one sentence: Ich habe eine Kollegin. Die Kollegin kommt aus Leeds.",
+          "accept": [
+            "Ich habe eine Kollegin, die aus Leeds kommt."
+          ],
+          "why": "Ich habe eine Kollegin, die aus Leeds kommt.",
+          "explain": "die Kollegin becomes die, a comma in front, and kommt goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-18.q5",
+          "q": "Correct the mistake: Stefan ist ein Chef, der mag Kitsch.",
+          "accept": [
+            "Stefan ist ein Chef, der Kitsch mag."
+          ],
+          "why": "Stefan ist ein Chef, der Kitsch mag.",
+          "explain": "In a relative clause, the verb always goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-18.q6",
+          "q": "Make one sentence, starting with Der Bus: Der Bus ist immer voll. Der Bus fährt um 18 Uhr ab.",
+          "accept": [
+            "Der Bus, der um 18 Uhr abfährt, ist immer voll."
+          ],
+          "why": "Der Bus, der um 18 Uhr abfährt, ist immer voll.",
+          "explain": "The relative clause sits right after der Bus, abfährt joins up at the end, and ist follows the second comma."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-18.q7",
+          "q": "In German: I'm looking for a present that isn't boring.",
+          "gloss": "boring = langweilig",
+          "accept": [
+            "Ich suche ein Geschenk, das nicht langweilig ist."
+          ],
+          "why": "Ich suche ein Geschenk, das nicht langweilig ist.",
+          "explain": "das Geschenk is neuter and the subject of ist, so das."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-18.q8",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Ich glaube, dass die Tasse Maya gefällt.",
+            "Ich glaube, das die Tasse Maya gefällt.",
+            "Das ist die Tasse, dass Maya gefällt."
+          ],
+          "answer": 0,
+          "why": "Ich glaube, dass die Tasse Maya gefällt.",
+          "explain": "dass joins a whole sentence. A relative pronoun refers back to a noun: die Tasse, die Maya gefällt.",
+          "whyNot": [
+            "",
+            "After glauben, it's the conjunction dass, with two s.",
+            "After die Tasse, the relative pronoun is die."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three sentences as models and build from them: Das ist der Mann, der Glühwein verkauft. Das ist die Frau, die Crêpes macht. Das ist das Ding, das so gut riecht. Then swap the nouns and verbs.",
+      "revisit": "a2-18.s.forms"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 2 or 3? Check the noun's gender and number first, every time. Missed 4, 5 or 7? Land on the verb at the end. Missed 6? Practise the sandwich. Missed 8? das refers back to a noun, dass joins a sentence.",
+      "revisit": "a2-18.s.think"
+    },
+    {
+      "min": 7,
+      "text": "You can build relative clauses on demand. Lesson 19 changes only one small thing."
+    }
+  ],
+  "task": {
+    "text": "Next time you're in a shop, a market or a café, describe one thing you want without pointing: Ich hätte gern den Kuchen, der da links steht. Or tell a friend in a voice message about three people in your street: Da ist ein Mann, der ...",
+    "checklist": [
+      "One thing described without pointing",
+      "Three people described with der, die or das",
+      "The verb at the end, every time"
+    ]
+  }
+}

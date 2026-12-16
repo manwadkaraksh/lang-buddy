@@ -1,0 +1,35 @@
+{
+  "key": "a2-21",
+  "lessonId": "a2-21",
+  "title": "Relative clauses: dessen and deren (whose)",
+  "topic": "Word order",
+  "tags": [
+    "Relativsatz",
+    "relative clause",
+    "genitive",
+    "dessen",
+    "deren",
+    "whose"
+  ],
+  "rule": "The owner before the comma decides: sein → dessen (masculine, neuter), ihr → deren (feminine, plural). No article after it: mein Sohn, dessen Frau ...",
+  "body": "| Two sentences | One sentence |\n| --- | --- |\n| Das ist Thomas. **Seine** Frau kommt aus Spanien. | Das ist Thomas, **dessen** Frau aus Spanien kommt. |\n| Das ist Sabine. **Ihre** Kinder sind fast erwachsen. | Das ist Sabine, **deren** Kinder fast erwachsen sind. |\n| Das sind die Nachbarn. **Ihr** Hund bellt. | Das sind die Nachbarn, **deren** Hund bellt. |\n\n- **No article** after *dessen/deren*, and they never change.\n- **Adjectives** take the no-article ending: *deren **alter** Kater*.\n- **Mostly written**: in speech, two sentences are just as good.\n\n| | Masc. | Fem. | Neut. | Plural |\n| --- | --- | --- | --- | --- |\n| Subject | der | die | das | die |\n| Object | den | die | das | die |\n| Dative | dem | der | dem | denen |\n| Whose | dessen | deren | dessen | deren |",
+  "examples": [
+    {
+      "german": "Das ist mein Sohn Thomas, dessen Frau aus Spanien kommt.",
+      "english": "That's my son Thomas, whose wife is from Spain."
+    },
+    {
+      "german": "Meine Tochter Sabine, deren Kinder fast erwachsen sind, wohnt in München.",
+      "english": "My daughter Sabine, whose children are almost grown up, lives in Munich."
+    },
+    {
+      "german": "Die Nachbarn, deren Hund jeden Morgen bellt, wohnen im Erdgeschoss.",
+      "english": "The neighbours whose dog barks every morning live on the ground floor."
+    },
+    {
+      "german": "Herr Öztürk, dessen Späti bis Mitternacht offen ist, kennt die ganze Straße.",
+      "english": "Herr Öztürk, whose Späti is open until midnight, knows the whole street."
+    }
+  ],
+  "exceptions": "Don't confuse deren (whose) with denen (dative plural: to whom). The thing owned never decides: die Nachbarn, deren Hund, even though Hund is masculine."
+}

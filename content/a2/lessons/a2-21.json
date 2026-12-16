@@ -1,0 +1,1339 @@
+{
+  "id": "a2-21",
+  "number": "21",
+  "module": "a2-m5",
+  "title": "Frau Schulz, whose biscuits are famous",
+  "goal": "Understand dessen and deren (whose) when you read or hear them, and use them in simple sentences about family and friends.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya hid a gingerbread heart from Lena.",
+    "teaser": "The last class before Christmas."
+  },
+  "words": [
+    {
+      "id": "w.dessen-deren",
+      "de": "dessen, deren",
+      "en": "whose (relative pronoun)",
+      "pos": "other"
+    },
+    {
+      "id": "w.sohn",
+      "de": "Sohn",
+      "en": "son",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Söhne"
+    },
+    {
+      "id": "w.tochter",
+      "de": "Tochter",
+      "en": "daughter",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Töchter"
+    },
+    {
+      "id": "w.enkel",
+      "de": "Enkel",
+      "en": "grandson",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Enkel"
+    },
+    {
+      "id": "w.hund",
+      "de": "Hund",
+      "en": "dog",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Hunde"
+    },
+    {
+      "id": "w.bellen",
+      "de": "bellen",
+      "en": "to bark",
+      "pos": "verb",
+      "thirdPerson": "bellt"
+    },
+    {
+      "id": "w.erwachsen",
+      "de": "erwachsen",
+      "en": "grown-up, adult",
+      "pos": "adj"
+    },
+    {
+      "id": "w.rezept",
+      "de": "Rezept",
+      "en": "prescription, recipe",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Rezepte"
+    },
+    {
+      "id": "w.beruehmt",
+      "de": "berühmt",
+      "en": "famous",
+      "pos": "adj"
+    },
+    {
+      "id": "w.kuehlschrank",
+      "de": "Kühlschrank",
+      "en": "fridge",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kühlschränke"
+    },
+    {
+      "id": "w.allein",
+      "de": "allein",
+      "en": "alone, on your own",
+      "pos": "adv"
+    },
+    {
+      "id": "w.einladen",
+      "de": "einladen",
+      "en": "to invite",
+      "pos": "verb",
+      "thirdPerson": "lädt ein"
+    },
+    {
+      "id": "w.vermissen",
+      "de": "vermissen",
+      "en": "to miss",
+      "pos": "verb",
+      "thirdPerson": "vermisst"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-21.s.scene",
+      "type": "dialogue",
+      "title": "Baking at Frau Schulz's",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for dessen and deren: both mean whose.",
+      "moments": [
+        {
+          "id": "a2-21.scene.m1",
+          "scene": "living-room",
+          "time": "day",
+          "place": "Saturday afternoon, Frau Schulz's flat · biscuits in the oven, family photos everywhere",
+          "lines": [
+            {
+              "id": "a2-21.scene.m1.1",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Kommen Sie herein, Frau Nair! Die Plätzchen sind gleich fertig.",
+              "en": "Come in, Ms Nair! The biscuits are almost ready."
+            },
+            {
+              "id": "a2-21.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Oh, das riecht wunderbar! Wer ist das auf dem Foto am Kühlschrank?",
+              "en": "Oh, that smells wonderful! Who's that in the photo on the fridge?"
+            },
+            {
+              "id": "a2-21.scene.m1.3",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Das ist mein Sohn Thomas, dessen Frau aus Spanien kommt. Sie wohnen in Köln.",
+              "en": "That's my son Thomas, whose wife is from Spain. They live in Cologne."
+            },
+            {
+              "id": "a2-21.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und die Frau mit den zwei Jungen?",
+              "en": "And the woman with the two boys?"
+            },
+            {
+              "id": "a2-21.scene.m1.5",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Meine Tochter Sabine, deren Kinder jetzt schon fast erwachsen sind. Die Zeit vergeht so schnell.",
+              "en": "My daughter Sabine, whose children are almost grown up now. Time goes so fast."
+            },
+            {
+              "id": "a2-21.scene.m1.6",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und der junge Mann mit der Gitarre?",
+              "en": "And the young man with the guitar?"
+            },
+            {
+              "id": "a2-21.scene.m1.7",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Mein Enkel Felix. Ein Junge, dessen Musik ich nicht verstehe. Aber er ruft jeden Sonntag an!",
+              "en": "My grandson Felix. A boy whose music I don't understand. But he calls every Sunday!"
+            },
+            {
+              "id": "a2-21.scene.m1.8",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und der Hund?",
+              "en": "And the dog?"
+            },
+            {
+              "id": "a2-21.scene.m1.9",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Ach, das ist Bruno, der Hund der Nachbarn im Erdgeschoss. Die Nachbarn, deren Hund jeden Morgen um sechs bellt.",
+              "en": "Oh, that's Bruno, the dog of the neighbours on the ground floor. The neighbours whose dog barks every morning at six."
+            },
+            {
+              "id": "a2-21.scene.m1.10",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Ah, die!",
+              "en": "Ah, them!"
+            }
+          ],
+          "collects": [
+            "w.kuehlschrank",
+            "w.sohn",
+            "w.dessen-deren",
+            "w.tochter",
+            "w.erwachsen",
+            "w.enkel",
+            "w.hund",
+            "w.bellen"
+          ]
+        },
+        {
+          "id": "a2-21.scene.m2",
+          "scene": "living-room",
+          "time": "day",
+          "place": "The biscuits come out of the oven",
+          "lines": [
+            {
+              "id": "a2-21.scene.m2.1",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Probieren Sie mal. Das ist das Rezept meiner Mutter, deren Plätzchen in der ganzen Straße berühmt waren.",
+              "en": "Try one. It's my mother's recipe. Her biscuits were famous in the whole street."
+            },
+            {
+              "id": "a2-21.scene.m2.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Mmh! Frau Schulz, Ihre Tochter, dessen ... äh, deren Kinder fast erwachsen sind: Kommen sie zu Weihnachten?",
+              "en": "Mmm! Frau Schulz, your daughter, whose ... er, whose children are almost grown up: are they coming for Christmas?",
+              "mistake": true
+            },
+            {
+              "id": "a2-21.scene.m2.3",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Sehr gut, Sie haben sich selbst korrigiert! Nein, leider nicht. Dieses Jahr feiere ich allein.",
+              "en": "Very good, you corrected yourself! No, unfortunately not. This year I'm celebrating on my own."
+            }
+          ],
+          "collects": [
+            "w.rezept",
+            "w.beruehmt",
+            "w.allein"
+          ]
+        },
+        {
+          "id": "a2-21.scene.m3",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Later, upstairs in the WG",
+          "lines": [
+            {
+              "id": "a2-21.scene.m3.1",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Jonas, Frau Schulz, deren Familie dieses Jahr nicht kommt, feiert Weihnachten allein!",
+              "en": "Jonas, Frau Schulz, whose family isn't coming this year, is spending Christmas alone!"
+            },
+            {
+              "id": "a2-21.scene.m3.2",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Echt? Dann laden wir sie ein. Oder sie lädt uns ein. Ihre Plätzchen sind besser als unsere.",
+              "en": "Seriously? Then we'll invite her. Or she invites us. Her biscuits are better than ours."
+            }
+          ],
+          "collects": [
+            "w.einladen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-21.s.hoeren",
+      "type": "exercise",
+      "title": "Family photos",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Three short bits. Choose a, b or c. A tip: dessen and deren tell you whose, and the owner is the noun before the comma: mein Sohn, dessen Frau means the son's wife.",
+      "source": {
+        "kind": "listen",
+        "place": "Frau Schulz's kitchen",
+        "lines": [
+          {
+            "id": "a2-21.hoeren.1",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Das ist mein Sohn Thomas, dessen Frau aus Spanien kommt. Sie wohnen in Köln.",
+            "en": "That's my son Thomas, whose wife is from Spain. They live in Cologne."
+          },
+          {
+            "id": "a2-21.hoeren.2",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Das ist Bruno, der Hund der Nachbarn im Erdgeschoss. Die Nachbarn, deren Hund jeden Morgen um sechs bellt.",
+            "en": "That's Bruno, the dog of the neighbours on the ground floor. The neighbours whose dog barks every morning at six."
+          },
+          {
+            "id": "a2-21.hoeren.3",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Kommen Ihre Kinder zu Weihnachten?",
+            "en": "Are your children coming for Christmas?"
+          },
+          {
+            "id": "a2-21.hoeren.4",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Nein, leider nicht. Dieses Jahr feiere ich allein.",
+            "en": "No, unfortunately not. This year I'm celebrating on my own."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-21.hoeren.q1",
+          "q": "Where does Frau Schulz's son live?",
+          "options": [
+            "in Spain",
+            "in Cologne",
+            "in Berlin"
+          ],
+          "answer": 1,
+          "why": "Sie wohnen in Köln. His wife is from Spain."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.hoeren.q2",
+          "q": "Whose dog barks every morning?",
+          "options": [
+            "Frau Schulz's",
+            "the neighbours' on the ground floor",
+            "Felix's"
+          ],
+          "answer": 1,
+          "why": "die Nachbarn, deren Hund jeden Morgen um sechs bellt."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.hoeren.q3",
+          "q": "Why does Frau Schulz celebrate Christmas alone?",
+          "options": [
+            "Her family isn't coming this year.",
+            "She doesn't like Christmas.",
+            "She's ill."
+          ],
+          "answer": 0,
+          "why": "Kommen Ihre Kinder? Nein, leider nicht."
+        }
+      ]
+    },
+    {
+      "id": "a2-21.s.forms",
+      "type": "explore",
+      "title": "dessen and deren: whose",
+      "intro": "Only two words to learn. dessen for masculine and neuter owners, deren for feminine and plural owners. The test: if you'd say sein, use dessen. If you'd say ihr, use deren.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Two sentences",
+          "One sentence"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "Das ist Thomas. Seine Frau kommt aus Spanien.",
+            "Das ist Thomas, dessen Frau aus Spanien kommt."
+          ],
+          [
+            "Das ist Sabine. Ihre Kinder sind fast erwachsen.",
+            "Das ist Sabine, deren Kinder fast erwachsen sind."
+          ],
+          [
+            "Das sind die Nachbarn. Ihr Hund bellt.",
+            "Das sind die Nachbarn, deren Hund bellt."
+          ],
+          [
+            "Das ist das Café. Sein Kuchen ist berühmt.",
+            "Das ist das Café, dessen Kuchen berühmt ist."
+          ]
+        ]
+      },
+      "fact": "The owner decides, never the thing owned: mein Sohn, dessen Frau: the son is masculine, so dessen, even though Frau is feminine."
+    },
+    {
+      "id": "a2-21.s.owned",
+      "type": "explore",
+      "title": "What happens to the owned noun",
+      "intro": "Four things to notice. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-21.owned.article",
+            "label": "No article",
+            "de": "Frau Schulz, deren Enkel Felix heißt",
+            "detail": "dessen and deren do the article's job: never deren der Enkel.",
+            "listen": true
+          },
+          {
+            "id": "a2-21.owned.endings",
+            "label": "dessen and deren never change",
+            "de": "mein Sohn, dessen Kinder ...",
+            "detail": "No endings on dessen or deren, whatever comes after.",
+            "listen": true
+          },
+          {
+            "id": "a2-21.owned.adjective",
+            "label": "Adjectives: the no-article ending",
+            "de": "Frau Schulz, deren alter Kater Moritz heißt",
+            "detail": "As if nothing stood before the adjective, like in Module 2: alter Kater, kleiner Hund, neue Freundin.",
+            "listen": true
+          },
+          {
+            "id": "a2-21.owned.object",
+            "label": "Any job",
+            "de": "ein Junge, dessen Musik ich nicht verstehe",
+            "detail": "The owned noun can be the subject or an object of the relative clause. Here: I don't understand his music.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-21.s.speech",
+      "type": "explore",
+      "title": "Written or spoken?",
+      "intro": "dessen and deren are normal in newspapers, Wikipedia, formal letters, the news, and with careful speakers like Frau Schulz. In relaxed conversation, Germans often go around them. Your A2 aim: understand them instantly, and use them in simple sentences. Two sentences are never wrong.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Written or formal",
+          "Relaxed spoken"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "meine Tochter, deren Kinder fast erwachsen sind",
+            "meine Tochter. Ihre Kinder sind fast erwachsen."
+          ],
+          [
+            "der Kollege, dessen Laptop kaputt ist",
+            "der Kollege mit dem kaputten Laptop"
+          ],
+          [
+            "die Nachbarn, deren Hund bellt",
+            "die Nachbarn mit dem Hund, der immer bellt"
+          ]
+        ]
+      },
+      "fact": "Reading tip: when you see dessen or deren followed by a noun with no article, read it as whose."
+    },
+    {
+      "id": "a2-21.s.table",
+      "type": "explore",
+      "title": "All the relative pronouns",
+      "intro": "The full table. Only five forms look different from the article: den, denen, dessen, deren, dessen, deren. Everything else you already know.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Masc.",
+          "Fem.",
+          "Neut.",
+          "Plural"
+        ],
+        "deColumns": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Subject",
+            "der",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Object",
+            "den",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Dative",
+            "dem",
+            "der",
+            "dem",
+            "denen"
+          ],
+          [
+            "Whose",
+            "dessen",
+            "deren",
+            "dessen",
+            "deren"
+          ]
+        ]
+      },
+      "fact": "Don't mix up deren and denen. deren means whose: die Nachbarn, deren Hund bellt. denen means to or for whom: die Nachbarn, denen ich helfe."
+    },
+    {
+      "id": "a2-21.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Ihre Tochter, dessen Kinder",
+      "goal": "Your daughter, whose children are almost grown up.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-21.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Ihre Tochter, dessen Kinder ...",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 26,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-21.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Sabine. Ihre Kinder ...",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "ihr → deren",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-21.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Ihre Tochter, deren Kinder fast erwachsen sind",
+                "at": [
+                  30,
+                  195
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-21.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "die Nachbarn, deren Hund bellt",
+                "at": [
+                  30,
+                  260
+                ],
+                "size": 26,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-21.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Herr Öztürk, dessen Späti offen ist",
+                "at": [
+                  30,
+                  325
+                ],
+                "size": 26,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-21.think.1",
+          "ask": "Priya started with Ihre Tochter, dessen Kinder. Why did she correct herself?",
+          "answer": "The owner is die Tochter, feminine. So it's deren.",
+          "why": "It's easy to look at Kinder instead. But the noun after the pronoun never decides."
+        },
+        {
+          "kind": "try",
+          "id": "a2-21.think.2",
+          "prompt": "Two sentences first. Her children are almost grown up:",
+          "options": [
+            "Ihre Kinder sind fast erwachsen.",
+            "Seine Kinder sind fast erwachsen."
+          ],
+          "answer": 0,
+          "explain": "Sabine is a woman: ihre Kinder. ihr means deren.",
+          "whyNot": [
+            "",
+            "sein is for a male owner."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-21.think.3",
+          "prompt": "My daughter, whose children are almost grown up:",
+          "options": [
+            "meine Tochter, deren Kinder fast erwachsen sind",
+            "meine Tochter, dessen Kinder fast erwachsen sind",
+            "meine Tochter, deren die Kinder fast erwachsen sind"
+          ],
+          "answer": 0,
+          "explain": "Feminine owner: deren. No article after it, and sind at the end.",
+          "whyNot": [
+            "",
+            "dessen is for masculine or neuter owners.",
+            "No article after deren."
+          ],
+          "build": "meine Tochter, **deren** Kinder fast erwachsen **sind**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-21.think.4",
+          "prompt": "The neighbours whose dog barks:",
+          "options": [
+            "die Nachbarn, deren Hund bellt",
+            "die Nachbarn, dessen Hund bellt",
+            "die Nachbarn, denen Hund bellt"
+          ],
+          "answer": 0,
+          "explain": "Plural owners: deren, even though Hund is masculine.",
+          "whyNot": [
+            "",
+            "The owners are plural, not the dog.",
+            "denen is the dative: to whom."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-21.think.5",
+          "prompt": "Herr Öztürk, whose Späti is open until midnight:",
+          "options": [
+            "Herr Öztürk, dessen Späti bis Mitternacht offen ist",
+            "Herr Öztürk, deren Späti bis Mitternacht offen ist",
+            "Herr Öztürk, dessen Späti ist bis Mitternacht offen"
+          ],
+          "answer": 0,
+          "explain": "You'd say sein Späti, so dessen. The verb goes to the end.",
+          "whyNot": [
+            "",
+            "deren is for feminine or plural owners.",
+            "ist must go to the end of the relative clause."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-21.think.6",
+          "ask": "So what's the one test?",
+          "answer": "sein → dessen. ihr → deren.",
+          "why": "Look at the owner before the comma. The noun after it changes nothing."
+        }
+      ],
+      "finish": {
+        "de": "Ihre Tochter, deren Kinder fast erwachsen sind.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-21.s.practice",
+      "type": "practice",
+      "title": "dessen and deren",
+      "rule": "Look at the owner before the comma: sein → dessen, ihr → deren. No article after it, and the verb at the end.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-21.prac.q1",
+          "q": "Mein Sohn, ___ Frau aus Spanien kommt, wohnt in Köln.",
+          "options": [
+            "dessen",
+            "deren"
+          ],
+          "answer": 0,
+          "why": "The owner is der Sohn: seine Frau → dessen.",
+          "whyNot": [
+            "",
+            "Frau being feminine doesn't matter. The owner is the son."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.prac.q2",
+          "q": "Meine Tochter, ___ Kinder in München wohnen, kommt nicht.",
+          "options": [
+            "deren",
+            "dessen",
+            "denen"
+          ],
+          "answer": 0,
+          "why": "The owner is die Tochter: ihre Kinder → deren.",
+          "whyNot": [
+            "",
+            "dessen is for masculine or neuter owners.",
+            "denen is the dative plural, not whose."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.prac.q3",
+          "q": "Die Nachbarn, ___ Hund immer bellt, wohnen im Erdgeschoss.",
+          "options": [
+            "deren",
+            "dessen"
+          ],
+          "answer": 0,
+          "why": "Plural owners: ihr Hund → deren.",
+          "whyNot": [
+            "",
+            "The owners are plural, even though Hund is masculine."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-21.prac.q4",
+          "q": "Correct the mistake: Frau Schulz, dessen Enkel Gitarre spielt, backt tolle Plätzchen.",
+          "accept": [
+            "Frau Schulz, deren Enkel Gitarre spielt, backt tolle Plätzchen."
+          ],
+          "why": "Frau Schulz, deren Enkel Gitarre spielt, backt tolle Plätzchen. You'd say ihr Enkel."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-21.prac.q5",
+          "q": "Add the adjective ending: Frau Schulz, deren alt___ Kater Moritz heißt, mag keine Hunde.",
+          "accept": [
+            "alter",
+            "er"
+          ],
+          "why": "alter: after dessen and deren, the adjective takes the no-article ending, der Kater → alter Kater."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-21.prac.q6",
+          "q": "Make one sentence: Das ist Herr Öztürk. Sein Späti ist bis Mitternacht offen.",
+          "accept": [
+            "Das ist Herr Öztürk, dessen Späti bis Mitternacht offen ist."
+          ],
+          "why": "Das ist Herr Öztürk, dessen Späti bis Mitternacht offen ist."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.prac.q7",
+          "q": "What does this mean? Der Kollege, dessen Laptop kaputt ist, arbeitet heute zu Hause.",
+          "options": [
+            "The colleague whose laptop is broken is working from home today.",
+            "The colleague who broke the laptop is working from home today.",
+            "The colleague's laptop is at home today."
+          ],
+          "answer": 0,
+          "why": "dessen + a noun with no article = whose.",
+          "whyNot": [
+            "",
+            "Nobody broke anything: dessen Laptop is his laptop.",
+            "The colleague is at home, not just the laptop."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-21.s.cards",
+      "type": "flipCards",
+      "title": "Family talk",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-21.card.1",
+          "de": "Das ist mein Bruder. Er wohnt in Pune.",
+          "back": "Show a photo, in two short sentences."
+        },
+        {
+          "id": "a2-21.card.2",
+          "de": "Das ist meine Tante, deren Sohn in Kanada lebt.",
+          "back": "Describe a relative, with deren."
+        },
+        {
+          "id": "a2-21.card.3",
+          "de": "Wir telefonieren jeden Sonntag.",
+          "back": "Talk about contact."
+        },
+        {
+          "id": "a2-21.card.4",
+          "de": "In meiner Familie ist es Tradition, dass wir zusammen kochen.",
+          "back": "Describe a family tradition."
+        },
+        {
+          "id": "a2-21.card.5",
+          "de": "Ich vermisse meine Familie.",
+          "back": "Say how you feel.",
+          "wordId": "w.vermissen"
+        }
+      ]
+    },
+    {
+      "id": "a2-21.s.lesen",
+      "type": "exercise",
+      "title": "A newspaper portrait",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "A short article from the local paper. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Die Plätzchen-Königin von Kreuzberg",
+          "headingEn": "The biscuit queen of Kreuzberg",
+          "body": [
+            {
+              "id": "a2-21.paper.1",
+              "de": "Inge Schulz, 79, ist in ihrer Straße eine kleine Berühmtheit. Ihre Plätzchen, deren Rezept von ihrer Mutter stammt, verschenkt sie jedes Jahr an alle Nachbarn.",
+              "en": "Inge Schulz, 79, is a little celebrity in her street. Every year she gives her biscuits, whose recipe comes from her mother, to all the neighbours."
+            },
+            {
+              "id": "a2-21.paper.2",
+              "de": "Das ist eine Tradition, die meine Mutter angefangen hat, erzählt sie. Ihr Enkel Felix, dessen Band in Berliner Clubs spielt, hat ihr sogar ein Lied geschrieben.",
+              "en": "It's a tradition my mother started, she says. Her grandson Felix, whose band plays in Berlin clubs, has even written her a song."
+            },
+            {
+              "id": "a2-21.paper.3",
+              "de": "Dieses Jahr backt sie besonders viel: Ihre neue Nachbarin aus Indien hilft ihr.",
+              "en": "This year she's baking more than ever: her new neighbour from India is helping her."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-21.lesen.q1",
+          "q": "Das Rezept ist ...",
+          "options": [
+            "aus einem Buch.",
+            "von Frau Schulz' Mutter.",
+            "von der neuen Nachbarin."
+          ],
+          "answer": 1,
+          "why": "Ihre Plätzchen, deren Rezept von ihrer Mutter stammt."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.lesen.q2",
+          "q": "Felix ...",
+          "options": [
+            "backt Plätzchen.",
+            "spielt in einer Band.",
+            "wohnt bei Frau Schulz."
+          ],
+          "answer": 1,
+          "why": "Felix, dessen Band in Berliner Clubs spielt."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.lesen.q3",
+          "q": "Wer hilft Frau Schulz dieses Jahr?",
+          "options": [
+            "ihre Tochter",
+            "Felix",
+            "Priya"
+          ],
+          "answer": 2,
+          "why": "Ihre neue Nachbarin aus Indien: that's Priya."
+        }
+      ]
+    },
+    {
+      "id": "a2-21.s.schreiben",
+      "type": "yourTurn",
+      "title": "A family tradition",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Write to Frau Schulz (use Sie, 20 to 30 words).",
+      "points": [
+        "Thank her for the baking afternoon.",
+        "Tell her about a family tradition from your country.",
+        "Invite her to try a dish from your family."
+      ],
+      "words": [
+        "Liebe Frau Schulz,",
+        "vielen Dank für ...",
+        "Bei uns ...",
+        "Möchten Sie ... probieren?",
+        "Herzliche Grüße"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "note",
+          "who": "priya",
+          "heading": "Für Frau Schulz",
+          "headingEn": "For Frau Schulz",
+          "body": [
+            {
+              "id": "a2-21.note.1",
+              "de": "Liebe Frau Schulz, vielen Dank für den schönen Nachmittag! Bei uns backt man an Diwali Süßigkeiten mit der ganzen Familie.",
+              "en": "Dear Frau Schulz, thank you for the lovely afternoon! At home we bake sweets with the whole family at Diwali."
+            },
+            {
+              "id": "a2-21.note.2",
+              "de": "Möchten Sie am Sonntag mein Dal probieren? Herzliche Grüße, Priya",
+              "en": "Would you like to try my dal on Sunday? Warm wishes, Priya"
+            }
+          ]
+        }
+      },
+      "tip": "Three points, Sie all the way: Möchten Sie ...? With Frau Schulz, Herzliche Grüße is warm but still polite."
+    },
+    {
+      "id": "a2-21.s.sprechen",
+      "type": "yourTurn",
+      "title": "My family",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Exam style: talk for about a minute about your family. Answer all four questions. Two short sentences per person are perfect; use dessen or deren once if you're brave.",
+      "points": [
+        "Wie groß ist deine Familie?",
+        "Wo wohnen sie?",
+        "Wie oft seht ihr euch?",
+        "Was macht ihr zusammen?"
+      ],
+      "words": [
+        "Meine Familie ist ...",
+        "Meine Schwester wohnt in ... Ihr Mann ...",
+        "Wir sehen uns ...",
+        "Zusammen ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Meine Familie ist klein: meine Mutter, mein Vater und mein Bruder.",
+            "en": "My family is small: my mother, my father and my brother."
+          },
+          {
+            "de": "Sie wohnen alle in Pune. Mein Bruder, dessen Frau Ärztin ist, wohnt in derselben Straße wie meine Eltern.",
+            "en": "They all live in Pune. My brother, whose wife is a doctor, lives in the same street as my parents."
+          },
+          {
+            "de": "Ich sehe sie nur einmal im Jahr, aber wir telefonieren jeden Sonntag.",
+            "en": "I only see them once a year, but we phone every Sunday."
+          },
+          {
+            "de": "Wenn ich zu Hause bin, kochen wir zusammen und feiern Diwali.",
+            "en": "When I'm at home, we cook together and celebrate Diwali."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: answer every question on the card. Two short sentences are never wrong; dessen or deren is a bonus."
+    },
+    {
+      "id": "a2-21.s.bild",
+      "type": "yourTurn",
+      "title": "The biscuit plate",
+      "skill": "bild",
+      "task": "Describe the photo. Then imagine Frau Schulz baked these biscuits. Describe her, or someone in your family who bakes, with dessen or deren, or with two short sentences.",
+      "points": [
+        "What can you see, and where?",
+        "Which biscuit would you try first?",
+        "One sentence with dessen or deren, or two short sentences."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "in der Mitte",
+        "im Hintergrund",
+        "Frau Schulz, deren Plätzchen ...",
+        "Meine Tante. Ihre Kuchen ..."
+      ],
+      "picture": {
+        "id": "christmas-biscuits",
+        "spots": [
+          {
+            "id": "keks-blume",
+            "x": 52,
+            "y": 15,
+            "article": "die",
+            "de": "Blume",
+            "en": "the flower"
+          },
+          {
+            "id": "keks-tasse",
+            "x": 17,
+            "y": 24,
+            "article": "die",
+            "de": "Tasse",
+            "en": "the cup"
+          },
+          {
+            "id": "keks-kuchen",
+            "x": 72,
+            "y": 24,
+            "article": "der",
+            "de": "Kuchen",
+            "en": "the cake"
+          },
+          {
+            "id": "keks-stollen",
+            "x": 89,
+            "y": 37,
+            "article": "der",
+            "de": "Stollen",
+            "en": "the Stollen (Christmas fruit bread)"
+          },
+          {
+            "id": "keks-mandarine",
+            "x": 10,
+            "y": 48,
+            "article": "die",
+            "de": "Mandarine",
+            "en": "the mandarin"
+          },
+          {
+            "id": "keks-plaetzchen",
+            "x": 67,
+            "y": 55,
+            "article": "die",
+            "de": "Plätzchen",
+            "en": "the biscuits"
+          },
+          {
+            "id": "keks-mandel",
+            "x": 41,
+            "y": 66,
+            "article": "die",
+            "de": "Mandel",
+            "en": "the almond"
+          },
+          {
+            "id": "keks-zimtstern",
+            "x": 51,
+            "y": 74,
+            "article": "der",
+            "de": "Zimtstern",
+            "en": "the cinnamon star"
+          },
+          {
+            "id": "keks-tablett",
+            "x": 22,
+            "y": 77,
+            "article": "das",
+            "de": "Tablett",
+            "en": "the tray"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen Tisch mit vielen Weihnachtsplätzchen.",
+            "en": "In the picture you can see a table with lots of Christmas biscuits."
+          },
+          {
+            "de": "Die Plätzchen liegen auf einem grünen Tablett. Es gibt Sterne, Plätzchen mit Mandeln und Schokolade.",
+            "en": "The biscuits are on a green tray. There are stars, biscuits with almonds, and chocolate."
+          },
+          {
+            "de": "Im Hintergrund stehen eine orange Blume, Tassen und ein Stollen.",
+            "en": "In the background there's an orange flower, cups and a Stollen."
+          },
+          {
+            "de": "Zuerst probiere ich den Zimtstern in der Mitte.",
+            "en": "First I'd try the cinnamon star in the middle."
+          },
+          {
+            "de": "Das sind die Plätzchen von Frau Schulz, deren Rezept von ihrer Mutter kommt.",
+            "en": "These are Frau Schulz's biscuits, whose recipe comes from her mother."
+          }
+        ]
+      },
+      "tip": "The sein or ihr test: Frau Schulz und ihr Rezept, so deren Rezept. Two short sentences are always fine too."
+    },
+    {
+      "id": "a2-21.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-21.mistake.1",
+          "when": "Saturday, Frau Schulz's kitchen",
+          "setup": "Priya nearly slipped, then caught it.",
+          "said": {
+            "id": "a2-21.mistake.1.said",
+            "who": "priya",
+            "mood": "confused",
+            "de": "Ihre Tochter, dessen Kinder fast erwachsen sind ...",
+            "en": "Your daughter, whose children are almost grown up ..."
+          },
+          "reply": {
+            "id": "a2-21.mistake.1.reply",
+            "who": "schulz",
+            "mood": "happy",
+            "de": "Deren. Sehr gut, Sie haben sich selbst korrigiert!",
+            "en": "Deren. Very good, you corrected yourself!"
+          },
+          "fix": "The owner decides: die Tochter is feminine, so deren. Use the test: ihre Kinder → deren Kinder."
+        },
+        {
+          "id": "a2-21.mistake.2",
+          "when": "Sunday, a message to Maya",
+          "setup": "Priya writes about Felix.",
+          "said": {
+            "id": "a2-21.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Felix, dessen die Band in Clubs spielt, ist Frau Schulz' Enkel.",
+            "en": "Felix, whose band plays in clubs, is Frau Schulz's grandson."
+          },
+          "reply": {
+            "id": "a2-21.mistake.2.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Dessen Band, ohne die. Dessen macht den Job vom Artikel.",
+            "en": "Dessen Band, without die. Dessen does the article's job."
+          },
+          "fix": "No article after dessen or deren: Felix, dessen Band in Clubs spielt."
+        },
+        {
+          "id": "a2-21.mistake.3",
+          "when": "Monday, the office",
+          "setup": "Priya tells Lena about the neighbours.",
+          "said": {
+            "id": "a2-21.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Die Nachbarn, denen Hund immer bellt, wohnen unten.",
+            "en": "The neighbours whose dog always barks live downstairs."
+          },
+          "reply": {
+            "id": "a2-21.mistake.3.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Deren Hund. Denen ist für: Ich helfe ihnen.",
+            "en": "Deren Hund. Denen is for: I help them."
+          },
+          "fix": "deren with r means whose. denen with n is the dative: to or for whom."
+        }
+      ]
+    },
+    {
+      "id": "a2-21.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "In 2004 the journalist Bastian Sick published a book about everyday German grammar mistakes. Its title, Der Dativ ist dem Genitiv sein Tod, means the dative is killing the genitive, and it makes the very mistake it complains about: it uses the spoken dem Genitiv sein Tod instead of the correct der Tod des Genitivs. The book became a huge bestseller, and many Germans can still quote the title."
+    },
+    {
+      "id": "a2-21.s.quiz",
+      "type": "quiz",
+      "title": "Check dessen and deren",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-21.q1",
+          "q": "Mein Sohn, ___ Frau aus Spanien kommt, wohnt in Köln.",
+          "options": [
+            "dessen",
+            "deren"
+          ],
+          "answer": 0,
+          "why": "dessen",
+          "explain": "The owner is der Sohn, masculine. Frau being feminine doesn't matter.",
+          "whyNot": [
+            "",
+            "The owner decides, not Frau."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.q2",
+          "q": "Meine Tochter, ___ Kinder in München wohnen, kommt nicht.",
+          "options": [
+            "deren",
+            "dessen"
+          ],
+          "answer": 0,
+          "why": "deren",
+          "explain": "The owner is die Tochter, feminine.",
+          "whyNot": [
+            "",
+            "dessen is for masculine or neuter owners."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.q3",
+          "q": "Die Nachbarn, ___ Hund immer bellt, wohnen im Erdgeschoss.",
+          "options": [
+            "deren",
+            "dessen",
+            "denen"
+          ],
+          "answer": 0,
+          "why": "deren",
+          "explain": "The owners are plural, even though Hund is masculine.",
+          "whyNot": [
+            "",
+            "The owners are plural.",
+            "denen is the dative, not whose."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-21.q4",
+          "q": "Correct the mistake: Frau Schulz, dessen Enkel Gitarre spielt, backt tolle Plätzchen.",
+          "accept": [
+            "Frau Schulz, deren Enkel Gitarre spielt, backt tolle Plätzchen."
+          ],
+          "why": "Frau Schulz, deren Enkel Gitarre spielt, backt tolle Plätzchen.",
+          "explain": "The owner is a woman: you'd say ihr Enkel, so deren."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-21.q5",
+          "q": "Add the adjective ending: Frau Schulz, deren alt___ Kater Moritz heißt, mag keine Hunde.",
+          "accept": [
+            "alter",
+            "er"
+          ],
+          "why": "alter",
+          "explain": "After dessen and deren, the adjective behaves as if there were no article: alter Kater."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.q6",
+          "q": "What does this mean? Der Kollege, dessen Laptop kaputt ist, arbeitet heute zu Hause.",
+          "options": [
+            "The colleague whose laptop is broken is working from home today.",
+            "The colleague who broke the laptop is working from home today."
+          ],
+          "answer": 0,
+          "why": "The colleague whose laptop is broken is working from home today.",
+          "explain": "dessen + a noun with no article = whose.",
+          "whyNot": [
+            "",
+            "dessen Laptop is his laptop. Nobody broke it."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-21.q7",
+          "q": "Make one sentence: Das ist Herr Öztürk. Sein Späti ist bis Mitternacht offen.",
+          "accept": [
+            "Das ist Herr Öztürk, dessen Späti bis Mitternacht offen ist."
+          ],
+          "why": "Das ist Herr Öztürk, dessen Späti bis Mitternacht offen ist.",
+          "explain": "sein becomes dessen, and the verb goes to the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-21.q8",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Die Nachbarn, deren Hund bellt, wohnen unten.",
+            "Die Nachbarn, denen Hund bellt, wohnen unten.",
+            "Die Nachbarn, deren der Hund bellt, wohnen unten."
+          ],
+          "answer": 0,
+          "why": "Die Nachbarn, deren Hund bellt, wohnen unten.",
+          "explain": "deren means whose, with no article after it.",
+          "whyNot": [
+            "",
+            "denen is the dative.",
+            "No article after deren."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Don't worry: this is the rarest relative pronoun in speech. Memorise two lines and move on: mein Sohn, dessen Frau ... and meine Tochter, deren Kinder ... Recognising them is enough for now.",
+      "revisit": "a2-21.s.forms"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 to 4 or 8? Use the sein/ihr test on the owner, every time. Missed 5? Review the no-article adjective endings from Module 2. Missed 6 or 7? No article after dessen and deren, and the verb still goes last.",
+      "revisit": "a2-21.s.think"
+    },
+    {
+      "min": 7,
+      "text": "Excellent. You can read German news and Wikipedia with much less stopping."
+    }
+  ],
+  "task": {
+    "text": "Read one short German Wikipedia article about a person you admire, and find every dessen or deren. For each one, say in English whose thing it is.",
+    "checklist": [
+      "One German article read",
+      "Every dessen and deren found",
+      "Whose thing it is, said in English"
+    ]
+  }
+}

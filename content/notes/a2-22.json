@@ -1,0 +1,28 @@
+{
+  "key": "a2-22",
+  "lessonId": "a2-22",
+  "title": "Relative clauses: wer and was",
+  "topic": "Word order",
+  "tags": ["Relativsatz", "relative clause", "wer", "was", "alles, was"],
+  "rule": "wer = whoever, with no noun in front; the main verb comes straight after the comma. was after alles, nichts, etwas, a superlative with no noun, or a whole sentence.",
+  "body": "| Slot 1: the wer clause | Slot 2 | Rest |\n| --- | --- | --- |\n| Wer zu spät kommt, | **muss** | ein Lied singen. |\n| Wer Fehler macht, | (der) **lernt**. | |\n\n| You're describing ... | Use | Example |\n| --- | --- | --- |\n| a specific neuter noun | das | Das Buch, **das** ich lese ... |\n| alles, nichts, etwas, vieles | was | Alles, **was** ich lese ... |\n| a superlative with no noun | was | Das Beste, **was** ich gegessen habe ... |\n| a whole sentence | was | Ich lese viel, **was** mir hilft. |\n\n**Writing rules**\n\nFor a note on the fridge, a party or a club: start each with *Wer ...*, then the main verb at once: *Wer kommt, bringt etwas mit.* Add one *Alles, was ...* line.",
+  "examples": [
+    {
+      "german": "Wer zu spät kommt, muss ein Weihnachtslied singen.",
+      "english": "Whoever is late has to sing a Christmas song."
+    },
+    {
+      "german": "Alles, was auf dem Tisch steht, ist lecker.",
+      "english": "Everything on the table is delicious."
+    },
+    {
+      "german": "Das ist das Beste, was ich dieses Jahr gegessen habe.",
+      "english": "That's the best thing I've eaten this year."
+    },
+    {
+      "german": "Carlos hat für alle gekocht, was ich fantastisch finde.",
+      "english": "Carlos cooked for everyone, which I think is fantastic."
+    }
+  ],
+  "exceptions": "Never er after the wer clause: Wer kommt, bringt ... (or der bringt). Never wer after a noun: der Lehrer, der lacht. After etwas, das is also correct."
+}

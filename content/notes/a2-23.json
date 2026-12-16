@@ -1,0 +1,36 @@
+{
+  "key": "a2-23",
+  "lessonId": "a2-23",
+  "title": "Someone, no one, everyone: jemand, niemand, man",
+  "topic": "Other",
+  "tags": [
+    "Indefinitpronomen",
+    "jemand",
+    "niemand",
+    "man",
+    "jeder",
+    "alle",
+    "exam writing"
+  ],
+  "rule": "One negative per idea: niemandem etwas. jemand/niemand: -en as object, -em in the dative. jeder is singular, alle plural. man takes the er verb and stays man.",
+  "body": "| German | English | Verb |\n| --- | --- | --- |\n| man | you, one, people | singular |\n| jemand / niemand | someone / no one | singular |\n| jeder | everyone, each | singular |\n| alle | everyone, all | plural |\n| etwas (spoken *was*) / nichts / alles | something / nothing / everything | singular |\n\n| Case | someone | no one |\n| --- | --- | --- |\n| Subject | jemand | niemand |\n| Object | jemand**en** | niemand**en** |\n| Dative | jemand**em** | niemand**em** |\n\n- *irgend-* makes it vague: *irgendwas, irgendwer, irgendwo, irgendwann, irgendwie*.\n\n**For the exam**\n\nAsking a group in Schreiben Teil 1 (a chat or an email to neighbours or colleagues): *Hat jemand ...? Kann mir jemand ...?* Say why, offer something back, and sign with your name.",
+  "examples": [
+    {
+      "german": "Hat jemand sein Geschenk vergessen?",
+      "english": "Has anyone forgotten their present?"
+    },
+    {
+      "german": "Ich habe niemandem etwas gesagt.",
+      "english": "I didn't tell anyone anything."
+    },
+    {
+      "german": "Jeder bringt etwas mit. Alle bringen etwas mit.",
+      "english": "Everyone brings something."
+    },
+    {
+      "german": "Wenn man Hunger hat, isst man etwas.",
+      "english": "When you're hungry, you eat something."
+    }
+  ],
+  "exceptions": "Never two negatives: not niemandem nichts. Never switch from man to er. alle (everyone) is plural, alles (everything) singular. man has one n; der Mann has two."
+}

@@ -1,0 +1,1363 @@
+{
+  "id": "a2-22",
+  "number": "22",
+  "module": "a2-m5",
+  "title": "Whoever is late has to sing",
+  "goal": "Make general statements and rules (Wer ..., ...), and talk about everything that, nothing that and the best thing that with was.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya carried home biscuits and a plan.",
+    "teaser": "The Secret Santa reveal."
+  },
+  "words": [
+    {
+      "id": "w.wer-relativ",
+      "de": "Wer ..., ...",
+      "en": "whoever, anyone who (verb at the end)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.alles-was",
+      "de": "alles, was ...",
+      "en": "everything that ...",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.weihnachtslied",
+      "de": "Weihnachtslied",
+      "en": "Christmas song, carol",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Weihnachtslieder"
+    },
+    {
+      "id": "w.kinderpunsch",
+      "de": "Kinderpunsch",
+      "en": "warm fruit punch with no alcohol",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.fehler",
+      "de": "Fehler",
+      "en": "mistake, bug",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Fehler"
+    },
+    {
+      "id": "w.lecker",
+      "de": "lecker",
+      "en": "tasty",
+      "pos": "adj"
+    },
+    {
+      "id": "w.uebrig",
+      "de": "übrig",
+      "en": "left over",
+      "pos": "adj"
+    },
+    {
+      "id": "w.aufraeumen",
+      "de": "aufräumen",
+      "en": "to tidy up",
+      "pos": "verb",
+      "thirdPerson": "räumt auf"
+    },
+    {
+      "id": "w.abwaschen",
+      "de": "abwaschen",
+      "en": "to wash up",
+      "pos": "verb",
+      "thirdPerson": "wäscht ab"
+    },
+    {
+      "id": "w.putzplan",
+      "de": "Putzplan",
+      "en": "cleaning rota",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Putzpläne"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-22.s.scene",
+      "type": "dialogue",
+      "title": "The last class before Christmas",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for wer at the start of a rule, and was after alles, nichts and etwas.",
+      "moments": [
+        {
+          "id": "a2-22.scene.m1",
+          "scene": "classroom",
+          "time": "evening",
+          "place": "Tuesday evening, the Volkshochschule · tables pushed together, food everywhere",
+          "lines": [
+            {
+              "id": "a2-22.scene.m1.1",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Liebe Leute, heute kein Test. Heute feiern wir! Aber es gibt Regeln. Wer zu spät kommt, muss ein Weihnachtslied singen.",
+              "en": "Dear all, no test today. Today we celebrate! But there are rules. Whoever is late has to sing a Christmas song."
+            },
+            {
+              "id": "a2-22.scene.m1.2",
+              "who": "carlos",
+              "mood": "surprised",
+              "de": "Nossa! Dann komme ich nie wieder zu spät.",
+              "en": "Wow! Then I'll never be late again."
+            },
+            {
+              "id": "a2-22.scene.m1.3",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Und wer Plätzchen mitgebracht hat, bekommt einen Kinderpunsch.",
+              "en": "And whoever has brought biscuits gets a children's punch."
+            },
+            {
+              "id": "a2-22.scene.m1.4",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Ich habe alles mitgebracht, was ich gestern gekocht habe. Brigadeiros, Pão de queijo ...",
+              "en": "I've brought everything I cooked yesterday. Brigadeiros, cheese bread ..."
+            },
+            {
+              "id": "a2-22.scene.m1.5",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Carlos, das ist das Beste, was ich dieses Jahr gegessen habe.",
+              "en": "Carlos, that's the best thing I've eaten this year."
+            },
+            {
+              "id": "a2-22.scene.m1.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ich habe auch etwas, was ihr noch nicht kennt: Gulab Jamun. Mit Rosensirup.",
+              "en": "I've got something you don't know yet too: gulab jamun. With rose syrup."
+            },
+            {
+              "id": "a2-22.scene.m1.7",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Carlos, gibt es etwas, was Sie nicht kochen können?",
+              "en": "Carlos, is there anything you can't cook?"
+            },
+            {
+              "id": "a2-22.scene.m1.8",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Es gibt nichts, was ich nicht probiere!",
+              "en": "There's nothing I won't try!"
+            }
+          ],
+          "collects": [
+            "w.wer-relativ",
+            "w.weihnachtslied",
+            "w.kinderpunsch",
+            "w.alles-was"
+          ]
+        },
+        {
+          "id": "a2-22.scene.m2",
+          "scene": "classroom",
+          "time": "evening",
+          "place": "A few minutes later",
+          "lines": [
+            {
+              "id": "a2-22.scene.m2.1",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Alles, das auf dem Tisch steht, ist lecker!",
+              "en": "Everything on the table is delicious!",
+              "mistake": true
+            },
+            {
+              "id": "a2-22.scene.m2.2",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Fast perfekt, Priya: Alles, was auf dem Tisch steht. Nach alles kommt was.",
+              "en": "Almost perfect, Priya: alles, was auf dem Tisch steht. After alles comes was."
+            },
+            {
+              "id": "a2-22.scene.m2.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Danke! Ich vergesse das immer.",
+              "en": "Thanks! I always forget that."
+            },
+            {
+              "id": "a2-22.scene.m2.4",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Kein Problem. Sie kennen meine Regel: Wer Fehler macht, der lernt.",
+              "en": "No problem. You know my rule: whoever makes mistakes learns."
+            },
+            {
+              "id": "a2-22.scene.m2.5",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Ha! Zu spät! Singen, singen!",
+              "en": "Ha! Late! Sing, sing!"
+            },
+            {
+              "id": "a2-22.scene.m2.6",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Carlos hat für alle gekocht, was ich übrigens fantastisch finde. Aber jetzt: O Tannenbaum, bitte!",
+              "en": "Carlos has cooked for everyone, which I think is fantastic, by the way. But now: O Tannenbaum, please!"
+            }
+          ],
+          "collects": [
+            "w.lecker",
+            "w.fehler"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-22.s.hoeren",
+      "type": "exercise",
+      "title": "The last class",
+      "skill": "hoeren",
+      "part": "Teil 4",
+      "intro": "Herr Brandt talks to the class. Richtig or falsch? A tip: a statement can mix facts. One part sounds right, but one detail is wrong.",
+      "source": {
+        "kind": "listen",
+        "place": "Room 2.14",
+        "lines": [
+          {
+            "id": "a2-22.hoeren.1",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Liebe Leute, heute gibt es keinen Test. Heute feiern wir! Aber es gibt Regeln. Wer zu spät kommt, muss ein Weihnachtslied singen.",
+            "en": "Dear all, there's no test today. Today we celebrate! But there are rules. Whoever is late has to sing a Christmas song."
+          },
+          {
+            "id": "a2-22.hoeren.2",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Und schauen Sie mal auf den Tisch: Brigadeiros aus Brasilien, Gulab Jamun aus Indien, Baklava aus der Türkei. Alles, was Sie mitgebracht haben, sieht fantastisch aus.",
+            "en": "And look at the table: brigadeiros from Brazil, gulab jamun from India, baklava from Turkey. Everything you've brought looks fantastic."
+          },
+          {
+            "id": "a2-22.hoeren.3",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Und Sie kennen meine Regel: Wer Fehler macht, der lernt.",
+            "en": "And you know my rule: whoever makes mistakes learns."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-22.hoeren.q1",
+          "statement": "Wer zu spät kommt, muss ein Lied singen.",
+          "answer": true,
+          "why": "Richtig: Wer zu spät kommt, muss ein Weihnachtslied singen."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-22.hoeren.q2",
+          "statement": "Heute gibt es einen Test.",
+          "answer": false,
+          "why": "Falsch: heute gibt es keinen Test."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-22.hoeren.q3",
+          "statement": "Alles, was die Teilnehmer gekocht haben, ist aus Deutschland.",
+          "answer": false,
+          "why": "Falsch: it sounds positive, but the food is from Brazil, India and Turkey."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-22.hoeren.q4",
+          "statement": "Herr Brandt findet Fehler schlecht.",
+          "answer": false,
+          "why": "Falsch: Wer Fehler macht, der lernt."
+        }
+      ]
+    },
+    {
+      "id": "a2-22.s.wer",
+      "type": "explore",
+      "title": "wer: whoever, anyone who",
+      "intro": "Until now, every relative clause described a noun: der Mann, der ... wer has no noun in front. It talks about people in general, which makes it perfect for rules and advice. The wer clause has its verb at the end, and the whole clause counts as slot 1, so the main verb comes straight after the comma.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Slot 1: the wer clause",
+          "Slot 2: main verb",
+          "Rest"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "Wer zu spät kommt,",
+            "muss",
+            "ein Lied singen."
+          ],
+          [
+            "Wer Fehler macht,",
+            "lernt.",
+            ""
+          ],
+          [
+            "Wer Fragen hat,",
+            "kann",
+            "mich gern anrufen."
+          ],
+          [
+            "Wer Hunger hat,",
+            "kann",
+            "sich bedienen."
+          ]
+        ]
+      },
+      "fact": "You can pick up the wer clause with der for a strong rule: Wer Fehler macht, der lernt. It's der, never er."
+    },
+    {
+      "id": "a2-22.s.sayings",
+      "type": "explore",
+      "title": "Sayings with wer",
+      "intro": "German loves old sayings built with wer. You'll hear these in daily life. Tap each one for what it really means.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-22.sayings.a",
+            "label": "Wer A sagt ...",
+            "de": "Wer A sagt, muss auch B sagen.",
+            "detail": "If you start something, you have to finish it.",
+            "listen": true
+          },
+          {
+            "id": "a2-22.sayings.rost",
+            "label": "Wer rastet ...",
+            "de": "Wer rastet, der rostet.",
+            "detail": "If you stop moving, you get stiff, like metal that rusts. People say it to older people who keep active.",
+            "listen": true
+          },
+          {
+            "id": "a2-22.sayings.lacht",
+            "label": "Wer zuletzt lacht ...",
+            "de": "Wer zuletzt lacht, lacht am besten.",
+            "detail": "Don't celebrate too early: the person who wins in the end is happiest.",
+            "listen": true
+          },
+          {
+            "id": "a2-22.sayings.zeit",
+            "label": "Wer nicht kommt zur rechten Zeit ...",
+            "de": "Wer nicht kommt zur rechten Zeit, der muss essen, was übrig bleibt.",
+            "detail": "Latecomers get the leftovers. The unusual word order is old, and it's kept for the rhyme.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-22.s.was",
+      "type": "explore",
+      "title": "was after alles, nichts, etwas",
+      "intro": "After words that don't name a specific thing, German uses was instead of das. Comma, was, verb at the end, as always.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Word",
+          "Example",
+          "English"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "alles",
+            "Alles, was auf dem Tisch steht, ist vegan.",
+            "Everything on the table is vegan."
+          ],
+          [
+            "nichts",
+            "Es gibt nichts, was Carlos nicht kocht.",
+            "There's nothing Carlos doesn't cook."
+          ],
+          [
+            "etwas",
+            "Ich habe etwas, was ihr nicht kennt.",
+            "I've got something you don't know."
+          ],
+          [
+            "vieles",
+            "Vieles, was in Berlin normal ist, finde ich komisch.",
+            "A lot that's normal in Berlin seems strange to me."
+          ],
+          [
+            "das",
+            "Das, was du sagst, stimmt.",
+            "What you're saying is true."
+          ]
+        ]
+      },
+      "fact": "After etwas, both was and das are correct: das sounds a little more formal. After alles and nichts, use was."
+    },
+    {
+      "id": "a2-22.s.best",
+      "type": "explore",
+      "title": "das Beste, was ... and a whole sentence",
+      "intro": "Two more places where was belongs. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-22.best.beste",
+            "label": "A superlative with no noun",
+            "de": "Das ist das Beste, was ich dieses Jahr gegessen habe.",
+            "detail": "das Beste, das Schönste, das Einzige, das Erste: when no noun follows, use was.",
+            "listen": true
+          },
+          {
+            "id": "a2-22.best.noun",
+            "label": "But with a noun ...",
+            "de": "Das ist der beste Glühwein, den ich kenne.",
+            "detail": "A real noun follows the superlative, so go back to der, die, das: der Glühwein, den.",
+            "listen": true
+          },
+          {
+            "id": "a2-22.best.sentence",
+            "label": "Commenting on a whole sentence",
+            "de": "Carlos hat für alle gekocht, was ich fantastisch finde.",
+            "detail": "was refers to everything before it. Test: can you say and that? Carlos cooked for everyone, and that's fantastic. Then use was.",
+            "listen": true
+          },
+          {
+            "id": "a2-22.best.zug",
+            "label": "Another one",
+            "de": "Der Zug war pünktlich, was in Deutschland nicht immer passiert.",
+            "detail": "The train was on time, which doesn't always happen in Germany.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-22.s.dasorwas",
+      "type": "explore",
+      "title": "das or was?",
+      "intro": "One table to decide.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "You're describing ...",
+          "Use",
+          "Example"
+        ],
+        "deColumns": [
+          2
+        ],
+        "rows": [
+          [
+            "a specific neuter noun",
+            "das",
+            "Das Buch, das ich lese, ist spannend."
+          ],
+          [
+            "alles, nichts, etwas, vieles",
+            "was",
+            "Alles, was ich lese, ist spannend."
+          ],
+          [
+            "a superlative with no noun",
+            "was",
+            "Das Beste, was ich gelesen habe ..."
+          ],
+          [
+            "a whole sentence",
+            "was",
+            "Ich lese viel, was mir hilft."
+          ]
+        ]
+      },
+      "fact": "In casual speech in many regions you'll hear das Auto, was ich gekauft habe. Understand it, but write das Auto, das ..."
+    },
+    {
+      "id": "a2-22.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Alles, das auf dem Tisch steht",
+      "goal": "Everything on the table is delicious.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-22.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Alles, das auf dem Tisch steht, ist lecker.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-22.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Alles, was auf dem Tisch steht, ist lecker.",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "alles → was",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-22.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "das Beste, was ich gegessen habe",
+                "at": [
+                  30,
+                  195
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-22.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Wer zu spät kommt, muss singen.",
+                "at": [
+                  30,
+                  260
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "c",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-22.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "..., was ich toll finde.",
+                "at": [
+                  30,
+                  325
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "dn",
+                "text": "a whole sentence",
+                "at": [
+                  30,
+                  363
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-22.think.1",
+          "ask": "Priya said Alles, das auf dem Tisch steht. What does Aylin change?",
+          "answer": "After alles comes was: Alles, was auf dem Tisch steht.",
+          "why": "Aylin's trick: alles and was both end in s. They belong together."
+        },
+        {
+          "kind": "try",
+          "id": "a2-22.think.2",
+          "prompt": "Everything on the table is delicious:",
+          "options": [
+            "Alles, was auf dem Tisch steht, ist lecker.",
+            "Alles, das auf dem Tisch steht, ist lecker.",
+            "Alles, was auf dem Tisch steht, lecker ist."
+          ],
+          "answer": 0,
+          "explain": "alles takes was. Then ist follows the second comma.",
+          "whyNot": [
+            "",
+            "After alles, use was.",
+            "After the relative clause, the main verb comes next: ist lecker."
+          ],
+          "build": "Alles, **was** auf dem Tisch **steht**, ist lecker."
+        },
+        {
+          "kind": "try",
+          "id": "a2-22.think.3",
+          "prompt": "That's the best thing I've eaten this year:",
+          "options": [
+            "Das ist das Beste, was ich dieses Jahr gegessen habe.",
+            "Das ist das Beste, das ich dieses Jahr gegessen habe.",
+            "Das ist das Beste, wer ich dieses Jahr gegessen habe."
+          ],
+          "answer": 0,
+          "explain": "A superlative with no noun after it takes was.",
+          "whyNot": [
+            "",
+            "das Beste has no noun after it, so was.",
+            "wer is only for people."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-22.think.4",
+          "prompt": "Whoever is late has to sing:",
+          "options": [
+            "Wer zu spät kommt, muss singen.",
+            "Wer zu spät kommt, er muss singen.",
+            "Wer zu spät kommt, singen muss."
+          ],
+          "answer": 0,
+          "explain": "The wer clause is slot 1, so the main verb muss comes straight after the comma.",
+          "whyNot": [
+            "",
+            "If you add a pronoun, it's der, never er.",
+            "The main verb goes in slot 2, right after the comma."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-22.think.5",
+          "prompt": "Carlos cooked for everyone, which I think is great:",
+          "options": [
+            "Carlos hat für alle gekocht, was ich toll finde.",
+            "Carlos hat für alle gekocht, das ich toll finde.",
+            "Carlos hat für alle gekocht, welches ich toll finde."
+          ],
+          "answer": 0,
+          "explain": "which refers to the whole sentence, so it's was.",
+          "whyNot": [
+            "",
+            "das would need a neuter noun before it.",
+            "welches isn't used here."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-22.think.6",
+          "ask": "So when do you use was?",
+          "answer": "After alles, nichts, etwas, vieles, after a superlative with no noun, and for a whole sentence.",
+          "why": "For a specific noun, it's still der, die, das. And wer is for people in general, with no noun in front."
+        }
+      ],
+      "finish": {
+        "de": "Alles, was auf dem Tisch steht, ist lecker!",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-22.s.practice",
+      "type": "practice",
+      "title": "wer and was",
+      "rule": "wer for people in general, then the main verb after the comma. was after alles, nichts, etwas, a superlative with no noun, or a whole sentence.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-22.prac.q1",
+          "q": "___ zu spät kommt, muss singen.",
+          "options": [
+            "Wer",
+            "Der",
+            "Was"
+          ],
+          "answer": 0,
+          "why": "A general rule about people, with no noun before it: Wer.",
+          "whyNot": [
+            "",
+            "der needs a noun before it: der Mann, der ...",
+            "was is for things."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-22.prac.q2",
+          "q": "Alles, ___ auf dem Tisch steht, ist vegan.",
+          "options": [
+            "was",
+            "das",
+            "wer"
+          ],
+          "answer": 0,
+          "why": "After alles, German uses was.",
+          "whyNot": [
+            "",
+            "Not after alles.",
+            "wer is for people."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-22.prac.q3",
+          "q": "Das ist das Beste, ___ ich je gegessen habe.",
+          "options": [
+            "was",
+            "das"
+          ],
+          "answer": 0,
+          "why": "das Beste has no noun after it: was.",
+          "whyNot": [
+            "",
+            "No noun follows das Beste, so was."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-22.prac.q4",
+          "q": "Das Buch, ___ ich gerade lese, ist spannend.",
+          "options": [
+            "das",
+            "was"
+          ],
+          "answer": 0,
+          "why": "das Buch is a specific neuter noun: das.",
+          "whyNot": [
+            "",
+            "was is for alles, nichts, etwas, not a specific noun."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-22.prac.q5",
+          "q": "Correct the mistake: Wer Plätzchen mitbringt, er bekommt einen Punsch.",
+          "accept": [
+            "Wer Plätzchen mitbringt, bekommt einen Punsch.",
+            "Wer Plätzchen mitbringt, der bekommt einen Punsch."
+          ],
+          "why": "Wer Plätzchen mitbringt, bekommt einen Punsch. If you add a pronoun, it's der."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-22.prac.q6",
+          "q": "Make one sentence with was: Carlos hat für alle gekocht. Das finde ich toll.",
+          "accept": [
+            "Carlos hat für alle gekocht, was ich toll finde."
+          ],
+          "why": "Carlos hat für alle gekocht, was ich toll finde."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-22.prac.q7",
+          "q": "In German: There's nothing I don't like here.",
+          "accept": [
+            "Hier gibt es nichts, was ich nicht mag.",
+            "Es gibt hier nichts, was ich nicht mag."
+          ],
+          "why": "Hier gibt es nichts, was ich nicht mag."
+        }
+      ]
+    },
+    {
+      "id": "a2-22.s.cards",
+      "type": "flipCards",
+      "title": "Rules and compliments",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-22.card.1",
+          "de": "Wer Lust hat, kann mitkommen.",
+          "back": "Invite anyone who wants to come."
+        },
+        {
+          "id": "a2-22.card.2",
+          "de": "Das ist das Beste, was ich dieses Jahr gegessen habe.",
+          "back": "Compliment food."
+        },
+        {
+          "id": "a2-22.card.3",
+          "de": "Nimm dir alles, was du möchtest.",
+          "back": "Offer food to a guest."
+        },
+        {
+          "id": "a2-22.card.4",
+          "de": "Gibt es etwas, was ich mitbringen kann?",
+          "back": "Offer to bring something."
+        },
+        {
+          "id": "a2-22.card.5",
+          "de": "Das ist alles, was ich weiß.",
+          "back": "Say you've told everything you know."
+        },
+        {
+          "id": "a2-22.card.6",
+          "de": "Er hat abgewaschen, was ich super finde.",
+          "back": "React to a whole situation."
+        }
+      ]
+    },
+    {
+      "id": "a2-22.s.lesen",
+      "type": "exercise",
+      "title": "The WG rules",
+      "skill": "lesen",
+      "part": "Teil 2",
+      "intro": "The rules on the WG fridge. Read them, then choose the answer.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "jonas",
+          "heading": "WG-Regeln",
+          "headingEn": "Flatshare rules",
+          "body": [
+            {
+              "id": "a2-22.rules.1",
+              "de": "1. Wer kocht, muss nicht abwaschen.",
+              "en": "1. Whoever cooks doesn't have to wash up."
+            },
+            {
+              "id": "a2-22.rules.2",
+              "de": "2. Wer den letzten Kaffee nimmt, kauft neuen.",
+              "en": "2. Whoever takes the last coffee buys new."
+            },
+            {
+              "id": "a2-22.rules.3",
+              "de": "3. Alles, was im Kühlschrank kein Namensschild hat, dürfen alle essen.",
+              "en": "3. Everyone can eat anything in the fridge that has no name label."
+            },
+            {
+              "id": "a2-22.rules.4",
+              "de": "4. Wer Gäste über Nacht hat, sagt vorher Bescheid.",
+              "en": "4. Whoever has guests overnight lets the others know beforehand."
+            },
+            {
+              "id": "a2-22.rules.5",
+              "de": "5. Wer den Putzplan vergisst, putzt eine Woche extra.",
+              "en": "5. Whoever forgets the cleaning rota cleans an extra week."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-22.lesen.q1",
+          "q": "Priya has cooked. Must she wash up?",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "answer": 1,
+          "why": "Wer kocht, muss nicht abwaschen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-22.lesen.q2",
+          "q": "Jonas finds a yoghurt in the fridge without a name. Can he eat it?",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "answer": 0,
+          "why": "Alles, was kein Namensschild hat, dürfen alle essen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-22.lesen.q3",
+          "q": "Priya forgot to clean. What happens?",
+          "options": [
+            "nothing",
+            "she pays €5",
+            "she cleans an extra week"
+          ],
+          "answer": 2,
+          "why": "Wer den Putzplan vergisst, putzt eine Woche extra."
+        }
+      ]
+    },
+    {
+      "id": "a2-22.s.schreiben",
+      "type": "yourTurn",
+      "title": "Party rules",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Write three rules for your New Year's Eve party (20 to 30 words). Use wer twice and alles, was once.",
+      "points": [
+        "A rule about food or drinks, with wer.",
+        "A rule about midnight or the next day, with wer.",
+        "A rule with alles, was."
+      ],
+      "words": [
+        "Unsere Silvester-Regeln:",
+        "Wer kommt, bringt ...",
+        "Wer um Mitternacht ..., muss ...",
+        "Alles, was übrig bleibt, ..."
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "note",
+          "who": "priya",
+          "heading": "Unsere Silvester-Regeln",
+          "headingEn": "Our New Year's Eve rules",
+          "body": [
+            {
+              "id": "a2-22.party.1",
+              "de": "Wer kommt, bringt etwas zu essen mit.",
+              "en": "Whoever comes brings something to eat."
+            },
+            {
+              "id": "a2-22.party.2",
+              "de": "Wer um Mitternacht schläft, muss am 1. Januar aufräumen.",
+              "en": "Whoever is asleep at midnight has to tidy up on 1 January."
+            },
+            {
+              "id": "a2-22.party.3",
+              "de": "Alles, was übrig bleibt, nehmen die Gäste mit!",
+              "en": "The guests take home everything that's left over!"
+            }
+          ]
+        }
+      },
+      "tip": "Each rule: wer clause with the verb at the end, comma, then the main verb straight away: Wer kommt, bringt ..."
+    },
+    {
+      "id": "a2-22.s.sprechen",
+      "type": "yourTurn",
+      "title": "Rules and compliments",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Exam style: four cards. Ask your partner a question with each word, and answer. Then make three rules for your German class with Wer ..., ...",
+      "points": [
+        "Regeln?",
+        "Kochen?",
+        "Lieblingsessen?",
+        "Party?"
+      ],
+      "words": [
+        "Wer ..., muss / darf / bekommt ...",
+        "Das ist das Beste, was ...",
+        "Es gibt nichts, was ...",
+        "Alles, was ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Kochst du gern? — Ja, aber das Einzige, was ich richtig gut kann, ist Dal.",
+            "en": "Do you like cooking? — Yes, but the only thing I can do really well is dal."
+          },
+          {
+            "de": "Was ist dein Lieblingsessen? — Das Beste, was ich in Berlin gegessen habe, ist Carlos' Feijoada.",
+            "en": "What's your favourite food? — The best thing I've eaten in Berlin is Carlos's feijoada."
+          },
+          {
+            "de": "Wer zu spät kommt, bringt Kuchen mit.",
+            "en": "Whoever is late brings cake."
+          },
+          {
+            "de": "Wer Englisch spricht, zahlt einen Euro in die Kasse.",
+            "en": "Whoever speaks English pays a euro into the kitty."
+          },
+          {
+            "de": "Wer eine Frage hat, darf immer fragen.",
+            "en": "Whoever has a question may always ask."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 1: short, full answers. Das Beste, was ... is an easy way to sound fluent."
+    },
+    {
+      "id": "a2-22.s.bild",
+      "type": "yourTurn",
+      "title": "The buffet",
+      "skill": "bild",
+      "task": "Describe the photo of the class buffet. Then compliment the food with was, and make one buffet rule with wer.",
+      "points": [
+        "What can you see, and where?",
+        "Two compliments: Das ist das Beste, was ... / Alles, was ...",
+        "One rule: Wer ..., ..."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "vorne, hinten, links, rechts",
+        "Alles, was auf dem Tisch steht, ...",
+        "Das ist das Beste, was ...",
+        "Wer zuerst kommt, ..."
+      ],
+      "picture": {
+        "id": "potluck-buffet",
+        "spots": [
+          {
+            "id": "buffet-brezeln",
+            "x": 25,
+            "y": 7,
+            "article": "die",
+            "de": "Brezeln",
+            "en": "the pretzels"
+          },
+          {
+            "id": "buffet-trauben",
+            "x": 7,
+            "y": 15,
+            "article": "die",
+            "de": "Weintrauben",
+            "en": "the grapes"
+          },
+          {
+            "id": "buffet-kaese",
+            "x": 30,
+            "y": 30,
+            "article": "der",
+            "de": "Käse",
+            "en": "the cheese"
+          },
+          {
+            "id": "buffet-oliven",
+            "x": 46,
+            "y": 30,
+            "article": "die",
+            "de": "Oliven",
+            "en": "the olives"
+          },
+          {
+            "id": "buffet-servietten",
+            "x": 37,
+            "y": 49,
+            "article": "die",
+            "de": "Servietten",
+            "en": "the napkins"
+          },
+          {
+            "id": "buffet-brot",
+            "x": 7,
+            "y": 55,
+            "article": "das",
+            "de": "Brot",
+            "en": "the bread"
+          },
+          {
+            "id": "buffet-paprika",
+            "x": 58,
+            "y": 58,
+            "article": "die",
+            "de": "Paprika",
+            "en": "the pepper (vegetable)"
+          },
+          {
+            "id": "buffet-kuchen",
+            "x": 32,
+            "y": 78,
+            "article": "der",
+            "de": "Kuchen",
+            "en": "the cake"
+          },
+          {
+            "id": "buffet-karotten",
+            "x": 56,
+            "y": 86,
+            "article": "die",
+            "de": "Karotten",
+            "en": "the carrots"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man ein großes Buffet auf einem langen Tisch.",
+            "en": "In the picture you can see a big buffet on a long table."
+          },
+          {
+            "de": "Vorne liegen Brot, Schokoladenkuchen und Karotten, hinten Brezeln und Käse.",
+            "en": "At the front there's bread, chocolate cake and carrots, at the back pretzels and cheese."
+          },
+          {
+            "de": "In der Mitte liegen grüne Servietten.",
+            "en": "Green napkins lie in the middle."
+          },
+          {
+            "de": "Alles, was auf dem Tisch steht, sieht lecker aus.",
+            "en": "Everything on the table looks delicious."
+          },
+          {
+            "de": "Der Schokoladenkuchen ist das Beste, was ich heute gegessen habe.",
+            "en": "The chocolate cake is the best thing I've eaten today."
+          },
+          {
+            "de": "Und die Regel: Wer zuletzt kommt, muss abwaschen!",
+            "en": "And the rule: whoever comes last has to wash up!"
+          }
+        ]
+      },
+      "tip": "After alles and das Beste, use was. After the wer clause, the main verb comes straight away."
+    },
+    {
+      "id": "a2-22.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-22.mistake.1",
+          "when": "Tuesday, the last class",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-22.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Alles, das auf dem Tisch steht, ist lecker!",
+            "en": "Everything on the table is delicious!"
+          },
+          "reply": {
+            "id": "a2-22.mistake.1.reply",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Alles, was auf dem Tisch steht. Nach alles kommt was.",
+            "en": "Alles, was auf dem Tisch steht. After alles comes was."
+          },
+          "fix": "After alles, nichts, etwas and vieles, use was. Aylin's trick: alles and was both end in s."
+        },
+        {
+          "id": "a2-22.mistake.2",
+          "when": "Wednesday, the WG kitchen",
+          "setup": "Priya writes a new rule.",
+          "said": {
+            "id": "a2-22.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Wer den letzten Kaffee nimmt, er kauft neuen.",
+            "en": "Whoever takes the last coffee buys new."
+          },
+          "reply": {
+            "id": "a2-22.mistake.2.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Ohne er: Wer den letzten Kaffee nimmt, kauft neuen. Und das bist meistens du.",
+            "en": "Without er: whoever takes the last coffee buys new. And that's usually you."
+          },
+          "fix": "After the wer clause, the main verb comes straight away. If you want a pronoun there, it's der, never er."
+        },
+        {
+          "id": "a2-22.mistake.3",
+          "when": "Thursday, the office",
+          "setup": "Priya tells Maya about Herr Brandt.",
+          "said": {
+            "id": "a2-22.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Herr Brandt ist der Lehrer, wer immer lacht.",
+            "en": "Herr Brandt is the teacher who always laughs."
+          },
+          "reply": {
+            "id": "a2-22.mistake.3.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Der Lehrer, der immer lacht. Wer nur ohne Nomen davor.",
+            "en": "Der Lehrer, der immer lacht. Wer only with no noun in front."
+          },
+          "fix": "After a noun, it's always der, die or das: der Lehrer, der ... wer only works with no noun before it."
+        }
+      ]
+    },
+    {
+      "id": "a2-22.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Every December, cinemas and university lecture halls across Germany show Die Feuerzangenbowle, a 1944 comedy about a grown man who goes back to school disguised as a pupil. Students turn the screenings into a party: they bring torches, alarm clocks and bells, join in with famous lines and drink Feuerzangenbowle, the hot punch from the film. It's made by setting fire to a sugar loaf soaked in rum, above a bowl of mulled wine."
+    },
+    {
+      "id": "a2-22.s.quiz",
+      "type": "quiz",
+      "title": "Check wer and was",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-22.q1",
+          "q": "___ zu spät kommt, muss singen.",
+          "options": [
+            "Wer",
+            "Der",
+            "Was"
+          ],
+          "answer": 0,
+          "why": "Wer",
+          "explain": "A general rule about people, with no noun before it.",
+          "whyNot": [
+            "",
+            "der needs a noun before it.",
+            "was is for things."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-22.q2",
+          "q": "Alles, ___ auf dem Tisch steht, ist vegan.",
+          "options": [
+            "was",
+            "das"
+          ],
+          "answer": 0,
+          "why": "was",
+          "explain": "After alles, German uses was.",
+          "whyNot": [
+            "",
+            "Not after alles."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-22.q3",
+          "q": "Das ist das Beste, ___ ich je gegessen habe.",
+          "options": [
+            "was",
+            "das"
+          ],
+          "answer": 0,
+          "why": "was",
+          "explain": "das Beste is a superlative with no noun after it.",
+          "whyNot": [
+            "",
+            "No noun follows das Beste."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-22.q4",
+          "q": "Das Buch, ___ ich gerade lese, ist spannend.",
+          "options": [
+            "das",
+            "was"
+          ],
+          "answer": 0,
+          "why": "das",
+          "explain": "das Buch is a specific neuter noun.",
+          "whyNot": [
+            "",
+            "was is for alles, nichts, etwas."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-22.q5",
+          "q": "Correct the mistake: Wer Plätzchen mitbringt, er bekommt einen Punsch.",
+          "accept": [
+            "Wer Plätzchen mitbringt, bekommt einen Punsch.",
+            "Wer Plätzchen mitbringt, der bekommt einen Punsch."
+          ],
+          "why": "Wer Plätzchen mitbringt, bekommt einen Punsch.",
+          "explain": "The main verb comes straight after the comma. If you add a pronoun, it's der, never er."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-22.q6",
+          "q": "Make one sentence with was: Carlos hat für alle gekocht. Das finde ich toll.",
+          "accept": [
+            "Carlos hat für alle gekocht, was ich toll finde."
+          ],
+          "why": "Carlos hat für alle gekocht, was ich toll finde.",
+          "explain": "was refers to the whole first sentence, and finde goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-22.q7",
+          "q": "In German: There's nothing I don't like here.",
+          "accept": [
+            "Hier gibt es nichts, was ich nicht mag.",
+            "Es gibt hier nichts, was ich nicht mag."
+          ],
+          "why": "Hier gibt es nichts, was ich nicht mag.",
+          "explain": "nichts takes was, and the verb goes last."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-22.q8",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Herr Brandt ist der Lehrer, der immer lacht.",
+            "Herr Brandt ist der Lehrer, wer immer lacht.",
+            "Herr Brandt ist der Lehrer, was immer lacht."
+          ],
+          "answer": 0,
+          "why": "Herr Brandt ist der Lehrer, der immer lacht.",
+          "explain": "After a noun, use der, die or das.",
+          "whyNot": [
+            "",
+            "wer only works with no noun in front.",
+            "was is for things and whole sentences."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise three lines that cover most real use: Wer Lust hat, kann mitkommen. Das ist alles, was ich weiß. Das ist das Beste, was ich je gegessen habe.",
+      "revisit": "a2-22.s.was"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 5 or 8? wer has no noun in front, and the main verb comes straight after it. Missed 2, 3, 4 or 7? Learn the was list: alles, nichts, etwas, vieles, das Beste. Missed 6? Use the and that test for whole sentences.",
+      "revisit": "a2-22.s.think"
+    },
+    {
+      "min": 7,
+      "text": "Wonderful. You now have the whole relative pronoun family."
+    }
+  ],
+  "task": {
+    "text": "Write the house rules for your flat, office kitchen or family chat group in German: at least three with Wer ... and one with alles, was. Stick them on the fridge, like a proper German.",
+    "checklist": [
+      "Three rules with Wer ...",
+      "One rule with alles, was",
+      "The main verb straight after every wer clause"
+    ]
+  }
+}

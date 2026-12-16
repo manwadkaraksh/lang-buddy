@@ -1,0 +1,35 @@
+{
+  "key": "a2-18",
+  "lessonId": "a2-18",
+  "title": "Relative clauses: der, die, das (nominative)",
+  "topic": "Word order",
+  "tags": [
+    "Relativsatz",
+    "relative clause",
+    "der die das",
+    "verb at the end",
+    "das or dass",
+    "exam writing"
+  ],
+  "rule": "Noun, comma, der/die/das (the noun's gender) or die (plural), verb at the end: Das ist der Mann, der Glühwein verkauft.",
+  "body": "| Noun | Pronoun | Example |\n| --- | --- | --- |\n| der Mann | **der** | der Mann, der Glühwein **verkauft** |\n| die Frau | **die** | die Frau, die Crêpes **macht** |\n| das Ding | **das** | das Ding, das so gut **riecht** |\n| die Leute | **die** | die Leute, die da **tanzen** |\n\n- **Two checks**: the noun gives gender and number; the pronoun's job in its own clause gives the case (here: the subject, so nominative).\n- *für einen Mann, **der** keine Socken mag*: the case comes from the relative clause, never the main clause.\n- **In the middle**: *Der Stand, der am Eingang steht, **ist** am besten.*\n- **das** refers back to a noun (which); **dass** joins a sentence (that).\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **message** of **20 to 30 words**: relative clauses make descriptions richer. *Heute war ich auf einem Weihnachtsmarkt, der wunderschön war.*",
+  "examples": [
+    {
+      "german": "Das ist der Mann, der den besten Glühwein verkauft.",
+      "english": "That's the man who sells the best mulled wine."
+    },
+    {
+      "german": "Das ist eine Tasse, die perfekt zu dir passt.",
+      "english": "That's a mug that suits you perfectly."
+    },
+    {
+      "german": "Ich suche ein Geschenk, das nicht langweilig ist.",
+      "english": "I'm looking for a present that isn't boring."
+    },
+    {
+      "german": "Der Bus, der um 18 Uhr abfährt, ist immer voll.",
+      "english": "The bus that leaves at 6 pm is always full."
+    }
+  ],
+  "exceptions": "Follow the noun's gender, not the person's: das Mädchen, das ...; die Person, die ...; der Mensch, der ... German always puts commas around a relative clause."
+}

@@ -1,0 +1,35 @@
+{
+  "key": "a2-20",
+  "lessonId": "a2-20",
+  "title": "Relative clauses: dem, der, dem, denen (dative)",
+  "topic": "Word order",
+  "tags": [
+    "Relativsatz",
+    "relative clause",
+    "dative",
+    "denen",
+    "mit dem",
+    "wo"
+  ],
+  "rule": "After a dative verb, a receiver or a dative preposition: dem, der, dem, and denen for plurals. The preposition goes first: der Kollege, mit dem ich arbeite.",
+  "body": "| | Masc. | Fem. | Neut. | Plural |\n| --- | --- | --- | --- | --- |\n| Subject | der | die | das | die |\n| Object | den | die | das | die |\n| **Dative** | **dem** | **der** | **dem** | **denen** |\n\n- **Dative verbs**: *helfen, danken, gehören, gefallen, schmecken*: *die Kollegin, **der** ich geholfen habe*.\n- **Receivers**: *die Nachbarin, **der** ich die Kerze schenke*.\n- **Prepositions first**: *mit dem, bei der, von denen, zu der, aus der*; *für den* (accusative).\n- **Places**: *das Restaurant, in dem wir feiern* = *wo wir feiern*. With city names: *Pune, wo ...*",
+  "examples": [
+    {
+      "german": "Die Kollegin, der ich geholfen habe, heißt Sarah.",
+      "english": "The colleague I helped is called Sarah."
+    },
+    {
+      "german": "Tobi ist der Mann, dem der rote Laptop gehört.",
+      "english": "Tobi is the man the red laptop belongs to."
+    },
+    {
+      "german": "Ihr seid die Kollegen, denen ich jeden Tag Fragen stelle.",
+      "english": "You're the colleagues I ask questions every day."
+    },
+    {
+      "german": "Das Restaurant, in dem wir feiern, ist bayerisch.",
+      "english": "The restaurant we're celebrating in is Bavarian."
+    }
+  ],
+  "exceptions": "The plural is denen, not den. Never leave the preposition at the end (not den ich arbeite mit). With gehören, find the subject first: der Laptop, der Tobi gehört, but der Kollege, dem der Laptop gehört."
+}

@@ -1,0 +1,1622 @@
+{
+  "id": "a2-07",
+  "number": "7",
+  "module": "a2-m2",
+  "title": "Cushions, plants and a video call",
+  "goal": "Say where things are and what goes with what, mit dem roten Sofa, in der kleinen Küche, and see the whole adjective-ending system on one page.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya furnished her room from a free box.",
+    "teaser": "Frau Schulz knocks with two printed pages."
+  },
+  "words": [
+    {
+      "id": "w.langweilig",
+      "de": "langweilig",
+      "en": "boring",
+      "pos": "adj"
+    },
+    {
+      "id": "w.designerin",
+      "de": "Designerin",
+      "en": "designer (woman)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Designerinnen"
+    },
+    {
+      "id": "w.fenster",
+      "de": "Fenster",
+      "en": "window",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fenster"
+    },
+    {
+      "id": "w.passen-zu",
+      "de": "passen zu",
+      "en": "to go with",
+      "pos": "verb"
+    },
+    {
+      "id": "w.pflanze",
+      "de": "Pflanze",
+      "en": "plant",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Pflanzen"
+    },
+    {
+      "id": "w.hafermilch",
+      "de": "Hafermilch",
+      "en": "oat milk",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.gewuerz",
+      "de": "Gewürz",
+      "en": "spice",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Gewürze"
+    },
+    {
+      "id": "w.fensterbank",
+      "de": "Fensterbank",
+      "en": "window sill",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Fensterbänke"
+    },
+    {
+      "id": "w.hell",
+      "de": "hell",
+      "en": "light, bright",
+      "pos": "adj"
+    },
+    {
+      "id": "w.dunkel",
+      "de": "dunkel",
+      "en": "dark",
+      "pos": "adj"
+    },
+    {
+      "id": "w.wand",
+      "de": "Wand",
+      "en": "wall",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Wände"
+    },
+    {
+      "id": "w.hinstellen",
+      "de": "hinstellen",
+      "en": "to put (somewhere)",
+      "pos": "verb",
+      "thirdPerson": "stellt hin"
+    },
+    {
+      "id": "w.stolz",
+      "de": "stolz",
+      "en": "proud",
+      "pos": "adj"
+    },
+    {
+      "id": "w.das-zimmer-gefaellt-mir",
+      "de": "Das Zimmer gefällt mir.",
+      "en": "I like the room.",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-07.s.scene",
+      "type": "dialogue",
+      "title": "Maya's design emergency",
+      "caption": "Listen first without reading. Then listen again and read along. Notice the endings after mit, in, aus and unter.",
+      "moments": [
+        {
+          "id": "a2-07.scene.m1",
+          "scene": "bedroom",
+          "time": "day",
+          "place": "Priya's room · Sunday afternoon, Maya arrives with a bag full of plants",
+          "lines": [
+            {
+              "id": "a2-07.scene.m1.1",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Hi Priya! Wow, das ist mein altes Zimmer? Es sieht ganz anders aus!",
+              "en": "Hi Priya! Wow, this is my old room? It looks completely different!"
+            },
+            {
+              "id": "a2-07.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Danke! Aber es ist noch ein bisschen langweilig. Du bist doch Designerin. Hilfe!",
+              "en": "Thanks! But it's still a bit boring. You're a designer, aren't you? Help!"
+            },
+            {
+              "id": "a2-07.scene.m1.3",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Okay. Der Schreibtisch steht schon gut unter dem großen Fenster.",
+              "en": "OK. The desk is already in a good spot under the big window."
+            },
+            {
+              "id": "a2-07.scene.m1.4",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Und der runde Spiegel passt super zum alten Regal.",
+              "en": "And the round mirror goes really well with the old shelf."
+            },
+            {
+              "id": "a2-07.scene.m1.5",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und die Kissen? Die sind aus einer große Kiste auf der Straße.",
+              "en": "And the cushions? They're from a big box on the street.",
+              "mistake": true
+            },
+            {
+              "id": "a2-07.scene.m1.6",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Aus einer großen Kiste? Sehr Berlin! Mit bunten Kissen und mit grünen Pflanzen ist es sofort gemütlich.",
+              "en": "From a big box? Very Berlin! With colourful cushions and green plants, it's instantly cosy."
+            }
+          ],
+          "collects": [
+            "w.langweilig",
+            "w.designerin",
+            "w.fenster",
+            "w.passen-zu",
+            "w.pflanze"
+          ]
+        },
+        {
+          "id": "a2-07.scene.m2",
+          "scene": "bedroom",
+          "time": "day",
+          "place": "Jonas puts his head round the door",
+          "lines": [
+            {
+              "id": "a2-07.scene.m2.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Moin, Maya! Kaffee? Ich mache gerade welchen mit der neuen Maschine.",
+              "en": "Hi Maya! Coffee? I'm just making some with the new machine."
+            },
+            {
+              "id": "a2-07.scene.m2.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Gern! Mit warmer Milch, bitte.",
+              "en": "I'd love one! With warm milk, please."
+            },
+            {
+              "id": "a2-07.scene.m2.3",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Wir haben nur Hafermilch. Kalt. Aus dem kleinen Kühlschrank.",
+              "en": "We've only got oat milk. Cold. From the little fridge."
+            }
+          ],
+          "collects": [
+            "w.hafermilch"
+          ]
+        },
+        {
+          "id": "a2-07.scene.m3",
+          "scene": "bedroom",
+          "time": "evening",
+          "place": "That evening · a video call with Amma in Pune",
+          "lines": [
+            {
+              "id": "a2-07.scene.m3.1",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Priya, zeig mal! Wo arbeitest du?",
+              "en": "Priya, show me! Where do you work?"
+            },
+            {
+              "id": "a2-07.scene.m3.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Hier, am weißen Schreibtisch, Amma. Und ich koche in der kleinen Küche, mit indischen Gewürzen von dir.",
+              "en": "Here, at the white desk, Amma. And I cook in the little kitchen, with Indian spices from you."
+            },
+            {
+              "id": "a2-07.scene.m3.3",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Sehr schön! Mit indischem Essen ist Berlin wie zu Hause.",
+              "en": "Very nice! With Indian food, Berlin is like home."
+            }
+          ],
+          "collects": [
+            "w.gewuerz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07.s.hoeren",
+      "type": "exercise",
+      "title": "Maya's advice",
+      "skill": "hoeren",
+      "part": "Teil 2",
+      "intro": "Maya tells Priya where each thing should go. Read the questions first, then listen without reading. In Teil 2 the speaker sometimes mentions a wrong place first, so always wait for the final decision.",
+      "source": {
+        "kind": "listen",
+        "place": "Priya's room",
+        "lines": [
+          {
+            "id": "a2-07.hoeren.1",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Der Schreibtisch steht schon gut unter dem großen Fenster. Lass ihn da!",
+            "en": "The desk is already in a good spot under the big window. Leave it there!"
+          },
+          {
+            "id": "a2-07.hoeren.2",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Den runden Spiegel würde ich neben die Tür hängen. Dann siehst du dich, bevor du rausgehst.",
+            "en": "I'd hang the round mirror next to the door. Then you see yourself before you go out."
+          },
+          {
+            "id": "a2-07.hoeren.3",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Die Pflanzen brauchen Licht, also auf die Fensterbank damit.",
+            "en": "The plants need light, so onto the window sill with them."
+          },
+          {
+            "id": "a2-07.hoeren.4",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Und die Lampe? Nicht auf das Regal, das ist zu hoch. Stell sie lieber auf den Boden neben das Bett.",
+            "en": "And the lamp? Not on the shelf, that's too high. Put it on the floor next to the bed instead."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-07.hoeren.q1",
+          "q": "Where does the desk go?",
+          "options": [
+            "under the window",
+            "next to the door",
+            "on the floor next to the bed",
+            "above the desk"
+          ],
+          "answer": 0,
+          "why": "unter dem großen Fenster. Lass ihn da: it stays where it is."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.hoeren.q2",
+          "q": "Where does the mirror go?",
+          "options": [
+            "above the desk",
+            "next to the door",
+            "on the shelf",
+            "under the window"
+          ],
+          "answer": 1,
+          "why": "neben die Tür, so Priya sees herself before she goes out."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.hoeren.q3",
+          "q": "Where do the plants go?",
+          "options": [
+            "on the shelf",
+            "next to the door",
+            "on the window sill",
+            "on the floor next to the bed"
+          ],
+          "answer": 2,
+          "why": "auf die Fensterbank, because plants need light."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.hoeren.q4",
+          "q": "Where does the lamp go?",
+          "options": [
+            "on the shelf",
+            "on the floor next to the bed",
+            "on the window sill",
+            "above the desk"
+          ],
+          "answer": 1,
+          "why": "Nicht auf das Regal is the trap: Maya says the shelf first, then decides on the floor next to the bed."
+        }
+      ]
+    },
+    {
+      "id": "a2-07.s.dat",
+      "type": "explore",
+      "title": "mit dem roten Sofa: always -en",
+      "intro": "The best news of the whole module. The dative comes after aus, bei, mit, nach, seit, von, zu, and with in, an, auf, unter when you say where something is. Its articles are dem, der, dem and den (plural), or einem, einer, einem. They all show the case and gender clearly, so after any of them the adjective relaxes completely: -en. Every gender, singular and plural.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Masculine",
+          "Feminine",
+          "Neuter",
+          "Plural"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "dem, der, den",
+            "dem weißen Schreibtisch",
+            "der kleinen Küche",
+            "dem alten Regal",
+            "den bunten Kissen"
+          ],
+          [
+            "einem, einer, meinen",
+            "einem großen Tisch",
+            "einer kleinen Küche",
+            "einem alten Regal",
+            "meinen bunten Kissen"
+          ]
+        ]
+      },
+      "fact": "Contractions keep the -en: im kleinen Zimmer, am großen Fenster, zum alten Regal, beim netten Späti, vom neuen Kollegen. zur (zu der) is feminine: zur neuen Wohnung. And plural nouns add -n in the dative: mit den neuen Stühlen, mit grünen Pflanzen. Kissen already ends in -n, so nothing is added."
+    },
+    {
+      "id": "a2-07.s.think",
+      "type": "walkthrough",
+      "title": "Build: aus einer großen Kiste",
+      "goal": "From a big box.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-07.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "p",
+                "text": "aus",
+                "at": [
+                  30,
+                  70
+                ],
+                "size": 34,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "pn",
+                "text": "always dative",
+                "at": {
+                  "below": "p",
+                  "gap": 10
+                },
+                "size": 20,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-07.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "einer",
+                "at": {
+                  "after": "p",
+                  "gap": 14
+                },
+                "size": 34,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "a",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-07.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "j",
+                "text": "großen",
+                "at": {
+                  "after": "a",
+                  "gap": 14
+                },
+                "size": 34,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "k",
+                "text": "Kiste",
+                "at": {
+                  "after": "j",
+                  "gap": 14
+                },
+                "size": 34,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "jn",
+                "text": "einer shows it: -en",
+                "at": {
+                  "below": "j",
+                  "gap": 10
+                },
+                "size": 20,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-07.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "m",
+                "text": "mit warmer Milch",
+                "at": [
+                  30,
+                  260
+                ],
+                "size": 30,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "mn",
+                "text": "no article: copy der",
+                "at": {
+                  "below": "m",
+                  "gap": 10
+                },
+                "size": 20,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-07.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "mit kaltem Wasser",
+                "at": [
+                  330,
+                  260
+                ],
+                "size": 30,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "wn",
+                "text": "copy dem",
+                "at": {
+                  "below": "w",
+                  "gap": 10
+                },
+                "size": 20,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-07.think.1",
+          "ask": "Which case comes after aus?",
+          "answer": "Always the dative.",
+          "why": "aus, bei, mit, nach, seit, von and zu always take the dative.",
+          "build": "**aus**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-07.think.2",
+          "prompt": "die Kiste in the dative, with ein. Which article?",
+          "options": [
+            "einer",
+            "eine",
+            "einem"
+          ],
+          "answer": 0,
+          "explain": "Feminine dative: der becomes der, eine becomes einer.",
+          "whyNot": [
+            "",
+            "eine is nominative or accusative.",
+            "einem is for der and das words in the dative."
+          ],
+          "build": "aus **einer**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-07.think.3",
+          "prompt": "einer shows the case and gender. So, groß?",
+          "options": [
+            "großen",
+            "große",
+            "großer"
+          ],
+          "answer": 0,
+          "explain": "In the dative after any article, the adjective relaxes to -en.",
+          "whyNot": [
+            "",
+            "That was Priya's slip. -e is only for the nominative and for feminine or neuter accusative.",
+            "-er is the signal ending. einer has already shown it."
+          ],
+          "build": "aus einer **großen** Kiste"
+        },
+        {
+          "kind": "try",
+          "id": "a2-07.think.4",
+          "prompt": "Maya orders: mit ___ Milch. No article this time.",
+          "options": [
+            "warmer",
+            "warmen",
+            "warme"
+          ],
+          "answer": 0,
+          "explain": "No article, so the adjective copies the dative article: die Milch, dative der, so warmer.",
+          "whyNot": [
+            "",
+            "-en needs an article in front: mit der warmen Milch.",
+            "-e is the nominative or accusative."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-07.think.5",
+          "prompt": "And das Wasser, no article: mit ___ Wasser.",
+          "options": [
+            "kaltem",
+            "kalten",
+            "kaltes"
+          ],
+          "answer": 0,
+          "explain": "Neuter dative is dem, so the adjective takes -em: mit kaltem Wasser.",
+          "whyNot": [
+            "",
+            "-en and -em sound alike, but without an article it's -em. Say the m clearly.",
+            "-es is nominative or accusative: kaltes Wasser."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-07.think.6",
+          "ask": "So what's the dative in one sentence?",
+          "answer": "With an article: always -en. Without one: copy the article, -em or -er.",
+          "why": "Mit freundlichen Grüßen at the end of every formal email is the plural dative: -en."
+        }
+      ],
+      "finish": {
+        "de": "Die Kissen sind aus einer großen Kiste.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-07.s.dat-practice",
+      "type": "practice",
+      "title": "The dative after an article",
+      "rule": "In the dative after any article (dem, der, den, einem, einer, meinen), the adjective ends in -en. Plural nouns add -n.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-07.dat.q1",
+          "q": "Fill the gap (klein): Ich koche in der ___ Küche.",
+          "accept": [
+            "kleinen"
+          ],
+          "why": "Dative after an article: always -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-07.dat.q2",
+          "q": "Fill the gap (alt): Ich wohne in einem ___ Haus.",
+          "accept": [
+            "alten"
+          ],
+          "why": "Dative after einem: -en too. The dative doesn't care about the der or ein difference."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.dat.q3",
+          "q": "Ich spreche mit dem ___ Kollegen. (neu)",
+          "options": [
+            "neuen",
+            "neue",
+            "neuer"
+          ],
+          "answer": 0,
+          "why": "mit takes the dative, and after dem the adjective is -en.",
+          "whyNot": [
+            "",
+            "-e is for the nominative: der neue Kollege.",
+            "-er is the signal ending. dem has already shown it."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.dat.q4",
+          "q": "Ich arbeite am ___ Schreibtisch. (weiß)",
+          "options": [
+            "weißen",
+            "weißem",
+            "weißer"
+          ],
+          "answer": 0,
+          "why": "am is an dem, and the -en stays after a contraction.",
+          "whyNot": [
+            "",
+            "-em is only for no article at all. The dem is hiding in am.",
+            "-er is a nominative or no-article ending."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-07.dat.q5",
+          "q": "Translate: The mirror goes well with the old shelf. (der Spiegel, das Regal, passen zu)",
+          "accept": [
+            "Der Spiegel passt gut zum alten Regal.",
+            "Der Spiegel passt gut zu dem alten Regal."
+          ],
+          "why": "Der Spiegel passt gut zum alten Regal. zu dem contracts to zum, and the adjective is -en."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.dat.q6",
+          "q": "Wir sprechen mit den neuen ___. (die Nachbarn)",
+          "options": [
+            "Nachbarn",
+            "Nachbar",
+            "Nachbarns"
+          ],
+          "answer": 0,
+          "why": "Plural nouns end in -n in the dative. Nachbarn already does.",
+          "whyNot": [
+            "",
+            "That's the singular.",
+            "There's no -s here."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-07.dat.q7",
+          "q": "Put in order: The desk is under the big window.",
+          "tokens": [
+            "Fenster.",
+            "steht",
+            "dem großen",
+            "Der Schreibtisch",
+            "unter"
+          ],
+          "answer": [
+            3,
+            1,
+            4,
+            2,
+            0
+          ],
+          "why": "Der Schreibtisch steht unter dem großen Fenster. Where? unter + dative, and -en after dem."
+        }
+      ]
+    },
+    {
+      "id": "a2-07.s.bare",
+      "type": "explore",
+      "title": "mit warmer Milch: no article in the dative",
+      "intro": "Without an article the adjective has to show everything again, and it copies the dative article it replaces: dem gives -em, der gives -er, den gives -en. You'll hear this most after mit, in cafés, recipes and flat ads. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-07.bare.tea",
+            "label": "der Tee: dem → -em",
+            "de": "Einen Tee mit heißem Wasser, bitte.",
+            "detail": "Masculine and neuter dative copy dem: heißem.",
+            "listen": true
+          },
+          {
+            "id": "a2-07.bare.mint",
+            "label": "die Minze: der → -er",
+            "de": "Tee mit frischer Minze.",
+            "detail": "Feminine dative copies der: frischer.",
+            "listen": true
+          },
+          {
+            "id": "a2-07.bare.food",
+            "label": "das Essen: dem → -em",
+            "de": "Mit indischem Essen ist Berlin wie zu Hause.",
+            "detail": "Amma's line. Essen is das, so dem, so indischem.",
+            "listen": true
+          },
+          {
+            "id": "a2-07.bare.ad",
+            "label": "Plural: den → -en",
+            "de": "Zimmer mit großen Fenstern.",
+            "detail": "A classic flat-ad phrase. Plural dative: -en, and Fenster adds -n.",
+            "listen": true
+          },
+          {
+            "id": "a2-07.bare.weather",
+            "label": "Set phrases",
+            "de": "Bei schönem Wetter sitzen wir auf dem Balkon.",
+            "detail": "Also bei gutem Wetter and mit großem Interesse (with great interest).",
+            "listen": true
+          },
+          {
+            "id": "a2-07.bare.mfg",
+            "label": "Every formal email",
+            "de": "Mit freundlichen Grüßen",
+            "detail": "Now you know why it's freundlichen: plural dative, -en.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-07.s.bare-practice",
+      "type": "practice",
+      "title": "No article in the dative",
+      "rule": "No article in the dative: copy the article's ending. dem → -em, der → -er, den → -en.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-07.bare.q1",
+          "q": "Fill the gap (frisch, die Minze): Tee mit ___ Minze, bitte.",
+          "accept": [
+            "frischer"
+          ],
+          "why": "Feminine dative, no article: the adjective takes the -er from der."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.bare.q2",
+          "q": "Wasch das mit ___ Wasser!",
+          "options": [
+            "kalte",
+            "kalten",
+            "kaltem"
+          ],
+          "answer": 2,
+          "why": "Neuter dative, no article: the adjective copies the -em from dem.",
+          "whyNot": [
+            "-e is nominative or accusative for die words.",
+            "-en and -em sound alike. Without an article it's -em.",
+            ""
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.bare.q3",
+          "q": "Bei ___ Wetter gehen wir in den Park. (gut)",
+          "options": [
+            "gutem",
+            "guten",
+            "gutes"
+          ],
+          "answer": 0,
+          "why": "das Wetter, dative after bei, no article: gutem.",
+          "whyNot": [
+            "",
+            "Without an article it's -em, not -en.",
+            "-es is nominative or accusative."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-07.bare.q4",
+          "q": "Fill the gap (warm, die Milch): Einen Kaffee mit ___ Milch.",
+          "accept": [
+            "warmer"
+          ],
+          "why": "die Milch, dative der: warmer."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.bare.q5",
+          "q": "Wohnung mit ___ Balkon. (groß, der Balkon)",
+          "options": [
+            "großem",
+            "großen",
+            "großer"
+          ],
+          "answer": 0,
+          "why": "Masculine dative, no article: copy dem, so großem.",
+          "whyNot": [
+            "",
+            "-en needs an article: mit einem großen Balkon.",
+            "-er is the nominative: großer Balkon."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.bare.q6",
+          "q": "Mit ___ Grüßen (freundlich)",
+          "options": [
+            "freundlichen",
+            "freundlicher",
+            "freundlichem"
+          ],
+          "answer": 0,
+          "why": "Grüße is plural. Plural dative copies den: -en.",
+          "whyNot": [
+            "",
+            "-er would be feminine.",
+            "-em would be masculine or neuter singular."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07.s.system",
+      "type": "explore",
+      "title": "The whole system on one page",
+      "intro": "Here are all three cases with der, die, das. Find the five -e endings in the top-left corner: the nominative singular, plus feminine and neuter accusative. Some teachers draw a box around them. Outside the box, it's always -en. (The fourth case, the genitive, comes in Module 3.)",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Masculine",
+          "Feminine",
+          "Neuter",
+          "Plural"
+        ],
+        "deColumns": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Nominative",
+            "der neue Tisch",
+            "die neue Lampe",
+            "das neue Bett",
+            "die neuen Stühle"
+          ],
+          [
+            "Accusative",
+            "den neuen Tisch",
+            "die neue Lampe",
+            "das neue Bett",
+            "die neuen Stühle"
+          ],
+          [
+            "Dative",
+            "dem neuen Tisch",
+            "der neuen Lampe",
+            "dem neuen Bett",
+            "den neuen Stühlen"
+          ]
+        ]
+      },
+      "fact": "After ein, kein or mein only three cells change: where ein itself has no ending (ein Tisch, ein Bett, and ein Bett as an object). There the adjective shows the gender with -er or -es: ein neuer Tisch, ein neues Bett. With no article, copy the article's last letters: heißer Tee, heißen Tee, heißem Tee."
+    },
+    {
+      "id": "a2-07.s.flow",
+      "type": "explore",
+      "title": "The decision, step by step",
+      "intro": "When you put an adjective in front of a noun, ask these questions in order. It looks long now. After a few weeks it takes a split second. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-07.flow.1",
+            "label": "1. Is it in front of a noun?",
+            "de": "Das Sofa ist blau.",
+            "detail": "After sein: stop, no ending.",
+            "listen": true
+          },
+          {
+            "id": "a2-07.flow.2",
+            "label": "2. Gender and case?",
+            "de": "Ich sitze auf dem neuen Stuhl.",
+            "detail": "Subject or after Das ist: nominative. Object, or after für, ohne, durch, gegen, um: accusative. After mit, aus, bei, von, zu, nach, seit, or where? with in, an, auf: dative.",
+            "listen": true
+          },
+          {
+            "id": "a2-07.flow.3",
+            "label": "3. ein, kein, mein with no ending?",
+            "de": "ein neuer Tisch, ein neues Bett",
+            "detail": "If the article is the bare form (ein, kein, mein, unser), the adjective takes the signal: -er for masculine nominative, -es for neuter nominative or accusative.",
+            "listen": true
+          },
+          {
+            "id": "a2-07.flow.4",
+            "label": "4. Does the article show everything?",
+            "de": "der neue Tisch, den neuen Tisch",
+            "detail": "Inside the box (nominative singular, feminine or neuter accusative): -e. Everywhere else: -en.",
+            "listen": true
+          },
+          {
+            "id": "a2-07.flow.5",
+            "label": "5. No article?",
+            "de": "heißer Tee, heißen Tee, heißem Tee",
+            "detail": "Copy the article's last letters: -er, -e, -es, -en, -em. Plural nominative and accusative: -e.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-07.s.mixed-practice",
+      "type": "practice",
+      "title": "All three cases",
+      "rule": "Does the article show the gender and case? If yes: -e inside the box, -en outside. If no: the adjective shows it.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-07.mix.q1",
+          "q": "Der ___ Stuhl ist bequem. (neu)",
+          "options": [
+            "neue",
+            "neuen",
+            "neuer"
+          ],
+          "answer": 0,
+          "why": "Nominative after der: inside the box, -e.",
+          "whyNot": [
+            "",
+            "-en is for the object or the dative.",
+            "-er is after ein: ein neuer Stuhl."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.mix.q2",
+          "q": "Ich habe einen ___ Stuhl. (neu)",
+          "options": [
+            "neuen",
+            "neue",
+            "neuer"
+          ],
+          "answer": 0,
+          "why": "Masculine accusative: -en.",
+          "whyNot": [
+            "",
+            "Masculine accusative is outside the box.",
+            "neuer is the subject form after ein."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.mix.q3",
+          "q": "Ich sitze auf dem ___ Stuhl. (neu)",
+          "options": [
+            "neuen",
+            "neuem",
+            "neue"
+          ],
+          "answer": 0,
+          "why": "Dative after dem: -en.",
+          "whyNot": [
+            "",
+            "-em is only without an article.",
+            "-e is inside the box: nominative or feminine and neuter accusative."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-07.mix.q4",
+          "q": "Fill the gap (hell): Wir haben ein ___ Zimmer.",
+          "accept": [
+            "helles"
+          ],
+          "why": "Neuter accusative after bare ein: the adjective shows it, -es."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-07.mix.q5",
+          "q": "Fill the gap (indisch): Ich koche mit ___ Gewürzen.",
+          "accept": [
+            "indischen"
+          ],
+          "why": "Plural dative with no article: copy den, -en."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.mix.q6",
+          "q": "Das Sofa gehört meiner ___ Mitbewohnerin. (alt)",
+          "options": [
+            "alten",
+            "alte",
+            "alter"
+          ],
+          "answer": 0,
+          "why": "gehören takes the dative, and after meiner: -en.",
+          "whyNot": [
+            "",
+            "-e would be nominative or accusative.",
+            "-er is the no-article ending. meiner is already there."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07.s.cards",
+      "type": "flipCards",
+      "title": "Advice and describing a room",
+      "prompt": "Say each phrase out loud about your own room. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-07.card.1",
+          "de": "Was meinst du? Wo soll ich den Spiegel hinstellen?",
+          "back": "Ask for advice.",
+          "wordId": "w.hinstellen"
+        },
+        {
+          "id": "a2-07.card.2",
+          "de": "Stell den Tisch lieber ans Fenster.",
+          "back": "Give advice. lieber means rather, better."
+        },
+        {
+          "id": "a2-07.card.3",
+          "de": "Ich würde die Lampe neben das Bett stellen.",
+          "back": "Give advice more gently: I would ..."
+        },
+        {
+          "id": "a2-07.card.4",
+          "de": "Der Schreibtisch steht unter dem großen Fenster.",
+          "back": "Say where something is: unter + dative, -en."
+        },
+        {
+          "id": "a2-07.card.5",
+          "de": "Die Lampe passt gut zur weißen Wand.",
+          "back": "Say what goes together. zur is zu der.",
+          "wordId": "w.wand"
+        },
+        {
+          "id": "a2-07.card.6",
+          "de": "Das Zimmer gefällt mir.",
+          "back": "Say you like it. The negative: Die Farbe gefällt mir nicht.",
+          "wordId": "w.das-zimmer-gefaellt-mir"
+        },
+        {
+          "id": "a2-07.card.7",
+          "de": "Mit grünen Pflanzen ist es gemütlicher.",
+          "back": "Describe the feel. gemütlicher means cosier."
+        },
+        {
+          "id": "a2-07.card.8",
+          "de": "Das Sofa passt nicht in mein Zimmer.",
+          "back": "passen in is about size: it doesn't fit. passen zu is about style: it goes with."
+        }
+      ]
+    },
+    {
+      "id": "a2-07.s.lesen",
+      "type": "exercise",
+      "title": "Small room, big effect",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "A short tip from a home magazine. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "read",
+        "format": "article",
+        "heading": "Kleines Zimmer, große Wirkung",
+        "text": "Viele Menschen in der Stadt wohnen in kleinen Zimmern. Mit ein paar Tricks wirken sie größer. Hängen Sie einen großen Spiegel gegenüber dem Fenster auf: So kommt mehr Licht ins Zimmer. Stellen Sie keine dunklen Möbel an die Wand, helle Farben sind besser. Und: Weniger ist mehr! Mit vielen kleinen Dingen sieht ein Zimmer schnell chaotisch aus."
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-07.lesen.q1",
+          "q": "Der Spiegel soll ...",
+          "options": [
+            "neben dem Fenster hängen.",
+            "gegenüber dem Fenster hängen.",
+            "über dem Bett hängen."
+          ],
+          "answer": 1,
+          "why": "gegenüber dem Fenster: opposite the window, so it reflects the light."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.lesen.q2",
+          "q": "Welche Möbel sind gut für kleine Zimmer?",
+          "options": [
+            "dunkle",
+            "helle",
+            "große"
+          ],
+          "answer": 1,
+          "why": "keine dunklen Möbel ... helle Farben sind besser."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.lesen.q3",
+          "q": "Was ist der Tipp am Ende?",
+          "options": [
+            "viele Dinge kaufen",
+            "wenige Dinge haben",
+            "das Zimmer oft aufräumen"
+          ],
+          "answer": 1,
+          "why": "Weniger ist mehr: less is more. Lots of small things look chaotic."
+        }
+      ]
+    },
+    {
+      "id": "a2-07.s.schreiben",
+      "type": "yourTurn",
+      "title": "Design advice for Carlos",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Carlos sends you a photo of his very dark, empty living room and asks for ideas. Answer him (20 to 30 words).",
+      "points": [
+        "Say what you think of the room.",
+        "Give two tips: where to put things, what to add.",
+        "Offer to help at the weekend."
+      ],
+      "words": [
+        "Das Zimmer ist ...",
+        "Stell ... lieber ...",
+        "Mit ... ist es gemütlicher.",
+        "Soll ich am ... helfen?"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-07.chat.1",
+              "who": "carlos",
+              "de": "Hilfe! Mein Wohnzimmer ist so dunkel und leer. Ideen?",
+              "en": "Help! My living room is so dark and empty. Ideas?",
+              "time": "20:15"
+            },
+            {
+              "id": "a2-07.chat.2",
+              "who": "priya",
+              "de": "Hi Carlos, das Zimmer ist ziemlich dunkel! Stell das Sofa lieber unter das Fenster. Und mit hellen Kissen und grünen Pflanzen ist es gemütlicher. Soll ich am Samstag helfen? LG Priya",
+              "en": "Hi Carlos, the room is pretty dark! Put the sofa under the window instead. And with light cushions and green plants it's cosier. Shall I help on Saturday? Best, Priya",
+              "time": "20:21"
+            }
+          ]
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 1: cover all three points in 20 to 30 words. Notice unter das Fenster: where to? takes the accusative, where? takes the dative (unter dem Fenster)."
+    },
+    {
+      "id": "a2-07.s.sprechen",
+      "type": "yourTurn",
+      "title": "My room",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Exam style: talk about the topic Mein Zimmer for about a minute. Use the four questions on the card as a guide.",
+      "points": [
+        "Was gibt es?",
+        "Was gefällt dir?",
+        "Was möchtest du ändern?",
+        "Wo lernst oder arbeitest du?"
+      ],
+      "words": [
+        "In meinem Zimmer gibt es ...",
+        "Mir gefällt ...",
+        "Ich möchte gern ...",
+        "Ich lerne am ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "In meinem Zimmer gibt es ein schmales Bett, einen kleinen Schreibtisch und ein altes Regal.",
+            "en": "In my room there's a narrow bed, a small desk and an old shelf."
+          },
+          {
+            "de": "Mir gefällt der runde Spiegel. Er ist aus einer großen Kiste auf der Straße.",
+            "en": "I like the round mirror. It's from a big box on the street."
+          },
+          {
+            "de": "Ich möchte gern einen bequemen Sessel, weil ich abends lesen möchte.",
+            "en": "I'd like a comfortable armchair, because I want to read in the evenings."
+          },
+          {
+            "de": "Ich lerne am weißen Schreibtisch unter dem großen Fenster. Mit grünen Pflanzen ist es sehr gemütlich.",
+            "en": "I study at the white desk under the big window. With green plants it's very cosy."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: you talk about yourself for about a minute, guided by the card. Mix the cases: one nominative, one accusative and one dative adjective in each answer."
+    },
+    {
+      "id": "a2-07.s.bild",
+      "type": "yourTurn",
+      "title": "A cosy bedroom",
+      "skill": "bild",
+      "task": "Describe the room with at least six dative phrases: auf dem schmalen Regal, neben dem großen Bett ... Then say what you would like in your room.",
+      "points": [
+        "What's on the wall and on the shelf?",
+        "What's on and next to the bed?",
+        "What would you take for your room?"
+      ],
+      "words": [
+        "Auf dem ... Regal steht ...",
+        "Neben dem ... Bett ...",
+        "An der Wand hängt ...",
+        "Rechts / Links ...",
+        "Mir gefällt ..."
+      ],
+      "picture": {
+        "id": "cosy-bedroom",
+        "spots": [
+          {
+            "id": "bedroom-pflanze",
+            "x": 80,
+            "y": 55,
+            "article": "die",
+            "de": "Pflanze",
+            "en": "the plant"
+          },
+          {
+            "id": "bedroom-regal",
+            "x": 40,
+            "y": 30,
+            "article": "das",
+            "de": "Regal",
+            "en": "the shelf"
+          },
+          {
+            "id": "bedroom-bild",
+            "x": 46,
+            "y": 22,
+            "article": "das",
+            "de": "Bild",
+            "en": "the picture"
+          },
+          {
+            "id": "bedroom-spiegel",
+            "x": 10,
+            "y": 50,
+            "article": "der",
+            "de": "Spiegel",
+            "en": "the mirror"
+          },
+          {
+            "id": "bedroom-lampe",
+            "x": 61,
+            "y": 60,
+            "article": "die",
+            "de": "Lampe",
+            "en": "the lamp"
+          },
+          {
+            "id": "bedroom-kissen",
+            "x": 47,
+            "y": 66,
+            "article": "das",
+            "de": "Kissen",
+            "en": "the cushion"
+          },
+          {
+            "id": "bedroom-buch",
+            "x": 33,
+            "y": 77,
+            "article": "das",
+            "de": "Buch",
+            "en": "the book"
+          },
+          {
+            "id": "bedroom-nachttisch",
+            "x": 66,
+            "y": 86,
+            "article": "der",
+            "de": "Nachttisch",
+            "en": "the bedside table"
+          },
+          {
+            "id": "bedroom-vorhang",
+            "x": 93,
+            "y": 45,
+            "article": "der",
+            "de": "Vorhang",
+            "en": "the curtain"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Das ist ein gemütliches Schlafzimmer mit hellen Wänden.",
+            "en": "This is a cosy bedroom with pale walls."
+          },
+          {
+            "de": "Auf dem schmalen Regal stehen zwei Pflanzen und ein kleines Bild.",
+            "en": "On the narrow shelf there are two plants and a small picture."
+          },
+          {
+            "de": "Links an der Wand hängt ein langer, schmaler Spiegel.",
+            "en": "On the left, a long narrow mirror hangs on the wall."
+          },
+          {
+            "de": "Auf dem großen Bett liegen bunte Kissen und ein offenes Buch.",
+            "en": "On the big bed there are colourful cushions and an open book."
+          },
+          {
+            "de": "Neben dem Bett stehen zwei kleine Lampen.",
+            "en": "Next to the bed there are two small lamps."
+          },
+          {
+            "de": "Rechts, neben dem grauen Vorhang, steht eine große, grüne Pflanze.",
+            "en": "On the right, next to the grey curtain, there's a big green plant."
+          },
+          {
+            "de": "Mir gefällt der Nachttisch mit den zwei Schubladen. Den möchte ich auch!",
+            "en": "I like the bedside table with the two drawers. I'd like one too!"
+          }
+        ]
+      },
+      "tip": "Count your dative phrases: mit hellen Wänden, auf dem schmalen Regal, an der Wand, auf dem großen Bett, neben dem Bett, neben dem grauen Vorhang, mit den zwei Schubladen."
+    },
+    {
+      "id": "a2-07.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-07.mistake.1",
+          "when": "Sunday, Priya's room",
+          "setup": "Did you spot Priya's slip? Maya asks about the cushions.",
+          "said": {
+            "id": "a2-07.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Die sind aus einer große Kiste auf der Straße.",
+            "en": "They're from a big box on the street."
+          },
+          "reply": {
+            "id": "a2-07.mistake.1.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Aus einer großen Kiste? Sehr Berlin!",
+            "en": "From a big box? Very Berlin!"
+          },
+          "fix": "After einer the dative signal is already there, so the adjective relaxes to -en: aus einer großen Kiste. In the dative with an article, you can't go wrong with -en."
+        },
+        {
+          "id": "a2-07.mistake.2",
+          "when": "Sunday, Priya's room",
+          "setup": "Priya talks about the kitchen.",
+          "said": {
+            "id": "a2-07.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich sitze gern mit den neuen Stühle in der Küche.",
+            "en": "I like sitting with the new chairs in the kitchen."
+          },
+          "reply": {
+            "id": "a2-07.mistake.2.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Mit den neuen Stühlen, ja. Die sind wirklich schön.",
+            "en": "With the new chairs, yes. They really are nice."
+          },
+          "fix": "Don't forget the -n on plural nouns in the dative: mit den neuen Stühlen, mit grünen Pflanzen. Native speakers notice a missing -n more than you'd expect."
+        },
+        {
+          "id": "a2-07.mistake.3",
+          "when": "Sunday, the kitchen",
+          "setup": "Jonas is cleaning the coffee machine.",
+          "said": {
+            "id": "a2-07.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Wasch das mit kalten Wasser!",
+            "en": "Wash that with cold water!"
+          },
+          "reply": {
+            "id": "a2-07.mistake.3.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Mit kaltem Wasser? Okay, Chefin.",
+            "en": "With cold water? OK, boss."
+          },
+          "fix": "-em and -en sound similar. Without an article in the dative it's mit kaltem Wasser: the m from dem. Say the m clearly."
+        },
+        {
+          "id": "a2-07.mistake.4",
+          "when": "Saturday, the furniture store",
+          "setup": "Priya remembers the blue sofa.",
+          "said": {
+            "id": "a2-07.mistake.4.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das blaue Sofa passt nicht zu meinem Zimmer. Es ist zu groß.",
+            "en": "The blue sofa doesn't go with my room. It's too big."
+          },
+          "reply": {
+            "id": "a2-07.mistake.4.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Du meinst: Es passt nicht in dein Zimmer.",
+            "en": "You mean: it doesn't fit in your room."
+          },
+          "fix": "passen zu is about style: Der Spiegel passt zum Regal, it goes with it. passen in is about size: Das Sofa passt nicht in mein Zimmer, it doesn't fit. The blue sofa had both problems, plus the price."
+        }
+      ]
+    },
+    {
+      "id": "a2-07.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "When Germans move out of a rented flat, they often take the whole kitchen with them: cupboards, worktop, cooker, sink and all. Many rental flats come without a fitted kitchen (die Einbauküche), so flat ads point it out when there is one: mit Einbauküche, often just EBK. Outgoing tenants often offer to sell their kitchen to the next tenant, so don't be surprised if a viewing comes with a price for the cupboards."
+    },
+    {
+      "id": "a2-07.s.quiz",
+      "type": "quiz",
+      "title": "Check the whole system",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-07.q1",
+          "q": "Fill the gap (klein): Ich koche in der ___ Küche.",
+          "accept": [
+            "kleinen"
+          ],
+          "why": "kleinen.",
+          "explain": "Dative after an article: always -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-07.q2",
+          "q": "Fill the gap (alt): Ich wohne in einem ___ Haus.",
+          "accept": [
+            "alten"
+          ],
+          "why": "alten.",
+          "explain": "Dative after einem: also -en. The dative doesn't care about the der or ein difference."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-07.q3",
+          "q": "Fill the gap (frisch, die Minze): Tee mit ___ Minze, bitte.",
+          "accept": [
+            "frischer"
+          ],
+          "why": "frischer.",
+          "explain": "No article, feminine dative: the adjective takes the -er from der."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-07.q4",
+          "q": "Correct the mistake: Ich spreche mit dem neue Kollegen.",
+          "accept": [
+            "Ich spreche mit dem neuen Kollegen."
+          ],
+          "why": "Ich spreche mit dem neuen Kollegen.",
+          "explain": "mit takes the dative, and after dem the adjective is -en."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.q5",
+          "q": "Wasch das mit ___ Wasser!",
+          "options": [
+            "kalte",
+            "kalten",
+            "kaltem"
+          ],
+          "answer": 2,
+          "why": "kaltem.",
+          "explain": "No article, neuter dative: the adjective copies the -em from dem.",
+          "whyNot": [
+            "-e is nominative or accusative.",
+            "-en needs an article in front: mit dem kalten Wasser.",
+            ""
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-07.q6",
+          "q": "Translate: The mirror goes well with the old shelf. (der Spiegel, das Regal, passen zu)",
+          "accept": [
+            "Der Spiegel passt gut zum alten Regal.",
+            "Der Spiegel passt gut zu dem alten Regal."
+          ],
+          "why": "Der Spiegel passt gut zum alten Regal.",
+          "explain": "zu + dative, zu dem contracts to zum, and the adjective is -en."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-07.q7",
+          "q": "Der ___ Stuhl ist bequem. Ich habe einen ___ Stuhl. Ich sitze auf dem ___ Stuhl. (neu)",
+          "options": [
+            "neue, neuen, neuen",
+            "neuer, neuen, neuem",
+            "neue, neue, neuen"
+          ],
+          "answer": 0,
+          "why": "neue, neuen, neuen.",
+          "explain": "Nominative after der: -e (inside the box). Masculine accusative: -en. Dative: -en.",
+          "whyNot": [
+            "",
+            "-er and -em are for when there's no clear article in front. der, einen and dem all show it.",
+            "Masculine accusative is outside the box: einen neuen."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-07.q8",
+          "q": "Put in order: In the evening I sit at my white desk.",
+          "tokens": [
+            "sitze",
+            "an meinem",
+            "Am Abend",
+            "Schreibtisch.",
+            "ich",
+            "weißen"
+          ],
+          "answer": [
+            2,
+            0,
+            4,
+            1,
+            5,
+            3
+          ],
+          "why": "Am Abend sitze ich an meinem weißen Schreibtisch.",
+          "explain": "Where? an + dative: meinem weißen Schreibtisch. The verb stays in second place."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn just two rules for now. One: in the dative with an article, it's always -en. Two: der neue Stuhl (subject), einen neuen Stuhl (object), auf dem neuen Stuhl (dative). Those three phrases cover most of what you'll say every day.",
+      "revisit": "a2-07.s.dat"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 2, 4 or 6? After any article in the dative: -en. Missed 3 or 5? No article: copy the article's ending, -em or -er. Missed 7? Find the five -e cells in the box.",
+      "revisit": "a2-07.s.system"
+    },
+    {
+      "min": 7,
+      "text": "You now know the whole adjective-ending system for the three cases you use most. That's a real A2 milestone. Celebrate with heißem Tee."
+    }
+  ],
+  "task": {
+    "text": "Video-call a friend or family member, or record a voice note, and give them a tour of your room in German, as Priya did for Amma. Use mit, in and an at least once each: Hier, am großen Fenster, steht mein Schreibtisch ...",
+    "checklist": [
+      "A tour with mit, in and an",
+      "Three dative adjectives with -en",
+      "One no-article phrase: mit heißem Tee, mit frischer Minze"
+    ]
+  }
+}

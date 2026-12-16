@@ -65,6 +65,61 @@
       "source": "https://commons.wikimedia.org/wiki/File:WMUK_office_-_kitchen_1.jpg",
       "licence": "CC BY-SA 4.0",
       "site": "Wikimedia Commons"
+    },
+    {
+      "id": "furniture-showroom",
+      "file": "/learn/photos/furniture-showroom.webp",
+      "alt": "A big furniture store showroom under a high grey ceiling. In front a dark grey sofa with a white cushion and a striped cushion, behind it a green sofa with cushions. Further back more sofas and armchairs, a shelf trolley, hanging lamps, price signs and a few shoppers.",
+      "width": 1200,
+      "height": 900,
+      "author": "Wiki Farazi",
+      "source": "https://commons.wikimedia.org/wiki/File:IKEA_Batu_Kawan_Showroom_-_Ruang_tamu_(220904).jpg",
+      "licence": "CC0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "free-box",
+      "file": "/learn/photos/free-box.webp",
+      "alt": "A wooden drawer stands on the pavement against a red brick wall. On its front someone has written ZU VERSCHENKEN. Inside are boots, shoes, slippers and a striped bag. Small yellow flowers grow between the paving stones.",
+      "width": 1094,
+      "height": 734,
+      "author": "Z thomas",
+      "source": "https://commons.wikimedia.org/wiki/File:Zu_verschenken_box_Ermelstra%C3%9Fe_Dresden_2024-06-23_1.jpg",
+      "licence": "CC BY 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "cosy-bedroom",
+      "file": "/learn/photos/cosy-bedroom.webp",
+      "alt": "A cosy bedroom. A bed with a white blanket, an open book and patterned cushions. On each side a small bedside table with a brown lamp. Above the bed a wooden shelf with plants, and two small sleeping-eye shapes on the wall. On the left a tall mirror, on the right a big plant in a basket and a grey curtain.",
+      "width": 1200,
+      "height": 800,
+      "author": "Taryn Elliott",
+      "source": "https://www.pexels.com/photo/photo-of-lamp-beside-bed-4112557/",
+      "licence": "Pexels",
+      "site": "Pexels"
+    },
+    {
+      "id": "paper-bin",
+      "file": "/learn/photos/paper-bin.webp",
+      "alt": "A big blue bin on wheels in a courtyard in Berlin, in front of a wooden fence. On the front it says PAPPE PAPIER. The lid is a little open. At the edges of the picture are two more bins, a dark one and a yellow one. There are dry leaves on the paving stones.",
+      "width": 1200,
+      "height": 901,
+      "author": "Alter Fritz",
+      "source": "https://commons.wikimedia.org/wiki/File:M%C3%BClltonnen_Berlin-Pankow_2013_(Alter_Fritz)_14.JPG",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "old-radiator",
+      "file": "/learn/photos/old-radiator.webp",
+      "alt": "An old dark brown cast-iron radiator under a window. Thin white curtains hang on both sides, and soft daylight falls on the windowsill.",
+      "width": 1200,
+      "height": 800,
+      "author": "Erik Mclean",
+      "source": "https://www.pexels.com/photo/old-radiator-near-windowsill-at-home-in-daylight-4819052/",
+      "licence": "Pexels",
+      "site": "Pexels"
     }
   ]
 }

@@ -1,0 +1,1645 @@
+{
+  "id": "a2-06",
+  "number": "6",
+  "module": "a2-m2",
+  "title": "A chair from the Späti",
+  "goal": "Say what you're looking for, buying, taking or giving away, with the right ending on the object: Ich suche einen bequemen Stuhl.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya brought home a desk, a lamp and a puzzle.",
+    "teaser": "Maya arrives with a bag full of plants."
+  },
+  "words": [
+    {
+      "id": "w.gemuetlich",
+      "de": "gemütlich",
+      "en": "cosy",
+      "pos": "adj"
+    },
+    {
+      "id": "w.buerostuhl",
+      "de": "Bürostuhl",
+      "en": "office chair",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Bürostühle"
+    },
+    {
+      "id": "w.keller",
+      "de": "Keller",
+      "en": "cellar, basement",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Keller"
+    },
+    {
+      "id": "w.spiegel",
+      "de": "Spiegel",
+      "en": "mirror",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Spiegel"
+    },
+    {
+      "id": "w.regal",
+      "de": "Regal",
+      "en": "shelf, shelves",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Regale"
+    },
+    {
+      "id": "w.kiste",
+      "de": "Kiste",
+      "en": "box, crate",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kisten"
+    },
+    {
+      "id": "w.zu-verschenken",
+      "de": "zu verschenken",
+      "en": "free to take, to give away",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.verschenken",
+      "de": "verschenken",
+      "en": "to give away",
+      "pos": "verb",
+      "thirdPerson": "verschenkt"
+    },
+    {
+      "id": "w.rund",
+      "de": "rund",
+      "en": "round",
+      "pos": "adj"
+    },
+    {
+      "id": "w.vase",
+      "de": "Vase",
+      "en": "vase",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Vasen"
+    },
+    {
+      "id": "w.kissen",
+      "de": "Kissen",
+      "en": "cushion, pillow",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Kissen"
+    },
+    {
+      "id": "w.bunt",
+      "de": "bunt",
+      "en": "colourful",
+      "pos": "adj"
+    },
+    {
+      "id": "w.schwer",
+      "de": "schwer",
+      "en": "heavy; difficult",
+      "pos": "adj"
+    },
+    {
+      "id": "w.tragen",
+      "de": "tragen",
+      "en": "to carry; to wear",
+      "pos": "verb",
+      "thirdPerson": "trägt"
+    },
+    {
+      "id": "w.gebraucht",
+      "de": "gebraucht",
+      "en": "used, second-hand",
+      "pos": "adj"
+    },
+    {
+      "id": "w.zustand",
+      "de": "Zustand",
+      "en": "condition",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Zustände"
+    },
+    {
+      "id": "w.ist-das-noch-zu-haben",
+      "de": "Ist das noch zu haben?",
+      "en": "Is it still available?",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-06.s.scene",
+      "type": "dialogue",
+      "title": "Herr Öztürk knows a guy",
+      "caption": "Listen first without reading. Then listen again and read along. Notice what happens to the endings when the furniture is the thing someone has, needs or takes.",
+      "moments": [
+        {
+          "id": "a2-06.scene.m1",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "Herr Öztürk's Späti on the corner · Monday evening",
+          "lines": [
+            {
+              "id": "a2-06.scene.m1.1",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Na, Chefin! Wie ist das neue Zimmer?",
+              "en": "Hey, boss! How's the new room?"
+            },
+            {
+              "id": "a2-06.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Gemütlich, aber noch ein bisschen leer. Ich habe ein Bett und einen Schreibtisch. Aber ich suche einen bequemen Stuhl.",
+              "en": "Cosy, but still a bit empty. I've got a bed and a desk. But I'm looking for a comfortable chair."
+            },
+            {
+              "id": "a2-06.scene.m1.3",
+              "who": "ozturk",
+              "mood": "surprised",
+              "de": "Einen Stuhl? Chefin, ich verkaufe Chips und Cola, keine Möbel!",
+              "en": "A chair? Boss, I sell crisps and cola, not furniture!"
+            },
+            {
+              "id": "a2-06.scene.m1.4",
+              "who": "ozturk",
+              "mood": "neutral",
+              "de": "Aber warte mal ... Mein Cousin hat einen alten Bürostuhl im Keller. Er braucht ihn nicht mehr.",
+              "en": "But hang on ... My cousin has an old office chair in his cellar. He doesn't need it any more."
+            },
+            {
+              "id": "a2-06.scene.m1.5",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Wirklich? Super! Ich brauche auch einen großen Spiegel und ein kleines Regal.",
+              "en": "Really? Great! I also need a big mirror and a small shelf."
+            },
+            {
+              "id": "a2-06.scene.m1.6",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Dann geh mal zur Ecke da vorne. Da steht seit gestern eine große Kiste: Zu verschenken.",
+              "en": "Then go to the corner up there. There's been a big box there since yesterday: free to take."
+            }
+          ],
+          "collects": [
+            "w.gemuetlich",
+            "w.buerostuhl",
+            "w.keller",
+            "w.spiegel",
+            "w.regal",
+            "w.kiste",
+            "w.zu-verschenken"
+          ]
+        },
+        {
+          "id": "a2-06.scene.m2",
+          "scene": "street",
+          "time": "evening",
+          "place": "On the pavement · ten minutes later, with Jonas",
+          "lines": [
+            {
+              "id": "a2-06.scene.m2.1",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Jonas, guck mal! Ich nehme den runden Spiegel und das kleine Regal!",
+              "en": "Jonas, look! I'm taking the round mirror and the little shelf!"
+            },
+            {
+              "id": "a2-06.scene.m2.2",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Und nimmst du auch die grüne Vase?",
+              "en": "And are you taking the green vase as well?"
+            },
+            {
+              "id": "a2-06.scene.m2.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Nein, die ist hässlich. Aber die bunten Kissen nehme ich.",
+              "en": "No, it's ugly. But I'll take the colourful cushions."
+            }
+          ],
+          "collects": [
+            "w.rund",
+            "w.vase",
+            "w.kissen",
+            "w.bunt"
+          ]
+        },
+        {
+          "id": "a2-06.scene.m3",
+          "scene": "bedroom",
+          "time": "day",
+          "place": "Priya's room · Thursday, the cousin's chair arrives",
+          "lines": [
+            {
+              "id": "a2-06.scene.m3.1",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Jonas! Ich habe einen neue Stuhl!",
+              "en": "Jonas! I've got a new chair!",
+              "mistake": true
+            },
+            {
+              "id": "a2-06.scene.m3.2",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "'nen neuen Stuhl, ja! Und 'nen ziemlich coolen. Glückwunsch!",
+              "en": "A new chair, yep! And a pretty cool one. Congrats!"
+            },
+            {
+              "id": "a2-06.scene.m3.3",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ich kaufe Herrn Öztürk morgen einen großen Kuchen.",
+              "en": "I'm buying Herr Öztürk a big cake tomorrow."
+            },
+            {
+              "id": "a2-06.scene.m3.4",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Und mir? Ich habe den schweren Spiegel getragen!",
+              "en": "And what about me? I carried the heavy mirror!"
+            }
+          ],
+          "collects": [
+            "w.schwer",
+            "w.tragen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-06.s.hoeren",
+      "type": "exercise",
+      "title": "Looking for things",
+      "skill": "hoeren",
+      "part": "Teil 1",
+      "intro": "Three short texts. Read the questions first, then listen without reading and choose a, b or c. Listen for den, einen and ein: the article at the start tells you which thing the speaker means.",
+      "source": {
+        "kind": "listen",
+        "place": "Messages and the radio",
+        "lines": [
+          {
+            "id": "a2-06.hoeren.1",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Chefin, gute Nachrichten! Mein Cousin hat einen alten Bürostuhl. Den Schreibtisch braucht er noch, aber den Stuhl kannst du haben.",
+            "en": "Boss, good news! My cousin has an old office chair. He still needs the desk, but you can have the chair."
+          },
+          {
+            "id": "a2-06.hoeren.2",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Hey Priya, ich suche ein gebrauchtes Fahrrad. Neue Räder sind so teuer! Einen Helm habe ich schon. Kennst du jemanden?",
+            "en": "Hey Priya, I'm looking for a used bike. New bikes are so expensive! I've already got a helmet. Do you know anyone?"
+          },
+          {
+            "id": "a2-06.hoeren.3",
+            "who": "extra",
+            "name": "Radio",
+            "look": 0,
+            "mood": "happy",
+            "de": "Und nicht vergessen: Am Sonntag ist wieder Flohmarkt im Mauerpark, wie jeden Sonntag von zehn bis achtzehn Uhr.",
+            "en": "And don't forget: on Sunday it's the flea market in Mauerpark again, as it is every Sunday from ten am to six pm."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-06.hoeren.q1",
+          "q": "What is the cousin giving away?",
+          "options": [
+            "a desk",
+            "an office chair",
+            "a mirror"
+          ],
+          "answer": 1,
+          "why": "Den Schreibtisch braucht er noch, aber den Stuhl kannst du haben: he keeps the desk and gives away the chair."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.hoeren.q2",
+          "q": "What does Aylin want to buy?",
+          "options": [
+            "a used bike",
+            "a new bike",
+            "a bike helmet"
+          ],
+          "answer": 0,
+          "why": "ein gebrauchtes Fahrrad. New bikes are too expensive, and she already has a helmet."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.hoeren.q3",
+          "q": "When is the flea market?",
+          "options": [
+            "every Saturday",
+            "every Sunday",
+            "the first Sunday of the month"
+          ],
+          "answer": 1,
+          "why": "wie jeden Sonntag: every Sunday. jeden Sonntag is an accusative time phrase, from this lesson."
+        }
+      ]
+    },
+    {
+      "id": "a2-06.s.akk",
+      "type": "explore",
+      "title": "einen bequemen Stuhl: only the masculine changes",
+      "intro": "The accusative is the case of the direct object: the thing you have, need, buy, take or look for. You know from A1 that in the accusative only the masculine article changes: der becomes den, ein becomes einen. Adjectives follow the same rule. Feminine, neuter and plural are copies of Lesson 5. The masculine is new, and it's simple: -en after every article.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Masculine",
+          "Feminine",
+          "Neuter",
+          "Plural"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "den, diesen",
+            "den bequemen Stuhl",
+            "die grüne Vase",
+            "das kleine Regal",
+            "die bunten Kissen"
+          ],
+          [
+            "einen, keinen, meinen",
+            "einen bequemen Stuhl",
+            "eine grüne Vase",
+            "ein kleines Regal",
+            "meine bunten Kissen"
+          ],
+          [
+            "no article",
+            "schwarzen Kaffee",
+            "frische Milch",
+            "kaltes Wasser",
+            "bunte Kissen"
+          ]
+        ]
+      },
+      "fact": "Memory trick: masculine accusative is n, n, n. Den großen Spiegel, einen großen Spiegel, großen Hunger. If the noun is masculine and it's the object, put an n on everything in front of it."
+    },
+    {
+      "id": "a2-06.s.think",
+      "type": "walkthrough",
+      "title": "Build: Ich suche einen bequemen Stuhl",
+      "goal": "I'm looking for a comfortable chair.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-06.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "s",
+                "text": "Ich suche",
+                "at": [
+                  30,
+                  70
+                ],
+                "size": 30,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-06.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "einen",
+                "at": {
+                  "after": "s",
+                  "gap": 12
+                },
+                "size": 30,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "a",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-06.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "j",
+                "text": "bequemen",
+                "at": {
+                  "after": "a",
+                  "gap": 12
+                },
+                "size": 30,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "st",
+                "text": "Stuhl.",
+                "at": {
+                  "after": "j",
+                  "gap": 12
+                },
+                "size": 30,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "j",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "nn",
+                "text": "n, n, n",
+                "at": {
+                  "below": "a",
+                  "gap": 12
+                },
+                "size": 24,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-06.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "sub",
+                "text": "Der neue Stuhl ist bequem.",
+                "at": [
+                  30,
+                  210
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "subn",
+                "text": "the subject: no n",
+                "at": {
+                  "below": "sub",
+                  "gap": 8
+                },
+                "size": 20,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-06.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "f",
+                "text": "Ich nehme die grüne Vase.",
+                "at": [
+                  30,
+                  310
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "fn",
+                "text": "feminine: no change",
+                "at": {
+                  "below": "f",
+                  "gap": 8
+                },
+                "size": 20,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-06.think.1",
+          "ask": "Who is doing what?",
+          "answer": "Ich suche: I'm looking for.",
+          "why": "suchen needs an object: you look for something. That something is in the accusative.",
+          "build": "**Ich suche**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-06.think.2",
+          "prompt": "The object is der Stuhl. Which article?",
+          "options": [
+            "einen",
+            "ein",
+            "einem"
+          ],
+          "answer": 0,
+          "explain": "A masculine object: ein becomes einen.",
+          "whyNot": [
+            "",
+            "ein is the subject form for der words, as in Das ist ein Stuhl.",
+            "einem is the dative. That's Lesson 7."
+          ],
+          "build": "Ich suche **einen**"
+        },
+        {
+          "kind": "try",
+          "id": "a2-06.think.3",
+          "prompt": "And bequem in front of Stuhl?",
+          "options": [
+            "bequemen",
+            "bequemer",
+            "bequeme"
+          ],
+          "answer": 0,
+          "explain": "Masculine accusative: n, n, n. einen bequemen Stuhl.",
+          "whyNot": [
+            "",
+            "bequemer is the subject form: ein bequemer Stuhl. Here the chair is the object.",
+            "-e would be right for a feminine object: eine bequeme Matratze."
+          ],
+          "build": "Ich suche einen **bequemen** Stuhl."
+        },
+        {
+          "kind": "try",
+          "id": "a2-06.think.4",
+          "prompt": "Now the chair is the subject: ___ Stuhl ist bequem.",
+          "options": [
+            "Der neue",
+            "Den neuen",
+            "Der neuen"
+          ],
+          "answer": 0,
+          "explain": "The chair does the being here, so it's the subject, in the nominative: der neue.",
+          "whyNot": [
+            "",
+            "den neuen is for the object: Ich mag den neuen Stuhl.",
+            "After der the adjective relaxes to -e."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-06.think.5",
+          "prompt": "A feminine object: Ich nehme ___ Vase.",
+          "options": [
+            "die grüne",
+            "die grünen",
+            "den grünen"
+          ],
+          "answer": 0,
+          "explain": "Only masculine changes in the accusative. die grüne Vase is the same as in Lesson 5.",
+          "whyNot": [
+            "",
+            "Don't spread the n to feminine words.",
+            "den is masculine. Vase is die."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-06.think.6",
+          "ask": "Jonas says 'nen neuen Stuhl. What's 'nen?",
+          "answer": "Spoken einen.",
+          "why": "In casual speech einen shrinks to 'nen and eine to 'ne. Understand it, say it with friends, but write einen and eine."
+        }
+      ],
+      "finish": {
+        "de": "Ich suche einen bequemen Stuhl.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-06.s.akk-practice",
+      "type": "practice",
+      "title": "The masculine object: n, n, n",
+      "rule": "Masculine object: den ...en, einen ...en, or just ...en with no article. Feminine, neuter and plural look exactly like the nominative.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-06.akk.q1",
+          "q": "Ich suche einen ___ Stuhl. (bequem)",
+          "options": [
+            "bequemen",
+            "bequemer",
+            "bequeme"
+          ],
+          "answer": 0,
+          "why": "Masculine object after einen: -en.",
+          "whyNot": [
+            "",
+            "bequemer is the subject form: Das ist ein bequemer Stuhl.",
+            "-e would fit a feminine object."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.akk.q2",
+          "q": "Fill the gap (rund): Ich nehme den ___ Spiegel.",
+          "accept": [
+            "runden"
+          ],
+          "why": "Masculine object after den: -en too."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.akk.q3",
+          "q": "Wir haben eine ___ Küche. (klein)",
+          "options": [
+            "kleine",
+            "kleinen",
+            "kleiner"
+          ],
+          "answer": 0,
+          "why": "Feminine doesn't change in the accusative: eine kleine Küche.",
+          "whyNot": [
+            "",
+            "Don't spread the n to feminine words.",
+            "-er belongs to der words after ein, in the nominative."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.akk.q4",
+          "q": "Hast du ein ___ Messer? (scharf)",
+          "gloss": "scharf = sharp, das Messer = knife",
+          "options": [
+            "scharfes",
+            "scharfen",
+            "scharfe"
+          ],
+          "answer": 0,
+          "why": "Neuter doesn't change in the accusative: ein scharfes Messer, as in Lesson 5.",
+          "whyNot": [
+            "",
+            "The n is only for masculine objects.",
+            "After ein a das word needs -es."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.akk.q5",
+          "q": "Fill the gap (neu): Ich brauche keinen ___ Fernseher.",
+          "gloss": "der Fernseher = TV",
+          "accept": [
+            "neuen"
+          ],
+          "why": "keinen works like einen: keinen neuen Fernseher."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.akk.q6",
+          "q": "Ich trinke ___ Kaffee. (schwarz)",
+          "options": [
+            "schwarzen",
+            "schwarzer",
+            "schwarzes"
+          ],
+          "answer": 0,
+          "why": "Kaffee is masculine, it's the object, and there's no article: schwarzen.",
+          "whyNot": [
+            "",
+            "schwarzer is the subject form: Schwarzer Kaffee ist lecker.",
+            "-es is for das words."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.akk.q7",
+          "q": "Transform: Der Schrank ist groß. → Ich kaufe einen ...",
+          "accept": [
+            "Ich kaufe einen großen Schrank."
+          ],
+          "why": "Ich kaufe einen großen Schrank. The wardrobe moves from subject to object, so both words get an n."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.akk.q8",
+          "q": "Priya nimmt die ___ Kissen. (bunt, plural)",
+          "options": [
+            "bunten",
+            "bunte",
+            "buntes"
+          ],
+          "answer": 0,
+          "why": "Plural after die: -en, the same as in the nominative.",
+          "whyNot": [
+            "",
+            "-e is the plural only with no article at all: bunte Kissen.",
+            "-es is for a das word in the singular."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-06.akk.q9",
+          "q": "Put in order: Jonas is carrying the heavy mirror.",
+          "tokens": [
+            "schweren",
+            "trägt",
+            "Spiegel.",
+            "Jonas",
+            "den"
+          ],
+          "answer": [
+            3,
+            1,
+            4,
+            0,
+            2
+          ],
+          "why": "Jonas trägt den schweren Spiegel. A masculine object: den ...en."
+        }
+      ]
+    },
+    {
+      "id": "a2-06.s.compare",
+      "type": "explore",
+      "title": "Subject or object?",
+      "intro": "The ending depends on the job the noun does in the sentence, not on the noun itself. The same chair can be the subject in one sentence and the object in the next.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Subject (nominative)",
+          "Object (accusative)"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "Der neue Stuhl ist bequem.",
+            "Ich mag den neuen Stuhl."
+          ],
+          [
+            "Das ist ein alter Spiegel.",
+            "Ich nehme einen alten Spiegel."
+          ],
+          [
+            "Schwarzer Kaffee ist lecker.",
+            "Ich trinke schwarzen Kaffee."
+          ],
+          [
+            "Die grüne Vase ist hässlich.",
+            "Ich nehme die grüne Vase nicht."
+          ]
+        ]
+      },
+      "fact": "Check the job, not the noun. sein never takes the accusative, so after Das ist ... the noun stays in the nominative: Das ist ein großer Spiegel. And the last line shows the good news again: feminine doesn't change at all."
+    },
+    {
+      "id": "a2-06.s.compare-practice",
+      "type": "practice",
+      "title": "Subject or object",
+      "rule": "Ask who does the action. The subject is nominative (der neue, ein neuer); the object of haben, brauchen, suchen, nehmen and mögen is accusative (den neuen, einen neuen). sein never takes the accusative.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-06.cmp.q1",
+          "q": "___ neue Stuhl ist bequem.",
+          "options": [
+            "Der",
+            "Den"
+          ],
+          "answer": 0,
+          "why": "The chair is the subject, so der.",
+          "whyNot": [
+            "",
+            "den is for the object: Ich mag den neuen Stuhl."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.cmp.q2",
+          "q": "Ich mag ___ neuen Stuhl.",
+          "options": [
+            "den",
+            "der"
+          ],
+          "answer": 0,
+          "why": "The chair is the object of mögen, so den.",
+          "whyNot": [
+            "",
+            "der is the subject form. Here ich is the subject."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.cmp.q3",
+          "q": "Das ist ein ___ Spiegel. (groß)",
+          "options": [
+            "großer",
+            "großen"
+          ],
+          "answer": 0,
+          "why": "sein never takes the accusative, so this is the nominative: ein großer Spiegel.",
+          "whyNot": [
+            "",
+            "That would be the object form. After Das ist there is no object."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.cmp.q4",
+          "q": "Correct the mistake: Ich trinke heiße Kaffee.",
+          "accept": [
+            "Ich trinke heißen Kaffee."
+          ],
+          "why": "Ich trinke heißen Kaffee. Kaffee is masculine, it's the object, and there's no article: -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.cmp.q5",
+          "q": "Correct the mistake: Ich habe einen neue Stuhl.",
+          "accept": [
+            "Ich habe einen neuen Stuhl."
+          ],
+          "why": "Ich habe einen neuen Stuhl. After einen, the adjective always ends in -en."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.cmp.q6",
+          "q": "Ich habe ein ___ Regal. (klein)",
+          "options": [
+            "kleines",
+            "kleinen"
+          ],
+          "answer": 0,
+          "why": "Neuter doesn't change: ein kleines Regal.",
+          "whyNot": [
+            "",
+            "The n rule is only for masculine objects."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-06.s.triggers",
+      "type": "explore",
+      "title": "Where the accusative hides",
+      "intro": "You'll use these endings constantly. Tap each one: some are hiding in phrases you've said since your first day of German.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-06.trig.verbs",
+            "label": "Everyday verbs with an object",
+            "de": "Ich brauche einen neuen Schreibtisch.",
+            "detail": "haben, brauchen, suchen, kaufen, nehmen, finden, sehen, mögen, möchten, tragen: their object is accusative.",
+            "listen": true
+          },
+          {
+            "id": "a2-06.trig.gibt",
+            "label": "es gibt: there is",
+            "de": "Hier gibt es einen schönen Park.",
+            "detail": "es gibt always takes the accusative.",
+            "listen": true
+          },
+          {
+            "id": "a2-06.trig.prep",
+            "label": "für, ohne, durch, gegen, um",
+            "de": "Ich suche ein Regal für meinen kleinen Flur.",
+            "detail": "These prepositions always take the accusative: für meinen kleinen Flur (der Flur, hallway).",
+            "listen": true
+          },
+          {
+            "id": "a2-06.trig.wishes",
+            "label": "Wishes",
+            "de": "Guten Morgen! Gute Nacht! Schönes Wochenende!",
+            "detail": "Wishes are short for Ich wünsche dir ... (I wish you ...), so they're accusative. der Morgen: guten. die Nacht: gute. das Wochenende: schönes. Guten Tag finally makes sense.",
+            "listen": true
+          },
+          {
+            "id": "a2-06.trig.time",
+            "label": "Time without a preposition",
+            "de": "Jeden Montag gehe ich zum Kurs.",
+            "detail": "jeden Montag, nächsten Samstag, letzten Sommer, den ganzen Tag: masculine time words get the n. Also nächste Woche, letztes Jahr.",
+            "listen": true
+          },
+          {
+            "id": "a2-06.trig.nen",
+            "label": "Spoken 'nen and 'ne",
+            "de": "Ich hab 'nen neuen Stuhl. Hast du 'ne Idee?",
+            "detail": "In casual speech einen shrinks to 'nen and eine to 'ne. Jonas does it all the time. Write einen and eine.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-06.s.wishes-practice",
+      "type": "practice",
+      "title": "Wishes, time and for",
+      "rule": "Wishes, time phrases without a preposition, es gibt, and für, ohne, durch, gegen, um all take the accusative: Guten Tag! jeden Montag, für meinen Flur.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-06.wish.q1",
+          "q": "Friday afternoon at the office: ___ Wochenende!",
+          "options": [
+            "Schönes",
+            "Schönen",
+            "Schöne"
+          ],
+          "answer": 0,
+          "why": "das Wochenende, no article: schönes.",
+          "whyNot": [
+            "",
+            "-en is for der words, like Schönen Tag noch!",
+            "-e is for die words, like Gute Nacht!"
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.wish.q2",
+          "q": "Before bed: ___ Nacht!",
+          "options": [
+            "Gute",
+            "Guten",
+            "Gutes"
+          ],
+          "answer": 0,
+          "why": "die Nacht: gute. Feminine doesn't change.",
+          "whyNot": [
+            "",
+            "Guten is for der words, like Guten Morgen.",
+            "Gutes is for das words."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.wish.q3",
+          "q": "Fill the gap (nächst): ___ Samstag kommt mein Cousin.",
+          "accept": [
+            "Nächsten"
+          ],
+          "why": "der Samstag, a time phrase without a preposition: accusative, so nächsten."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.wish.q4",
+          "q": "Ich war den ___ Tag zu Hause. (ganz)",
+          "options": [
+            "ganzen",
+            "ganze",
+            "ganzer"
+          ],
+          "answer": 0,
+          "why": "den ganzen Tag: a masculine time phrase in the accusative.",
+          "whyNot": [
+            "",
+            "After den the adjective needs -en.",
+            "ganzer is the subject form after ein."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.wish.q5",
+          "q": "Fill the gap: Ich suche ein Regal für ___ kleinen Flur. (mein)",
+          "accept": [
+            "meinen"
+          ],
+          "why": "für takes the accusative, and Flur is masculine: meinen kleinen Flur."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.wish.q6",
+          "q": "In Kreuzberg gibt es ___ Flohmarkt. (ein, groß)",
+          "options": [
+            "einen großen",
+            "ein großer",
+            "einem großen"
+          ],
+          "answer": 0,
+          "why": "es gibt takes the accusative: einen großen Flohmarkt.",
+          "whyNot": [
+            "",
+            "That's the subject form. After es gibt the thing is the object.",
+            "einem is the dative. That's Lesson 7."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.wish.q7",
+          "q": "Write the wish you'd say before a meal: ___ Appetit!",
+          "accept": [
+            "Guten"
+          ],
+          "why": "der Appetit: Guten Appetit! Another hidden accusative."
+        }
+      ]
+    },
+    {
+      "id": "a2-06.s.cards",
+      "type": "flipCards",
+      "title": "Swapping, giving and asking",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-06.card.1",
+          "de": "Ich suche einen gebrauchten Kühlschrank.",
+          "back": "In a shop or an ad: what you're looking for. A masculine object: einen ...en."
+        },
+        {
+          "id": "a2-06.card.2",
+          "de": "Ist das noch zu haben?",
+          "back": "Ask if something is still available.",
+          "wordId": "w.ist-das-noch-zu-haben"
+        },
+        {
+          "id": "a2-06.card.3",
+          "de": "Ich verschenke einen alten Tisch.",
+          "back": "Give something away. On a box or a note, just write: Zu verschenken!",
+          "wordId": "w.verschenken"
+        },
+        {
+          "id": "a2-06.card.4",
+          "de": "Ist er noch in gutem Zustand?",
+          "back": "Ask about the condition. er because der Tisch is masculine.",
+          "wordId": "w.zustand"
+        },
+        {
+          "id": "a2-06.card.5",
+          "de": "Wann kann ich ihn abholen?",
+          "back": "Arrange to pick it up. ihn is the object form of er."
+        },
+        {
+          "id": "a2-06.card.6",
+          "de": "Vielen Dank! Das ist sehr nett von dir.",
+          "back": "Thank someone for a present or a favour. von Ihnen if you say Sie."
+        },
+        {
+          "id": "a2-06.card.7",
+          "de": "Ich wünsche dir einen schönen Abend.",
+          "back": "A longer wish. Now you can see the accusative: einen schönen Abend."
+        }
+      ]
+    },
+    {
+      "id": "a2-06.s.lesen",
+      "type": "exercise",
+      "title": "Notes on the street",
+      "skill": "lesen",
+      "part": "Teil 4",
+      "intro": "Four notes from the street and a neighbourhood website. Which note helps each person? One note isn't needed.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Suche, biete, verschenke",
+          "headingEn": "Wanted, offered, free",
+          "body": [
+            {
+              "id": "a2-06.ad.a",
+              "de": "a) Zu verschenken: großer runder Spiegel und kleines Regal. Bitte mitnehmen!",
+              "en": "a) Free to take: large round mirror and small shelf. Please take them!"
+            },
+            {
+              "id": "a2-06.ad.b",
+              "de": "b) Suche einen alten Kleiderschrank, er kann auch kaputt sein. Ich repariere gern.",
+              "en": "b) Looking for an old wardrobe, it can be broken too. I like repairing things."
+            },
+            {
+              "id": "a2-06.ad.c",
+              "de": "c) Biete Hilfe beim Umzug, mit eigenem Transporter, 20 Euro pro Stunde.",
+              "en": "c) Offering help with moving, with my own van, 20 euros an hour."
+            },
+            {
+              "id": "a2-06.ad.d",
+              "de": "d) Verkaufe neue Kaffeemaschine, noch nie benutzt, 50 Euro.",
+              "en": "d) Selling a new coffee machine, never used, 50 euros."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-06.lesen.q1",
+          "q": "Jonas möchte einen alten Kleiderschrank loswerden.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "answer": 1,
+          "why": "b: someone is looking for an old wardrobe, even a broken one. loswerden means to get rid of."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.lesen.q2",
+          "q": "Priya muss ein schweres Sofa in ihre neue Wohnung bringen.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "answer": 2,
+          "why": "c: help with moving, with a van."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.lesen.q3",
+          "q": "Carlos möchte einen Spiegel, aber er will nichts bezahlen.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "answer": 0,
+          "why": "a: zu verschenken means free, and there's a big round mirror."
+        }
+      ]
+    },
+    {
+      "id": "a2-06.s.schreiben",
+      "type": "yourTurn",
+      "title": "Your swap note",
+      "skill": "schreiben",
+      "task": "Write a note for your building's noticeboard (20 to 30 words).",
+      "points": [
+        "Say what you're looking for, with an adjective.",
+        "Offer something in return.",
+        "Say how people can contact you."
+      ],
+      "words": [
+        "Suche einen/eine/ein ...",
+        "Biete dafür ...",
+        "Bitte klingeln: ...",
+        "Oder schreiben Sie mir: ..."
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "note",
+          "who": "priya",
+          "heading": "Suche einen bequemen Sessel!",
+          "headingEn": "Looking for a comfortable armchair!",
+          "body": [
+            {
+              "id": "a2-06.note.1",
+              "de": "Ich suche einen bequemen Sessel für mein kleines Zimmer.",
+              "en": "I'm looking for a comfortable armchair for my small room."
+            },
+            {
+              "id": "a2-06.note.2",
+              "de": "Ich biete dafür eine neue Kaffeemaschine oder ein indisches Abendessen.",
+              "en": "In return I offer a new coffee machine or an Indian dinner."
+            },
+            {
+              "id": "a2-06.note.3",
+              "de": "Bitte klingeln: Nair, dritter Stock.",
+              "en": "Please ring the bell: Nair, third floor."
+            }
+          ],
+          "signature": "Priya"
+        }
+      },
+      "tip": "Ads often drop the subject and the article: Suche ..., Biete ..., Verkaufe ... But the adjective ending stays: einen bequemen Sessel, a masculine object."
+    },
+    {
+      "id": "a2-06.s.sprechen",
+      "type": "yourTurn",
+      "title": "To the flea market",
+      "skill": "sprechen",
+      "part": "Teil 3",
+      "task": "You and a flatmate want to go to the flea market at the weekend together. Find a time. Partner A: Saturday 10:00 Badminton, Sunday 12:00 lunch with Amma on video. Partner B: Saturday 14:00 working, Sunday 9:00 jogging. Each partner looks only at their own plans.",
+      "points": [
+        "Suggest a day and a time.",
+        "Say why you can't, with weil.",
+        "Suggest another time.",
+        "Agree, and say what you want to buy."
+      ],
+      "words": [
+        "Wollen wir am ... zum Flohmarkt gehen?",
+        "Da kann ich leider nicht, weil ...",
+        "Wie wäre es am ... um ...?",
+        "Gut, abgemacht!",
+        "Ich suche einen/eine/ein ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "A: Wollen wir am Wochenende zum Flohmarkt gehen?",
+            "en": "A: Shall we go to the flea market at the weekend?"
+          },
+          {
+            "de": "B: Am Samstag um zehn habe ich Zeit, aber um zwei muss ich arbeiten.",
+            "en": "B: I'm free on Saturday at ten, but I have to work at two."
+          },
+          {
+            "de": "A: Oh, da kann ich leider nicht, weil ich um zehn Badminton spiele. Wie wäre es am Sonntag um zehn?",
+            "en": "A: Oh, I can't then, I'm afraid, because I play badminton at ten. How about Sunday at ten?"
+          },
+          {
+            "de": "B: Sonntag um zehn ist super. Gut, abgemacht! Ich suche einen kleinen Teppich.",
+            "en": "B: Sunday at ten is great. Good, it's a deal! I'm looking for a small rug."
+          },
+          {
+            "de": "A: Und ich suche eine schöne Vase für Mayas Pflanzen.",
+            "en": "A: And I'm looking for a nice vase for Maya's plants."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 3: what counts is suggesting, saying no with a reason, and agreeing. Sunday at ten is the time both diaries allow, after B's jogging and before A's lunch."
+    },
+    {
+      "id": "a2-06.s.bild",
+      "type": "yourTurn",
+      "title": "The box on the pavement",
+      "skill": "bild",
+      "task": "Describe the photo, using the accusative at least four times: what you can see (Man sieht ...), what you would take and what you would leave.",
+      "points": [
+        "Where is the box, and what does it say?",
+        "What's inside? Give each thing a colour or a size.",
+        "What would you take, and what not? Why?"
+      ],
+      "words": [
+        "Auf dem Bild sieht man einen/eine/ein ...",
+        "Auf der Kiste steht ...",
+        "In der Kiste liegen ...",
+        "Ich nehme den/die/das ..., weil ...",
+        "Den/Die/Das ... nehme ich nicht."
+      ],
+      "picture": {
+        "id": "free-box",
+        "spots": [
+          {
+            "id": "freebox-kiste",
+            "x": 80,
+            "y": 59,
+            "article": "die",
+            "de": "Kiste",
+            "en": "the box"
+          },
+          {
+            "id": "freebox-schrift",
+            "x": 51,
+            "y": 71,
+            "article": "die",
+            "de": "Schrift",
+            "en": "the writing"
+          },
+          {
+            "id": "freebox-stiefel",
+            "x": 27,
+            "y": 40,
+            "article": "der",
+            "de": "Stiefel",
+            "en": "the boot"
+          },
+          {
+            "id": "freebox-gummistiefel",
+            "x": 57,
+            "y": 28,
+            "article": "der",
+            "de": "Gummistiefel",
+            "en": "the rubber boot"
+          },
+          {
+            "id": "freebox-hausschuh",
+            "x": 54,
+            "y": 44,
+            "article": "der",
+            "de": "Hausschuh",
+            "en": "the slipper"
+          },
+          {
+            "id": "freebox-tasche",
+            "x": 76,
+            "y": 40,
+            "article": "die",
+            "de": "Tasche",
+            "en": "the bag"
+          },
+          {
+            "id": "freebox-griff",
+            "x": 53,
+            "y": 62,
+            "article": "der",
+            "de": "Griff",
+            "en": "the handle"
+          },
+          {
+            "id": "freebox-wand",
+            "x": 90,
+            "y": 14,
+            "article": "die",
+            "de": "Wand",
+            "en": "the wall"
+          },
+          {
+            "id": "freebox-gehweg",
+            "x": 82,
+            "y": 89,
+            "article": "der",
+            "de": "Gehweg",
+            "en": "the pavement"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man eine große Holzkiste auf dem Gehweg.",
+            "en": "In the picture you can see a big wooden box on the pavement."
+          },
+          {
+            "de": "Auf der Kiste steht: Zu verschenken.",
+            "en": "On the box it says: free to take."
+          },
+          {
+            "de": "Man sieht einen großen, schwarzen Stiefel, einen rosa Gummistiefel und grüne Hausschuhe.",
+            "en": "You can see a big black boot, a pink rubber boot and green slippers."
+          },
+          {
+            "de": "Rechts liegt eine gestreifte Tasche.",
+            "en": "On the right there's a striped bag."
+          },
+          {
+            "de": "Ich nehme die gestreifte Tasche, weil ich eine Tasche für den Deutschkurs brauche.",
+            "en": "I'd take the striped bag, because I need a bag for my German class."
+          },
+          {
+            "de": "Den schwarzen Stiefel nehme ich nicht. Er ist zu groß für mich.",
+            "en": "I wouldn't take the black boot. It's too big for me."
+          }
+        ]
+      },
+      "tip": "rosa takes no ending: einen rosa Gummistiefel. And when the object comes first for emphasis, it keeps its accusative: Den schwarzen Stiefel nehme ich nicht."
+    },
+    {
+      "id": "a2-06.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-06.mistake.1",
+          "when": "Thursday, Priya's room",
+          "setup": "Did you spot Priya's slip? The cousin's chair has just arrived.",
+          "said": {
+            "id": "a2-06.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Ich habe einen neue Stuhl!",
+            "en": "I've got a new chair!"
+          },
+          "reply": {
+            "id": "a2-06.mistake.1.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "'nen neuen Stuhl, ja! Glückwunsch!",
+            "en": "A new chair, yep! Congrats!"
+          },
+          "fix": "She got the article right (einen) but forgot the adjective. After einen the adjective always ends in -en: einen neuen Stuhl. n, n, n."
+        },
+        {
+          "id": "a2-06.mistake.2",
+          "when": "Monday evening, on the pavement",
+          "setup": "Priya chooses from the box.",
+          "said": {
+            "id": "a2-06.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich nehme die grünen Vase nicht.",
+            "en": "I'm not taking the green vase."
+          },
+          "reply": {
+            "id": "a2-06.mistake.2.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Die grüne Vase? Gut. Die ist wirklich hässlich.",
+            "en": "The green vase? Good. It really is ugly."
+          },
+          "fix": "Don't spread the n to feminine or neuter. Ich nehme die grüne Vase. Ich habe ein kleines Regal. The n rule is for masculine objects, and for the plural after an article."
+        },
+        {
+          "id": "a2-06.mistake.3",
+          "when": "Monday evening, the Späti",
+          "setup": "Priya points at the mirror in the box.",
+          "said": {
+            "id": "a2-06.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das ist einen großen Spiegel.",
+            "en": "That's a big mirror."
+          },
+          "reply": {
+            "id": "a2-06.mistake.3.reply",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Ein großer Spiegel, Chefin! Und ein schöner.",
+            "en": "A big mirror, boss! And a nice one."
+          },
+          "fix": "Check the job, not the noun. sein never takes the accusative, so after Das ist ... the mirror stays nominative: Das ist ein großer Spiegel."
+        },
+        {
+          "id": "a2-06.mistake.4",
+          "when": "Thursday, Priya's room",
+          "setup": "Priya plans a thank-you present.",
+          "said": {
+            "id": "a2-06.mistake.4.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich kaufe Herr Öztürk einen Kuchen.",
+            "en": "I'm buying Herr Öztürk a cake."
+          },
+          "reply": {
+            "id": "a2-06.mistake.4.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Herrn Öztürk. Und mir auch einen, bitte!",
+            "en": "Herrn Öztürk. And one for me too, please!"
+          },
+          "fix": "Herr adds -n whenever it isn't the subject: Ich kaufe Herrn Öztürk einen Kuchen. You'll see it in every letter: Sehr geehrter Herr Brandt, but Ich schreibe Herrn Brandt."
+        }
+      ]
+    },
+    {
+      "id": "a2-06.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "In Berlin you'll often see boxes on the pavement marked Zu verschenken, full of books, plates, toys or the odd lamp. Leaving things out for neighbours is a big part of Berlin street life. Strictly speaking, leaving things on the street can count as littering, so the polite version is small, tidy and gone within a day. Big items go to the city's bulky waste collection, der Sperrmüll, which you book in advance."
+    },
+    {
+      "id": "a2-06.s.quiz",
+      "type": "quiz",
+      "title": "Check your accusative",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-06.q1",
+          "q": "Fill the gap (bequem): Ich suche einen ___ Stuhl.",
+          "accept": [
+            "bequemen"
+          ],
+          "why": "bequemen.",
+          "explain": "A masculine object after einen: n, n, n."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.q2",
+          "q": "Fill the gap (rund): Ich nehme den ___ Spiegel.",
+          "accept": [
+            "runden"
+          ],
+          "why": "runden.",
+          "explain": "A masculine object after den: the adjective ends in -en too."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.q3",
+          "q": "Wir haben eine ___ Küche und ein ___ Bad. (klein, alt)",
+          "options": [
+            "kleine, altes",
+            "kleinen, alten",
+            "kleine, alten"
+          ],
+          "answer": 0,
+          "why": "kleine, altes.",
+          "explain": "Feminine and neuter don't change in the accusative, so they look exactly like Lesson 5.",
+          "whyNot": [
+            "",
+            "The n is only for masculine objects.",
+            "Bad is das: after ein it needs -es."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.q4",
+          "q": "der or den? ___ neue Stuhl ist bequem.",
+          "options": [
+            "Der",
+            "Den"
+          ],
+          "answer": 0,
+          "why": "Der.",
+          "explain": "The chair is the subject of the sentence, so it stays nominative.",
+          "whyNot": [
+            "",
+            "den is for the object: Ich mag den neuen Stuhl."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.q5",
+          "q": "Correct the mistake: Ich trinke heiße Kaffee.",
+          "accept": [
+            "Ich trinke heißen Kaffee."
+          ],
+          "why": "Ich trinke heißen Kaffee.",
+          "explain": "Kaffee is masculine, it's the object, and there's no article, so the adjective takes -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-06.q6",
+          "q": "Transform: Der Schrank ist groß. → Ich kaufe einen ...",
+          "accept": [
+            "Ich kaufe einen großen Schrank."
+          ],
+          "why": "Ich kaufe einen großen Schrank.",
+          "explain": "The wardrobe moves from subject to object, so both words get an n."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-06.q7",
+          "q": "Which pair of wishes is right?",
+          "options": [
+            "Schönes Wochenende! Gute Nacht!",
+            "Schönen Wochenende! Guten Nacht!",
+            "Schöne Wochenende! Gutes Nacht!"
+          ],
+          "answer": 0,
+          "why": "Schönes Wochenende! Gute Nacht!",
+          "explain": "Both are hidden accusatives: das Wochenende takes -es, die Nacht takes -e.",
+          "whyNot": [
+            "",
+            "-en is only for der words, like Guten Morgen.",
+            "The endings are swapped: das Wochenende needs -es, die Nacht -e."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-06.q8",
+          "q": "Put in order: Every Sunday there's a big flea market here.",
+          "tokens": [
+            "gibt",
+            "einen großen Flohmarkt.",
+            "es hier",
+            "Jeden Sonntag"
+          ],
+          "answer": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "why": "Jeden Sonntag gibt es hier einen großen Flohmarkt.",
+          "explain": "Two accusatives: the time phrase jeden Sonntag and the object of es gibt, einen großen Flohmarkt."
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Say these two pairs ten times: Der Stuhl ist neu. Ich habe einen neuen Stuhl. Die Lampe ist neu. Ich habe eine neue Lampe. The first pair changes, the second doesn't. That's the whole lesson.",
+      "revisit": "a2-06.s.akk"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 2, 5 or 6? Drill the masculine column: den ...en, einen ...en, ...en. Missed 3? Feminine and neuter copy Lesson 5. Missed 4? Ask who does the action first: that one is nominative.",
+      "revisit": "a2-06.s.compare"
+    },
+    {
+      "min": 7,
+      "text": "Two of the three cases done. One more lesson and you've seen the whole system. On to Lesson 7."
+    }
+  ],
+  "task": {
+    "text": "Find a German classifieds site, a zu verschenken group in your area, or a shop window, and read five ads. Underline every adjective ending and decide: subject or object? Then write your own ad: Ich suche einen/eine/ein ...",
+    "checklist": [
+      "Five ads read, every ending checked",
+      "My own ad with Ich suche ...",
+      "One wish with a hidden accusative this week"
+    ]
+  }
+}

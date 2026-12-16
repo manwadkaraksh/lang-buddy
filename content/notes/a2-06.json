@@ -1,0 +1,40 @@
+{
+  "key": "a2-06",
+  "lessonId": "a2-06",
+  "title": "Adjective endings: the accusative",
+  "topic": "Adjectives",
+  "tags": [
+    "adjective endings",
+    "accusative",
+    "einen bequemen Stuhl",
+    "n n n",
+    "wishes",
+    "time phrases",
+    "'nen"
+  ],
+  "rule": "In the accusative only the masculine changes: den ...en, einen ...en, or ...en with no article. Feminine, neuter and plural look exactly like the nominative.",
+  "body": "| | Masculine | Feminine | Neuter | Plural |\n| --- | --- | --- | --- | --- |\n| den, diesen | **den** bequem**en** Stuhl | die grün**e** Vase | das klein**e** Regal | die bunt**en** Kissen |\n| einen, keinen, meinen | **einen** bequem**en** Stuhl | eine grün**e** Vase | ein klein**es** Regal | meine bunt**en** Kissen |\n| no article | schwarz**en** Kaffee | frisch**e** Milch | kalt**es** Wasser | bunt**e** Kissen |\n\n- **Memory trick: n, n, n.** Masculine object: put an *n* on everything in front of it.\n- **Check the job, not the noun**: *Der neue Stuhl ist bequem* (subject), *Ich mag den neuen Stuhl* (object). After *Das ist ...* it's always nominative.\n- **Triggers**: *haben, brauchen, suchen, kaufen, nehmen, finden, mögen*, *es gibt*, and *für, ohne, durch, gegen, um*.\n- **Hidden accusatives**: *Guten Morgen! Gute Nacht! Schönes Wochenende!* and time phrases: *jeden Montag, nächsten Samstag, letztes Jahr*.\n- **Spoken**: *'nen* for *einen*, *'ne* for *eine*. Write the full form.",
+  "examples": [
+    {
+      "german": "Ich suche einen bequemen Stuhl.",
+      "english": "I'm looking for a comfortable chair."
+    },
+    {
+      "german": "Ich nehme den runden Spiegel und das kleine Regal.",
+      "english": "I'm taking the round mirror and the little shelf."
+    },
+    {
+      "german": "Ich trinke schwarzen Kaffee.",
+      "english": "I drink black coffee."
+    },
+    {
+      "german": "Jeden Sonntag gibt es hier einen großen Flohmarkt.",
+      "english": "Every Sunday there's a big flea market here."
+    },
+    {
+      "german": "Ich kaufe Herrn Öztürk einen großen Kuchen.",
+      "english": "I'm buying Herr Öztürk a big cake."
+    }
+  ],
+  "exceptions": "Don't spread the n to feminine or neuter: die grüne Vase, ein kleines Regal. Herr adds -n whenever it isn't the subject: Ich schreibe Herrn Brandt."
+}

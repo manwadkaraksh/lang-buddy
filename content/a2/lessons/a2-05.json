@@ -1,0 +1,1828 @@
+{
+  "id": "a2-05",
+  "number": "5",
+  "module": "a2-m2",
+  "title": "The great furniture trip",
+  "goal": "Describe furniture, food and everyday things with an adjective in front of the noun: der große Schrank, ein kleiner Tisch, frischer Kaffee.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya told Stefan why she came to Berlin.",
+    "teaser": "Herr Öztürk's cousin has a chair to give away."
+  },
+  "words": [
+    {
+      "id": "w.moebel",
+      "de": "Möbel",
+      "en": "furniture",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.schrank",
+      "de": "Schrank",
+      "en": "wardrobe, cupboard",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schränke"
+    },
+    {
+      "id": "w.schreibtisch",
+      "de": "Schreibtisch",
+      "en": "desk",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schreibtische"
+    },
+    {
+      "id": "w.riesig",
+      "de": "riesig",
+      "en": "huge",
+      "pos": "adj"
+    },
+    {
+      "id": "w.preisschild",
+      "de": "Preisschild",
+      "en": "price tag",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Preisschilder"
+    },
+    {
+      "id": "w.bequem",
+      "de": "bequem",
+      "en": "comfortable",
+      "pos": "adj"
+    },
+    {
+      "id": "w.sofa",
+      "de": "Sofa",
+      "en": "sofa",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Sofas"
+    },
+    {
+      "id": "w.frisch",
+      "de": "frisch",
+      "en": "fresh",
+      "pos": "adj"
+    },
+    {
+      "id": "w.weiss",
+      "de": "weiß",
+      "en": "white",
+      "pos": "adj"
+    },
+    {
+      "id": "w.schmal",
+      "de": "schmal",
+      "en": "narrow",
+      "pos": "adj"
+    },
+    {
+      "id": "w.lampe",
+      "de": "Lampe",
+      "en": "lamp",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Lampen"
+    },
+    {
+      "id": "w.angebot",
+      "de": "Angebot",
+      "en": "offer, deal",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Angebote"
+    },
+    {
+      "id": "w.liefern",
+      "de": "liefern",
+      "en": "to deliver",
+      "pos": "verb",
+      "thirdPerson": "liefert"
+    },
+    {
+      "id": "w.sessel",
+      "de": "Sessel",
+      "en": "armchair",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Sessel"
+    },
+    {
+      "id": "w.matratze",
+      "de": "Matratze",
+      "en": "mattress",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Matratzen"
+    },
+    {
+      "id": "w.teppich",
+      "de": "Teppich",
+      "en": "rug, carpet",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Teppiche"
+    },
+    {
+      "id": "w.das-gefaellt-mir",
+      "de": "Das gefällt mir.",
+      "en": "I like that.",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-05.s.scene",
+      "type": "dialogue",
+      "title": "One empty room, one huge furniture store",
+      "caption": "Listen first without reading. Then listen again and read along. Notice every adjective that stands in front of a noun.",
+      "moments": [
+        {
+          "id": "a2-05.scene.m1",
+          "scene": "department-store",
+          "time": "morning",
+          "place": "A furniture store on the edge of Berlin · Saturday morning",
+          "lines": [
+            {
+              "id": "a2-05.scene.m1.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Moin, Priya! So, was brauchst du? Dein Zimmer ist ja total leer.",
+              "en": "Morning, Priya! So, what do you need? Your room is totally empty."
+            },
+            {
+              "id": "a2-05.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Alles. Maya hat ihre Möbel mitgenommen. Ich brauche ein Bett, einen Tisch, eine Lampe ...",
+              "en": "Everything. Maya took her furniture with her. I need a bed, a table, a lamp ..."
+            },
+            {
+              "id": "a2-05.scene.m1.3",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Guck mal, der große Schrank da. Nicht schlecht, oder?",
+              "en": "Look at that big wardrobe over there. Not bad, eh?"
+            },
+            {
+              "id": "a2-05.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Der große Schrank ist schön, aber mein Zimmer ist klein.",
+              "en": "The big wardrobe is nice, but my room is small."
+            },
+            {
+              "id": "a2-05.scene.m1.5",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Oh! Ist das ein kleiner Tisch oder ein Schreibtisch?",
+              "en": "Oh! Is that a small table or a desk?"
+            },
+            {
+              "id": "a2-05.scene.m1.6",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Das ist ein kleiner Schreibtisch. Perfekt fürs Homeoffice.",
+              "en": "That's a small desk. Perfect for working from home."
+            },
+            {
+              "id": "a2-05.scene.m1.7",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Und guck mal, das ist ein schöne Bett!",
+              "en": "And look, that's a lovely bed!",
+              "mistake": true
+            },
+            {
+              "id": "a2-05.scene.m1.8",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Ja, ein schönes Bett. Und ein günstiges!",
+              "en": "Yes, a lovely bed. And a cheap one!"
+            },
+            {
+              "id": "a2-05.scene.m1.9",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ahhh. Das blaue Sofa hier ist so bequem!",
+              "en": "Ahhh. This blue sofa is so comfortable!",
+              "stage": "(sits down)"
+            },
+            {
+              "id": "a2-05.scene.m1.10",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Priya, das ist ein riesiges Sofa. Und guck mal aufs Preisschild.",
+              "en": "Priya, that's an enormous sofa. And look at the price tag."
+            },
+            {
+              "id": "a2-05.scene.m1.11",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Oh. Okay. Das blaue Sofa bleibt hier.",
+              "en": "Oh. OK. The blue sofa stays here."
+            }
+          ],
+          "collects": [
+            "w.moebel",
+            "w.schrank",
+            "w.schreibtisch",
+            "w.riesig",
+            "w.preisschild",
+            "w.bequem",
+            "w.sofa"
+          ]
+        },
+        {
+          "id": "a2-05.scene.m2",
+          "scene": "cafe",
+          "time": "day",
+          "place": "The store café · an hour later",
+          "lines": [
+            {
+              "id": "a2-05.scene.m2.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Da steht's: Frischer Kaffee und warme Waffeln. Pause?",
+              "en": "It says so right there: fresh coffee and warm waffles. Break?"
+            },
+            {
+              "id": "a2-05.scene.m2.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ja! Also: ein kleiner Schreibtisch, eine weiße Lampe und ein schmales Bett.",
+              "en": "Yes! So: a small desk, a white lamp and a narrow bed."
+            },
+            {
+              "id": "a2-05.scene.m2.3",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Gute Liste. Und die weiße Lampe passt super zu deinem Zimmer.",
+              "en": "Good list. And the white lamp will go really well with your room."
+            }
+          ],
+          "collects": [
+            "w.frisch",
+            "w.weiss",
+            "w.schmal",
+            "w.lampe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-05.s.hoeren",
+      "type": "exercise",
+      "title": "In the furniture store",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Read the questions first. In Teil 3 the wrong answers often share one detail with the right one, so listen for two details: size and colour, or size and price. Then listen without reading and choose a, b or c.",
+      "source": {
+        "kind": "listen",
+        "place": "A furniture store, Saturday",
+        "lines": [
+          {
+            "id": "a2-05.hoeren.1",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Die große schwarze Lampe ist schön.",
+            "en": "The big black lamp is nice."
+          },
+          {
+            "id": "a2-05.hoeren.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ja, aber für mein Zimmer ist eine kleine besser.",
+            "en": "Yes, but a small one is better for my room."
+          },
+          {
+            "id": "a2-05.hoeren.3",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Dann die kleine weiße hier?",
+            "en": "Then the small white one here?"
+          },
+          {
+            "id": "a2-05.hoeren.4",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Perfekt, die nehme ich.",
+            "en": "Perfect, I'll take that one."
+          },
+          {
+            "id": "a2-05.hoeren.5",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Das blaue Sofa ist so bequem!",
+            "en": "The blue sofa is so comfortable!"
+          },
+          {
+            "id": "a2-05.hoeren.6",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Ja, und gar nicht zu groß. Aber guck mal: 1.299 Euro.",
+            "en": "Yes, and not too big at all. But look: 1,299 euros."
+          },
+          {
+            "id": "a2-05.hoeren.7",
+            "who": "priya",
+            "mood": "confused",
+            "de": "Oh. Nein, danke.",
+            "en": "Oh. No, thanks."
+          },
+          {
+            "id": "a2-05.hoeren.8",
+            "who": "extra",
+            "name": "Announcement",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Liebe Kundinnen und Kunden, unser Restaurant im ersten Obergeschoss bietet heute frische Waffeln für nur einen Euro.",
+            "en": "Dear customers, today our restaurant on the first floor is offering fresh waffles for just one euro."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-05.hoeren.q1",
+          "q": "Which lamp does Priya buy?",
+          "options": [
+            "the big black one",
+            "the small white one",
+            "the white floor lamp"
+          ],
+          "answer": 1,
+          "why": "Dann die kleine weiße hier? – Perfekt, die nehme ich. The big black one is the lamp Jonas likes."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.hoeren.q2",
+          "q": "Why doesn't she buy the sofa?",
+          "options": [
+            "It's too big.",
+            "It's too expensive.",
+            "It's ugly."
+          ],
+          "answer": 1,
+          "why": "Gar nicht zu groß, aber 1.299 Euro: it's the price. a shares the word groß with the text, which is the trap."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.hoeren.q3",
+          "q": "Where is the restaurant?",
+          "options": [
+            "on the ground floor",
+            "next to the exit",
+            "on the first floor"
+          ],
+          "answer": 2,
+          "why": "im ersten Obergeschoss: one floor up. The ground floor is das Erdgeschoss."
+        }
+      ]
+    },
+    {
+      "id": "a2-05.s.der",
+      "type": "explore",
+      "title": "der große Schrank: after der, die, das",
+      "intro": "At A1 an adjective after sein never changed: Der Schrank ist groß. The moment it stands in front of the noun, it needs an ending: der große Schrank. One idea explains every ending in this module: somebody in front of the noun has to show the gender and case. der, die and das show it clearly, so the adjective relaxes: -e in the singular, -en in the plural.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Masculine",
+          "Feminine",
+          "Neuter",
+          "Plural"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "der, die, das",
+            "der große Schrank",
+            "die weiße Lampe",
+            "das blaue Sofa",
+            "die neuen Stühle"
+          ],
+          [
+            "dieser, jeder, welcher",
+            "dieser alte Schrank",
+            "jede neue Lampe",
+            "welches kleine Regal?",
+            "diese bunten Kissen"
+          ]
+        ]
+      },
+      "fact": "Easy version: after der, die and das it's -e, and in the plural -en. dieser (this), jeder (every) and welcher (which) show the gender just like der, so the adjective relaxes after them too."
+    },
+    {
+      "id": "a2-05.s.der-practice",
+      "type": "practice",
+      "title": "After der, die, das",
+      "rule": "After der, die, das (and dieser, jeder, welcher) the adjective relaxes: -e in the singular, -en in the plural.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-05.der.q1",
+          "q": "Der ___ Schrank ist zu groß. (groß)",
+          "options": [
+            "große",
+            "großer",
+            "großen"
+          ],
+          "answer": 0,
+          "why": "der already shows masculine, so the adjective relaxes to -e.",
+          "whyNot": [
+            "",
+            "-er is for when the word in front can't show masculine, as after ein. der already shows it.",
+            "-en is the plural here: die großen Schränke."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.der.q2",
+          "q": "Die ___ Lampe kostet nicht viel. (weiß)",
+          "options": [
+            "weiße",
+            "weißen",
+            "weißes"
+          ],
+          "answer": 0,
+          "why": "die shows feminine, so -e.",
+          "whyNot": [
+            "",
+            "-en is for the plural: die weißen Lampen.",
+            "-es belongs to das words, and only when the word in front doesn't show it."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.der.q3",
+          "q": "Fill the gap (blau): Das ___ Sofa ist bequem.",
+          "accept": [
+            "blaue"
+          ],
+          "why": "das blaue Sofa: das shows neuter, so -e."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.der.q4",
+          "q": "Die ___ Nachbarn sind nett. (neu, plural)",
+          "options": [
+            "neuen",
+            "neue",
+            "neuer"
+          ],
+          "answer": 0,
+          "why": "In the plural after die the ending is always -en.",
+          "whyNot": [
+            "",
+            "-e is the singular after die: die neue Nachbarin.",
+            "-er is for a der word after ein."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.der.q5",
+          "q": "Fill the gap (alt): Dieser ___ Schrank ist schön.",
+          "accept": [
+            "alte"
+          ],
+          "why": "dieser shows masculine just like der, so the adjective relaxes: dieser alte Schrank."
+        },
+        {
+          "kind": "order",
+          "id": "a2-05.der.q6",
+          "q": "Put in order: The little lamp is practical.",
+          "tokens": [
+            "praktisch.",
+            "kleine",
+            "ist",
+            "Die",
+            "Lampe"
+          ],
+          "answer": [
+            3,
+            1,
+            4,
+            2,
+            0
+          ],
+          "why": "Die kleine Lampe ist praktisch. kleine has an ending in front of the noun; praktisch after ist has none."
+        }
+      ]
+    },
+    {
+      "id": "a2-05.s.ein",
+      "type": "explore",
+      "title": "ein großer Schrank: after ein, kein and mein",
+      "intro": "ein is the same word for der Schrank and das Sofa, so it can't show the gender. Now the adjective has to do it, with the last letter of der or das: ein großer Schrank, ein blaues Sofa. eine already shows feminine, so after eine the adjective relaxes to -e. kein and all the possessives (mein, dein, sein, ihr, unser, euer, Ihr) work exactly like ein.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Masculine",
+          "Feminine",
+          "Neuter",
+          "Plural"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "ein, kein",
+            "ein großer Schrank",
+            "eine weiße Lampe",
+            "ein blaues Sofa",
+            "keine neuen Stühle"
+          ],
+          [
+            "mein, dein, unser ...",
+            "mein neuer Schreibtisch",
+            "unsere kleine Küche",
+            "dein altes Zimmer",
+            "meine bunten Kissen"
+          ]
+        ]
+      },
+      "fact": "der Schrank becomes ein großer Schrank: the r of der moves onto the adjective. das Sofa becomes ein blaues Sofa: the s of das moves. ein has no plural, just like English a, so the plural column uses kein or mein, and the ending is -en, as after die."
+    },
+    {
+      "id": "a2-05.s.think",
+      "type": "walkthrough",
+      "title": "Build: Das ist ein großer Schrank",
+      "goal": "That's a big wardrobe.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-05.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "f",
+                "text": "Das ist ein ... Schrank.",
+                "at": [
+                  30,
+                  60
+                ],
+                "size": 34,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-05.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "q1",
+                "text": "ein Schrank",
+                "at": [
+                  30,
+                  140
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "q2",
+                "text": "ein Sofa",
+                "at": {
+                  "after": "q1",
+                  "gap": 40
+                },
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "qn",
+                "text": "same word: no signal",
+                "at": {
+                  "below": "q1",
+                  "gap": 10
+                },
+                "size": 22,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-05.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "der",
+                "at": [
+                  30,
+                  260
+                ],
+                "size": 40,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "g",
+                "text": "großer",
+                "at": [
+                  300,
+                  260
+                ],
+                "size": 40,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "arrow",
+                "from": "d",
+                "to": "g",
+                "label": "the r moves"
+              },
+              {
+                "do": "underline",
+                "target": "g",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-05.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "r",
+                "text": "der große Schrank",
+                "at": [
+                  30,
+                  340
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "rn",
+                "text": "der shows it: -e",
+                "at": {
+                  "after": "r",
+                  "gap": 20
+                },
+                "size": 22,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-05.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "bett",
+                "text": "ein schönes Bett",
+                "at": [
+                  360,
+                  140
+                ],
+                "size": 28,
+                "tone": "accent",
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bettn",
+                "text": "das: the s moves",
+                "at": {
+                  "below": "bett",
+                  "gap": 10
+                },
+                "size": 20,
+                "tone": "muted",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-05.think.1",
+          "ask": "Start with the frame. How do you say that's a ...?",
+          "answer": "Das ist ein ... Schrank.",
+          "why": "Das ist takes the nominative, so this lesson's endings apply.",
+          "build": "Das ist **ein** ... Schrank."
+        },
+        {
+          "kind": "step",
+          "id": "a2-05.think.2",
+          "ask": "Does ein show that Schrank is masculine?",
+          "answer": "No. ein Schrank and ein Sofa use the same word.",
+          "why": "ein can't tell der words from das words, so nobody has shown the gender yet."
+        },
+        {
+          "kind": "try",
+          "id": "a2-05.think.3",
+          "prompt": "So the adjective has to show it. Schrank is der. Which form of groß?",
+          "options": [
+            "großer",
+            "große",
+            "großes"
+          ],
+          "answer": 0,
+          "explain": "The adjective takes the last letter of der: groß + er.",
+          "whyNot": [
+            "",
+            "-e is the relaxed ending, for when the article has already shown the gender. ein hasn't.",
+            "-es comes from das. Schrank is der."
+          ],
+          "build": "Das ist ein **großer** Schrank."
+        },
+        {
+          "kind": "try",
+          "id": "a2-05.think.4",
+          "prompt": "Jonas points: ___ Schrank da ist nicht schlecht.",
+          "options": [
+            "Der große",
+            "Der großer",
+            "Die große"
+          ],
+          "answer": 0,
+          "explain": "der already shows masculine, so the adjective relaxes to -e: der große Schrank.",
+          "whyNot": [
+            "",
+            "Two signals for one noun is one too many. After der, the adjective relaxes.",
+            "Schrank is der, not die."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-05.think.5",
+          "prompt": "Priya's slip: das ist ein schöne Bett. Bett is das. What should she say?",
+          "options": [
+            "ein schönes Bett",
+            "ein schöner Bett",
+            "ein schöne Bett"
+          ],
+          "answer": 0,
+          "explain": "ein doesn't show neuter, so the adjective takes the s of das: schönes.",
+          "whyNot": [
+            "",
+            "-er comes from der. Bett is das.",
+            "-e would only work if ein already showed the gender. It doesn't."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-05.think.6",
+          "ask": "And a feminine word, like die Lampe?",
+          "answer": "eine weiße Lampe, die weiße Lampe: -e both times.",
+          "why": "eine already shows feminine, so the adjective relaxes. In the nominative, feminine never changes. Learn masculine and neuter first."
+        }
+      ],
+      "finish": {
+        "de": "Das ist ein großer Schrank.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-05.s.ein-practice",
+      "type": "practice",
+      "title": "After ein, kein and mein",
+      "rule": "After ein, kein and mein the adjective shows the gender itself: -er for der words, -es for das words. After eine and meine: -e. Plural after keine or meine: -en.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-05.ein.q1",
+          "q": "Das ist ein ___ Schreibtisch. (klein)",
+          "options": [
+            "kleiner",
+            "kleine",
+            "kleines"
+          ],
+          "answer": 0,
+          "why": "Schreibtisch is der, and ein doesn't show it, so the adjective takes the r: kleiner.",
+          "whyNot": [
+            "",
+            "-e would need an article that already shows the gender. ein doesn't.",
+            "-es is for das words."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.ein.q2",
+          "q": "Das ist ein ___ Bett. (schön)",
+          "options": [
+            "schönes",
+            "schöne",
+            "schöner"
+          ],
+          "answer": 0,
+          "why": "Bett is das, so the adjective takes the s of das: schönes.",
+          "whyNot": [
+            "",
+            "That was Priya's slip. Bett is das, and ein doesn't show it.",
+            "-er is for der words. Bett is das."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.ein.q3",
+          "q": "Das ist eine ___ Wohnung. (schön)",
+          "options": [
+            "schöne",
+            "schöner",
+            "schönes"
+          ],
+          "answer": 0,
+          "why": "eine already shows feminine, so the adjective relaxes to -e.",
+          "whyNot": [
+            "",
+            "-er belongs to der words.",
+            "-es belongs to das words."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.ein.q4",
+          "q": "Fill the gap (neu): Mein ___ Schreibtisch ist super.",
+          "accept": [
+            "neuer"
+          ],
+          "why": "mein works like ein and can't show masculine, so neuer."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.ein.q5",
+          "q": "Fill the gap (alt): Dein ___ Zimmer ist jetzt mein Zimmer!",
+          "accept": [
+            "altes"
+          ],
+          "why": "Zimmer is das, and dein works like ein: altes."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.ein.q6",
+          "q": "Das ist kein ___ Stuhl. (gut)",
+          "options": [
+            "guter",
+            "gute",
+            "gutes"
+          ],
+          "answer": 0,
+          "why": "kein is in the ein family, and Stuhl is der: guter.",
+          "whyNot": [
+            "",
+            "-e needs an article that shows the gender, like der.",
+            "-es is for das words. Stuhl is der."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.ein.q7",
+          "q": "Das sind keine ___ Möbel. (billig)",
+          "options": [
+            "billigen",
+            "billige",
+            "billiges"
+          ],
+          "answer": 0,
+          "gloss": "Möbel = furniture, always plural",
+          "why": "Plural after keine or meine: always -en.",
+          "whyNot": [
+            "",
+            "-e is the plural only with no article at all: billige Möbel.",
+            "-es is for a das word in the singular."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.ein.q8",
+          "q": "Translate: My new phone is great. (das Handy)",
+          "accept": [
+            "Mein neues Handy ist super.",
+            "Mein neues Handy ist toll."
+          ],
+          "why": "Mein neues Handy ist super. mein can't show neuter, so neues."
+        },
+        {
+          "kind": "order",
+          "id": "a2-05.ein.q9",
+          "q": "Put in order: That's a small white desk.",
+          "tokens": [
+            "weißer",
+            "ein",
+            "Schreibtisch.",
+            "Das ist",
+            "kleiner,"
+          ],
+          "answer": [
+            3,
+            1,
+            4,
+            0,
+            2
+          ],
+          "why": "Das ist ein kleiner, weißer Schreibtisch. Every adjective in a row gets the same ending."
+        }
+      ]
+    },
+    {
+      "id": "a2-05.s.no-article",
+      "type": "explore",
+      "title": "Frischer Kaffee: no article at all",
+      "intro": "On signs, menus and in ads there is often no article. Then the adjective is alone and shows everything itself, again with the last letter of der, die or das. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-05.bare.coffee",
+            "label": "der Kaffee: -er",
+            "de": "Frischer Kaffee, zwei Euro.",
+            "detail": "No article, so frischer shows masculine itself, with the r of der.",
+            "listen": true
+          },
+          {
+            "id": "a2-05.bare.milk",
+            "label": "die Milch: -e",
+            "de": "Warme Milch mit Honig.",
+            "detail": "Feminine is -e, as always in the nominative.",
+            "listen": true
+          },
+          {
+            "id": "a2-05.bare.bread",
+            "label": "das Brot: -es",
+            "de": "Frisches Brot jeden Morgen!",
+            "detail": "The s of das. Bakeries write this on their windows.",
+            "listen": true
+          },
+          {
+            "id": "a2-05.bare.waffles",
+            "label": "Plural: -e",
+            "de": "Warme Waffeln, ein Euro.",
+            "detail": "No article in the plural: -e. With an article (die, keine, meine) it would be -en: die warmen Waffeln.",
+            "listen": true
+          },
+          {
+            "id": "a2-05.bare.flat",
+            "label": "In a flat ad",
+            "de": "Schöne Zweizimmerwohnung in Kreuzberg.",
+            "detail": "Ads drop the article to save space. die Wohnung, so -e.",
+            "listen": true
+          },
+          {
+            "id": "a2-05.bare.react",
+            "label": "In a quick reaction",
+            "de": "Gute Idee! Tolle Liste! Schönes Wetter heute!",
+            "detail": "Short reactions drop the article too: die Idee, die Liste, das Wetter.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-05.s.no-article-practice",
+      "type": "practice",
+      "title": "No article",
+      "rule": "No article: the adjective takes the last letter of der, die or das: frischer Kaffee, warme Milch, kaltes Wasser. Plural without an article: -e.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-05.bare.q1",
+          "q": "Choose the right sign for a café.",
+          "options": [
+            "Frische Kaffee",
+            "Frischer Kaffee",
+            "Frisches Kaffee"
+          ],
+          "answer": 1,
+          "why": "der Kaffee, and no article, so the adjective shows masculine itself: frischer.",
+          "whyNot": [
+            "-e would be right for a die word, like frische Milch.",
+            "",
+            "-es is for das words, like frisches Brot."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.bare.q2",
+          "q": "Fill the gap (kalt): ___ Bier steht im Kühlschrank.",
+          "accept": [
+            "Kaltes"
+          ],
+          "why": "das Bier, no article: kaltes."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.bare.q3",
+          "q": "___ Möbel sind teuer. (neu)",
+          "options": [
+            "Neue",
+            "Neuen",
+            "Neuer"
+          ],
+          "answer": 0,
+          "why": "Plural with no article: -e.",
+          "whyNot": [
+            "",
+            "-en needs an article in front: die neuen Möbel.",
+            "-er is for a der word in the singular."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.bare.q4",
+          "q": "On a noticeboard: ___ Fahrrad zu verkaufen. (gebraucht)",
+          "gloss": "gebraucht = used, second-hand",
+          "options": [
+            "Gebrauchtes",
+            "Gebrauchter",
+            "Gebrauchte"
+          ],
+          "answer": 0,
+          "why": "das Fahrrad, no article: gebrauchtes.",
+          "whyNot": [
+            "",
+            "-er comes from der. Fahrrad is das.",
+            "-e comes from die."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.bare.q5",
+          "q": "Fill the gap (warm): ___ Milch mit Honig.",
+          "accept": [
+            "Warme"
+          ],
+          "why": "die Milch: -e."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.bare.q6",
+          "q": "Jonas likes Priya's list: ___ Liste!",
+          "options": [
+            "Gute",
+            "Guter",
+            "Gutes"
+          ],
+          "answer": 0,
+          "why": "die Liste: -e.",
+          "whyNot": [
+            "",
+            "-er is for der words.",
+            "-es is for das words."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-05.s.overview",
+      "type": "explore",
+      "title": "The whole nominative on one page",
+      "intro": "Say der, die, das out loud and listen to the last letter: r, e, s. Those are the signal endings. When the word in front can't show the gender (ein, or nothing at all), the adjective takes that letter: großer, weiße, blaues. Notice that feminine is -e in every row, so learn masculine and neuter first.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "In front",
+          "Masculine",
+          "Feminine",
+          "Neuter",
+          "Plural"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "der, dieser",
+            "-e",
+            "-e",
+            "-e",
+            "-en"
+          ],
+          [
+            "ein, kein, mein",
+            "-er",
+            "-e",
+            "-es",
+            "-en"
+          ],
+          [
+            "no article",
+            "-er",
+            "-e",
+            "-es",
+            "-e"
+          ]
+        ]
+      },
+      "fact": "Spelling quirks: dunkel drops an e before an ending (ein dunkles Zimmer), and so does teuer (ein teures Sofa). hoch loses its c (ein hohes Regal). lila and rosa take no ending in writing (ein lila Sofa). And never an ending after sein: Das Sofa ist blau."
+    },
+    {
+      "id": "a2-05.s.mixed-practice",
+      "type": "practice",
+      "title": "All three patterns",
+      "rule": "Ask first: does the word in front show the gender? If yes, the adjective relaxes. If not, it takes r, e or s. No ending after sein, and when the noun is dropped, the ending stays.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-05.mixed.q1",
+          "q": "Welche Lampe nimmst du? – Die ___.",
+          "options": [
+            "weiße",
+            "weißer",
+            "weißes"
+          ],
+          "answer": 0,
+          "why": "Die weiße (Lampe). The noun is dropped, but the ending stays.",
+          "whyNot": [
+            "",
+            "-er is for der words. Lampe is die.",
+            "-es is for das words."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.mixed.q2",
+          "q": "Das ist ein schönes Bett. Und ein ___!",
+          "options": [
+            "günstiges",
+            "günstige",
+            "günstiger"
+          ],
+          "answer": 0,
+          "why": "ein günstiges (Bett): Jonas drops the noun and keeps the ending.",
+          "whyNot": [
+            "",
+            "After ein a das word needs -es.",
+            "-er is for der words."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.mixed.q3",
+          "q": "Das Sofa ist ___.",
+          "options": [
+            "blau",
+            "blaues",
+            "blaue"
+          ],
+          "answer": 0,
+          "why": "No ending after sein.",
+          "whyNot": [
+            "",
+            "Endings only appear in front of a noun: ein blaues Sofa.",
+            "Endings only appear in front of a noun: das blaue Sofa."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.mixed.q4",
+          "q": "Fill the gap (teuer): Das ist ein ___ Sofa.",
+          "accept": [
+            "teures"
+          ],
+          "why": "teuer drops its e before an ending: ein teures Sofa."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.mixed.q5",
+          "q": "Fill the gap (dunkel): Das ist ein ___ Zimmer.",
+          "accept": [
+            "dunkles"
+          ],
+          "why": "dunkel drops its e: ein dunkles Zimmer."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.mixed.q6",
+          "q": "Das ist ein ___ Regal. (hoch)",
+          "options": [
+            "hohes",
+            "hoches",
+            "hoher"
+          ],
+          "answer": 0,
+          "why": "hoch loses its c before an ending, and Regal is das: hohes.",
+          "whyNot": [
+            "",
+            "hoch loses its c in front of a noun.",
+            "Regal is das, so -es."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.mixed.q7",
+          "q": "Transform with Das ist ...: Die Lampe ist weiß.",
+          "accept": [
+            "Das ist eine weiße Lampe."
+          ],
+          "why": "Das ist eine weiße Lampe. eine shows feminine, so -e."
+        }
+      ]
+    },
+    {
+      "id": "a2-05.s.cards",
+      "type": "flipCards",
+      "title": "Shopping for furniture",
+      "prompt": "Say each phrase out loud about something you need. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-05.card.1",
+          "de": "Ich brauche einen Tisch, eine Lampe und ein Regal.",
+          "back": "Say what you need. After brauchen, der words take einen. Lesson 6 explains why."
+        },
+        {
+          "id": "a2-05.card.2",
+          "de": "Entschuldigung, wo finde ich Schreibtische?",
+          "back": "Ask a salesperson for help."
+        },
+        {
+          "id": "a2-05.card.3",
+          "de": "Gibt es den Schrank auch in Weiß?",
+          "back": "Ask about another colour. In Weiß has a capital W: the colour as a noun."
+        },
+        {
+          "id": "a2-05.card.4",
+          "de": "Der kleine Tisch ist praktischer als der große.",
+          "back": "Compare two things. praktischer als means more practical than."
+        },
+        {
+          "id": "a2-05.card.5",
+          "de": "Das blaue Sofa ist schön, aber zu teuer.",
+          "back": "Give your opinion, with aber for the catch."
+        },
+        {
+          "id": "a2-05.card.6",
+          "de": "Das gefällt mir.",
+          "back": "Say you like something. The thing you like is the subject: Die Lampe gefällt mir.",
+          "wordId": "w.das-gefaellt-mir"
+        },
+        {
+          "id": "a2-05.card.7",
+          "de": "Ich nehme die weiße Lampe.",
+          "back": "Decide."
+        },
+        {
+          "id": "a2-05.card.8",
+          "de": "Können Sie das Bett liefern?",
+          "back": "Ask for delivery. Was kostet die Lieferung? asks the price.",
+          "wordId": "w.liefern"
+        },
+        {
+          "id": "a2-05.card.9",
+          "de": "Das ist ein gutes Angebot.",
+          "back": "That's a good deal.",
+          "wordId": "w.angebot"
+        }
+      ]
+    },
+    {
+      "id": "a2-05.s.lesen",
+      "type": "exercise",
+      "title": "Small ads",
+      "skill": "lesen",
+      "part": "Teil 4",
+      "intro": "Priya, Jonas and Maya read the small ads on the store's noticeboard. Which ad fits each person? If no ad fits, choose x.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Kleinanzeigen",
+          "headingEn": "Small ads",
+          "body": [
+            {
+              "id": "a2-05.ad.a",
+              "de": "a) Großer Esstisch aus Holz, für sechs Personen, 80 Euro. Nur Abholung.",
+              "en": "a) Large wooden dining table, for six people, 80 euros. Collection only."
+            },
+            {
+              "id": "a2-05.ad.b",
+              "de": "b) Schmales Bett mit Matratze, 90 Zentimeter breit, 40 Euro, guter Zustand.",
+              "en": "b) Narrow bed with mattress, 90 centimetres wide, 40 euros, good condition."
+            },
+            {
+              "id": "a2-05.ad.c",
+              "de": "c) Grüner Sessel, sehr bequem, 30 Euro.",
+              "en": "c) Green armchair, very comfortable, 30 euros."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-05.lesen.q1",
+          "q": "Priya sucht ein schmales, günstiges Bett für ein kleines Zimmer.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "x"
+          ],
+          "answer": 1,
+          "why": "b: a narrow bed with a mattress for 40 euros."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.lesen.q2",
+          "q": "Jonas möchte einen großen Tisch für die WG-Küche.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "x"
+          ],
+          "answer": 0,
+          "why": "a: a large dining table for six. Nur Abholung means he has to pick it up himself."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.lesen.q3",
+          "q": "Maya sucht einen roten Sessel.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "x"
+          ],
+          "answer": 3,
+          "why": "x: the armchair in c is green, not red. In Teil 4, check every detail."
+        }
+      ]
+    },
+    {
+      "id": "a2-05.s.schreiben",
+      "type": "yourTurn",
+      "title": "A message to Amma",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Write a message to Amma about your room (20 to 30 words).",
+      "points": [
+        "Describe two pieces of furniture with adjectives.",
+        "Say what you still need.",
+        "Ask her to send something from home."
+      ],
+      "words": [
+        "Mein Zimmer ist jetzt ...",
+        "Ich habe ein ... Bett.",
+        "Ich brauche noch ...",
+        "Kannst du mir ... schicken?"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-05.chat.1",
+              "who": "priya",
+              "de": "Liebe Amma, mein Zimmer ist jetzt schön! Ich habe ein schmales Bett und einen kleinen Schreibtisch.",
+              "en": "Dear Amma, my room is nice now! I have a narrow bed and a small desk.",
+              "time": "18:42"
+            },
+            {
+              "id": "a2-05.chat.2",
+              "who": "priya",
+              "de": "Aber ich brauche noch Kissen. Kannst du mir die bunten Kissen schicken? Kuss, Priya",
+              "en": "But I still need cushions. Can you send me the colourful cushions? Love, Priya",
+              "time": "18:43"
+            }
+          ]
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 1: a message of 20 to 30 words that covers all three points. Notice einen kleinen Schreibtisch: after haben, der words change. That's Lesson 6."
+    },
+    {
+      "id": "a2-05.s.sprechen",
+      "type": "yourTurn",
+      "title": "Furniture, colours, shopping",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Exam style: for each card, ask a question with the word on it, then answer the same question yourself. Practise both sides out loud.",
+      "points": [
+        "Möbel?",
+        "Lieblingsfarbe?",
+        "Einkaufen?",
+        "Wohnung?"
+      ],
+      "words": [
+        "Was für Möbel hast du?",
+        "Was ist deine Lieblingsfarbe?",
+        "Wo kaufst du gern ein?",
+        "Wie ist deine Wohnung?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Was für Möbel hast du? – Ein schmales Bett, einen kleinen Schreibtisch und eine weiße Lampe.",
+            "en": "What furniture do you have? – A narrow bed, a small desk and a white lamp."
+          },
+          {
+            "de": "Was ist deine Lieblingsfarbe? – Grün. Ein grünes Sofa ist mein Traum.",
+            "en": "What's your favourite colour? – Green. A green sofa is my dream."
+          },
+          {
+            "de": "Wo kaufst du gern ein? – Im Möbelhaus, aber am liebsten auf dem Flohmarkt.",
+            "en": "Where do you like to shop? – At the furniture store, but most of all at the flea market."
+          },
+          {
+            "de": "Wie ist deine Wohnung? – Sie ist alt, aber gemütlich. Die große Küche ist mein Lieblingsort.",
+            "en": "What's your flat like? – It's old, but cosy. The big kitchen is my favourite place."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 1: you get four cards and ask your partner one question per card. Answer in a full sentence, with one adjective in front of a noun."
+    },
+    {
+      "id": "a2-05.s.bild",
+      "type": "yourTurn",
+      "title": "The showroom",
+      "skill": "bild",
+      "task": "Describe the photo in six sentences, with at least six adjective + noun phrases. Then say which sofa you would take, and why.",
+      "points": [
+        "Where is it?",
+        "What furniture can you see? Give each piece a colour or a size.",
+        "Which sofa would you take, and why?"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Vorne steht ein ... Sofa.",
+        "Dahinter / Hinten ...",
+        "Das grüne Sofa ist ...",
+        "Ich nehme ..., weil ..."
+      ],
+      "picture": {
+        "id": "furniture-showroom",
+        "spots": [
+          {
+            "id": "showroom-sofa",
+            "x": 35,
+            "y": 58,
+            "article": "das",
+            "de": "Sofa",
+            "en": "the sofa"
+          },
+          {
+            "id": "showroom-kissen",
+            "x": 39,
+            "y": 72,
+            "article": "das",
+            "de": "Kissen",
+            "en": "the cushion"
+          },
+          {
+            "id": "showroom-preisschild",
+            "x": 95,
+            "y": 40,
+            "article": "das",
+            "de": "Preisschild",
+            "en": "the price tag"
+          },
+          {
+            "id": "showroom-lampe",
+            "x": 16,
+            "y": 42,
+            "article": "die",
+            "de": "Lampe",
+            "en": "the lamp"
+          },
+          {
+            "id": "showroom-regal",
+            "x": 46,
+            "y": 62,
+            "article": "das",
+            "de": "Regal",
+            "en": "the shelf"
+          },
+          {
+            "id": "showroom-wagen",
+            "x": 60,
+            "y": 66,
+            "article": "der",
+            "de": "Wagen",
+            "en": "the trolley"
+          },
+          {
+            "id": "showroom-kunden",
+            "x": 44,
+            "y": 49,
+            "article": "die",
+            "de": "Kunden",
+            "en": "the customers"
+          },
+          {
+            "id": "showroom-decke",
+            "x": 55,
+            "y": 7,
+            "article": "die",
+            "de": "Decke",
+            "en": "the ceiling"
+          },
+          {
+            "id": "showroom-boden",
+            "x": 78,
+            "y": 86,
+            "article": "der",
+            "de": "Boden",
+            "en": "the floor"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man ein großes Möbelhaus.",
+            "en": "In the picture you can see a big furniture store."
+          },
+          {
+            "de": "Vorne steht ein dunkelgraues Sofa mit zwei Kissen.",
+            "en": "At the front there's a dark grey sofa with two cushions."
+          },
+          {
+            "de": "Ein Kissen ist rot und weiß gestreift.",
+            "en": "One cushion has red and white stripes."
+          },
+          {
+            "de": "Dahinter steht ein grünes Sofa. Das grüne Sofa sieht sehr bequem aus.",
+            "en": "Behind it there's a green sofa. The green sofa looks very comfortable."
+          },
+          {
+            "de": "In der Mitte steht ein kleines, weißes Regal.",
+            "en": "In the middle there's a small white shelf."
+          },
+          {
+            "de": "Hinten gehen viele Kunden durch die Ausstellung.",
+            "en": "At the back lots of customers walk through the showroom."
+          },
+          {
+            "de": "Ich nehme das grüne Sofa, weil es schön und bequem ist.",
+            "en": "I'd take the green sofa, because it's nice and comfortable."
+          }
+        ]
+      },
+      "tip": "Count your phrases: ein großes Möbelhaus, ein dunkelgraues Sofa, ein grünes Sofa, das grüne Sofa, ein kleines, weißes Regal. And after sein there is no ending: Das Kissen ist gestreift."
+    },
+    {
+      "id": "a2-05.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-05.mistake.1",
+          "when": "Saturday, the furniture store",
+          "setup": "Did you spot Priya's slip? She has found a bed she likes.",
+          "said": {
+            "id": "a2-05.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Und guck mal, das ist ein schöne Bett!",
+            "en": "And look, that's a lovely bed!"
+          },
+          "reply": {
+            "id": "a2-05.mistake.1.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Ja, ein schönes Bett. Und ein günstiges!",
+            "en": "Yes, a lovely bed. And a cheap one!"
+          },
+          "fix": "Bett is das, and ein doesn't show that, so the adjective must: ein schönes Bett. Before you add an ending, ask: does the word in front already show the gender?"
+        },
+        {
+          "id": "a2-05.mistake.2",
+          "when": "Saturday, the furniture store",
+          "setup": "Priya points at a wardrobe.",
+          "said": {
+            "id": "a2-05.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das ist ein großes Schrank.",
+            "en": "That's a big wardrobe."
+          },
+          "reply": {
+            "id": "a2-05.mistake.2.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Ein großer. Der Schrank, nicht das Schrank!",
+            "en": "Ein großer. It's der Schrank, not das Schrank!"
+          },
+          "fix": "Gender first, ending second. You can't choose the ending without knowing der, die or das. This is where learning every noun with its article pays off: der Schrank, das Sofa, die Lampe, das Regal, der Teppich."
+        },
+        {
+          "id": "a2-05.mistake.3",
+          "when": "In the store café",
+          "setup": "Priya tells Jonas about the sofa she didn't buy.",
+          "said": {
+            "id": "a2-05.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das Sofa war blaues.",
+            "en": "The sofa was blue."
+          },
+          "reply": {
+            "id": "a2-05.mistake.3.reply",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Blau, ja. Und sehr teuer.",
+            "en": "Blue, yes. And very expensive."
+          },
+          "fix": "Don't over-correct: there's no ending after sein. Endings only appear when the adjective stands in front of a noun: das blaue Sofa, but Das Sofa ist blau."
+        },
+        {
+          "id": "a2-05.mistake.4",
+          "when": "In the store café",
+          "setup": "Priya reads out the prices she remembers.",
+          "said": {
+            "id": "a2-05.mistake.4.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ein teueres Sofa, ein teueres Bett ...",
+            "en": "An expensive sofa, an expensive bed ..."
+          },
+          "reply": {
+            "id": "a2-05.mistake.4.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Ein teures Sofa, ja. Aber das Bett war günstig!",
+            "en": "An expensive sofa, yes. But the bed was cheap!"
+          },
+          "fix": "teuer drops its e before an ending: ein teures Sofa. dunkel does the same (ein dunkles Zimmer), and hoch loses its c (ein hohes Regal)."
+        }
+      ]
+    },
+    {
+      "id": "a2-05.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Möbel (furniture) comes from the French meuble, which goes back to the Latin mobilis, movable. Furniture was simply the things you can move, as opposed to the house itself. German normally uses the word in the plural, die Möbel. For one piece, say ein Möbelstück. And the price tag in a German shop always includes tax: what you see is what you pay."
+    },
+    {
+      "id": "a2-05.s.quiz",
+      "type": "quiz",
+      "title": "Check your endings",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-05.q1",
+          "q": "Fill the gap (groß): Der ___ Schrank ist zu groß.",
+          "accept": [
+            "große"
+          ],
+          "why": "große.",
+          "explain": "After der the article shows everything, so the adjective relaxes to -e."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.q2",
+          "q": "Correct the mistake: Das ist ein kleine Schreibtisch.",
+          "accept": [
+            "Das ist ein kleiner Schreibtisch."
+          ],
+          "why": "Das ist ein kleiner Schreibtisch.",
+          "explain": "Schreibtisch is der, and ein doesn't show it, so the adjective takes the -er of der."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.q3",
+          "q": "Fill the gap (schön): Das ist ein ___ Bett.",
+          "options": [
+            "schöne",
+            "schönes",
+            "schöner"
+          ],
+          "answer": 1,
+          "why": "schönes.",
+          "explain": "Bett is das. ein doesn't show neuter, so the adjective takes the -es of das.",
+          "whyNot": [
+            "That was Priya's slip: -e only works when the article already shows the gender.",
+            "",
+            "-er comes from der. Bett is das."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.q4",
+          "q": "Translate: My new phone is great. (das Handy)",
+          "accept": [
+            "Mein neues Handy ist super.",
+            "Mein neues Handy ist toll."
+          ],
+          "why": "Mein neues Handy ist super.",
+          "explain": "mein belongs to the ein family, and Handy is das: -es."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-05.q5",
+          "q": "Transform with Das ist ...: Die Lampe ist weiß.",
+          "accept": [
+            "Das ist eine weiße Lampe."
+          ],
+          "why": "Das ist eine weiße Lampe.",
+          "explain": "eine already shows feminine, so the adjective just takes -e."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.q6",
+          "q": "Fill the gap (alt, plural): Meine ___ Kissen sind grün.",
+          "options": [
+            "alte",
+            "alten",
+            "alter"
+          ],
+          "answer": 1,
+          "why": "alten.",
+          "explain": "After meine, keine or die in the plural, the ending is always -en.",
+          "whyNot": [
+            "-e is the plural only with no article at all.",
+            "",
+            "-er is for a der word in the singular."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.q7",
+          "q": "Choose the right sign for a café.",
+          "options": [
+            "Frische Kaffee",
+            "Frischer Kaffee",
+            "Frisches Kaffee"
+          ],
+          "answer": 1,
+          "why": "Frischer Kaffee.",
+          "explain": "No article, so the adjective shows masculine itself with the -er of der Kaffee.",
+          "whyNot": [
+            "-e would fit a die word: frische Milch.",
+            "",
+            "-es would fit a das word: frisches Brot."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-05.q8",
+          "q": "Welcher Schrank gefällt dir? – Der ___.",
+          "options": [
+            "kleine",
+            "kleiner",
+            "kleinen"
+          ],
+          "answer": 0,
+          "why": "Der kleine.",
+          "explain": "The noun Schrank is dropped, but der still shows masculine, so the adjective relaxes to -e.",
+          "whyNot": [
+            "",
+            "-er is only right when der isn't there: ein kleiner.",
+            "-en is the plural: die kleinen."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "This is the hardest new system at A2, so take it slowly. Learn three models by heart: der große Schrank, ein großer Schrank, ein großes Bett. When in doubt, ask which of the three your noun is like. Then go back to the tables.",
+      "revisit": "a2-05.s.der"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 5 or 8? After der, die, das and eine the adjective relaxes. Missed 2, 3 or 4? After ein or mein with a der or das word: -er or -es. Missed 7? No article means the adjective does all the work.",
+      "revisit": "a2-05.s.ein"
+    },
+    {
+      "min": 7,
+      "text": "You've got the signal rule, the key to the next two lessons. On to Lesson 6."
+    }
+  ],
+  "task": {
+    "text": "Walk around your home, or a furniture shop, and label five things out loud with an adjective: der alte Stuhl, ein kleiner Tisch, eine grüne Pflanze ... Then say one sentence about each: Der alte Stuhl ist bequem.",
+    "checklist": [
+      "Five things with der, die or das + adjective",
+      "Five things with ein or eine + adjective",
+      "One sentence with sein and no ending"
+    ]
+  }
+}

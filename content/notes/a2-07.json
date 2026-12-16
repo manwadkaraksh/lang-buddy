@@ -1,0 +1,39 @@
+{
+  "key": "a2-07",
+  "lessonId": "a2-07",
+  "title": "Adjective endings: the dative and the whole system",
+  "topic": "Adjectives",
+  "tags": [
+    "adjective endings",
+    "dative",
+    "mit dem roten Sofa",
+    "the box",
+    "Mit freundlichen Grüßen",
+    "exam writing"
+  ],
+  "rule": "In the dative after any article (dem, der, den, einem, einer, meinen) the adjective ends in -en. With no article it copies the article: mit heißem Tee, mit warmer Milch, mit grünen Pflanzen.",
+  "body": "| | Masculine | Feminine | Neuter | Plural |\n| --- | --- | --- | --- | --- |\n| Nominative | der neu**e** Tisch | die neu**e** Lampe | das neu**e** Bett | die neu**en** Stühle |\n| Accusative | den neu**en** Tisch | die neu**e** Lampe | das neu**e** Bett | die neu**en** Stühle |\n| Dative | dem neu**en** Tisch | der neu**en** Lampe | dem neu**en** Bett | den neu**en** Stühle**n** |\n\n- **The box**: five *-e* cells top left (nominative singular, feminine and neuter accusative). Outside the box: *-en*.\n- **After ein, kein, mein**: three cells change, where *ein* has no ending: *ein neu**er** Tisch, ein neu**es** Bett* (nominative and accusative).\n- **No article, dative**: *dem* → *-em*, *der* → *-er*, *den* → *-en*: *mit kalt**em** Wasser, Tee mit frisch**er** Minze, Zimmer mit groß**en** Fenstern*.\n- **Contractions keep -en**: *im kleinen Zimmer, am großen Fenster, zum alten Regal, zur neuen Wohnung*.\n- **Plural nouns add -n** in the dative: *mit den neuen Stühlen*.\n- **The short version**: does the article show the gender and case? Yes: *-e* or *-en*. No: the adjective shows it.\n\n**For the exam** (A2 Schreiben, Teil 1 and Sprechen, Teil 2)\n\n- Advice to a friend in **20 to 30 words**: *Stell das Sofa lieber unter das Fenster. Mit hellen Kissen ist es gemütlicher.*\n- *Mit freundlichen Grüßen*: plural dative, *-en*.",
+  "examples": [
+    {
+      "german": "Der Schreibtisch steht unter dem großen Fenster.",
+      "english": "The desk is under the big window."
+    },
+    {
+      "german": "Der runde Spiegel passt super zum alten Regal.",
+      "english": "The round mirror goes really well with the old shelf."
+    },
+    {
+      "german": "Ich koche in der kleinen Küche, mit indischen Gewürzen.",
+      "english": "I cook in the little kitchen, with Indian spices."
+    },
+    {
+      "german": "Einen Kaffee mit warmer Milch, bitte.",
+      "english": "A coffee with warm milk, please."
+    },
+    {
+      "german": "Mit indischem Essen ist Berlin wie zu Hause.",
+      "english": "With Indian food, Berlin is like home."
+    }
+  ],
+  "exceptions": "-em and -en sound alike: without an article it's mit kaltem Wasser. passen zu is about style (it goes with), passen in is about size (it fits). The genitive endings come in Module 3."
+}

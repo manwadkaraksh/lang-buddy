@@ -1,0 +1,40 @@
+{
+  "key": "a2-08",
+  "lessonId": "a2-08",
+  "title": "wenn: if, whenever and when",
+  "topic": "Word order",
+  "tags": [
+    "wenn",
+    "falls",
+    "wann",
+    "verb at the end",
+    "verb, verb",
+    "house rules",
+    "Hausordnung"
+  ],
+  "rule": "wenn sends the verb to the end. If the wenn-clause comes first, the main verb follows the comma: verb, verb. wenn is if, whenever or when; falls only if; wann asks when.",
+  "body": "| Job | English | Example |\n| --- | --- | --- |\n| condition | if | *Wenn Sie Fragen **haben**, **klingeln** Sie einfach.* |\n| repeated | whenever | *Immer wenn Jonas Geburtstag **hat**, **ist** es laut.* |\n| later moment | when | *Wenn ich zu Hause **bin**, **rufe** ich dich an.* |\n\n- **Verb, verb**: *Wenn es regnet, bleiben wir zu Hause.* A verb right before the comma and right after it.\n- **Separable verbs join up**: *wenn Sie den Müll **rausbringen***. **Modals go last**: *wenn du nicht schlafen **kannst***.\n- **falls**: if or in case, only for conditions, a little more careful: *Falls die Heizung kaputt ist, ...*\n- **wann**: at what time? *Wann kommst du?* *Ich weiß nicht, wann er kommt.*\n- **The past**: repeated things still take *wenn*. One single moment takes *als* (later in A2).\n- **Always a comma** between the two clauses.\n\n**House rules**: *Wenn ..., muss man ...* · *Wenn ..., darf man nicht ...* · *Wenn ..., + imperative* · signs use the infinitive: *Bitte Tür schließen!*\n\n**A note for the neighbours**: say when, apologise (*Es kann etwas lauter werden. Entschuldigung!*), and offer a solution: *Wenn es zu laut ist, klingeln Sie einfach.*",
+  "examples": [
+    {
+      "german": "Wenn Sie den Müll rausbringen, trennen Sie ihn bitte.",
+      "english": "When you take the rubbish out, please sort it."
+    },
+    {
+      "german": "Ich helfe dir, wenn ich Zeit habe.",
+      "english": "I'll help you if I have time."
+    },
+    {
+      "german": "Immer wenn Jonas Geburtstag hat, höre ich Musik bis zwei Uhr.",
+      "english": "Whenever it's Jonas's birthday, I hear music until two."
+    },
+    {
+      "german": "Falls der Aufzug nicht funktioniert, rufen Sie bitte die Hausverwaltung an.",
+      "english": "If the lift isn't working, please call the property management."
+    },
+    {
+      "german": "Wenn eine Flasche Pfand hat, bringt man sie in den Supermarkt.",
+      "english": "If a bottle has a deposit, you take it back to the supermarket."
+    }
+  ],
+  "exceptions": "Wenn kommt der Techniker? is a very common mistake: questions take wann. Bottles with Pfand go back to the shop; only bottles without a deposit go in the Glascontainer, sorted into white, brown and green, and not on Sundays or late in the evening."
+}

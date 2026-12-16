@@ -1,0 +1,36 @@
+{
+  "key": "a2-p2",
+  "lessonId": "a2-p2",
+  "title": "Module 2 exam practice: home, rules and repairs",
+  "topic": "Other",
+  "tags": [
+    "exam",
+    "Goethe A2",
+    "telc A2",
+    "adjective endings",
+    "wenn",
+    "lassen",
+    "exam writing"
+  ],
+  "rule": "Module 2 in the exam: describe things with the right adjective endings, understand house rules and repair messages with wenn and falls, and write a formal email about a problem.",
+  "body": "**Hören tips**\n\n- A price or a place is often **mentioned, then changed**: *Der Mann wollte zwölf, aber ...*, *nicht am Freitagvormittag, sondern am Samstag*. Wait for the final answer.\n- After *wenn* or *falls* comes the action you have to take.\n\n**Lesen tips**\n\n- Store boards: **EG** ground floor, **1. OG** first floor. A desk is under *Büro*.\n- Teil 4: check the exact thing. A washing machine isn't a fridge: choose **x**.\n\n**For the exam** (Schreiben, Teil 1 and Teil 2)\n\n- **Message** (20 to 30 words) to a friend: ask, say why, offer something: *Dafür koche ich für dich!*\n- **Email** (30 to 40 words) about a problem: *Sehr geehrte Frau ...,* problem with *seit*, request, when you're at home, *Mit freundlichen Grüßen*.\n\n**Sprechen Teil 3**: compare both diaries and find the one free slot. Suggest, say no with *weil*, suggest again, agree.",
+  "examples": [
+    {
+      "german": "Ihre Lieferung kommt nicht am Freitag, sondern am Samstag.",
+      "english": "Your delivery isn't coming on Friday, but on Saturday."
+    },
+    {
+      "german": "Kann ich am Samstag deine Bohrmaschine leihen?",
+      "english": "Can I borrow your drill on Saturday?"
+    },
+    {
+      "german": "Seit Montag funktioniert unsere Waschmaschine nicht mehr.",
+      "english": "Our washing machine hasn't been working since Monday."
+    },
+    {
+      "german": "Ich bin am Mittwoch ab 14 Uhr zu Hause.",
+      "english": "I'm at home on Wednesday from 2 pm."
+    }
+  ],
+  "exceptions": "In the Dialogtraining the case decides the ending: einen kleinen (accusative), der weiße (nominative), zu einem alten and mit einer hellen (dative), die gelbe (feminine accusative)."
+}

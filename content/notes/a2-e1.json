@@ -1,0 +1,39 @@
+{
+  "key": "a2-e1",
+  "lessonId": "a2-e1",
+  "title": "lassen and the formal complaint email",
+  "topic": "Verbs",
+  "tags": [
+    "lassen",
+    "reparieren lassen",
+    "complaint email",
+    "Sehr geehrte",
+    "Mit freundlichen Grüßen",
+    "exam writing"
+  ],
+  "rule": "lassen + infinitive means having something done by someone else: Ich lasse die Heizung reparieren. lassen is in slot 2 (du lässt, er lässt) and the infinitive goes to the end, with no zu.",
+  "body": "| Job | Example | English |\n| --- | --- | --- |\n| have done | *Ich **lasse** die Heizung **reparieren**.* | I'm having the heating repaired. |\n| let | ***Lass** mich mal machen!* | Leave it to me! |\n| leave | *Ich **lasse** den Schlüssel zu Hause.* | I'm leaving the key at home. |\n\n- **Forms**: *ich lasse, du **lässt**, er **lässt**, wir lassen, ihr lasst, sie lassen*. Imperative: *Lass! Lasst! Lassen Sie!*\n- **Yourself or not**: *Ich repariere mein Fahrrad* (I do it), *Ich lasse mein Fahrrad reparieren* (the shop does it).\n- **Side clauses**: lassen goes last: *..., dass die Hausverwaltung die Heizung **reparieren lässt**.*\n- **Perfekt** (recognise it): *Ich habe die Heizung reparieren **lassen***, but alone: *Ich habe den Schlüssel zu Hause **gelassen***.\n\n**For the exam** (A2 Schreiben, Teil 2)\n\n- A formal **email** of **30 to 40 words**: **Betreff** (*Heizung defekt*), **Anrede** (*Sehr geehrte Frau Kowalski, / Sehr geehrter Herr Brandt, / Sehr geehrte Damen und Herren,*), then a small letter.\n- The problem with *seit* + present: *Leider funktioniert die Heizung seit Montag nicht mehr.*\n- The request: *Bitte lassen Sie ... reparieren.* / *Könnten Sie ... bitte reparieren lassen?*\n- Practical information: *Ich bin ... ab ... Uhr zu Hause.* Closing: *Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen*.\n- *Sie, Ihnen, Ihr* always with a capital.",
+  "examples": [
+    {
+      "german": "Die Hausverwaltung lässt die Heizung am Montag reparieren.",
+      "english": "The property management is having the heating repaired on Monday."
+    },
+    {
+      "german": "Bitte lassen Sie die Heizung so schnell wie möglich reparieren.",
+      "english": "Please have the heating repaired as quickly as possible."
+    },
+    {
+      "german": "Leider funktioniert die Heizung seit Montag nicht mehr.",
+      "english": "Unfortunately the heating hasn't been working since Monday."
+    },
+    {
+      "german": "Wenn der Techniker am Vormittag kommt, ist mein Mitbewohner da.",
+      "english": "If the technician comes in the morning, my flatmate is there."
+    },
+    {
+      "german": "Ich lasse mir die Haare schneiden.",
+      "english": "I'm getting my hair cut."
+    }
+  ],
+  "exceptions": "Ich lasse reparieren die Heizung is wrong: the infinitive waits until the end. Report a broken heating in writing and early; tenancy guides commonly treat October to April as the heating season."
+}

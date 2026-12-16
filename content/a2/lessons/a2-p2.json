@@ -1,0 +1,939 @@
+{
+  "id": "a2-p2",
+  "number": "P2",
+  "module": "a2-m2",
+  "title": "Module 2 exam practice",
+  "goal": "Try every part of the A2 exam on Module 2's topics: furniture, describing things, the home, house rules and repairs, in the Goethe and telc format.",
+  "minutes": 30,
+  "story": {},
+  "words": [],
+  "steps": [
+    {
+      "id": "a2-p2.s.intro",
+      "type": "fact",
+      "title": "How this practice works",
+      "text": "This is a mini exam in the Goethe-Zertifikat A2 and telc Deutsch A2 format, on Module 2's topics: furniture, describing things, the home, house rules and repairs. The real exam has more questions in each part; this version trains the task types. It is optional: you can skip it and it never blocks the next module. In the real exam you need about 60% in each part to pass, so aim for that here too. In the exam you hear each Hören text twice, so listen twice here as well."
+    },
+    {
+      "id": "a2-p2.s.hoeren1",
+      "type": "exercise",
+      "title": "Short texts",
+      "skill": "hoeren",
+      "part": "Hören Teil 1",
+      "intro": "Three short recordings. Read the questions first, then listen and choose a, b or c.",
+      "source": {
+        "kind": "listen",
+        "place": "Voice messages",
+        "lines": [
+          {
+            "id": "a2-p2.hoeren1.1",
+            "who": "extra",
+            "name": "Möbelhaus Nordwest",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Guten Tag, hier ist das Möbelhaus Nordwest. Ihre Lieferung kommt nicht wie geplant am Freitagvormittag, sondern am Samstag zwischen acht und zehn Uhr. Bitte rufen Sie uns an, falls das nicht passt.",
+            "en": "Hello, this is the Nordwest furniture store. Your delivery won't come on Friday morning as planned, but on Saturday between eight and ten. Please call us if that doesn't suit you."
+          },
+          {
+            "id": "a2-p2.hoeren1.2",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Hi Priya, ich will am Wochenende Bilder aufhängen. Eine Bohrmaschine habe ich, aber keine Leiter. Habt ihr eine?",
+            "en": "Hi Priya, I want to put some pictures up at the weekend. I've got a drill, but no ladder. Have you got one?"
+          },
+          {
+            "id": "a2-p2.hoeren1.3",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Leute, ab heute könnt ihr bei mir auch mit Karte zahlen! Die Öffnungszeiten bleiben gleich: bis Mitternacht.",
+            "en": "Folks, from today you can pay by card at my place too! The opening hours stay the same: until midnight."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p2.hoeren1.q1",
+          "q": "When does the furniture delivery come?",
+          "options": [
+            "Friday morning",
+            "Friday afternoon",
+            "Saturday morning"
+          ],
+          "answer": 2,
+          "why": "nicht am Freitagvormittag, sondern am Samstag zwischen acht und zehn Uhr. Friday morning was the old plan."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.hoeren1.q2",
+          "q": "What does Maya want to borrow?",
+          "options": [
+            "a drill",
+            "a ladder",
+            "a lamp"
+          ],
+          "answer": 1,
+          "why": "Eine Bohrmaschine habe ich, aber keine Leiter: she has the drill and needs the ladder."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.hoeren1.q3",
+          "q": "What is new at the Späti?",
+          "options": [
+            "longer opening hours",
+            "card payment",
+            "fresh bread"
+          ],
+          "answer": 1,
+          "why": "ab heute könnt ihr auch mit Karte zahlen. The opening hours stay the same."
+        }
+      ]
+    },
+    {
+      "id": "a2-p2.s.hoeren2",
+      "type": "exercise",
+      "title": "Flea market bargains",
+      "skill": "hoeren",
+      "part": "Hören Teil 2",
+      "intro": "Jonas tells Priya what he bought at the flea market. What did each thing cost? One of the four prices is not used. Careful: a price can be mentioned and then changed.",
+      "source": {
+        "kind": "listen",
+        "place": "The WG kitchen, Sunday afternoon",
+        "lines": [
+          {
+            "id": "a2-p2.hoeren2.1",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Und? Was hast du gekauft?",
+            "en": "So? What did you buy?"
+          },
+          {
+            "id": "a2-p2.hoeren2.2",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Diese alte Lampe hier, nur fünf Euro! Der Mann wollte zwölf, aber ich habe gehandelt.",
+            "en": "This old lamp here, only five euros! The man wanted twelve, but I haggled."
+          },
+          {
+            "id": "a2-p2.hoeren2.3",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Den Spiegel hat mir eine Frau geschenkt. Sie wollte ihn nicht mehr nach Hause tragen.",
+            "en": "A woman gave me the mirror. She didn't want to carry it home any more."
+          },
+          {
+            "id": "a2-p2.hoeren2.4",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Und die zwei Stühle: zusammen zwanzig Euro.",
+            "en": "And the two chairs: twenty euros together."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p2.hoeren2.q1",
+          "q": "the lamp",
+          "options": [
+            "5 €",
+            "12 €",
+            "20 €",
+            "nothing"
+          ],
+          "answer": 0,
+          "why": "nur fünf Euro. 12 € is what the man wanted at first: that's the unused price."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.hoeren2.q2",
+          "q": "the mirror",
+          "options": [
+            "5 €",
+            "12 €",
+            "20 €",
+            "nothing"
+          ],
+          "answer": 3,
+          "why": "Den Spiegel hat mir eine Frau geschenkt: it was a present."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.hoeren2.q3",
+          "q": "the chairs",
+          "options": [
+            "5 €",
+            "12 €",
+            "20 €",
+            "nothing"
+          ],
+          "answer": 2,
+          "why": "zusammen zwanzig Euro: twenty for both."
+        }
+      ]
+    },
+    {
+      "id": "a2-p2.s.hoeren3",
+      "type": "exercise",
+      "title": "Two short conversations",
+      "skill": "hoeren",
+      "part": "Hören Teil 3",
+      "intro": "Two short conversations at home. Read the questions, then listen and choose a, b or c.",
+      "source": {
+        "kind": "listen",
+        "place": "Priya's flat",
+        "lines": [
+          {
+            "id": "a2-p2.hoeren3.1",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Die Pflanze auf den Schreibtisch?",
+            "en": "The plant on the desk?"
+          },
+          {
+            "id": "a2-p2.hoeren3.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Nein, da ist kein Platz. Auf die Fensterbank, da hat sie Licht.",
+            "en": "No, there's no room there. On the window sill, it gets light there."
+          },
+          {
+            "id": "a2-p2.hoeren3.3",
+            "who": "priya",
+            "mood": "confused",
+            "de": "Die Waschmaschine macht schon wieder so einen Lärm!",
+            "en": "The washing machine is making such a racket again!"
+          },
+          {
+            "id": "a2-p2.hoeren3.4",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Läuft Wasser raus?",
+            "en": "Is water leaking out?"
+          },
+          {
+            "id": "a2-p2.hoeren3.5",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Nein, zum Glück nicht. Sie ist nur furchtbar laut.",
+            "en": "No, luckily not. It's just terribly loud."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p2.hoeren3.q1",
+          "q": "Where does Priya put the plant?",
+          "options": [
+            "on the desk",
+            "on the window sill",
+            "next to the bed"
+          ],
+          "answer": 1,
+          "why": "Auf die Fensterbank. The desk is mentioned first, then rejected."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.hoeren3.q2",
+          "q": "What's the problem with the washing machine?",
+          "options": [
+            "It doesn't start.",
+            "It's very loud.",
+            "It loses water."
+          ],
+          "answer": 1,
+          "why": "Sie ist nur furchtbar laut. Jonas asks about water, but the answer is no."
+        }
+      ]
+    },
+    {
+      "id": "a2-p2.s.hoeren4",
+      "type": "exercise",
+      "title": "A radio interview",
+      "skill": "hoeren",
+      "part": "Hören Teil 4",
+      "intro": "A radio interview about flatshares. Listen for numbers: they're often the trap. Then choose richtig or falsch.",
+      "source": {
+        "kind": "listen",
+        "place": "A radio programme",
+        "lines": [
+          {
+            "id": "a2-p2.hoeren4.1",
+            "who": "extra",
+            "name": "Radio host",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Frau Lenz, Sie wohnen in einer WG, obwohl Sie schon fünfundvierzig sind?",
+            "en": "Ms Lenz, you live in a flatshare, even though you're already forty-five?"
+          },
+          {
+            "id": "a2-p2.hoeren4.2",
+            "who": "extra",
+            "name": "Frau Lenz",
+            "look": 2,
+            "mood": "happy",
+            "de": "Ja, seit sechs Jahren. Vorher habe ich zehn Jahre allein gewohnt.",
+            "en": "Yes, for six years. Before that I lived alone for ten years."
+          },
+          {
+            "id": "a2-p2.hoeren4.3",
+            "who": "extra",
+            "name": "Radio host",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Und wie klappt das?",
+            "en": "And how does it work out?"
+          },
+          {
+            "id": "a2-p2.hoeren4.4",
+            "who": "extra",
+            "name": "Frau Lenz",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Sehr gut. Aber nur, weil wir klare Regeln haben: Putzplan, Einkaufsliste, Ruhezeiten.",
+            "en": "Very well. But only because we have clear rules: a cleaning rota, a shopping list, quiet hours."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-p2.hoeren4.q1",
+          "statement": "Frau Lenz wohnt seit zehn Jahren in einer WG.",
+          "answer": false,
+          "why": "Falsch: seit sechs Jahren. The ten years were when she lived alone."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-p2.hoeren4.q2",
+          "statement": "Sie findet, dass man in einer WG Regeln braucht.",
+          "answer": true,
+          "why": "Richtig: Sehr gut, aber nur, weil wir klare Regeln haben."
+        }
+      ]
+    },
+    {
+      "id": "a2-p2.s.lesen1",
+      "type": "exercise",
+      "title": "A newspaper text",
+      "skill": "lesen",
+      "part": "Lesen Teil 1",
+      "intro": "A short article from a Berlin newspaper. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "read",
+        "format": "article",
+        "heading": "Möbel zum Mitnehmen",
+        "text": "In vielen Berliner Straßen stehen Kartons mit der Aufschrift „Zu verschenken“. Was für die einen alt ist, ist für die anderen ein Schatz. Seit 2022 gibt es in Kreuzberg auch einen „Tauschraum“: Dort kann man kostenlos Möbel, Kleidung und Bücher abgeben und mitnehmen. Der Raum ist dienstags bis samstags von 12 bis 19 Uhr geöffnet. Große Möbel wie Sofas oder Schränke kann man aber nicht abgeben, weil der Platz fehlt."
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen1.q1",
+          "q": "Im Tauschraum ...",
+          "options": [
+            "kauft man billige Möbel.",
+            "bezahlt man nichts.",
+            "bekommt man Geld."
+          ],
+          "answer": 1,
+          "why": "kostenlos: you pay nothing."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen1.q2",
+          "q": "Am Montag ...",
+          "options": [
+            "ist der Tauschraum geschlossen.",
+            "ist er bis 19 Uhr geöffnet.",
+            "kann man nur Bücher abgeben."
+          ],
+          "answer": 0,
+          "why": "It's open dienstags bis samstags, so it's closed on Monday."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen1.q3",
+          "q": "Sofas ...",
+          "options": [
+            "sind sehr beliebt.",
+            "kann man nicht abgeben.",
+            "muss man vorher anmelden."
+          ],
+          "answer": 1,
+          "why": "Große Möbel wie Sofas kann man nicht abgeben, weil der Platz fehlt."
+        }
+      ]
+    },
+    {
+      "id": "a2-p2.s.lesen2",
+      "type": "exercise",
+      "title": "A store directory",
+      "skill": "lesen",
+      "part": "Lesen Teil 2",
+      "intro": "The directory at the entrance of a furniture store. EG is the ground floor, 1. OG the first floor. Where do you go? Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "screen",
+          "heading": "Möbelhaus Nordwest – Wegweiser",
+          "lines": [
+            {
+              "id": "a2-p2.board.1",
+              "de": "EG: Küchen, Lieferservice, Kasse",
+              "en": "Ground floor: kitchens, delivery service, tills"
+            },
+            {
+              "id": "a2-p2.board.2",
+              "de": "1. OG: Wohnzimmer, Sofas, Lampen",
+              "en": "1st floor: living rooms, sofas, lamps"
+            },
+            {
+              "id": "a2-p2.board.3",
+              "de": "2. OG: Schlafzimmer, Betten, Kinderzimmer",
+              "en": "2nd floor: bedrooms, beds, children's rooms"
+            },
+            {
+              "id": "a2-p2.board.4",
+              "de": "3. OG: Büro, Restaurant",
+              "en": "3rd floor: office furniture, restaurant"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen2.q1",
+          "q": "You want to buy a desk.",
+          "options": [
+            "1. OG",
+            "2. OG",
+            "3. OG"
+          ],
+          "answer": 2,
+          "why": "A desk (der Schreibtisch) is office furniture: Büro, 3. OG."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen2.q2",
+          "q": "You want to arrange delivery.",
+          "options": [
+            "EG",
+            "1. OG",
+            "3. OG"
+          ],
+          "answer": 0,
+          "why": "Lieferservice is in the EG."
+        }
+      ]
+    },
+    {
+      "id": "a2-p2.s.lesen3",
+      "type": "exercise",
+      "title": "An email from Carlos",
+      "skill": "lesen",
+      "part": "Lesen Teil 3",
+      "intro": "Carlos writes to Priya. Read the email, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "email",
+          "who": "carlos",
+          "from": "Carlos",
+          "to": "Priya Nair",
+          "subject": "Danke!",
+          "subjectEn": "Thanks!",
+          "greeting": {
+            "id": "a2-p2.cmail.greeting",
+            "de": "Hallo Priya,",
+            "en": "Hi Priya,"
+          },
+          "body": [
+            {
+              "id": "a2-p2.cmail.1",
+              "de": "danke für deine Hilfe am Samstag! Allein konnte ich den schweren Schrank nicht in den vierten Stock tragen.",
+              "en": "thanks for your help on Saturday! I couldn't have carried the heavy wardrobe up to the fourth floor on my own."
+            },
+            {
+              "id": "a2-p2.cmail.2",
+              "de": "Das Zimmer sieht jetzt super aus, nur die Lampe fehlt noch.",
+              "en": "The room looks great now, only the lamp is still missing."
+            },
+            {
+              "id": "a2-p2.cmail.3",
+              "de": "Komm doch nächsten Freitag zum Essen, ich koche brasilianisch! Bring Jonas mit, wenn er Zeit hat.",
+              "en": "Come for dinner next Friday, I'm cooking Brazilian! Bring Jonas if he has time."
+            }
+          ],
+          "closing": {
+            "id": "a2-p2.cmail.closing",
+            "de": "Liebe Grüße",
+            "en": "Love"
+          },
+          "signature": "Carlos"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen3.q1",
+          "q": "Priya hat Carlos ... geholfen.",
+          "options": [
+            "beim Kochen",
+            "beim Tragen",
+            "beim Einkaufen"
+          ],
+          "answer": 1,
+          "why": "den schweren Schrank ... tragen: she helped him carry it."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen3.q2",
+          "q": "Was braucht Carlos noch?",
+          "options": [
+            "einen Schrank",
+            "eine Lampe",
+            "einen Tisch"
+          ],
+          "answer": 1,
+          "why": "nur die Lampe fehlt noch. The wardrobe is already upstairs."
+        }
+      ]
+    },
+    {
+      "id": "a2-p2.s.lesen4",
+      "type": "exercise",
+      "title": "Ads",
+      "skill": "lesen",
+      "part": "Lesen Teil 4",
+      "intro": "Which ad fits each person? One person finds nothing: choose x.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Anzeigen",
+          "headingEn": "Ads",
+          "body": [
+            {
+              "id": "a2-p2.ad.a",
+              "de": "a) Umzugshelfer Kalle: zuverlässig und stark, auch am Wochenende.",
+              "en": "a) Kalle, removals helper: reliable and strong, weekends too."
+            },
+            {
+              "id": "a2-p2.ad.b",
+              "de": "b) Polsterei Meyer: Wir reparieren Sofas, Sessel und Stühle. Kostenloser Kostenvoranschlag.",
+              "en": "b) Meyer upholstery: we repair sofas, armchairs and chairs. Free quote."
+            },
+            {
+              "id": "a2-p2.ad.c",
+              "de": "c) Verkaufe Waschmaschine, drei Jahre alt, 120 Euro.",
+              "en": "c) Selling a washing machine, three years old, 120 euros."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen4.q1",
+          "q": "Aylin sucht einen günstigen Kühlschrank.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "x"
+          ],
+          "answer": 3,
+          "why": "x: c is a washing machine, not a fridge. In Teil 4, check the exact thing."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen4.q2",
+          "q": "Jonas braucht am Samstag Hilfe beim Umzug.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "x"
+          ],
+          "answer": 0,
+          "why": "a: a removals helper, auch am Wochenende."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.lesen4.q3",
+          "q": "Frau Schulz möchte ihren alten Sessel reparieren lassen.",
+          "options": [
+            "a",
+            "b",
+            "c",
+            "x"
+          ],
+          "answer": 1,
+          "why": "b: an upholsterer who repairs armchairs. reparieren lassen: someone else does it."
+        }
+      ]
+    },
+    {
+      "id": "a2-p2.s.schreiben1",
+      "type": "yourTurn",
+      "title": "A short message",
+      "skill": "schreiben",
+      "part": "Schreiben Teil 1",
+      "task": "You want to borrow Jonas's drill on Saturday to put up shelves. Write him a message (20 to 30 words).",
+      "points": [
+        "Ask if you can borrow it.",
+        "Say what for.",
+        "Offer something in return."
+      ],
+      "words": [
+        "Hi Jonas,",
+        "kann ich am Samstag ... leihen?",
+        "Ich will ...",
+        "Dafür ...",
+        "LG"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-p2.chat.1",
+              "who": "priya",
+              "de": "Hi Jonas, kann ich am Samstag deine Bohrmaschine leihen? Ich will zwei Regale aufhängen.",
+              "en": "Hi Jonas, can I borrow your drill on Saturday? I want to put up two shelves.",
+              "time": "19:05"
+            },
+            {
+              "id": "a2-p2.chat.2",
+              "who": "priya",
+              "de": "Dafür koche ich am Sonntag für dich! LG Priya",
+              "en": "In return I'll cook for you on Sunday! Love, Priya",
+              "time": "19:05"
+            }
+          ]
+        }
+      },
+      "tip": "Three points, one sentence each, and a friendly closing. leihen means to borrow; Dafür means in return."
+    },
+    {
+      "id": "a2-p2.s.schreiben2",
+      "type": "yourTurn",
+      "title": "An email",
+      "skill": "schreiben",
+      "part": "Schreiben Teil 2",
+      "task": "The washing machine in your flat has been broken since Monday. Write to the Hausverwaltung (30 to 40 words).",
+      "points": [
+        "Describe the problem.",
+        "Ask when a technician can come.",
+        "Say when you're at home."
+      ],
+      "words": [
+        "Sehr geehrte Frau Kowalski,",
+        "seit Montag funktioniert ...",
+        "Wann kann ein Techniker kommen?",
+        "Ich bin am ... ab ... zu Hause.",
+        "Mit freundlichen Grüßen"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "who": "priya",
+          "from": "Priya Nair",
+          "to": "Hausverwaltung Kowalski",
+          "subject": "Waschmaschine defekt",
+          "subjectEn": "Washing machine broken",
+          "greeting": {
+            "id": "a2-p2.mail.greeting",
+            "de": "Sehr geehrte Frau Kowalski,",
+            "en": "Dear Ms Kowalski,"
+          },
+          "body": [
+            {
+              "id": "a2-p2.mail.1",
+              "de": "seit Montag funktioniert unsere Waschmaschine nicht mehr. Sie startet nicht.",
+              "en": "our washing machine hasn't been working since Monday. It doesn't start."
+            },
+            {
+              "id": "a2-p2.mail.2",
+              "de": "Wann kann ein Techniker kommen?",
+              "en": "When can a technician come?"
+            },
+            {
+              "id": "a2-p2.mail.3",
+              "de": "Ich bin am Mittwoch und Donnerstag ab 14 Uhr zu Hause.",
+              "en": "I'm at home on Wednesday and Thursday from 2 pm."
+            }
+          ],
+          "closing": {
+            "id": "a2-p2.mail.closing",
+            "de": "Mit freundlichen Grüßen",
+            "en": "Kind regards"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "The structure from Lesson E1: problem with seit, request, practical information, formal closing. Sehr geehrte, then a small letter after the comma."
+    },
+    {
+      "id": "a2-p2.s.sprechen1",
+      "type": "yourTurn",
+      "title": "Questions about yourself",
+      "skill": "sprechen",
+      "part": "Sprechen Teil 1",
+      "task": "Topic: Wohnen. Choose four cards. Ask a question with each one, then answer it about yourself. With a partner, take turns.",
+      "points": [
+        "Zimmer?",
+        "Möbel?",
+        "Nachbarn?",
+        "Lieblingsort?",
+        "Putzen?",
+        "Garten / Balkon?",
+        "Miete?",
+        "Umzug?"
+      ],
+      "words": [
+        "Wie ist dein Zimmer?",
+        "Was für Möbel hast du?",
+        "Kennst du deine Nachbarn?",
+        "Wo bist du am liebsten?",
+        "Wer putzt bei euch?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Wie ist dein Zimmer? — Klein, aber gemütlich, mit einem großen Fenster.",
+            "en": "What's your room like? — Small but cosy, with a big window."
+          },
+          {
+            "de": "Was für Möbel hast du? — Ein schmales Bett, einen weißen Schreibtisch und einen alten Bürostuhl.",
+            "en": "What furniture do you have? — A narrow bed, a white desk and an old office chair."
+          },
+          {
+            "de": "Kennst du deine Nachbarn? — Ja, Frau Schulz. Wenn ich Fragen habe, klingle ich bei ihr.",
+            "en": "Do you know your neighbours? — Yes, Frau Schulz. If I have questions, I ring her bell."
+          },
+          {
+            "de": "Wer putzt bei euch? — Wir haben einen Putzplan. Diese Woche ist Jonas dran.",
+            "en": "Who cleans at your place? — We have a cleaning rota. This week it's Jonas's turn."
+          }
+        ]
+      },
+      "tip": "Each answer shows off one Module 2 point: an adjective ending, a wenn-clause. Short, full sentences are enough."
+    },
+    {
+      "id": "a2-p2.s.sprechen2",
+      "type": "yourTurn",
+      "title": "Talk about yourself",
+      "skill": "sprechen",
+      "part": "Sprechen Teil 2",
+      "task": "Talk about your flat for about a minute. Use the four questions on the card as a guide.",
+      "points": [
+        "Wo?",
+        "Wie groß?",
+        "Was gefällt dir besonders?",
+        "Was möchtest du ändern?"
+      ],
+      "words": [
+        "Ich wohne in ...",
+        "Die Wohnung hat ... Zimmer.",
+        "Besonders gefällt mir ...",
+        "Ich möchte gern ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich wohne in einer WG in Berlin, in einem alten Haus.",
+            "en": "I live in a flatshare in Berlin, in an old building."
+          },
+          {
+            "de": "Die Wohnung hat drei Zimmer, eine kleine Küche und ein Bad. Mein Zimmer ist ziemlich klein.",
+            "en": "The flat has three rooms, a small kitchen and a bathroom. My room is quite small."
+          },
+          {
+            "de": "Besonders gefällt mir der runde Spiegel. Er ist aus einer Kiste auf der Straße.",
+            "en": "I especially like the round mirror. It's from a box on the street."
+          },
+          {
+            "de": "Ich möchte gern einen bequemen Sessel. Und wenn die Heizung wieder kaputt ist, lasse ich sie sofort reparieren!",
+            "en": "I'd like a comfortable armchair. And if the heating breaks again, I'll get it repaired straight away!"
+          }
+        ]
+      },
+      "tip": "About a minute means four or five sentences. Mix the cases, and add one wenn-sentence or one lassen-sentence."
+    },
+    {
+      "id": "a2-p2.s.sprechen3",
+      "type": "yourTurn",
+      "title": "Plan something together",
+      "skill": "sprechen",
+      "part": "Sprechen Teil 3",
+      "task": "You want to go to the flea market together on Sunday. Find a time. Partner A: 9:00 sleeping in, 13:00 lunch at Frau Schulz's. Partner B: 10:00 to 12:00 badminton, 14:00 video call with Amma. Each partner looks only at their own diary.",
+      "points": [
+        "Suggest a time.",
+        "Say why you can't, with weil.",
+        "Suggest another time.",
+        "Agree."
+      ],
+      "words": [
+        "Wollen wir um ... zum Flohmarkt gehen?",
+        "Da kann ich leider nicht, weil ...",
+        "Und wie wäre es um ...?",
+        "Gut, abgemacht!"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "A: Wollen wir um zehn zum Flohmarkt gehen?",
+            "en": "A: Shall we go to the flea market at ten?"
+          },
+          {
+            "de": "B: Da kann ich leider nicht, weil ich bis zwölf Badminton spiele. Hast du um zwölf Zeit?",
+            "en": "B: I can't then, I'm afraid, because I'm playing badminton until twelve. Are you free at twelve?"
+          },
+          {
+            "de": "A: Um zwölf geht es, aber nur eine Stunde, weil ich um eins bei Frau Schulz esse.",
+            "en": "A: Twelve works, but only for an hour, because I'm having lunch at Frau Schulz's at one."
+          },
+          {
+            "de": "B: Eine Stunde reicht. Gut, abgemacht!",
+            "en": "B: An hour is enough. Good, it's a deal!"
+          }
+        ]
+      },
+      "tip": "The only time free in both diaries is 12:00 to 13:00. What counts is suggesting, saying no with a reason, and agreeing."
+    },
+    {
+      "id": "a2-p2.s.dialog",
+      "type": "quiz",
+      "title": "Dialogtraining",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p2.dialog.q1",
+          "q": "Verkäufer: Suchen Sie etwas Bestimmtes? Priya: Ja, einen klein___ Schreibtisch für mein Zimmer.",
+          "options": [
+            "-en",
+            "-er",
+            "-e"
+          ],
+          "answer": 0,
+          "why": "kleinen.",
+          "explain": "A masculine object after einen: n, n, n.",
+          "whyNot": [
+            "",
+            "-er is the subject form: ein kleiner Schreibtisch.",
+            "-e is after der, die, das in the nominative."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.dialog.q2",
+          "q": "Verkäufer: Der weiß___ Schreibtisch hier ist sehr beliebt.",
+          "options": [
+            "-e",
+            "-en",
+            "-er"
+          ],
+          "answer": 0,
+          "why": "weiße.",
+          "explain": "Nominative after der: inside the box, -e.",
+          "whyNot": [
+            "",
+            "-en is for the object or the dative.",
+            "der already shows the gender, so the adjective relaxes."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.dialog.q3",
+          "q": "Priya: Schön! Passt er zu einem alt___ Regal?",
+          "options": [
+            "-en",
+            "-es",
+            "-em"
+          ],
+          "answer": 0,
+          "why": "alten.",
+          "explain": "zu takes the dative, and after einem the adjective is always -en.",
+          "whyNot": [
+            "",
+            "-es is the nominative or accusative after ein.",
+            "-em is only for no article at all."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.dialog.q4",
+          "q": "Verkäufer: Sicher. Und mit einer hell___ Lampe sieht er super aus.",
+          "options": [
+            "-en",
+            "-e",
+            "-er"
+          ],
+          "answer": 0,
+          "why": "hellen.",
+          "explain": "mit takes the dative, and after einer: -en.",
+          "whyNot": [
+            "",
+            "-e would be nominative or accusative: eine helle Lampe.",
+            "-er is for no article: mit heller Lampe."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p2.dialog.q5",
+          "q": "Priya: Dann nehme ich auch die gelb___ Lampe da.",
+          "options": [
+            "-e",
+            "-en",
+            "-er"
+          ],
+          "answer": 0,
+          "why": "gelbe.",
+          "explain": "A feminine object: the accusative looks like the nominative, -e.",
+          "whyNot": [
+            "",
+            "Don't spread the n to feminine words.",
+            "die already shows the gender."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "The Dialogtraining mixes the module's three cases. Go back to the lesson for each one you missed: the nominative in Lesson 5, the accusative in Lesson 6, the dative in Lesson 7.",
+      "revisit": "a2-p2.s.dialog"
+    },
+    {
+      "min": 4,
+      "text": "You know this module's grammar. In the real exam, aim for at least 6 out of 10 in Hören and in Lesen. If you were below that here, redo the Hörübung and Lesen tasks in this module's lessons."
+    }
+  ],
+  "task": {
+    "text": "Imagine a friend is moving into your home, or into Priya's flat. Write them a welcome note of about 120 words: a short tour with six adjectives in front of nouns (two nominative, two accusative, two dative), three house rules with wenn, and one sentence with lassen. Then read it aloud, as if you were giving the tour in person.",
+    "checklist": [
+      "Six adjective endings, two in each case",
+      "Three rules with wenn, one starting with Wenn",
+      "One sentence with lassen",
+      "Read aloud"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "key": "a2-05",
+  "lessonId": "a2-05",
+  "title": "Adjective endings: the nominative",
+  "topic": "Adjectives",
+  "tags": [
+    "adjective endings",
+    "nominative",
+    "der große Schrank",
+    "ein großer Schrank",
+    "no article",
+    "exam writing"
+  ],
+  "rule": "If the word in front shows the gender (der, die, das), the adjective relaxes to -e. If not (ein, or no article), it shows it itself: -er, -e, -es. No ending after sein.",
+  "body": "| In front | Masculine | Feminine | Neuter | Plural |\n| --- | --- | --- | --- | --- |\n| der, dieser | der groß**e** Schrank | die weiß**e** Lampe | das blau**e** Sofa | die neu**en** Stühle |\n| ein, kein, mein | ein groß**er** Schrank | eine weiß**e** Lampe | ein blau**es** Sofa | meine neu**en** Stühle |\n| no article | frisch**er** Kaffee | warm**e** Milch | kalt**es** Wasser | neu**e** Möbel |\n\n- **The signal rule**: someone in front of the noun has to show the gender. *der Schrank* → *ein groß**er** Schrank*: the *r* moves onto the adjective.\n- **Feminine is -e** in every row. Learn masculine and neuter first.\n- **No ending after sein**: *Das Sofa ist blau.*\n- **Dropping the noun** keeps the ending: *Die weiße. Ein günstiges.*\n- **Spelling**: *dunkel* → *ein dunkles Zimmer*, *teuer* → *ein teures Sofa*, *hoch* → *ein hohes Regal*. *lila* and *rosa* take no ending.\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **message** of **20 to 30 words** to a friend: *Liebe Amma, mein Zimmer ist jetzt schön! ...* Cover all three points.\n- One or two adjectives in front of nouns show off A2: *ein schmales Bett*, *ein kleiner Schreibtisch*.",
+  "examples": [
+    {
+      "german": "Der große Schrank ist schön, aber mein Zimmer ist klein.",
+      "english": "The big wardrobe is nice, but my room is small."
+    },
+    {
+      "german": "Das ist ein kleiner Schreibtisch.",
+      "english": "That's a small desk."
+    },
+    {
+      "german": "Das ist ein schönes Bett. Und ein günstiges!",
+      "english": "That's a lovely bed. And a cheap one!"
+    },
+    {
+      "german": "Frischer Kaffee und warme Waffeln.",
+      "english": "Fresh coffee and warm waffles."
+    },
+    {
+      "german": "Das blaue Sofa ist bequem, aber zu teuer.",
+      "english": "The blue sofa is comfortable, but too expensive."
+    }
+  ],
+  "exceptions": "Möbel (furniture) is plural in German: Die Möbel sind neu. For one piece, say ein Möbelstück. Gender first, ending second: you can't choose the ending without knowing der, die or das."
+}

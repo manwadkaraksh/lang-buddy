@@ -31,6 +31,8 @@ export const CAST_VOICES: Record<string, string> = {
   aylin: "de-AT-IngridNeural",
   amma: "en-US-AvaMultilingualNeural",
   stefan: "de-DE-RalfNeural",
+  // Module 2 (approved by ear 2026-12-16). Sophie's A1 voice: Sophie is not in A2, and A2 can be started without A1.
+  kowalski: "de-DE-SeraphinaMultilingualNeural",
 };
 
 /** Walk-ons by face. Faces 1 and 3 are drawn as women, 0 and 2 as men (see EXTRA_LOOKS). */

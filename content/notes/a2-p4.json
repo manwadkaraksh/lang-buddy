@@ -1,0 +1,37 @@
+{
+  "key": "a2-p4",
+  "lessonId": "a2-p4",
+  "title": "Module 4 exam practice: weather, phone calls, festivals and health",
+  "topic": "Other",
+  "tags": [
+    "exam",
+    "Goethe A2",
+    "telc A2",
+    "werden",
+    "ob",
+    "bevor",
+    "während",
+    "exam writing"
+  ],
+  "rule": "Module 4 in the exam: forecasts and opening hours, polite questions (ob), plans in order (bevor, während), symptoms, and a message or email that cancels.",
+  "body": "**Hören tips**\n\n- Forecasts and opening hours give **two days or two times**: *Samstag Regen, Sonntag Sonne*; *Mo–Fr 8–19, Sa 9–13*. Check which day the question asks about.\n- Things are often **mentioned only to say no**: *Kein heißes Bad*, *Kopfschmerzen habe ich nicht*, *Lena wollte Blumen mitbringen, aber ...*\n\n**Lesen tips**\n\n- Health ads: **116 117** at night and at weekends, **112** for life-threatening emergencies.\n- **Zahnarzt** is the dentist, **Apotheke** the pharmacy, **Augenarzt** the eye doctor.\n\n**For the exam** (Schreiben, Teil 1 and Teil 2)\n\n- **Message** (20 to 30 words): you can't come, what's wrong (*Ich habe eine Erkältung*), when you'll be back.\n- **Email** (30 to 40 words) cancelling an appointment: *Leider muss ich meinen Termin am ... absagen, weil ... Haben Sie nächste Woche einen Termin frei?*\n\n**Sprechen Teil 3**: only one free slot this time, 19:00. Suggest, say no with a reason, agree.",
+  "examples": [
+    {
+      "german": "Am Sonntag gibt es endlich wieder Sonne, aber es bleibt kalt.",
+      "english": "On Sunday there's finally sun again, but it stays cold."
+    },
+    {
+      "german": "Kannst du mir sagen, ob ich etwas mitbringen soll?",
+      "english": "Can you tell me whether I should bring something?"
+    },
+    {
+      "german": "Leider kann ich heute nicht zum Training kommen. Ich habe eine Erkältung.",
+      "english": "Unfortunately I can't come to training today. I have a cold."
+    },
+    {
+      "german": "Leider muss ich meinen Termin am Donnerstag absagen, weil ich arbeiten muss.",
+      "english": "Unfortunately I have to cancel my appointment on Thursday because I have to work."
+    }
+  ],
+  "exceptions": "In the Dialogtraining the grammar decides: tut weh for one body part, bevor before a clause, ob for whether, wird for change, and während + genitive before a noun."
+}

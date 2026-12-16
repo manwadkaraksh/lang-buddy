@@ -19,7 +19,7 @@
       "type": "exercise",
       "title": "Short texts",
       "skill": "hoeren",
-      "part": "Hören Teil 1",
+      "part": "Teil 1",
       "intro": "Three short recordings. Read the questions first, then listen and choose a, b or c.",
       "source": {
         "kind": "listen",
@@ -94,7 +94,7 @@
       "type": "exercise",
       "title": "Priya's family",
       "skill": "hoeren",
-      "part": "Hören Teil 2",
+      "part": "Teil 2",
       "intro": "Priya tells Maya what her family are like. People describe; they rarely say the adjective. Choose the word that fits each person. One of the four words is not used.",
       "source": {
         "kind": "listen",
@@ -177,7 +177,7 @@
       "type": "exercise",
       "title": "Two short conversations",
       "skill": "hoeren",
-      "part": "Hören Teil 3",
+      "part": "Teil 3",
       "intro": "Two short conversations. The first answer you hear is not always the right one. Read the questions, then listen.",
       "source": {
         "kind": "listen",
@@ -245,7 +245,7 @@
       "type": "exercise",
       "title": "A radio interview",
       "skill": "hoeren",
-      "part": "Hören Teil 4",
+      "part": "Teil 4",
       "intro": "A radio interview with a man who moved to Berlin. Listen for numbers and for Das finde ich nicht. Then choose richtig or falsch.",
       "source": {
         "kind": "listen",
@@ -311,7 +311,7 @@
       "type": "exercise",
       "title": "A newspaper text",
       "skill": "lesen",
-      "part": "Lesen Teil 1",
+      "part": "Teil 1",
       "intro": "Read the article, then choose a, b or c.",
       "source": {
         "kind": "written",
@@ -383,7 +383,7 @@
       "type": "exercise",
       "title": "An information board",
       "skill": "lesen",
-      "part": "Lesen Teil 2",
+      "part": "Teil 2",
       "intro": "This board hangs in the entrance hall of the Volkshochschule. EG is the ground floor (Erdgeschoss), 1. OG the first floor (Obergeschoss). Where do you go? Choose a, b or c.",
       "source": {
         "kind": "written",
@@ -446,7 +446,7 @@
       "type": "exercise",
       "title": "An email from a neighbour",
       "skill": "lesen",
-      "part": "Lesen Teil 3",
+      "part": "Teil 3",
       "intro": "Ben from upstairs writes to Priya. Read the email, then choose a, b or c.",
       "source": {
         "kind": "written",
@@ -519,7 +519,7 @@
       "type": "exercise",
       "title": "Ads",
       "skill": "lesen",
-      "part": "Lesen Teil 4",
+      "part": "Teil 4",
       "intro": "Read the four ads from the noticeboard. Which ad fits each person? One ad is not used.",
       "source": {
         "kind": "written",
@@ -599,7 +599,7 @@
       "type": "yourTurn",
       "title": "A short message",
       "skill": "schreiben",
-      "part": "Schreiben Teil 1",
+      "part": "Teil 1",
       "task": "You're meeting your classmate Carlos tomorrow before the course, but you'll be late. Write him a message (20 to 30 words).",
       "points": [
         "Say that you'll be late and why.",
@@ -640,7 +640,7 @@
       "type": "yourTurn",
       "title": "An email",
       "skill": "schreiben",
-      "part": "Schreiben Teil 2",
+      "part": "Teil 2",
       "task": "Your neighbour Frau Schulz has invited you for coffee on Sunday. Write to her (30 to 40 words).",
       "points": [
         "Thank her for the invitation.",
@@ -704,7 +704,7 @@
       "type": "yourTurn",
       "title": "Questions about yourself",
       "skill": "sprechen",
-      "part": "Sprechen Teil 1",
+      "part": "Teil 1",
       "task": "Choose four cards. Ask a question with each one, then answer it about yourself. With a partner, take turns.",
       "points": [
         "Geburtstag?",
@@ -751,7 +751,7 @@
       "type": "yourTurn",
       "title": "Talk about yourself",
       "skill": "sprechen",
-      "part": "Sprechen Teil 2",
+      "part": "Teil 2",
       "task": "Talk for about one minute about where you live, with a sentence or two for each point. The examiner then asks one or two questions.",
       "points": [
         "Wie viele Zimmer?",
@@ -794,7 +794,7 @@
       "type": "yourTurn",
       "title": "Plan something together",
       "skill": "sprechen",
-      "part": "Sprechen Teil 3",
+      "part": "Teil 3",
       "task": "You and a partner want to welcome a new colleague with breakfast on Wednesday. Find a time when you're both free. Partner A's diary: 8:00 joggen, 11:00 Meeting mit Stefan. Partner B's diary: 9:00 Zahnarzt, 12:00 Mittagessen mit Maya. Each partner looks only at their own diary.",
       "points": [
         "Suggest a time.",

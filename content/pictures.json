@@ -197,6 +197,50 @@
       "source": "https://commons.wikimedia.org/wiki/File:Impfzentrum_Bonn_-_Wartebereich_vor_der_Impfung.jpg",
       "licence": "CC BY-SA 4.0",
       "site": "Wikimedia Commons"
+    },
+    {
+      "id": "rainy-tram-stop",
+      "file": "/learn/photos/rainy-tram-stop.webp",
+      "alt": "A city street at night in the rain. A person in a yellow raincoat with a yellow umbrella crosses the wet road at a zebra crossing. Behind them a green tram stops under street lamps, and tall apartment buildings stand in the background.",
+      "width": 1200,
+      "height": 900,
+      "author": "Marit Henriksson",
+      "source": "https://commons.wikimedia.org/wiki/File:Helsinginkatu_2024_-_Marit_Henriksson.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "rangoli-diyas",
+      "file": "/learn/photos/rangoli-diyas.webp",
+      "alt": "A large round rangoli on a grey stone floor, made of coloured powder in red, purple, white and yellow in a spiral of petals. Small clay oil lamps, diyas, stand in the middle and at the edges.",
+      "width": 1200,
+      "height": 800,
+      "author": "Ramesh lalwani",
+      "source": "https://commons.wikimedia.org/wiki/File:Rangoli_and_Divas.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "clinic-waiting-room",
+      "file": "/learn/photos/clinic-waiting-room.webp",
+      "alt": "A bright, empty waiting room at a doctor's practice. Black armchairs stand along the walls, a television hangs on the back wall, and a small wooden table with a box of tissues stands on the left. Doors lead out at the back and on the right.",
+      "width": 1200,
+      "height": 900,
+      "author": "Harrison Keely",
+      "source": "https://commons.wikimedia.org/wiki/File:A_waiting_room_at_a_medical_healthcare_clinic,_doctor%27s_office,_hospital.jpg",
+      "licence": "CC BY 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "practice-entrance",
+      "file": "/learn/photos/practice-entrance.webp",
+      "alt": "The entrance of a small doctor's practice in a yellow house. A red wooden door with small windows has paper notices on the glass beside it. Letterboxes and a doorbell hang on the wall, a lamp is above the door, a wooden bench stands on the right and a doormat lies in front.",
+      "width": 1200,
+      "height": 900,
+      "author": "Emilius123",
+      "source": "https://commons.wikimedia.org/wiki/File:Horchheim_Jeschek_Eingang.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
     }
   ]
 }

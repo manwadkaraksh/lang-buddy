@@ -1,0 +1,25 @@
+{
+  "key": "a2-15",
+  "lessonId": "a2-15",
+  "title": "werden: become, future, passive",
+  "topic": "Verbs",
+  "tags": ["werden", "future", "Futur I", "become", "geworden", "bekommen"],
+  "rule": "werden + adjective or noun: a change (Es wird kalt). werden + infinitive at the end: the future (Ich werde dich anrufen). werden + participle: the passive.",
+  "body": "| Person | werden |\n| --- | --- |\n| ich | werde |\n| du | **wirst** |\n| er, sie, es | **wird** |\n| wir, sie, Sie | werden |\n| ihr | werdet |\n\n- **Become**: *Ich werde krank. Es wird dunkel. Er wird Arzt* (no article for a job). *Mir wird kalt.*\n- **Future**: *werden* in slot 2, the infinitive at the end: *Ich werde alle **einladen**.* In a *dass* clause, *wird* goes last.\n- **When**: for promises, predictions and reassurance. With a time word, the present is enough: *Am Samstag feiern wir Diwali.*\n- **Passive** (Module 8): the last word is a participle: *Die Heizung wird kontrolliert.*\n- **Perfekt** with *sein*: *Es ist kalt geworden.*",
+  "examples": [
+    {
+      "german": "Im November wird es früh dunkel.",
+      "english": "In November it gets dark early."
+    },
+    {
+      "german": "Ich werde dieses Jahr Diwali in Berlin feiern.",
+      "english": "I'm going to celebrate Diwali in Berlin this year."
+    },
+    {
+      "german": "Mein Sohn will Arzt werden.",
+      "english": "My son wants to become a doctor."
+    },
+    { "german": "Das wird schon wieder!", "english": "It'll be fine!" }
+  ],
+  "exceptions": "bekommen means to receive, not to become: Ich bekomme ein Paket, but Ich werde krank. ich will means I want, not I will. Never hat geworden: it's ist geworden."
+}

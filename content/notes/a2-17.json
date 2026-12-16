@@ -1,0 +1,36 @@
+{
+  "key": "a2-17",
+  "lessonId": "a2-17",
+  "title": "bevor, während, vor, vorher",
+  "topic": "Word order",
+  "tags": [
+    "bevor",
+    "während",
+    "vor",
+    "vorher",
+    "beim",
+    "Nebensatz",
+    "exam writing"
+  ],
+  "rule": "Verb coming? bevor or während, verb at the end. Just a noun? vor + dative, während + genitive. Standing alone? vorher. Fronted clause: verb, comma, verb.",
+  "body": "| Meaning | + clause | + noun | alone |\n| --- | --- | --- | --- |\n| before | **bevor** wir essen | **vor** dem Essen | **vorher** |\n| during, while | **während** wir essen | **während** des Essens | **währenddessen** |\n\n- *Ich putze, **bevor** die Gäste **kommen**.* · ***Bevor** die Gäste **kommen**, **putze** ich.*\n- No English *before eating*: say *bevor ich esse* or *vor dem Essen*.\n- **während** can also mean *whereas*: *Jonas isst alles, während Priya kein Fleisch isst.*\n- **beim** + a verb noun = while doing: *Beim Kochen höre ich Musik.*\n\n**For the exam** (A2 Schreiben, Teil 1)\n\n- A **message** of **20 to 30 words** with instructions: *Bevor die Gäste kommen, kannst du bitte ...?*",
+  "examples": [
+    {
+      "german": "Bevor wir essen, zünden wir die Diyas an.",
+      "english": "Before we eat, we light the diyas."
+    },
+    {
+      "german": "Während du die Rangoli machst, koche ich das Dal.",
+      "english": "While you make the rangoli, I'll cook the dal."
+    },
+    {
+      "german": "Vor dem Essen gibt es Musik.",
+      "english": "Before the meal there's music."
+    },
+    {
+      "german": "Ich komme um sieben, aber vorher kaufe ich Blumen.",
+      "english": "I'll come at seven, but before that I'll buy flowers."
+    }
+  ],
+  "exceptions": "Never vor + a clause (vor wir essen) and never bevor + a bare verb (bevor essen). In speech you'll hear während dem Essen; write während des Essens."
+}

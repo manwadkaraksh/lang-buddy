@@ -1,0 +1,1474 @@
+{
+  "id": "a2-15",
+  "number": "15",
+  "module": "a2-m4",
+  "title": "Everything is becoming something",
+  "goal": "Use werden to say that something is changing (Es wird kalt, Ich werde krank), to talk about plans and promises, and to recognise it in the passive.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya collected a very thick folder of documents.",
+    "teaser": "Three phone calls, one appointment."
+  },
+  "words": [
+    {
+      "id": "w.werden",
+      "de": "werden",
+      "en": "to become",
+      "pos": "verb",
+      "thirdPerson": "wird"
+    },
+    {
+      "id": "w.dunkel",
+      "de": "dunkel",
+      "en": "dark",
+      "pos": "adj"
+    },
+    {
+      "id": "w.krank",
+      "de": "krank",
+      "en": "ill",
+      "pos": "adj"
+    },
+    {
+      "id": "w.gesund",
+      "de": "gesund",
+      "en": "healthy, well",
+      "pos": "adj"
+    },
+    {
+      "id": "w.bekommen",
+      "de": "bekommen",
+      "en": "to get, receive",
+      "pos": "verb",
+      "thirdPerson": "bekommt"
+    },
+    {
+      "id": "w.feiern",
+      "de": "feiern",
+      "en": "to celebrate, to party",
+      "pos": "verb",
+      "thirdPerson": "feiert"
+    },
+    {
+      "id": "w.einladen",
+      "de": "einladen",
+      "en": "to invite",
+      "pos": "verb",
+      "thirdPerson": "lädt ein"
+    },
+    {
+      "id": "w.lichterfest",
+      "de": "Lichterfest",
+      "en": "festival of lights",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Lichterfeste"
+    },
+    {
+      "id": "w.backen",
+      "de": "backen",
+      "en": "to bake",
+      "pos": "verb",
+      "thirdPerson": "backt"
+    },
+    {
+      "id": "w.apfelkuchen",
+      "de": "Apfelkuchen",
+      "en": "apple cake",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Apfelkuchen"
+    },
+    {
+      "id": "w.ingwertee",
+      "de": "Ingwertee",
+      "en": "ginger tea",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Ingwertees"
+    },
+    {
+      "id": "w.arzt",
+      "de": "Arzt",
+      "en": "doctor (man)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Ärzte"
+    },
+    {
+      "id": "w.bewoelkt",
+      "de": "bewölkt",
+      "en": "cloudy",
+      "pos": "adj"
+    },
+    {
+      "id": "w.versprechen",
+      "de": "versprechen",
+      "en": "to promise",
+      "pos": "verb",
+      "thirdPerson": "verspricht"
+    },
+    {
+      "id": "w.das-wird-schon",
+      "de": "Das wird schon wieder!",
+      "en": "It'll be fine!",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-15.s.scene",
+      "type": "dialogue",
+      "title": "Dark at half past four",
+      "caption": "Listen first without reading. Then listen again and read along. One verb does three jobs this afternoon: listen for werden, and for the last word of each sentence.",
+      "moments": [
+        {
+          "id": "a2-15.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "The WG kitchen · early November, 4:30 pm, already dark",
+          "lines": [
+            {
+              "id": "a2-15.scene.m1.1",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Moin! Mann, schon dunkel. Im November wird es hier echt früh dunkel.",
+              "en": "Hi! Man, dark already. In November it gets dark really early here."
+            },
+            {
+              "id": "a2-15.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und kalt! Ich glaube, ich bekomme krank.",
+              "en": "And cold! I think I'm getting ill.",
+              "mistake": true
+            },
+            {
+              "id": "a2-15.scene.m1.3",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Du bekommst krank? Du meinst, du wirst krank. Bekommen ist für Sachen: Post, Pakete, Geld.",
+              "en": "You're receiving ill? You mean you're getting ill. Bekommen is for things: post, parcels, money."
+            },
+            {
+              "id": "a2-15.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Ach so. Ich werde krank. Super. Ich darf jetzt nicht krank werden!",
+              "en": "Oh, I see. I'm getting ill. Great. I can't get ill now!"
+            },
+            {
+              "id": "a2-15.scene.m1.5",
+              "who": "jonas",
+              "mood": "confused",
+              "de": "Wieso nicht?",
+              "en": "Why not?"
+            },
+            {
+              "id": "a2-15.scene.m1.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ich werde dieses Jahr Diwali in Berlin feiern! Und ich werde alle einladen.",
+              "en": "I'm going to celebrate Diwali in Berlin this year! And I'm going to invite everyone."
+            },
+            {
+              "id": "a2-15.scene.m1.7",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Das Lichterfest? Cool. Ach ja, morgen wird übrigens die Heizung kontrolliert. Hat Frau Kowalski geschrieben.",
+              "en": "The festival of lights? Cool. Oh yes, by the way, the heating is being checked tomorrow. Frau Kowalski wrote."
+            }
+          ],
+          "collects": [
+            "w.werden",
+            "w.dunkel",
+            "w.krank",
+            "w.bekommen",
+            "w.feiern",
+            "w.einladen",
+            "w.lichterfest"
+          ]
+        },
+        {
+          "id": "a2-15.scene.m2",
+          "scene": "stairwell",
+          "time": "evening",
+          "place": "Ten minutes later, on the stairs",
+          "lines": [
+            {
+              "id": "a2-15.scene.m2.1",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Guten Abend, Frau Nair. Ziehen Sie sich warm an! Heute Nacht wird es richtig kalt.",
+              "en": "Good evening, Ms Nair. Wrap up warm! It's going to get really cold tonight."
+            },
+            {
+              "id": "a2-15.scene.m2.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Danke, Frau Schulz. In zwei Wochen werde ich Diwali feiern, ein Fest aus Indien. Darf ich Sie einladen?",
+              "en": "Thank you, Frau Schulz. In two weeks I'm going to celebrate Diwali, a festival from India. May I invite you?"
+            },
+            {
+              "id": "a2-15.scene.m2.3",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Oh, das ist aber nett! Sehr gern. Ich werde einen Apfelkuchen backen.",
+              "en": "Oh, how kind! I'd love to. I'll bake an apple cake."
+            }
+          ],
+          "collects": [
+            "w.backen",
+            "w.apfelkuchen"
+          ]
+        },
+        {
+          "id": "a2-15.scene.m3",
+          "scene": "spaeti",
+          "time": "evening",
+          "place": "The Späti on the corner",
+          "lines": [
+            {
+              "id": "a2-15.scene.m3.1",
+              "who": "ozturk",
+              "mood": "neutral",
+              "de": "Na, Chefin, du siehst müde aus. Wirst du krank?",
+              "en": "Well, boss, you look tired. Are you getting ill?"
+            },
+            {
+              "id": "a2-15.scene.m3.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Ein bisschen. Aber ich werde schnell wieder gesund. Ich habe keine Wahl!",
+              "en": "A bit. But I'll get better quickly. I have no choice!"
+            },
+            {
+              "id": "a2-15.scene.m3.3",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Mein Sohn will Arzt werden. Er sagt immer: Viel trinken, viel schlafen! Hier, ein Ingwertee. Das wird schon wieder.",
+              "en": "My son wants to become a doctor. He always says: drink a lot, sleep a lot! Here, a ginger tea. You'll be fine."
+            },
+            {
+              "id": "a2-15.scene.m3.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Danke! Er wird bestimmt ein super Arzt.",
+              "en": "Thanks! He'll definitely be a great doctor."
+            }
+          ],
+          "collects": [
+            "w.gesund",
+            "w.arzt",
+            "w.ingwertee",
+            "w.das-wird-schon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-15.s.hoeren",
+      "type": "exercise",
+      "title": "The weather forecast",
+      "skill": "hoeren",
+      "part": "Teil 1",
+      "intro": "A weather report on the radio, then Herr Öztürk. Read the questions first, then listen. A tip: weather reports are a classic exam text. Listen for bewölkt, Regen, Höchstwerte (highest temperatures) and minus.",
+      "source": {
+        "kind": "listen",
+        "place": "The radio, then the Späti",
+        "lines": [
+          {
+            "id": "a2-15.hoeren.1",
+            "who": "extra",
+            "name": "Radio",
+            "look": 0,
+            "mood": "neutral",
+            "de": "Und jetzt das Wetter für Berlin und Brandenburg: Morgen wird es bewölkt und kalt, Höchstwerte um vier Grad. Regen gibt es erst am Wochenende.",
+            "en": "And now the weather for Berlin and Brandenburg: tomorrow it'll be cloudy and cold, highs of around four degrees. Rain won't come until the weekend."
+          },
+          {
+            "id": "a2-15.hoeren.2",
+            "who": "extra",
+            "name": "Radio",
+            "look": 0,
+            "mood": "neutral",
+            "de": "In der Nacht wird es frostig, bis minus zwei Grad.",
+            "en": "At night it'll be frosty, down to minus two degrees."
+          },
+          {
+            "id": "a2-15.hoeren.3",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Mein Sohn will Arzt werden. Er sagt immer: Viel trinken, viel schlafen!",
+            "en": "My son wants to become a doctor. He always says: drink a lot, sleep a lot!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-15.hoeren.q1",
+          "q": "What will the weather be like tomorrow in Berlin?",
+          "options": [
+            "sunny and warm",
+            "cloudy and cold",
+            "rain and wind"
+          ],
+          "answer": 1,
+          "why": "Morgen wird es bewölkt und kalt. The rain comes at the weekend."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.hoeren.q2",
+          "q": "How cold will it be tonight?",
+          "options": [
+            "2 °C",
+            "−2 °C",
+            "−12 °C"
+          ],
+          "answer": 1,
+          "why": "bis minus zwei Grad."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.hoeren.q3",
+          "q": "What does Herr Öztürk's son want to become?",
+          "options": [
+            "a cook",
+            "a doctor",
+            "a teacher"
+          ],
+          "answer": 1,
+          "why": "Mein Sohn will Arzt werden."
+        }
+      ]
+    },
+    {
+      "id": "a2-15.s.forms",
+      "type": "explore",
+      "title": "werden: the forms",
+      "intro": "werden is irregular, and you need it constantly, so learn this table by heart. Two traps: du wirst has no d, and er wird gets no extra t.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Person",
+          "werden",
+          "Example"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "ich",
+            "werde",
+            "Ich werde müde."
+          ],
+          [
+            "du",
+            "wirst",
+            "Du wirst rot!"
+          ],
+          [
+            "er, sie, es",
+            "wird",
+            "Es wird kalt."
+          ],
+          [
+            "wir",
+            "werden",
+            "Wir werden alt."
+          ],
+          [
+            "ihr",
+            "werdet",
+            "Ihr werdet nass!"
+          ],
+          [
+            "sie, Sie",
+            "werden",
+            "Sie werden Eltern."
+          ]
+        ]
+      },
+      "fact": "The Perfekt uses sein, because it's a change: Es ist kalt geworden. You'll meet the past form wurde in Module 6."
+    },
+    {
+      "id": "a2-15.s.become",
+      "type": "explore",
+      "title": "Job 1: become, get, go, turn",
+      "intro": "On its own, werden means something changes. English uses a whole family of verbs for this: get, go, turn, grow, become. German uses just one. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-15.become.adj",
+            "label": "+ an adjective",
+            "de": "Ich werde krank. Das Wetter wird besser.",
+            "detail": "I'm getting ill. The weather is getting better.",
+            "listen": true
+          },
+          {
+            "id": "a2-15.become.job",
+            "label": "+ a job, no article",
+            "de": "Mein Sohn will Arzt werden.",
+            "detail": "My son wants to become a doctor. Add an article only with an adjective: Er wird ein guter Arzt.",
+            "listen": true
+          },
+          {
+            "id": "a2-15.become.age",
+            "label": "+ an age",
+            "de": "Jonas wird im März dreißig.",
+            "detail": "Jonas turns thirty in March.",
+            "listen": true
+          },
+          {
+            "id": "a2-15.become.es",
+            "label": "Weather and time, with es",
+            "de": "Es wird dunkel. Es wird spät.",
+            "detail": "It's getting dark. It's getting late. And when the season changes: Es wird Winter.",
+            "listen": true
+          },
+          {
+            "id": "a2-15.become.mir",
+            "label": "A feeling that's arriving",
+            "de": "Mir wird kalt.",
+            "detail": "Like Mir ist kalt, but the feeling is just starting. Also: Mir wird schlecht, I'm starting to feel sick.",
+            "listen": true
+          },
+          {
+            "id": "a2-15.become.phrases",
+            "label": "Three everyday phrases",
+            "de": "Das wird schon wieder! Das wird teuer. Es wird Zeit!",
+            "detail": "It'll be fine! That's going to be expensive. It's about time!",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-15.s.future",
+      "type": "explore",
+      "title": "Job 2: the future",
+      "intro": "Put werden in slot 2 and an infinitive at the end, and you're talking about the future. It's the same bracket as a modal verb: Ich muss heute arbeiten.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Slot 1",
+          "Slot 2: werden",
+          "Middle",
+          "End: infinitive"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Ich",
+            "werde",
+            "dieses Jahr Diwali in Berlin",
+            "feiern."
+          ],
+          [
+            "Frau Schulz",
+            "wird",
+            "einen Apfelkuchen",
+            "backen."
+          ],
+          [
+            "In zwei Wochen",
+            "werde",
+            "ich alle",
+            "einladen."
+          ],
+          [
+            "Morgen",
+            "wird",
+            "es",
+            "regnen."
+          ]
+        ]
+      },
+      "fact": "Separable verbs stay in one piece at the end: Ich werde alle einladen. In a question, werden moves to the front: Wirst du am Samstag kommen? In a dass clause it goes last: Ich hoffe, dass es nicht regnen wird."
+    },
+    {
+      "id": "a2-15.s.when",
+      "type": "explore",
+      "title": "When do Germans use the future?",
+      "intro": "Here's the surprise: much less than English speakers use will or going to. With a time word, the present is usually enough: Morgen fahre ich nach Hamburg. Germans pick werden mostly for these four. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-15.when.predict",
+            "label": "A prediction",
+            "de": "Es wird heute Nacht schneien.",
+            "detail": "It's going to snow tonight.",
+            "listen": true
+          },
+          {
+            "id": "a2-15.when.promise",
+            "label": "A promise",
+            "de": "Ich werde ab Montag mehr Deutsch sprechen.",
+            "detail": "I will speak more German from Monday. werden sounds definite, like underlining the sentence.",
+            "listen": true
+          },
+          {
+            "id": "a2-15.when.comfort",
+            "label": "Reassurance",
+            "de": "Du wirst sehen, alles wird gut.",
+            "detail": "You'll see, everything will be fine.",
+            "listen": true
+          },
+          {
+            "id": "a2-15.when.clear",
+            "label": "No time word",
+            "de": "Ich werde dich anrufen.",
+            "detail": "Ich rufe dich an could mean I'm calling you right now. Ich werde dich anrufen is clearly later.",
+            "listen": true
+          },
+          {
+            "id": "a2-15.when.present",
+            "label": "With a time word: the present",
+            "de": "Am Samstag feiern wir Diwali.",
+            "detail": "Perfectly natural German. A sentence full of werde, werde, werde sounds like a politician's speech.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-15.s.jobs",
+      "type": "explore",
+      "title": "Which job? Look at the last word",
+      "intro": "werden has a third job: with a past participle it builds the passive (something is being done). You don't need to build it until Module 8, just recognise it. The last word of the sentence tells you the job.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Last word",
+          "Job",
+          "Example"
+        ],
+        "deColumns": [
+          2
+        ],
+        "rows": [
+          [
+            "an adjective or noun",
+            "become",
+            "Es wird dunkel."
+          ],
+          [
+            "an infinitive",
+            "future",
+            "Ich werde Diwali feiern."
+          ],
+          [
+            "a past participle (ge-)",
+            "passive",
+            "Die Heizung wird kontrolliert."
+          ]
+        ]
+      },
+      "fact": "All three jobs share one idea: something is moving towards a new state. Into a new state, into the future, or into being done."
+    },
+    {
+      "id": "a2-15.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Ich bekomme krank",
+      "goal": "I think I'm getting ill. But I'm going to celebrate Diwali anyway.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-15.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Ich bekomme krank.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 30,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-15.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Ich werde krank.",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 30,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "a change: werden",
+                "at": [
+                  30,
+                  140
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-15.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "du wirst · er wird",
+                "at": [
+                  30,
+                  190
+                ],
+                "size": 28,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-15.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Ich werde alle einladen.",
+                "at": [
+                  30,
+                  255
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "c",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "werden ... infinitive",
+                "at": [
+                  30,
+                  295
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-15.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Es ist kalt geworden.",
+                "at": [
+                  30,
+                  350
+                ],
+                "size": 28,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-15.think.1",
+          "ask": "Priya said Ich bekomme krank. Why does Jonas laugh?",
+          "answer": "bekommen means to receive. She said: I'm receiving ill.",
+          "why": "In English you get ill and get a parcel. German uses two verbs: werden for a change, bekommen for things."
+        },
+        {
+          "kind": "try",
+          "id": "a2-15.think.2",
+          "prompt": "I'm getting ill:",
+          "options": [
+            "Ich werde krank.",
+            "Ich bekomme krank.",
+            "Ich will krank."
+          ],
+          "answer": 0,
+          "explain": "Getting ill is a change, so werden.",
+          "whyNot": [
+            "",
+            "bekommen is for things you receive: Ich bekomme eine Erkältung works, because a cold is a thing.",
+            "ich will means I want. Nobody wants to be ill."
+          ],
+          "build": "Ich **werde** krank."
+        },
+        {
+          "kind": "try",
+          "id": "a2-15.think.3",
+          "prompt": "Are you getting ill? (du)",
+          "options": [
+            "Wirst du krank?",
+            "Wirdst du krank?",
+            "Werdest du krank?"
+          ],
+          "answer": 0,
+          "explain": "du wirst: no d at all.",
+          "whyNot": [
+            "",
+            "The d disappears with du: wirst.",
+            "Just wirst."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-15.think.4",
+          "prompt": "I'm going to invite everyone:",
+          "options": [
+            "Ich werde alle einladen.",
+            "Ich werde alle ein laden.",
+            "Ich lade werde alle ein."
+          ],
+          "answer": 0,
+          "explain": "werden in slot 2, the infinitive at the end. A separable verb stays in one piece there.",
+          "whyNot": [
+            "",
+            "At the end, the separable verb is one word: einladen.",
+            "werden is the verb in slot 2. The infinitive waits at the end."
+          ],
+          "build": "Ich **werde** alle **einladen**."
+        },
+        {
+          "kind": "try",
+          "id": "a2-15.think.5",
+          "prompt": "It has got cold:",
+          "options": [
+            "Es ist kalt geworden.",
+            "Es hat kalt geworden.",
+            "Es ist kalt gewordet."
+          ],
+          "answer": 0,
+          "explain": "A change of state takes sein in the Perfekt. The participle is geworden.",
+          "whyNot": [
+            "",
+            "Changes take sein, like gehen and fahren.",
+            "The participle is geworden."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-15.think.6",
+          "ask": "Jonas said Morgen wird die Heizung kontrolliert. Is that the future?",
+          "answer": "No, it's the passive: the last word is a participle, kontrolliert.",
+          "why": "The heating is being checked. Last word adjective: become. Infinitive: future. Participle: passive."
+        }
+      ],
+      "finish": {
+        "de": "Ich werde krank. Aber ich werde trotzdem Diwali feiern!",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-15.s.practice",
+      "type": "practice",
+      "title": "werden",
+      "rule": "ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden. werden + adjective: a change. werden + infinitive: the future. The Perfekt is ist geworden.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-15.prac.q1",
+          "q": "Fill both gaps: Im November ___ es früh dunkel, und du ___ jeden Tag müder.",
+          "accept": [
+            "wird wirst",
+            "wird, wirst"
+          ],
+          "why": "wird, wirst. es takes wird, and du takes wirst, with no d."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.prac.q2",
+          "q": "Ihr ___ nass! Nehmt einen Schirm mit.",
+          "gloss": "der Schirm = umbrella",
+          "options": [
+            "werdet",
+            "wird",
+            "werden"
+          ],
+          "answer": 0,
+          "why": "ihr werdet.",
+          "whyNot": [
+            "",
+            "wird is for er, sie, es.",
+            "werden is for wir and sie."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.prac.q3",
+          "q": "Meine Schwester will ___ werden.",
+          "options": [
+            "Lehrerin",
+            "eine Lehrerin",
+            "die Lehrerin"
+          ],
+          "answer": 0,
+          "why": "Jobs after werden take no article.",
+          "whyNot": [
+            "",
+            "No article for a job. Only with an adjective: eine gute Lehrerin.",
+            "No article for a job."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-15.prac.q4",
+          "q": "Put into the future with werden: Ich lade alle Nachbarn ein.",
+          "accept": [
+            "Ich werde alle Nachbarn einladen."
+          ],
+          "why": "Ich werde alle Nachbarn einladen. The separable verb stays in one piece at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-15.prac.q5",
+          "q": "Join with dass: Ich hoffe. Es wird am Samstag nicht regnen.",
+          "accept": [
+            "Ich hoffe, dass es am Samstag nicht regnen wird."
+          ],
+          "why": "Ich hoffe, dass es am Samstag nicht regnen wird. In a dass clause, wird goes to the very end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.prac.q6",
+          "q": "Which job? Das Essen wird um acht Uhr serviert.",
+          "options": [
+            "become",
+            "future",
+            "passive"
+          ],
+          "answer": 2,
+          "why": "The last word is a past participle, serviert: passive. The food is being served.",
+          "whyNot": [
+            "The last word isn't an adjective or a noun.",
+            "The last word isn't an infinitive.",
+            ""
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.prac.q7",
+          "q": "Which job? Mein Tee wird kalt.",
+          "options": [
+            "become",
+            "future",
+            "passive"
+          ],
+          "answer": 0,
+          "why": "The last word is an adjective: my tea is getting cold.",
+          "whyNot": [
+            "",
+            "kalt isn't an infinitive.",
+            "kalt isn't a participle."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.prac.q8",
+          "q": "Promise a friend: I will call you tomorrow.",
+          "options": [
+            "Ich werde dich morgen anrufen.",
+            "Ich will dich morgen anrufen.",
+            "Ich bekomme dich morgen anrufen."
+          ],
+          "answer": 0,
+          "why": "werden for a promise. Ich rufe dich morgen an is also fine.",
+          "whyNot": [
+            "",
+            "ich will means I want to: I want to call you tomorrow. Not quite a promise.",
+            "bekommen means to receive."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-15.s.cards",
+      "type": "flipCards",
+      "title": "Plans and wishes",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-15.card.1",
+          "de": "Nächstes Jahr werde ich mehr reisen.",
+          "back": "Talk about a plan."
+        },
+        {
+          "id": "a2-15.card.2",
+          "de": "Ich werde dir helfen, versprochen!",
+          "back": "Make a promise."
+        },
+        {
+          "id": "a2-15.card.3",
+          "de": "Morgen wird es bestimmt regnen.",
+          "back": "Make a prediction."
+        },
+        {
+          "id": "a2-15.card.4",
+          "de": "Ich möchte später Ärztin werden.",
+          "back": "Talk about a dream job."
+        },
+        {
+          "id": "a2-15.card.5",
+          "de": "Das wird schon wieder!",
+          "back": "Comfort someone.",
+          "wordId": "w.das-wird-schon"
+        },
+        {
+          "id": "a2-15.card.6",
+          "de": "Ich mache eine Party. Kommst du?",
+          "back": "Invite someone."
+        }
+      ]
+    },
+    {
+      "id": "a2-15.s.lesen",
+      "type": "exercise",
+      "title": "The weekend forecast",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "A weather forecast from a news website. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Das Wetter am Wochenende",
+          "headingEn": "The weather at the weekend",
+          "body": [
+            {
+              "id": "a2-15.forecast.1",
+              "de": "Der Winter kommt früh: Am Samstag wird es in ganz Deutschland kälter. Im Norden gibt es Regen und starken Wind, im Süden wird es sonnig, aber kalt. In den Alpen kann es schon schneien.",
+              "en": "Winter is coming early: on Saturday it'll get colder all over Germany. In the north there'll be rain and strong wind; in the south it'll be sunny but cold. In the Alps it may already snow."
+            },
+            {
+              "id": "a2-15.forecast.2",
+              "de": "Am Sonntag wird das Wetter im Norden besser, die Sonne kommt zurück. Die Temperaturen bleiben aber niedrig: Tagsüber werden es höchstens fünf Grad.",
+              "en": "On Sunday the weather in the north will get better; the sun comes back. But temperatures stay low: during the day, five degrees at most."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-15.lesen.q1",
+          "q": "Am Samstag ist es im Norden ...",
+          "options": [
+            "sonnig.",
+            "regnerisch und windig.",
+            "verschneit."
+          ],
+          "answer": 1,
+          "why": "Im Norden gibt es Regen und starken Wind. The sun is in the south."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.lesen.q2",
+          "q": "Wo kann es schneien?",
+          "options": [
+            "im Norden",
+            "in den Alpen",
+            "in Berlin"
+          ],
+          "answer": 1,
+          "why": "In den Alpen kann es schon schneien."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.lesen.q3",
+          "q": "Am Sonntag ...",
+          "options": [
+            "wird es wärmer.",
+            "scheint im Norden die Sonne.",
+            "regnet es überall."
+          ],
+          "answer": 1,
+          "why": "die Sonne kommt zurück. But the temperatures stay low, so it doesn't get warmer."
+        }
+      ]
+    },
+    {
+      "id": "a2-15.s.schreiben",
+      "type": "yourTurn",
+      "title": "A Diwali invitation",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Invite Herr Öztürk to your Diwali party with a card (20 to 30 words).",
+      "points": [
+        "Say what you will celebrate and when.",
+        "Explain in one sentence what Diwali is.",
+        "Ask him to bring something."
+      ],
+      "words": [
+        "Lieber Herr Öztürk,",
+        "am Samstag werde ich ... feiern.",
+        "Das ist ...",
+        "Können Sie vielleicht ... mitbringen?",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "card",
+          "who": "priya",
+          "heading": "Einladung zu Diwali",
+          "headingEn": "An invitation to Diwali",
+          "greeting": {
+            "id": "a2-15.card.greeting",
+            "de": "Lieber Herr Öztürk,",
+            "en": "Dear Herr Öztürk,"
+          },
+          "body": [
+            {
+              "id": "a2-15.invite.1",
+              "de": "am Samstag werde ich Diwali feiern. Das ist das indische Lichterfest. Ich lade Sie herzlich ein!",
+              "en": "on Saturday I'm going to celebrate Diwali. It's the Indian festival of lights. You're warmly invited!"
+            },
+            {
+              "id": "a2-15.invite.2",
+              "de": "Können Sie vielleicht etwas Süßes mitbringen?",
+              "en": "Could you perhaps bring something sweet?"
+            }
+          ],
+          "closing": {
+            "id": "a2-15.card.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya"
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 1: three points, one or two sentences each. Herr Öztürk says du to Priya, but she still says Sie to him: an older shopkeeper, and she's polite."
+    },
+    {
+      "id": "a2-15.s.sprechen",
+      "type": "yourTurn",
+      "title": "Plans",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Exam style: talk for about a minute about your plans. Then say one thing that's changing in your life right now, with werden.",
+      "points": [
+        "Nächstes Wochenende?",
+        "Nächster Urlaub?",
+        "Beruf in fünf Jahren?",
+        "Was wirst du nie machen?",
+        "What's changing? Es wird ... / Mein Deutsch wird ..."
+      ],
+      "words": [
+        "Nächstes Wochenende werde ich ...",
+        "In fünf Jahren möchte ich ... werden.",
+        "Ich werde nie ...",
+        "Mein Deutsch wird besser."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Nächstes Wochenende werde ich Diwali feiern, mit allen Nachbarn.",
+            "en": "Next weekend I'm going to celebrate Diwali, with all the neighbours."
+          },
+          {
+            "de": "Im Sommer fahre ich nach Pune und besuche meine Familie.",
+            "en": "In summer I'm going to Pune to visit my family."
+          },
+          {
+            "de": "In fünf Jahren möchte ich Teamleiterin werden, wie Stefan.",
+            "en": "In five years I'd like to become a team lead, like Stefan."
+          },
+          {
+            "de": "Ich werde nie im November grillen. Es ist zu kalt!",
+            "en": "I will never have a barbecue in November. It's too cold!"
+          },
+          {
+            "de": "Und mein Deutsch wird jeden Tag besser.",
+            "en": "And my German is getting better every day."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: mix werden with the present. With a time word, the present is enough: Im Sommer fahre ich nach Pune."
+    },
+    {
+      "id": "a2-15.s.bild",
+      "type": "yourTurn",
+      "title": "A November evening",
+      "skill": "bild",
+      "task": "Describe the photo. Use werden at least three times: say what's changing (es wird dunkel, die Straße wird nass), then guess what will happen next.",
+      "points": [
+        "What can you see, and where? Links, rechts, im Hintergrund.",
+        "What's the weather like? Es regnet, es ist nass ...",
+        "Three sentences with werden: Es wird ..., Die Frau wird ..."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Es ist Abend, und es regnet.",
+        "Es wird dunkel.",
+        "Die Frau wird gleich ...",
+        "Ich glaube, morgen wird es ..."
+      ],
+      "picture": {
+        "id": "rainy-tram-stop",
+        "spots": [
+          {
+            "id": "rain-regenschirm",
+            "x": 27,
+            "y": 55,
+            "article": "der",
+            "de": "Regenschirm",
+            "en": "the umbrella"
+          },
+          {
+            "id": "rain-regenmantel",
+            "x": 25,
+            "y": 68,
+            "article": "der",
+            "de": "Regenmantel",
+            "en": "the raincoat"
+          },
+          {
+            "id": "rain-strassenbahn",
+            "x": 52,
+            "y": 46,
+            "article": "die",
+            "de": "Straßenbahn",
+            "en": "the tram"
+          },
+          {
+            "id": "rain-laterne",
+            "x": 29,
+            "y": 20,
+            "article": "die",
+            "de": "Straßenlaterne",
+            "en": "the street lamp"
+          },
+          {
+            "id": "rain-ampel",
+            "x": 29,
+            "y": 44,
+            "article": "die",
+            "de": "Ampel",
+            "en": "the traffic light"
+          },
+          {
+            "id": "rain-schild",
+            "x": 76,
+            "y": 42,
+            "article": "das",
+            "de": "Verkehrsschild",
+            "en": "the road sign"
+          },
+          {
+            "id": "rain-zebrastreifen",
+            "x": 84,
+            "y": 90,
+            "article": "der",
+            "de": "Zebrastreifen",
+            "en": "the zebra crossing"
+          },
+          {
+            "id": "rain-baum",
+            "x": 84,
+            "y": 22,
+            "article": "der",
+            "de": "Baum",
+            "en": "the tree"
+          },
+          {
+            "id": "rain-strasse",
+            "x": 55,
+            "y": 78,
+            "article": "die",
+            "de": "Straße",
+            "en": "the street"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man eine Straße in einer Stadt. Es ist Abend, und es regnet stark.",
+            "en": "In the picture you can see a street in a city. It's evening, and it's raining hard."
+          },
+          {
+            "de": "Links geht eine Frau mit einem gelben Regenschirm und einem gelben Regenmantel über die Straße.",
+            "en": "On the left, a woman with a yellow umbrella and a yellow raincoat is crossing the street."
+          },
+          {
+            "de": "In der Mitte fährt eine grüne Straßenbahn.",
+            "en": "In the middle, a green tram is going along."
+          },
+          {
+            "de": "Die Straßenlaternen sind schon an, denn es wird früh dunkel.",
+            "en": "The street lamps are already on, because it gets dark early."
+          },
+          {
+            "de": "Die Straße wird immer nasser.",
+            "en": "The street is getting wetter and wetter."
+          },
+          {
+            "de": "Ich glaube, die Frau wird gleich die Straßenbahn nehmen. Zu Hause wird sie einen Tee trinken.",
+            "en": "I think the woman will take the tram in a moment. At home she'll drink a cup of tea."
+          }
+        ]
+      },
+      "tip": "werden for change: es wird dunkel, es wird kalt. werden for the future: sie wird nach Hause fahren. The infinitive goes to the end."
+    },
+    {
+      "id": "a2-15.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-15.mistake.1",
+          "when": "Early November, the WG kitchen",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-15.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich glaube, ich bekomme krank.",
+            "en": "I think I'm getting ill."
+          },
+          "reply": {
+            "id": "a2-15.mistake.1.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Du wirst krank. Bekommen ist für Sachen.",
+            "en": "You're getting ill. Bekommen is for things."
+          },
+          "fix": "Getting ill is a change, so it's werden: Ich werde krank. With a thing, bekommen works: Ich bekomme eine Erkältung."
+        },
+        {
+          "id": "a2-15.mistake.2",
+          "when": "The next day, the office",
+          "setup": "Priya tells Stefan about a client.",
+          "said": {
+            "id": "a2-15.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich will den Kunden morgen anrufen.",
+            "en": "I want to call the client tomorrow."
+          },
+          "reply": {
+            "id": "a2-15.mistake.2.reply",
+            "who": "stefan",
+            "mood": "neutral",
+            "de": "Du willst? Oder du wirst? Bitte ruf ihn wirklich an!",
+            "en": "You want to? Or you will? Please really call him!"
+          },
+          "fix": "German will means want. For the future, say Ich werde ihn morgen anrufen, or simply Ich rufe ihn morgen an."
+        },
+        {
+          "id": "a2-15.mistake.3",
+          "when": "The Späti",
+          "setup": "Priya asks about Herr Öztürk's son.",
+          "said": {
+            "id": "a2-15.mistake.3.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Ihr Sohn wird ein Arzt?",
+            "en": "Your son is going to be a doctor?"
+          },
+          "reply": {
+            "id": "a2-15.mistake.3.reply",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Arzt, Chefin. Ohne ein. Aber ein guter Arzt, das ja!",
+            "en": "Arzt, boss. Without ein. But a good doctor, yes!"
+          },
+          "fix": "Jobs after werden and sein take no article: Er wird Arzt. Add one only with an adjective: Er wird ein guter Arzt."
+        },
+        {
+          "id": "a2-15.mistake.4",
+          "when": "A week later, the stairs",
+          "setup": "Priya talks about the weather with Frau Schulz.",
+          "said": {
+            "id": "a2-15.mistake.4.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Es hat sehr kalt geworden.",
+            "en": "It has got very cold."
+          },
+          "reply": {
+            "id": "a2-15.mistake.4.reply",
+            "who": "schulz",
+            "mood": "happy",
+            "de": "Es ist sehr kalt geworden, ja. Ziehen Sie sich warm an!",
+            "en": "It has got very cold, yes. Wrap up warm!"
+          },
+          "fix": "werden is a change, so the Perfekt takes sein: Es ist kalt geworden."
+        }
+      ]
+    },
+    {
+      "id": "a2-15.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "The English word weird is a long-lost cousin of werden. In Old English, weorþan meant to become, to happen, and wyrd was what happens to you: your fate. That's why the three witches in Shakespeare's Macbeth are called the Weird Sisters: they are the sisters of fate, not just strange ladies. German kept the verb, English kept the fate."
+    },
+    {
+      "id": "a2-15.s.quiz",
+      "type": "quiz",
+      "title": "Check werden",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-15.q1",
+          "q": "Fill both gaps: Im November ___ es früh dunkel, und du ___ jeden Tag müder.",
+          "accept": [
+            "wird wirst",
+            "wird, wirst"
+          ],
+          "why": "wird, wirst",
+          "explain": "es takes wird, and du takes wirst, with no d in the middle."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-15.q2",
+          "q": "Put into the Perfekt: Es wird kalt.",
+          "accept": [
+            "Es ist kalt geworden."
+          ],
+          "why": "Es ist kalt geworden.",
+          "explain": "A change of state takes sein, and the participle is geworden."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-15.q3",
+          "q": "Correct the mistake: Ich glaube, ich bekomme krank.",
+          "accept": [
+            "Ich glaube, ich werde krank."
+          ],
+          "why": "Ich glaube, ich werde krank.",
+          "explain": "Getting ill is a change, so werden. bekommen means to receive."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-15.q4",
+          "q": "Put into the future with werden: Ich lade alle Nachbarn ein.",
+          "accept": [
+            "Ich werde alle Nachbarn einladen."
+          ],
+          "why": "Ich werde alle Nachbarn einladen.",
+          "explain": "werden in slot 2, the infinitive at the end, and the separable verb stays in one piece."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-15.q5",
+          "q": "Join with dass: Ich hoffe. Es wird am Samstag nicht regnen.",
+          "accept": [
+            "Ich hoffe, dass es am Samstag nicht regnen wird."
+          ],
+          "why": "Ich hoffe, dass es am Samstag nicht regnen wird.",
+          "explain": "In a dass clause the conjugated verb, wird, goes to the very end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.q6",
+          "q": "Which job? Das Essen wird um acht Uhr serviert.",
+          "options": [
+            "become",
+            "future",
+            "passive"
+          ],
+          "answer": 2,
+          "why": "passive",
+          "explain": "The last word is a past participle, serviert.",
+          "whyNot": [
+            "serviert isn't an adjective.",
+            "serviert isn't an infinitive.",
+            ""
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-15.q7",
+          "q": "In German: My brother wants to become a doctor.",
+          "accept": [
+            "Mein Bruder will Arzt werden."
+          ],
+          "why": "Mein Bruder will Arzt werden.",
+          "explain": "will means wants, and a job after werden takes no article."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-15.q8",
+          "q": "Which sentence is a promise for later?",
+          "options": [
+            "Ich werde dich anrufen.",
+            "Ich will dich anrufen.",
+            "Ich bekomme dich anrufen."
+          ],
+          "answer": 0,
+          "why": "Ich werde dich anrufen.",
+          "explain": "werden makes the future clear and definite.",
+          "whyNot": [
+            "",
+            "I want to call you: a wish, not a promise.",
+            "bekommen means to receive."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Start with three sentences and say them out loud until they're automatic: Es wird kalt. Ich werde krank. Ich werde dich anrufen. That's job 1 twice and job 2 once, and it covers most of daily life.",
+      "revisit": "a2-15.s.forms"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1? Learn the forms, especially du wirst and er wird. Missed 2? ist geworden. Missed 3, 7 or 8? Look at the false friends: bekommen and will. Missed 4 or 5? The slot table in Job 2. Missed 6? Look at the last word.",
+      "revisit": "a2-15.s.jobs"
+    },
+    {
+      "min": 7,
+      "text": "Brilliant. werden is one of the most frequent verbs in German, and you've got all three jobs under control."
+    }
+  ],
+  "task": {
+    "text": "This week, notice one change around you every day and say it in German: Es wird dunkel. Die Blätter werden gelb. Mein Tee wird kalt. Then tell a friend, or record a voice note, about one plan for next weekend with werden.",
+    "checklist": [
+      "Five changes noticed, one a day, with werden",
+      "One plan with werden + infinitive",
+      "One promise: Ich werde ..., versprochen!"
+    ]
+  }
+}

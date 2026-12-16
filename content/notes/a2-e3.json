@@ -1,0 +1,36 @@
+{
+  "key": "a2-e3",
+  "lessonId": "a2-e3",
+  "title": "At the doctor's: four symptom patterns",
+  "topic": "Phrases",
+  "tags": [
+    "Arzt",
+    "Symptome",
+    "tut weh",
+    "Mir ist",
+    "Krankschreibung",
+    "116 117",
+    "exam writing"
+  ],
+  "rule": "Ich habe + noun. Ich habe ...schmerzen. Body part + tut / tun weh. Mir ist + adjective. Add seit for how long.",
+  "body": "| Pattern | Example |\n| --- | --- |\n| *Ich habe* + noun | Ich habe **Fieber** / **Husten** / eine **Erkältung**. |\n| *Ich habe* + ...schmerzen | Ich habe **Kopfschmerzen** / **Halsschmerzen**. |\n| body part + *tut / tun weh* | Mein Hals **tut** weh. Meine Ohren **tun** weh. |\n| *mir ist* + adjective | **Mir ist** schlecht / schwindlig / kalt. |\n\n- **At the reception**: *Ich habe um ... einen Termin. Ich bin zum ersten Mal hier.*\n- **Sick note**: *Die Ärztin hat mich bis Freitag **krankgeschrieben**.* Tell your employer yourself, on the first day.\n- **116 117**: on-call doctor when the practice is closed. **112**: life-threatening emergencies.\n\n**For the exam** (A2 Schreiben, Teil 2)\n\n- An **email** of **30 to 40 words** calling in sick: what you have, how long, who takes over.",
+  "examples": [
+    {
+      "german": "Ich bin erkältet, und mein Hals tut weh.",
+      "english": "I've got a cold, and my throat hurts."
+    },
+    {
+      "german": "Ich habe seit Montag Fieber.",
+      "english": "I've had a temperature since Monday."
+    },
+    {
+      "german": "Mir ist ein bisschen schwindlig.",
+      "english": "I feel a bit dizzy."
+    },
+    {
+      "german": "Die Ärztin hat mich bis Freitag krankgeschrieben.",
+      "english": "The doctor signed me off sick until Friday."
+    }
+  ],
+  "exceptions": "Not Ich habe kalt: say Ich bin erkältet (a cold) or Mir ist kalt (I feel cold). Krankenkasse is your insurance, Krankenhaus is the hospital. A Klinik is a hospital, not your doctor's Praxis."
+}

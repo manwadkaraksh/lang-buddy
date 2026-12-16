@@ -1,0 +1,1395 @@
+{
+  "id": "a2-16",
+  "number": "16",
+  "module": "a2-m4",
+  "title": "Can you tell me whether ...?",
+  "goal": "Ask polite questions on the phone and at the counter (Können Sie mir sagen, ob ...? Wissen Sie, wann ...?) and say what you don't know (Ich weiß nicht, ob ...).",
+  "minutes": 30,
+  "story": {
+    "previously": "It got dark at half past four, and Priya got ill.",
+    "teaser": "Three days before Diwali."
+  },
+  "words": [
+    {
+      "id": "w.ob",
+      "de": "ob",
+      "en": "whether (verb at the end)",
+      "pos": "other"
+    },
+    {
+      "id": "w.patient",
+      "de": "Patient",
+      "en": "patient",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Patienten"
+    },
+    {
+      "id": "w.hausarzt",
+      "de": "Hausarzt",
+      "en": "family doctor, GP",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Hausärzte"
+    },
+    {
+      "id": "w.krankenkasse",
+      "de": "Krankenkasse",
+      "en": "health insurance company",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Krankenkassen"
+    },
+    {
+      "id": "w.versichert",
+      "de": "versichert",
+      "en": "insured",
+      "pos": "adj"
+    },
+    {
+      "id": "w.gesundheitskarte",
+      "de": "Gesundheitskarte",
+      "en": "health insurance card",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Gesundheitskarten"
+    },
+    {
+      "id": "w.praxis",
+      "de": "Praxis",
+      "en": "doctor's practice",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Praxen"
+    },
+    {
+      "id": "w.aufnehmen",
+      "de": "aufnehmen",
+      "en": "to take on, accept (new patients)",
+      "pos": "verb",
+      "thirdPerson": "nimmt auf"
+    },
+    {
+      "id": "w.kerze",
+      "de": "Kerze",
+      "en": "candle",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kerzen"
+    },
+    {
+      "id": "w.balkon",
+      "de": "Balkon",
+      "en": "balcony",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Balkone"
+    },
+    {
+      "id": "w.erlauben",
+      "de": "erlauben",
+      "en": "to allow",
+      "pos": "verb",
+      "thirdPerson": "erlaubt"
+    },
+    {
+      "id": "w.hausordnung",
+      "de": "Hausordnung",
+      "en": "house rules",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Hausordnungen"
+    },
+    {
+      "id": "w.warteschleife",
+      "de": "Warteschleife",
+      "en": "(phone) queue, on hold",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Warteschleifen"
+    },
+    {
+      "id": "w.auf-wiederhoeren",
+      "de": "Auf Wiederhören",
+      "en": "goodbye (on the phone)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.koennen-sie-mir-sagen",
+      "de": "Können Sie mir sagen, ob ...?",
+      "en": "Can you tell me whether ...?",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-16.s.scene",
+      "type": "dialogue",
+      "title": "Two practices and a property manager",
+      "caption": "Listen first without reading. Then listen again and read along. Listen to how Priya opens each question, and where the verb goes.",
+      "moments": [
+        {
+          "id": "a2-16.scene.m1",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "Monday morning · Priya on the phone, sniffing",
+          "lines": [
+            {
+              "id": "a2-16.scene.m1.1",
+              "who": "extra",
+              "name": "Frau Berg",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Praxis Dr. Meier, Sie sprechen mit Frau Berg, guten Morgen.",
+              "en": "Dr Meier's practice, Frau Berg speaking, good morning."
+            },
+            {
+              "id": "a2-16.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Guten Morgen, mein Name ist Nair. Ich bin neu in Berlin. Können Sie mir sagen, ob Sie noch neue Patienten aufnehmen?",
+              "en": "Good morning, my name is Nair. I'm new in Berlin. Can you tell me whether you're still taking new patients?"
+            },
+            {
+              "id": "a2-16.scene.m1.3",
+              "who": "extra",
+              "name": "Frau Berg",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Tut mir leid, zurzeit nehmen wir leider keine neuen Patienten auf.",
+              "en": "I'm sorry, we're not taking any new patients at the moment."
+            },
+            {
+              "id": "a2-16.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Schade. Wissen Sie vielleicht, wo ich einen Hausarzt finden kann?",
+              "en": "What a shame. Do you know where I can find a family doctor?"
+            },
+            {
+              "id": "a2-16.scene.m1.5",
+              "who": "extra",
+              "name": "Frau Berg",
+              "look": 1,
+              "mood": "happy",
+              "de": "Fragen Sie bei Ihrer Krankenkasse, oder rufen Sie die 116 117 an. Die helfen bei der Terminsuche.",
+              "en": "Ask your health insurance, or call 116 117. They help you find appointments."
+            }
+          ],
+          "collects": [
+            "w.praxis",
+            "w.ob",
+            "w.patient",
+            "w.aufnehmen",
+            "w.hausarzt",
+            "w.krankenkasse"
+          ]
+        },
+        {
+          "id": "a2-16.scene.m2",
+          "scene": "bedroom",
+          "time": "morning",
+          "place": "The second call",
+          "lines": [
+            {
+              "id": "a2-16.scene.m2.1",
+              "who": "extra",
+              "name": "Frau Yılmaz",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Hausarztpraxis am Park, Yılmaz, guten Tag.",
+              "en": "Family practice am Park, Yılmaz speaking, hello."
+            },
+            {
+              "id": "a2-16.scene.m2.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Guten Tag. Ich möchte fragen, ob ich als neue Patientin einen Termin bekommen kann.",
+              "en": "Hello. I'd like to ask whether I can get an appointment as a new patient."
+            },
+            {
+              "id": "a2-16.scene.m2.3",
+              "who": "extra",
+              "name": "Frau Yılmaz",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Ja, das geht. Sind Sie gesetzlich versichert?",
+              "en": "Yes, that's possible. Do you have statutory health insurance?"
+            },
+            {
+              "id": "a2-16.scene.m2.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Ja. Und wissen Sie, wie lange dauert der Termin?",
+              "en": "Yes. And do you know how long does the appointment take?",
+              "mistake": true
+            },
+            {
+              "id": "a2-16.scene.m2.5",
+              "who": "extra",
+              "name": "Frau Yılmaz",
+              "look": 3,
+              "mood": "neutral",
+              "de": "Wie lange der Termin dauert? Für neue Patienten etwa zwanzig Minuten. Donnerstag um neun Uhr fünfzehn? Bringen Sie bitte Ihre Gesundheitskarte mit.",
+              "en": "How long the appointment takes? For new patients about twenty minutes. Thursday at 9:15? Please bring your health insurance card."
+            }
+          ],
+          "collects": [
+            "w.versichert",
+            "w.gesundheitskarte"
+          ]
+        },
+        {
+          "id": "a2-16.scene.m3",
+          "scene": "bedroom",
+          "time": "day",
+          "place": "Later, calling the Hausverwaltung",
+          "lines": [
+            {
+              "id": "a2-16.scene.m3.1",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Guten Tag, Frau Kowalski, hier ist Priya Nair aus der Nummer zwölf, dritter Stock. Darf ich fragen, ob wir Kerzen auf den Balkon stellen dürfen? Es ist für Diwali.",
+              "en": "Hello, Frau Kowalski, this is Priya Nair from number twelve, third floor. May I ask whether we're allowed to put candles on the balcony? It's for Diwali."
+            },
+            {
+              "id": "a2-16.scene.m3.2",
+              "who": "kowalski",
+              "mood": "neutral",
+              "de": "Offenes Feuer auf dem Balkon? Ich weiß nicht, ob die Hausordnung das erlaubt. Ich prüfe das und schreibe Ihnen. Und denken Sie an die Nachtruhe ab 22 Uhr.",
+              "en": "Open flames on the balcony? I don't know whether the house rules allow that. I'll check and write to you. And remember the quiet hours from 10 pm."
+            }
+          ],
+          "collects": [
+            "w.kerze",
+            "w.balkon",
+            "w.erlauben",
+            "w.hausordnung"
+          ]
+        },
+        {
+          "id": "a2-16.scene.m4",
+          "scene": "kitchen",
+          "time": "day",
+          "place": "In the kitchen",
+          "lines": [
+            {
+              "id": "a2-16.scene.m4.1",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Und? Dürfen wir?",
+              "en": "So? Are we allowed?"
+            },
+            {
+              "id": "a2-16.scene.m4.2",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Ich weiß nicht, wenn sie ja sagt.",
+              "en": "I don't know when she says yes.",
+              "mistake": true
+            },
+            {
+              "id": "a2-16.scene.m4.3",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Du meinst: Du weißt nicht, ob sie ja sagt. Typisch Hausverwaltung.",
+              "en": "You mean you don't know whether she'll say yes. Typical property management."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-16.s.hoeren",
+      "type": "exercise",
+      "title": "Phone calls",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Two bits of Priya's phone calls. Read the questions first, then listen. A tip: Viertel nach neun is 9:15, and Viertel vor zehn is 9:45. On the phone, people say both styles: neun Uhr fünfzehn or Viertel nach neun.",
+      "source": {
+        "kind": "listen",
+        "place": "Priya's phone",
+        "lines": [
+          {
+            "id": "a2-16.hoeren.1",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Können Sie mir sagen, ob Sie noch neue Patienten aufnehmen?",
+            "en": "Can you tell me whether you're still taking new patients?"
+          },
+          {
+            "id": "a2-16.hoeren.2",
+            "who": "extra",
+            "name": "Frau Berg",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Tut mir leid, zurzeit nehmen wir leider keine neuen Patienten auf.",
+            "en": "I'm sorry, we're not taking any new patients at the moment."
+          },
+          {
+            "id": "a2-16.hoeren.3",
+            "who": "extra",
+            "name": "Frau Yılmaz",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Für neue Patienten etwa zwanzig Minuten. Donnerstag um Viertel nach neun? Bringen Sie bitte Ihre Gesundheitskarte mit.",
+            "en": "For new patients about twenty minutes. Thursday at quarter past nine? Please bring your health insurance card."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-16.hoeren.q1",
+          "q": "Why can't Priya get an appointment at the first practice?",
+          "options": [
+            "It's closed.",
+            "They don't take new patients.",
+            "The doctor is on holiday."
+          ],
+          "answer": 1,
+          "why": "keine neuen Patienten."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.hoeren.q2",
+          "q": "When is Priya's appointment?",
+          "options": [
+            "Thursday 9:15",
+            "Thursday 9:45",
+            "Tuesday 9:15"
+          ],
+          "answer": 0,
+          "why": "Donnerstag um Viertel nach neun: 9:15."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.hoeren.q3",
+          "q": "What must she bring?",
+          "options": [
+            "her passport",
+            "her health insurance card",
+            "a referral"
+          ],
+          "answer": 1,
+          "why": "Bringen Sie bitte Ihre Gesundheitskarte mit."
+        }
+      ]
+    },
+    {
+      "id": "a2-16.s.w",
+      "type": "explore",
+      "title": "Type 1: the question word stays",
+      "intro": "An indirect question is a question wrapped inside a bigger sentence. English changes the word order too: when is he coming becomes tell me when he is coming. German goes further: the verb goes to the very end, as after dass or weil.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Direct question",
+          "Indirect question"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "Wann kommt der Techniker?",
+            "Können Sie mir sagen, wann der Techniker kommt?"
+          ],
+          [
+            "Wo finde ich einen Hausarzt?",
+            "Wissen Sie, wo ich einen Hausarzt finde?"
+          ],
+          [
+            "Wie lange dauert der Termin?",
+            "Wissen Sie, wie lange der Termin dauert?"
+          ],
+          [
+            "Welche Unterlagen brauche ich?",
+            "Ich weiß nicht, welche Unterlagen ich brauche."
+          ]
+        ]
+      },
+      "fact": "The question word (wann, wo, wie, wie lange, was, wer, warum, mit wem ...) opens the clause, and the verb closes it."
+    },
+    {
+      "id": "a2-16.s.ob",
+      "type": "explore",
+      "title": "Type 2: yes/no questions need ob",
+      "intro": "A yes/no question has no question word, so German needs a connector: ob, which means whether. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-16.ob.patienten",
+            "label": "Nehmen Sie neue Patienten auf?",
+            "de": "Können Sie mir sagen, ob Sie neue Patienten aufnehmen?",
+            "detail": "The separable verb joins up again at the end: aufnehmen.",
+            "listen": true
+          },
+          {
+            "id": "a2-16.ob.arzt",
+            "label": "Ist der Arzt heute da?",
+            "de": "Wissen Sie, ob der Arzt heute da ist?",
+            "detail": "ob, the subject, then the verb at the end.",
+            "listen": true
+          },
+          {
+            "id": "a2-16.ob.kerzen",
+            "label": "Dürfen wir Kerzen anzünden?",
+            "de": "Darf ich fragen, ob wir Kerzen anzünden dürfen?",
+            "detail": "With a modal verb, the modal goes last, after the infinitive.",
+            "listen": true
+          },
+          {
+            "id": "a2-16.ob.perfekt",
+            "label": "Ist das Paket schon angekommen?",
+            "de": "Weißt du, ob das Paket schon angekommen ist?",
+            "detail": "In the Perfekt, haben or sein goes last.",
+            "listen": true
+          },
+          {
+            "id": "a2-16.ob.stop",
+            "label": "Question mark or full stop?",
+            "de": "Ich weiß nicht, ob Frau Schulz kommt.",
+            "detail": "Only the first part decides. Wissen Sie ...? is a question, so a question mark. Ich weiß nicht ... is a statement, so a full stop.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-16.s.openers",
+      "type": "explore",
+      "title": "The openers",
+      "intro": "A direct question can sound blunt to a stranger, especially on the phone. Wrapping it in an opener makes it softer, like I was wondering ... in English. At the doctor's, the bank or the Hausverwaltung, it's the safest way to start.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Opener",
+          "Register",
+          "English"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "Können Sie mir sagen, ...?",
+            "polite, standard on the phone",
+            "Can you tell me ...?"
+          ],
+          [
+            "Wissen Sie, ...? / Weißt du, ...?",
+            "neutral",
+            "Do you know ...?"
+          ],
+          [
+            "Darf ich fragen, ...?",
+            "very polite",
+            "May I ask ...?"
+          ],
+          [
+            "Ich möchte fragen, ...",
+            "polite, good to open a call",
+            "I'd like to ask ..."
+          ],
+          [
+            "Ich weiß nicht, ...",
+            "neutral",
+            "I don't know ..."
+          ],
+          [
+            "Ich frage mich, ...",
+            "neutral",
+            "I wonder ..."
+          ]
+        ]
+      },
+      "fact": "Did you notice what Frau Yılmaz did? She repeated Priya's question with no opener: Wie lange der Termin dauert? It means: You're asking how long it takes? It buys a second to think, and you can use it too."
+    },
+    {
+      "id": "a2-16.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Wissen Sie, wie lange dauert der Termin?",
+      "goal": "Do you know how long the appointment takes? And can you tell me whether I need my card?",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-16.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Wissen Sie, wie lange dauert der Termin?",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-16.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Wissen Sie, wie lange der Termin dauert?",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "verb at the end",
+                "at": [
+                  30,
+                  135
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-16.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "..., ob Sie neue Patienten aufnehmen?",
+                "at": [
+                  30,
+                  190
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "yes/no: ob",
+                "at": [
+                  30,
+                  225
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-16.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "..., ob ich Kerzen anzünden darf.",
+                "at": [
+                  30,
+                  280
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "c",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-16.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "ob = whether · wenn = if, when",
+                "at": [
+                  30,
+                  350
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-16.think.1",
+          "ask": "Priya asked Wissen Sie, wie lange dauert der Termin? Why does Frau Yılmaz repeat it?",
+          "answer": "After the opener, the verb should go to the end: wie lange der Termin dauert.",
+          "why": "English speakers keep the direct order because it still feels like a question. In German, the opener turns it into a clause."
+        },
+        {
+          "kind": "try",
+          "id": "a2-16.think.2",
+          "prompt": "Do you know how long the appointment takes?",
+          "options": [
+            "Wissen Sie, wie lange der Termin dauert?",
+            "Wissen Sie, wie lange dauert der Termin?",
+            "Wissen Sie, wie lange dass der Termin dauert?"
+          ],
+          "answer": 0,
+          "explain": "The question word opens the clause, and the verb closes it.",
+          "whyNot": [
+            "",
+            "That's Priya's mistake: dauert must go to the end.",
+            "The question word is already the connector. No dass."
+          ],
+          "build": "Wissen Sie, wie lange der Termin **dauert**?"
+        },
+        {
+          "kind": "try",
+          "id": "a2-16.think.3",
+          "prompt": "Can you tell me whether you take new patients?",
+          "options": [
+            "Können Sie mir sagen, ob Sie neue Patienten aufnehmen?",
+            "Können Sie mir sagen, Sie nehmen neue Patienten auf?",
+            "Können Sie mir sagen, ob nehmen Sie neue Patienten auf?"
+          ],
+          "answer": 0,
+          "explain": "A yes/no question needs ob. The verb goes last, and auf joins nehmen again.",
+          "whyNot": [
+            "",
+            "A yes/no question needs ob to hold it together.",
+            "After ob, the verb goes to the end."
+          ],
+          "build": "Können Sie mir sagen, **ob** Sie neue Patienten **aufnehmen**?"
+        },
+        {
+          "kind": "try",
+          "id": "a2-16.think.4",
+          "prompt": "I'd like to ask whether I may light candles:",
+          "options": [
+            "Ich möchte fragen, ob ich Kerzen anzünden darf.",
+            "Ich möchte fragen, ob ich darf Kerzen anzünden.",
+            "Ich möchte fragen, ob darf ich Kerzen anzünden?"
+          ],
+          "answer": 0,
+          "explain": "The modal darf goes to the very end, after the infinitive. Ich möchte fragen is a statement, so a full stop.",
+          "whyNot": [
+            "",
+            "darf must go to the end.",
+            "After ob, the verb goes last, and the sentence is a statement."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-16.think.5",
+          "prompt": "I don't know ___ she'll say yes.",
+          "options": [
+            "ob",
+            "wenn",
+            "dass"
+          ],
+          "answer": 0,
+          "explain": "You could say whether, so it's ob. Test: add oder nicht. Ich weiß nicht, ob sie ja sagt oder nicht.",
+          "whyNot": [
+            "",
+            "wenn is if as a condition, or when: Wenn sie ja sagt, kaufen wir Kerzen.",
+            "dass is a fact you know: Ich weiß, dass sie ja sagt."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-16.think.6",
+          "ask": "So what should Priya have told Jonas?",
+          "answer": "Ich weiß nicht, ob sie ja sagt.",
+          "why": "English if is two German words. For whether, it's ob."
+        }
+      ],
+      "finish": {
+        "de": "Wissen Sie, wie lange der Termin dauert?",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-16.s.practice",
+      "type": "practice",
+      "title": "Indirect questions",
+      "rule": "Opener, comma, connector (ob or the question word), subject, verb at the end. A question mark only if the opener is a question.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-16.prac.q1",
+          "q": "Make it indirect, starting with Können Sie mir sagen: Nehmen Sie neue Patienten auf?",
+          "accept": [
+            "Können Sie mir sagen, ob Sie neue Patienten aufnehmen?"
+          ],
+          "why": "Können Sie mir sagen, ob Sie neue Patienten aufnehmen? A yes/no question needs ob."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-16.prac.q2",
+          "q": "Make it indirect, starting with Wissen Sie: Wann ist die Praxis offen?",
+          "accept": [
+            "Wissen Sie, wann die Praxis offen ist?"
+          ],
+          "why": "Wissen Sie, wann die Praxis offen ist? wann is the connector, and ist moves to the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.prac.q3",
+          "q": "Ich weiß nicht, ___ Jonas heute Abend kommt.",
+          "options": [
+            "ob",
+            "wenn",
+            "dass"
+          ],
+          "answer": 0,
+          "why": "whether Jonas is coming, or not: ob.",
+          "whyNot": [
+            "",
+            "wenn is a condition: Wenn Jonas kommt, kochen wir.",
+            "dass would mean you know a fact, but you don't know."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.prac.q4",
+          "q": "___ du Zeit hast, komm vorbei!",
+          "options": [
+            "Wenn",
+            "Ob",
+            "Dass"
+          ],
+          "answer": 0,
+          "why": "A condition: if you have time. That's wenn.",
+          "whyNot": [
+            "",
+            "You can't say whether you have time, come round.",
+            "dass doesn't make a condition."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-16.prac.q5",
+          "q": "Make it indirect, starting with Ich möchte fragen: Darf ich Kerzen anzünden?",
+          "accept": [
+            "Ich möchte fragen, ob ich Kerzen anzünden darf."
+          ],
+          "why": "Ich möchte fragen, ob ich Kerzen anzünden darf. The modal goes last, and it's a full stop."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.prac.q6",
+          "q": "Ich frage mich, ob das erlaubt ist ___",
+          "options": [
+            ".",
+            "?"
+          ],
+          "answer": 0,
+          "why": "Ich frage mich is a statement, so the whole sentence ends with a full stop.",
+          "whyNot": [
+            "",
+            "The opener isn't a question, so no question mark."
+          ]
+        },
+        {
+          "kind": "order",
+          "id": "a2-16.prac.q7",
+          "q": "Put in order: Do you know where the bus stop is?",
+          "tokens": [
+            "die Haltestelle",
+            "Weißt du,",
+            "ist?",
+            "wo"
+          ],
+          "answer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "why": "Weißt du, wo die Haltestelle ist?"
+        }
+      ]
+    },
+    {
+      "id": "a2-16.s.cards",
+      "type": "flipCards",
+      "title": "On the phone",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-16.card.1",
+          "de": "Guten Tag, mein Name ist Nair. Ich rufe an, weil ...",
+          "back": "Introduce yourself and say why you're calling."
+        },
+        {
+          "id": "a2-16.card.2",
+          "de": "Können Sie mir sagen, ob ...?",
+          "back": "Ask politely.",
+          "wordId": "w.koennen-sie-mir-sagen"
+        },
+        {
+          "id": "a2-16.card.3",
+          "de": "Entschuldigung, können Sie das bitte wiederholen?",
+          "back": "Ask them to repeat."
+        },
+        {
+          "id": "a2-16.card.4",
+          "de": "Ich buchstabiere: N wie Nordpol, A wie Anton ...",
+          "back": "Spell your name. Germans use a word for each letter."
+        },
+        {
+          "id": "a2-16.card.5",
+          "de": "Also Donnerstag um 9:15 Uhr. Habe ich das richtig verstanden?",
+          "back": "Confirm."
+        },
+        {
+          "id": "a2-16.card.6",
+          "de": "Vielen Dank, auf Wiederhören!",
+          "back": "End the call.",
+          "wordId": "w.auf-wiederhoeren"
+        }
+      ]
+    },
+    {
+      "id": "a2-16.s.lesen",
+      "type": "exercise",
+      "title": "The practice FAQ",
+      "skill": "lesen",
+      "part": "Teil 2",
+      "intro": "The FAQ page of the practice where Priya got her appointment. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Hausarztpraxis am Park: Häufige Fragen",
+          "headingEn": "Family practice am Park: frequently asked questions",
+          "body": [
+            {
+              "id": "a2-16.faq.1",
+              "de": "Nehmen Sie neue Patienten auf? Ja, aber nur aus Kreuzberg und Neukölln.",
+              "en": "Do you take new patients? Yes, but only from Kreuzberg and Neukölln."
+            },
+            {
+              "id": "a2-16.faq.2",
+              "de": "Wie bekomme ich einen Termin? Online oder telefonisch, Montag bis Freitag von 8 bis 12 Uhr.",
+              "en": "How do I get an appointment? Online or by phone, Monday to Friday 8 am to 12 noon."
+            },
+            {
+              "id": "a2-16.faq.3",
+              "de": "Was muss ich mitbringen? Ihre Gesundheitskarte und, wenn vorhanden, Ihre letzten Befunde.",
+              "en": "What do I have to bring? Your health insurance card and, if you have them, your latest test results."
+            },
+            {
+              "id": "a2-16.faq.4",
+              "de": "Gibt es eine offene Sprechstunde? Ja, montags und donnerstags von 8 bis 10 Uhr, ohne Termin.",
+              "en": "Is there an open surgery? Yes, Mondays and Thursdays 8 to 10 am, without an appointment."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-16.lesen.q1",
+          "q": "Priya wants to call for an appointment. When?",
+          "options": [
+            "any time",
+            "weekday mornings",
+            "afternoons"
+          ],
+          "answer": 1,
+          "why": "telefonisch, Montag bis Freitag von 8 bis 12 Uhr."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.lesen.q2",
+          "q": "She wants to come without an appointment. When?",
+          "options": [
+            "Monday 8–10",
+            "Tuesday 8–10",
+            "Friday afternoon"
+          ],
+          "answer": 0,
+          "why": "offene Sprechstunde: montags und donnerstags von 8 bis 10 Uhr."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.lesen.q3",
+          "q": "What should she bring?",
+          "options": [
+            "only her passport",
+            "her card, and earlier results if she has them",
+            "cash"
+          ],
+          "answer": 1,
+          "why": "Ihre Gesundheitskarte und, wenn vorhanden, Ihre letzten Befunde. Befunde are test results."
+        }
+      ]
+    },
+    {
+      "id": "a2-16.s.schreiben",
+      "type": "yourTurn",
+      "title": "An enquiry",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "You want to join a yoga course at the Volkshochschule. Write an email (30 to 40 words), with at least two indirect questions.",
+      "points": [
+        "Ask whether there are still places.",
+        "Ask when and where the course takes place.",
+        "Ask how much it costs."
+      ],
+      "words": [
+        "Sehr geehrte Damen und Herren,",
+        "ich interessiere mich für ...",
+        "Können Sie mir sagen, ob ...?",
+        "Ich möchte auch fragen, wann ...",
+        "Mit freundlichen Grüßen"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "who": "priya",
+          "from": "Priya Nair",
+          "to": "Volkshochschule Friedrichshain-Kreuzberg",
+          "subject": "Yogakurs",
+          "subjectEn": "Yoga course",
+          "greeting": {
+            "id": "a2-16.mail.greeting",
+            "de": "Sehr geehrte Damen und Herren,",
+            "en": "Dear Sir or Madam,"
+          },
+          "body": [
+            {
+              "id": "a2-16.mail.1",
+              "de": "ich interessiere mich für Ihren Yogakurs. Können Sie mir sagen, ob es noch freie Plätze gibt?",
+              "en": "I'm interested in your yoga course. Can you tell me whether there are still places?"
+            },
+            {
+              "id": "a2-16.mail.2",
+              "de": "Ich möchte auch fragen, wann und wo der Kurs stattfindet und wie viel er kostet.",
+              "en": "I'd also like to ask when and where the course takes place and how much it costs."
+            }
+          ],
+          "closing": {
+            "id": "a2-16.mail.closing",
+            "de": "Mit freundlichen Grüßen",
+            "en": "Kind regards"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 2: indirect questions make a formal email polite. Check each one: comma, connector, verb at the end. After Ich möchte fragen, use a full stop."
+    },
+    {
+      "id": "a2-16.s.sprechen",
+      "type": "yourTurn",
+      "title": "Polite questions",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Exam style: four cards. Ask your partner a question with each word, using Weißt du, ob ...? or Weißt du, wann / wo ...? Then turn four direct questions into polite ones.",
+      "points": [
+        "Arzt?",
+        "Supermarkt?",
+        "Wochenende?",
+        "Bus?",
+        "Make polite: Wann fährt der Bus? Ist das Museum heute offen? Wo ist die Toilette? Kostet das extra?"
+      ],
+      "words": [
+        "Weißt du, ob ...?",
+        "Weißt du, wann ...?",
+        "Können Sie mir sagen, wo ...?",
+        "Wissen Sie, ob ...?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Weißt du, ob dein Arzt neue Patienten aufnimmt?",
+            "en": "Do you know whether your doctor takes new patients?"
+          },
+          {
+            "de": "Weißt du, wann der Supermarkt am Sonntag offen hat?",
+            "en": "Do you know when the supermarket is open on Sunday?"
+          },
+          {
+            "de": "Können Sie mir sagen, wann der Bus fährt?",
+            "en": "Can you tell me when the bus leaves?"
+          },
+          {
+            "de": "Wissen Sie, ob das Museum heute offen ist?",
+            "en": "Do you know whether the museum is open today?"
+          },
+          {
+            "de": "Entschuldigung, können Sie mir sagen, wo die Toilette ist?",
+            "en": "Excuse me, can you tell me where the toilet is?"
+          },
+          {
+            "de": "Darf ich fragen, ob das extra kostet?",
+            "en": "May I ask whether that costs extra?"
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 1: with your partner, Weißt du ...? is perfect. With strangers, offices and practices, Können Sie mir sagen ...?"
+    },
+    {
+      "id": "a2-16.s.bild",
+      "type": "yourTurn",
+      "title": "In front of the practice",
+      "skill": "bild",
+      "task": "Describe the photo. Then imagine: you're standing at this door, it's locked, and there's a note you can't read well. Say two things you don't know (Ich weiß nicht, ob ... / Ich frage mich, wann ...), then ask two polite questions on the phone.",
+      "points": [
+        "What can you see, and where? Links, rechts, neben der Tür.",
+        "Two things you don't know: Ich weiß nicht, ob ... Ich frage mich, wann ...",
+        "Two questions on the phone: Können Sie mir sagen, ...? Wissen Sie, ...?"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "neben der Tür",
+        "über der Tür",
+        "Ich weiß nicht, ob ...",
+        "Ich frage mich, wann ...",
+        "Können Sie mir sagen, ob ...?"
+      ],
+      "picture": {
+        "id": "practice-entrance",
+        "spots": [
+          {
+            "id": "praxis-tuer",
+            "x": 60,
+            "y": 72,
+            "article": "die",
+            "de": "Tür",
+            "en": "the door"
+          },
+          {
+            "id": "praxis-zettel",
+            "x": 60,
+            "y": 40,
+            "article": "der",
+            "de": "Zettel",
+            "en": "the note"
+          },
+          {
+            "id": "praxis-briefkasten",
+            "x": 65,
+            "y": 56,
+            "article": "der",
+            "de": "Briefkasten",
+            "en": "the letterbox"
+          },
+          {
+            "id": "praxis-rollladen",
+            "x": 90,
+            "y": 42,
+            "article": "der",
+            "de": "Rollladen",
+            "en": "the shutter"
+          },
+          {
+            "id": "praxis-tuergriff",
+            "x": 49,
+            "y": 57,
+            "article": "der",
+            "de": "Türgriff",
+            "en": "the door handle"
+          },
+          {
+            "id": "praxis-lampe",
+            "x": 50,
+            "y": 17,
+            "article": "die",
+            "de": "Lampe",
+            "en": "the lamp"
+          },
+          {
+            "id": "praxis-bank",
+            "x": 90,
+            "y": 72,
+            "article": "die",
+            "de": "Bank",
+            "en": "the bench"
+          },
+          {
+            "id": "praxis-fussmatte",
+            "x": 52,
+            "y": 84,
+            "article": "die",
+            "de": "Fußmatte",
+            "en": "the doormat"
+          },
+          {
+            "id": "praxis-blumen",
+            "x": 18,
+            "y": 87,
+            "article": "die",
+            "de": "Blumen",
+            "en": "the flowers"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man den Eingang einer kleinen Praxis.",
+            "en": "In the picture you can see the entrance of a small practice."
+          },
+          {
+            "de": "In der Mitte ist eine rote Tür, und davor liegt eine Fußmatte.",
+            "en": "In the middle there's a red door, and a doormat lies in front of it."
+          },
+          {
+            "de": "Neben der Tür hängen Briefkästen, und rechts steht eine Bank.",
+            "en": "Letterboxes hang next to the door, and on the right there's a bench."
+          },
+          {
+            "de": "Die Tür ist zu. Ich weiß nicht, ob die Praxis heute offen ist.",
+            "en": "The door is shut. I don't know whether the practice is open today."
+          },
+          {
+            "de": "An der Tür hängt ein Zettel. Ich frage mich, was da steht.",
+            "en": "There's a note on the door. I wonder what it says."
+          },
+          {
+            "de": "Am Telefon frage ich: Können Sie mir sagen, wann die Sprechstunde beginnt?",
+            "en": "On the phone I ask: can you tell me when surgery hours start?"
+          },
+          {
+            "de": "Und: Wissen Sie, ob ich ohne Termin kommen kann?",
+            "en": "And: do you know whether I can come without an appointment?"
+          }
+        ]
+      },
+      "tip": "After every opener, the verb goes to the end: ob die Praxis offen ist, was da steht, wann die Sprechstunde beginnt."
+    },
+    {
+      "id": "a2-16.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-16.mistake.1",
+          "when": "Monday, the second call",
+          "setup": "Did you spot Priya's first slip?",
+          "said": {
+            "id": "a2-16.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Wissen Sie, wie lange dauert der Termin?",
+            "en": "Do you know how long does the appointment take?"
+          },
+          "reply": {
+            "id": "a2-16.mistake.1.reply",
+            "who": "extra",
+            "name": "Frau Yılmaz",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Wie lange der Termin dauert? Etwa zwanzig Minuten.",
+            "en": "How long the appointment takes? About twenty minutes."
+          },
+          "fix": "Once there's an opener, the verb goes to the end: Wissen Sie, wie lange der Termin dauert?"
+        },
+        {
+          "id": "a2-16.mistake.2",
+          "when": "Monday, the kitchen",
+          "setup": "And her second one?",
+          "said": {
+            "id": "a2-16.mistake.2.said",
+            "who": "priya",
+            "mood": "confused",
+            "de": "Ich weiß nicht, wenn sie ja sagt.",
+            "en": "I don't know when she says yes."
+          },
+          "reply": {
+            "id": "a2-16.mistake.2.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Ob sie ja sagt. Wenn ist für Bedingungen.",
+            "en": "Ob sie ja sagt. Wenn is for conditions."
+          },
+          "fix": "English if is two German words. For whether, it's ob. For a condition, it's wenn."
+        },
+        {
+          "id": "a2-16.mistake.3",
+          "when": "Tuesday, the street",
+          "setup": "Priya asks a stranger for directions.",
+          "said": {
+            "id": "a2-16.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Entschuldigung, wissen Sie, wo dass die Apotheke ist?",
+            "en": "Excuse me, do you know where the pharmacy is?"
+          },
+          "reply": {
+            "id": "a2-16.mistake.3.reply",
+            "who": "extra",
+            "name": "Passer-by",
+            "look": 0,
+            "mood": "happy",
+            "de": "Wo die Apotheke ist? Gleich da vorne, links.",
+            "en": "Where the pharmacy is? Just up there, on the left."
+          },
+          "fix": "The question word is already the connector, so no dass after it: Wissen Sie, wo die Apotheke ist?"
+        }
+      ]
+    },
+    {
+      "id": "a2-16.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "When Germans answer a work phone, they usually give their surname, not hello: Praxis Dr. Meier, Berg, or simply Yılmaz, guten Tag. Many older Germans answer their private phone with their surname too. So if you ring a stranger and hear Schulz?, you haven't got the wrong number. You've just been told exactly who you're talking to. And at the end, Germans say Auf Wiederhören, until we hear each other again, because on the phone you don't see each other."
+    },
+    {
+      "id": "a2-16.s.quiz",
+      "type": "quiz",
+      "title": "Check indirect questions",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-16.q1",
+          "q": "Make it indirect, starting with Können Sie mir sagen: Nehmen Sie neue Patienten auf?",
+          "accept": [
+            "Können Sie mir sagen, ob Sie neue Patienten aufnehmen?"
+          ],
+          "why": "Können Sie mir sagen, ob Sie neue Patienten aufnehmen?",
+          "explain": "A yes/no question needs ob, the verb goes to the end, and auf joins nehmen again."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-16.q2",
+          "q": "Make it indirect, starting with Wissen Sie: Wann ist die Praxis offen?",
+          "accept": [
+            "Wissen Sie, wann die Praxis offen ist?"
+          ],
+          "why": "Wissen Sie, wann die Praxis offen ist?",
+          "explain": "wann is the connector, and ist moves to the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.q3",
+          "q": "Ich weiß nicht, ___ Jonas heute Abend kommt.",
+          "options": [
+            "ob",
+            "wenn"
+          ],
+          "answer": 0,
+          "why": "ob",
+          "explain": "whether he's coming or not: ob.",
+          "whyNot": [
+            "",
+            "wenn is a condition."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-16.q4",
+          "q": "Correct the mistake: Wissen Sie, wie lange dauert der Termin?",
+          "accept": [
+            "Wissen Sie, wie lange der Termin dauert?"
+          ],
+          "why": "Wissen Sie, wie lange der Termin dauert?",
+          "explain": "After an opener, the verb goes last."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-16.q5",
+          "q": "Make it indirect, starting with Ich möchte fragen: Darf ich Kerzen anzünden?",
+          "accept": [
+            "Ich möchte fragen, ob ich Kerzen anzünden darf."
+          ],
+          "why": "Ich möchte fragen, ob ich Kerzen anzünden darf.",
+          "explain": "The modal darf goes to the very end, after the infinitive."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-16.q6",
+          "q": "In German: I don't know whether Frau Schulz likes spicy food.",
+          "gloss": "spicy food = scharfes Essen",
+          "accept": [
+            "Ich weiß nicht, ob Frau Schulz scharfes Essen mag."
+          ],
+          "why": "Ich weiß nicht, ob Frau Schulz scharfes Essen mag.",
+          "explain": "whether is ob, and mag goes to the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.q7",
+          "q": "Ich frage mich, ob das erlaubt ist ___",
+          "options": [
+            ".",
+            "?"
+          ],
+          "answer": 0,
+          "why": "a full stop",
+          "explain": "Ich frage mich is a statement, so the whole sentence is one.",
+          "whyNot": [
+            "",
+            "The opener isn't a question."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-16.q8",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Wissen Sie, wo die Apotheke ist?",
+            "Wissen Sie, wo dass die Apotheke ist?",
+            "Wissen Sie, wo ist die Apotheke?"
+          ],
+          "answer": 0,
+          "why": "Wissen Sie, wo die Apotheke ist?",
+          "explain": "The question word is the connector, and the verb goes last.",
+          "whyNot": [
+            "",
+            "No dass after a question word.",
+            "After the opener, ist goes to the end."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn two sentences and use them as templates, swapping in new words: Können Sie mir sagen, ob Sie heute offen haben? Wissen Sie, wann der Bus kommt? Notice the verb at the end of both.",
+      "revisit": "a2-16.s.ob"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 3 or 6? Look at ob again, and ob versus wenn. Missed 2, 4 or 8? The verb goes last. Missed 5? The modal goes after the infinitive. Missed 7? The first half decides the punctuation.",
+      "revisit": "a2-16.s.think"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for German phone calls. Go and make one."
+    }
+  ],
+  "task": {
+    "text": "This week, ask one real indirect question in German: at a pharmacy, a bakery, your gym's reception or on the phone. Können Sie mir sagen, ob ...? is enough. If someone gives you an echo question back, you'll know you've done it right.",
+    "checklist": [
+      "One real indirect question asked",
+      "One with ob, one with a question word",
+      "The verb at the end, every time"
+    ]
+  }
+}

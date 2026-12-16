@@ -19,7 +19,7 @@
       "type": "exercise",
       "title": "Short texts",
       "skill": "hoeren",
-      "part": "Hören Teil 1",
+      "part": "Teil 1",
       "intro": "Three short recordings. Read the questions first, then listen and choose a, b or c.",
       "source": {
         "kind": "listen",
@@ -94,7 +94,7 @@
       "type": "exercise",
       "title": "Flea market bargains",
       "skill": "hoeren",
-      "part": "Hören Teil 2",
+      "part": "Teil 2",
       "intro": "Jonas tells Priya what he bought at the flea market. What did each thing cost? One of the four prices is not used. Careful: a price can be mentioned and then changed.",
       "source": {
         "kind": "listen",
@@ -177,7 +177,7 @@
       "type": "exercise",
       "title": "Two short conversations",
       "skill": "hoeren",
-      "part": "Hören Teil 3",
+      "part": "Teil 3",
       "intro": "Two short conversations at home. Read the questions, then listen and choose a, b or c.",
       "source": {
         "kind": "listen",
@@ -252,7 +252,7 @@
       "type": "exercise",
       "title": "A radio interview",
       "skill": "hoeren",
-      "part": "Hören Teil 4",
+      "part": "Teil 4",
       "intro": "A radio interview about flatshares. Listen for numbers: they're often the trap. Then choose richtig or falsch.",
       "source": {
         "kind": "listen",
@@ -318,7 +318,7 @@
       "type": "exercise",
       "title": "A newspaper text",
       "skill": "lesen",
-      "part": "Lesen Teil 1",
+      "part": "Teil 1",
       "intro": "A short article from a Berlin newspaper. Read it, then choose a, b or c.",
       "source": {
         "kind": "read",
@@ -370,7 +370,7 @@
       "type": "exercise",
       "title": "A store directory",
       "skill": "lesen",
-      "part": "Lesen Teil 2",
+      "part": "Teil 2",
       "intro": "The directory at the entrance of a furniture store. EG is the ground floor, 1. OG the first floor. Where do you go? Choose a, b or c.",
       "source": {
         "kind": "written",
@@ -433,7 +433,7 @@
       "type": "exercise",
       "title": "An email from Carlos",
       "skill": "lesen",
-      "part": "Lesen Teil 3",
+      "part": "Teil 3",
       "intro": "Carlos writes to Priya. Read the email, then choose a, b or c.",
       "source": {
         "kind": "written",
@@ -506,7 +506,7 @@
       "type": "exercise",
       "title": "Ads",
       "skill": "lesen",
-      "part": "Lesen Teil 4",
+      "part": "Teil 4",
       "intro": "Which ad fits each person? One person finds nothing: choose x.",
       "source": {
         "kind": "written",
@@ -581,7 +581,7 @@
       "type": "yourTurn",
       "title": "A short message",
       "skill": "schreiben",
-      "part": "Schreiben Teil 1",
+      "part": "Teil 1",
       "task": "You want to borrow Jonas's drill on Saturday to put up shelves. Write him a message (20 to 30 words).",
       "points": [
         "Ask if you can borrow it.",
@@ -628,7 +628,7 @@
       "type": "yourTurn",
       "title": "An email",
       "skill": "schreiben",
-      "part": "Schreiben Teil 2",
+      "part": "Teil 2",
       "task": "The washing machine in your flat has been broken since Monday. Write to the Hausverwaltung (30 to 40 words).",
       "points": [
         "Describe the problem.",
@@ -692,7 +692,7 @@
       "type": "yourTurn",
       "title": "Questions about yourself",
       "skill": "sprechen",
-      "part": "Sprechen Teil 1",
+      "part": "Teil 1",
       "task": "Topic: Wohnen. Choose four cards. Ask a question with each one, then answer it about yourself. With a partner, take turns.",
       "points": [
         "Zimmer?",
@@ -739,7 +739,7 @@
       "type": "yourTurn",
       "title": "Talk about yourself",
       "skill": "sprechen",
-      "part": "Sprechen Teil 2",
+      "part": "Teil 2",
       "task": "Talk about your flat for about a minute. Use the four questions on the card as a guide.",
       "points": [
         "Wo?",
@@ -781,7 +781,7 @@
       "type": "yourTurn",
       "title": "Plan something together",
       "skill": "sprechen",
-      "part": "Sprechen Teil 3",
+      "part": "Teil 3",
       "task": "You want to go to the flea market together on Sunday. Find a time. Partner A: 9:00 sleeping in, 13:00 lunch at Frau Schulz's. Partner B: 10:00 to 12:00 badminton, 14:00 video call with Amma. Each partner looks only at their own diary.",
       "points": [
         "Suggest a time.",

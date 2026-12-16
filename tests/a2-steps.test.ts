@@ -7,6 +7,7 @@ import { LessonPlayer } from "@/components/learn/player/LessonPlayer";
 import { skillLabel, stepHint } from "@/components/learn/player/player-copy";
 import { Cast } from "@/lib/content/course-schema";
 import { allExerciseQuestions, exerciseAsQuestion, TRUE_FALSE } from "@/lib/content/exercise";
+import { getAllLessonIds, getLesson } from "@/lib/content/load";
 import { getPicture } from "@/lib/content/pictures";
 import { allQuestions } from "@/lib/content/player-reducer";
 import { Lesson } from "@/lib/content/schema";
@@ -60,6 +61,12 @@ describe("your-turn helpers", () => {
   it("labels the skill in German, with the exam part", () => {
     expect(skillLabel("lesen", "Teil 4")).toBe("Lesen · Teil 4");
     expect(skillLabel("bild")).toBe("Bild beschreiben");
+  });
+
+  it("never repeats the skill in a step's exam part, so the label never reads Lesen · Lesen Teil 2", () => {
+    const parts = getAllLessonIds("a2").flatMap((id) => (getLesson(id)?.steps ?? []).flatMap((step) => ("part" in step && step.part ? [`${id}: ${step.part}`] : [])));
+    expect(parts.length).toBeGreaterThan(0);
+    expect(parts.filter((part) => !/: Teil \d$/.test(part))).toEqual([]);
   });
 });
 

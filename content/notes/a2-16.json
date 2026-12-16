@@ -1,0 +1,35 @@
+{
+  "key": "a2-16",
+  "lessonId": "a2-16",
+  "title": "Indirect questions: ob and question words",
+  "topic": "Questions",
+  "tags": [
+    "ob",
+    "indirect question",
+    "Können Sie mir sagen",
+    "Wissen Sie",
+    "verb at the end",
+    "exam writing"
+  ],
+  "rule": "Opener, comma, then ob (yes/no) or the question word, and the verb at the end: Können Sie mir sagen, ob Sie neue Patienten aufnehmen?",
+  "body": "| Direct | Indirect |\n| --- | --- |\n| Wann **kommt** der Techniker? | Können Sie mir sagen, wann der Techniker **kommt**? |\n| **Ist** der Arzt da? | Wissen Sie, **ob** der Arzt da **ist**? |\n| **Darf** ich Kerzen anzünden? | Ich möchte fragen, **ob** ich Kerzen anzünden **darf**. |\n\n- **Openers**: *Können Sie mir sagen, ...? Wissen Sie, ...? Darf ich fragen, ...? Ich möchte fragen, ... Ich weiß nicht, ...*\n- Separable verbs join up: *ob Sie ... **aufnehmen***. A modal goes last: *ob ich ... bekommen **kann***.\n- **Question mark** only if the opener is a question.\n- **ob, wenn, dass**: *ob* = whether, *wenn* = if (a condition) or when, *dass* = that (a fact).\n\n**For the exam** (A2 Schreiben, Teil 2)\n\n- A **formal email** of **30 to 40 words**: indirect questions make your enquiry polite.\n- *Können Sie mir sagen, ob es noch freie Plätze gibt? Ich möchte auch fragen, wann der Kurs stattfindet.*",
+  "examples": [
+    {
+      "german": "Können Sie mir sagen, ob Sie noch neue Patienten aufnehmen?",
+      "english": "Can you tell me whether you're still taking new patients?"
+    },
+    {
+      "german": "Wissen Sie, wie lange der Termin dauert?",
+      "english": "Do you know how long the appointment takes?"
+    },
+    {
+      "german": "Ich weiß nicht, ob sie ja sagt.",
+      "english": "I don't know whether she'll say yes."
+    },
+    {
+      "german": "Darf ich fragen, ob wir Kerzen auf den Balkon stellen dürfen?",
+      "english": "May I ask whether we're allowed to put candles on the balcony?"
+    }
+  ],
+  "exceptions": "No dass after a question word: not wo dass er wohnt. Don't drop ob: not Können Sie mir sagen, Sie nehmen ...? English if is ob when it means whether (test: add oder nicht)."
+}

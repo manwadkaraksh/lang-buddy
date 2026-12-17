@@ -1,0 +1,35 @@
+{
+  "key": "a2-31",
+  "lessonId": "a2-31",
+  "title": "Infinitive without zu, and lassen",
+  "topic": "Verbs",
+  "tags": [
+    "lassen",
+    "Infinitiv",
+    "ohne zu",
+    "gehen",
+    "services",
+    "exam writing"
+  ],
+  "rule": "No zu after modal verbs, werden, lassen, gehen, fahren, kommen, sehen, hören and bleiben. lassen + infinitive means someone else does the job: Ich lasse mir die Haare schneiden.",
+  "body": "| Group | Example |\n| --- | --- |\n| modals, werden | Ich **muss** arbeiten. Ich **werde** anrufen. |\n| lassen | Ich **lasse** mein Fahrrad **reparieren**. |\n| gehen, kommen | Wir **gehen** tanzen. **Kommst** du mit essen? |\n| sehen, hören | Ich **höre** dein Handy **klingeln**. |\n| bleiben | **Bleib** sitzen. |\n\n- **lassen**: ich lasse, du lässt, er lässt; past *ließ*. Have done, let (*Lass uns gehen!*), leave something (*Ich lasse die Jacke hier*).\n- **Body parts**: *Ich lasse **mir die** Haare schneiden.*\n- **Perfekt**: *Ich habe mir die Haare schneiden **lassen**.* But: *Wir sind tanzen **gegangen**.*\n\n**For the exam**\n\nSchreiben Teil 1 often asks you to change an appointment: say why you can't come, ask for another time, and say what you want done (*Ich möchte mir ... schneiden lassen*).",
+  "examples": [
+    {
+      "german": "Ich lasse mir die Haare schneiden. Aber nicht zu kurz, bitte.",
+      "english": "I'm having my hair cut. But not too short, please."
+    },
+    {
+      "german": "Maya und ich gehen am Samstag tanzen.",
+      "english": "Maya and I are going dancing on Saturday."
+    },
+    {
+      "german": "Ich höre dein Handy klingeln.",
+      "english": "I can hear your phone ringing."
+    },
+    {
+      "german": "Kommst du heute Abend mit essen?",
+      "english": "Are you coming out to eat with us tonight?"
+    }
+  ],
+  "exceptions": "Ich möchte meine Haare schneiden means you'll do it yourself. To leave a place is verlassen: Ich verlasse das Büro. Lass mal! means don't worry about it."
+}

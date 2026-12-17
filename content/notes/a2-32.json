@@ -1,0 +1,35 @@
+{
+  "key": "a2-32",
+  "lessonId": "a2-32",
+  "title": "Plusquamperfekt: the past before the past",
+  "topic": "Verbs",
+  "tags": [
+    "Plusquamperfekt",
+    "past perfect",
+    "hatte",
+    "war",
+    "stories",
+    "exam writing"
+  ],
+  "rule": "hatte or war + participle, for something that had already happened before the main story moment. haben or sein as in the Perfekt: ist abgefahren becomes war abgefahren.",
+  "body": "| Perfekt | Plusquamperfekt |\n| --- | --- |\n| Ich habe gelesen. | Ich **hatte** gelesen. |\n| Der Zug ist abgefahren. | Der Zug **war** abgefahren. |\n| Der Film hat angefangen. | Der Film **hatte** angefangen. |\n| Ich bin in Köln gewesen. | Ich **war** in Köln gewesen. |\n\n- *Als ich ankam, **war** der Zug schon **abgefahren**.* (It was already gone.)\n- In a *weil* clause: *..., weil ich die Nachrichten nicht gelesen **hatte**.*\n- Partners: *schon, noch nicht, noch nie, vorher, am Abend vorher.*\n- Only when the order matters: *Gestern habe ich gekocht* needs no Plusquamperfekt.\n\n**For the exam**\n\nSchreiben Teil 2 may ask about a trip that went wrong. Tell the story in the Perfekt and use *hatte* or *war* + participle once or twice for what happened before.",
+  "examples": [
+    {
+      "german": "Die Gewerkschaft hatte den Streik erst am Abend vorher angekündigt.",
+      "english": "The union had only announced the strike the evening before."
+    },
+    {
+      "german": "Als ich am Hauptbahnhof ankam, war der Zug schon abgefahren.",
+      "english": "When I got to the main station, the train had already left."
+    },
+    {
+      "german": "Als ich endlich ankam, hatten die anderen schon den ganzen Tag gefeiert.",
+      "english": "When I finally arrived, the others had already been partying all day."
+    },
+    {
+      "german": "Ich war vorher noch nie in Köln gewesen.",
+      "english": "I had never been to Cologne before."
+    }
+  ],
+  "exceptions": "anfangen takes haben even though it sounds like movement: hatte angefangen. Modal verbs stay in the simple past: weil ich früh aufstehen musste. A Fernbus is a long-distance coach."
+}

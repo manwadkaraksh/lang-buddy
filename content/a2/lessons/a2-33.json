@@ -1,0 +1,1227 @@
+{
+  "id": "a2-33",
+  "number": "33",
+  "module": "a2-m7",
+  "title": "After that, ever since",
+  "goal": "Link events in time with nachdem (after) and seitdem (since), and pick the right tense in each half of the sentence.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya's weekend story had two layers of past.",
+    "teaser": "Moving day on the fourth floor."
+  },
+  "words": [
+    {
+      "id": "w.nachdem",
+      "de": "nachdem",
+      "en": "after (verb at the end)",
+      "pos": "other"
+    },
+    {
+      "id": "w.seitdem",
+      "de": "seitdem",
+      "en": "since; since then",
+      "pos": "other"
+    },
+    {
+      "id": "w.danach",
+      "de": "danach",
+      "en": "after that",
+      "pos": "adv"
+    },
+    {
+      "id": "w.reibekuchen",
+      "de": "Reibekuchen",
+      "en": "potato fritter (Rhineland)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Reibekuchen"
+    },
+    {
+      "id": "w.veraendern",
+      "de": "verändern",
+      "en": "to change",
+      "pos": "verb",
+      "thirdPerson": "verändert"
+    },
+    {
+      "id": "w.umziehen",
+      "de": "umziehen",
+      "en": "to move (house)",
+      "pos": "verb",
+      "thirdPerson": "zieht um"
+    },
+    {
+      "id": "w.abnehmen",
+      "de": "abnehmen",
+      "en": "to lose weight",
+      "pos": "verb",
+      "thirdPerson": "nimmt ab"
+    },
+    {
+      "id": "w.sparen",
+      "de": "sparen",
+      "en": "to save (money)",
+      "pos": "verb",
+      "thirdPerson": "spart"
+    },
+    {
+      "id": "w.entspannt",
+      "de": "entspannt",
+      "en": "relaxed",
+      "pos": "adj"
+    },
+    {
+      "id": "w.zweimal-pro-woche",
+      "de": "zweimal pro Woche",
+      "en": "twice a week",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-33.s.scene",
+      "type": "dialogue",
+      "title": "Amma wants the full report",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for nachdem (after) and seitdem (since). The second time Priya uses nachdem, she gets the tense exactly right.",
+      "moments": [
+        {
+          "id": "a2-33.scene.m1",
+          "scene": "bedroom",
+          "time": "evening",
+          "place": "Sunday evening, a week after Cologne · a video call with Amma in Pune",
+          "lines": [
+            {
+              "id": "a2-33.scene.m1.1",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Hallo, Priya! Wie war Köln? Erzähl!",
+              "en": "Hello, Priya! How was Cologne? Tell me!"
+            },
+            {
+              "id": "a2-33.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Super! Nachdem ich endlich angekommen bin, haben wir sofort gefeiert.",
+              "en": "Great! After I finally arrived, we started partying straight away.",
+              "mistake": true
+            },
+            {
+              "id": "a2-33.scene.m1.3",
+              "who": "amma",
+              "mood": "neutral",
+              "de": "Und was hast du gegessen?",
+              "en": "And what did you eat?"
+            },
+            {
+              "id": "a2-33.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Nachdem wir drei Stunden getanzt hatten, haben wir Reibekuchen gegessen. Das sind Kartoffelpuffer, ein bisschen wie Aloo Tikki.",
+              "en": "After we'd danced for three hours, we ate Reibekuchen. They're potato fritters, a bit like aloo tikki."
+            },
+            {
+              "id": "a2-33.scene.m1.5",
+              "who": "amma",
+              "mood": "confused",
+              "de": "Und mich hast du nicht angerufen! Seitdem du in Deutschland bist, hast du nie Zeit.",
+              "en": "And you didn't call me! Ever since you've been in Germany, you never have time."
+            },
+            {
+              "id": "a2-33.scene.m1.6",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Amma! Das stimmt nicht. Seit ich in Berlin wohne, rufe ich jeden Sonntag an.",
+              "en": "Amma! That's not true. Since I've lived in Berlin, I've called every Sunday."
+            }
+          ],
+          "collects": [
+            "w.nachdem",
+            "w.reibekuchen",
+            "w.seitdem"
+          ]
+        },
+        {
+          "id": "a2-33.scene.m2",
+          "scene": "bedroom",
+          "time": "evening",
+          "place": "Jonas puts his head round the door",
+          "lines": [
+            {
+              "id": "a2-33.scene.m2.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Moin, Frau Nair!",
+              "en": "Hi, Mrs Nair!"
+            },
+            {
+              "id": "a2-33.scene.m2.2",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Moin, Jonas! Isst Priya genug?",
+              "en": "Hi, Jonas! Is Priya eating enough?"
+            },
+            {
+              "id": "a2-33.scene.m2.3",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Klar. Seitdem sie hier wohnt, kocht sie jeden Freitag Dal. Und ich esse mit.",
+              "en": "Sure. Ever since she moved in, she's cooked dal every Friday. And I eat with her."
+            },
+            {
+              "id": "a2-33.scene.m2.4",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Sehr gut. Priya, nachdem du gegessen hast, schickst du mir die Fotos.",
+              "en": "Very good. Priya, after you've eaten, send me the photos."
+            },
+            {
+              "id": "a2-33.scene.m2.5",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Mach ich. Ach, und im Januar war ich bei Ute auf dem Land. Seitdem spiele ich zweimal pro Woche Badminton.",
+              "en": "Will do. Oh, and in January I was at Ute's in the countryside. Since then I've been playing badminton twice a week."
+            },
+            {
+              "id": "a2-33.scene.m2.6",
+              "who": "amma",
+              "mood": "neutral",
+              "de": "Badminton, Kochen, Karneval ... und Deutsch?",
+              "en": "Badminton, cooking, Karneval ... and German?"
+            },
+            {
+              "id": "a2-33.scene.m2.7",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Seitdem ich den Kurs bei Herrn Brandt mache, verstehe ich fast alle Durchsagen am Bahnhof.",
+              "en": "Since I've been doing Herr Brandt's course, I understand almost all the station announcements."
+            },
+            {
+              "id": "a2-33.scene.m2.8",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Meine Tochter!",
+              "en": "That's my daughter!"
+            }
+          ],
+          "collects": [
+            "w.zweimal-pro-woche"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-33.s.hoeren",
+      "type": "exercise",
+      "title": "Priya's report to Amma",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Three bits from the call. Choose a, b or c. A tip: seit and seitdem start at a point in the past that continues until now, so the main clause is usually in the present.",
+      "source": {
+        "kind": "listen",
+        "place": "The video call",
+        "lines": [
+          {
+            "id": "a2-33.hoeren.1",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Nachdem wir drei Stunden getanzt hatten, haben wir Reibekuchen gegessen. Das sind Kartoffelpuffer.",
+            "en": "After we'd danced for three hours, we ate Reibekuchen. They're potato fritters."
+          },
+          {
+            "id": "a2-33.hoeren.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Seit ich in Berlin wohne, rufe ich jeden Sonntag an.",
+            "en": "Since I've lived in Berlin, I've called every Sunday."
+          },
+          {
+            "id": "a2-33.hoeren.3",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Seitdem ich den Kurs bei Herrn Brandt mache, verstehe ich fast alle Durchsagen am Bahnhof.",
+            "en": "Since I've been doing Herr Brandt's course, I understand almost all the station announcements."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-33.hoeren.q1",
+          "q": "What did Priya eat after dancing?",
+          "options": [
+            "pretzels",
+            "potato fritters",
+            "döner"
+          ],
+          "answer": 1,
+          "why": "Reibekuchen ... Kartoffelpuffer: potato fritters."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-33.hoeren.q2",
+          "q": "How often does Priya call Amma?",
+          "options": [
+            "every day",
+            "every Sunday",
+            "once a month"
+          ],
+          "answer": 1,
+          "why": "rufe ich jeden Sonntag an."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-33.hoeren.q3",
+          "q": "Since when does Priya understand station announcements?",
+          "options": [
+            "since she started Herr Brandt's course",
+            "since the trip to Cologne",
+            "since January"
+          ],
+          "answer": 0,
+          "why": "Seitdem ich den Kurs bei Herrn Brandt mache."
+        }
+      ]
+    },
+    {
+      "id": "a2-33.s.staircase",
+      "type": "explore",
+      "title": "nachdem: the staircase",
+      "intro": "nachdem works like weil: the verb goes to the end. Its special rule is the tense: the nachdem clause happened first, so it always stands one step further back in time than the main clause.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "nachdem clause (first)",
+          "Main clause (then)",
+          "Use"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "Nachdem ich angekommen war,",
+            "haben wir gefeiert.",
+            "Plusquamperfekt + past: stories"
+          ],
+          [
+            "Nachdem wir getanzt hatten,",
+            "aßen wir Reibekuchen.",
+            "Plusquamperfekt + past: stories"
+          ],
+          [
+            "Nachdem ich gefrühstückt habe,",
+            "fahre ich ins Büro.",
+            "Perfekt + present: routines"
+          ],
+          [
+            "Nachdem du gegessen hast,",
+            "schickst du mir die Fotos.",
+            "Perfekt + present: plans"
+          ]
+        ]
+      },
+      "fact": "Verb, comma, verb: when the nachdem clause comes first, the main verb follows straight after the comma."
+    },
+    {
+      "id": "a2-33.s.seit",
+      "type": "explore",
+      "title": "seitdem: still true now",
+      "intro": "seitdem, or just seit, says something started in the past and is still true. Like the preposition seit, the main clause is usually in the present, where English says has been. Inside the seitdem clause: present if it's still going on, Perfekt for one finished event that started the change.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Sentence",
+          "Inside the seitdem clause"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "Seitdem ich in Berlin wohne, fahre ich viel Fahrrad.",
+            "still going on: present"
+          ],
+          [
+            "Seit Priya den Kurs macht, versteht sie mehr.",
+            "still going on: present"
+          ],
+          [
+            "Seitdem ich umgezogen bin, schlafe ich besser.",
+            "one finished event: Perfekt"
+          ],
+          [
+            "Im Januar war ich bei Ute. Seitdem spiele ich Badminton.",
+            "adverb: since then, verb next"
+          ]
+        ]
+      },
+      "fact": "English since also means because: Since it's raining, let's stay in. That's Da es regnet, ... Only the time meaning is seitdem."
+    },
+    {
+      "id": "a2-33.s.family",
+      "type": "explore",
+      "title": "The time-word family",
+      "intro": "Each time idea has three words: a preposition before a noun, a conjunction that sends the verb to the end, and an adverb with the verb right after it. Mixing them up is one of the most common A2 mistakes, so learn them as a set.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Idea",
+          "Preposition",
+          "Conjunction",
+          "Adverb"
+        ],
+        "deColumns": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "after",
+            "nach dem Essen",
+            "nachdem wir gegessen haben",
+            "danach"
+          ],
+          [
+            "before",
+            "vor dem Essen",
+            "bevor wir essen",
+            "vorher"
+          ],
+          [
+            "since",
+            "seit dem Umzug",
+            "seitdem ich umgezogen bin",
+            "seitdem"
+          ],
+          [
+            "while",
+            "während des Essens",
+            "während wir essen",
+            "währenddessen"
+          ]
+        ]
+      },
+      "fact": "als or nachdem? Als ich ankam, war es dunkel: at the same time. Nachdem ich angekommen war, habe ich gegessen: after it was finished."
+    },
+    {
+      "id": "a2-33.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Nachdem ich angekommen bin, haben wir",
+      "goal": "After I had arrived, we started partying straight away.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-33.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Nachdem ich angekommen bin, haben wir gefeiert.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 21,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-33.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "nachdem = one step further back",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-33.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Nachdem ich angekommen war, haben wir gefeiert.",
+                "at": [
+                  30,
+                  160
+                ],
+                "size": 21,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-33.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Nachdem ich gefrühstückt habe, fahre ich los.",
+                "at": [
+                  30,
+                  225
+                ],
+                "size": 21,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "Perfekt + present",
+                "at": [
+                  30,
+                  263
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-33.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Seitdem ich hier wohne, ...",
+                "at": [
+                  30,
+                  325
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-33.think.1",
+          "ask": "Priya said Nachdem ich angekommen bin, haben wir gefeiert. What's the problem?",
+          "answer": "Both halves are in the Perfekt. The nachdem clause happened first, so it needs one step back: angekommen war.",
+          "why": "Very common in fast speech, but in writing and in the exam, use the staircase."
+        },
+        {
+          "kind": "try",
+          "id": "a2-33.think.2",
+          "prompt": "After I had arrived, we partied:",
+          "options": [
+            "Nachdem ich angekommen war, haben wir gefeiert.",
+            "Nachdem ich angekommen bin, haben wir gefeiert.",
+            "Nachdem ich ankam, wir haben gefeiert."
+          ],
+          "answer": 0,
+          "explain": "Past story: Plusquamperfekt in the nachdem clause, then verb, comma, verb.",
+          "whyNot": [
+            "",
+            "Same tense on both sides: one step back is missing.",
+            "The main verb comes straight after the comma."
+          ],
+          "build": "Nachdem ich angekommen **war**, **haben** wir gefeiert."
+        },
+        {
+          "kind": "try",
+          "id": "a2-33.think.3",
+          "prompt": "After I've had breakfast, I go to the office (every day):",
+          "options": [
+            "Nachdem ich gefrühstückt habe, fahre ich ins Büro.",
+            "Nachdem ich frühstücke, fahre ich ins Büro.",
+            "Nachdem ich gefrühstückt hatte, fahre ich ins Büro."
+          ],
+          "answer": 0,
+          "explain": "A routine: Perfekt in the nachdem clause, present in the main clause.",
+          "whyNot": [
+            "",
+            "nachdem needs one step back from the present.",
+            "Two steps back is too far."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-33.think.4",
+          "prompt": "After the course, we go for a drink:",
+          "options": [
+            "Nach dem Kurs gehen wir etwas trinken.",
+            "Nachdem dem Kurs gehen wir etwas trinken.",
+            "Danach dem Kurs gehen wir etwas trinken."
+          ],
+          "answer": 0,
+          "explain": "Before a noun, use the preposition nach.",
+          "whyNot": [
+            "",
+            "nachdem needs a whole clause.",
+            "danach stands alone."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-33.think.5",
+          "prompt": "Since I've lived in Berlin, I've cycled a lot (still true):",
+          "options": [
+            "Seitdem ich in Berlin wohne, fahre ich viel Fahrrad.",
+            "Seitdem ich in Berlin gewohnt habe, fahre ich viel Fahrrad.",
+            "Seitdem ich in Berlin wohne, bin ich viel Fahrrad gefahren."
+          ],
+          "answer": 0,
+          "explain": "Still true: present in both halves.",
+          "whyNot": [
+            "",
+            "That sounds as if you don't live there any more.",
+            "The main clause stays in the present."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-33.think.6",
+          "ask": "So what are the two rules?",
+          "answer": "nachdem: one step back in time. seitdem: still true now, so the present.",
+          "why": "And nach before a noun, nachdem before a clause, danach on its own."
+        }
+      ],
+      "finish": {
+        "de": "Nachdem ich endlich angekommen war, haben wir sofort gefeiert.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-33.s.practice",
+      "type": "practice",
+      "title": "nachdem and seitdem",
+      "rule": "nachdem: one step back (Plusquamperfekt + past; Perfekt + present). seitdem: still true, so the main clause is in the present. nach + noun, nachdem + clause, danach alone.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-33.prac.q1",
+          "q": "Past story, schreiben: Nachdem ich die E-Mail ___, habe ich Feierabend gemacht.",
+          "accept": [
+            "geschrieben hatte"
+          ],
+          "why": "geschrieben hatte: the main clause is in the Perfekt, so one step back."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-33.prac.q2",
+          "q": "Daily routine, frühstücken: Nachdem ich ___, gehe ich zur Arbeit.",
+          "accept": [
+            "gefrühstückt habe"
+          ],
+          "why": "gefrühstückt habe: the main clause is in the present, so the Perfekt."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-33.prac.q3",
+          "q": "___ dem Kurs gehen wir etwas trinken.",
+          "options": [
+            "Nach",
+            "Nachdem",
+            "Danach"
+          ],
+          "answer": 0,
+          "why": "Before a noun: the preposition nach.",
+          "whyNot": [
+            "",
+            "nachdem needs a clause.",
+            "danach stands alone."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-33.prac.q4",
+          "q": "Wir haben gekocht. ___ haben wir einen Film gesehen.",
+          "options": [
+            "Danach",
+            "Nachdem",
+            "Nach"
+          ],
+          "answer": 0,
+          "why": "A new main clause meaning afterwards, with the verb straight after it.",
+          "whyNot": [
+            "",
+            "nachdem sends the verb to the end.",
+            "nach needs a noun."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-33.prac.q5",
+          "q": "Correct the mistake (Priya still lives in Berlin): Seitdem ich in Berlin gewohnt habe, fahre ich Fahrrad.",
+          "accept": [
+            "Seitdem ich in Berlin wohne, fahre ich Fahrrad.",
+            "Seit ich in Berlin wohne, fahre ich Fahrrad."
+          ],
+          "why": "Seitdem ich in Berlin wohne, fahre ich Fahrrad."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-33.prac.q6",
+          "q": "Join with seitdem: Priya hat einen Badmintonverein gefunden. Sie ist fitter.",
+          "accept": [
+            "Seitdem Priya einen Badmintonverein gefunden hat, ist sie fitter.",
+            "Seit Priya einen Badmintonverein gefunden hat, ist sie fitter."
+          ],
+          "why": "Seitdem Priya einen Badmintonverein gefunden hat, ist sie fitter."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-33.prac.q7",
+          "q": "In German: Since I've been learning German, I understand the announcements.",
+          "accept": [
+            "Seitdem ich Deutsch lerne, verstehe ich die Durchsagen.",
+            "Seit ich Deutsch lerne, verstehe ich die Durchsagen."
+          ],
+          "why": "Seitdem ich Deutsch lerne, verstehe ich die Durchsagen."
+        }
+      ]
+    },
+    {
+      "id": "a2-33.s.cards",
+      "type": "flipCards",
+      "title": "Life changes",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-33.card.1",
+          "de": "Seitdem ich in Berlin wohne, ...",
+          "back": "Name a turning point.",
+          "wordId": "w.seitdem"
+        },
+        {
+          "id": "a2-33.card.2",
+          "de": "Nachdem ich angekommen war, ...",
+          "back": "Tell what happened next.",
+          "wordId": "w.nachdem"
+        },
+        {
+          "id": "a2-33.card.3",
+          "de": "Zuerst ..., danach ...",
+          "back": "Put events in order.",
+          "wordId": "w.danach"
+        },
+        {
+          "id": "a2-33.card.4",
+          "de": "Früher ..., aber seit ...",
+          "back": "Compare then and now."
+        },
+        {
+          "id": "a2-33.card.5",
+          "de": "Was hat sich seitdem verändert?",
+          "back": "Ask what has changed.",
+          "wordId": "w.veraendern"
+        }
+      ]
+    },
+    {
+      "id": "a2-33.s.lesen",
+      "type": "exercise",
+      "title": "A blog post",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "Jonas writes about a year without a car. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "jonas",
+          "heading": "Ein Jahr ohne Auto",
+          "headingEn": "A year without a car",
+          "body": [
+            {
+              "id": "a2-33.blog.1",
+              "de": "Letzten März habe ich mein Auto verkauft. Nachdem ich die erste Woche nur mit dem Fahrrad gefahren war, tat mir alles weh!",
+              "en": "Last March I sold my car. After I'd only cycled for the first week, everything hurt!"
+            },
+            {
+              "id": "a2-33.blog.2",
+              "de": "Aber seitdem fahre ich jeden Tag 12 Kilometer zur Arbeit. Ich habe fünf Kilo abgenommen und spare 200 Euro im Monat.",
+              "en": "But since then I've cycled 12 kilometres to work every day. I've lost five kilos and I save 200 euros a month."
+            },
+            {
+              "id": "a2-33.blog.3",
+              "de": "Nur wenn ich meine Oma in Hamburg besuche, nehme ich den Zug. Seit ich kein Auto mehr habe, bin ich viel entspannter.",
+              "en": "Only when I visit my gran in Hamburg do I take the train. Since I haven't had a car, I've been much more relaxed."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-33.lesen.q1",
+          "q": "Was war nach der ersten Woche?",
+          "options": [
+            "Jonas war krank.",
+            "Jonas hatte Schmerzen.",
+            "Jonas kaufte ein neues Auto."
+          ],
+          "answer": 1,
+          "why": "tat mir alles weh: everything hurt."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-33.lesen.q2",
+          "q": "Wie fährt Jonas zur Arbeit?",
+          "options": [
+            "mit dem Fahrrad",
+            "mit dem Zug",
+            "mit dem Bus"
+          ],
+          "answer": 0,
+          "why": "seitdem fahre ich jeden Tag 12 Kilometer zur Arbeit, by bike. The train is only for Hamburg."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-33.lesen.q3",
+          "q": "Wie fühlt sich Jonas heute?",
+          "options": [
+            "gestresst",
+            "entspannter",
+            "müde"
+          ],
+          "answer": 1,
+          "why": "bin ich viel entspannter."
+        }
+      ]
+    },
+    {
+      "id": "a2-33.s.schreiben",
+      "type": "yourTurn",
+      "title": "A big change",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Write to your friend Mia about a big change in your life (30 to 40 words).",
+      "points": [
+        "What happened? (Nachdem ...)",
+        "What's different since then? (Seitdem ...)",
+        "How do you feel about it?"
+      ],
+      "words": [
+        "Liebe Mia,",
+        "nachdem ich ... war / hatte, ...",
+        "Seitdem ...",
+        "Ich bin sehr ...",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Mia",
+          "subject": "Neues aus Berlin",
+          "subjectEn": "News from Berlin",
+          "greeting": {
+            "id": "a2-33.mail.greeting",
+            "de": "Liebe Mia,",
+            "en": "Dear Mia,"
+          },
+          "body": [
+            {
+              "id": "a2-33.mail.1",
+              "de": "nachdem ich nach Berlin gezogen war, habe ich mich sofort für einen Deutschkurs angemeldet. Seitdem spreche ich jeden Tag mehr Deutsch.",
+              "en": "after I'd moved to Berlin, I signed up for a German course straight away. Since then I've spoken more German every day."
+            },
+            {
+              "id": "a2-33.mail.2",
+              "de": "Ich habe auch viele neue Freunde. Ich bin sehr glücklich hier!",
+              "en": "I also have lots of new friends. I'm very happy here!"
+            }
+          ],
+          "closing": {
+            "id": "a2-33.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya"
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 2: the staircase after nachdem, the present after seitdem."
+    },
+    {
+      "id": "a2-33.s.sprechen",
+      "type": "yourTurn",
+      "title": "Changes",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Exam style: card Veränderungen. Talk for about a minute. Answer all four questions.",
+      "points": [
+        "Was ist neu in deinem Leben?",
+        "Seit wann?",
+        "Was ist besser?",
+        "Was vermisst du?"
+      ],
+      "words": [
+        "Seitdem ich ..., ...",
+        "Seit ... Monaten ...",
+        "Besser ist, dass ...",
+        "Ich vermisse ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Neu ist, dass ich in einem Badmintonverein spiele.",
+            "en": "What's new is that I play in a badminton club."
+          },
+          {
+            "de": "Seit Januar, nachdem ich bei Ute auf dem Land war.",
+            "en": "Since January, after I'd been at Ute's in the countryside."
+          },
+          {
+            "de": "Seitdem ich zweimal pro Woche spiele, schlafe ich viel besser.",
+            "en": "Since I've been playing twice a week, I've slept much better."
+          },
+          {
+            "de": "Ich vermisse nur das Essen von Amma. Aber Jonas isst gern mein Dal!",
+            "en": "I only miss Amma's food. But Jonas likes eating my dal!"
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: Seit wann? is a gift. Answer with seit + a time, then a seitdem sentence in the present."
+    },
+    {
+      "id": "a2-33.s.bild",
+      "type": "yourTurn",
+      "title": "Reibekuchen",
+      "skill": "bild",
+      "task": "Describe the photo of Reibekuchen with apple sauce, the dish Priya ate after dancing in Cologne. Then tell what you did after a party or a celebration, with nachdem, and what has changed since then, with seitdem.",
+      "points": [
+        "What can you see, and where?",
+        "Nachdem ... (one step back in time)",
+        "Seitdem ... (still true now)"
+      ],
+      "words": [
+        "Auf dem Teller liegen ...",
+        "daneben, dahinter",
+        "Nachdem wir getanzt hatten, ...",
+        "Seitdem ..."
+      ],
+      "picture": {
+        "id": "reibekuchen",
+        "spots": [
+          {
+            "id": "essen-reibekuchen",
+            "x": 45,
+            "y": 25,
+            "article": "der",
+            "de": "Reibekuchen",
+            "en": "the potato fritter"
+          },
+          {
+            "id": "essen-apfelmus",
+            "x": 24,
+            "y": 45,
+            "article": "das",
+            "de": "Apfelmus",
+            "en": "the apple sauce"
+          },
+          {
+            "id": "essen-salat",
+            "x": 12,
+            "y": 16,
+            "article": "der",
+            "de": "Salat",
+            "en": "the salad"
+          },
+          {
+            "id": "essen-tomate",
+            "x": 17,
+            "y": 9,
+            "article": "die",
+            "de": "Tomate",
+            "en": "the tomato"
+          },
+          {
+            "id": "essen-gurke",
+            "x": 27,
+            "y": 8,
+            "article": "die",
+            "de": "Gurke",
+            "en": "the cucumber"
+          },
+          {
+            "id": "essen-teller",
+            "x": 90,
+            "y": 80,
+            "article": "der",
+            "de": "Teller",
+            "en": "the plate"
+          },
+          {
+            "id": "essen-tisch",
+            "x": 3,
+            "y": 88,
+            "article": "der",
+            "de": "Tisch",
+            "en": "the table"
+          },
+          {
+            "id": "essen-flasche",
+            "x": 80,
+            "y": 6,
+            "article": "die",
+            "de": "Flasche",
+            "en": "the bottle"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Teller liegen drei Reibekuchen. Daneben steht eine Schale mit Apfelmus.",
+            "en": "There are three potato fritters on the plate. Next to them is a bowl of apple sauce."
+          },
+          {
+            "de": "Dahinter sieht man ein bisschen Salat mit Tomate und Gurke.",
+            "en": "Behind them you can see a little salad with tomato and cucumber."
+          },
+          {
+            "de": "Nachdem wir in Köln drei Stunden getanzt hatten, haben wir Reibekuchen gegessen.",
+            "en": "After we'd danced for three hours in Cologne, we ate Reibekuchen."
+          },
+          {
+            "de": "Seitdem mache ich sie jeden Sonntag selbst. Sie sind ein bisschen wie Aloo Tikki.",
+            "en": "Since then I've made them myself every Sunday. They're a bit like aloo tikki."
+          }
+        ]
+      },
+      "tip": "Past story: nachdem + Plusquamperfekt. Still true now: seitdem + present."
+    },
+    {
+      "id": "a2-33.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-33.mistake.1",
+          "when": "Sunday, the video call",
+          "setup": "Did you spot Priya's first sentence?",
+          "said": {
+            "id": "a2-33.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Nachdem ich endlich angekommen bin, haben wir sofort gefeiert.",
+            "en": "After I finally arrived, we started partying straight away."
+          },
+          "reply": {
+            "id": "a2-33.mistake.1.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Im Gespräch hört man das oft. Aber in der Prüfung: Nachdem ich angekommen war.",
+            "en": "You often hear that in conversation. But in the exam: Nachdem ich angekommen war."
+          },
+          "fix": "The nachdem clause goes one step back: Plusquamperfekt before a past main clause."
+        },
+        {
+          "id": "a2-33.mistake.2",
+          "when": "Monday, the A2 class",
+          "setup": "Carlos talks about his evening.",
+          "said": {
+            "id": "a2-33.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Nachdem dem Kurs koche ich für meine Freunde.",
+            "en": "After the course, I cook for my friends."
+          },
+          "reply": {
+            "id": "a2-33.mistake.2.reply",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Nach dem Kurs. Nachdem braucht einen ganzen Satz.",
+            "en": "Nach dem Kurs. Nachdem needs a whole clause."
+          },
+          "fix": "Before a noun it's nach: nach dem Kurs. Before a clause it's nachdem."
+        },
+        {
+          "id": "a2-33.mistake.3",
+          "when": "A message to Maya",
+          "setup": "Priya writes about her bike.",
+          "said": {
+            "id": "a2-33.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Seitdem ich in Berlin gewohnt habe, fahre ich jeden Tag Fahrrad.",
+            "en": "Since I've lived in Berlin, I've cycled every day."
+          },
+          "reply": {
+            "id": "a2-33.mistake.3.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Seitdem ich in Berlin wohne! Sonst denke ich, du bist umgezogen.",
+            "en": "Seitdem ich in Berlin wohne! Otherwise I'll think you've moved away."
+          },
+          "fix": "If it's still true, the seitdem clause is in the present."
+        }
+      ]
+    },
+    {
+      "id": "a2-33.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "India doesn't change its clocks, but Germany does. So the time difference between Berlin and Pune changes twice a year. In winter, Pune is four and a half hours ahead of Berlin. On the last Sunday of March, Germany puts its clocks forward an hour, and the gap shrinks to three and a half hours until the clocks go back on the last Sunday of October. Priya's Sunday calls with Amma move with it."
+    },
+    {
+      "id": "a2-33.s.quiz",
+      "type": "quiz",
+      "title": "Check nachdem and seitdem",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-33.q1",
+          "q": "Past story, schreiben: Nachdem ich die E-Mail ___, habe ich Feierabend gemacht.",
+          "accept": [
+            "geschrieben hatte"
+          ],
+          "why": "geschrieben hatte",
+          "explain": "The main clause is in the Perfekt, so the nachdem clause goes one step back into the Plusquamperfekt."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-33.q2",
+          "q": "Daily routine, frühstücken: Nachdem ich ___, gehe ich zur Arbeit.",
+          "accept": [
+            "gefrühstückt habe"
+          ],
+          "why": "gefrühstückt habe",
+          "explain": "The main clause is in the present, so the nachdem clause is in the Perfekt."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-33.q3",
+          "q": "___ dem Kurs gehen wir etwas trinken.",
+          "options": [
+            "Nach",
+            "Nachdem",
+            "Danach"
+          ],
+          "answer": 0,
+          "why": "Nach",
+          "explain": "Before a noun (dem Kurs) you need the preposition.",
+          "whyNot": [
+            "",
+            "nachdem needs a clause.",
+            "danach stands alone."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-33.q4",
+          "q": "Wir haben gekocht. ___ haben wir einen Film gesehen.",
+          "options": [
+            "Danach",
+            "Nachdem"
+          ],
+          "answer": 0,
+          "why": "Danach",
+          "explain": "A new main clause meaning afterwards, with the verb straight after it.",
+          "whyNot": [
+            "",
+            "nachdem sends the verb to the end."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-33.q5",
+          "q": "Correct the mistake (Priya still lives in Berlin): Seitdem ich in Berlin gewohnt habe, fahre ich Fahrrad.",
+          "accept": [
+            "Seitdem ich in Berlin wohne, fahre ich Fahrrad.",
+            "Seit ich in Berlin wohne, fahre ich Fahrrad."
+          ],
+          "why": "Seitdem ich in Berlin wohne, fahre ich Fahrrad.",
+          "explain": "It's still true, so the seitdem clause is in the present."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-33.q6",
+          "q": "Join with seitdem: Priya hat einen Badmintonverein gefunden. Sie ist fitter.",
+          "accept": [
+            "Seitdem Priya einen Badmintonverein gefunden hat, ist sie fitter.",
+            "Seit Priya einen Badmintonverein gefunden hat, ist sie fitter."
+          ],
+          "why": "Seitdem Priya einen Badmintonverein gefunden hat, ist sie fitter.",
+          "explain": "Finding the club was one finished event (Perfekt), and the result is in the present."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-33.q7",
+          "q": "In German: Since I've been learning German, I understand the announcements.",
+          "accept": [
+            "Seitdem ich Deutsch lerne, verstehe ich die Durchsagen.",
+            "Seit ich Deutsch lerne, verstehe ich die Durchsagen."
+          ],
+          "why": "Seitdem ich Deutsch lerne, verstehe ich die Durchsagen.",
+          "explain": "Both halves in the present, where English uses has been."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-33.q8",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Nachdem wir getanzt hatten, aßen wir Reibekuchen.",
+            "Nachdem wir tanzten, aßen wir Reibekuchen.",
+            "Nachdem wir getanzt hatten, wir aßen Reibekuchen."
+          ],
+          "answer": 0,
+          "why": "Nachdem wir getanzt hatten, aßen wir Reibekuchen.",
+          "explain": "Plusquamperfekt in the nachdem clause, then verb, comma, verb.",
+          "whyNot": [
+            "",
+            "nachdem needs one step back.",
+            "The main verb comes straight after the comma."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise two models and build from them: Nachdem ich gegessen habe, gehe ich spazieren. Seitdem ich in Berlin wohne, fahre ich Fahrrad. Then add the past: Nachdem ich gegessen hatte, bin ich spazieren gegangen.",
+      "revisit": "a2-33.s.staircase"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 2 or 8? Draw the staircase: the nachdem clause is always one step below. Missed 3 or 4? Learn the family table, one row a day. Missed 5, 6 or 7? seitdem means it's still true, so the present.",
+      "revisit": "a2-33.s.think"
+    },
+    {
+      "min": 7,
+      "text": "You've mastered one of the trickiest tense rules at A2. Many learners only get this at B1."
+    }
+  ],
+  "task": {
+    "text": "Tell someone (in German if they speak it, or write it for yourself first) three things that have changed since something happened in your life: a move, a new job, a new hobby. Add one nachdem sentence about your typical evening.",
+    "checklist": [
+      "Three seitdem sentences in the present",
+      "One nachdem sentence with the Perfekt and the present",
+      "nach before nouns, nachdem before clauses"
+    ]
+  }
+}

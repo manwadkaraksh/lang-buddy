@@ -1,0 +1,35 @@
+{
+  "key": "a2-e4",
+  "lessonId": "a2-e4",
+  "title": "Train trouble: delays, cancellations and refunds",
+  "topic": "Phrases",
+  "tags": [
+    "Bahn",
+    "Verspätung",
+    "ausfallen",
+    "station",
+    "Fahrgastrechte",
+    "exam writing"
+  ],
+  "rule": "Trains haben Verspätung or fallen aus (ist ausgefallen). Announcements go train, destination, time, information. The Gleis in the announcement beats the one in your app.",
+  "body": "| Announcement | Meaning |\n| --- | --- |\n| Heute circa 20 Minuten später. | About 20 minutes late. |\n| Der Zug fällt heute aus. | Cancelled today. |\n| fährt heute von Gleis 6 | Platform change. |\n| umgekehrte Wagenreihung | Carriages in reverse order. |\n| Die Zugbindung ist aufgehoben. | A cheap ticket works on other trains. |\n\n- *Gibt es eine andere Verbindung?* *Ich habe meinen Anschluss verpasst.*\n- Rights in general (check the current rules): 20 min, take another train; 60 min, 25% back; 120 min, 50% back.\n\n**For the exam**\n\nA refund request is a formal email: *Sehr geehrte Damen und Herren*, which train and date, what happened (*ist wegen des Streiks ausgefallen*), *Ich bitte um Erstattung des Fahrpreises*, *Mit freundlichen Grüßen*. A text to a friend can drop the subject: *Sitzen im Zug!*",
+  "examples": [
+    {
+      "german": "Unser ICE nach Berlin hat 50 Minuten Verspätung.",
+      "english": "Our ICE to Berlin is 50 minutes late."
+    },
+    {
+      "german": "Mein Zug ist wegen des Streiks ausgefallen.",
+      "english": "My train was cancelled because of the strike."
+    },
+    {
+      "german": "Gibt es eine andere Verbindung nach Hamburg?",
+      "english": "Is there another connection to Hamburg?"
+    },
+    {
+      "german": "Ich bitte um Erstattung des Fahrpreises.",
+      "english": "I would like a refund of the fare."
+    }
+  ],
+  "exceptions": "Never Der Zug ist spät: Der Zug hat Verspätung. You stand on the Bahnsteig, but look for the Gleis number. ausfallen also works for meetings: Der Kurs fällt heute aus."
+}

@@ -1,0 +1,1316 @@
+{
+  "id": "a2-30",
+  "number": "30",
+  "module": "a2-m7",
+  "title": "Big plans, small zu",
+  "goal": "Talk about your plans, goals and intentions (Ich habe vor, ... zu ..., Es ist wichtig, ... zu ...) and say why you do things with um ... zu.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya had her first real debate in German.",
+    "teaser": "A haircut before a trip to Cologne."
+  },
+  "words": [
+    {
+      "id": "w.ziel",
+      "de": "Ziel",
+      "en": "goal",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Ziele"
+    },
+    {
+      "id": "w.vorhaben",
+      "de": "vorhaben",
+      "en": "to plan",
+      "pos": "verb",
+      "thirdPerson": "hat vor"
+    },
+    {
+      "id": "w.versuchen",
+      "de": "versuchen",
+      "en": "to try",
+      "pos": "verb",
+      "thirdPerson": "versucht"
+    },
+    {
+      "id": "w.vergessen",
+      "de": "vergessen",
+      "en": "to forget",
+      "pos": "verb",
+      "thirdPerson": "vergisst"
+    },
+    {
+      "id": "w.um-zu",
+      "de": "um ... zu",
+      "en": "in order to",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.anrufen",
+      "de": "anrufen",
+      "en": "to call (phone)",
+      "pos": "verb",
+      "thirdPerson": "ruft an"
+    },
+    {
+      "id": "w.freinehmen",
+      "de": "freinehmen",
+      "en": "to take time off",
+      "pos": "verb",
+      "thirdPerson": "nimmt frei"
+    },
+    {
+      "id": "w.eintragen",
+      "de": "eintragen",
+      "en": "to enter (in a list or system)",
+      "pos": "verb",
+      "thirdPerson": "trägt ein"
+    },
+    {
+      "id": "w.gehalt",
+      "de": "Gehalt",
+      "en": "salary",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Gehälter"
+    },
+    {
+      "id": "w.lust",
+      "de": "Lust",
+      "en": "desire, fancy",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.aufhoeren",
+      "de": "aufhören",
+      "en": "to stop",
+      "pos": "verb",
+      "thirdPerson": "hört auf"
+    },
+    {
+      "id": "w.spannend",
+      "de": "spannend",
+      "en": "exciting, gripping",
+      "pos": "adj"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-30.s.scene",
+      "type": "dialogue",
+      "title": "The yearly goals meeting",
+      "caption": "Listen first without reading. Then listen again and read along. Almost every plan hangs on a tiny word: listen for zu at the end of each idea.",
+      "moments": [
+        {
+          "id": "a2-30.scene.m1",
+          "scene": "office",
+          "time": "morning",
+          "place": "Monday morning, Stefan's office · time for the yearly goals meeting",
+          "lines": [
+            {
+              "id": "a2-30.scene.m1.1",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "So, Priya. Neues Jahr, neue Ziele. Was hast du vor?",
+              "en": "So, Priya. New year, new goals. What are you planning?"
+            },
+            {
+              "id": "a2-30.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ich habe vor, Testautomatisierung zu lernen. Mit Python.",
+              "en": "I'm planning to learn test automation. With Python."
+            },
+            {
+              "id": "a2-30.scene.m1.3",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Gut. Und warum?",
+              "en": "Good. And why?"
+            },
+            {
+              "id": "a2-30.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Um schneller zu testen. Und ich finde es spannend, Code zu schreiben.",
+              "en": "To test faster. And I find writing code exciting."
+            },
+            {
+              "id": "a2-30.scene.m1.5",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Was noch?",
+              "en": "What else?"
+            },
+            {
+              "id": "a2-30.scene.m1.6",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Es ist mir wichtig, im Team mehr Deutsch zu sprechen. Ich versuche, in jedem Meeting etwas zu sagen.",
+              "en": "It's important to me to speak more German in the team. I'm trying to say something in every meeting."
+            },
+            {
+              "id": "a2-30.scene.m1.7",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "Top. Hast du auch Lust, mal Kunden anzurufen?",
+              "en": "Great. Would you also like to call customers sometimes?"
+            },
+            {
+              "id": "a2-30.scene.m1.8",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ja! Ich habe keine Angst, Kunden zu anrufen.",
+              "en": "Yes! I'm not afraid of calling customers.",
+              "mistake": true
+            },
+            {
+              "id": "a2-30.scene.m1.9",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "Anzurufen. Das zu steht in der Mitte. Aber super, dass du keine Angst hast.",
+              "en": "Anzurufen. The zu goes in the middle. But great that you're not afraid."
+            }
+          ],
+          "collects": [
+            "w.ziel",
+            "w.vorhaben",
+            "w.um-zu",
+            "w.spannend",
+            "w.versuchen",
+            "w.lust",
+            "w.anrufen"
+          ]
+        },
+        {
+          "id": "a2-30.scene.m2",
+          "scene": "office",
+          "time": "morning",
+          "place": "Still in the meeting, then at the coffee machine",
+          "lines": [
+            {
+              "id": "a2-30.scene.m2.1",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Ach ja, anzurufen. Noch eine Frage: Ich habe vor, in zwei Wochen Donnerstag und Freitag freizunehmen. Geht das?",
+              "en": "Oh right, anzurufen. One more question: I'm planning to take Thursday and Friday off in two weeks. Is that OK?"
+            },
+            {
+              "id": "a2-30.scene.m2.2",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Kein Problem. Vergiss nicht, den Urlaub im System einzutragen. Wohin geht's?",
+              "en": "No problem. Don't forget to enter the leave in the system. Where are you off to?"
+            },
+            {
+              "id": "a2-30.scene.m2.3",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Nach Köln, zum Karneval! Maya hat mich eingeladen.",
+              "en": "To Cologne, for Karneval! Maya invited me."
+            },
+            {
+              "id": "a2-30.scene.m2.4",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "Karneval. Na dann: Hör nicht auf, Wasser zu trinken.",
+              "en": "Karneval. Well then: don't stop drinking water."
+            },
+            {
+              "id": "a2-30.scene.m2.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Und? Wie war's?",
+              "en": "So? How did it go?"
+            },
+            {
+              "id": "a2-30.scene.m2.6",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Gut! Aber ich habe vergessen, über mein Gehalt zu sprechen.",
+              "en": "Good! But I forgot to talk about my salary."
+            },
+            {
+              "id": "a2-30.scene.m2.7",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Klassiker. Das habe ich drei Jahre lang vergessen.",
+              "en": "Classic. I forgot that for three years."
+            }
+          ],
+          "collects": [
+            "w.freinehmen",
+            "w.eintragen",
+            "w.aufhoeren",
+            "w.vergessen",
+            "w.gehalt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-30.s.hoeren",
+      "type": "exercise",
+      "title": "New Year's goals",
+      "skill": "hoeren",
+      "part": "Teil 4",
+      "intro": "Stefan talks about his goals on the company podcast. Richtig or falsch? A tip: ehrlich gesagt, nein and ist mir egal mean he's rejecting an idea. Many statements are built on ideas the speaker mentions and rejects.",
+      "source": {
+        "kind": "listen",
+        "place": "The company podcast",
+        "lines": [
+          {
+            "id": "a2-30.hoeren.1",
+            "who": "extra",
+            "name": "Podcast host",
+            "look": 3,
+            "mood": "happy",
+            "de": "Stefan, was hast du dir für das neue Jahr vorgenommen?",
+            "en": "Stefan, what have you resolved to do in the new year?"
+          },
+          {
+            "id": "a2-30.hoeren.2",
+            "who": "stefan",
+            "mood": "neutral",
+            "de": "Ehrlich gesagt nicht viel. Mehr Sport? Nein, das sage ich jedes Jahr und mache es nie. Aber ich versuche, abends weniger Zeit am Handy zu verbringen.",
+            "en": "Honestly, not much. More sport? No, I say that every year and never do it. But I'm trying to spend less time on my phone in the evenings."
+          },
+          {
+            "id": "a2-30.hoeren.3",
+            "who": "stefan",
+            "mood": "happy",
+            "de": "Rauchen? Habe ich schon vor fünf Jahren aufgehört. Und früh aufstehen ist mir egal, Hauptsache, das Daily beginnt pünktlich!",
+            "en": "Smoking? I stopped that five years ago. And getting up early doesn't matter to me, as long as the daily meeting starts on time!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-30.hoeren.q1",
+          "statement": "Stefan hat vor, mehr Sport zu machen.",
+          "answer": false,
+          "why": "Falsch: Mehr Sport? Nein, ... ich mache es nie."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-30.hoeren.q2",
+          "statement": "Er findet es wichtig, jeden Tag früh aufzustehen.",
+          "answer": false,
+          "why": "Falsch: früh aufstehen ist mir egal."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-30.hoeren.q3",
+          "statement": "Er hat letztes Jahr aufgehört zu rauchen.",
+          "answer": false,
+          "why": "Falsch: vor fünf Jahren, not last year."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-30.hoeren.q4",
+          "statement": "Er versucht, weniger Zeit am Handy zu verbringen.",
+          "answer": true,
+          "why": "Richtig: ich versuche, abends weniger Zeit am Handy zu verbringen."
+        }
+      ]
+    },
+    {
+      "id": "a2-30.s.pattern",
+      "type": "explore",
+      "title": "The basic pattern",
+      "intro": "Modal verbs take a plain infinitive (Ich muss arbeiten). Most other verbs that take a second verb need zu. The zu part comes after a comma, with zu and the infinitive at the very end. It has no subject of its own: it borrows the one from the main clause.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Main clause",
+          "Middle",
+          "zu + infinitive"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "Ich habe vor,",
+            "im Sommer nach Indien",
+            "zu fliegen."
+          ],
+          [
+            "Ich versuche,",
+            "jeden Tag ein bisschen Deutsch",
+            "zu lernen."
+          ],
+          [
+            "Es ist wichtig,",
+            "pünktlich",
+            "zu sein."
+          ],
+          [
+            "Hast du Lust,",
+            "heute Abend Pizza",
+            "zu essen?"
+          ]
+        ]
+      },
+      "fact": "Commas, the short version: always allowed. So if you always put one, you're always right."
+    },
+    {
+      "id": "a2-30.s.where",
+      "type": "explore",
+      "title": "Where does zu go?",
+      "intro": "With separable verbs, zu squeezes in between the prefix and the verb, all one word. Think of a sandwich: the prefix and the verb are the bread, zu is the filling. It's the same place as ge- in the Perfekt: angerufen, anzurufen.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Type of verb",
+          "Example",
+          "zu form"
+        ],
+        "deColumns": [
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "normal",
+            "lernen, sprechen, sein",
+            "zu lernen, zu sprechen, zu sein"
+          ],
+          [
+            "separable",
+            "anrufen, einkaufen, freinehmen",
+            "anzurufen, einzukaufen, freizunehmen"
+          ],
+          [
+            "inseparable (be-, ver-, er-)",
+            "besuchen, verstehen, erklären",
+            "zu besuchen, zu verstehen, zu erklären"
+          ]
+        ]
+      },
+      "fact": "Never bezusuchen: be- never splits, so zu stays in front."
+    },
+    {
+      "id": "a2-30.s.triggers",
+      "type": "explore",
+      "title": "Words that call for zu",
+      "intro": "The triggers you'll use most. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-30.trig.vorhaben",
+            "label": "vorhaben",
+            "de": "Ich habe vor, mehr Sport zu machen.",
+            "detail": "I'm planning to do more sport.",
+            "listen": true
+          },
+          {
+            "id": "a2-30.trig.versuchen",
+            "label": "versuchen",
+            "de": "Ich versuche, weniger Kaffee zu trinken.",
+            "detail": "I'm trying to drink less coffee.",
+            "listen": true
+          },
+          {
+            "id": "a2-30.trig.vergessen",
+            "label": "vergessen",
+            "de": "Ich habe vergessen, dich anzurufen.",
+            "detail": "I forgot to call you.",
+            "listen": true
+          },
+          {
+            "id": "a2-30.trig.anfangen",
+            "label": "anfangen, aufhören",
+            "de": "Es fängt an zu regnen.",
+            "detail": "It's starting to rain. Also: Er hat aufgehört zu rauchen.",
+            "listen": true
+          },
+          {
+            "id": "a2-30.trig.lust",
+            "label": "Lust, Zeit, Angst haben",
+            "de": "Hast du Lust, ins Kino zu gehen?",
+            "detail": "Do you fancy going to the cinema?",
+            "listen": true
+          },
+          {
+            "id": "a2-30.trig.freuen",
+            "label": "sich freuen",
+            "de": "Ich freue mich, Sie kennenzulernen.",
+            "detail": "I'm pleased to meet you.",
+            "listen": true
+          },
+          {
+            "id": "a2-30.trig.es-ist",
+            "label": "Es ist + adjective",
+            "de": "Es ist schwer, eine Wohnung zu finden.",
+            "detail": "It's hard to find a flat. Add a person: Es ist mir wichtig, ... You'll see it on signs too: Es ist verboten, hier zu parken.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-30.s.umzu",
+      "type": "explore",
+      "title": "um ... zu, and zu or dass?",
+      "intro": "um ... zu means in order to: it answers Warum? or Wozu? um opens the clause, zu and the infinitive close it. English often says just to, which is why English speakers forget the um. And never use für here.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Sentence",
+          "Why"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "Ich lerne Python, um schneller zu testen.",
+            "purpose: um ... zu"
+          ],
+          [
+            "Um gut Deutsch zu sprechen, muss man viel sprechen.",
+            "um clause first, then the verb"
+          ],
+          [
+            "Ich lerne Python, weil es spannend ist.",
+            "a reason: weil"
+          ],
+          [
+            "Ich hoffe, morgen frei zu haben.",
+            "same subject: zu"
+          ],
+          [
+            "Ich hoffe, dass du morgen frei hast.",
+            "different subject: dass"
+          ]
+        ]
+      },
+      "fact": "Not every English to is zu. I like to swim is Ich schwimme gern. And brauchen + nicht + zu means don't need to: Du brauchst nicht zu kommen."
+    },
+    {
+      "id": "a2-30.s.think",
+      "type": "walkthrough",
+      "title": "Fix: zu anrufen",
+      "goal": "I'm not afraid of calling customers.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-30.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Ich habe keine Angst, Kunden zu anrufen.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 22,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-30.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "an | zu | rufen",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 28,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "like an-ge-rufen",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-30.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Ich habe keine Angst, Kunden anzurufen.",
+                "at": [
+                  30,
+                  195
+                ],
+                "size": 22,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-30.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "..., um schneller zu testen.",
+                "at": [
+                  30,
+                  260
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-30.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Ich möchte Python lernen.",
+                "at": [
+                  30,
+                  325
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "dn",
+                "text": "modal: no zu",
+                "at": [
+                  30,
+                  363
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-30.think.1",
+          "ask": "Priya said Kunden zu anrufen. What did Stefan correct?",
+          "answer": "anrufen is separable, so zu goes in the middle: anzurufen.",
+          "why": "It's the same place where ge- goes in the Perfekt: angerufen."
+        },
+        {
+          "kind": "try",
+          "id": "a2-30.think.2",
+          "prompt": "I'm not afraid of calling customers:",
+          "options": [
+            "Ich habe keine Angst, Kunden anzurufen.",
+            "Ich habe keine Angst, Kunden zu anrufen.",
+            "Ich habe keine Angst, Kunden an zu rufen."
+          ],
+          "answer": 0,
+          "explain": "Separable verb: an-zu-rufen, written as one word.",
+          "whyNot": [
+            "",
+            "zu goes inside a separable verb.",
+            "One word, no spaces."
+          ],
+          "build": "Ich habe keine Angst, Kunden **anzurufen**."
+        },
+        {
+          "kind": "try",
+          "id": "a2-30.think.3",
+          "prompt": "Don't forget to visit Frau Schulz:",
+          "options": [
+            "Vergiss nicht, Frau Schulz zu besuchen.",
+            "Vergiss nicht, Frau Schulz bezusuchen.",
+            "Vergiss nicht, Frau Schulz besuchen."
+          ],
+          "answer": 0,
+          "explain": "be- never splits, so zu stays in front.",
+          "whyNot": [
+            "",
+            "Only separable verbs take zu inside.",
+            "vergessen needs zu."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-30.think.4",
+          "prompt": "I'm learning German in order to work in Berlin:",
+          "options": [
+            "Ich lerne Deutsch, um in Berlin zu arbeiten.",
+            "Ich lerne Deutsch, in Berlin zu arbeiten.",
+            "Ich lerne Deutsch für in Berlin arbeiten."
+          ],
+          "answer": 0,
+          "explain": "Purpose: um at the start, zu + infinitive at the end.",
+          "whyNot": [
+            "",
+            "Without um it sounds broken.",
+            "Never für here."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-30.think.5",
+          "prompt": "I'd like to learn Python:",
+          "options": [
+            "Ich möchte Python lernen.",
+            "Ich möchte Python zu lernen.",
+            "Ich möchte, Python zu lernen."
+          ],
+          "answer": 0,
+          "explain": "Modal verbs and möchten never take zu.",
+          "whyNot": [
+            "",
+            "English want to tricks you: no zu after a modal.",
+            "No comma and no zu after möchte."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-30.think.6",
+          "ask": "So what are the rules?",
+          "answer": "Most verbs: comma, then zu + infinitive at the end. Separable: anzurufen. Purpose: um ... zu. Modals: no zu.",
+          "why": "Same subject: zu. Different subject: dass."
+        }
+      ],
+      "finish": {
+        "de": "Ich habe keine Angst, Kunden anzurufen.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-30.s.practice",
+      "type": "practice",
+      "title": "Infinitive with zu",
+      "rule": "After vorhaben, versuchen, vergessen, Lust haben or Es ist wichtig: comma, then zu + infinitive at the end. Separable verbs take zu inside: anzurufen. Purpose: um ... zu. Modals: no zu.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-30.prac.q1",
+          "q": "Fill the gap with gehen: Ich habe vor, morgen früher nach Hause ___.",
+          "accept": [
+            "zu gehen"
+          ],
+          "why": "zu gehen: vorhaben triggers zu, and zu gehen goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-30.prac.q2",
+          "q": "Fill the gap with einkaufen: Vergiss nicht, heute ___!",
+          "accept": [
+            "einzukaufen"
+          ],
+          "why": "einzukaufen: separable, so zu goes in the middle."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-30.prac.q3",
+          "q": "Correct the mistake: Ich versuche, meine Mutter jeden Sonntag zu anrufen.",
+          "accept": [
+            "Ich versuche, meine Mutter jeden Sonntag anzurufen."
+          ],
+          "why": "Ich versuche, meine Mutter jeden Sonntag anzurufen."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-30.prac.q4",
+          "q": "Join with um ... zu: Ich lerne Deutsch. Ich will in Berlin arbeiten.",
+          "accept": [
+            "Ich lerne Deutsch, um in Berlin zu arbeiten."
+          ],
+          "why": "Ich lerne Deutsch, um in Berlin zu arbeiten."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-30.prac.q5",
+          "q": "Ich möchte Python ___.",
+          "options": [
+            "lernen",
+            "zu lernen"
+          ],
+          "answer": 0,
+          "why": "Modal verbs and möchten never take zu.",
+          "whyNot": [
+            "",
+            "No zu after a modal."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-30.prac.q6",
+          "q": "You hope that your friend has time tomorrow: Ich hoffe, ...",
+          "options": [
+            "dass du morgen Zeit hast.",
+            "morgen Zeit zu haben.",
+            "du morgen Zeit zu haben."
+          ],
+          "answer": 0,
+          "why": "Different subjects (ich hope, du have), so dass.",
+          "whyNot": [
+            "",
+            "That would mean I hope to have time.",
+            "A zu part has no subject."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-30.prac.q7",
+          "q": "In German: It's important to drink enough water.",
+          "accept": [
+            "Es ist wichtig, genug Wasser zu trinken."
+          ],
+          "why": "Es ist wichtig, genug Wasser zu trinken."
+        }
+      ]
+    },
+    {
+      "id": "a2-30.s.cards",
+      "type": "flipCards",
+      "title": "Goals and plans",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-30.card.1",
+          "de": "Ich habe vor, ... zu ...",
+          "back": "State a plan.",
+          "wordId": "w.vorhaben"
+        },
+        {
+          "id": "a2-30.card.2",
+          "de": "Es ist mir wichtig, ... zu ...",
+          "back": "Say what matters to you."
+        },
+        {
+          "id": "a2-30.card.3",
+          "de": "Ich versuche, ... zu ...",
+          "back": "Say you're trying.",
+          "wordId": "w.versuchen"
+        },
+        {
+          "id": "a2-30.card.4",
+          "de": "Was hast du dieses Jahr vor?",
+          "back": "Ask about someone's plans."
+        },
+        {
+          "id": "a2-30.card.5",
+          "de": "Ich habe es nicht geschafft, ... zu ...",
+          "back": "Admit you didn't manage something."
+        },
+        {
+          "id": "a2-30.card.6",
+          "de": "Vergiss nicht, ... zu ...!",
+          "back": "Remind someone."
+        }
+      ]
+    },
+    {
+      "id": "a2-30.s.lesen",
+      "type": "exercise",
+      "title": "Ads",
+      "skill": "lesen",
+      "part": "Teil 4",
+      "intro": "Three ads. Which ad fits each person? Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "who": "narrator",
+          "heading": "Jobs und Kurse",
+          "headingEn": "Jobs and courses",
+          "body": [
+            {
+              "id": "a2-30.ads.a",
+              "de": "a) Wir suchen eine Testerin oder einen Tester (Vollzeit). Ihre Aufgaben: Software zu testen, Fehler zu dokumentieren und mit Kunden zu telefonieren. Es ist wichtig, gut Deutsch und Englisch zu sprechen.",
+              "en": "a) We're looking for a tester (full time). Your tasks: testing software, documenting bugs and talking to customers on the phone. It's important to speak good German and English."
+            },
+            {
+              "id": "a2-30.ads.b",
+              "de": "b) Minijob im Café: Hast du Lust, am Wochenende Kaffee zu kochen? Keine Erfahrung nötig!",
+              "en": "b) Mini-job in a café: do you fancy making coffee at weekends? No experience needed!"
+            },
+            {
+              "id": "a2-30.ads.c",
+              "de": "c) Python-Kurs für Anfänger: Lernen Sie in 8 Wochen, einfache Programme zu schreiben. Abends, online.",
+              "en": "c) Python course for beginners: learn to write simple programs in 8 weeks. Evenings, online."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-30.lesen.q1",
+          "q": "Priya möchte lernen, Tests zu automatisieren, aber nur nach der Arbeit.",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ],
+          "answer": 2,
+          "why": "c: a Python course in the evenings, online."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-30.lesen.q2",
+          "q": "Carlos' Cousin sucht eine feste Stelle in der IT.",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ],
+          "answer": 0,
+          "why": "a: a full-time job as a tester."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-30.lesen.q3",
+          "q": "Aylins Schwester (Studentin) möchte samstags etwas Geld verdienen.",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ],
+          "answer": 1,
+          "why": "b: a weekend mini-job."
+        }
+      ]
+    },
+    {
+      "id": "a2-30.s.schreiben",
+      "type": "yourTurn",
+      "title": "My goals",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Write an email to your teacher Herr Brandt about your goals for the new year (30 to 40 words).",
+      "points": [
+        "Say what you plan to do (vorhaben).",
+        "Say what's important to you (Es ist mir wichtig, ...).",
+        "Say why you're learning German (um ... zu)."
+      ],
+      "words": [
+        "Lieber Herr Brandt,",
+        "dieses Jahr habe ich vor, ...",
+        "Es ist mir wichtig, ...",
+        "Ich lerne Deutsch, um ...",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Herr Brandt",
+          "subject": "Meine Ziele",
+          "subjectEn": "My goals",
+          "greeting": {
+            "id": "a2-30.mail.greeting",
+            "de": "Lieber Herr Brandt,",
+            "en": "Dear Mr Brandt,"
+          },
+          "body": [
+            {
+              "id": "a2-30.mail.1",
+              "de": "dieses Jahr habe ich vor, die B1-Prüfung zu machen. Es ist mir wichtig, im Büro mehr Deutsch zu sprechen.",
+              "en": "this year I'm planning to take the B1 exam. It's important to me to speak more German at the office."
+            },
+            {
+              "id": "a2-30.mail.2",
+              "de": "Ich lerne Deutsch, um meine Nachbarn besser zu verstehen.",
+              "en": "I'm learning German so that I understand my neighbours better."
+            }
+          ],
+          "closing": {
+            "id": "a2-30.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya"
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 2: three points, three sentences. Each one ends with zu + infinitive."
+    },
+    {
+      "id": "a2-30.s.sprechen",
+      "type": "yourTurn",
+      "title": "Plans for the new year",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Exam style: card Pläne für das neue Jahr. Talk for about a minute. Answer all four questions.",
+      "points": [
+        "Was hast du vor?",
+        "Warum?",
+        "Was ist schwierig?",
+        "Was hast du letztes Jahr geschafft?"
+      ],
+      "words": [
+        "Ich habe vor, ... zu ...",
+        "..., um ... zu ...",
+        "Es ist schwer, ... zu ...",
+        "Letztes Jahr habe ich es geschafft, ... zu ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich habe vor, Testautomatisierung mit Python zu lernen.",
+            "en": "I'm planning to learn test automation with Python."
+          },
+          {
+            "de": "Ich mache das, um schneller zu testen.",
+            "en": "I'm doing it in order to test faster."
+          },
+          {
+            "de": "Es ist schwer, nach der Arbeit noch zu lernen. Ich bin abends oft müde.",
+            "en": "It's hard to study after work. I'm often tired in the evenings."
+          },
+          {
+            "de": "Letztes Jahr habe ich es geschafft, nach Berlin umzuziehen. Das war das größte Ziel!",
+            "en": "Last year I managed to move to Berlin. That was the biggest goal!"
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: um ... zu answers the Warum? question in one sentence."
+    },
+    {
+      "id": "a2-30.s.bild",
+      "type": "yourTurn",
+      "title": "The meeting room",
+      "skill": "bild",
+      "task": "Describe the photo of an empty meeting room. Priya has her goals meeting with Stefan here. Then say what she plans to talk about, with zu and um ... zu.",
+      "points": [
+        "What can you see, and where?",
+        "What does Priya plan to say? (Sie hat vor, ... zu ...)",
+        "Why? (um ... zu)"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "in der Mitte, hinten, an der Wand",
+        "Priya hat vor, ... zu ...",
+        "..., um ... zu ..."
+      ],
+      "picture": {
+        "id": "training-room",
+        "spots": [
+          {
+            "id": "raum-uhr",
+            "x": 31,
+            "y": 15,
+            "article": "die",
+            "de": "Uhr",
+            "en": "the clock"
+          },
+          {
+            "id": "raum-whiteboard",
+            "x": 75,
+            "y": 27,
+            "article": "das",
+            "de": "Whiteboard",
+            "en": "the whiteboard"
+          },
+          {
+            "id": "raum-tuer",
+            "x": 64,
+            "y": 26,
+            "article": "die",
+            "de": "Tür",
+            "en": "the door"
+          },
+          {
+            "id": "raum-tische",
+            "x": 45,
+            "y": 66,
+            "article": "die",
+            "de": "Tische",
+            "en": "the tables"
+          },
+          {
+            "id": "raum-stuehle",
+            "x": 95,
+            "y": 52,
+            "article": "die",
+            "de": "Stühle",
+            "en": "the chairs"
+          },
+          {
+            "id": "raum-teppich",
+            "x": 45,
+            "y": 52,
+            "article": "der",
+            "de": "Teppich",
+            "en": "the carpet"
+          },
+          {
+            "id": "raum-wand",
+            "x": 12,
+            "y": 30,
+            "article": "die",
+            "de": "Wand",
+            "en": "the wall"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen großen Besprechungsraum. Er ist leer.",
+            "en": "In the picture you can see a big meeting room. It's empty."
+          },
+          {
+            "de": "In der Mitte stehen viele Tische, und an der Wand hängt eine Uhr.",
+            "en": "In the middle there are lots of tables, and a clock hangs on the wall."
+          },
+          {
+            "de": "Hinten steht ein Whiteboard neben der Tür.",
+            "en": "At the back there's a whiteboard next to the door."
+          },
+          {
+            "de": "Priya hat vor, mit Stefan über ihre Ziele zu sprechen.",
+            "en": "Priya plans to talk to Stefan about her goals."
+          },
+          {
+            "de": "Sie möchte Python lernen, um Tests schneller zu machen.",
+            "en": "She wants to learn Python to make tests faster."
+          }
+        ]
+      },
+      "tip": "zu goes right before the infinitive at the end: Ich habe vor, mehr Deutsch zu sprechen."
+    },
+    {
+      "id": "a2-30.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-30.mistake.1",
+          "when": "The goals meeting",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-30.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Ich habe keine Angst, Kunden zu anrufen.",
+            "en": "I'm not afraid of calling customers."
+          },
+          "reply": {
+            "id": "a2-30.mistake.1.reply",
+            "who": "stefan",
+            "mood": "happy",
+            "de": "Anzurufen. Das zu steht in der Mitte.",
+            "en": "Anzurufen. The zu goes in the middle."
+          },
+          "fix": "With separable verbs, zu goes inside: anzurufen, einzutragen, freizunehmen."
+        },
+        {
+          "id": "a2-30.mistake.2",
+          "when": "The coffee machine",
+          "setup": "Priya tells Maya her plan.",
+          "said": {
+            "id": "a2-30.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich möchte nächstes Jahr mehr Gehalt zu bekommen.",
+            "en": "I'd like to get a higher salary next year."
+          },
+          "reply": {
+            "id": "a2-30.mistake.2.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Ich möchte mehr Gehalt bekommen. Ohne zu! Und viel Glück.",
+            "en": "Ich möchte mehr Gehalt bekommen. Without zu! And good luck."
+          },
+          "fix": "No zu after modal verbs and möchten: Ich möchte ... bekommen."
+        },
+        {
+          "id": "a2-30.mistake.3",
+          "when": "The German class",
+          "setup": "Priya tells the class why she's learning German.",
+          "said": {
+            "id": "a2-30.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich lerne Deutsch für meine Nachbarn verstehen.",
+            "en": "I'm learning German to understand my neighbours."
+          },
+          "reply": {
+            "id": "a2-30.mistake.3.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Um meine Nachbarn zu verstehen. Um am Anfang, zu am Ende.",
+            "en": "Um meine Nachbarn zu verstehen. Um at the start, zu at the end."
+          },
+          "fix": "For in order to, use um ... zu, never für: Ich lerne Deutsch, um meine Nachbarn zu verstehen."
+        }
+      ]
+    },
+    {
+      "id": "a2-30.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Mark Twain disliked German separable verbs. In his essay The Awful German Language (1880) he complained that Germans split a verb in two and park the halves far apart. To show English readers how that feels, he split the English word departed across a long sentence, with de- at the start and parted at the very end. Imagine what he would have said about anzurufen, with a little zu hiding in the middle."
+    },
+    {
+      "id": "a2-30.s.quiz",
+      "type": "quiz",
+      "title": "Check infinitives with zu",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-30.q1",
+          "q": "Fill the gap with gehen: Ich habe vor, morgen früher nach Hause ___.",
+          "accept": [
+            "zu gehen"
+          ],
+          "why": "zu gehen",
+          "explain": "vorhaben triggers zu, and zu gehen goes to the very end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-30.q2",
+          "q": "Fill the gap with einkaufen: Vergiss nicht, heute ___!",
+          "accept": [
+            "einzukaufen"
+          ],
+          "why": "einzukaufen",
+          "explain": "einkaufen is separable, so zu goes into the middle."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-30.q3",
+          "q": "Correct the mistake: Ich versuche, meine Mutter jeden Sonntag zu anrufen.",
+          "accept": [
+            "Ich versuche, meine Mutter jeden Sonntag anzurufen."
+          ],
+          "why": "Ich versuche, meine Mutter jeden Sonntag anzurufen.",
+          "explain": "The sandwich rule: an-zu-rufen."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-30.q4",
+          "q": "Join with um ... zu: Ich lerne Deutsch. Ich will in Berlin arbeiten.",
+          "accept": [
+            "Ich lerne Deutsch, um in Berlin zu arbeiten."
+          ],
+          "why": "Ich lerne Deutsch, um in Berlin zu arbeiten.",
+          "explain": "um opens the purpose clause, zu arbeiten closes it, and ich disappears because it's the same subject."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-30.q5",
+          "q": "Ich möchte Python ___.",
+          "options": [
+            "lernen",
+            "zu lernen"
+          ],
+          "answer": 0,
+          "why": "lernen",
+          "explain": "Modal verbs and möchten never take zu.",
+          "whyNot": [
+            "",
+            "No zu after a modal."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-30.q6",
+          "q": "You hope your friend has time tomorrow. Ich hoffe, ...",
+          "options": [
+            "dass du morgen Zeit hast.",
+            "morgen Zeit zu haben."
+          ],
+          "answer": 0,
+          "why": "dass du morgen Zeit hast.",
+          "explain": "The subject changes, so you need dass. Ich hoffe, morgen Zeit zu haben means I hope I have time.",
+          "whyNot": [
+            "",
+            "That's about your own time."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-30.q7",
+          "q": "In German: It's important to drink enough water.",
+          "accept": [
+            "Es ist wichtig, genug Wasser zu trinken."
+          ],
+          "why": "Es ist wichtig, genug Wasser zu trinken.",
+          "explain": "The frame Es ist + adjective, ... zu ..., with a comma after wichtig."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-30.q8",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Ich habe keine Zeit, das Zimmer aufzuräumen.",
+            "Ich habe keine Zeit, das Zimmer zu aufräumen.",
+            "Ich habe keine Zeit, das Zimmer aufräumen."
+          ],
+          "answer": 0,
+          "why": "Ich habe keine Zeit, das Zimmer aufzuräumen.",
+          "explain": "Zeit haben triggers zu, and aufräumen is separable: aufzuräumen.",
+          "whyNot": [
+            "",
+            "zu goes inside a separable verb.",
+            "Zeit haben needs zu."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three sentences by heart and swap the verbs: Ich habe vor, nach Hause zu gehen. Es ist wichtig, pünktlich zu sein. Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+      "revisit": "a2-30.s.pattern"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 2, 3 or 8? Practise five separable verbs aloud: anzurufen, einzukaufen, aufzuräumen, mitzunehmen, auszugehen. Missed 4? Revisit um ... zu. Missed 5? Modals are the no-zu club. Missed 6? Same subject zu, different subject dass.",
+      "revisit": "a2-30.s.think"
+    },
+    {
+      "min": 7,
+      "text": "Your plans are in safe hands. Use these frames in your next real conversation and they'll stick."
+    }
+  ],
+  "task": {
+    "text": "Write your own yearly goals note in German: five sentences with five different triggers (vorhaben, versuchen, Es ist mir wichtig, Lust haben, um ... zu). Stick it on your fridge or your screen.",
+    "checklist": [
+      "Five sentences, five different triggers",
+      "zu inside every separable verb",
+      "One sentence with um ... zu"
+    ]
+  }
+}

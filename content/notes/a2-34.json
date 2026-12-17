@@ -1,0 +1,36 @@
+{
+  "key": "a2-34",
+  "lessonId": "a2-34",
+  "title": "Two-way prepositions: Wo? or Wohin?",
+  "topic": "Cases",
+  "tags": [
+    "Wechselpräpositionen",
+    "stellen",
+    "stehen",
+    "legen",
+    "dative",
+    "accusative",
+    "exam writing"
+  ],
+  "rule": "an, auf, hinter, in, neben, über, unter, vor, zwischen: Wohin? (an arrow, stellen, legen, sich setzen) takes the accusative. Wo? (a dot, stehen, liegen, sitzen) takes the dative.",
+  "body": "| Action: Wohin? + Akk | Position: Wo? + Dat |\n| --- | --- |\n| stellen: *Ich stelle den Drucker **in die** Ecke.* | stehen: *Der Drucker steht **in der** Ecke.* |\n| legen: *Ich lege das Handy **auf den** Tisch.* | liegen: *Das Handy liegt **auf dem** Tisch.* |\n| sich setzen: *Ich setze mich **aufs** Sofa.* | sitzen: *Ich sitze **auf dem** Sofa.* |\n| hängen (hängte, gehängt) | hängen (hing, gehangen) |\n\n- Upright things *stehen* (bottles, screens, plants); flat things *liegen* (phones, keys).\n- *an* for walls and edges, *auf* for tops, *in* for inside.\n- Contractions: *im, ins, am, ans, aufs*.\n- *ankommen* and time words take the dative: *am Bahnhof angekommen, am Montag, im März*.\n\n**For the exam**\n\nSchreiben Teil 1 may ask you to tell a friend where things are in your flat. Use *hängt, steht, liegt* + dative for where things are, and *Kannst du ... auf ... legen / in ... stellen?* + accusative for what they should do.",
+  "examples": [
+    {
+      "german": "Ich stelle die Flasche in den Kühlschrank.",
+      "english": "I put the bottle in the fridge."
+    },
+    {
+      "german": "Die Flasche steht im Kühlschrank.",
+      "english": "The bottle is in the fridge."
+    },
+    {
+      "german": "Das Poster hängt über der Kaffeemaschine.",
+      "english": "The poster is hanging above the coffee machine."
+    },
+    {
+      "german": "Die Schlüssel liegen auf dem Tisch.",
+      "english": "The keys are on the table."
+    }
+  ],
+  "exceptions": "Never Ich lege den Bildschirm: screens stand. Never auf der Wand: an der Wand. Plates usually stehen; towns liegen (Köln liegt am Rhein); written words stehen (Was steht in der E-Mail?)."
+}

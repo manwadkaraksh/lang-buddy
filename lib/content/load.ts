@@ -113,6 +113,14 @@ import a227 from "@/content/a2/lessons/a2-27.json";
 import a228 from "@/content/a2/lessons/a2-28.json";
 import a229 from "@/content/a2/lessons/a2-29.json";
 import a2p6 from "@/content/a2/lessons/a2-p6.json";
+import a230 from "@/content/a2/lessons/a2-30.json";
+import a231 from "@/content/a2/lessons/a2-31.json";
+import a232 from "@/content/a2/lessons/a2-32.json";
+import a2e4 from "@/content/a2/lessons/a2-e4.json";
+import a233 from "@/content/a2/lessons/a2-33.json";
+import a234 from "@/content/a2/lessons/a2-34.json";
+import a235 from "@/content/a2/lessons/a2-35.json";
+import a2p7 from "@/content/a2/lessons/a2-p7.json";
 import { Cast, Course } from "./course-schema";
 import { DEFAULT_LEVEL, LEVEL_IDS, levelOf, type LevelId } from "./levels";
 import { Lesson } from "./schema";
@@ -234,6 +242,14 @@ const A2_LESSON_FILES: Record<string, unknown> = {
   "a2-28": a228,
   "a2-29": a229,
   "a2-p6": a2p6,
+  "a2-30": a230,
+  "a2-31": a231,
+  "a2-32": a232,
+  "a2-e4": a2e4,
+  "a2-33": a233,
+  "a2-34": a234,
+  "a2-35": a235,
+  "a2-p7": a2p7,
 };
 
 type Level = { course: Course; cast: Cast; files: Record<string, unknown> };

@@ -1,0 +1,1388 @@
+{
+  "id": "a2-31",
+  "number": "31",
+  "module": "a2-m7",
+  "title": "Haircut, not hair cutting",
+  "goal": "Know which verbs take a plain infinitive without zu, and get things done for you with lassen: at the hairdresser, the garage or the bike shop.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya set five goals with Stefan.",
+    "teaser": "A strike, a bus and a ladybird."
+  },
+  "words": [
+    {
+      "id": "w.lassen",
+      "de": "lassen",
+      "en": "to have (something done); to let; to leave",
+      "pos": "verb",
+      "thirdPerson": "lässt"
+    },
+    {
+      "id": "w.friseur",
+      "de": "Friseur",
+      "en": "hairdresser (m); hair salon",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Friseure"
+    },
+    {
+      "id": "w.schneiden",
+      "de": "schneiden",
+      "en": "to cut",
+      "pos": "verb",
+      "thirdPerson": "schneidet"
+    },
+    {
+      "id": "w.haare",
+      "de": "Haare",
+      "en": "hair",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.spitzen",
+      "de": "Spitzen",
+      "en": "the ends (of hair)",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.faerben",
+      "de": "färben",
+      "en": "to dye, to colour",
+      "pos": "verb",
+      "thirdPerson": "färbt"
+    },
+    {
+      "id": "w.termin",
+      "de": "Termin",
+      "en": "appointment",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Termine"
+    },
+    {
+      "id": "w.reparieren",
+      "de": "reparieren",
+      "en": "to repair",
+      "pos": "verb",
+      "thirdPerson": "repariert"
+    },
+    {
+      "id": "w.tanzen",
+      "de": "tanzen",
+      "en": "to dance",
+      "pos": "verb",
+      "thirdPerson": "tanzt"
+    },
+    {
+      "id": "w.essen-gehen",
+      "de": "essen gehen",
+      "en": "to go out to eat",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.klingeln",
+      "de": "klingeln",
+      "en": "to ring",
+      "pos": "verb",
+      "thirdPerson": "klingelt"
+    },
+    {
+      "id": "w.sitzen-bleiben",
+      "de": "sitzen bleiben",
+      "en": "to stay seated",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-31.s.scene",
+      "type": "dialogue",
+      "title": "A fresh look for Cologne",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for second verbs at the end with no zu: schneiden lassen, tanzen gehen, klingeln hören.",
+      "moments": [
+        {
+          "id": "a2-31.scene.m1",
+          "scene": "hairdresser",
+          "time": "day",
+          "place": "Saturday, a small hair salon round the corner · Maya has come along for moral support",
+          "lines": [
+            {
+              "id": "a2-31.scene.m1.1",
+              "who": "extra",
+              "name": "Nina",
+              "look": 1,
+              "mood": "happy",
+              "de": "Hallo! Was kann ich für dich tun?",
+              "en": "Hi! What can I do for you?"
+            },
+            {
+              "id": "a2-31.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Ich möchte meine Haare schneiden.",
+              "en": "I'd like to cut my hair.",
+              "mistake": true
+            },
+            {
+              "id": "a2-31.scene.m1.3",
+              "who": "extra",
+              "name": "Nina",
+              "look": 1,
+              "mood": "happy",
+              "de": "Selbst? Dann brauchst du mich ja nicht!",
+              "en": "Yourself? Then you don't need me!"
+            },
+            {
+              "id": "a2-31.scene.m1.4",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Sie meint: Sie möchte sich die Haare schneiden lassen.",
+              "en": "She means she'd like to have her hair cut."
+            },
+            {
+              "id": "a2-31.scene.m1.5",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Ach so! Ja, ich lasse mir die Haare schneiden. Aber nicht zu kurz, bitte. Nächste Woche fahre ich nach Köln, und ich will gut aussehen.",
+              "en": "Oh, I see! Yes, I'm having my hair cut. But not too short, please. Next week I'm going to Cologne, and I want to look good."
+            },
+            {
+              "id": "a2-31.scene.m1.6",
+              "who": "extra",
+              "name": "Nina",
+              "look": 1,
+              "mood": "happy",
+              "de": "Zum Karneval? Cool! Gehst du da auch feiern?",
+              "en": "For Karneval? Cool! Are you going out partying there too?"
+            },
+            {
+              "id": "a2-31.scene.m1.7",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Klar. Maya und ich gehen am Samstag tanzen.",
+              "en": "Of course. Maya and I are going dancing on Saturday."
+            },
+            {
+              "id": "a2-31.scene.m1.8",
+              "who": "extra",
+              "name": "Nina",
+              "look": 1,
+              "mood": "neutral",
+              "de": "Okay, dann lasse ich die Haare lang und schneide nur die Spitzen. Bleib einfach entspannt sitzen.",
+              "en": "OK, then I'll leave your hair long and just trim the ends. Just stay seated and relax."
+            }
+          ],
+          "collects": [
+            "w.friseur",
+            "w.schneiden",
+            "w.haare",
+            "w.lassen",
+            "w.tanzen",
+            "w.spitzen",
+            "w.sitzen-bleiben"
+          ]
+        },
+        {
+          "id": "a2-31.scene.m2",
+          "scene": "hairdresser",
+          "time": "day",
+          "place": "Twenty minutes later",
+          "lines": [
+            {
+              "id": "a2-31.scene.m2.1",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Priya, ich höre dein Handy klingeln.",
+              "en": "Priya, I can hear your phone ringing."
+            },
+            {
+              "id": "a2-31.scene.m2.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Das ist Jonas. Er schreibt: Kommst du heute Abend mit essen?",
+              "en": "It's Jonas. He's texting: are you coming out to eat with us tonight?"
+            },
+            {
+              "id": "a2-31.scene.m2.3",
+              "who": "extra",
+              "name": "Nina",
+              "look": 1,
+              "mood": "happy",
+              "de": "So, fertig! Na, wie findest du's?",
+              "en": "Right, done! So, what do you think?"
+            },
+            {
+              "id": "a2-31.scene.m2.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Wunderschön! Danke!",
+              "en": "Beautiful! Thanks!"
+            },
+            {
+              "id": "a2-31.scene.m2.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Toll! Ich lasse mir nächste Woche die Haare färben. Hast du am Donnerstag Zeit?",
+              "en": "Great! I'm having my hair dyed next week. Do you have time on Thursday?"
+            },
+            {
+              "id": "a2-31.scene.m2.6",
+              "who": "extra",
+              "name": "Nina",
+              "look": 1,
+              "mood": "happy",
+              "de": "Klar. Ich werde dir eine schöne Farbe finden.",
+              "en": "Sure. I'll find you a lovely colour."
+            }
+          ],
+          "collects": [
+            "w.klingeln",
+            "w.essen-gehen",
+            "w.faerben",
+            "w.termin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-31.s.hoeren",
+      "type": "exercise",
+      "title": "At the hairdresser's",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Three short bits from the salon. Choose a, b or c. A tip: lassen + infinitive means someone else does it. In item 2, Maya isn't colouring her own hair.",
+      "source": {
+        "kind": "listen",
+        "place": "The hair salon",
+        "lines": [
+          {
+            "id": "a2-31.hoeren.1",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Nicht zu kurz, bitte. Nächste Woche fahre ich nach Köln.",
+            "en": "Not too short, please. Next week I'm going to Cologne."
+          },
+          {
+            "id": "a2-31.hoeren.2",
+            "who": "extra",
+            "name": "Nina",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Okay, dann lasse ich die Haare lang und schneide nur die Spitzen.",
+            "en": "OK, then I'll leave your hair long and just trim the ends."
+          },
+          {
+            "id": "a2-31.hoeren.3",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Ich lasse mir nächste Woche die Haare färben. Hast du am Donnerstag Zeit?",
+            "en": "I'm having my hair dyed next week. Do you have time on Thursday?"
+          },
+          {
+            "id": "a2-31.hoeren.4",
+            "who": "extra",
+            "name": "Nina",
+            "look": 1,
+            "mood": "happy",
+            "de": "Klar.",
+            "en": "Sure."
+          },
+          {
+            "id": "a2-31.hoeren.5",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Jonas schreibt: Kommst du heute Abend mit essen?",
+            "en": "Jonas is texting: are you coming out to eat with us tonight?"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-31.hoeren.q1",
+          "q": "What does Priya want?",
+          "options": [
+            "a short haircut",
+            "only the ends cut",
+            "a new colour"
+          ],
+          "answer": 1,
+          "why": "Nicht zu kurz ... schneide nur die Spitzen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.hoeren.q2",
+          "q": "When does Maya get her hair coloured?",
+          "options": [
+            "today",
+            "next Thursday",
+            "next Saturday"
+          ],
+          "answer": 1,
+          "why": "nächste Woche ... am Donnerstag."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.hoeren.q3",
+          "q": "What does Jonas want to do tonight?",
+          "options": [
+            "go out to eat",
+            "go dancing",
+            "go to the cinema"
+          ],
+          "answer": 0,
+          "why": "Kommst du heute Abend mit essen? Dancing is Saturday, with Maya."
+        }
+      ]
+    },
+    {
+      "id": "a2-31.s.club",
+      "type": "explore",
+      "title": "The no-zu club",
+      "intro": "Lesson 30 had zu. A small, very common group of verbs works like the modal verbs: the second verb goes to the end as a plain infinitive, never with zu. If you can say Ich muss heute arbeiten, you can build every sentence here.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Group",
+          "Example",
+          "English"
+        ],
+        "deColumns": [
+          1
+        ],
+        "rows": [
+          [
+            "modal verbs",
+            "Ich muss heute länger arbeiten.",
+            "I have to work late today."
+          ],
+          [
+            "werden (future)",
+            "Ich werde dich morgen anrufen.",
+            "I'll call you tomorrow."
+          ],
+          [
+            "lassen",
+            "Ich lasse mein Fahrrad reparieren.",
+            "I'm having my bike repaired."
+          ],
+          [
+            "gehen, fahren, kommen",
+            "Wir gehen heute schwimmen.",
+            "We're going swimming today."
+          ],
+          [
+            "sehen, hören",
+            "Ich sehe den Bus kommen.",
+            "I can see the bus coming."
+          ],
+          [
+            "bleiben",
+            "Bitte bleiben Sie sitzen.",
+            "Please remain seated."
+          ],
+          [
+            "lernen, helfen (short)",
+            "Mein Sohn lernt schwimmen.",
+            "My son is learning to swim."
+          ]
+        ]
+      },
+      "fact": "English says go swimming with -ing. German uses the infinitive: schwimmen gehen. Never Ich gehe zu schwimmen."
+    },
+    {
+      "id": "a2-31.s.lassen",
+      "type": "explore",
+      "title": "lassen: the verb that gets things done",
+      "intro": "lassen changes its vowel for du and er, sie, es: du lässt, sie lässt. In the past: ließ. It has three everyday jobs. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-31.lassen.done",
+            "label": "Have something done",
+            "de": "Ich lasse mein Auto waschen.",
+            "detail": "Someone else does it: I'm having my car washed. Also: Heute Abend lassen wir Pizza liefern.",
+            "listen": true
+          },
+          {
+            "id": "a2-31.lassen.let",
+            "label": "Let, allow",
+            "de": "Lass mich das machen!",
+            "detail": "Let me do that! My parents never let me: Meine Eltern ließen mich nie lange fernsehen.",
+            "listen": true
+          },
+          {
+            "id": "a2-31.lassen.uns",
+            "label": "Let's",
+            "de": "Lass uns etwas trinken gehen!",
+            "detail": "Let's go for a drink! The casual way to say let's.",
+            "listen": true
+          },
+          {
+            "id": "a2-31.lassen.leave",
+            "label": "Leave somewhere",
+            "de": "Ich habe meinen Schlüssel zu Hause gelassen.",
+            "detail": "I left my key at home. Here lassen has no second verb.",
+            "listen": true
+          },
+          {
+            "id": "a2-31.lassen.mal",
+            "label": "Lass mal!",
+            "de": "Lass mal, ich zahle.",
+            "detail": "Don't worry about it, I'll pay. Friendly, but too casual for Frau Kowalski.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-31.s.body",
+      "type": "explore",
+      "title": "mir die Haare, not meine Haare",
+      "intro": "With body parts, German says whose body it is with mir or sich, and uses die, den or das for the body part. Ich schneide mir die Haare means you're holding the scissors yourself: that's why Nina laughed.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "Ich wasche mir die Hände.",
+            "I wash my hands."
+          ],
+          [
+            "Er putzt sich die Zähne.",
+            "He brushes his teeth."
+          ],
+          [
+            "Ich schneide mir die Haare.",
+            "I cut my hair (myself)."
+          ],
+          [
+            "Ich lasse mir die Haare schneiden.",
+            "I'm having my hair cut."
+          ],
+          [
+            "Ich lasse mein Fahrrad reparieren.",
+            "I'm having my bike repaired."
+          ],
+          [
+            "Ich lasse den Mantel reinigen.",
+            "I'm having my coat cleaned."
+          ]
+        ]
+      },
+      "fact": "Ich lasse meine Haare schneiden is understood, but mir die Haare is what most Germans say."
+    },
+    {
+      "id": "a2-31.s.senses",
+      "type": "explore",
+      "title": "Going, seeing, staying",
+      "intro": "Free time loves gehen + infinitive. With sehen and hören, the person you perceive is in the accusative and what they're doing goes to the end. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-31.senses.gehen",
+            "label": "Going to do",
+            "de": "Wir gehen am Samstag tanzen.",
+            "detail": "Also: einkaufen gehen, essen gehen, spazieren gehen, joggen gehen.",
+            "listen": true
+          },
+          {
+            "id": "a2-31.senses.mit",
+            "label": "Coming along",
+            "de": "Kommst du mit essen?",
+            "detail": "Are you coming to eat with us?",
+            "listen": true
+          },
+          {
+            "id": "a2-31.senses.hoeren",
+            "label": "Hearing",
+            "de": "Ich höre die Nachbarn streiten.",
+            "detail": "I can hear the neighbours arguing.",
+            "listen": true
+          },
+          {
+            "id": "a2-31.senses.sehen",
+            "label": "Seeing",
+            "de": "Ich sehe dich jeden Morgen joggen.",
+            "detail": "I see you jogging every morning.",
+            "listen": true
+          },
+          {
+            "id": "a2-31.senses.bleiben",
+            "label": "Staying",
+            "de": "Bleib einfach sitzen.",
+            "detail": "Just stay seated. At school, sitzen bleiben means repeating a year.",
+            "listen": true
+          },
+          {
+            "id": "a2-31.senses.perfekt",
+            "label": "Past, to recognise",
+            "de": "Ich habe mir die Haare schneiden lassen.",
+            "detail": "I had my hair cut. With lassen, the past uses lassen again, not gelassen. With gehen it's normal: Wir sind tanzen gegangen.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-31.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Ich möchte meine Haare schneiden",
+      "goal": "I'd like to have my hair cut.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-31.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Ich möchte meine Haare schneiden.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              },
+              {
+                "do": "write",
+                "id": "wn",
+                "text": "= I'll do it myself!",
+                "at": [
+                  30,
+                  78
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-31.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "someone else does it → lassen",
+                "at": [
+                  30,
+                  135
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-31.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Ich lasse mir die Haare schneiden.",
+                "at": [
+                  30,
+                  195
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-31.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Wir gehen tanzen.",
+                "at": [
+                  30,
+                  260
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "no zu",
+                "at": [
+                  30,
+                  298
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-31.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Ich höre dein Handy klingeln.",
+                "at": [
+                  30,
+                  355
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-31.think.1",
+          "ask": "Priya said Ich möchte meine Haare schneiden. Why did Nina laugh?",
+          "answer": "It means Priya wants to cut her hair herself. Then she doesn't need a hairdresser!",
+          "why": "When a professional does the job, German uses lassen."
+        },
+        {
+          "kind": "try",
+          "id": "a2-31.think.2",
+          "prompt": "I'd like to have my hair cut:",
+          "options": [
+            "Ich möchte mir die Haare schneiden lassen.",
+            "Ich möchte meine Haare schneiden.",
+            "Ich möchte mir die Haare zu schneiden lassen."
+          ],
+          "answer": 0,
+          "explain": "lassen for a service, mir die Haare for the body part, and no zu.",
+          "whyNot": [
+            "",
+            "That's doing it yourself.",
+            "No zu in the no-zu club."
+          ],
+          "build": "Ich möchte **mir die Haare** schneiden **lassen**."
+        },
+        {
+          "kind": "try",
+          "id": "a2-31.think.3",
+          "prompt": "I'm having my bike repaired:",
+          "options": [
+            "Ich lasse mein Fahrrad reparieren.",
+            "Ich repariere mein Fahrrad lassen.",
+            "Ich lasse mein Fahrrad zu reparieren."
+          ],
+          "answer": 0,
+          "explain": "lassen in slot 2, the infinitive at the end.",
+          "whyNot": [
+            "",
+            "lassen is the conjugated verb, in slot 2.",
+            "No zu after lassen."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-31.think.4",
+          "prompt": "We're going dancing on Saturday:",
+          "options": [
+            "Wir gehen am Samstag tanzen.",
+            "Wir gehen am Samstag zu tanzen.",
+            "Wir gehen am Samstag tanzend."
+          ],
+          "answer": 0,
+          "explain": "gehen + plain infinitive at the end.",
+          "whyNot": [
+            "",
+            "No zu after gehen.",
+            "German doesn't use an -ing form here."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-31.think.5",
+          "prompt": "I can hear your phone ringing:",
+          "options": [
+            "Ich höre dein Handy klingeln.",
+            "Ich höre dein Handy zu klingeln.",
+            "Ich höre, dein Handy klingeln."
+          ],
+          "answer": 0,
+          "explain": "hören + accusative + infinitive at the end, no comma.",
+          "whyNot": [
+            "",
+            "No zu after hören.",
+            "No comma: it's one idea."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-31.think.6",
+          "ask": "So who's in the no-zu club?",
+          "answer": "Modal verbs, werden, lassen, gehen, fahren and kommen, sehen and hören, bleiben.",
+          "why": "Everything else that takes a second verb usually needs zu."
+        }
+      ],
+      "finish": {
+        "de": "Ich lasse mir die Haare schneiden. Aber nicht zu kurz, bitte!",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-31.s.practice",
+      "type": "practice",
+      "title": "Infinitive without zu",
+      "rule": "No zu after modal verbs, werden, lassen, gehen, fahren, kommen, sehen, hören and bleiben. lassen + infinitive means someone else does it.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-31.prac.q1",
+          "q": "Ich gehe heute Abend ___.",
+          "options": [
+            "tanzen",
+            "zu tanzen"
+          ],
+          "answer": 0,
+          "why": "gehen + infinitive never takes zu.",
+          "whyNot": [
+            "",
+            "No zu after gehen."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.prac.q2",
+          "q": "Ich habe keine Lust, heute ___.",
+          "options": [
+            "zu kochen",
+            "kochen"
+          ],
+          "answer": 0,
+          "why": "Lust haben is a zu trigger from Lesson 30.",
+          "whyNot": [
+            "",
+            "Lust haben needs zu."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-31.prac.q3",
+          "q": "Use lassen, starting with Ich: Der Mechaniker repariert mein Fahrrad.",
+          "accept": [
+            "Ich lasse mein Fahrrad reparieren."
+          ],
+          "why": "Ich lasse mein Fahrrad reparieren."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-31.prac.q4",
+          "q": "Correct the mistake (Priya is at the hairdresser): Ich möchte meine Haare schneiden.",
+          "accept": [
+            "Ich möchte mir die Haare schneiden lassen.",
+            "Ich möchte meine Haare schneiden lassen."
+          ],
+          "why": "Ich möchte mir die Haare schneiden lassen."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-31.prac.q5",
+          "q": "In German: I can hear the neighbours singing.",
+          "accept": [
+            "Ich höre die Nachbarn singen."
+          ],
+          "why": "Ich höre die Nachbarn singen. No zu and no -ing form."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.prac.q6",
+          "q": "Wir sind gestern schwimmen ___.",
+          "options": [
+            "gegangen",
+            "gehen",
+            "zu gehen"
+          ],
+          "answer": 0,
+          "why": "With gehen, the Perfekt uses the normal participle and sein.",
+          "whyNot": [
+            "",
+            "Only lassen, sehen, hören and modals use the double infinitive.",
+            "No zu."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.prac.q7",
+          "q": "Maya ___ sich die Haare färben.",
+          "options": [
+            "lässt",
+            "lasst",
+            "lasse"
+          ],
+          "answer": 0,
+          "why": "sie lässt: a vowel change for er, sie, es.",
+          "whyNot": [
+            "",
+            "lasst is for ihr.",
+            "lasse is for ich."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-31.s.cards",
+      "type": "flipCards",
+      "title": "Salon phrases",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-31.card.1",
+          "de": "Ich hätte gern einen Termin zum Schneiden.",
+          "back": "Book an appointment.",
+          "wordId": "w.termin"
+        },
+        {
+          "id": "a2-31.card.2",
+          "de": "Nur die Spitzen, bitte.",
+          "back": "Ask for just a trim.",
+          "wordId": "w.spitzen"
+        },
+        {
+          "id": "a2-31.card.3",
+          "de": "Nicht zu kurz!",
+          "back": "Ask them not to cut too much."
+        },
+        {
+          "id": "a2-31.card.4",
+          "de": "Was kostet Waschen, Schneiden, Föhnen?",
+          "back": "Ask the price of wash, cut and blow-dry."
+        },
+        {
+          "id": "a2-31.card.5",
+          "de": "Wie lange dauert das?",
+          "back": "Ask how long it takes."
+        },
+        {
+          "id": "a2-31.card.6",
+          "de": "Stimmt so.",
+          "back": "Keep the change: a small tip when you pay."
+        }
+      ]
+    },
+    {
+      "id": "a2-31.s.lesen",
+      "type": "exercise",
+      "title": "The price list",
+      "skill": "lesen",
+      "part": "Teil 2",
+      "intro": "The price list at Salon Nina. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "screen",
+          "heading": "Salon Nina · Preise",
+          "lines": [
+            {
+              "id": "a2-31.price.1",
+              "de": "Damen: Waschen, Schneiden, Föhnen 45 € · Nur Schneiden 32 € · Färben ab 55 €",
+              "en": "Women: wash, cut, blow-dry €45 · cut only €32 · colour from €55"
+            },
+            {
+              "id": "a2-31.price.2",
+              "de": "Herren: Schneiden 25 € · Bart 12 €",
+              "en": "Men: cut €25 · beard €12"
+            },
+            {
+              "id": "a2-31.price.3",
+              "de": "Kinder bis 12 Jahre: 15 €",
+              "en": "Children up to 12: €15"
+            },
+            {
+              "id": "a2-31.price.4",
+              "de": "Dienstag–Freitag 9–19 Uhr, Samstag 9–14 Uhr. Montag geschlossen.",
+              "en": "Tuesday–Friday 9 am–7 pm, Saturday 9 am–2 pm. Closed on Mondays."
+            },
+            {
+              "id": "a2-31.price.5",
+              "de": "Termine online oder telefonisch.",
+              "en": "Appointments online or by phone."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-31.lesen.q1",
+          "q": "Priya wants wash, cut and blow-dry. Price?",
+          "options": [
+            "32 €",
+            "45 €",
+            "55 €"
+          ],
+          "answer": 1,
+          "why": "Waschen, Schneiden, Föhnen 45 €."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.lesen.q2",
+          "q": "Jonas wants a haircut and his beard trimmed. Price?",
+          "options": [
+            "25 €",
+            "37 €",
+            "12 €"
+          ],
+          "answer": 1,
+          "why": "25 € + 12 € = 37 €."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.lesen.q3",
+          "q": "Can Maya come on Monday at 10?",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "answer": 1,
+          "why": "Montag geschlossen."
+        }
+      ]
+    },
+    {
+      "id": "a2-31.s.schreiben",
+      "type": "yourTurn",
+      "title": "Change an appointment",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "You have an appointment at Salon Nina on Thursday, but you have to work late. Write a message (20 to 30 words).",
+      "points": [
+        "Say you can't come and why.",
+        "Ask for another appointment.",
+        "Say what you want done."
+      ],
+      "words": [
+        "Hallo Nina,",
+        "leider kann ich am ... nicht kommen, weil ...",
+        "Geht es am ...?",
+        "Ich möchte mir ... lassen."
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-31.chat.1",
+              "who": "priya",
+              "de": "Hallo Nina, leider kann ich am Donnerstag nicht kommen, weil ich lange arbeiten muss. Geht es am Samstagvormittag? Ich möchte mir wieder nur die Spitzen schneiden lassen. Danke! Priya",
+              "en": "Hi Nina, unfortunately I can't come on Thursday, because I have to work late. Does Saturday morning work? I'd like just the ends cut again. Thanks! Priya",
+              "time": "12:40"
+            }
+          ]
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 1: three points, one sentence each. muss, möchte and lassen all send the second verb to the end, with no zu."
+    },
+    {
+      "id": "a2-31.s.sprechen",
+      "type": "yourTurn",
+      "title": "Going out tonight",
+      "skill": "sprechen",
+      "part": "Teil 3",
+      "task": "Exam style: you and a friend want to go out tonight. Suggest something with gehen + infinitive, react to your friend's idea, and agree on what and when.",
+      "points": [
+        "Suggest an activity.",
+        "Say no to one idea, with a reason.",
+        "Agree on a plan and a time."
+      ],
+      "words": [
+        "Gehen wir heute Abend ...?",
+        "Kommst du mit ...?",
+        "Lass uns lieber ...",
+        "Treffen wir uns um ...?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "A: Gehen wir heute Abend tanzen?",
+            "en": "A: Shall we go dancing tonight?"
+          },
+          {
+            "de": "B: Hm, ich muss morgen früh aufstehen. Lass uns lieber essen gehen.",
+            "en": "B: Hm, I have to get up early tomorrow. Let's go out to eat instead."
+          },
+          {
+            "de": "A: Gute Idee. Kommst du mit zum Inder an der Ecke?",
+            "en": "A: Good idea. Are you coming to the Indian place on the corner?"
+          },
+          {
+            "de": "B: Gern! Treffen wir uns um sieben?",
+            "en": "B: Gladly! Shall we meet at seven?"
+          },
+          {
+            "de": "A: Super, abgemacht!",
+            "en": "A: Great, it's a deal!"
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 3: suggest, refuse with a reason, agree. Lass uns ... is the friendly way to make a counter-suggestion."
+    },
+    {
+      "id": "a2-31.s.bild",
+      "type": "yourTurn",
+      "title": "The salon",
+      "skill": "bild",
+      "task": "Describe the photo of a small hair salon. Then say what you have done here, and what you do yourself, with lassen.",
+      "points": [
+        "What can you see, and where?",
+        "What do you have done at the hairdresser's? (Ich lasse mir ...)",
+        "What do you never let anyone do? (Ich lasse ... nie ...)"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "vorne, hinten, rechts, links",
+        "Ich lasse mir die Haare schneiden / färben.",
+        "Meine Haare föhne ich selbst."
+      ],
+      "picture": {
+        "id": "hair-salon",
+        "spots": [
+          {
+            "id": "salon-stuhl",
+            "x": 45,
+            "y": 76,
+            "article": "der",
+            "de": "Friseurstuhl",
+            "en": "the salon chair"
+          },
+          {
+            "id": "salon-spiegel",
+            "x": 26,
+            "y": 30,
+            "article": "der",
+            "de": "Spiegel",
+            "en": "the mirror"
+          },
+          {
+            "id": "salon-haarspray",
+            "x": 21,
+            "y": 56,
+            "article": "das",
+            "de": "Haarspray",
+            "en": "the hairspray"
+          },
+          {
+            "id": "salon-foehn",
+            "x": 23,
+            "y": 79,
+            "article": "der",
+            "de": "Föhn",
+            "en": "the hairdryer"
+          },
+          {
+            "id": "salon-trockenhaube",
+            "x": 84,
+            "y": 58,
+            "article": "die",
+            "de": "Trockenhaube",
+            "en": "the hood dryer"
+          },
+          {
+            "id": "salon-jacken",
+            "x": 67,
+            "y": 55,
+            "article": "die",
+            "de": "Jacken",
+            "en": "the coats"
+          },
+          {
+            "id": "salon-sessel",
+            "x": 55,
+            "y": 59,
+            "article": "die",
+            "de": "Sessel",
+            "en": "the armchairs"
+          },
+          {
+            "id": "salon-fenster",
+            "x": 49,
+            "y": 42,
+            "article": "das",
+            "de": "Schaufenster",
+            "en": "the shop window"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen kleinen, hellen Friseursalon.",
+            "en": "In the picture you can see a small, bright hair salon."
+          },
+          {
+            "de": "Vorne steht ein schwarzer Friseurstuhl vor einem Spiegel.",
+            "en": "In front there's a black salon chair in front of a mirror."
+          },
+          {
+            "de": "Rechts steht eine Trockenhaube, und hinten warten Sessel am Fenster.",
+            "en": "On the right there's a hood dryer, and at the back armchairs wait by the window."
+          },
+          {
+            "de": "Hier lasse ich mir alle drei Monate die Haare schneiden.",
+            "en": "This is where I have my hair cut every three months."
+          },
+          {
+            "de": "Aber föhnen? Das mache ich selbst. Das lasse ich nie machen!",
+            "en": "But blow-drying? I do that myself. I never have that done!"
+          }
+        ]
+      },
+      "tip": "sich die Haare schneiden lassen: someone else does it. Ich schneide mir die Haare: you do it yourself."
+    },
+    {
+      "id": "a2-31.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-31.mistake.1",
+          "when": "Saturday, the hair salon",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-31.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich möchte meine Haare schneiden.",
+            "en": "I'd like to cut my hair."
+          },
+          "reply": {
+            "id": "a2-31.mistake.1.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Sie möchte sich die Haare schneiden lassen.",
+            "en": "She'd like to have her hair cut."
+          },
+          "fix": "When someone else does the job, use lassen: Ich möchte mir die Haare schneiden lassen."
+        },
+        {
+          "id": "a2-31.mistake.2",
+          "when": "Saturday evening, the WG",
+          "setup": "Priya answers Jonas.",
+          "said": {
+            "id": "a2-31.mistake.2.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Ja, ich komme mit, aber zuerst gehe ich einzukaufen.",
+            "en": "Yes, I'm coming, but first I'm going shopping."
+          },
+          "reply": {
+            "id": "a2-31.mistake.2.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Einkaufen gehen. Ohne zu! Und bring Chips mit.",
+            "en": "Einkaufen gehen. Without zu! And bring crisps."
+          },
+          "fix": "No zu after gehen: Ich gehe einkaufen. With um it's different: Ich gehe in die Stadt, um einzukaufen."
+        },
+        {
+          "id": "a2-31.mistake.3",
+          "when": "Monday, the office",
+          "setup": "Priya is leaving work.",
+          "said": {
+            "id": "a2-31.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Ich lasse das Büro um sechs.",
+            "en": "I leave the office at six."
+          },
+          "reply": {
+            "id": "a2-31.mistake.3.reply",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Du verlässt das Büro. Lassen ist für Sachen: Ich lasse die Jacke hier.",
+            "en": "Du verlässt das Büro. Lassen is for things: I'll leave my jacket here."
+          },
+          "fix": "To leave a place or a person is verlassen. To leave something somewhere is lassen."
+        }
+      ]
+    },
+    {
+      "id": "a2-31.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "German hair salons often have names built on the word Haar. On many high streets you'll find Haarmonie (from Harmonie, harmony) or Haargenau (haargenau means exactly, literally to the hair). And the word for hairdresser has two accepted spellings: Friseur, from French, and the more German-looking Frisör. Both are in the Duden dictionary."
+    },
+    {
+      "id": "a2-31.s.quiz",
+      "type": "quiz",
+      "title": "Check infinitives without zu",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-31.q1",
+          "q": "Ich gehe heute Abend ___.",
+          "options": [
+            "tanzen",
+            "zu tanzen"
+          ],
+          "answer": 0,
+          "why": "tanzen",
+          "explain": "gehen + infinitive never takes zu.",
+          "whyNot": [
+            "",
+            "No zu after gehen."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.q2",
+          "q": "Ich habe keine Lust, heute ___.",
+          "options": [
+            "zu kochen",
+            "kochen"
+          ],
+          "answer": 0,
+          "why": "zu kochen",
+          "explain": "Lust haben is a zu trigger from Lesson 30.",
+          "whyNot": [
+            "",
+            "Lust haben needs zu."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-31.q3",
+          "q": "Use lassen, starting with Ich: Der Mechaniker repariert mein Fahrrad.",
+          "accept": [
+            "Ich lasse mein Fahrrad reparieren."
+          ],
+          "why": "Ich lasse mein Fahrrad reparieren.",
+          "explain": "Someone else does the job, so lassen + infinitive at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-31.q4",
+          "q": "Correct the mistake (Priya is at the hairdresser): Ich möchte meine Haare schneiden.",
+          "accept": [
+            "Ich möchte mir die Haare schneiden lassen.",
+            "Ich möchte meine Haare schneiden lassen."
+          ],
+          "why": "Ich möchte mir die Haare schneiden lassen.",
+          "explain": "You need lassen, and mir die Haare is the natural body-part pattern."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-31.q5",
+          "q": "In German: I can hear the neighbours singing.",
+          "accept": [
+            "Ich höre die Nachbarn singen."
+          ],
+          "why": "Ich höre die Nachbarn singen.",
+          "explain": "hören + accusative + infinitive at the end, no zu, no -ing form."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.q6",
+          "q": "Wir sind gestern schwimmen ___.",
+          "options": [
+            "gegangen",
+            "gehen",
+            "zu gehen"
+          ],
+          "answer": 0,
+          "why": "gegangen",
+          "explain": "With gehen, the Perfekt uses the normal participle and sein.",
+          "whyNot": [
+            "",
+            "Only lassen, sehen, hören and modals use the double infinitive.",
+            "No zu."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.q7",
+          "q": "Put into the Perfekt: Ich lasse mir die Haare schneiden.",
+          "options": [
+            "Ich habe mir die Haare schneiden lassen.",
+            "Ich habe mir die Haare geschnitten gelassen.",
+            "Ich bin mir die Haare schneiden lassen."
+          ],
+          "answer": 0,
+          "why": "Ich habe mir die Haare schneiden lassen.",
+          "explain": "The double infinitive: lassen stays lassen.",
+          "whyNot": [
+            "",
+            "Not two participles.",
+            "lassen takes haben."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-31.q8",
+          "q": "Which sentence is correct?",
+          "options": [
+            "Ich verlasse das Büro um sechs.",
+            "Ich lasse das Büro um sechs.",
+            "Ich lasse das Büro um sechs verlassen."
+          ],
+          "answer": 0,
+          "why": "Ich verlasse das Büro um sechs.",
+          "explain": "To leave a place is verlassen.",
+          "whyNot": [
+            "",
+            "lassen is for leaving things somewhere.",
+            "That means you have someone else leave it."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three lines by heart: Ich lasse mir die Haare schneiden. Ich gehe einkaufen. Kommst du mit essen? They cover the two most useful patterns in this lesson.",
+      "revisit": "a2-31.s.club"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1, 2 or 6? Make two lists: no zu (modals, werden, lassen, gehen, sehen, hören, bleiben) and zu (almost everything else). Missed 3, 4 or 7? Say five Ich lasse ... sentences aloud. Missed 5? Reread Going, seeing, staying.",
+      "revisit": "a2-31.s.think"
+    },
+    {
+      "min": 7,
+      "text": "You know exactly which verbs need zu and which don't. That puts you ahead of many B1 learners."
+    }
+  ],
+  "task": {
+    "text": "Book something you need done (a haircut, a bike repair, a phone screen) in German, by phone or online. Use Ich möchte ... lassen, or at the hairdresser: Ich möchte mir die Haare schneiden lassen. Nur die Spitzen, bitte.",
+    "checklist": [
+      "One real booking, by phone or online",
+      "Ich möchte ... lassen",
+      "No zu anywhere after lassen, gehen or a modal"
+    ]
+  }
+}

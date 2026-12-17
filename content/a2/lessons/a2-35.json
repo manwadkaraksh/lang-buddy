@@ -1,0 +1,1290 @@
+{
+  "id": "a2-35",
+  "number": "35",
+  "module": "a2-m7",
+  "title": "Who's behind the mask?",
+  "goal": "Guess and speculate in German, from maybe to it must be, with adverbs, dass clauses, modal verbs and werden + wohl.",
+  "minutes": 30,
+  "story": {
+    "previously": "The team moved into a bigger office.",
+    "teaser": "Priya needs a report from Lena."
+  },
+  "words": [
+    {
+      "id": "w.vielleicht",
+      "de": "vielleicht",
+      "en": "maybe",
+      "pos": "adv"
+    },
+    {
+      "id": "w.wahrscheinlich",
+      "de": "wahrscheinlich",
+      "en": "probably",
+      "pos": "adv"
+    },
+    {
+      "id": "w.bestimmt",
+      "de": "bestimmt",
+      "en": "surely, I bet",
+      "pos": "adv"
+    },
+    {
+      "id": "w.vermuten",
+      "de": "vermuten",
+      "en": "to suspect, to guess",
+      "pos": "verb",
+      "thirdPerson": "vermutet"
+    },
+    {
+      "id": "w.annehmen",
+      "de": "annehmen",
+      "en": "to assume",
+      "pos": "verb",
+      "thirdPerson": "nimmt an"
+    },
+    {
+      "id": "w.raten",
+      "de": "raten",
+      "en": "to guess",
+      "pos": "verb",
+      "thirdPerson": "rät"
+    },
+    {
+      "id": "w.kostuem",
+      "de": "Kostüm",
+      "en": "costume",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Kostüme"
+    },
+    {
+      "id": "w.ahnung",
+      "de": "Ahnung",
+      "en": "idea, clue",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.keine-ahnung",
+      "de": "Keine Ahnung.",
+      "en": "No idea.",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.verkleiden",
+      "de": "sich verkleiden",
+      "en": "to dress up",
+      "pos": "verb",
+      "thirdPerson": "verkleidet sich"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-35.s.scene",
+      "type": "dialogue",
+      "title": "Lena's costume quiz",
+      "caption": "Listen first without reading. Then listen again and read along. Listen for how sure each person is: könnte, muss, wird wohl, kann jeder sein.",
+      "moments": [
+        {
+          "id": "a2-35.scene.m1",
+          "scene": "office",
+          "time": "day",
+          "place": "Early March, the new office · Lena has put Karneval and Fasching photos on the big screen",
+          "lines": [
+            {
+              "id": "a2-35.scene.m1.1",
+              "who": "lena",
+              "mood": "happy",
+              "de": "So! Kostüm-Quiz. Wer ist der Pirat?",
+              "en": "Right! Costume quiz. Who's the pirate?"
+            },
+            {
+              "id": "a2-35.scene.m1.2",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Hm. Das könnte Stefan sein. Er ist so groß.",
+              "en": "Hmm. That could be Stefan. He's so tall."
+            },
+            {
+              "id": "a2-35.scene.m1.3",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Ich? Nein. Karneval ist nicht mein Ding.",
+              "en": "Me? No. Karneval isn't my thing."
+            },
+            {
+              "id": "a2-35.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Dann vielleicht das ist Lenas Freund?",
+              "en": "Then maybe that's Lena's boyfriend?",
+              "mistake": true
+            },
+            {
+              "id": "a2-35.scene.m1.5",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Vielleicht ist das mein Freund! Verb auf Platz zwei, Priya! Aber ja, richtig: Das ist Toni, beim Fasching in München.",
+              "en": "Vielleicht ist das my boyfriend! Verb in second place, Priya! But yes, correct: that's Toni, at Fasching in Munich."
+            }
+          ],
+          "collects": [
+            "w.kostuem",
+            "w.vielleicht"
+          ]
+        },
+        {
+          "id": "a2-35.scene.m2",
+          "scene": "office",
+          "time": "day",
+          "place": "The next photos",
+          "lines": [
+            {
+              "id": "a2-35.scene.m2.1",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Nächstes Foto: der Marienkäfer.",
+              "en": "Next photo: the ladybird."
+            },
+            {
+              "id": "a2-35.scene.m2.2",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Das muss Priya sein. Sie war doch in Köln.",
+              "en": "That must be Priya. She was in Cologne, after all."
+            },
+            {
+              "id": "a2-35.scene.m2.3",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Richtig! Und die Hexe neben ihr?",
+              "en": "Correct! And the witch next to her?"
+            },
+            {
+              "id": "a2-35.scene.m2.4",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Das wird wohl Maya sein.",
+              "en": "That'll be Maya, I suppose."
+            },
+            {
+              "id": "a2-35.scene.m2.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Falsch! Das ist meine Freundin Grace. Ich bin der Fuchs dahinter.",
+              "en": "Wrong! That's my friend Grace. I'm the fox behind her."
+            }
+          ],
+          "collects": [
+            "w.raten"
+          ]
+        },
+        {
+          "id": "a2-35.scene.m3",
+          "scene": "office",
+          "time": "day",
+          "place": "The last photo",
+          "lines": [
+            {
+              "id": "a2-35.scene.m3.1",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Letztes Foto: eine Biene mit zwei kleinen Kindern, in Düsseldorf.",
+              "en": "Last photo: a bee with two small children, in Düsseldorf."
+            },
+            {
+              "id": "a2-35.scene.m3.2",
+              "who": "maya",
+              "mood": "confused",
+              "de": "Keine Ahnung. Das kann jeder sein.",
+              "en": "No idea. That could be anyone."
+            },
+            {
+              "id": "a2-35.scene.m3.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Moment. Ich vermute, dass das jemand aus dem Team ist. Die Biene trägt eine rote Uhr. Stefan, du trägst doch auch immer eine rote Uhr ...",
+              "en": "Hang on. I suspect it's someone from the team. The bee is wearing a red watch. Stefan, you always wear a red watch too ..."
+            },
+            {
+              "id": "a2-35.scene.m3.4",
+              "who": "stefan",
+              "mood": "surprised",
+              "de": "Meine Schwester wohnt in Düsseldorf. Das sind meine Neffen.",
+              "en": "My sister lives in Düsseldorf. Those are my nephews."
+            },
+            {
+              "id": "a2-35.scene.m3.5",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Ha! Nicht mein Ding! Helau, Stefan!",
+              "en": "Ha! Not my thing! Helau, Stefan!"
+            },
+            {
+              "id": "a2-35.scene.m3.6",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "Okay, okay. Zurück an die Arbeit.",
+              "en": "OK, OK. Back to work."
+            }
+          ],
+          "collects": [
+            "w.keine-ahnung",
+            "w.vermuten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-35.s.hoeren",
+      "type": "exercise",
+      "title": "The costume quiz",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Three bits from the quiz. Choose a, b or c. A tip: muss in a guess means I'm almost sure, not have to.",
+      "source": {
+        "kind": "listen",
+        "place": "The new office",
+        "lines": [
+          {
+            "id": "a2-35.hoeren.1",
+            "who": "maya",
+            "mood": "confused",
+            "de": "Das könnte Stefan sein.",
+            "en": "That could be Stefan."
+          },
+          {
+            "id": "a2-35.hoeren.2",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Richtig, das ist Toni, mein Freund.",
+            "en": "Correct, that's Toni, my boyfriend."
+          },
+          {
+            "id": "a2-35.hoeren.3",
+            "who": "stefan",
+            "mood": "neutral",
+            "de": "Das muss Priya sein. Sie war doch in Köln.",
+            "en": "That must be Priya. She was in Cologne, after all."
+          },
+          {
+            "id": "a2-35.hoeren.4",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Die Biene trägt eine rote Uhr. Stefan, du trägst doch auch immer eine rote Uhr.",
+            "en": "The bee is wearing a red watch. Stefan, you always wear a red watch too."
+          },
+          {
+            "id": "a2-35.hoeren.5",
+            "who": "stefan",
+            "mood": "surprised",
+            "de": "Meine Schwester wohnt in Düsseldorf. Das sind meine Neffen.",
+            "en": "My sister lives in Düsseldorf. Those are my nephews."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-35.hoeren.q1",
+          "q": "Who is the pirate?",
+          "options": [
+            "Stefan",
+            "Lena's boyfriend",
+            "Jonas"
+          ],
+          "answer": 1,
+          "why": "Das ist Toni, mein Freund."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-35.hoeren.q2",
+          "q": "How sure is Stefan that the ladybird is Priya?",
+          "options": [
+            "not sure",
+            "quite sure",
+            "very sure"
+          ],
+          "answer": 2,
+          "why": "Das muss Priya sein: a logical conclusion, because she was in Cologne."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-35.hoeren.q3",
+          "q": "Who is the bee?",
+          "options": [
+            "Maya",
+            "Stefan",
+            "Lena's sister"
+          ],
+          "answer": 1,
+          "why": "The red watch, and Stefan's sister lives in Düsseldorf: those are his nephews."
+        }
+      ]
+    },
+    {
+      "id": "a2-35.s.scale",
+      "type": "explore",
+      "title": "The certainty scale",
+      "intro": "German has a whole ladder for guessing. Here it is with the same photo every time, from almost sure down to impossible. The percentages are a rough feeling, not a law.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "How sure?",
+          "Adverb",
+          "Modal verb or werden",
+          "dass"
+        ],
+        "deColumns": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "almost 100%",
+            "Das ist sicher Stefan.",
+            "Das muss Stefan sein.",
+            "Ich bin sicher, dass ..."
+          ],
+          [
+            "about 90%",
+            "Das ist bestimmt Stefan.",
+            "Das dürfte Stefan sein.",
+            "Ich bin ziemlich sicher, dass ..."
+          ],
+          [
+            "about 75%",
+            "Das ist wahrscheinlich Stefan.",
+            "Das wird wohl Stefan sein.",
+            "Ich vermute, dass ..."
+          ],
+          [
+            "about 50%",
+            "Das ist vielleicht Stefan.",
+            "Das kann / könnte Stefan sein.",
+            "Ich glaube, dass ..."
+          ],
+          [
+            "no idea",
+            "Keine Ahnung.",
+            "",
+            "Ich weiß nicht, ob ..."
+          ],
+          [
+            "about 0%",
+            "Das ist bestimmt nicht Stefan.",
+            "Das kann nicht Stefan sein.",
+            "Ich glaube nicht, dass ..."
+          ]
+        ]
+      },
+      "fact": "dürfte sounds a little formal. You'll read it in the news more than you'll hear it at the Späti."
+    },
+    {
+      "id": "a2-35.s.modals",
+      "type": "explore",
+      "title": "Modal verbs with a second job",
+      "intro": "You know modal verbs for ability, duty and permission. They also say how sure you are: the modal in slot 2, the infinitive at the end. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-35.modals.muss",
+            "label": "muss: must be",
+            "de": "Das Licht ist an. Frau Schulz muss zu Hause sein.",
+            "detail": "A logical conclusion: there's no other explanation.",
+            "listen": true
+          },
+          {
+            "id": "a2-35.modals.duerfte",
+            "label": "dürfte: is probably",
+            "de": "Das dürfte der neue Kollege sein.",
+            "detail": "Nothing to do with permission. A fixed guessing form for now; the grammar behind it comes in Module 8.",
+            "listen": true
+          },
+          {
+            "id": "a2-35.modals.koennte",
+            "label": "könnte: could be",
+            "de": "Sie könnte im Stau stehen.",
+            "detail": "The guess doesn't have to be about sein.",
+            "listen": true
+          },
+          {
+            "id": "a2-35.modals.kann",
+            "label": "kann: it's possible",
+            "de": "Das kann jeder sein.",
+            "detail": "Also: Das kann eine Weile dauern.",
+            "listen": true
+          },
+          {
+            "id": "a2-35.modals.kannnicht",
+            "label": "kann nicht: can't be",
+            "de": "Das kann nicht Jonas sein. Er ist in Hamburg.",
+            "detail": "Impossible. Careful: muss nicht means not necessarily.",
+            "listen": true
+          },
+          {
+            "id": "a2-35.modals.wohl",
+            "label": "wird wohl: will be, I suppose",
+            "de": "Das Handy klingelt. Das wird wohl Amma sein.",
+            "detail": "werden + wohl + infinitive is a guess about now, just like English That'll be Amma.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-35.s.dass",
+      "type": "explore",
+      "title": "Guessing with dass, and reacting",
+      "intro": "For a full guess, use a main clause and dass: the verb goes to the end. In speech, glauben and schätzen often drop dass, and then normal word order comes back: Ich glaube, das ist Maya.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "Ich vermute, dass das jemand aus dem Team ist.",
+            "I suspect it's someone from the team."
+          ],
+          [
+            "Ich nehme an, dass der Kurs heute ausfällt.",
+            "I assume the class is cancelled today."
+          ],
+          [
+            "Es kann sein, dass ich später komme.",
+            "I might be late."
+          ],
+          [
+            "Ich bin mir nicht sicher, ob er heute arbeitet.",
+            "I'm not sure whether he's working today."
+          ],
+          [
+            "Rate mal! · Richtig! · Falsch geraten! · Knapp daneben!",
+            "Have a guess! · Correct! · Wrong guess! · Close, but no!"
+          ],
+          [
+            "Da liegst du falsch. · Du hast es erraten!",
+            "You're wrong there. · You've guessed it!"
+          ]
+        ]
+      },
+      "fact": "To guess about the past at A2, add an adverb to the Perfekt: Er hat wahrscheinlich den Bus verpasst."
+    },
+    {
+      "id": "a2-35.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Vielleicht das ist",
+      "goal": "Maybe that's Lena's boyfriend.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-35.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Vielleicht das ist Lenas Freund.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-35.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Vielleicht ist das Lenas Freund.",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "slot 1, then the verb",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-35.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Das muss Priya sein.",
+                "at": [
+                  30,
+                  195
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-35.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Jonas wird wohl noch schlafen.",
+                "at": [
+                  30,
+                  255
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-35.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "e",
+                "text": "Ich vermute, dass der Zug Verspätung hat.",
+                "at": [
+                  30,
+                  315
+                ],
+                "size": 21,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-35.think.1",
+          "ask": "Priya said Vielleicht das ist Lenas Freund. Why did Lena correct her?",
+          "answer": "vielleicht in slot 1 pushes the verb into slot 2: Vielleicht ist das Lenas Freund.",
+          "why": "It copies English Maybe that is. German keeps the verb second."
+        },
+        {
+          "kind": "try",
+          "id": "a2-35.think.2",
+          "prompt": "Maybe he's ill:",
+          "options": [
+            "Vielleicht ist er krank.",
+            "Vielleicht er ist krank.",
+            "Vielleicht er krank ist."
+          ],
+          "answer": 0,
+          "explain": "Adverb in slot 1, verb next, subject after it.",
+          "whyNot": [
+            "",
+            "The verb must come second.",
+            "The verb only goes to the end after words like dass."
+          ],
+          "build": "**Vielleicht ist** er krank."
+        },
+        {
+          "kind": "try",
+          "id": "a2-35.think.3",
+          "prompt": "The light is on. You're sure Frau Schulz is at home:",
+          "options": [
+            "Frau Schulz muss zu Hause sein.",
+            "Frau Schulz kann zu Hause sein.",
+            "Frau Schulz muss nicht zu Hause sein."
+          ],
+          "answer": 0,
+          "explain": "muss is a logical conclusion from the evidence.",
+          "whyNot": [
+            "",
+            "kann is only possible.",
+            "muss nicht means not necessarily."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-35.think.4",
+          "prompt": "Turn it into a guess with werden + wohl: Wahrscheinlich schläft Jonas noch.",
+          "options": [
+            "Jonas wird wohl noch schlafen.",
+            "Jonas wird wohl noch schläft.",
+            "Jonas schläft wohl noch werden."
+          ],
+          "answer": 0,
+          "explain": "werden in slot 2, wohl in the middle, the infinitive at the end. A guess about now.",
+          "whyNot": [
+            "",
+            "After werden, the infinitive: schlafen.",
+            "werden comes second."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-35.think.5",
+          "prompt": "I suspect the train is late:",
+          "options": [
+            "Ich vermute, dass der Zug Verspätung hat.",
+            "Ich vermute, dass der Zug hat Verspätung.",
+            "Ich vermute, der Zug Verspätung hat."
+          ],
+          "answer": 0,
+          "explain": "In a dass clause the verb goes to the end.",
+          "whyNot": [
+            "",
+            "dass sends the verb to the end.",
+            "Without dass, normal order: der Zug hat Verspätung."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-35.think.6",
+          "ask": "So which three tools cover almost every guess?",
+          "answer": "Vielleicht ist das ... Das könnte ... sein. Das muss ... sein.",
+          "why": "From maybe to almost sure. Add wird wohl and dass when you're ready."
+        }
+      ],
+      "finish": {
+        "de": "Vielleicht ist das Lenas Freund?",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-35.s.practice",
+      "type": "practice",
+      "title": "How sure are you?",
+      "rule": "vielleicht, wahrscheinlich, bestimmt; könnte, wird wohl, muss; kann nicht for impossible. An adverb in slot 1 pushes the verb into slot 2.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-35.prac.q1",
+          "q": "From least sure to most sure:",
+          "options": [
+            "vielleicht, wahrscheinlich, bestimmt",
+            "bestimmt, vielleicht, wahrscheinlich",
+            "wahrscheinlich, bestimmt, vielleicht"
+          ],
+          "answer": 0,
+          "why": "About 50%, about 75%, about 90%.",
+          "whyNot": [
+            "",
+            "bestimmt is the surest.",
+            "vielleicht is the least sure."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.prac.q2",
+          "q": "Das Licht ist an. Frau Schulz ___ zu Hause sein. (You're sure.)",
+          "accept": [
+            "muss"
+          ],
+          "why": "muss: a logical conclusion from the evidence."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.prac.q3",
+          "q": "Das ___ nicht Jonas sein. Er ist in Hamburg.",
+          "accept": [
+            "kann"
+          ],
+          "why": "kann nicht: it's impossible."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.prac.q4",
+          "q": "Correct the mistake: Vielleicht er ist krank.",
+          "accept": [
+            "Vielleicht ist er krank."
+          ],
+          "why": "Vielleicht ist er krank. The verb comes second."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.prac.q5",
+          "q": "Rewrite with werden + wohl: Wahrscheinlich schläft Jonas noch.",
+          "accept": [
+            "Jonas wird wohl noch schlafen.",
+            "Jonas wird noch wohl schlafen."
+          ],
+          "why": "Jonas wird wohl noch schlafen."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.prac.q6",
+          "q": "Rewrite with dass: Ich vermute: Der Zug hat Verspätung.",
+          "accept": [
+            "Ich vermute, dass der Zug Verspätung hat."
+          ],
+          "why": "Ich vermute, dass der Zug Verspätung hat."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-35.prac.q7",
+          "q": "Das muss nicht Stefan sein means:",
+          "options": [
+            "It isn't necessarily Stefan.",
+            "It can't be Stefan.",
+            "It must be Stefan."
+          ],
+          "answer": 0,
+          "why": "muss nicht means not necessarily. Impossible is kann nicht.",
+          "whyNot": [
+            "",
+            "That's kann nicht.",
+            "That's muss, without nicht."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-35.s.cards",
+      "type": "flipCards",
+      "title": "Guessing",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-35.card.1",
+          "de": "Vielleicht ist das ... / Das könnte ... sein.",
+          "back": "A guess.",
+          "wordId": "w.vielleicht"
+        },
+        {
+          "id": "a2-35.card.2",
+          "de": "Wahrscheinlich ... / Ich vermute, dass ...",
+          "back": "Probably.",
+          "wordId": "w.wahrscheinlich"
+        },
+        {
+          "id": "a2-35.card.3",
+          "de": "Das ist bestimmt ... / Das muss ... sein.",
+          "back": "Almost sure.",
+          "wordId": "w.bestimmt"
+        },
+        {
+          "id": "a2-35.card.4",
+          "de": "Das kann nicht sein! / Auf keinen Fall!",
+          "back": "Impossible."
+        },
+        {
+          "id": "a2-35.card.5",
+          "de": "Keine Ahnung. Das kann jeder sein.",
+          "back": "No idea (with friends).",
+          "wordId": "w.keine-ahnung"
+        },
+        {
+          "id": "a2-35.card.6",
+          "de": "Das weiß ich leider nicht.",
+          "back": "No idea (polite, at work)."
+        }
+      ]
+    },
+    {
+      "id": "a2-35.s.lesen",
+      "type": "exercise",
+      "title": "Whose dog is it?",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "A short item from the local paper. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "heading": "Wem gehört der Hund?",
+          "headingEn": "Whose dog is it?",
+          "body": [
+            {
+              "id": "a2-35.dog.1",
+              "de": "Seit drei Tagen sitzt ein kleiner weißer Hund jeden Morgen vor der Bäckerei in der Wiener Straße. Er trägt ein rotes Halsband, aber keine Telefonnummer.",
+              "en": "For three days a small white dog has sat in front of the bakery on Wiener Straße every morning. He's wearing a red collar, but no phone number."
+            },
+            {
+              "id": "a2-35.dog.2",
+              "de": "„Er muss jemandem gehören, er ist sehr sauber und gut erzogen“, sagt die Bäckerin. Vielleicht wohnt er in der Nähe, denn um 12 Uhr läuft er immer in Richtung Park.",
+              "en": "\"He must belong to someone, he's very clean and well trained,\" says the baker. Maybe he lives nearby, because at 12 o'clock he always runs towards the park."
+            },
+            {
+              "id": "a2-35.dog.3",
+              "de": "Wer den Hund kennt, meldet sich bitte bei der Bäckerei.",
+              "en": "Anyone who knows the dog, please contact the bakery."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-35.lesen.q1",
+          "q": "Die Bäckerin glaubt, dass der Hund ...",
+          "options": [
+            "niemandem gehört.",
+            "einen Besitzer hat.",
+            "krank ist."
+          ],
+          "answer": 1,
+          "why": "Er muss jemandem gehören: he must belong to someone."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-35.lesen.q2",
+          "q": "Warum denkt man, dass er in der Nähe wohnt?",
+          "options": [
+            "Er läuft immer Richtung Park.",
+            "Er hat eine Nummer.",
+            "Er schläft in der Bäckerei."
+          ],
+          "answer": 0,
+          "why": "um 12 Uhr läuft er immer in Richtung Park."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-35.lesen.q3",
+          "q": "Was soll man tun, wenn man den Hund kennt?",
+          "options": [
+            "die Polizei anrufen",
+            "sich bei der Bäckerei melden",
+            "ihn mitnehmen"
+          ],
+          "answer": 1,
+          "why": "meldet sich bitte bei der Bäckerei."
+        }
+      ]
+    },
+    {
+      "id": "a2-35.s.schreiben",
+      "type": "yourTurn",
+      "title": "Where is Jonas?",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Your flatmate hasn't come home and isn't answering his phone. Write to Maya (20 to 30 words).",
+      "points": [
+        "Say what's happened.",
+        "Make two guesses about where he could be.",
+        "Ask if she knows anything."
+      ],
+      "words": [
+        "... ist noch nicht zu Hause.",
+        "Vielleicht ist er ...",
+        "Er könnte ... sein.",
+        "Weißt du etwas?"
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-35.msg.1",
+              "who": "priya",
+              "de": "Hi Maya, Jonas ist noch nicht zu Hause und geht nicht ans Handy. Vielleicht ist er noch bei der Arbeit, oder er könnte beim Sport sein.",
+              "en": "Hi Maya, Jonas isn't home yet and isn't answering his phone. Maybe he's still at work, or he could be at the gym.",
+              "time": "21:40"
+            },
+            {
+              "id": "a2-35.msg.2",
+              "who": "priya",
+              "de": "Weißt du etwas?",
+              "en": "Do you know anything?",
+              "time": "21:40"
+            },
+            {
+              "id": "a2-35.msg.3",
+              "who": "maya",
+              "de": "Keine Ahnung. Er wird wohl bald kommen. Sein Akku ist bestimmt leer!",
+              "en": "No idea. He'll be home soon, I suppose. His battery's bound to be dead!",
+              "time": "21:43"
+            }
+          ]
+        }
+      },
+      "tip": "Exam link, Schreiben Teil 1: two guesses with two different tools, for example vielleicht and könnte."
+    },
+    {
+      "id": "a2-35.s.sprechen",
+      "type": "yourTurn",
+      "title": "Karneval and costumes",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Exam style: four cards with a word on each. Ask your partner a question with each word, and answer theirs.",
+      "points": [
+        "Karneval?",
+        "Kostüm?",
+        "Fest?",
+        "Verkleiden?"
+      ],
+      "words": [
+        "Feierst du ...?",
+        "Was für ein Kostüm ...?",
+        "Welches Fest ...?",
+        "Verkleidest du dich gern?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Feierst du Karneval? Ja, dieses Jahr in Köln, mit Maya.",
+            "en": "Do you celebrate Karneval? Yes, this year in Cologne, with Maya."
+          },
+          {
+            "de": "Was für ein Kostüm hattest du? Ich war ein Marienkäfer.",
+            "en": "What costume did you have? I was a ladybird."
+          },
+          {
+            "de": "Welches Fest magst du am liebsten? Diwali, wegen der Lichter.",
+            "en": "Which festival do you like best? Diwali, because of the lights."
+          },
+          {
+            "de": "Verkleidest du dich gern? Ja, aber nur einmal im Jahr!",
+            "en": "Do you like dressing up? Yes, but only once a year!"
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 1: a W-question for each card, and a short, full answer."
+    },
+    {
+      "id": "a2-35.s.bild",
+      "type": "yourTurn",
+      "title": "Rosenmontag in Cologne",
+      "skill": "bild",
+      "task": "Describe the photo of Karneval in Cologne. Then guess: who are these people, what are they doing, and how are they feeling? Use at least four different certainty words.",
+      "points": [
+        "What can you see?",
+        "Who could they be? (Das könnten ... sein.)",
+        "How sure are you? (vielleicht, wahrscheinlich, bestimmt, muss)"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Das könnten ... sein.",
+        "Sie sind bestimmt / wahrscheinlich ...",
+        "Das muss ... sein."
+      ],
+      "picture": {
+        "id": "karneval-clowns",
+        "spots": [
+          {
+            "id": "karneval-gruppe",
+            "x": 33,
+            "y": 78,
+            "article": "die",
+            "de": "Clowns",
+            "en": "the clowns"
+          },
+          {
+            "id": "karneval-tuba",
+            "x": 44,
+            "y": 42,
+            "article": "die",
+            "de": "Tuba",
+            "en": "the tuba"
+          },
+          {
+            "id": "karneval-peruecke",
+            "x": 47,
+            "y": 93,
+            "article": "die",
+            "de": "Perücke",
+            "en": "the wig"
+          },
+          {
+            "id": "karneval-rucksack",
+            "x": 49,
+            "y": 75,
+            "article": "der",
+            "de": "Rucksack",
+            "en": "the backpack"
+          },
+          {
+            "id": "karneval-zuschauer",
+            "x": 75,
+            "y": 22,
+            "article": "die",
+            "de": "Zuschauer",
+            "en": "the spectators"
+          },
+          {
+            "id": "karneval-handy",
+            "x": 23,
+            "y": 12,
+            "article": "das",
+            "de": "Handy",
+            "en": "the mobile phone"
+          },
+          {
+            "id": "karneval-hut",
+            "x": 93,
+            "y": 11,
+            "article": "der",
+            "de": "Hut",
+            "en": "the hat"
+          },
+          {
+            "id": "karneval-wagen",
+            "x": 6,
+            "y": 14,
+            "article": "der",
+            "de": "Wagen",
+            "en": "the float"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man Karneval in Köln. Viele Leute tragen Kostüme.",
+            "en": "In the picture you can see Karneval in Cologne. Lots of people are wearing costumes."
+          },
+          {
+            "de": "Vorne gehen Clowns mit bunten Punkten. Einige spielen Tuba und Trompete.",
+            "en": "In front, clowns with coloured dots walk past. Some are playing tuba and trumpet."
+          },
+          {
+            "de": "Das könnte eine Musikgruppe sein. Sie haben wahrscheinlich lange geübt.",
+            "en": "That could be a band. They've probably practised for a long time."
+          },
+          {
+            "de": "Die Leute hinten machen Fotos. Das sind bestimmt Zuschauer.",
+            "en": "The people at the back are taking photos. They're surely spectators."
+          },
+          {
+            "de": "Alle lachen. Das muss ein toller Tag sein!",
+            "en": "Everyone is laughing. It must be a great day!"
+          }
+        ]
+      },
+      "tip": "After vielleicht or wahrscheinlich in slot 1, the verb comes next: Vielleicht ist das eine Musikgruppe."
+    },
+    {
+      "id": "a2-35.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-35.mistake.1",
+          "when": "The costume quiz",
+          "setup": "Did you spot Priya's slip?",
+          "said": {
+            "id": "a2-35.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Dann vielleicht das ist Lenas Freund?",
+            "en": "Then maybe that's Lena's boyfriend?"
+          },
+          "reply": {
+            "id": "a2-35.mistake.1.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "Vielleicht ist das mein Freund! Verb auf Platz zwei!",
+            "en": "Vielleicht ist das my boyfriend! Verb in second place!"
+          },
+          "fix": "An adverb in slot 1 pushes the verb into slot 2: Vielleicht ist das ... Wahrscheinlich hat er ..."
+        },
+        {
+          "id": "a2-35.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos sees a coat on a chair.",
+          "said": {
+            "id": "a2-35.mistake.2.said",
+            "who": "carlos",
+            "mood": "confused",
+            "de": "Das muss nicht Aylins Jacke sein. Sie ist zu klein.",
+            "en": "That can't be Aylin's jacket. It's too small."
+          },
+          "reply": {
+            "id": "a2-35.mistake.2.reply",
+            "who": "brandt",
+            "mood": "neutral",
+            "de": "Sie meinen: Das kann nicht Aylins Jacke sein. Muss nicht heißt: nicht unbedingt.",
+            "en": "You mean: Das kann nicht Aylins Jacke sein. Muss nicht means: not necessarily."
+          },
+          "fix": "kann nicht: impossible. muss nicht: not necessarily, never must not."
+        },
+        {
+          "id": "a2-35.mistake.3",
+          "when": "The stairwell",
+          "setup": "Frau Kowalski asks Priya when the heating engineer is coming.",
+          "said": {
+            "id": "a2-35.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Keine Ahnung!",
+            "en": "No idea!"
+          },
+          "reply": {
+            "id": "a2-35.mistake.3.reply",
+            "who": "kowalski",
+            "mood": "neutral",
+            "de": "Gut, dann frage ich Frau Schulz.",
+            "en": "Fine, then I'll ask Frau Schulz."
+          },
+          "fix": "Keine Ahnung is fine with friends. At work, say Das weiß ich leider nicht or Da bin ich mir nicht sicher."
+        }
+      ]
+    },
+    {
+      "id": "a2-35.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Every Karneval city has its own cry. In Cologne people shout Kölle Alaaf!, while in Düsseldorf and Mainz it's Helau!, and shouting the wrong one in the wrong city gets you some very funny looks. The season officially opens on 11 November at 11:11. On Weiberfastnacht, the Thursday before Rosenmontag, women traditionally cut off men's ties with scissors, so many men wear an old tie that day. In Bavaria the season is called Fasching, and in much of Baden-Württemberg Fasnet."
+    },
+    {
+      "id": "a2-35.s.quiz",
+      "type": "quiz",
+      "title": "Check your guessing",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-35.q1",
+          "q": "From least sure to most sure:",
+          "options": [
+            "vielleicht, wahrscheinlich, bestimmt",
+            "bestimmt, wahrscheinlich, vielleicht"
+          ],
+          "answer": 0,
+          "why": "vielleicht, wahrscheinlich, bestimmt",
+          "explain": "About 50%, about 75%, about 90%.",
+          "whyNot": [
+            "",
+            "The other way round."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.q2",
+          "q": "Das Licht ist an. Frau Schulz ___ zu Hause sein. (You're sure.)",
+          "accept": [
+            "muss"
+          ],
+          "why": "muss",
+          "explain": "Das Licht ist an is your evidence, and muss is a logical conclusion."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.q3",
+          "q": "Das ___ nicht Jonas sein. Er ist in Hamburg.",
+          "accept": [
+            "kann"
+          ],
+          "why": "kann",
+          "explain": "kann nicht means it's impossible."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.q4",
+          "q": "Correct the mistake: Vielleicht er ist krank.",
+          "accept": [
+            "Vielleicht ist er krank."
+          ],
+          "why": "Vielleicht ist er krank.",
+          "explain": "vielleicht in slot 1 pushes the verb into slot 2."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.q5",
+          "q": "Rewrite with werden + wohl: Wahrscheinlich schläft Jonas noch.",
+          "accept": [
+            "Jonas wird wohl noch schlafen.",
+            "Jonas wird noch wohl schlafen."
+          ],
+          "why": "Jonas wird wohl noch schlafen.",
+          "explain": "werden in slot 2, wohl in the middle, the infinitive at the end. A guess about now, not the future."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.q6",
+          "q": "Rewrite with dass: Ich vermute: Der Zug hat Verspätung.",
+          "accept": [
+            "Ich vermute, dass der Zug Verspätung hat."
+          ],
+          "why": "Ich vermute, dass der Zug Verspätung hat.",
+          "explain": "In the dass clause the verb goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-35.q7",
+          "q": "In German: That could be my phone.",
+          "accept": [
+            "Das könnte mein Handy sein."
+          ],
+          "why": "Das könnte mein Handy sein.",
+          "explain": "könnte in slot 2, sein at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-35.q8",
+          "q": "The doorbell rings at 10 pm. Which guess is correct?",
+          "options": [
+            "Das wird wohl Jonas sein. Er hat bestimmt seinen Schlüssel vergessen.",
+            "Das wird wohl Jonas ist. Er hat bestimmt seinen Schlüssel vergessen.",
+            "Vielleicht das ist Jonas. Er hat bestimmt seinen Schlüssel vergessen."
+          ],
+          "answer": 0,
+          "why": "Das wird wohl Jonas sein. Er hat bestimmt seinen Schlüssel vergessen.",
+          "explain": "werden + wohl + infinitive, and an adverb with the Perfekt for the past.",
+          "whyNot": [
+            "",
+            "After wird, the infinitive: sein.",
+            "Vielleicht ist das."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three phrases and use them every day: Vielleicht ist das ... Das könnte ... sein. Das muss ... sein. You can guess almost anything with those.",
+      "revisit": "a2-35.s.scale"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1? Look at the certainty scale again. Missed 2, 3 or 7? Revisit modal verbs with a second job. Missed 4? It's slot 2 again. Missed 5, 6 or 8? Reread werden + wohl and dass.",
+      "revisit": "a2-35.s.think"
+    },
+    {
+      "min": 7,
+      "text": "You can guess like a German detective. Priya would hire you as a tester."
+    }
+  ],
+  "task": {
+    "text": "Play a guessing game in German this week. Look at photos, at people in a café or at a TV show with the sound off, and say five guesses aloud: Das ist bestimmt ... Er könnte ... sein. Sie wird wohl ...",
+    "checklist": [
+      "Five guesses out loud",
+      "At least three different certainty words",
+      "One kann nicht for something impossible"
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{"id":"a2-p7","number":"P7","module":"a2-m7","title":"Module 7 exam practice","goal":"Try every part of the A2 exam on Module 7's topics: goals, services, travel, strikes and delays, moving and guessing, in the Goethe and telc format.","minutes":30,"story":{},"words":[],
+"steps":[
+{"id":"a2-p7.s.intro","type":"fact","title":"How this practice works","text":"This is a mini exam in the Goethe-Zertifikat A2 and telc Deutsch A2 format, on Module 7's topics: goals, services, travel, strikes and delays, moving and guessing. The real exam has more questions in each part; this version trains the task types. It is optional: you can skip it and it never blocks the next module. In the real exam you need about 60% in each part to pass, so aim for that here too. In the exam you hear each Hören text twice, so listen twice here as well."},
+{"id":"a2-p7.s.hoeren1","type":"exercise","title":"Short texts","skill":"hoeren","part":"Teil 1","intro":"Three short texts: a station announcement, a voicemail from a bike shop and Priya on the phone to a delivery service. Choose a, b or c.","source":{"kind":"listen","place":"Three short recordings","lines":[
+{"id":"a2-p7.hoeren1.1","who":"extra","name":"Announcement","look":2,"mood":"neutral","de":"Wegen Bauarbeiten fährt die S-Bahn zwischen Ostkreuz und Ostbahnhof bis Sonntag nicht. Bitte nutzen Sie die Busse des Ersatzverkehrs.","en":"Because of construction work, the S-Bahn won't run between Ostkreuz and Ostbahnhof until Sunday. Please use the replacement buses."},
+{"id":"a2-p7.hoeren1.2","who":"extra","name":"Bike shop","look":0,"mood":"neutral","de":"Hallo Frau Nair, hier ist der Fahrradladen Speiche. Wir haben Ihr Fahrrad repariert. Sie können es ab morgen um zehn Uhr abholen.","en":"Hello Ms Nair, this is the Speiche bike shop. We've repaired your bike. You can collect it from 10 o'clock tomorrow."},
+{"id":"a2-p7.hoeren1.3","who":"priya","mood":"neutral","de":"Wenn ich nicht da bin, bitte das Paket nicht vor die Tür legen, sondern bei Frau Schulz im Erdgeschoss abgeben.","en":"If I'm not in, please don't leave the parcel in front of the door; leave it with Frau Schulz on the ground floor."}
+]},"questions":[
+{"kind":"choice","id":"a2-p7.hoeren1.q1","q":"Why is the S-Bahn not running?","options":["a strike","construction work","a storm"],"answer":1,"why":"Wegen Bauarbeiten."},
+{"kind":"choice","id":"a2-p7.hoeren1.q2","q":"When can the bike be collected?","options":["today","tomorrow from 10","on Friday"],"answer":1,"why":"ab morgen um zehn Uhr."},
+{"kind":"choice","id":"a2-p7.hoeren1.q3","q":"Where should the parcel go?","options":["to the neighbour","in front of the door","to the post office"],"answer":0,"why":"bei Frau Schulz im Erdgeschoss: the neighbour. nicht vor die Tür."}
+]},
+{"id":"a2-p7.s.hoeren2","type":"exercise","title":"In the new office","skill":"hoeren","part":"Teil 2","intro":"Lena explains where things are in the new office. Where is each thing? One option is not used.","source":{"kind":"listen","place":"The new office","lines":[
+{"id":"a2-p7.hoeren2.1","who":"lena","mood":"neutral","de":"Der Erste-Hilfe-Kasten hängt neben dem Drucker.","en":"The first-aid kit hangs next to the printer."},
+{"id":"a2-p7.hoeren2.2","who":"lena","mood":"neutral","de":"Die Ersatzschlüssel liegen in meiner Schublade.","en":"The spare keys are in my drawer."},
+{"id":"a2-p7.hoeren2.3","who":"lena","mood":"happy","de":"Und der Kaffee? Der steht im Küchenschrank, oben links. Das ist das Wichtigste!","en":"And the coffee? It's in the kitchen cupboard, top left. That's the most important thing!"}
+]},"questions":[
+{"kind":"choice","id":"a2-p7.hoeren2.q1","q":"the first-aid kit","options":["in the kitchen cupboard","next to the printer","in Lena's drawer","on the windowsill"],"answer":1,"why":"hängt neben dem Drucker."},
+{"kind":"choice","id":"a2-p7.hoeren2.q2","q":"the spare keys","options":["in the kitchen cupboard","next to the printer","in Lena's drawer","on the windowsill"],"answer":2,"why":"liegen in meiner Schublade."},
+{"kind":"choice","id":"a2-p7.hoeren2.q3","q":"the coffee","options":["in the kitchen cupboard","next to the printer","in Lena's drawer","on the windowsill"],"answer":0,"why":"steht im Küchenschrank. The windowsill isn't used."}
+]},
+{"id":"a2-p7.s.hoeren3","type":"exercise","title":"Two short conversations","skill":"hoeren","part":"Teil 3","intro":"Two short conversations. Choose a, b or c.","source":{"kind":"listen","place":"Two conversations","lines":[
+{"id":"a2-p7.hoeren3.1","who":"aylin","mood":"neutral","de":"Carlos, warum lernst du jetzt auch Englisch?","en":"Carlos, why are you learning English now too?"},
+{"id":"a2-p7.hoeren3.2","who":"carlos","mood":"happy","de":"Um mit den Touristen im Restaurant zu sprechen. Die Hälfte der Gäste kommt aus dem Ausland.","en":"To talk to the tourists in the restaurant. Half the guests come from abroad."},
+{"id":"a2-p7.hoeren3.3","who":"priya","mood":"surprised","de":"Als der Schaffner kam, hatte ich mein Ticket auf dem Handy. Aber ich hatte meinen Ausweis zu Hause vergessen! Zum Glück war er nett.","en":"When the conductor came, I had my ticket on my phone. But I'd left my ID at home! Luckily he was nice."}
+]},"questions":[
+{"kind":"choice","id":"a2-p7.hoeren3.q1","q":"Why is Carlos learning English?","options":["for a holiday","to work in London","to talk to tourists in his restaurant"],"answer":2,"why":"Um mit den Touristen im Restaurant zu sprechen."},
+{"kind":"choice","id":"a2-p7.hoeren3.q2","q":"What had Priya forgotten?","options":["her ticket","her ID","her costume"],"answer":1,"why":"ich hatte meinen Ausweis zu Hause vergessen. The ticket was on her phone."}
+]},
+{"id":"a2-p7.s.hoeren4","type":"exercise","title":"An interview","skill":"hoeren","part":"Teil 4","intro":"A radio interview with a train driver. Richtig or falsch?","source":{"kind":"listen","place":"A radio interview","lines":[
+{"id":"a2-p7.hoeren4.1","who":"extra","name":"Radio","look":1,"mood":"neutral","de":"Herr Wolf, viele Reisende ärgern sich über den Streik. Was sagen Sie?","en":"Mr Wolf, lots of travellers are annoyed about the strike. What do you say?"},
+{"id":"a2-p7.hoeren4.2","who":"extra","name":"Herr Wolf","look":2,"mood":"neutral","de":"Ich verstehe das. Aber manchmal muss man streiken, um bessere Arbeitszeiten zu bekommen.","en":"I understand that. But sometimes you have to strike to get better working hours."},
+{"id":"a2-p7.hoeren4.3","who":"extra","name":"Radio","look":1,"mood":"neutral","de":"Wie lange sind Sie schon Lokführer?","en":"How long have you been a train driver?"},
+{"id":"a2-p7.hoeren4.4","who":"extra","name":"Herr Wolf","look":2,"mood":"neutral","de":"Seit zwanzig Jahren. Vorher war ich zehn Jahre Busfahrer.","en":"For twenty years. Before that I was a bus driver for ten years."}
+]},"questions":[
+{"kind":"trueFalse","id":"a2-p7.hoeren4.q1","statement":"Herr Wolf findet Streiks manchmal nötig.","answer":true,"why":"manchmal muss man streiken."},
+{"kind":"trueFalse","id":"a2-p7.hoeren4.q2","statement":"Er arbeitet seit zehn Jahren bei der Bahn.","answer":false,"why":"Seit zwanzig Jahren. The ten years were as a bus driver."}
+]},
+{"id":"a2-p7.s.lesen1","type":"exercise","title":"A newspaper text","skill":"lesen","part":"Teil 1","intro":"Read the article, then choose a, b or c.","source":{"kind":"written","written":{"format":"note","heading":"Was tun bei Verspätung?","headingEn":"What to do when your train is late","body":[
+{"id":"a2-p7.news.1","de":"Wer mit der Bahn fährt, kennt das Problem: Der Zug hat Verspätung. Viele Reisende wissen nicht, dass sie dann Rechte haben.","en":"Anyone who travels by train knows the problem: the train is late. Many travellers don't know that they have rights then."},
+{"id":"a2-p7.news.2","de":"Wenn man mindestens 20 Minuten zu spät ans Ziel kommt, darf man mit einem Sparpreis-Ticket auch einen anderen Zug nehmen. Bei großen Verspätungen bekommt man einen Teil des Fahrpreises zurück.","en":"If you'll arrive at least 20 minutes late, you can take a different train with a Saver ticket. For long delays you get part of the fare back."},
+{"id":"a2-p7.news.3","de":"Den Antrag kann man online stellen. Wichtig: Man muss die Fahrkarte aufheben!","en":"You can apply online. Important: you have to keep your ticket!"}
+]}},"questions":[
+{"kind":"choice","id":"a2-p7.lesen1.q1","q":"Was wissen viele Reisende nicht?","options":["dass Züge oft spät sind","dass sie Rechte haben","wo der Bahnhof ist"],"answer":1,"why":"Viele Reisende wissen nicht, dass sie dann Rechte haben."},
+{"kind":"choice","id":"a2-p7.lesen1.q2","q":"Was ist ab 20 Minuten Verspätung möglich?","options":["einen anderen Zug nehmen","kostenlos fahren","ein Taxi nehmen"],"answer":0,"why":"darf man ... auch einen anderen Zug nehmen."},
+{"kind":"choice","id":"a2-p7.lesen1.q3","q":"Was muss man tun?","options":["die Fahrkarte aufheben","den Zug fotografieren","den Schaffner anrufen"],"answer":0,"why":"Man muss die Fahrkarte aufheben."}
+]},
+{"id":"a2-p7.s.lesen2","type":"exercise","title":"A station directory","skill":"lesen","part":"Teil 2","intro":"The sign at Berlin Hauptbahnhof. Where do you go? Choose a, b or c.","source":{"kind":"written","written":{"format":"screen","heading":"Berlin Hauptbahnhof · Wegweiser","lines":[
+{"id":"a2-p7.dir.1","de":"Ebene −2: Fernverkehr Gleise 1–8, U-Bahn","en":"Level −2: long-distance trains, platforms 1–8, underground"},
+{"id":"a2-p7.dir.2","de":"Ebene 0: Reisezentrum, Fundbüro, Gepäckaufbewahrung","en":"Level 0: travel centre, lost property, left luggage"},
+{"id":"a2-p7.dir.3","de":"Ebene +1: Restaurants, Apotheke","en":"Level +1: restaurants, pharmacy"},
+{"id":"a2-p7.dir.4","de":"Ebene +2: Fernverkehr und S-Bahn Gleise 11–16","en":"Level +2: long-distance trains and S-Bahn, platforms 11–16"}
+]}},"questions":[
+{"kind":"choice","id":"a2-p7.lesen2.q1","q":"You left your umbrella on a train.","options":["Ebene −2","Ebene 0","Ebene +1"],"answer":1,"why":"Ebene 0: Fundbüro, lost property."},
+{"kind":"choice","id":"a2-p7.lesen2.q2","q":"Your train leaves from platform 14.","options":["Ebene −2","Ebene 0","Ebene +2"],"answer":2,"why":"Ebene +2: Gleise 11–16."}
+]},
+{"id":"a2-p7.s.lesen3","type":"exercise","title":"An email from Carlos","skill":"lesen","part":"Teil 3","intro":"Carlos writes to Priya. Read it, then choose a, b or c.","source":{"kind":"written","written":{"format":"email","from":"Carlos","to":"Priya Nair","subject":"Danke! Und noch eine Bitte ...","subjectEn":"Thanks! And one more favour ...","greeting":{"id":"a2-p7.mail.greeting","de":"Hallo Priya,","en":"Hi Priya,"},"body":[
+{"id":"a2-p7.mail.1","de":"danke für deine Hilfe beim Umzug! Nachdem du gegangen warst, haben wir noch bis Mitternacht Kisten ausgepackt.","en":"thanks for your help with the move! After you'd gone, we unpacked boxes until midnight."},
+{"id":"a2-p7.mail.2","de":"Seitdem steht das Sofa zwar richtig, aber die Lampe hängt immer noch nicht. Hast du Lust, am Samstag noch einmal zu kommen? Ich koche, versprochen! Und kannst du deine Bohrmaschine mitbringen?","en":"Since then the sofa has been in the right place, but the lamp still isn't up. Do you fancy coming again on Saturday? I'll cook, I promise! And could you bring your drill?"}
+],"closing":{"id":"a2-p7.mail.closing","de":"Liebe Grüße","en":"Love"},"signature":"Carlos"}},"questions":[
+{"kind":"choice","id":"a2-p7.lesen3.q1","q":"Was haben Carlos und seine Freunde nach Priyas Besuch gemacht?","options":["gekocht","ausgepackt","geschlafen"],"answer":1,"why":"haben wir noch bis Mitternacht Kisten ausgepackt."},
+{"kind":"choice","id":"a2-p7.lesen3.q2","q":"Was soll Priya mitbringen?","options":["eine Lampe","etwas zu essen","ihre Bohrmaschine"],"answer":2,"why":"kannst du deine Bohrmaschine mitbringen? Carlos cooks."}
+]},
+{"id":"a2-p7.s.lesen4","type":"exercise","title":"Ads","skill":"lesen","part":"Teil 4","intro":"Three ads. Which ad fits each person? One person finds nothing: choose x.","source":{"kind":"written","written":{"format":"note","heading":"Anzeigen","headingEn":"Ads","body":[
+{"id":"a2-p7.ads.a","de":"a) Umzug24: Helfer mit Transporter, auch kurzfristig.","en":"a) Umzug24: helpers with a van, also at short notice."},
+{"id":"a2-p7.ads.b","de":"b) Friseur Kamm & Co: Mo–Sa 8–20 Uhr, auch ohne Termin.","en":"b) Kamm & Co hairdresser: Mon–Sat 8 am–8 pm, also without an appointment."},
+{"id":"a2-p7.ads.c","de":"c) Programmieren lernen: Python für Einsteiger, Mo–Do 18–21 Uhr.","en":"c) Learn to code: Python for beginners, Mon–Thu 6–9 pm."}
+]}},"questions":[
+{"kind":"choice","id":"a2-p7.lesen4.q1","q":"Jonas sucht jemanden, der ihm beim Umzug hilft.","options":["a","b","c","x"],"answer":0,"why":"a: helpers with a van."},
+{"kind":"choice","id":"a2-p7.lesen4.q2","q":"Maya möchte sich am Montag die Haare schneiden lassen.","options":["a","b","c","x"],"answer":1,"why":"b: open Monday to Saturday."},
+{"kind":"choice","id":"a2-p7.lesen4.q3","q":"Aylin sucht einen günstigen Python-Kurs am Wochenende.","options":["a","b","c","x"],"answer":3,"why":"x: the Python course runs Monday to Thursday only."}
+]},
+{"id":"a2-p7.s.schreiben1","type":"yourTurn","title":"A short message","skill":"schreiben","part":"Teil 1","task":"Your train to Hamburg is 40 minutes late. Write to your friend Ben, who is picking you up (20 to 30 words).","points":["Say the train is late and why.","Give your new arrival time.","Suggest where to meet."],"words":["Mein Zug hat leider ... Verspätung, weil ...","Ich komme jetzt um ... an.","Treffen wir uns ...?"],"wordTarget":{"min":20,"max":30},"model":{"who":"priya","written":{"format":"chat","messages":[
+{"id":"a2-p7.chat.1","who":"priya","de":"Hi Ben, mein Zug hat leider 40 Minuten Verspätung, weil es eine Störung gibt. Ich komme jetzt um 18:20 Uhr an. Treffen wir uns am Ausgang? Priya","en":"Hi Ben, my train is 40 minutes late, I'm afraid, because there's a fault. I'll arrive at 6:20 pm now. Shall we meet at the exit? Priya","time":"16:05"}
+]}},"tip":"Three points, one sentence each. Trains haben Verspätung; they are never spät."},
+{"id":"a2-p7.s.schreiben2","type":"yourTurn","title":"An email","skill":"schreiben","part":"Teil 2","task":"Your team lead Stefan asks everyone about their goals for the next six months. Write to him (30 to 40 words).","points":["Say what you plan to learn.","Explain why (um ... zu).","Ask if the company can pay for a course."],"words":["Lieber Stefan,","in den nächsten sechs Monaten habe ich vor, ... zu lernen.","..., um ... zu ...","Kann die Firma ... bezahlen?","Viele Grüße"],"wordTarget":{"min":30,"max":40},"model":{"who":"priya","written":{"format":"email","from":"Priya Nair","to":"Stefan","subject":"Meine Ziele","subjectEn":"My goals","greeting":{"id":"a2-p7.goals.greeting","de":"Lieber Stefan,","en":"Dear Stefan,"},"body":[
+{"id":"a2-p7.goals.1","de":"in den nächsten sechs Monaten habe ich vor, Testautomatisierung mit Python zu lernen. Ich möchte das lernen, um unsere Tests schneller zu machen.","en":"in the next six months I plan to learn test automation with Python. I want to learn it to make our tests faster."},
+{"id":"a2-p7.goals.2","de":"Kann die Firma einen Online-Kurs bezahlen?","en":"Can the company pay for an online course?"}
+],"closing":{"id":"a2-p7.goals.closing","de":"Viele Grüße","en":"Best wishes"},"signature":"Priya"}},"tip":"vorhaben + zu-infinitive at the end, and um ... zu for the reason. A team lead you say du to still gets Lieber Stefan, not Hi."},
+{"id":"a2-p7.s.sprechen1","type":"yourTurn","title":"Questions about yourself","skill":"sprechen","part":"Teil 1","task":"Topic: everyday life and travel. Ask your partner a question with each card, and answer theirs.","points":["Ziele?","Friseur?","Zug?","Umzug?","Verspätung?","Karneval / Feste?"],"words":["Was hast du vor, ...?","Wie oft lässt du dir ...?","Fährst du oft ...?","Bist du schon mal umgezogen?"],"model":{"who":"priya","lines":[
+{"de":"Was hast du dieses Jahr vor? Ich habe vor, die B1-Prüfung zu machen.","en":"What are you planning this year? I plan to take the B1 exam."},
+{"de":"Wie oft lässt du dir die Haare schneiden? Alle drei Monate.","en":"How often do you have your hair cut? Every three months."},
+{"de":"Hattest du schon mal eine große Verspätung? Ja, beim Streik im Februar!","en":"Have you ever had a big delay? Yes, during the strike in February!"}
+]},"tip":"A W-question for each card, and a short, full answer."},
+{"id":"a2-p7.s.sprechen2","type":"yourTurn","title":"Talk about yourself","skill":"sprechen","part":"Teil 2","task":"Card: a trip that didn't go as planned. Talk for about a minute. Answer all four questions.","points":["Wohin?","Was war das Problem?","Was hast du gemacht?","Wie war es am Ende?"],"words":["Ich wollte nach ... fahren.","Als ich ankam, war ... schon ...","Nachdem ..., habe ich ...","Am Ende ..."],"model":{"who":"priya","lines":[
+{"de":"Im Februar wollte ich mit dem Zug nach Köln fahren, zum Karneval.","en":"In February I wanted to go to Cologne by train, for Karneval."},
+{"de":"Aber die Bahn streikte. Als ich am Bahnhof ankam, war mein Zug schon ausgefallen.","en":"But the railway was on strike. When I got to the station, my train had already been cancelled."},
+{"de":"Nachdem ich eine Stunde gesucht hatte, habe ich einen Fernbus gefunden.","en":"After I'd searched for an hour, I found a coach."},
+{"de":"Am Ende bin ich spät angekommen, aber wir haben trotzdem drei Tage gefeiert!","en":"In the end I arrived late, but we still partied for three days!"}
+]},"tip":"A story with two layers of past: the Perfekt for the story, the Plusquamperfekt for what had happened before."},
+{"id":"a2-p7.s.sprechen3","type":"yourTurn","title":"Plan something together","skill":"sprechen","part":"Teil 3","task":"You want to help Carlos put up his lamp on Saturday. Find a time. Partner A: hairdresser at 10:00, video call with Amma at 14:00. Partner B: badminton 11:00 to 13:00, shopping at 14:00. Each partner looks only at their own diary.","points":["Suggest a time.","Say why you can't.","Suggest another time.","Agree, and say who brings the drill."],"words":["Wollen wir um ... zu Carlos gehen?","Da kann ich leider nicht, weil ...","Passt es dir um ...?","Gut, abgemacht! Ich bringe ..."],"model":{"who":"priya","lines":[
+{"de":"A: Wollen wir um 11 Uhr zu Carlos gehen?","en":"A: Shall we go to Carlos's at 11?"},
+{"de":"B: Da kann ich leider nicht, weil ich bis eins Badminton spiele.","en":"B: I can't then, I'm afraid, because I'm playing badminton until one."},
+{"de":"A: Und um 14 Uhr? Ach nein, da telefoniere ich mit Amma.","en":"A: And at 2? Oh no, that's my call with Amma."},
+{"de":"B: Passt es dir um 15 Uhr? Oder um 13 Uhr?","en":"B: Does 3 work for you? Or 1?"},
+{"de":"A: 15 Uhr passt. Gut, abgemacht! Ich bringe die Bohrmaschine mit.","en":"A: 3 works. Good, it's a deal! I'll bring the drill."}
+]},"tip":"Both partners are free at 13:00 and 15:00. What counts is suggesting, saying no with a reason, and agreeing."},
+{"id":"a2-p7.s.dialog","type":"quiz","title":"Dialogtraining","questions":[
+{"kind":"choice","id":"a2-p7.dialog.q1","q":"Lena: Priya, leg die Kabel bitte ___ Tisch.","options":["auf den","auf dem","auf der"],"answer":0,"why":"auf den","explain":"legen is an arrow: Wohin? takes the accusative, and Tisch is masculine.","whyNot":["","That's the dot.","Tisch is masculine."]},
+{"kind":"choice","id":"a2-p7.dialog.q2","q":"Priya: Okay. Und das Ladegerät? Es liegt noch ___ Boden.","options":["auf dem","auf den","auf das"],"answer":0,"why":"auf dem","explain":"liegen is a dot: Wo? takes the dative.","whyNot":["","That's the arrow.","Boden is masculine, and it's a dot."]},
+{"kind":"choice","id":"a2-p7.dialog.q3","q":"Lena: Das kommt in die Kiste. Hast du Lust, nachher Pizza ___ bestellen?","options":["zu","um","–"],"answer":0,"why":"zu","explain":"Lust haben takes a zu-infinitive.","whyNot":["","um needs zu as well, and a purpose.","After Lust haben you need zu."]},
+{"kind":"choice","id":"a2-p7.dialog.q4","q":"Priya: Gern! ___ wir alles ausgepackt haben, habe ich bestimmt Hunger.","options":["Nachdem","Nach","Danach"],"answer":0,"why":"Nachdem","explain":"A whole clause with the verb at the end: nachdem. Perfekt before a present main clause.","whyNot":["","nach needs a noun.","danach stands alone, with the verb next."]},
+{"kind":"choice","id":"a2-p7.dialog.q5","q":"Lena: Ich arbeite heute schnell, ___ früh nach Hause zu gehen.","options":["um","zu","damit"],"answer":0,"why":"um","explain":"A purpose with the same subject: um ... zu.","whyNot":["","zu is already at the end.","damit needs its own subject and verb."]}
+]}
+],
+"scoreBands":[
+{"min":0,"text":"The Dialogtraining mixes the module's grammar. Go back to the lesson for each one you missed: auf den and auf dem in Lesson 34, zu and um ... zu in Lesson 30, nachdem in Lesson 33.","revisit":"a2-p7.s.dialog"},
+{"min":4,"text":"You know this module's grammar. In the real exam, aim for at least 6 out of 10 in Hören and in Lesen. If you were below that here, redo the Hörübung and Lesen tasks in this module's lessons."}
+],
+"task":{"text":"You've had a busy February, just like Priya. Write an email of about 150 words to a German-speaking friend, or to Priya as an imaginary pen pal. Include one plan with a zu-infinitive and um ... zu; something you had done for you, with lassen; a short story about a day that went wrong, with two Plusquamperfekt forms and one nachdem sentence; one change in your life with seitdem; where three things are in your room, and where you've just put one thing; and a guess to finish. Start with Liebe or Lieber, end with Viele Grüße. Then read it aloud and record it.","checklist":["A plan with zu and um ... zu, and something with lassen","Two Plusquamperfekt forms and one nachdem sentence","One seitdem sentence in the present","stehen, liegen, hängen with the dative; one stellen or legen with the accusative","A guess to finish"]}}

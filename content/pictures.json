@@ -373,6 +373,83 @@
       "source": "https://commons.wikimedia.org/wiki/File:T%C3%BCbingen_-_Hirschau_-_Spitzberg_-_Ansicht_vom_Kapellenberg_im_Mai_(1).jpg",
       "licence": "CC BY-SA 4.0",
       "site": "Wikimedia Commons"
+    },
+    {
+      "id": "training-room",
+      "file": "/learn/photos/training-room.webp",
+      "alt": "An empty meeting room. White tables stand in a big square, with white and blue chairs all around them and dark carpet in the middle. A round clock hangs on the light wooden wall, and a whiteboard on wheels stands at the back next to a door.",
+      "width": 1200,
+      "height": 798,
+      "author": "Asturio Cantabrio",
+      "source": "https://commons.wikimedia.org/wiki/File:Nukata_Center_training_room_ac.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "hair-salon",
+      "file": "/learn/photos/hair-salon.webp",
+      "alt": "Inside a small, bright hair salon. In front, a black salon chair faces a wall with a round mirror and a wooden shelf with hairspray cans and a hairdryer. On the right stands a hood dryer on wheels and another chair. At the back, coats hang on a wooden rail, black armchairs wait by the big front window, and a lamp hangs from the ceiling.",
+      "width": 1200,
+      "height": 900,
+      "author": "Jlgay38",
+      "source": "https://commons.wikimedia.org/wiki/File:Salon_de_Coiffure_Le_Temps_d%E2%80%99une_Coupe_Estrablin_07.jpg",
+      "licence": "CC BY 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "departure-board-strike",
+      "file": "/learn/photos/departure-board-strike.webp",
+      "alt": "A blue departure board at Stuttgart main station: Abfahrt, Departure, Départ. It lists trains from 15:20 to 15:47 with their numbers, stops, destinations such as Tübingen, Kiel, München and Ulm, and platform numbers. A clock is in the top corner. The white line at the bottom warns that the train drivers' union GDL may strike at short notice.",
+      "width": 1200,
+      "height": 741,
+      "author": "Renardo la vulpo",
+      "source": "https://commons.wikimedia.org/wiki/File:Stuttgart_Hauptbahnhof,_Streikwarnung_Januar_2023,_2.jpeg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "ice-cologne",
+      "file": "/learn/photos/ice-cologne.webp",
+      "alt": "A white ICE high-speed train with a red stripe stands at a platform in Cologne main station in the evening. Two people walk along the platform beside it, and empty benches stand on the right. Above, the station's huge arched glass roof is lit by lamps. On the left, the restaurant car of another train is visible.",
+      "width": 1200,
+      "height": 801,
+      "author": "Bahnfrend",
+      "source": "https://commons.wikimedia.org/wiki/File:403_022_K%C3%B6ln_Hbf,_2014_(03).JPG",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "reibekuchen",
+      "file": "/learn/photos/reibekuchen.webp",
+      "alt": "Three golden, crispy potato fritters, called Reibekuchen, on a white oval plate. A small glass bowl of apple sauce stands next to them, with a little salad of lettuce, tomato and cucumber behind it. The plate is on a wooden garden table.",
+      "width": 1200,
+      "height": 600,
+      "author": "Martin van Baal",
+      "source": "https://commons.wikimedia.org/wiki/File:Reibekuchen_mit_Apfelmus.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "moving-boxes",
+      "file": "/learn/photos/moving-boxes.webp",
+      "alt": "Moving day: several open cardboard boxes stand in a row on a tiled floor, some tall and some short, printed with Fragile and Name, Contents. Behind them is a staircase with a white railing, an open door and a towel on the door. On the right is a grey sofa with cushions, and a green plant stands in the corner.",
+      "width": 1200,
+      "height": 800,
+      "author": "MoveON moving",
+      "source": "https://commons.wikimedia.org/wiki/File:Moving-boxes.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "karneval-clowns",
+      "file": "/learn/photos/karneval-clowns.webp",
+      "alt": "Karneval in Cologne, Rosenmontag 2023. A big group in matching clown costumes, red, blue and yellow with coloured dots, marches through the street, some playing trumpets and tubas. One has a rainbow wig. Behind them a crowd of people in costumes and hats watches and takes photos with their phones.",
+      "width": 1200,
+      "height": 900,
+      "author": "Geolina163",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Rosenmontagszug_Fussgruppen.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "key": "a2-p7",
+  "lessonId": "a2-p7",
+  "title": "Module 7 exam practice: travel, delays, moving and guessing",
+  "topic": "Other",
+  "tags": [
+    "exam",
+    "Goethe A2",
+    "telc A2",
+    "Bahn",
+    "Wechselpräpositionen",
+    "nachdem",
+    "exam writing"
+  ],
+  "rule": "Module 7 in the exam: station announcements, where things are, plans with zu and um ... zu, stories with two layers of past, and messages about delays.",
+  "body": "**Hören tips**\n\n- Announcements: the reason comes after *wegen*. *Wegen Bauarbeiten* is construction, *wegen eines Streiks* a strike.\n- *bitte nicht vor die Tür legen, sondern bei Frau Schulz abgeben*: the answer comes after *sondern*.\n- Count carefully: *seit zwanzig Jahren Lokführer, vorher zehn Jahre Busfahrer*.\n\n**Lesen tips**\n\n- *Fundbüro* is lost property, *Reisezentrum* the travel centre, *Ebene* a level.\n- In Lesen Teil 4, check the days: *Mo–Do* doesn't fit the weekend.\n\n**For the exam** (Schreiben, Teil 1 and Teil 2)\n\n- **Message** (20 to 30 words): *Mein Zug hat ... Verspätung, weil ... Ich komme um ... an. Treffen wir uns ...?*\n- **Email** about goals (30 to 40 words): *Ich habe vor, ... zu lernen, um ... zu ... Kann die Firma ... bezahlen?*\n\n**Sprechen Teil 3**: two free slots, 13:00 and 15:00. Suggest, say no with a reason, agree.",
+  "examples": [
+    {
+      "german": "Wegen Bauarbeiten fährt die S-Bahn bis Sonntag nicht.",
+      "english": "Because of construction work, the S-Bahn won't run until Sunday."
+    },
+    {
+      "german": "Der Erste-Hilfe-Kasten hängt neben dem Drucker.",
+      "english": "The first-aid kit hangs next to the printer."
+    },
+    {
+      "german": "Ich hatte meinen Ausweis zu Hause vergessen.",
+      "english": "I'd left my ID at home."
+    },
+    {
+      "german": "Ich habe vor, Python zu lernen, um unsere Tests schneller zu machen.",
+      "english": "I plan to learn Python to make our tests faster."
+    }
+  ],
+  "exceptions": "Lust haben, vorhaben and versuchen take zu. legen and stellen take the accusative, liegen and stehen the dative. nachdem goes one step back in time."
+}

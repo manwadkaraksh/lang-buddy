@@ -1,0 +1,36 @@
+{
+  "key": "a2-35",
+  "lessonId": "a2-35",
+  "title": "Guessing: vielleicht, könnte, muss, wird wohl",
+  "topic": "Verbs",
+  "tags": [
+    "Vermutungen",
+    "vielleicht",
+    "wahrscheinlich",
+    "könnte",
+    "muss",
+    "werden wohl",
+    "exam writing"
+  ],
+  "rule": "Guess with an adverb (vielleicht, wahrscheinlich, bestimmt), a modal (könnte, dürfte, muss, kann nicht + infinitive), werden + wohl, or Ich vermute, dass ...",
+  "body": "| How sure? | Adverb | Modal or werden |\n| --- | --- | --- |\n| almost 100% | sicher | *Das **muss** Stefan sein.* |\n| about 90% | bestimmt | *Das **dürfte** Stefan sein.* |\n| about 75% | wahrscheinlich | *Das **wird wohl** Stefan sein.* |\n| about 50% | vielleicht | *Das **könnte** Stefan sein.* |\n| about 0% | bestimmt nicht | *Das **kann nicht** Stefan sein.* |\n\n- Adverb in slot 1: the verb comes next. ***Vielleicht ist** das Toni.*\n- *Ich vermute / nehme an, dass das jemand aus dem Team **ist**.*\n- Past guess: an adverb + Perfekt. *Er hat wahrscheinlich den Bus verpasst.*\n\n**For the exam**\n\nIn Schreiben Teil 1 a message with a guess needs two different tools, such as *vielleicht* and *könnte*. In Bild beschreiben, guess what you can't see: *Die Frau könnte eine Lehrerin sein.*",
+  "examples": [
+    {
+      "german": "Vielleicht ist das Lenas Freund.",
+      "english": "Maybe that's Lena's boyfriend."
+    },
+    {
+      "german": "Das muss Priya sein. Sie war doch in Köln.",
+      "english": "That must be Priya. She was in Cologne, after all."
+    },
+    {
+      "german": "Das Handy klingelt. Das wird wohl Amma sein.",
+      "english": "The phone's ringing. That'll be Amma."
+    },
+    {
+      "german": "Ich vermute, dass der Zug Verspätung hat.",
+      "english": "I suspect the train is late."
+    }
+  ],
+  "exceptions": "muss nicht means not necessarily; impossible is kann nicht. dürfte has nothing to do with permission. Keine Ahnung is for friends; at work, Das weiß ich leider nicht."
+}

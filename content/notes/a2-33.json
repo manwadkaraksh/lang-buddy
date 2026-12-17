@@ -1,0 +1,36 @@
+{
+  "key": "a2-33",
+  "lessonId": "a2-33",
+  "title": "nachdem and seitdem: after and since",
+  "topic": "Word order",
+  "tags": [
+    "nachdem",
+    "seitdem",
+    "seit",
+    "danach",
+    "conjunctions",
+    "time",
+    "exam writing"
+  ],
+  "rule": "nachdem: verb to the end, one step back in time (Plusquamperfekt before past, Perfekt before present). seitdem or seit: still true now, so the main clause is in the present.",
+  "body": "| nachdem clause | Main clause | Use |\n| --- | --- | --- |\n| Nachdem ich angekommen **war**, | haben wir gefeiert. | past story |\n| Nachdem ich gefrühstückt **habe**, | fahre ich ins Büro. | routine, plan |\n\n- *Seitdem ich in Berlin **wohne**, **fahre** ich viel Fahrrad.* (still true: present)\n- *Seitdem ich **umgezogen bin**, schlafe ich besser.* (one finished event: Perfekt)\n- Adverb: *Im Januar war ich bei Ute. **Seitdem spiele** ich Badminton.*\n\n| Idea | Preposition | Conjunction | Adverb |\n| --- | --- | --- | --- |\n| after | nach dem Essen | nachdem | danach |\n| before | vor dem Essen | bevor | vorher |\n| since | seit dem Umzug | seitdem / seit | seitdem |\n\n**For the exam**\n\nSchreiben Teil 2 often asks about a change in your life. One *nachdem* sentence with the staircase and one *seitdem* sentence in the present show the examiner both rules.",
+  "examples": [
+    {
+      "german": "Nachdem wir drei Stunden getanzt hatten, haben wir Reibekuchen gegessen.",
+      "english": "After we'd danced for three hours, we ate potato fritters."
+    },
+    {
+      "german": "Nachdem du gegessen hast, schickst du mir die Fotos.",
+      "english": "After you've eaten, send me the photos."
+    },
+    {
+      "german": "Seitdem ich den Kurs mache, verstehe ich fast alle Durchsagen.",
+      "english": "Since I've been doing the course, I understand almost all the announcements."
+    },
+    {
+      "german": "Wir haben gekocht. Danach haben wir einen Film gesehen.",
+      "english": "We cooked. After that we watched a film."
+    }
+  ],
+  "exceptions": "Nachdem ich angekommen bin, haben wir gefeiert is common in speech, but write angekommen war. Never nachdem dem Essen: nach dem Essen. Since meaning because is da: Da es regnet, bleiben wir zu Hause."
+}

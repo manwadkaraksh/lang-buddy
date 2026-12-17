@@ -1,0 +1,35 @@
+{
+  "key": "a2-30",
+  "lessonId": "a2-30",
+  "title": "Infinitive with zu, and um ... zu",
+  "topic": "Verbs",
+  "tags": [
+    "zu",
+    "Infinitiv",
+    "um zu",
+    "separable verbs",
+    "plans",
+    "exam writing"
+  ],
+  "rule": "After vorhaben, versuchen, vergessen, Lust haben or Es ist wichtig: comma, then zu + infinitive at the end. Separable verbs take zu inside (anzurufen). Purpose: um ... zu. Modals: no zu.",
+  "body": "| Verb | zu form |\n| --- | --- |\n| lernen | zu lernen |\n| anrufen | an**zu**rufen |\n| freinehmen | frei**zu**nehmen |\n| besuchen | zu besuchen |\n\n- **Triggers**: *vorhaben, versuchen, vergessen, anfangen, aufhören, Lust / Zeit / Angst haben, Es ist wichtig / schwer, ...*\n- **um ... zu** for purpose: *Ich lerne Python, um schneller zu testen.*\n- **zu or dass**: same subject *zu*; different subject *dass*: *Ich hoffe, dass du Zeit hast.*\n- **No zu** after modals: *Ich möchte Python lernen.*\n\n**For the exam**\n\nSchreiben Teil 2 often asks about plans. *Ich habe vor, ... zu ...*, *Es ist mir wichtig, ... zu ...* and *um ... zu* answer three points in three sentences.",
+  "examples": [
+    {
+      "german": "Ich habe vor, Testautomatisierung zu lernen.",
+      "english": "I'm planning to learn test automation."
+    },
+    {
+      "german": "Ich habe keine Angst, Kunden anzurufen.",
+      "english": "I'm not afraid of calling customers."
+    },
+    {
+      "german": "Vergiss nicht, den Urlaub im System einzutragen.",
+      "english": "Don't forget to enter the leave in the system."
+    },
+    {
+      "german": "Ich lerne Deutsch, um meine Nachbarn besser zu verstehen.",
+      "english": "I'm learning German to understand my neighbours better."
+    }
+  ],
+  "exceptions": "Never für for in order to. Not every English to is zu: I like to swim is Ich schwimme gern. Du brauchst nicht zu kommen: you don't need to come."
+}

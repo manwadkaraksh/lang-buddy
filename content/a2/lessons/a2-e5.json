@@ -1,0 +1,1355 @@
+{
+  "id": "a2-e5",
+  "number": "E5",
+  "module": "a2-m8",
+  "title": "Goodbye, gym",
+  "goal": "Cancel a contract (gym, phone, streaming, anything) with a short formal letter or email that is correct, polite and clear.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya gave advice before her review."
+  },
+  "words": [
+    {
+      "id": "w.vertrag",
+      "de": "Vertrag",
+      "en": "contract",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Verträge"
+    },
+    {
+      "id": "w.kuendigen",
+      "de": "kündigen",
+      "en": "to cancel (a contract, a flat, a job)",
+      "pos": "verb",
+      "thirdPerson": "kündigt"
+    },
+    {
+      "id": "w.kuendigung",
+      "de": "Kündigung",
+      "en": "cancellation, notice",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kündigungen"
+    },
+    {
+      "id": "w.kuendigungsfrist",
+      "de": "Kündigungsfrist",
+      "en": "notice period",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kündigungsfristen"
+    },
+    {
+      "id": "w.mindestlaufzeit",
+      "de": "Mindestlaufzeit",
+      "en": "minimum term",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.fristgerecht",
+      "de": "fristgerecht",
+      "en": "with the proper notice, on time",
+      "pos": "adj"
+    },
+    {
+      "id": "w.hiermit",
+      "de": "hiermit",
+      "en": "hereby",
+      "pos": "adv"
+    },
+    {
+      "id": "w.betreff",
+      "de": "Betreff",
+      "en": "subject line",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.mitgliedsnummer",
+      "de": "Mitgliedsnummer",
+      "en": "membership number",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mitgliedsnummern"
+    },
+    {
+      "id": "w.bestaetigung",
+      "de": "Bestätigung",
+      "en": "confirmation",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Bestätigungen"
+    },
+    {
+      "id": "w.beitrag",
+      "de": "Beitrag",
+      "en": "fee, contribution",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Beiträge"
+    },
+    {
+      "id": "w.abbuchen",
+      "de": "abbuchen",
+      "en": "to debit",
+      "pos": "verb",
+      "thirdPerson": "bucht ab"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-e5.s.scene",
+      "type": "dialogue",
+      "title": "34,90 Euro for nothing",
+      "caption": "Listen first without reading. Then listen again and read along. Notice the contract words: Vertrag, Kündigungsfrist, Mindestlaufzeit, Kündigungsbestätigung.",
+      "moments": [
+        {
+          "id": "a2-e5.scene.m1",
+          "scene": "office",
+          "time": "day",
+          "place": "Lunch break at the office · Priya is looking at her banking app",
+          "lines": [
+            {
+              "id": "a2-e5.scene.m1.1",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Schon wieder 34,90 Euro für das Fitnessstudio! Ich war seit Januar nicht mehr da.",
+              "en": "Another 34.90 euros for the gym! I haven't been since January."
+            },
+            {
+              "id": "a2-e5.scene.m1.2",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Dann kündig doch! Wann hast du den Vertrag abgeschlossen?",
+              "en": "Then cancel it! When did you sign the contract?"
+            },
+            {
+              "id": "a2-e5.scene.m1.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Im Oktober. Für zwölf Monate. Ich spiele jetzt lieber Badminton.",
+              "en": "In October. For twelve months. I'd rather play badminton now."
+            },
+            {
+              "id": "a2-e5.scene.m1.4",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Und wie lang ist die Kündigungsfrist?",
+              "en": "And how long is the notice period?"
+            },
+            {
+              "id": "a2-e5.scene.m1.5",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Ich lese vor: Die Kündigung muss einen Monat vor Ende der Mindestlaufzeit erfolgen.",
+              "en": "I'll read it out: Notice of cancellation must be given one month before the end of the minimum term."
+            },
+            {
+              "id": "a2-e5.scene.m1.6",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Siehst du! Dann musst du bis Ende August kündigen. Aber ich würde es heute machen. Sicher ist sicher.",
+              "en": "See! Then you have to cancel by the end of August. But I'd do it today. Better safe than sorry."
+            },
+            {
+              "id": "a2-e5.scene.m1.7",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ich schreibe einfach: Hallo, ich will nicht mehr. Tschüss!",
+              "en": "I'll just write: Hi, I don't want it any more. Bye!",
+              "mistake": true
+            },
+            {
+              "id": "a2-e5.scene.m1.8",
+              "who": "lena",
+              "mood": "surprised",
+              "de": "Um Gottes willen! Eine Kündigung ist ein formeller Brief. Mit Betreff, Mitgliedsnummer, Datum ...",
+              "en": "Good heavens! A cancellation is a formal letter. With a subject line, membership number, date ..."
+            },
+            {
+              "id": "a2-e5.scene.m1.9",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Und schreib fristgerecht zum nächstmöglichen Zeitpunkt. Das habe ich bei meinem Handyvertrag vergessen, und dann gab es Diskussionen.",
+              "en": "And write with due notice, at the earliest possible date. I forgot that with my phone contract, and then there were arguments."
+            },
+            {
+              "id": "a2-e5.scene.m1.10",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Und bitte um eine Kündigungsbestätigung! Schriftlich!",
+              "en": "And ask for confirmation of the cancellation! In writing!"
+            },
+            {
+              "id": "a2-e5.scene.m1.11",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Lena, du bist strenger als das Fitnessstudio.",
+              "en": "Lena, you're stricter than the gym."
+            },
+            {
+              "id": "a2-e5.scene.m1.12",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Danke. Das ist ein Kompliment.",
+              "en": "Thank you. I'll take that as a compliment."
+            }
+          ],
+          "collects": [
+            "w.vertrag",
+            "w.kuendigen",
+            "w.kuendigungsfrist",
+            "w.mindestlaufzeit",
+            "w.betreff",
+            "w.mitgliedsnummer",
+            "w.fristgerecht",
+            "w.bestaetigung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-e5.s.hoeren",
+      "type": "exercise",
+      "title": "Calling the gym",
+      "skill": "hoeren",
+      "part": "Teil 1",
+      "intro": "Priya phones the gym. Choose a, b or c. A tip: contract calls are full of dates and periods. Write down: Ende ..., Frist ..., bis ...",
+      "source": {
+        "kind": "listen",
+        "place": "On the phone",
+        "lines": [
+          {
+            "id": "a2-e5.hoeren.1",
+            "who": "extra",
+            "name": "Gym receptionist",
+            "look": 3,
+            "mood": "neutral",
+            "de": "FitWorld Kreuzberg, guten Tag.",
+            "en": "FitWorld Kreuzberg, good day."
+          },
+          {
+            "id": "a2-e5.hoeren.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Guten Tag, ich möchte meinen Vertrag kündigen. Mitgliedsnummer 48213.",
+            "en": "Good day, I'd like to cancel my contract. Membership number 48213."
+          },
+          {
+            "id": "a2-e5.hoeren.3",
+            "who": "extra",
+            "name": "Gym receptionist",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Moment ... Ihr Vertrag läuft bis Ende September. Die Kündigungsfrist ist ein Monat. Am Telefon geht das leider nicht, Sie müssen schriftlich kündigen, per Brief oder über das Kündigungsformular auf unserer Website.",
+            "en": "One moment ... Your contract runs until the end of September. The notice period is one month. Unfortunately that's not possible by phone, you have to cancel in writing, by letter or through the cancellation form on our website."
+          },
+          {
+            "id": "a2-e5.hoeren.4",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Und bekomme ich eine Bestätigung?",
+            "en": "And do I get a confirmation?"
+          },
+          {
+            "id": "a2-e5.hoeren.5",
+            "who": "extra",
+            "name": "Gym receptionist",
+            "look": 3,
+            "mood": "happy",
+            "de": "Ja, innerhalb von einer Woche per E-Mail.",
+            "en": "Yes, within a week by email."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-e5.hoeren.q1",
+          "q": "When does Priya's contract end?",
+          "options": [
+            "end of August",
+            "end of September",
+            "end of October"
+          ],
+          "answer": 1,
+          "why": "Ihr Vertrag läuft bis Ende September."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e5.hoeren.q2",
+          "q": "How must she cancel?",
+          "options": [
+            "by phone",
+            "in writing",
+            "in person"
+          ],
+          "answer": 1,
+          "why": "Sie müssen schriftlich kündigen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e5.hoeren.q3",
+          "q": "What does Priya get after cancelling?",
+          "options": [
+            "a refund",
+            "a confirmation",
+            "an extra month"
+          ],
+          "answer": 1,
+          "why": "Eine Bestätigung, innerhalb von einer Woche per E-Mail."
+        }
+      ]
+    },
+    {
+      "id": "a2-e5.s.words",
+      "type": "explore",
+      "title": "The words you need",
+      "intro": "kündigen ends all kinds of agreements: den Handyvertrag, die Wohnung, den Job. If your employer does it, dir wird gekündigt: the passive from Lesson 39. Tap each word.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-e5.words.vertrag",
+            "label": "der Vertrag",
+            "de": "einen Vertrag abschließen",
+            "detail": "A contract. To sign or take out a contract.",
+            "listen": true
+          },
+          {
+            "id": "a2-e5.words.kuendigen",
+            "label": "kündigen, die Kündigung",
+            "de": "Ich möchte meinen Vertrag kündigen.",
+            "detail": "To cancel, and the cancellation.",
+            "listen": true
+          },
+          {
+            "id": "a2-e5.words.frist",
+            "label": "die Kündigungsfrist",
+            "de": "Die Kündigungsfrist ist ein Monat.",
+            "detail": "The notice period. The Mindestlaufzeit is the minimum term. Contracts can renew automatically: sich automatisch verlängern.",
+            "listen": true
+          },
+          {
+            "id": "a2-e5.words.fristgerecht",
+            "label": "fristgerecht, fristlos",
+            "de": "Ich kündige fristgerecht.",
+            "detail": "fristgerecht means with the proper notice: what you want. fristlos means with immediate effect, only for serious reasons.",
+            "listen": true
+          },
+          {
+            "id": "a2-e5.words.zeitpunkt",
+            "label": "zum nächstmöglichen Zeitpunkt",
+            "de": "zum nächstmöglichen Zeitpunkt",
+            "detail": "At the earliest possible date. A safety phrase if you're unsure of the date. If you know it: zum 30. September.",
+            "listen": true
+          },
+          {
+            "id": "a2-e5.words.numbers",
+            "label": "Mitgliedsnummer, Kundennummer",
+            "de": "Meine Mitgliedsnummer ist 48213.",
+            "detail": "Always give your number. Also: die Vertragsnummer, der Beitrag (fee), abbuchen (to debit), das Einschreiben (registered letter).",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-e5.s.letter",
+      "type": "explore",
+      "title": "The structure of a formal letter",
+      "intro": "A Kündigung is a fixed formula. If all the parts are there, it works. In an email leave out parts 1 to 3 and put the subject in the subject line.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Part",
+          "German",
+          "Notes"
+        ],
+        "deColumns": [
+          1
+        ],
+        "rows": [
+          [
+            "1. Sender",
+            "Priya Nair, Beispielweg 12, 10115 Berlin",
+            "your name and address, top left"
+          ],
+          [
+            "2. Recipient",
+            "Fitnessstudio Muster GmbH, Kundenservice",
+            "company name and address"
+          ],
+          [
+            "3. Place and date",
+            "Berlin, 12. Mai 2026",
+            "on the right"
+          ],
+          [
+            "4. Subject",
+            "Kündigung meiner Mitgliedschaft, Mitgliedsnummer 48213",
+            "in bold, no full stop"
+          ],
+          [
+            "5. Greeting",
+            "Sehr geehrte Damen und Herren,",
+            "with a comma"
+          ],
+          [
+            "6. Text",
+            "hiermit kündige ich meine Mitgliedschaft ...",
+            "small letter after the comma"
+          ],
+          [
+            "7. Closing",
+            "Mit freundlichen Grüßen",
+            "no comma"
+          ],
+          [
+            "8. Signature",
+            "Priya Nair",
+            "signature and printed name"
+          ]
+        ]
+      },
+      "fact": "Four sentences are all a good Kündigung needs. No reasons, no apologies, no stories about badminton. You don't have to explain why you cancel a normal contract."
+    },
+    {
+      "id": "a2-e5.s.phrases",
+      "type": "explore",
+      "title": "The key phrases, and the grammar inside",
+      "intro": "Each phrase hides grammar you already know. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-e5.phrases.hiermit",
+            "label": "Hiermit kündige ich ...",
+            "de": "Hiermit kündige ich meine Mitgliedschaft fristgerecht.",
+            "detail": "I hereby cancel ... hiermit takes position 1, so the verb comes second and ich follows: inversion, just like heute or deshalb.",
+            "listen": true
+          },
+          {
+            "id": "a2-e5.phrases.zeitpunkt",
+            "label": "... zum nächstmöglichen Zeitpunkt",
+            "de": "zum nächstmöglichen Zeitpunkt",
+            "detail": "zum is zu dem: dative, so the adjective takes -en.",
+            "listen": true
+          },
+          {
+            "id": "a2-e5.phrases.bitte",
+            "label": "Bitte bestätigen Sie mir ...",
+            "de": "Bitte bestätigen Sie mir die Kündigung schriftlich.",
+            "detail": "A formal imperative softened with bitte. Completely normal in official letters, not rude.",
+            "listen": true
+          },
+          {
+            "id": "a2-e5.phrases.dankbar",
+            "label": "Ich wäre Ihnen dankbar, wenn ...",
+            "de": "Ich wäre Ihnen dankbar, wenn Sie mir die Kündigung bestätigen könnten.",
+            "detail": "The Konjunktiv II politeness from Lesson 36, at maximum strength. Use it when you want to sound extra polite.",
+            "listen": true
+          },
+          {
+            "id": "a2-e5.phrases.wurde",
+            "label": "Mein Vertrag wurde ... abgeschlossen.",
+            "de": "Mein Vertrag wurde am 1. Oktober 2025 abgeschlossen.",
+            "detail": "The Präteritum passive from Lesson 40, if you want to add the start date.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-e5.s.tips",
+      "type": "explore",
+      "title": "Practical tips for Germany",
+      "intro": "The dates matter more than the wording. Tap each tip.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-e5.tips.check",
+            "label": "Check your contract",
+            "de": "die Kündigungsfrist und die Mindestlaufzeit",
+            "detail": "Find both dates before you write."
+          },
+          {
+            "id": "a2-e5.tips.rules",
+            "label": "New rules since 2022",
+            "de": "Verträge hier kündigen",
+            "detail": "For most consumer contracts signed since 1 March 2022, a contract that renews automatically after its minimum term can then be cancelled with no more than one month's notice. Older contracts may differ."
+          },
+          {
+            "id": "a2-e5.tips.proof",
+            "label": "Keep proof",
+            "de": "das Einschreiben",
+            "detail": "Email or the online form is usually enough for consumer contracts. Keep a screenshot, the sent email, or send a registered letter for anything important."
+          },
+          {
+            "id": "a2-e5.tips.confirm",
+            "label": "Wait for the confirmation",
+            "de": "die Kündigungsbestätigung",
+            "detail": "If none arrives within a couple of weeks, write again."
+          },
+          {
+            "id": "a2-e5.tips.flat",
+            "label": "Flats and jobs are different",
+            "de": "Mietvertrag, Arbeitsvertrag",
+            "detail": "Cancelling a rental contract or a job has its own rules and needs a signed letter on paper. Check before you send."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-e5.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Hallo, ich will nicht mehr. Tschüss!",
+      "goal": "A cancellation that works.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-e5.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Hallo, ich will nicht mehr. Tschüss!",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-e5.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Sehr geehrte Damen und Herren,",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "comma, then a small letter",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-e5.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "hiermit kündige ich ... fristgerecht",
+                "at": [
+                  30,
+                  200
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-e5.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Bitte bestätigen Sie mir ... schriftlich.",
+                "at": [
+                  30,
+                  260
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-e5.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Mit freundlichen Grüßen",
+                "at": [
+                  30,
+                  320
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "dn",
+                "text": "no comma after it",
+                "at": [
+                  30,
+                  358
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-e5.think.1",
+          "ask": "Why is Hallo, ich will nicht mehr. Tschüss! a problem?",
+          "answer": "It's fine for a WhatsApp group, but a contract needs a formal letter: subject, number, greeting, the key sentence and a proper closing.",
+          "why": "Without them, you may pay for months more."
+        },
+        {
+          "kind": "try",
+          "id": "a2-e5.think.2",
+          "prompt": "Which opening is right?",
+          "options": [
+            "Sehr geehrte Damen und Herren, hiermit kündige ich ...",
+            "Sehr geehrte Damen und Herren, Hiermit kündige ich ...",
+            "Hallo Damen und Herren, ich kündige ..."
+          ],
+          "answer": 0,
+          "explain": "A comma after the greeting and a small letter after it.",
+          "whyNot": [
+            "",
+            "In German the text starts with a small letter after the comma.",
+            "Too casual for a company."
+          ],
+          "build": "Sehr geehrte Damen und Herren, **hiermit** kündige ich ..."
+        },
+        {
+          "kind": "try",
+          "id": "a2-e5.think.3",
+          "prompt": "Where does ich go?",
+          "options": [
+            "Hiermit kündige ich meinen Vertrag.",
+            "Hiermit ich kündige meinen Vertrag.",
+            "Hiermit meinen Vertrag kündige ich."
+          ],
+          "answer": 0,
+          "explain": "hiermit is position 1, so the verb is second and ich follows.",
+          "whyNot": [
+            "",
+            "The verb must be in position 2.",
+            "The verb stays in position 2."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-e5.think.4",
+          "prompt": "You want the normal notice period:",
+          "options": [
+            "fristgerecht",
+            "fristlos",
+            "fristig"
+          ],
+          "answer": 0,
+          "explain": "fristgerecht means with the proper notice.",
+          "whyNot": [
+            "",
+            "fristlos is without notice, only for serious reasons.",
+            "That is not the word."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-e5.think.5",
+          "prompt": "Ending:",
+          "options": [
+            "Mit freundlichen Grüßen / Priya Nair",
+            "Mit freundlichen Grüßen, Priya Nair",
+            "MfG Priya"
+          ],
+          "answer": 0,
+          "explain": "No comma after the closing, and the name on a new line.",
+          "whyNot": [
+            "",
+            "No comma after the closing.",
+            "MfG looks lazy in a letter."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-e5.think.6",
+          "ask": "So what is the whole Kündigung?",
+          "answer": "Subject with number, Sehr geehrte Damen und Herren, hiermit kündige ich ... fristgerecht zum nächstmöglichen Zeitpunkt. Bitte bestätigen Sie ... Mit freundlichen Grüßen.",
+          "why": "That alone does the job."
+        }
+      ],
+      "finish": {
+        "de": "Hiermit kündige ich meine Mitgliedschaft fristgerecht zum nächstmöglichen Zeitpunkt.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-e5.s.practice",
+      "type": "practice",
+      "title": "The Kündigung formula",
+      "rule": "Sehr geehrte Damen und Herren, + small letter. Hiermit kündige ich ... (inversion). zum nächstmöglichen Zeitpunkt (dative: -en). fristgerecht, not fristlos. Mit freundlichen Grüßen with no comma.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-e5.prac.q1",
+          "q": "Sehr ___ Damen und Herren,",
+          "accept": [
+            "geehrte",
+            "Sehr geehrte Damen und Herren,"
+          ],
+          "why": "geehrte: -e because Damen und Herren is plural."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e5.prac.q2",
+          "q": "___ kündige ich meinen Vertrag.",
+          "accept": [
+            "Hiermit",
+            "Hiermit kündige ich meinen Vertrag."
+          ],
+          "why": "Hiermit in position 1, then the verb, then ich."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e5.prac.q3",
+          "q": "zum nächstmöglich___ Zeitpunkt",
+          "accept": [
+            "en",
+            "zum nächstmöglichen Zeitpunkt"
+          ],
+          "why": "-en: zum is zu dem, a dative, so the adjective takes -en."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e5.prac.q4",
+          "q": "Which is right?",
+          "options": [
+            "Sehr geehrte Damen und Herren, hiermit kündige ich meinen Handyvertrag.",
+            "Sehr geehrte Damen und Herren, Hiermit kündige ich meinen Handyvertrag.",
+            "Sehr geehrte Damen und Herren. hiermit kündige ich meinen Handyvertrag."
+          ],
+          "answer": 0,
+          "why": "Comma after the greeting, small letter after it.",
+          "whyNot": [
+            "",
+            "Small h after the comma.",
+            "A comma, not a full stop."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e5.prac.q5",
+          "q": "You want to cancel with the normal notice period.",
+          "options": [
+            "fristgerecht",
+            "fristlos"
+          ],
+          "answer": 0,
+          "why": "fristgerecht is the normal case.",
+          "whyNot": [
+            "",
+            "fristlos means without notice."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e5.prac.q6",
+          "q": "Make it more polite: Bestätigen Sie mir die Kündigung.",
+          "accept": [
+            "Könnten Sie mir bitte die Kündigung bestätigen?",
+            "Ich wäre Ihnen dankbar, wenn Sie mir die Kündigung bestätigen könnten."
+          ],
+          "why": "Both use the polite forms of Lesson 36."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e5.prac.q7",
+          "q": "In German: I hereby cancel my subscription with due notice.",
+          "accept": [
+            "Hiermit kündige ich mein Abonnement fristgerecht.",
+            "Hiermit kündige ich mein Abo fristgerecht."
+          ],
+          "why": "Hiermit kündige ich mein Abonnement fristgerecht. hiermit triggers inversion."
+        }
+      ]
+    },
+    {
+      "id": "a2-e5.s.cards",
+      "type": "flipCards",
+      "title": "Cancelling",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-e5.card.1",
+          "de": "Ich möchte meinen Vertrag / mein Abo kündigen.",
+          "back": "Say what you want.",
+          "wordId": "w.kuendigen"
+        },
+        {
+          "id": "a2-e5.card.2",
+          "de": "Meine Kunden- / Mitgliedsnummer ist ...",
+          "back": "Give your number.",
+          "wordId": "w.mitgliedsnummer"
+        },
+        {
+          "id": "a2-e5.card.3",
+          "de": "Bis wann läuft mein Vertrag? Wie lang ist die Kündigungsfrist?",
+          "back": "Ask about dates.",
+          "wordId": "w.kuendigungsfrist"
+        },
+        {
+          "id": "a2-e5.card.4",
+          "de": "Kann ich online / per E-Mail kündigen?",
+          "back": "Ask about the method."
+        },
+        {
+          "id": "a2-e5.card.5",
+          "de": "Bekomme ich eine Bestätigung?",
+          "back": "Ask for confirmation.",
+          "wordId": "w.bestaetigung"
+        },
+        {
+          "id": "a2-e5.card.6",
+          "de": "Danke, aber ich möchte wirklich kündigen.",
+          "back": "Refuse an offer."
+        }
+      ]
+    },
+    {
+      "id": "a2-e5.s.lesen",
+      "type": "exercise",
+      "title": "The contract terms",
+      "skill": "lesen",
+      "part": "Teil 2",
+      "intro": "An extract from the gym's terms. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "heading": "FitWorld · Vertragsbedingungen (Auszug)",
+          "headingEn": "FitWorld · contract terms (extract)",
+          "body": [
+            {
+              "id": "a2-e5.terms.1",
+              "de": "Mindestlaufzeit: 12 Monate. Danach verlängert sich der Vertrag automatisch um jeweils einen Monat.",
+              "en": "Minimum term: 12 months. After that the contract renews automatically by one month each time."
+            },
+            {
+              "id": "a2-e5.terms.2",
+              "de": "Kündigungsfrist: 1 Monat zum Ende der Laufzeit.",
+              "en": "Notice period: 1 month before the end of the term."
+            },
+            {
+              "id": "a2-e5.terms.3",
+              "de": "Kündigung: schriftlich (Brief) oder online über Verträge hier kündigen.",
+              "en": "Cancellation: in writing (letter) or online through Cancel contracts here."
+            },
+            {
+              "id": "a2-e5.terms.4",
+              "de": "Bei Umzug in eine andere Stadt (mehr als 30 km): Sonderkündigung mit Nachweis möglich.",
+              "en": "If you move to another city (more than 30 km): special cancellation possible with proof."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-e5.lesen.q1",
+          "q": "Was passiert nach 12 Monaten, wenn man nicht kündigt?",
+          "options": [
+            "Der Vertrag endet.",
+            "Er verlängert sich jeden Monat.",
+            "Er verlängert sich um 12 Monate."
+          ],
+          "answer": 1,
+          "why": "verlängert sich automatisch um jeweils einen Monat."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e5.lesen.q2",
+          "q": "Wie kann man kündigen?",
+          "options": [
+            "nur per Brief",
+            "per Brief oder online",
+            "nur am Telefon"
+          ],
+          "answer": 1,
+          "why": "schriftlich (Brief) oder online."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e5.lesen.q3",
+          "q": "Wann ist eine Sonderkündigung möglich?",
+          "options": [
+            "bei Krankheit",
+            "bei Umzug weiter als 30 km",
+            "immer"
+          ],
+          "answer": 1,
+          "why": "Bei Umzug in eine andere Stadt (mehr als 30 km)."
+        }
+      ]
+    },
+    {
+      "id": "a2-e5.s.schreiben",
+      "type": "yourTurn",
+      "title": "A Kündigung",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "You want to cancel your mobile phone contract. Write a short formal email (30 to 40 words).",
+      "points": [
+        "Say what you're cancelling, with the customer number.",
+        "Use the key formula.",
+        "Ask for written confirmation."
+      ],
+      "words": [
+        "Sehr geehrte Damen und Herren,",
+        "hiermit kündige ich ... fristgerecht zum nächstmöglichen Zeitpunkt.",
+        "Bitte senden Sie mir eine schriftliche Kündigungsbestätigung.",
+        "Mit freundlichen Grüßen"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Kundenservice",
+          "subject": "Kündigung Mobilfunkvertrag, Kundennummer 7730215",
+          "subjectEn": "Cancellation of mobile phone contract, customer number 7730215",
+          "greeting": {
+            "id": "a2-e5.mail.greeting",
+            "de": "Sehr geehrte Damen und Herren,",
+            "en": "Dear Sir or Madam,"
+          },
+          "body": [
+            {
+              "id": "a2-e5.mail.1",
+              "de": "hiermit kündige ich meinen Mobilfunkvertrag fristgerecht zum nächstmöglichen Zeitpunkt.",
+              "en": "I hereby cancel my mobile phone contract with due notice at the earliest possible date."
+            },
+            {
+              "id": "a2-e5.mail.2",
+              "de": "Bitte senden Sie mir eine schriftliche Kündigungsbestätigung.",
+              "en": "Please send me a written confirmation of the cancellation."
+            }
+          ],
+          "closing": {
+            "id": "a2-e5.mail.closing",
+            "de": "Mit freundlichen Grüßen",
+            "en": "Yours faithfully"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "Subject line with the number, the key phrase, the request for confirmation. No comma after the closing, and no reasons."
+    },
+    {
+      "id": "a2-e5.s.sprechen",
+      "type": "yourTurn",
+      "title": "Contracts in my life",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Exam style: four cards. Ask your partner a question with each word, and answer theirs.",
+      "points": [
+        "Vertrag?",
+        "Handy?",
+        "Sport?",
+        "Kündigen?"
+      ],
+      "words": [
+        "Welche Verträge hast du?",
+        "Hast du einen Handyvertrag?",
+        "Welchen Sport machst du?",
+        "Was würdest du kündigen?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Welche Verträge hast du? Ich habe einen Handyvertrag, Internet und leider noch das Fitnessstudio.",
+            "en": "Which contracts do you have? I have a phone contract, internet and, unfortunately, still the gym."
+          },
+          {
+            "de": "Hast du einen Handyvertrag? Ja, mit zwölf Monaten Mindestlaufzeit.",
+            "en": "Do you have a phone contract? Yes, with a twelve-month minimum term."
+          },
+          {
+            "de": "Welchen Sport machst du? Ich spiele jetzt lieber Badminton.",
+            "en": "Which sport do you do? I'd rather play badminton now."
+          },
+          {
+            "de": "Was würdest du kündigen? Das Fitnessstudio, aber fristgerecht und schriftlich!",
+            "en": "What would you cancel? The gym, but with due notice and in writing!"
+          }
+        ]
+      },
+      "tip": "Cancellation call: stay polite but firm. Danke, aber ich möchte wirklich kündigen."
+    },
+    {
+      "id": "a2-e5.s.bild",
+      "type": "yourTurn",
+      "title": "Inside the gym",
+      "skill": "bild",
+      "task": "Describe the photo of a gym. Then explain Priya's problem and the solution: why she pays for a gym she doesn't use, and how she cancels it.",
+      "points": [
+        "What can you see, and where?",
+        "What is the problem?",
+        "What does she write? (key phrases of a Kündigung)"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Priya geht nicht mehr ins Fitnessstudio.",
+        "Sie sollte ... kündigen.",
+        "Hiermit kündige ich ... fristgerecht."
+      ],
+      "picture": {
+        "id": "gym-floor",
+        "spots": [
+          {
+            "id": "gym-laufband",
+            "x": 8,
+            "y": 62,
+            "article": "das",
+            "de": "Laufband",
+            "en": "the treadmill"
+          },
+          {
+            "id": "gym-fahrrad",
+            "x": 20,
+            "y": 88,
+            "article": "das",
+            "de": "Fahrrad",
+            "en": "the exercise bike"
+          },
+          {
+            "id": "gym-crosstrainer",
+            "x": 36,
+            "y": 60,
+            "article": "der",
+            "de": "Crosstrainer",
+            "en": "the cross trainer"
+          },
+          {
+            "id": "gym-gurt",
+            "x": 52,
+            "y": 75,
+            "article": "der",
+            "de": "Gurt",
+            "en": "the strap"
+          },
+          {
+            "id": "gym-muelleimer",
+            "x": 4,
+            "y": 90,
+            "article": "der",
+            "de": "Mülleimer",
+            "en": "the bin"
+          },
+          {
+            "id": "gym-geraet",
+            "x": 82,
+            "y": 50,
+            "article": "das",
+            "de": "Kraftgerät",
+            "en": "the weight machine"
+          },
+          {
+            "id": "gym-decke",
+            "x": 60,
+            "y": 6,
+            "article": "die",
+            "de": "Decke",
+            "en": "the ceiling"
+          },
+          {
+            "id": "gym-boden",
+            "x": 40,
+            "y": 80,
+            "article": "der",
+            "de": "Boden",
+            "en": "the floor"
+          },
+          {
+            "id": "gym-matte",
+            "x": 40,
+            "y": 97,
+            "article": "die",
+            "de": "Matte",
+            "en": "the mat"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man ein großes Fitnessstudio mit einem Holzboden.",
+            "en": "In the picture you can see a big gym with a wooden floor."
+          },
+          {
+            "de": "Links stehen Laufbänder und Crosstrainer, vorne steht ein gelbes Fahrrad, und hinten sieht man Kraftgeräte.",
+            "en": "On the left there are treadmills and cross trainers, a yellow bike stands at the front, and at the back you can see weight machines."
+          },
+          {
+            "de": "Priya war seit Januar nicht mehr hier, aber das Studio bucht jeden Monat 34,90 Euro ab.",
+            "en": "Priya hasn't been here since January, but the gym debits 34.90 euros every month."
+          },
+          {
+            "de": "Sie schreibt: Hiermit kündige ich meine Mitgliedschaft fristgerecht zum nächstmöglichen Zeitpunkt.",
+            "en": "She writes: I hereby cancel my membership with due notice at the earliest possible date."
+          }
+        ]
+      },
+      "tip": "Hiermit takes position 1, so the verb comes second: Hiermit kündige ich ... No reasons are needed in a Kündigung."
+    },
+    {
+      "id": "a2-e5.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-e5.mistake.1",
+          "when": "The office",
+          "setup": "Priya drafts her first email.",
+          "said": {
+            "id": "a2-e5.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Hallo, ich will nicht mehr. Tschüss!",
+            "en": "Hi, I don't want it any more. Bye!"
+          },
+          "reply": {
+            "id": "a2-e5.mistake.1.reply",
+            "who": "lena",
+            "mood": "surprised",
+            "de": "Um Gottes willen! Für einen Vertrag brauchst du Sehr geehrte Damen und Herren und Mit freundlichen Grüßen.",
+            "en": "Good heavens! For a contract you need Sehr geehrte Damen und Herren and Mit freundlichen Grüßen."
+          },
+          "fix": "That's fine for a WhatsApp group, but not for a contract."
+        },
+        {
+          "id": "a2-e5.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos shows his first Kündigung to the class.",
+          "said": {
+            "id": "a2-e5.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Sehr geehrte Damen und Herren, Hiermit kündige ich meinen Vertrag.",
+            "en": "Dear Sir or Madam, I hereby cancel my contract."
+          },
+          "reply": {
+            "id": "a2-e5.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Nach dem Komma schreibt man klein: Sehr geehrte Damen und Herren, hiermit kündige ich ...",
+            "en": "After the comma you write a small letter: Sehr geehrte Damen und Herren, hiermit kündige ich ..."
+          },
+          "fix": "Comma after the greeting, small letter after it. And no comma after Mit freundlichen Grüßen."
+        },
+        {
+          "id": "a2-e5.mistake.3",
+          "when": "The A2 class",
+          "setup": "Carlos writes to Frau Kowalski.",
+          "said": {
+            "id": "a2-e5.mistake.3.said",
+            "who": "carlos",
+            "mood": "neutral",
+            "de": "Sehr geehrter Frau Kowalski,",
+            "en": "Dear Ms Kowalski,"
+          },
+          "reply": {
+            "id": "a2-e5.mistake.3.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Geehrte mit -e für Frauen, geehrter mit -er für Männer.",
+            "en": "Geehrte with -e for women, geehrter with -er for men."
+          },
+          "fix": "Sehr geehrte Frau Kowalski, but Sehr geehrter Herr Brandt. fristgerecht is what you want, fristlos is without notice."
+        }
+      ]
+    },
+    {
+      "id": "a2-e5.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Germany has a law about a button. Since 1 July 2022, companies that let you sign a contract online must also let you cancel it online, with a clearly labelled Kündigungsbutton. The law even suggests the wording: Verträge hier kündigen (cancel contracts here). So if you signed up for a gym or streaming service online, look for that button on the website first. It might save you a stamp."
+    },
+    {
+      "id": "a2-e5.s.quiz",
+      "type": "quiz",
+      "title": "Check your Kündigung",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-e5.q1",
+          "q": "Sehr ___ Damen und Herren,",
+          "accept": [
+            "geehrte",
+            "Sehr geehrte Damen und Herren,"
+          ],
+          "why": "geehrte",
+          "explain": "geehrte with -e because Damen und Herren is plural."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e5.q2",
+          "q": "___ kündige ich meinen Vertrag.",
+          "accept": [
+            "Hiermit",
+            "Hiermit kündige ich meinen Vertrag."
+          ],
+          "why": "Hiermit",
+          "explain": "hiermit in position 1, verb second, then ich."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e5.q3",
+          "q": "zum nächstmöglich___ Zeitpunkt",
+          "accept": [
+            "en",
+            "zum nächstmöglichen Zeitpunkt"
+          ],
+          "why": "-en",
+          "explain": "zum is zu dem (dative), so the adjective takes -en."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e5.q4",
+          "q": "Which is correct?",
+          "options": [
+            "Sehr geehrte Damen und Herren, hiermit kündige ich meinen Handyvertrag. Mit freundlichen Grüßen",
+            "Sehr geehrte Damen und Herren, Hiermit kündige ich meinen Handyvertrag. Mit freundlichen Grüßen,",
+            "Sehr geehrte Damen und Herren. Hiermit kündige ich meinen Handyvertrag. MfG"
+          ],
+          "answer": 0,
+          "why": "Small h after the comma, and no comma after the closing.",
+          "explain": "Comma after the greeting, small letter after it, no comma after Grüßen.",
+          "whyNot": [
+            "",
+            "Capital H and a comma after Grüßen are both wrong.",
+            "A full stop and MfG look wrong in a letter."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e5.q5",
+          "q": "You want to cancel with the normal notice period.",
+          "options": [
+            "fristgerecht",
+            "fristlos"
+          ],
+          "answer": 0,
+          "why": "fristgerecht",
+          "explain": "fristlos is without notice, only for serious reasons.",
+          "whyNot": [
+            "",
+            "fristlos means with immediate effect."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e5.q6",
+          "q": "Make it more polite: Bestätigen Sie mir die Kündigung.",
+          "accept": [
+            "Könnten Sie mir bitte die Kündigung bestätigen?",
+            "Ich wäre Ihnen dankbar, wenn Sie mir die Kündigung bestätigen könnten."
+          ],
+          "why": "Könnten Sie mir bitte die Kündigung bestätigen?",
+          "explain": "Both versions use Lesson 36's polite forms."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-e5.q7",
+          "q": "In German: I hereby cancel my subscription with due notice.",
+          "accept": [
+            "Hiermit kündige ich mein Abonnement fristgerecht.",
+            "Hiermit kündige ich mein Abo fristgerecht."
+          ],
+          "why": "Hiermit kündige ich mein Abonnement fristgerecht.",
+          "explain": "das Abonnement, so mein, and hiermit triggers inversion."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-e5.q8",
+          "q": "Which email is complete?",
+          "options": [
+            "Betreff: Kündigung Mobilfunkvertrag, Kundennummer 7731905. Sehr geehrte Damen und Herren, hiermit kündige ich meinen Mobilfunkvertrag fristgerecht zum nächstmöglichen Zeitpunkt. Bitte bestätigen Sie mir die Kündigung schriftlich. Mit freundlichen Grüßen",
+            "Hallo, ich kündige meinen Vertrag. Danke, tschüss.",
+            "Betreff: Vertrag. Sehr geehrte Damen und Herren, ich bin unzufrieden. Mit freundlichen Grüßen"
+          ],
+          "answer": 0,
+          "why": "Subject with number, key phrase, request for confirmation, greeting and closing.",
+          "explain": "All five parts are there.",
+          "whyNot": [
+            "",
+            "Too casual, and no number or key phrase.",
+            "No cancellation sentence, no number, no confirmation request."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise one sentence and the frame around it: Sehr geehrte Damen und Herren, hiermit kündige ich meinen Vertrag (Nummer ...) fristgerecht zum nächstmöglichen Zeitpunkt. Mit freundlichen Grüßen. That alone does the job.",
+      "revisit": "a2-e5.s.letter"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 4? Copy the model letter once by hand: greeting with comma, small letter, closing without comma. Missed 2 or 7? Hiermit kündige ich is a fixed phrase: learn it as one block. Missed 3? Revise dative adjective endings. Missed 5? fristgerecht is the normal case. Missed 6? Go back to Lesson 36.",
+      "revisit": "a2-e5.s.phrases"
+    },
+    {
+      "min": 7,
+      "text": "No company in Germany can hold you hostage any more. Keep your model email somewhere safe and reuse it."
+    }
+  ],
+  "task": {
+    "text": "Go through your bank statement this week. Is there a contract or subscription you don't use? Find the Kündigungsfrist and write the Kündigung in German, even if you send it in a different language or decide to keep the contract after all.",
+    "checklist": [
+      "One contract found, with its Kündigungsfrist",
+      "A Kündigung written with all the parts",
+      "No comma after Mit freundlichen Grüßen"
+    ]
+  }
+}

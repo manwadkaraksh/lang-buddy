@@ -1,0 +1,1307 @@
+{
+  "id": "a2-40",
+  "number": "40",
+  "module": "a2-m8",
+  "title": "It was built, it must be fixed",
+  "goal": "Talk about what was done in the past (wurde gebaut), what has to be done (muss repariert werden), and understand official German like ist erneuert worden.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya explained code and Spätzle with the passive.",
+    "teaser": "Chef, a table for six?"
+  },
+  "words": [
+    {
+      "id": "w.fenster",
+      "de": "Fenster",
+      "en": "window",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fenster"
+    },
+    {
+      "id": "w.heizung",
+      "de": "Heizung",
+      "en": "heating",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Heizungen"
+    },
+    {
+      "id": "w.warten",
+      "de": "warten",
+      "en": "to service, to maintain",
+      "pos": "verb",
+      "thirdPerson": "wartet"
+    },
+    {
+      "id": "w.einbauen",
+      "de": "einbauen",
+      "en": "to install",
+      "pos": "verb",
+      "thirdPerson": "baut ein"
+    },
+    {
+      "id": "w.zerstoeren",
+      "de": "zerstören",
+      "en": "to destroy",
+      "pos": "verb",
+      "thirdPerson": "zerstört"
+    },
+    {
+      "id": "w.entfernen",
+      "de": "entfernen",
+      "en": "to remove",
+      "pos": "verb",
+      "thirdPerson": "entfernt"
+    },
+    {
+      "id": "w.austauschen",
+      "de": "austauschen",
+      "en": "to replace",
+      "pos": "verb",
+      "thirdPerson": "tauscht aus"
+    },
+    {
+      "id": "w.mieter",
+      "de": "Mieter",
+      "en": "tenant",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Mieter"
+    },
+    {
+      "id": "w.hof",
+      "de": "Hof",
+      "en": "courtyard",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Höfe"
+    },
+    {
+      "id": "w.fahrrad",
+      "de": "Fahrrad",
+      "en": "bicycle",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fahrräder"
+    },
+    {
+      "id": "w.amtsdeutsch",
+      "de": "Amtsdeutsch",
+      "en": "officialese",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.worden",
+      "de": "worden",
+      "en": "(signal word of the Perfekt passive)",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-40.s.scene",
+      "type": "dialogue",
+      "title": "New windows, old house",
+      "caption": "Listen first without reading. Then listen again and read along. In one evening you hear the passive in three tenses: wurde, muss ... werden and ist ... worden.",
+      "moments": [
+        {
+          "id": "a2-40.scene.m1",
+          "scene": "stairwell",
+          "time": "evening",
+          "place": "Thursday evening · Priya collects her key from Frau Schulz",
+          "lines": [
+            {
+              "id": "a2-40.scene.m1.1",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Guten Abend, Frau Nair. Hier ist Ihr Schlüssel. Die neuen Fenster wurden heute Vormittag eingebaut.",
+              "en": "Good evening, Ms Nair. Here's your key. The new windows were put in this morning."
+            },
+            {
+              "id": "a2-40.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Vielen Dank! Wurde auch die Heizung kontrolliert?",
+              "en": "Thank you so much! Was the heating checked too?"
+            },
+            {
+              "id": "a2-40.scene.m1.3",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Nein, die muss noch gewartet werden. Nächste Woche, schreibt Frau Kowalski.",
+              "en": "No, it still has to be serviced. Next week, Frau Kowalski says."
+            },
+            {
+              "id": "a2-40.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Wie alt ist das Haus eigentlich?",
+              "en": "How old is the building, actually?"
+            },
+            {
+              "id": "a2-40.scene.m1.5",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Es wurde 1908 gebaut. Im Krieg wurde das Dach zerstört, aber die Mauern sind stehen geblieben.",
+              "en": "It was built in 1908. In the war the roof was destroyed, but the walls stayed standing."
+            },
+            {
+              "id": "a2-40.scene.m1.6",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und Sie wohnen schon lange hier, oder?",
+              "en": "And you've lived here for a long time, haven't you?"
+            },
+            {
+              "id": "a2-40.scene.m1.7",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Seit 1975. Damals wurde hier noch mit Kohle geheizt.",
+              "en": "Since 1975. Back then the flats were still heated with coal."
+            },
+            {
+              "id": "a2-40.scene.m1.8",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Mit Kohle? Wer hat denn die Kohle die Treppe hochgetragen?",
+              "en": "With coal? Who carried the coal up the stairs?"
+            },
+            {
+              "id": "a2-40.scene.m1.9",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Wir, meine Liebe. Das musste eben gemacht werden.",
+              "en": "We did, my dear. It simply had to be done."
+            }
+          ],
+          "collects": [
+            "w.fenster",
+            "w.heizung",
+            "w.warten",
+            "w.einbauen",
+            "w.zerstoeren"
+          ]
+        },
+        {
+          "id": "a2-40.scene.m2",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "Later, upstairs · an email arrives. Jonas, arm in plaster, reads over her shoulder",
+          "lines": [
+            {
+              "id": "a2-40.scene.m2.1",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Die Hausverwaltung schreibt: „Sehr geehrte Mieterinnen und Mieter, die Fenster sind heute erfolgreich ausgetauscht worden. Die Heizungsanlage wird am Dienstag gewartet.“",
+              "en": "The building management writes: \"Dear tenants, the windows have been successfully replaced today. The heating system will be serviced on Tuesday.\""
+            },
+            {
+              "id": "a2-40.scene.m2.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "„Bitte beachten Sie: Die Fahrräder im Hof müssen bis Freitag entfernt werden.“",
+              "en": "\"Please note: the bicycles in the courtyard must be removed by Friday.\""
+            },
+            {
+              "id": "a2-40.scene.m2.3",
+              "who": "jonas",
+              "mood": "confused",
+              "de": "Alter, „entfernt werden“? Klingt wie im Krimi. Sie könnte doch einfach schreiben: „Räumt eure Räder weg.“",
+              "en": "Mate, \"be removed\"? Sounds like a crime drama. She could just write: \"Move your bikes.\""
+            },
+            {
+              "id": "a2-40.scene.m2.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Das ist eben Amtsdeutsch, Jonas. Und dein Rad muss auch weggeräumt werden.",
+              "en": "That's just officialese, Jonas. And your bike has to be moved too."
+            }
+          ],
+          "collects": [
+            "w.mieter",
+            "w.entfernen",
+            "w.austauschen",
+            "w.fahrrad",
+            "w.hof",
+            "w.amtsdeutsch",
+            "w.worden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-40.s.hoeren",
+      "type": "exercise",
+      "title": "The building",
+      "skill": "hoeren",
+      "part": "Teil 1",
+      "intro": "Three short bits about the building. Choose a, b or c. A tip: neunzehnhundertacht (1908), neunzehnhundertachtzehn (1918) and neunzehnhundertachtzig (1980) differ only at the end of the number: listen to the end.",
+      "source": {
+        "kind": "listen",
+        "place": "The stairwell",
+        "lines": [
+          {
+            "id": "a2-40.hoeren.1",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Die neuen Fenster wurden heute Vormittag eingebaut. Die Heizung muss noch gewartet werden.",
+            "en": "The new windows were put in this morning. The heating still has to be serviced."
+          },
+          {
+            "id": "a2-40.hoeren.2",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Es wurde neunzehnhundertacht gebaut. Im Krieg wurde das Dach zerstört.",
+            "en": "It was built in 1908. In the war the roof was destroyed."
+          },
+          {
+            "id": "a2-40.hoeren.3",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Bitte beachten Sie: Die Fahrräder im Hof müssen bis Freitag entfernt werden.",
+            "en": "Please note: the bicycles in the courtyard must be removed by Friday."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-40.hoeren.q1",
+          "q": "What was done today?",
+          "options": [
+            "the heating was checked",
+            "the windows were installed",
+            "the roof was repaired"
+          ],
+          "answer": 1,
+          "why": "Die neuen Fenster wurden heute Vormittag eingebaut."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-40.hoeren.q2",
+          "q": "When was the house built?",
+          "options": [
+            "1908",
+            "1918",
+            "1980"
+          ],
+          "answer": 0,
+          "why": "neunzehnhundertacht is 1908."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-40.hoeren.q3",
+          "q": "What must happen by Friday?",
+          "options": [
+            "pay the rent",
+            "remove the bikes from the courtyard",
+            "clean the stairs"
+          ],
+          "answer": 1,
+          "why": "Die Fahrräder im Hof müssen bis Freitag entfernt werden."
+        }
+      ]
+    },
+    {
+      "id": "a2-40.s.past",
+      "type": "explore",
+      "title": "Past passive: wurde + Partizip II",
+      "intro": "Swap wird for wurde and you're in the past. The participle stays at the end. Unlike the active Präteritum, wurde + participle is used in speech all the time, for history, news and everyday events.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Present",
+          "Präteritum"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "Das Haus wird gebaut.",
+            "Das Haus wurde 1908 gebaut."
+          ],
+          [
+            "Die Fenster werden eingebaut.",
+            "Die Fenster wurden eingebaut."
+          ],
+          [
+            "Ich werde operiert.",
+            "Ich wurde operiert."
+          ],
+          [
+            "Wann wird das Paket geliefert?",
+            "Wann wurde das Paket geliefert?"
+          ],
+          [
+            "Mein Fahrrad wird gestohlen.",
+            "Mein Fahrrad wurde gestern gestohlen."
+          ]
+        ]
+      },
+      "fact": "ich wurde, du wurdest, er wurde, wir wurden, ihr wurdet, sie wurden. For someone who is no longer alive: Goethe wurde 1749 geboren. For yourself, Ich bin 1998 in Pune geboren is the usual way."
+    },
+    {
+      "id": "a2-40.s.modal",
+      "type": "explore",
+      "title": "Passive with a modal verb",
+      "intro": "The modal sits in position 2. At the end come two verbs: Partizip II first, then werden. Put a modal in front of Die Heizung wird gewartet, and wird steps back to the end as an infinitive.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Subject",
+          "Modal",
+          "Middle",
+          "Partizip II",
+          "werden"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Die Heizung",
+            "muss",
+            "noch",
+            "gewartet",
+            "werden."
+          ],
+          [
+            "Die Fahrräder",
+            "müssen",
+            "bis Freitag",
+            "entfernt",
+            "werden."
+          ],
+          [
+            "Das Formular",
+            "muss",
+            "hier",
+            "unterschrieben",
+            "werden."
+          ],
+          [
+            "Der Müll",
+            "darf",
+            "hier nicht",
+            "abgestellt",
+            "werden."
+          ],
+          [
+            "Das",
+            "kann",
+            "leider nicht",
+            "repariert",
+            "werden."
+          ]
+        ]
+      },
+      "fact": "In the past the modal goes into the Präteritum: Das musste eben gemacht werden. In a side clause the modal goes to the very end: dass die Fahrräder entfernt werden müssen."
+    },
+    {
+      "id": "a2-40.s.perfekt",
+      "type": "explore",
+      "title": "Perfekt passive: ist ... worden",
+      "intro": "Official emails, letters and the news love this one: sein + Partizip II + worden. The surprise is worden: in the passive the ge- of geworden falls off. Whenever you see ist or sind ... worden, you're reading a passive in the Perfekt. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-40.perfekt.1",
+            "label": "Die Fenster sind ausgetauscht worden.",
+            "de": "Die Fenster sind heute ausgetauscht worden.",
+            "detail": "The windows have been replaced today.",
+            "listen": true
+          },
+          {
+            "id": "a2-40.perfekt.2",
+            "label": "Ihr Antrag ist bearbeitet worden.",
+            "de": "Ihr Antrag ist bereits bearbeitet worden.",
+            "detail": "Your application has been processed. It sounds dramatic, but it's good news: find the participle and ignore worden.",
+            "listen": true
+          },
+          {
+            "id": "a2-40.perfekt.3",
+            "label": "Ihre Bestellung ist versandt worden.",
+            "de": "Ihre Bestellung ist versandt worden.",
+            "detail": "Your order has been dispatched.",
+            "listen": true
+          },
+          {
+            "id": "a2-40.perfekt.4",
+            "label": "For your own speaking: wurde",
+            "de": "Die Fenster wurden heute ausgetauscht.",
+            "detail": "Easier and completely natural. Save ist ... worden for understanding.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-40.s.man",
+      "type": "explore",
+      "title": "Passive or man?",
+      "intro": "Jonas has a point. In everyday talk Germans often avoid the passive and say man instead. Passive is for offices, letters, signs, news, history and work processes.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Passive (official)",
+          "With man (spoken)",
+          "Very casual"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "Die Fenster wurden ausgetauscht.",
+            "Man hat die Fenster ausgetauscht.",
+            "Die haben die Fenster ausgetauscht."
+          ],
+          [
+            "Die Räder müssen entfernt werden.",
+            "Man muss die Räder wegstellen.",
+            "Wir müssen die Räder wegstellen."
+          ],
+          [
+            "Hier wird nicht geraucht.",
+            "Hier raucht man nicht.",
+            "Hier ist Rauchen verboten."
+          ],
+          [
+            "Wie wird das gemacht?",
+            "Wie macht man das?",
+            "Wie geht das?"
+          ]
+        ]
+      },
+      "fact": "man always takes the er/sie/es form: man hat, man muss. The object stays accusative: Man hat den Schlüssel gefunden."
+    },
+    {
+      "id": "a2-40.s.think",
+      "type": "walkthrough",
+      "title": "Fix: ausgetauscht geworden",
+      "goal": "The windows have been replaced.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-40.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "sind ausgetauscht geworden",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-40.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "sind ausgetauscht worden",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "a",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "passive: worden. become: geworden",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-40.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "muss gewartet werden",
+                "at": [
+                  30,
+                  200
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "participle first, then werden",
+                "at": [
+                  30,
+                  238
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-40.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "wurde gebaut",
+                "at": [
+                  30,
+                  295
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-40.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Man hat mein Fahrrad gestohlen.",
+                "at": [
+                  30,
+                  350
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-40.think.1",
+          "ask": "Which signal word does the passive Perfekt need: geworden or worden?",
+          "answer": "worden. In the passive the ge- falls off. geworden means became: Es ist dunkel geworden.",
+          "why": "Die Fenster sind ausgetauscht worden."
+        },
+        {
+          "kind": "try",
+          "id": "a2-40.think.2",
+          "prompt": "The windows have been replaced:",
+          "options": [
+            "Die Fenster sind ausgetauscht worden.",
+            "Die Fenster sind ausgetauscht geworden.",
+            "Die Fenster sind ausgetauscht werden."
+          ],
+          "answer": 0,
+          "explain": "sein + participle + worden.",
+          "whyNot": [
+            "",
+            "geworden means became, not passive.",
+            "The Perfekt passive ends in worden."
+          ],
+          "build": "Die Fenster **sind** ausgetauscht **worden**."
+        },
+        {
+          "kind": "try",
+          "id": "a2-40.think.3",
+          "prompt": "The heating has to be checked:",
+          "options": [
+            "Die Heizung muss kontrolliert werden.",
+            "Die Heizung muss werden kontrolliert.",
+            "Die Heizung wird kontrolliert müssen."
+          ],
+          "answer": 0,
+          "explain": "Modal in position 2, then participle, then werden at the very end.",
+          "whyNot": [
+            "",
+            "The participle comes before werden.",
+            "The modal belongs in position 2."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-40.think.4",
+          "prompt": "The Wall was built in 1961:",
+          "options": [
+            "Die Mauer wurde 1961 gebaut.",
+            "Die Mauer würde 1961 gebaut.",
+            "Die Mauer wird 1961 gebaut."
+          ],
+          "answer": 0,
+          "explain": "wurde + participle for the past.",
+          "whyNot": [
+            "",
+            "würde with an umlaut is the polite would-form.",
+            "wird is the present."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-40.think.5",
+          "prompt": "Say it with man (Perfekt): Mein Fahrrad wurde gestohlen.",
+          "options": [
+            "Man hat mein Fahrrad gestohlen.",
+            "Man hat mein Fahrrad gestohlen worden.",
+            "Man wurde mein Fahrrad gestohlen."
+          ],
+          "answer": 0,
+          "explain": "man + normal active verb, and the bike is the accusative object again.",
+          "whyNot": [
+            "",
+            "With man there is no worden.",
+            "man needs an active verb."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-40.think.6",
+          "ask": "So what are the patterns to remember?",
+          "answer": "Das wurde gemacht (it was done). Das muss gemacht werden (it has to be done). Das ist gemacht worden (it has been done).",
+          "why": "Swap the participle for any verb you know."
+        }
+      ],
+      "finish": {
+        "de": "Die Fenster sind heute ausgetauscht worden.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-40.s.practice",
+      "type": "practice",
+      "title": "Passive in three tenses",
+      "rule": "Präteritum: wurde + participle. With a modal: modal + participle + werden. Perfekt: ist + participle + worden. Two verbs at the end: participle first, then werden.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-40.prac.q1",
+          "q": "Put into the Präteritum: Das Paket wird geliefert.",
+          "accept": [
+            "Das Paket wurde geliefert."
+          ],
+          "why": "Das Paket wurde geliefert."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-40.prac.q2",
+          "q": "Die Berliner Mauer ___ 1961 gebaut.",
+          "options": [
+            "wurde",
+            "wurden",
+            "würde"
+          ],
+          "answer": 0,
+          "why": "wurde: singular subject, past.",
+          "whyNot": [
+            "",
+            "wurden goes with a plural subject.",
+            "würde is the polite would-form."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.prac.q3",
+          "q": "Add müssen: Die Rechnung wird bezahlt.",
+          "accept": [
+            "Die Rechnung muss bezahlt werden."
+          ],
+          "why": "Die Rechnung muss bezahlt werden."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.prac.q4",
+          "q": "Put in order: Das Formular / unterschrieben / muss / werden / noch",
+          "accept": [
+            "Das Formular muss noch unterschrieben werden."
+          ],
+          "why": "Modal in position 2, participle then werden at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.prac.q5",
+          "q": "Correct the mistake: Die Fenster sind ausgetauscht geworden.",
+          "accept": [
+            "Die Fenster sind ausgetauscht worden."
+          ],
+          "why": "In the Perfekt passive geworden loses its ge-: worden."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.prac.q6",
+          "q": "Say it with man: Mein Fahrrad wurde gestohlen.",
+          "accept": [
+            "Man hat mein Fahrrad gestohlen."
+          ],
+          "why": "man + active verb; the bike becomes the accusative object."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.prac.q7",
+          "q": "In German: The heating has to be checked.",
+          "accept": [
+            "Die Heizung muss kontrolliert werden.",
+            "Die Heizung muss überprüft werden."
+          ],
+          "why": "Modal + participle + werden."
+        }
+      ]
+    },
+    {
+      "id": "a2-40.s.cards",
+      "type": "flipCards",
+      "title": "History and to-dos",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-40.card.1",
+          "de": "Das Haus wurde ... gebaut.",
+          "back": "Date a building."
+        },
+        {
+          "id": "a2-40.card.2",
+          "de": "Früher wurde hier mit Kohle geheizt.",
+          "back": "Talk about changes."
+        },
+        {
+          "id": "a2-40.card.3",
+          "de": "... ist schon repariert worden.",
+          "back": "Say what's done.",
+          "wordId": "w.worden"
+        },
+        {
+          "id": "a2-40.card.4",
+          "de": "... muss noch gemacht werden.",
+          "back": "Say what's needed.",
+          "wordId": "w.heizung"
+        },
+        {
+          "id": "a2-40.card.5",
+          "de": "Wann wurde das gebaut? Muss das bezahlt werden?",
+          "back": "Ask."
+        },
+        {
+          "id": "a2-40.card.6",
+          "de": "Bitte beachten Sie: ... muss entfernt werden.",
+          "back": "Officialese: a request.",
+          "wordId": "w.entfernen"
+        }
+      ]
+    },
+    {
+      "id": "a2-40.s.lesen",
+      "type": "exercise",
+      "title": "A notice from the Hausverwaltung",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "A letter to all tenants. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "letter",
+          "who": "kowalski",
+          "greeting": {
+            "id": "a2-40.letter.greeting",
+            "de": "Sehr geehrte Mieterinnen und Mieter,",
+            "en": "Dear tenants,"
+          },
+          "body": [
+            {
+              "id": "a2-40.letter.1",
+              "de": "die Fenster sind heute erfolgreich ausgetauscht worden. Vielen Dank für Ihre Geduld!",
+              "en": "the windows have been successfully replaced today. Thank you for your patience!"
+            },
+            {
+              "id": "a2-40.letter.2",
+              "de": "Bitte beachten Sie: Die alten Fenster werden am Montag abgeholt, bis dahin stehen sie im Hof. Die Heizungen werden am 12. März gewartet; Sie werden noch über die genaue Uhrzeit informiert.",
+              "en": "Please note: the old windows are collected on Monday, until then they stand in the courtyard. The heating is serviced on 12 March; you will be told the exact time."
+            },
+            {
+              "id": "a2-40.letter.3",
+              "de": "Außerdem müssen die Fahrräder im Hof bis Freitag entfernt werden, weil der Hof neu gepflastert wird.",
+              "en": "Also, the bicycles in the courtyard must be removed by Friday, because the courtyard is being repaved."
+            }
+          ],
+          "closing": {
+            "id": "a2-40.letter.closing",
+            "de": "Mit freundlichen Grüßen",
+            "en": "Kind regards"
+          },
+          "signature": "A. Kowalski"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-40.lesen.q1",
+          "q": "Wo stehen die alten Fenster?",
+          "options": [
+            "im Keller",
+            "im Hof",
+            "vor der Tür"
+          ],
+          "answer": 1,
+          "why": "bis dahin stehen sie im Hof."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-40.lesen.q2",
+          "q": "Was passiert am 12. März?",
+          "options": [
+            "Die Fenster werden abgeholt.",
+            "Die Heizungen werden gewartet.",
+            "Der Hof wird gepflastert."
+          ],
+          "answer": 1,
+          "why": "Die Heizungen werden am 12. März gewartet."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-40.lesen.q3",
+          "q": "Warum müssen die Fahrräder weg?",
+          "options": [
+            "Der Hof wird neu gemacht.",
+            "Sie sind kaputt.",
+            "Sie stören die Nachbarn."
+          ],
+          "answer": 0,
+          "why": "weil der Hof neu gepflastert wird."
+        }
+      ]
+    },
+    {
+      "id": "a2-40.s.schreiben",
+      "type": "yourTurn",
+      "title": "A notice",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "You're organising a clean-up day for your building. Write a notice for the stairwell (30 to 40 words). Use the passive at least twice.",
+      "points": [
+        "When is the clean-up?",
+        "What will be done?",
+        "What must the neighbours do?"
+      ],
+      "words": [
+        "Liebe Nachbarinnen und Nachbarn,",
+        "Am Samstag ist Putztag!",
+        "Der Hof wird aufgeräumt.",
+        "... muss ... werden."
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "note",
+          "heading": "Putztag am Samstag, 22. März",
+          "headingEn": "Clean-up day on Saturday, 22 March",
+          "body": [
+            {
+              "id": "a2-40.notice.1",
+              "de": "Liebe Nachbarinnen und Nachbarn, am Samstag, den 22. März, ist Putztag! Ab 10 Uhr wird der Hof aufgeräumt und das Treppenhaus wird geputzt.",
+              "en": "Dear neighbours, on Saturday 22 March it's clean-up day! From 10 am the courtyard is tidied and the stairwell is cleaned."
+            },
+            {
+              "id": "a2-40.notice.2",
+              "de": "Alte Möbel müssen vorher aus dem Keller geholt werden. Danach gibt es Kuchen! Priya und Jonas",
+              "en": "Old furniture must be brought up from the cellar beforehand. Afterwards there's cake! Priya and Jonas"
+            }
+          ]
+        }
+      },
+      "tip": "wird for one thing, werden for several. With a modal the participle comes first, werden last."
+    },
+    {
+      "id": "a2-40.s.sprechen",
+      "type": "yourTurn",
+      "title": "Then and now",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Exam style: four cards. Ask your partner a question with each word, and answer theirs.",
+      "points": [
+        "Haus?",
+        "Stadt?",
+        "Geschichte?",
+        "Renovieren?"
+      ],
+      "words": [
+        "Wann wurde dein Haus gebaut?",
+        "Was wurde in deiner Stadt gebaut?",
+        "Was weißt du über die Geschichte?",
+        "Was muss bei dir renoviert werden?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Wann wurde dein Haus gebaut? Meins wurde 1908 gebaut, in Berlin.",
+            "en": "When was your house built? Mine was built in 1908, in Berlin."
+          },
+          {
+            "de": "Was wurde in deiner Stadt gebaut? In Pune wurde viel gebaut, und früher wurde hier ein Fort gebaut.",
+            "en": "What was built in your city? A lot was built in Pune."
+          },
+          {
+            "de": "Was weißt du über die Geschichte? Im Krieg wurde das Dach zerstört.",
+            "en": "What do you know about the history? In the war the roof was destroyed."
+          },
+          {
+            "de": "Was muss bei dir renoviert werden? Bei mir muss die Heizung gewartet werden.",
+            "en": "What has to be renovated at yours? At mine the heating has to be serviced."
+          }
+        ]
+      },
+      "tip": "Also try a to-do list: Die Getränke sind gekauft worden. Der Kuchen muss noch gebacken werden."
+    },
+    {
+      "id": "a2-40.s.bild",
+      "type": "yourTurn",
+      "title": "The courtyard",
+      "skill": "bild",
+      "task": "Describe the photo of an old courtyard. Imagine it on window day, and use the passive in the present, the past and with a modal verb.",
+      "points": [
+        "What can you see, and where?",
+        "What was done here? (wurde ...)",
+        "What has to be done? (muss ... werden)"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Das Haus wurde ... gebaut.",
+        "Die Fenster werden ... eingebaut.",
+        "Das muss noch ... werden."
+      ],
+      "picture": {
+        "id": "courtyard-windows",
+        "spots": [
+          {
+            "id": "hof-fenster",
+            "x": 83,
+            "y": 35,
+            "article": "das",
+            "de": "Fenster",
+            "en": "the window"
+          },
+          {
+            "id": "hof-fensterbank",
+            "x": 83,
+            "y": 62,
+            "article": "die",
+            "de": "Fensterbank",
+            "en": "the windowsill"
+          },
+          {
+            "id": "hof-lampe",
+            "x": 43,
+            "y": 14,
+            "article": "die",
+            "de": "Lampe",
+            "en": "the lamp"
+          },
+          {
+            "id": "hof-regenrohr",
+            "x": 4,
+            "y": 40,
+            "article": "das",
+            "de": "Regenrohr",
+            "en": "the drainpipe"
+          },
+          {
+            "id": "hof-bank",
+            "x": 75,
+            "y": 88,
+            "article": "die",
+            "de": "Bank",
+            "en": "the bench"
+          },
+          {
+            "id": "hof-stuhl",
+            "x": 24,
+            "y": 88,
+            "article": "der",
+            "de": "Stuhl",
+            "en": "the chair"
+          },
+          {
+            "id": "hof-leiter",
+            "x": 20,
+            "y": 55,
+            "article": "die",
+            "de": "Leiter",
+            "en": "the ladder"
+          },
+          {
+            "id": "hof-blumentopf",
+            "x": 44,
+            "y": 95,
+            "article": "der",
+            "de": "Blumentopf",
+            "en": "the flowerpot"
+          },
+          {
+            "id": "hof-wand",
+            "x": 65,
+            "y": 72,
+            "article": "die",
+            "de": "Wand",
+            "en": "the wall"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Das ist der Hof eines alten Hauses. Die Wand ist blau gestrichen.",
+            "en": "This is the courtyard of an old house. The wall is painted blue."
+          },
+          {
+            "de": "Rechts sieht man ein Fenster mit einer Fensterbank, und unten steht eine Bank.",
+            "en": "On the right you can see a window with a windowsill, and below stands a bench."
+          },
+          {
+            "de": "Das Haus wurde 1908 gebaut. Heute werden neue Fenster eingebaut.",
+            "en": "The house was built in 1908. Today new windows are being installed."
+          },
+          {
+            "de": "Die alten Fenster müssen bis Freitag abgeholt werden.",
+            "en": "The old windows have to be collected by Friday."
+          }
+        ]
+      },
+      "tip": "Three forms of the passive: wird eingebaut, wurde gebaut, muss abgeholt werden. With a modal, werden goes to the very end."
+    },
+    {
+      "id": "a2-40.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-40.mistake.1",
+          "when": "The flat",
+          "setup": "Priya reads Frau Kowalski's email aloud.",
+          "said": {
+            "id": "a2-40.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Die Fenster sind ausgetauscht geworden.",
+            "en": "The windows have been replaced."
+          },
+          "reply": {
+            "id": "a2-40.mistake.1.reply",
+            "who": "jonas",
+            "mood": "confused",
+            "de": "Worden, nicht geworden. Geworden heißt: es ist etwas geworden, wie dunkel.",
+            "en": "Worden, not geworden. Geworden means something became, like dark."
+          },
+          "fix": "In the passive Perfekt the signal is worden. Keep geworden for become: Es ist dunkel geworden."
+        },
+        {
+          "id": "a2-40.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos writes about his kitchen.",
+          "said": {
+            "id": "a2-40.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Der Ofen muss werden repariert.",
+            "en": "The oven must be repaired."
+          },
+          "reply": {
+            "id": "a2-40.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Zuerst das Partizip, dann werden: Der Ofen muss repariert werden.",
+            "en": "First the participle, then werden: Der Ofen muss repariert werden."
+          },
+          "fix": "Two verbs at the end: Partizip II first, then werden."
+        },
+        {
+          "id": "a2-40.mistake.3",
+          "when": "The A2 class",
+          "setup": "Priya tells a story about the flat.",
+          "said": {
+            "id": "a2-40.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das Dach würde 1950 repariert.",
+            "en": "The roof was repaired in 1950."
+          },
+          "reply": {
+            "id": "a2-40.mistake.3.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Wurde, ohne Umlaut. Würde heißt would. Das Dach wurde 1950 repariert.",
+            "en": "Wurde, without an umlaut. Würde means would. Das Dach wurde 1950 repariert."
+          },
+          "fix": "wurde + participle for the past passive. würde + infinitive is the polite would-form."
+        }
+      ]
+    },
+    {
+      "id": "a2-40.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "The Berlin Wall fell partly because of a muddled press conference. On the evening of 9 November 1989, East German official Günter Schabowski announced new travel rules on live TV. When a journalist asked when they would take effect, he looked at his notes and said that, as far as he knew, it was immediate: sofort, unverzüglich. It wasn't meant to be. That night thousands of East Berliners went to the border crossings, and the guards at Bornholmer Straße eventually opened the gate. In German history books you'll read it in the passive, of course: Die Grenze wurde geöffnet."
+    },
+    {
+      "id": "a2-40.s.quiz",
+      "type": "quiz",
+      "title": "Check the passive",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-40.q1",
+          "q": "Put into the Präteritum: Das Paket wird geliefert.",
+          "accept": [
+            "Das Paket wurde geliefert."
+          ],
+          "why": "Das Paket wurde geliefert.",
+          "explain": "Swap wird for wurde and keep the participle at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-40.q2",
+          "q": "Die Berliner Mauer ___ 1961 gebaut.",
+          "options": [
+            "wurde",
+            "wurden"
+          ],
+          "answer": 0,
+          "why": "wurde",
+          "explain": "A historical event in the passive, singular subject.",
+          "whyNot": [
+            "",
+            "wurden is for a plural subject."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.q3",
+          "q": "Add müssen: Die Rechnung wird bezahlt.",
+          "accept": [
+            "Die Rechnung muss bezahlt werden."
+          ],
+          "why": "Die Rechnung muss bezahlt werden.",
+          "explain": "The modal takes position 2, and werden goes to the end after the participle."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.q4",
+          "q": "Put in order: Das Formular / unterschrieben / muss / werden / noch",
+          "accept": [
+            "Das Formular muss noch unterschrieben werden."
+          ],
+          "why": "Das Formular muss noch unterschrieben werden.",
+          "explain": "Modal in position 2, participle then werden at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.q5",
+          "q": "Correct the mistake: Die Fenster sind ausgetauscht geworden.",
+          "accept": [
+            "Die Fenster sind ausgetauscht worden."
+          ],
+          "why": "Die Fenster sind ausgetauscht worden.",
+          "explain": "In the Perfekt passive, geworden loses its ge-."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.q6",
+          "q": "Rewrite with man (Perfekt): Mein Fahrrad wurde gestohlen.",
+          "accept": [
+            "Man hat mein Fahrrad gestohlen."
+          ],
+          "why": "Man hat mein Fahrrad gestohlen.",
+          "explain": "man + active verb, and the bike becomes the accusative object again."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-40.q7",
+          "q": "In German: The heating has to be checked.",
+          "accept": [
+            "Die Heizung muss kontrolliert werden.",
+            "Die Heizung muss überprüft werden."
+          ],
+          "why": "Die Heizung muss kontrolliert werden.",
+          "explain": "Modal + participle + werden."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-40.q8",
+          "q": "Which is a good note for a noticeboard?",
+          "options": [
+            "Diese Woche wurden die Fenster ausgetauscht. Die Fahrräder müssen bis Freitag weggeräumt werden.",
+            "Diese Woche sind die Fenster ausgetauscht geworden. Die Fahrräder müssen werden weggeräumt.",
+            "Diese Woche würde die Fenster ausgetauscht. Die Fahrräder muss weggeräumt werden."
+          ],
+          "answer": 0,
+          "why": "wurden for plural, modal + participle + werden.",
+          "explain": "Check wurde/wurden, worden, and the order at the end.",
+          "whyNot": [
+            "",
+            "geworden and the order werden weggeräumt are both wrong.",
+            "würde and muss do not match the plural subjects."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Focus on just two patterns: Das wurde gemacht (it was done) and Das muss gemacht werden (it has to be done). Swap the participle for any verb you know, and you can already say a lot.",
+      "revisit": "a2-40.s.modal"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 2? Practise wurde and wurden with the past table. Missed 3, 4 or 7? Learn the modal passive as a block: muss ... gemacht werden. Missed 5? worden is the passive signal, geworden means become. Missed 6? Revise man + a normal active verb.",
+      "revisit": "a2-40.s.perfekt"
+    },
+    {
+      "min": 7,
+      "text": "You can now read a German official email without panicking, and write one too. That's a real Germany survival skill."
+    }
+  ],
+  "task": {
+    "text": "Find a real official text this week: an email from your landlord or Hausverwaltung, a letter from an office, a sign in your building or a news article. Underline every wurde, worden and muss ... werden, and translate those sentences. Then tell someone in German about one thing at home that has to be repaired: Bei mir muss ... repariert werden.",
+    "checklist": [
+      "Every wurde, worden and muss ... werden underlined",
+      "Those sentences translated",
+      "One sentence about a repair at home"
+    ]
+  }
+}

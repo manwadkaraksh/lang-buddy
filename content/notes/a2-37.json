@@ -1,0 +1,35 @@
+{
+  "key": "a2-37",
+  "lessonId": "a2-37",
+  "title": "Describing a picture in five steps",
+  "topic": "Other",
+  "tags": [
+    "Bildbeschreibung",
+    "Vordergrund",
+    "Hintergrund",
+    "aussehen",
+    "tragen",
+    "Wo?"
+  ],
+  "rule": "Describe a picture in five steps: overview, position, people, guesses, your opinion. Put the place first, then the verb, then the subject: Im Vordergrund steht eine Frau.",
+  "body": "| Step | Say | Phrases |\n| --- | --- | --- |\n| 1. Overview | what it shows | *Auf dem Bild sieht man ... / Das Foto zeigt ...* |\n| 2. Position | what is where | *im Vordergrund, im Hintergrund, in der Mitte, links, rechts, oben, unten* |\n| 3. People | looks, clothes, actions | *Er trägt ... Sie sieht müde aus. Er trinkt gerade ...* |\n| 4. Guesses | what is going on | *Ich glaube, dass ... / Wahrscheinlich ... / Das könnte ... sein.* |\n| 5. Yourself | opinion or link | *Das Bild gefällt mir, weil ...* |\n\n- Place first, verb second: *Links sitzt ein Mann auf einer Bank.*\n- *sieht man* takes the accusative: *Man sieht einen Mann.*\n- Present tense for what you see; *gerade* for right now.\n- Don't know a word? *Das ist so etwas wie ein Ball.*",
+  "examples": [
+    {
+      "german": "Auf dem Bild sieht man eine Sporthalle.",
+      "english": "In the picture you can see a sports hall."
+    },
+    {
+      "german": "Im Vordergrund steht eine Frau mit einem Pokal.",
+      "english": "In the foreground there's a woman standing with a trophy."
+    },
+    {
+      "german": "Er sieht total müde aus.",
+      "english": "He looks completely exhausted."
+    },
+    {
+      "german": "Das Bild gefällt mir, weil man die Freude sieht.",
+      "english": "I like the picture because you can see the joy."
+    }
+  ],
+  "exceptions": "Vordergrund and Hintergrund are masculine (im), only Mitte is feminine (in der Mitte). Say auf dem Bild, never in dem Bild. Left and right are from the viewer's side."
+}

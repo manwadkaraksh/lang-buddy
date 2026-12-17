@@ -49,7 +49,7 @@ describe("loading by level", () => {
   it("lists the lesson ids of one level, or of every open level", () => {
     expect(getAllLessonIds("a1")).toHaveLength(71);
     expect(getAllLessonIds("a1").every((id) => levelOf(id) === "a1")).toBe(true);
-    expect(getAllLessonIds("a2")).toEqual(["a2-00", "a2-01", "a2-02", "a2-03", "a2-04", "a2-p1", "a2-05", "a2-06", "a2-07", "a2-08", "a2-e1", "a2-p2", "a2-09", "a2-10", "a2-11", "a2-12", "a2-13", "a2-14", "a2-e2", "a2-p3", "a2-15", "a2-16", "a2-17", "a2-e3", "a2-p4", "a2-18", "a2-19", "a2-20", "a2-21", "a2-22", "a2-23", "a2-p5", "a2-24", "a2-25", "a2-26", "a2-27", "a2-28", "a2-29", "a2-p6", "a2-30", "a2-31", "a2-32", "a2-e4", "a2-33", "a2-34", "a2-35", "a2-p7"]); // A2 lessons are added as they are converted
+    expect(getAllLessonIds("a2")).toEqual(["a2-00", "a2-01", "a2-02", "a2-03", "a2-04", "a2-p1", "a2-05", "a2-06", "a2-07", "a2-08", "a2-e1", "a2-p2", "a2-09", "a2-10", "a2-11", "a2-12", "a2-13", "a2-14", "a2-e2", "a2-p3", "a2-15", "a2-16", "a2-17", "a2-e3", "a2-p4", "a2-18", "a2-19", "a2-20", "a2-21", "a2-22", "a2-23", "a2-p5", "a2-24", "a2-25", "a2-26", "a2-27", "a2-28", "a2-29", "a2-p6", "a2-30", "a2-31", "a2-32", "a2-e4", "a2-33", "a2-34", "a2-35", "a2-p7", "a2-36", "a2-37", "a2-38", "a2-39", "a2-40", "a2-41", "a2-42", "a2-e5", "a2-p8"]); // A2 lessons are added as they are converted
     expect(getAllLessonIds()).toEqual([...getAllLessonIds("a1"), ...getAllLessonIds("a2")]);
   });
 
@@ -99,6 +99,6 @@ describe("the learner's level", () => {
       ["A2", "Elementary"],
     ]);
     expect(rows[0]).toMatchObject({ completed: 2, total: 71 });
-    expect(rows[1]).toMatchObject({ completed: 0, total: 47 });
+    expect(rows[1]).toMatchObject({ completed: 0, total: 56 });
   });
 });

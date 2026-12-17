@@ -1,0 +1,32 @@
+{
+  "key": "a2-38",
+  "lessonId": "a2-38",
+  "title": "Adjectives as nouns: der Kranke, etwas Neues",
+  "topic": "Adjectives",
+  "tags": [
+    "Adjektive als Nomen",
+    "der Kranke",
+    "etwas Neues",
+    "alles Gute",
+    "endings",
+    "exam writing"
+  ],
+  "rule": "Drop the noun, capitalise the adjective, keep its ending: der Kranke, ein Kranker, die Kranken. After etwas, nichts, viel, wenig: -es. After alles and das: -e.",
+  "body": "| With noun | As a noun |\n| --- | --- |\n| der kranke Mann | **der Kranke** / **ein Kranker** |\n| eine kranke Frau | **eine Kranke** |\n| die kranken Leute | **die Kranken** |\n| das gute Ding | **das Gute** |\n\n- People: *der Bekannte, der Verwandte, der Erwachsene, die Jugendliche, der Verletzte, die Angestellte, der Deutsche.*\n- Masculine with *ein*: **-er** (*ein Bekannter, ein Deutscher*).\n- Things: *etwas Süßes, nichts Neues, viel Gutes, wenig Interessantes.*\n- *Alles Gute! Das Gute ist, dass ... Das Wichtigste ist ...*\n- Visiting: *Gute Besserung!, Gibt's was Neues? Nichts Besonderes.*\n\n**For the exam**\n\nIn Schreiben Teil 1 a get-well message needs *Gute Besserung*, one piece of news with *etwas Neues*, and when you will visit: *Ich besuche dich morgen und bringe dir etwas Süßes mit.*",
+  "examples": [
+    {
+      "german": "Gibt's was Neues? Nichts Besonderes.",
+      "english": "Anything new? Nothing special."
+    },
+    {
+      "german": "Ein Bekannter von mir sucht eine Wohnung.",
+      "english": "An acquaintance of mine is looking for a flat."
+    },
+    {
+      "german": "Das Gute ist, dass der Bruch nicht kompliziert ist.",
+      "english": "The good thing is that the fracture isn't complicated."
+    },
+    { "german": "Alles Gute zum Geburtstag!", "english": "Happy birthday!" }
+  ],
+  "exceptions": "Not nichts Neue: nichts Neues. Not ein Deutsche: ein Deutscher. Only alles takes -e. Etwas anderes keeps a small letter. Deutsch is the only nationality that works like an adjective (ein Inder, eine Inderin)."
+}

@@ -1,0 +1,1287 @@
+{
+  "id": "a2-39",
+  "number": "39",
+  "module": "a2-m8",
+  "title": "Who did it? Who cares!",
+  "goal": "Explain how things are done, at work, in the kitchen or in any process, with the passive: Der Code wird getestet.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya visited Jonas in room 14.",
+    "teaser": "New windows in an old house."
+  },
+  "words": [
+    {
+      "id": "w.prozess",
+      "de": "Prozess",
+      "en": "process",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Prozesse"
+    },
+    {
+      "id": "w.kunde",
+      "de": "Kunde",
+      "en": "customer, client",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kunden"
+    },
+    {
+      "id": "w.fehler",
+      "de": "Fehler",
+      "en": "mistake, bug",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Fehler"
+    },
+    {
+      "id": "w.dokumentieren",
+      "de": "dokumentieren",
+      "en": "to document",
+      "pos": "verb",
+      "thirdPerson": "dokumentiert"
+    },
+    {
+      "id": "w.durchfuehren",
+      "de": "durchführen",
+      "en": "to carry out",
+      "pos": "verb",
+      "thirdPerson": "führt durch"
+    },
+    {
+      "id": "w.teig",
+      "de": "Teig",
+      "en": "dough, batter",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Teige"
+    },
+    {
+      "id": "w.spaetzle",
+      "de": "Spätzle",
+      "en": "Swabian egg noodles",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.schaben",
+      "de": "schaben",
+      "en": "to scrape",
+      "pos": "verb",
+      "thirdPerson": "schabt"
+    },
+    {
+      "id": "w.servieren",
+      "de": "servieren",
+      "en": "to serve",
+      "pos": "verb",
+      "thirdPerson": "serviert"
+    },
+    {
+      "id": "w.pfand",
+      "de": "Pfand",
+      "en": "deposit (on bottles)",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.zuerst",
+      "de": "zuerst",
+      "en": "first, at first",
+      "pos": "adv"
+    },
+    {
+      "id": "w.zum-schluss",
+      "de": "zum Schluss",
+      "en": "in the end, finally",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-39.s.scene",
+      "type": "dialogue",
+      "title": "Code and Spätzle",
+      "caption": "Listen first without reading. Then listen again and read along. Two very different processes, one structure: listen for wird and werden, and for the participle at the end of the sentence.",
+      "moments": [
+        {
+          "id": "a2-39.scene.m1",
+          "scene": "office",
+          "time": "day",
+          "place": "Wednesday at the office · a new client is coming tomorrow",
+          "lines": [
+            {
+              "id": "a2-39.scene.m1.1",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Priya, der Kunde will morgen wissen, wie bei uns getestet wird. Erklärst du das? Auf Deutsch.",
+              "en": "Priya, the client wants to know tomorrow how testing works here. Will you explain it? In German."
+            },
+            {
+              "id": "a2-39.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Okay! Also: Zuerst schreibt Tobi den Code. Dann teste ich den Code. Dann findet Lena keine Fehler mehr ...",
+              "en": "OK! So: first Tobi writes the code. Then I test the code. Then Lena doesn't find any more bugs ..."
+            },
+            {
+              "id": "a2-39.scene.m1.3",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Gut, aber dem Kunden ist egal, wer was macht. Er will den Prozess hören. Sag lieber: Der Code wird getestet.",
+              "en": "Good, but the client doesn't care who does what. He wants to hear the process. Say instead: The code is tested."
+            },
+            {
+              "id": "a2-39.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ah, Passiv! Der Code wird von den Entwicklern geschrieben. Danach wird er von ich getestet.",
+              "en": "Ah, passive! The code is written by the developers. After that it's tested by I.",
+              "mistake": true
+            },
+            {
+              "id": "a2-39.scene.m1.5",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Von mir. Aber eigentlich brauchst du gar kein von.",
+              "en": "Von mir. But actually you don't need a von at all."
+            },
+            {
+              "id": "a2-39.scene.m1.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Stimmt. Jeder Fehler wird sofort im System dokumentiert, und am Ende werden alle Tests noch einmal durchgeführt.",
+              "en": "True. Every bug is documented in the system straight away, and at the end all tests are run again."
+            },
+            {
+              "id": "a2-39.scene.m1.7",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "Perfekt. Klingt wie aus dem Lehrbuch.",
+              "en": "Perfect. Sounds straight out of a textbook."
+            }
+          ],
+          "collects": [
+            "w.kunde",
+            "w.prozess",
+            "w.fehler",
+            "w.dokumentieren",
+            "w.durchfuehren"
+          ]
+        },
+        {
+          "id": "a2-39.scene.m2",
+          "scene": "kitchen",
+          "time": "day",
+          "place": "Saturday, in the kitchen of the badminton club",
+          "lines": [
+            {
+              "id": "a2-39.scene.m2.1",
+              "who": "ute",
+              "mood": "happy",
+              "de": "Grüß Gott, Priya! Heute werden Spätzle gemacht. Gekaufte Spätzle gibt's bei mir ned!",
+              "en": "Hello, Priya! Today we're making Spätzle. No shop-bought Spätzle in my kitchen!"
+            },
+            {
+              "id": "a2-39.scene.m2.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und wie wird der Teig gemacht?",
+              "en": "And how is the dough made?"
+            },
+            {
+              "id": "a2-39.scene.m2.3",
+              "who": "ute",
+              "mood": "neutral",
+              "de": "Mehl, Eier, Salz, ein bissle Wasser. Dann wird der Teig geschlagen, bis er Blasen wirft.",
+              "en": "Flour, eggs, salt, a little water. Then the dough is beaten until it makes bubbles."
+            },
+            {
+              "id": "a2-39.scene.m2.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und dann wird er gekocht?",
+              "en": "And then it's boiled?"
+            },
+            {
+              "id": "a2-39.scene.m2.5",
+              "who": "ute",
+              "mood": "happy",
+              "de": "Fast. Er wird vom Brett ins kochende Wasser geschabt. Oder durch eine Presse gedrückt, aber das sag i ned laut.",
+              "en": "Almost. It's scraped from a board into the boiling water. Or pushed through a press, but I don't say that out loud."
+            },
+            {
+              "id": "a2-39.scene.m2.6",
+              "who": "ute",
+              "mood": "neutral",
+              "de": "Und dann werden sie sofort gegessen. Kalte Spätzle werden bei uns ned serviert!",
+              "en": "And then they're eaten straight away. Cold Spätzle are not served here!"
+            }
+          ],
+          "collects": [
+            "w.teig",
+            "w.spaetzle",
+            "w.schaben",
+            "w.servieren"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-39.s.hoeren",
+      "type": "exercise",
+      "title": "How it's done",
+      "skill": "hoeren",
+      "part": "Teil 4",
+      "intro": "Ute explains Swabian Spätzle on a local radio show. Richtig or falsch? A tip: Ute speaks Swabian. ned means nicht and bissle means bisschen. In the exam you may hear light regional accents: focus on the key words.",
+      "source": {
+        "kind": "listen",
+        "place": "A local radio show",
+        "lines": [
+          {
+            "id": "a2-39.hoeren.1",
+            "who": "ute",
+            "mood": "happy",
+            "de": "Mehl, Eier, Salz, ein bissle Wasser. Dann wird der Teig geschlagen, bis er Blasen wirft.",
+            "en": "Flour, eggs, salt, a little water. Then the dough is beaten until it makes bubbles."
+          },
+          {
+            "id": "a2-39.hoeren.2",
+            "who": "ute",
+            "mood": "neutral",
+            "de": "Er wird vom Brett ins kochende Wasser geschabt, oder durch eine Presse gedrückt. Und dann werden sie sofort gegessen.",
+            "en": "It's scraped from the board into the boiling water, or pushed through a press. And then they're eaten straight away."
+          },
+          {
+            "id": "a2-39.hoeren.3",
+            "who": "ute",
+            "mood": "happy",
+            "de": "Gekaufte Spätzle gibt's bei mir ned! Und kalte Spätzle werden bei uns ned serviert!",
+            "en": "No shop-bought Spätzle in my kitchen! And cold Spätzle are not served here!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "trueFalse",
+          "id": "a2-39.hoeren.q1",
+          "statement": "Der Teig wird aus Mehl, Eiern, Salz und Wasser gemacht.",
+          "answer": true,
+          "why": "Mehl, Eier, Salz, ein bissle Wasser."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-39.hoeren.q2",
+          "statement": "Bei Ute werden Spätzle oft gekauft.",
+          "answer": false,
+          "why": "Gekaufte Spätzle gibt's bei mir ned!"
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-39.hoeren.q3",
+          "statement": "Der Teig wird geschlagen, bis er Blasen wirft.",
+          "answer": true,
+          "why": "Dann wird der Teig geschlagen, bis er Blasen wirft."
+        },
+        {
+          "kind": "trueFalse",
+          "id": "a2-39.hoeren.q4",
+          "statement": "Spätzle werden bei Ute auch kalt serviert.",
+          "answer": false,
+          "why": "Kalte Spätzle werden bei uns ned serviert."
+        }
+      ]
+    },
+    {
+      "id": "a2-39.s.focus",
+      "type": "explore",
+      "title": "Active or passive: it's about focus",
+      "intro": "An active sentence tells you who does something. A passive puts the action, or the thing it happens to, in the spotlight, and the person fades into the background or disappears.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "",
+          "Sentence",
+          "Focus"
+        ],
+        "deColumns": [
+          1
+        ],
+        "rows": [
+          [
+            "Active",
+            "Tobi testet den Code.",
+            "Tobi, and what he does"
+          ],
+          [
+            "Passive",
+            "Der Code wird getestet.",
+            "the code, and what happens to it"
+          ],
+          [
+            "Passive with agent",
+            "Der Code wird von Tobi getestet.",
+            "the code, and we mention Tobi too"
+          ]
+        ]
+      },
+      "fact": "Use the passive when the person is unknown (Mein Fahrrad wird repariert), unimportant (the client doesn't care who tests) or obvious (Brötchen werden gebacken: by a baker, who else?)."
+    },
+    {
+      "id": "a2-39.s.build",
+      "type": "explore",
+      "title": "werden + Partizip II",
+      "intro": "werden is conjugated and sits in position 2. The participle goes to the end: the same bracket as the Perfekt and the modal verbs. Three steps from active to passive: the accusative object becomes the subject, werden agrees with it, and the old subject disappears or comes back with von + dative.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Active",
+          "Passive"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "Der Bäcker backt die Brötchen.",
+            "Die Brötchen werden gebacken."
+          ],
+          [
+            "Die Stadt holt den Müll montags ab.",
+            "Der Müll wird montags abgeholt."
+          ],
+          [
+            "Meine Kollegin schreibt den Bericht.",
+            "Der Bericht wird von meiner Kollegin geschrieben."
+          ],
+          [
+            "Man spricht hier Deutsch.",
+            "Hier wird Deutsch gesprochen."
+          ],
+          [
+            "Man dokumentiert jeden Fehler.",
+            "Jeder Fehler wird dokumentiert."
+          ]
+        ]
+      },
+      "fact": "Only verbs with an accusative object make a normal passive. ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden. Von takes the dative: von mir, von dir, von ihm."
+    },
+    {
+      "id": "a2-39.s.where",
+      "type": "explore",
+      "title": "Where you meet the passive",
+      "intro": "Tap each place. In a question werden moves to the front or after the question word. In a side clause the conjugated werden goes to the very end, after the participle.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-39.where.process",
+            "label": "Processes",
+            "de": "Der Kaffee wird frisch gemahlen.",
+            "detail": "How things are made. Zuerst wird ..., dann wird ..., zum Schluss werden ...",
+            "listen": true
+          },
+          {
+            "id": "a2-39.where.service",
+            "label": "Services",
+            "de": "Das Paket wird morgen geliefert.",
+            "detail": "Deliveries and schedules. Die Kinder werden um vier abgeholt.",
+            "listen": true
+          },
+          {
+            "id": "a2-39.where.signs",
+            "label": "Rules and signs",
+            "de": "Hier wird nicht geraucht.",
+            "detail": "Also: Hier wird Deutsch gesprochen. No agent needed.",
+            "listen": true
+          },
+          {
+            "id": "a2-39.where.recipes",
+            "label": "Recipes",
+            "de": "Die Zwiebeln werden klein geschnitten.",
+            "detail": "Instructions without a person.",
+            "listen": true
+          },
+          {
+            "id": "a2-39.where.questions",
+            "label": "Questions",
+            "de": "Wie wird das geschrieben?",
+            "detail": "Gold at every office counter. And in a side clause: Ich bin ruhig, weil jeder Fehler dokumentiert wird.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-39.s.sein",
+      "type": "explore",
+      "title": "werden, not sein",
+      "intro": "English builds its passive with to be: the code is tested. German uses werden. With sein it means something different: a finished state.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English",
+          "Meaning"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "Die Tür wird geschlossen.",
+            "The door is being closed.",
+            "the action, happening"
+          ],
+          [
+            "Die Tür ist geschlossen.",
+            "The door is closed.",
+            "the result, a state"
+          ],
+          [
+            "Es wird kalt.",
+            "It's getting cold.",
+            "werden + adjective: become"
+          ],
+          [
+            "Ich werde anrufen.",
+            "I will call.",
+            "werden + infinitive: future"
+          ],
+          [
+            "Der Code wird getestet.",
+            "The code is tested.",
+            "werden + participle: passive"
+          ]
+        ]
+      },
+      "fact": "Look at what stands at the end of the sentence, and you know which werden you've got: an adjective, an infinitive or a participle."
+    },
+    {
+      "id": "a2-39.s.think",
+      "type": "walkthrough",
+      "title": "Fix: von ich",
+      "goal": "It's tested by me.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-39.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Er wird von ich getestet.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-39.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "von + dative",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Er wird von mir getestet.",
+                "at": [
+                  30,
+                  150
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-39.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Die Tests werden durchgeführt.",
+                "at": [
+                  30,
+                  215
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "plural subject: werden",
+                "at": [
+                  30,
+                  253
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-39.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Das Paket wird geliefert.",
+                "at": [
+                  30,
+                  310
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-39.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "e",
+                "text": "Wie wird das geschrieben?",
+                "at": [
+                  30,
+                  365
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-39.think.1",
+          "ask": "Priya said Er wird von ich getestet. What's wrong?",
+          "answer": "von always takes the dative: von mir, von dir, von ihm, von ihr, von uns, von Ihnen.",
+          "why": "And often you can drop the agent: Er wird getestet."
+        },
+        {
+          "kind": "try",
+          "id": "a2-39.think.2",
+          "prompt": "The report is written by my colleague (die Kollegin):",
+          "options": [
+            "Der Bericht wird von meiner Kollegin geschrieben.",
+            "Der Bericht wird von meine Kollegin geschrieben.",
+            "Der Bericht ist von meiner Kollegin geschrieben."
+          ],
+          "answer": 0,
+          "explain": "werden + participle at the end, and von + dative: meiner.",
+          "whyNot": [
+            "",
+            "von takes the dative: meiner, not meine.",
+            "ist describes a state, not the action."
+          ],
+          "build": "Der Bericht **wird** von meiner Kollegin **geschrieben**."
+        },
+        {
+          "kind": "try",
+          "id": "a2-39.think.3",
+          "prompt": "All tests are carried out again:",
+          "options": [
+            "Alle Tests werden noch einmal durchgeführt.",
+            "Alle Tests wird noch einmal durchgeführt.",
+            "Alle Tests werden noch einmal durchführen."
+          ],
+          "answer": 0,
+          "explain": "The subject is plural, so werden. The participle goes at the end.",
+          "whyNot": [
+            "",
+            "A plural subject needs werden.",
+            "An infinitive at the end would be the future."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-39.think.4",
+          "prompt": "Make it passive: Der Bäcker backt das Brot.",
+          "options": [
+            "Das Brot wird gebacken.",
+            "Das Brot wird backen.",
+            "Das Brot ist gebacken."
+          ],
+          "answer": 0,
+          "explain": "The object becomes the subject. The obvious baker disappears.",
+          "whyNot": [
+            "",
+            "backen is the infinitive: you need the participle.",
+            "ist describes the finished state."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-39.think.5",
+          "prompt": "Which werden is it? Das Essen wird serviert.",
+          "options": [
+            "passive (participle at the end)",
+            "future (infinitive at the end)",
+            "become (adjective at the end)"
+          ],
+          "answer": 0,
+          "explain": "serviert is a participle, so it's the passive.",
+          "whyNot": [
+            "",
+            "A future would end in an infinitive.",
+            "Become goes with an adjective, like Es wird dunkel."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-39.think.6",
+          "ask": "So what are the three steps?",
+          "answer": "The object becomes the subject, werden agrees with it in position 2, the participle goes to the end. The agent comes with von + dative, or disappears.",
+          "why": "Der Code wird getestet. Die Tests werden durchgeführt. Hier wird Deutsch gesprochen."
+        }
+      ],
+      "finish": {
+        "de": "Der Code wird von den Entwicklern geschrieben. Danach wird er von mir getestet.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-39.s.practice",
+      "type": "practice",
+      "title": "Passive, present",
+      "rule": "werden (position 2) + Partizip II (end). The object becomes the subject. The agent comes with von + dative, or is left out. werden, not sein, for the action.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-39.prac.q1",
+          "q": "Die Fenster ___ am Donnerstag eingebaut.",
+          "options": [
+            "werden",
+            "wird",
+            "sind"
+          ],
+          "answer": 0,
+          "why": "werden: Fenster is plural.",
+          "whyNot": [
+            "",
+            "wird goes with a singular subject.",
+            "sind would describe a finished state."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-39.prac.q2",
+          "q": "Der Müll ___ jeden Montag abgeholt.",
+          "options": [
+            "wird",
+            "werden",
+            "ist"
+          ],
+          "answer": 0,
+          "why": "wird: Müll is singular.",
+          "whyNot": [
+            "",
+            "werden goes with a plural subject.",
+            "ist would describe a state."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-39.prac.q3",
+          "q": "Make it passive (no agent): Der Bäcker backt das Brot.",
+          "accept": [
+            "Das Brot wird gebacken."
+          ],
+          "why": "Das Brot wird gebacken."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-39.prac.q4",
+          "q": "Make it passive with von: Meine Chefin schreibt die E-Mail.",
+          "accept": [
+            "Die E-Mail wird von meiner Chefin geschrieben."
+          ],
+          "why": "Die E-Mail wird von meiner Chefin geschrieben. von takes the dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-39.prac.q5",
+          "q": "Correct the mistake: Es wird von ich unterschrieben.",
+          "accept": [
+            "Es wird von mir unterschrieben."
+          ],
+          "why": "Es wird von mir unterschrieben. von always takes the dative."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-39.prac.q6",
+          "q": "Which werden is it? Es wird dunkel.",
+          "options": [
+            "become",
+            "future",
+            "passive"
+          ],
+          "answer": 0,
+          "why": "become: werden + adjective.",
+          "whyNot": [
+            "",
+            "A future would end in an infinitive.",
+            "A passive would end in a participle."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-39.prac.q7",
+          "q": "In German: How is that spelt?",
+          "accept": [
+            "Wie wird das geschrieben?"
+          ],
+          "why": "Wie wird das geschrieben? Question word, then wird, then the participle at the end."
+        }
+      ]
+    },
+    {
+      "id": "a2-39.s.cards",
+      "type": "flipCards",
+      "title": "Explaining a process",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-39.card.1",
+          "de": "Ich erkläre kurz, wie ... gemacht wird.",
+          "back": "Introduce a process.",
+          "wordId": "w.prozess"
+        },
+        {
+          "id": "a2-39.card.2",
+          "de": "Zuerst wird ..., dann wird ..., zum Schluss werden ...",
+          "back": "Order the steps.",
+          "wordId": "w.zuerst"
+        },
+        {
+          "id": "a2-39.card.3",
+          "de": "Wie wird das gemacht? Was passiert dann?",
+          "back": "Ask how.",
+          "wordId": "w.teig"
+        },
+        {
+          "id": "a2-39.card.4",
+          "de": "Das wird von ... gemacht.",
+          "back": "Say who does it."
+        },
+        {
+          "id": "a2-39.card.5",
+          "de": "Das wird bei uns nie serviert.",
+          "back": "Say what's never done.",
+          "wordId": "w.servieren"
+        },
+        {
+          "id": "a2-39.card.6",
+          "de": "Jeder Fehler wird sofort dokumentiert.",
+          "back": "Describe a work process.",
+          "wordId": "w.dokumentieren"
+        }
+      ]
+    },
+    {
+      "id": "a2-39.s.lesen",
+      "type": "exercise",
+      "title": "How Pfand works",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "A short newspaper text about the bottle deposit. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "heading": "Das Pfandsystem in Deutschland",
+          "headingEn": "The deposit system in Germany",
+          "body": [
+            {
+              "id": "a2-39.pfand.1",
+              "de": "Auf viele Flaschen und Dosen wird in Deutschland Pfand bezahlt: meistens 8 oder 15 Cent für Mehrwegflaschen und 25 Cent für Einwegflaschen und Dosen.",
+              "en": "On many bottles and cans, a deposit is paid in Germany: usually 8 or 15 cents for reusable bottles and 25 cents for single-use bottles and cans."
+            },
+            {
+              "id": "a2-39.pfand.2",
+              "de": "Die leeren Flaschen werden im Supermarkt in einen Automaten gegeben. Dann wird ein Bon gedruckt, und das Geld wird an der Kasse ausgezahlt oder vom Einkauf abgezogen.",
+              "en": "The empty bottles are put into a machine in the supermarket. Then a receipt is printed, and the money is paid out at the till or deducted from the shopping."
+            },
+            {
+              "id": "a2-39.pfand.3",
+              "de": "So werden jedes Jahr Milliarden Flaschen recycelt oder wieder benutzt.",
+              "en": "This way billions of bottles are recycled or reused every year."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-39.lesen.q1",
+          "q": "Wie viel Pfand wird für eine Dose bezahlt?",
+          "options": [
+            "8 Cent",
+            "15 Cent",
+            "25 Cent"
+          ],
+          "answer": 2,
+          "why": "25 Cent für Einwegflaschen und Dosen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-39.lesen.q2",
+          "q": "Wo werden die Flaschen zurückgegeben?",
+          "options": [
+            "an der Kasse",
+            "in einem Automaten",
+            "im Container"
+          ],
+          "answer": 1,
+          "why": "im Supermarkt in einen Automaten."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-39.lesen.q3",
+          "q": "Was passiert mit dem Bon?",
+          "options": [
+            "Man bekommt Geld an der Kasse.",
+            "Man wirft ihn weg.",
+            "Man schickt ihn per Post."
+          ],
+          "answer": 0,
+          "why": "das Geld wird an der Kasse ausgezahlt oder vom Einkauf abgezogen."
+        }
+      ]
+    },
+    {
+      "id": "a2-39.s.schreiben",
+      "type": "yourTurn",
+      "title": "A process",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Your tandem partner Mia asks how tea is made in India (or a typical drink or dish from your country). Write an email (30 to 40 words) using the passive at least three times.",
+      "points": [
+        "Name the drink or dish.",
+        "Explain the steps: zuerst, dann, zum Schluss.",
+        "Say when it is usually eaten or drunk."
+      ],
+      "words": [
+        "Liebe Mia,",
+        "... wird bei uns so gemacht:",
+        "Zuerst wird ..., dann werden ...",
+        "... wird oft am ... getrunken / gegessen."
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Mia",
+          "subject": "Wie wird Chai gemacht?",
+          "subjectEn": "How is chai made?",
+          "greeting": {
+            "id": "a2-39.mail.greeting",
+            "de": "Liebe Mia,",
+            "en": "Dear Mia,"
+          },
+          "body": [
+            {
+              "id": "a2-39.mail.1",
+              "de": "Chai wird bei uns so gemacht: Zuerst wird Wasser mit Ingwer und Gewürzen gekocht. Dann werden Tee und Milch dazugegeben. Zum Schluss wird Zucker hinzugefügt.",
+              "en": "Chai is made like this at home: first water is boiled with ginger and spices. Then tea and milk are added. In the end sugar is added."
+            },
+            {
+              "id": "a2-39.mail.2",
+              "de": "Chai wird oft am Nachmittag getrunken.",
+              "en": "Chai is often drunk in the afternoon."
+            }
+          ],
+          "closing": {
+            "id": "a2-39.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya"
+        }
+      },
+      "tip": "wird with a singular subject, werden with a plural one: Tee und Milch werden dazugegeben."
+    },
+    {
+      "id": "a2-39.s.sprechen",
+      "type": "yourTurn",
+      "title": "Food in my country",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Card: Essen in meinem Land. Talk for about a minute. Answer all four questions.",
+      "points": [
+        "Was wird bei euch oft gegessen?",
+        "Wie wird es gemacht?",
+        "Wann isst man es?",
+        "Was isst du am liebsten?"
+      ],
+      "words": [
+        "Bei uns wird oft ... gegessen.",
+        "Zuerst wird ..., dann ...",
+        "Man isst es ...",
+        "Am liebsten esse ich ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Bei uns wird oft Dal mit Reis gegessen.",
+            "en": "At home we often eat dal with rice."
+          },
+          {
+            "de": "Zuerst werden die Linsen gekocht. Dann werden Zwiebeln und Gewürze in Öl gebraten und dazugegeben.",
+            "en": "First the lentils are boiled. Then onions and spices are fried in oil and added."
+          },
+          {
+            "de": "Man isst es mittags und abends, mit der ganzen Familie.",
+            "en": "You eat it at lunch and in the evening, with the whole family."
+          },
+          {
+            "de": "Am liebsten esse ich Dal von meiner Mutter. Und seit Berlin koche ich jeden Freitag selbst.",
+            "en": "My favourite is my mother's dal. And since Berlin I cook it myself every Friday."
+          }
+        ]
+      },
+      "tip": "Exam link, Sprechen Teil 2: the passive makes a process sound organised: zuerst, dann, danach, zum Schluss."
+    },
+    {
+      "id": "a2-39.s.bild",
+      "type": "yourTurn",
+      "title": "Spätzle in a bowl",
+      "skill": "bild",
+      "task": "Describe the photo of Spätzle, then explain how Spätzle are made, using the passive.",
+      "points": [
+        "What can you see?",
+        "How is the dough made?",
+        "What happens at the end?"
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Zuerst wird ...",
+        "Dann werden ...",
+        "Zum Schluss werden ... gegessen."
+      ],
+      "picture": {
+        "id": "spaetzle-bowl",
+        "spots": [
+          {
+            "id": "spa-spaetzle",
+            "x": 60,
+            "y": 42,
+            "article": "die",
+            "de": "Spätzle",
+            "en": "the Spätzle"
+          },
+          {
+            "id": "spa-schuessel",
+            "x": 40,
+            "y": 62,
+            "article": "die",
+            "de": "Schüssel",
+            "en": "the bowl"
+          },
+          {
+            "id": "spa-loeffel",
+            "x": 40,
+            "y": 85,
+            "article": "der",
+            "de": "Löffel",
+            "en": "the spoon"
+          },
+          {
+            "id": "spa-flasche",
+            "x": 4,
+            "y": 15,
+            "article": "die",
+            "de": "Flasche",
+            "en": "the bottle"
+          },
+          {
+            "id": "spa-tischdecke",
+            "x": 40,
+            "y": 5,
+            "article": "die",
+            "de": "Tischdecke",
+            "en": "the tablecloth"
+          },
+          {
+            "id": "spa-teller",
+            "x": 92,
+            "y": 70,
+            "article": "der",
+            "de": "Teller",
+            "en": "the plate"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man eine Schüssel voll Spätzle. Daneben liegt ein großer Löffel.",
+            "en": "In the picture you can see a bowl full of Spätzle. Next to it lies a big spoon."
+          },
+          {
+            "de": "Oben links steht eine Flasche, und der Tisch ist mit einer Tischdecke gedeckt.",
+            "en": "At the top left there's a bottle, and the table is laid with a tablecloth."
+          },
+          {
+            "de": "Zuerst wird der Teig aus Mehl, Eiern und Salz gemacht. Dann wird er geschlagen.",
+            "en": "First the dough is made from flour, eggs and salt. Then it's beaten."
+          },
+          {
+            "de": "Der Teig wird vom Brett ins kochende Wasser geschabt, und die Spätzle werden sofort gegessen.",
+            "en": "The dough is scraped from the board into the boiling water, and the Spätzle are eaten straight away."
+          }
+        ]
+      },
+      "tip": "wird for one thing, werden for several: Der Teig wird geschlagen. Die Spätzle werden gegessen."
+    },
+    {
+      "id": "a2-39.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-39.mistake.1",
+          "when": "Wednesday at the office",
+          "setup": "Did you spot Priya's agent?",
+          "said": {
+            "id": "a2-39.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Danach wird er von ich getestet.",
+            "en": "After that it's tested by I."
+          },
+          "reply": {
+            "id": "a2-39.mistake.1.reply",
+            "who": "stefan",
+            "mood": "neutral",
+            "de": "Von mir. Von nimmt immer den Dativ.",
+            "en": "Von mir. Von always takes the dative."
+          },
+          "fix": "von takes the dative: von mir, von dir, von ihm, von ihr, von uns, von Ihnen. And often you can drop the agent."
+        },
+        {
+          "id": "a2-39.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos explains his restaurant's testing of recipes.",
+          "said": {
+            "id": "a2-39.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Alle Rezepte wird zweimal probiert.",
+            "en": "All recipes are tried twice."
+          },
+          "reply": {
+            "id": "a2-39.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Rezepte ist Plural, also werden. Alle Rezepte werden zweimal probiert.",
+            "en": "Rezepte is plural, so werden. Alle Rezepte werden zweimal probiert."
+          },
+          "fix": "The verb follows the new subject: a plural subject needs werden."
+        },
+        {
+          "id": "a2-39.mistake.3",
+          "when": "The A2 class",
+          "setup": "Priya talks about a parcel.",
+          "said": {
+            "id": "a2-39.mistake.3.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Das Paket ist morgen geliefert.",
+            "en": "The parcel is delivered tomorrow."
+          },
+          "reply": {
+            "id": "a2-39.mistake.3.reply",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Wird geliefert! Ist geliefert heißt: Es ist schon da.",
+            "en": "Wird geliefert! Ist geliefert means: it's already here."
+          },
+          "fix": "werden for the action: Das Paket wird morgen geliefert. sein describes a finished state: Das Paket ist geliefert."
+        }
+      ]
+    },
+    {
+      "id": "a2-39.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Swabian loves the ending -le, its version of standard German -chen (small, cute): Häusle for Häuschen (little house), bissle for bisschen, Mädle for Mädchen. Spätzle looks like a cute form of Spatz (sparrow), so little sparrows, although nobody is completely sure that's where the name comes from. In Swabia you'll find a Spätzlesbrett, a wooden board with a sharp edge for scraping the dough, in a great many kitchens."
+    },
+    {
+      "id": "a2-39.s.quiz",
+      "type": "quiz",
+      "title": "Check the passive",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-39.q1",
+          "q": "Die Fenster ___ am Donnerstag eingebaut.",
+          "options": [
+            "werden",
+            "wird"
+          ],
+          "answer": 0,
+          "why": "werden",
+          "explain": "Fenster is plural here, so werden.",
+          "whyNot": [
+            "",
+            "Singular subjects take wird."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-39.q2",
+          "q": "Der Müll ___ jeden Montag abgeholt.",
+          "options": [
+            "wird",
+            "werden"
+          ],
+          "answer": 0,
+          "why": "wird",
+          "explain": "Singular subject, so wird.",
+          "whyNot": [
+            "",
+            "Plural subjects take werden."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-39.q3",
+          "q": "Make it passive (no agent): Der Bäcker backt das Brot.",
+          "accept": [
+            "Das Brot wird gebacken."
+          ],
+          "why": "Das Brot wird gebacken.",
+          "explain": "The object becomes the subject, werden + participle at the end, and the obvious baker disappears."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-39.q4",
+          "q": "Make it passive with von: Meine Chefin schreibt die E-Mail.",
+          "accept": [
+            "Die E-Mail wird von meiner Chefin geschrieben."
+          ],
+          "why": "Die E-Mail wird von meiner Chefin geschrieben.",
+          "explain": "The agent comes with von + dative: meine becomes meiner."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-39.q5",
+          "q": "Correct the mistake: Das Formular ist jetzt von ich ausgefüllt.",
+          "accept": [
+            "Das Formular wird jetzt von mir ausgefüllt."
+          ],
+          "why": "Das Formular wird jetzt von mir ausgefüllt.",
+          "explain": "The action needs werden, not sein, and von takes the dative mir."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-39.q6",
+          "q": "Which werden is it? Ich werde dich anrufen.",
+          "options": [
+            "future",
+            "passive",
+            "become"
+          ],
+          "answer": 0,
+          "why": "future",
+          "explain": "An infinitive at the end: the future.",
+          "whyNot": [
+            "",
+            "A passive would end in a participle.",
+            "Become goes with an adjective."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-39.q7",
+          "q": "In German: How is that spelt?",
+          "accept": [
+            "Wie wird das geschrieben?"
+          ],
+          "why": "Wie wird das geschrieben?",
+          "explain": "Question word, then wird, then the participle at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-39.q8",
+          "q": "Which sentence describes a process well?",
+          "options": [
+            "Zuerst wird der Reis gewaschen. Dann wird er gekocht. Zum Schluss werden die Gewürze dazugegeben.",
+            "Zuerst wird der Reis gewaschen. Dann ist er gekocht. Zum Schluss wird die Gewürze dazugegeben.",
+            "Zuerst wird der Reis waschen. Dann wird er kochen."
+          ],
+          "answer": 0,
+          "why": "wird for singular, werden for plural, participle at the end.",
+          "explain": "Check each verb against its subject and the last word.",
+          "whyNot": [
+            "",
+            "ist is a state, and Gewürze is plural.",
+            "Infinitives at the end would make it a future."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn three sentences as models and swap the nouns: Der Code wird getestet. Die Tests werden durchgeführt. Hier wird Deutsch gesprochen.",
+      "revisit": "a2-39.s.build"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 2? The verb follows the new subject: singular or plural? Missed 3 or 4? Practise the three steps: object becomes subject, werden in slot 2, participle at the end. Missed 5? The action uses werden, and von always takes the dative. Missed 6? Look at the last word of the sentence.",
+      "revisit": "a2-39.s.sein"
+    },
+    {
+      "min": 7,
+      "text": "You can now explain processes like a professional. Lesson 40 takes the passive into the past and adds modal verbs."
+    }
+  ],
+  "task": {
+    "text": "Look for passive sentences in Germany this week: on signs, packaging, in emails from your landlord or on the news app. Collect five and write down who does the action, if you can tell. Then explain one process from your own job to someone in German.",
+    "checklist": [
+      "Five passive sentences collected",
+      "wird or werden matched to the subject",
+      "One process explained with zuerst, dann, zum Schluss"
+    ]
+  }
+}

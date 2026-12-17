@@ -1,0 +1,35 @@
+{
+  "key": "a2-41",
+  "lessonId": "a2-41",
+  "title": "Writing a recipe: imperative, infinitive, passive",
+  "topic": "Other",
+  "tags": [
+    "Rezept",
+    "Imperativ",
+    "Infinitiv",
+    "Mengenangaben",
+    "Zutaten",
+    "Zubereitung"
+  ],
+  "rule": "Recipe instructions: imperative (Nimm!), infinitive at the end (Zwiebeln schneiden) or passive (werden geschnitten). Measures take no von; masculine and neuter stay singular.",
+  "body": "| Style | Example |\n| --- | --- |\n| Imperative | **Nimm** eine Dose Kondensmilch. |\n| Imperative (Sie) | **Nehmen Sie** eine Dose Kondensmilch. |\n| Infinitive | Den Backofen **vorheizen**. |\n| Passive | Die Masse **wird** zehn Minuten **gerührt**. |\n\n- Structure: title, servings, *Zutaten*, *Zubereitung*, optional *Tipp*.\n- Measures: *500 Gramm Mehl, zwei Liter Wasser, drei EL Zucker* (singular); *zwei Tassen Reis, drei Dosen* (feminine plural). No *von*.\n- *e → i* verbs keep it: *nimm, gib, iss*. *fahren* gives *Fahr!*\n- *köcheln lassen, abkühlen lassen* use *lassen* + infinitive.\n- Order: *zuerst, dann, danach, anschließend, zum Schluss.*\n- *Topf* is a pan with high sides, *Pfanne* a frying pan, *Herd* the hob, *Backofen* the oven.",
+  "examples": [
+    {
+      "german": "Immer rühren, nie aufhören!",
+      "english": "Always stir, never stop!"
+    },
+    {
+      "german": "Eine Dose Tomaten dazugeben und 15 Minuten köcheln lassen.",
+      "english": "Add a tin of tomatoes and let it simmer for 15 minutes."
+    },
+    {
+      "german": "Die Masse wird zehn Minuten gerührt.",
+      "english": "The mixture is stirred for ten minutes."
+    },
+    {
+      "german": "500 Gramm Mehl, zwei Tassen Zucker",
+      "english": "500 grams of flour, two cups of sugar"
+    }
+  ],
+  "exceptions": "Not 500 Gramms: 500 Gramm. Not Nehm!: Nimm! Not eine Dose von Tomaten: eine Dose Tomaten. Separable verbs stay joined in the infinitive style: vorheizen, dazugeben."
+}

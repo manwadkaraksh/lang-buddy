@@ -1,0 +1,1240 @@
+{
+  "id": "a2-42",
+  "number": "42",
+  "module": "a2-m8",
+  "title": "If I were you ...",
+  "goal": "Give and ask for advice like a good friend: Du solltest ..., An deiner Stelle würde ich ..., Wie wäre es mit ...?",
+  "minutes": 30,
+  "story": {
+    "previously": "Carlos taught brigadeiros, and Jonas ate the mixture.",
+    "teaser": "A review on Friday, and a very good list."
+  },
+  "words": [
+    {
+      "id": "w.sollte",
+      "de": "du solltest",
+      "en": "you should",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.an-deiner-stelle",
+      "de": "an deiner Stelle",
+      "en": "in your position, if I were you",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.wie-waere-es-mit",
+      "de": "Wie wäre es mit ...?",
+      "en": "How about ...?",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.am-besten",
+      "de": "am besten",
+      "en": "the best thing is, best of all",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.ratschlag",
+      "de": "Ratschlag",
+      "en": "piece of advice",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Ratschläge"
+    },
+    {
+      "id": "w.tipp",
+      "de": "Tipp",
+      "en": "tip",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Tipps"
+    },
+    {
+      "id": "w.erfolg",
+      "de": "Erfolg",
+      "en": "success",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Erfolge"
+    },
+    {
+      "id": "w.kritik",
+      "de": "Kritik",
+      "en": "criticism",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.nervoes",
+      "de": "nervös",
+      "en": "nervous",
+      "pos": "adj"
+    },
+    {
+      "id": "w.spaziergang",
+      "de": "Spaziergang",
+      "en": "walk, stroll",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Spaziergänge"
+    },
+    {
+      "id": "w.sorgen-machen",
+      "de": "sich Sorgen machen",
+      "en": "to worry",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-42.s.scene",
+      "type": "dialogue",
+      "title": "Two days before the review",
+      "caption": "Listen first without reading. Then listen again and read along. Count the advice phrases: solltest, würde ich, könntest, wäre gut, wie wäre es mit. Priya also makes one small mistake with sollst.",
+      "moments": [
+        {
+          "id": "a2-42.scene.m1",
+          "scene": "cafe",
+          "time": "evening",
+          "place": "Wednesday evening in a café · on Friday Priya has her annual review with Stefan",
+          "lines": [
+            {
+              "id": "a2-42.scene.m1.1",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Ich bin so nervös. Am Freitag ist mein Gespräch mit Stefan. Was soll ich machen?",
+              "en": "I'm so nervous. My meeting with Stefan is on Friday. What should I do?"
+            },
+            {
+              "id": "a2-42.scene.m1.2",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Erst mal: atmen! Und dann solltest du eine Liste mit deinen Erfolgen machen.",
+              "en": "First of all: breathe! And then you should make a list of your successes."
+            },
+            {
+              "id": "a2-42.scene.m1.3",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Erfolge? Ich habe seit September nur Fehler gefunden.",
+              "en": "Successes? All I've done since September is find bugs."
+            },
+            {
+              "id": "a2-42.scene.m1.4",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Priya, das ist dein Job! Für eine Testerin ist jeder gefundene Fehler ein Erfolg.",
+              "en": "Priya, that's your job! For a tester, every bug found is a success."
+            },
+            {
+              "id": "a2-42.scene.m1.5",
+              "who": "maya",
+              "mood": "neutral",
+              "de": "Genau. Und an deiner Stelle würde ich Stefan vorher fragen, was er genau erwartet.",
+              "en": "Exactly. And if I were you, I'd ask Stefan beforehand what exactly he expects."
+            },
+            {
+              "id": "a2-42.scene.m1.6",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Stefan spricht immer so schnell. Ich verstehe nicht alles.",
+              "en": "Stefan always talks so fast. I don't understand everything."
+            },
+            {
+              "id": "a2-42.scene.m1.7",
+              "who": "aylin",
+              "mood": "neutral",
+              "de": "Dann könntest du ihn einfach bitten, langsamer zu sprechen. Das ist völlig normal.",
+              "en": "Then you could just ask him to speak more slowly. That's completely normal."
+            },
+            {
+              "id": "a2-42.scene.m1.8",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Und wenn er Kritik hat?",
+              "en": "And what if he has criticism?"
+            },
+            {
+              "id": "a2-42.scene.m1.9",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Es wäre gut, ruhig zuzuhören und Notizen zu machen. Kritik heißt nicht, dass du schlecht bist.",
+              "en": "It would be good to listen calmly and take notes. Criticism doesn't mean you're bad."
+            },
+            {
+              "id": "a2-42.scene.m1.10",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Und wie wäre es mit einem Spaziergang am Donnerstagabend? Kein Laptop, keine Liste.",
+              "en": "And how about a walk on Thursday evening? No laptop, no list."
+            }
+          ],
+          "collects": [
+            "w.nervoes",
+            "w.erfolg",
+            "w.kritik",
+            "w.sollte",
+            "w.an-deiner-stelle",
+            "w.wie-waere-es-mit",
+            "w.spaziergang"
+          ]
+        },
+        {
+          "id": "a2-42.scene.m2",
+          "scene": "cafe",
+          "time": "evening",
+          "place": "A minute later",
+          "lines": [
+            {
+              "id": "a2-42.scene.m2.1",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Okay. Ich soll eine Liste machen, ich soll Stefan fragen, ich soll spazieren gehen ... Und du, Maya, du sollst weniger Kaffee trinken!",
+              "en": "Okay. I'm supposed to make a list, ask Stefan, go for a walk ... And you, Maya, thou shalt drink less coffee!",
+              "mistake": true
+            },
+            {
+              "id": "a2-42.scene.m2.2",
+              "who": "maya",
+              "mood": "surprised",
+              "de": "Sollst? Du klingst wie meine Mutter! Sag: Du solltest weniger Kaffee trinken.",
+              "en": "Sollst? You sound like my mother! Say: You should drink less coffee."
+            },
+            {
+              "id": "a2-42.scene.m2.3",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Also gut: Du solltest weniger Kaffee trinken. Und ich sollte mir weniger Sorgen machen.",
+              "en": "Fine: you should drink less coffee. And I should worry less."
+            }
+          ],
+          "collects": [
+            "w.sorgen-machen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-42.s.hoeren",
+      "type": "exercise",
+      "title": "Advice before the review",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Three bits from the café. Choose a, b or c. A tip: advice phrases (solltest, würde ich, wie wäre es mit) introduce the answer. Write down the verb after them.",
+      "source": {
+        "kind": "listen",
+        "place": "The café",
+        "lines": [
+          {
+            "id": "a2-42.hoeren.1",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Erst mal: atmen! Und dann solltest du eine Liste mit deinen Erfolgen machen.",
+            "en": "First of all: breathe! And then you should make a list of your successes."
+          },
+          {
+            "id": "a2-42.hoeren.2",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Und wie wäre es mit einem Spaziergang am Donnerstagabend? Kein Laptop, keine Liste.",
+            "en": "And how about a walk on Thursday evening? No laptop, no list."
+          },
+          {
+            "id": "a2-42.hoeren.3",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Du solltest weniger Kaffee trinken. Und ich sollte mir weniger Sorgen machen.",
+            "en": "You should drink less coffee. And I should worry less."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-42.hoeren.q1",
+          "q": "What should Priya make first?",
+          "options": [
+            "a cake",
+            "a list of her successes",
+            "a presentation"
+          ],
+          "answer": 1,
+          "why": "eine Liste mit deinen Erfolgen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-42.hoeren.q2",
+          "q": "What does Aylin suggest for Thursday evening?",
+          "options": [
+            "a walk",
+            "a film",
+            "an early night"
+          ],
+          "answer": 0,
+          "why": "Wie wäre es mit einem Spaziergang?"
+        },
+        {
+          "kind": "choice",
+          "id": "a2-42.hoeren.q3",
+          "q": "What should Maya do, according to Priya?",
+          "options": [
+            "sleep more",
+            "drink less coffee",
+            "work less"
+          ],
+          "answer": 1,
+          "why": "Du solltest weniger Kaffee trinken."
+        }
+      ]
+    },
+    {
+      "id": "a2-42.s.sollte",
+      "type": "explore",
+      "title": "The star of advice: sollte",
+      "intro": "sollte is the Konjunktiv II of sollen, and it means should or ought to. It behaves like every modal verb: sollte in position 2, the infinitive at the end. Its forms are the same as the Präteritum.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Person",
+          "sollte",
+          "Example"
+        ],
+        "deColumns": [
+          2
+        ],
+        "rows": [
+          [
+            "ich",
+            "sollte",
+            "Ich sollte mehr schlafen."
+          ],
+          [
+            "du",
+            "solltest",
+            "Du solltest mal Urlaub machen."
+          ],
+          [
+            "er / sie / es",
+            "sollte",
+            "Man sollte nie bei Rot gehen."
+          ],
+          [
+            "wir",
+            "sollten",
+            "Wir sollten früher losfahren."
+          ],
+          [
+            "ihr",
+            "solltet",
+            "Ihr solltet zum Arzt gehen."
+          ],
+          [
+            "sie / Sie",
+            "sollten",
+            "Sie sollten den Vertrag genau lesen."
+          ]
+        ]
+      },
+      "fact": "Advice from you to someone else needs solltest. Du sollst reports someone else's wish, or sounds like an order."
+    },
+    {
+      "id": "a2-42.s.strength",
+      "type": "explore",
+      "title": "From must to could",
+      "intro": "The same advice comes in different strengths. Choose the one that fits the situation. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-42.strength.muss",
+            "label": "du musst",
+            "de": "Du musst den Antrag bis Freitag abgeben.",
+            "detail": "No choice: a rule or a necessity.",
+            "listen": true
+          },
+          {
+            "id": "a2-42.strength.sollst",
+            "label": "du sollst",
+            "de": "Der Arzt sagt, du sollst im Bett bleiben.",
+            "detail": "Someone wants it: an instruction passed on, an order, a parent.",
+            "listen": true
+          },
+          {
+            "id": "a2-42.strength.solltest",
+            "label": "du solltest",
+            "de": "Du solltest im Bett bleiben.",
+            "detail": "I think it's a good idea: friendly advice.",
+            "listen": true
+          },
+          {
+            "id": "a2-42.strength.koenntest",
+            "label": "du könntest",
+            "de": "Du könntest auch im Bett bleiben.",
+            "detail": "It's one option: a gentle suggestion. The little ja means it's obvious, really: Du könntest ihn ja einfach fragen.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-42.s.ways",
+      "type": "explore",
+      "title": "More ways to give advice",
+      "intro": "An deiner Stelle takes position 1, so würde comes next, then ich, and the infinitive goes to the end. The Sie versions: An Ihrer Stelle, Sie sollten, Sie könnten.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Pattern",
+          "Example",
+          "English"
+        ],
+        "deColumns": [
+          1
+        ],
+        "rows": [
+          [
+            "An deiner Stelle würde ich ...",
+            "An deiner Stelle würde ich den Job nehmen.",
+            "If I were you, I'd take the job."
+          ],
+          [
+            "Ich würde ...",
+            "Ich würde erst mal abwarten.",
+            "I'd wait and see first."
+          ],
+          [
+            "Wenn ich du wäre, würde ich ...",
+            "Wenn ich du wäre, würde ich mit ihm reden.",
+            "If I were you, I'd talk to him."
+          ],
+          [
+            "Wie wäre es mit + dative?",
+            "Wie wäre es mit einem Spaziergang?",
+            "How about a walk?"
+          ],
+          [
+            "Wie wäre es, wenn ...?",
+            "Wie wäre es, wenn du Stefan schreibst?",
+            "How about writing to Stefan?"
+          ],
+          [
+            "Es wäre gut / besser, ... zu ...",
+            "Es wäre gut, vorher anzurufen.",
+            "It would be good to call beforehand."
+          ],
+          [
+            "Am besten ...",
+            "Am besten fragst du Stefan direkt.",
+            "The best thing is to ask Stefan directly."
+          ]
+        ]
+      },
+      "fact": "Asking for advice: Was soll ich machen? (here soll is perfect, you ask what someone wants you to do) · Was würdest du an meiner Stelle machen? · Hast du einen Tipp für mich?"
+    },
+    {
+      "id": "a2-42.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Du sollst weniger Kaffee trinken",
+      "goal": "Friendly advice, not a commandment.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-42.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Du sollst weniger Kaffee trinken.",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-42.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Du solltest weniger Kaffee trinken.",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "a",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "your advice: solltest",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-42.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "An deiner Stelle würde ich gehen.",
+                "at": [
+                  30,
+                  200
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "würde in position 2, infinitive last",
+                "at": [
+                  30,
+                  238
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-42.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Wie wäre es mit einem Spaziergang?",
+                "at": [
+                  30,
+                  295
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-42.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Es wäre gut, vorher anzurufen.",
+                "at": [
+                  30,
+                  350
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-42.think.1",
+          "ask": "Why was Du sollst weniger Kaffee trinken wrong?",
+          "answer": "Du sollst sounds like a commandment or a strict mother. Advice from you to someone else needs solltest.",
+          "why": "Ich soll eine Liste machen was perfect: she reported what someone wants her to do."
+        },
+        {
+          "kind": "try",
+          "id": "a2-42.think.2",
+          "prompt": "Friendly advice: you should go to bed earlier.",
+          "options": [
+            "Du solltest früher ins Bett gehen.",
+            "Du sollst früher ins Bett gehen.",
+            "Du solltest früher ins Bett zu gehen."
+          ],
+          "answer": 0,
+          "explain": "solltest in position 2, infinitive at the end.",
+          "whyNot": [
+            "",
+            "sollst sounds like an order.",
+            "A modal needs the infinitive without zu."
+          ],
+          "build": "Du **solltest** früher ins Bett **gehen**."
+        },
+        {
+          "kind": "try",
+          "prompt": "If I were you, I wouldn't buy the expensive phone.",
+          "id": "a2-42.think.3",
+          "options": [
+            "An deiner Stelle würde ich das teure Handy nicht kaufen.",
+            "An deiner Stelle ich würde das teure Handy nicht kaufen.",
+            "An deiner Stelle würde ich das teure Handy nicht kaufen würde."
+          ],
+          "answer": 0,
+          "explain": "An deiner Stelle is position 1, so würde comes next, then ich, and the infinitive goes last.",
+          "whyNot": [
+            "",
+            "The verb must be in position 2.",
+            "Only one würde, and the infinitive goes last."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-42.think.4",
+          "prompt": "How about a cup of tea?",
+          "options": [
+            "Wie wäre es mit einer Tasse Tee?",
+            "Wie wäre es mit eine Tasse Tee?",
+            "Wie wäre es mit einen Tasse Tee?"
+          ],
+          "answer": 0,
+          "explain": "mit takes the dative: feminine eine becomes einer.",
+          "whyNot": [
+            "",
+            "mit always takes the dative.",
+            "Tasse is feminine: einer."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-42.think.5",
+          "prompt": "It would be better to call the building management:",
+          "options": [
+            "Es wäre besser, die Hausverwaltung anzurufen.",
+            "Es wäre besser, die Hausverwaltung anrufen zu.",
+            "Es wäre besser, die Hausverwaltung zu anrufen."
+          ],
+          "answer": 0,
+          "explain": "zu goes inside the separable verb: anzurufen.",
+          "whyNot": [
+            "",
+            "zu belongs inside the verb.",
+            "With a separable verb zu goes between the parts: anzurufen."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-42.think.6",
+          "ask": "So what are the three patterns to memorise?",
+          "answer": "Du solltest ... · An deiner Stelle würde ich ... · Wie wäre es mit ...?",
+          "why": "With these three you can give advice about anything."
+        }
+      ],
+      "finish": {
+        "de": "Du solltest weniger Kaffee trinken. Und ich sollte mir weniger Sorgen machen.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-42.s.practice",
+      "type": "practice",
+      "title": "Giving advice",
+      "rule": "solltest in position 2, infinitive last. An deiner Stelle würde ich ... Wie wäre es mit + dative? Es wäre gut, ... zu ... Advice from you: solltest, not sollst.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-42.prac.q1",
+          "q": "Du ___ mehr Gemüse essen. (sollte)",
+          "accept": [
+            "solltest",
+            "Du solltest mehr Gemüse essen."
+          ],
+          "why": "solltest: du needs -st."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.prac.q2",
+          "q": "Sie ___ den Termin nicht vergessen, Frau Nair. (sollte, formal you)",
+          "accept": [
+            "sollten",
+            "Sie sollten den Termin nicht vergessen, Frau Nair."
+          ],
+          "why": "sollten: the Sie form is the same as the wir form."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.prac.q3",
+          "q": "Make it advice with An deiner Stelle: Ich kaufe das teure Handy nicht.",
+          "accept": [
+            "An deiner Stelle würde ich das teure Handy nicht kaufen."
+          ],
+          "why": "An deiner Stelle in position 1, würde in position 2, kaufen at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.prac.q4",
+          "q": "Correct the mistake (friendly advice): Du sollst früher ins Bett gehen.",
+          "accept": [
+            "Du solltest früher ins Bett gehen."
+          ],
+          "why": "Advice from you needs solltest."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.prac.q5",
+          "q": "Wie wäre es mit ___ Tasse Tee? (eine)",
+          "accept": [
+            "einer",
+            "Wie wäre es mit einer Tasse Tee?"
+          ],
+          "why": "einer: mit takes the dative, and feminine eine becomes einer."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.prac.q6",
+          "q": "Es wäre besser, ...: Du rufst die Hausverwaltung an.",
+          "accept": [
+            "Es wäre besser, die Hausverwaltung anzurufen."
+          ],
+          "why": "Comma, then zu inside the separable verb: anzurufen."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.prac.q7",
+          "q": "In German: What would you do in my position?",
+          "accept": [
+            "Was würdest du an meiner Stelle machen?",
+            "Was würdest du an meiner Stelle tun?"
+          ],
+          "why": "Question word, würdest, infinitive at the end."
+        }
+      ]
+    },
+    {
+      "id": "a2-42.s.cards",
+      "type": "flipCards",
+      "title": "Giving and reacting to advice",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-42.card.1",
+          "de": "Du solltest ... / Ich würde ... / Wie wäre es mit ...?",
+          "back": "Give advice.",
+          "wordId": "w.sollte"
+        },
+        {
+          "id": "a2-42.card.2",
+          "de": "Du solltest lieber nicht ...",
+          "back": "Warn."
+        },
+        {
+          "id": "a2-42.card.3",
+          "de": "Gute Idee! Das mache ich. Danke für den Tipp!",
+          "back": "Accept.",
+          "wordId": "w.tipp"
+        },
+        {
+          "id": "a2-42.card.4",
+          "de": "Hm, ich weiß nicht. Das habe ich schon probiert.",
+          "back": "Reject politely."
+        },
+        {
+          "id": "a2-42.card.5",
+          "de": "Du schaffst das! Keine Sorge!",
+          "back": "Encourage."
+        },
+        {
+          "id": "a2-42.card.6",
+          "de": "Was würdest du an meiner Stelle machen?",
+          "back": "Ask for advice.",
+          "wordId": "w.an-deiner-stelle"
+        }
+      ]
+    },
+    {
+      "id": "a2-42.s.lesen",
+      "type": "exercise",
+      "title": "An advice column",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "A reader writes to an advice column. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "heading": "Frag Frau Weiß: Ich bin neu und habe keine Freunde",
+          "headingEn": "Ask Frau Weiß: I'm new and have no friends",
+          "body": [
+            {
+              "id": "a2-42.col.1",
+              "de": "Lea, 26, schreibt: Ich bin vor drei Monaten nach Leipzig gezogen. Bei der Arbeit sind alle nett, aber nach der Arbeit bin ich immer allein. Was soll ich machen?",
+              "en": "Lea, 26, writes: I moved to Leipzig three months ago. Everyone at work is nice, but after work I'm always alone. What should I do?"
+            },
+            {
+              "id": "a2-42.col.2",
+              "de": "Liebe Lea, das ist ganz normal! An deiner Stelle würde ich in einen Verein gehen, zum Beispiel einen Sport- oder Chorverein. Du könntest auch Kolleginnen fragen, ob sie mit dir einen Kaffee trinken gehen.",
+              "en": "Dear Lea, that's completely normal! If I were you, I'd join a club, for example a sports club or a choir. You could also ask colleagues if they'd go for a coffee with you."
+            },
+            {
+              "id": "a2-42.col.3",
+              "de": "Und es wäre gut, einen Sprachkurs oder einen Kurs an der Volkshochschule zu machen. Dort lernt man schnell neue Leute kennen.",
+              "en": "And it would be good to take a language course or a course at the adult education centre. You meet new people quickly there."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-42.lesen.q1",
+          "q": "Leas Problem ist:",
+          "options": [
+            "Sie mag ihre Arbeit nicht.",
+            "Sie ist nach der Arbeit allein.",
+            "Sie findet keine Wohnung."
+          ],
+          "answer": 1,
+          "why": "nach der Arbeit bin ich immer allein."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-42.lesen.q2",
+          "q": "Was empfiehlt Frau Weiß zuerst?",
+          "options": [
+            "einen Verein",
+            "einen neuen Job",
+            "eine neue Stadt"
+          ],
+          "answer": 0,
+          "why": "An deiner Stelle würde ich in einen Verein gehen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-42.lesen.q3",
+          "q": "Warum soll Lea einen Kurs machen?",
+          "options": [
+            "um Deutsch zu lernen",
+            "um Leute kennenzulernen",
+            "um mehr Geld zu verdienen"
+          ],
+          "answer": 1,
+          "why": "Dort lernt man schnell neue Leute kennen."
+        }
+      ]
+    },
+    {
+      "id": "a2-42.s.schreiben",
+      "type": "yourTurn",
+      "title": "Advice for a friend",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Your classmate Carlos writes: Ich bin so müde. Ich arbeite jeden Tag zehn Stunden und habe keine Zeit für Deutsch. Answer him (30 to 40 words).",
+      "points": [
+        "Show understanding.",
+        "Give two pieces of advice.",
+        "Offer help."
+      ],
+      "words": [
+        "Lieber Carlos,",
+        "Das verstehe ich gut!",
+        "Du solltest ... / An deiner Stelle würde ich ...",
+        "Wenn du möchtest, können wir ..."
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Carlos",
+          "subject": "Deutsch und Müdigkeit",
+          "subjectEn": "German and being tired",
+          "greeting": {
+            "id": "a2-42.mail.greeting",
+            "de": "Lieber Carlos,",
+            "en": "Dear Carlos,"
+          },
+          "body": [
+            {
+              "id": "a2-42.mail.1",
+              "de": "das verstehe ich gut! Du solltest jeden Tag nur 15 Minuten lernen, zum Beispiel in der U-Bahn. An deiner Stelle würde ich auch Podcasts hören.",
+              "en": "I understand that well! You should only study 15 minutes a day, for example on the U-Bahn. If I were you, I'd also listen to podcasts."
+            },
+            {
+              "id": "a2-42.mail.2",
+              "de": "Wenn du möchtest, können wir am Sonntag zusammen lernen.",
+              "en": "If you like, we can study together on Sunday."
+            }
+          ],
+          "closing": {
+            "id": "a2-42.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya"
+        }
+      },
+      "tip": "Use different patterns: solltest, an deiner Stelle würde ich, wie wäre es mit. A friend's advice is caring, not bossy."
+    },
+    {
+      "id": "a2-42.s.sprechen",
+      "type": "yourTurn",
+      "title": "Stress",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Card: Stress. Talk for about a minute. Answer all four questions.",
+      "points": [
+        "Was macht dir Stress?",
+        "Was machst du dagegen?",
+        "Wer hilft dir?",
+        "Welchen Tipp hast du?"
+      ],
+      "words": [
+        "Mir macht ... Stress.",
+        "Dagegen mache ich ...",
+        "... hilft mir.",
+        "Mein Tipp: Du solltest ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Mir macht mein Jahresgespräch mit Stefan Stress.",
+            "en": "My annual review with Stefan stresses me."
+          },
+          {
+            "de": "Dagegen mache ich eine Liste, und ich gehe spazieren.",
+            "en": "Against that I make a list and I go for a walk."
+          },
+          {
+            "de": "Meine Freundinnen Maya und Aylin helfen mir sehr.",
+            "en": "My friends Maya and Aylin help me a lot."
+          },
+          {
+            "de": "Mein Tipp: Du solltest nicht zu viel Kaffee trinken. An deiner Stelle würde ich früh schlafen gehen.",
+            "en": "My tip: you shouldn't drink too much coffee. If I were you, I'd go to bed early."
+          }
+        ]
+      },
+      "tip": "Also try agony aunt: write a problem on a card, swap, and answer with three different patterns."
+    },
+    {
+      "id": "a2-42.s.bild",
+      "type": "yourTurn",
+      "title": "A café table",
+      "skill": "bild",
+      "task": "Describe the photo of a café table with two cups and a phone. Then give a friend who is stressed three pieces of advice.",
+      "points": [
+        "What can you see, and where?",
+        "What would you tell someone who is nervous?",
+        "Three pieces of advice, with different patterns."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Du solltest ...",
+        "An deiner Stelle würde ich ...",
+        "Wie wäre es mit ...?"
+      ],
+      "picture": {
+        "id": "cafe-table",
+        "spots": [
+          {
+            "id": "caf-tasse",
+            "x": 65,
+            "y": 72,
+            "article": "die",
+            "de": "Tasse",
+            "en": "the cup"
+          },
+          {
+            "id": "caf-untertasse",
+            "x": 63,
+            "y": 78,
+            "article": "die",
+            "de": "Untertasse",
+            "en": "the saucer"
+          },
+          {
+            "id": "caf-handy",
+            "x": 39,
+            "y": 84,
+            "article": "das",
+            "de": "Handy",
+            "en": "the phone"
+          },
+          {
+            "id": "caf-tisch",
+            "x": 40,
+            "y": 65,
+            "article": "der",
+            "de": "Tisch",
+            "en": "the table"
+          },
+          {
+            "id": "caf-stuhl",
+            "x": 86,
+            "y": 88,
+            "article": "der",
+            "de": "Stuhl",
+            "en": "the chair"
+          },
+          {
+            "id": "caf-fenster",
+            "x": 70,
+            "y": 25,
+            "article": "das",
+            "de": "Fenster",
+            "en": "the window"
+          },
+          {
+            "id": "caf-bild",
+            "x": 45,
+            "y": 15,
+            "article": "das",
+            "de": "Bild",
+            "en": "the painting"
+          },
+          {
+            "id": "caf-auto",
+            "x": 92,
+            "y": 33,
+            "article": "das",
+            "de": "Auto",
+            "en": "the car"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen langen Tisch in einem Café. Im Vordergrund stehen zwei Tassen auf Untertassen.",
+            "en": "In the picture you can see a long table in a café. In the foreground two cups stand on saucers."
+          },
+          {
+            "de": "Daneben liegt ein Handy. Im Hintergrund sieht man ein großes Fenster und ein Auto auf der Straße.",
+            "en": "Next to them lies a phone. In the background you can see a big window and a car in the street."
+          },
+          {
+            "de": "Du solltest weniger Kaffee trinken und das Handy mal weglegen.",
+            "en": "You should drink less coffee and put the phone away for a while."
+          },
+          {
+            "de": "An deiner Stelle würde ich nach dem Kaffee spazieren gehen. Wie wäre es mit einem Spaziergang im Park?",
+            "en": "If I were you, I'd go for a walk after the coffee. How about a walk in the park?"
+          }
+        ]
+      },
+      "tip": "Vary the patterns: solltest, an deiner Stelle würde ich, wie wäre es mit + dative."
+    },
+    {
+      "id": "a2-42.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-42.mistake.1",
+          "when": "The café",
+          "setup": "Priya gives Maya a tip.",
+          "said": {
+            "id": "a2-42.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Du sollst weniger Kaffee trinken!",
+            "en": "You should drink less coffee!"
+          },
+          "reply": {
+            "id": "a2-42.mistake.1.reply",
+            "who": "maya",
+            "mood": "surprised",
+            "de": "Sollst? Du klingst wie meine Mutter! Du solltest sagen.",
+            "en": "Sollst? You sound like my mother! You should say solltest."
+          },
+          "fix": "Advice from you is solltest. sollst reports someone else's wish or sounds like an order."
+        },
+        {
+          "id": "a2-42.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos gives advice and piles up modals.",
+          "said": {
+            "id": "a2-42.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Ich würde an deiner Stelle gehen sollen.",
+            "en": "I would go in your position."
+          },
+          "reply": {
+            "id": "a2-42.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Ein Modalverb genügt: An deiner Stelle würde ich gehen.",
+            "en": "One modal verb is enough: An deiner Stelle würde ich gehen."
+          },
+          "fix": "No double modals: An deiner Stelle würde ich gehen."
+        },
+        {
+          "id": "a2-42.mistake.3",
+          "when": "The A2 class",
+          "setup": "Aylin suggests a walk in writing.",
+          "said": {
+            "id": "a2-42.mistake.3.said",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Wie wäre es mit ein Spaziergang?",
+            "en": "How about a walk?"
+          },
+          "reply": {
+            "id": "a2-42.mistake.3.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Mit steht immer mit dem Dativ: mit einem Spaziergang, mit einer Pause.",
+            "en": "Mit always takes the dative: mit einem Spaziergang, mit einer Pause."
+          },
+          "fix": "Wie wäre es mit + dative: mit einem Spaziergang, mit einer Pause, mit einem Kaffee."
+        }
+      ]
+    },
+    {
+      "id": "a2-42.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Germans have a little saying about unwanted advice: Ratschläge sind auch Schläge. It's a pun. Der Ratschlag means a piece of advice, but der Schlag on its own means a blow or a hit. So the saying means: advice can hurt too. It's what people say, half joking, when someone gives them advice they didn't ask for."
+    },
+    {
+      "id": "a2-42.s.quiz",
+      "type": "quiz",
+      "title": "Check your advice",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-42.q1",
+          "q": "Du ___ mehr Gemüse essen. (sollte)",
+          "accept": [
+            "solltest",
+            "Du solltest mehr Gemüse essen."
+          ],
+          "why": "solltest",
+          "explain": "du needs -st, and the infinitive goes at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.q2",
+          "q": "Sie ___ den Termin nicht vergessen, Frau Nair. (sollte, formal you)",
+          "accept": [
+            "sollten",
+            "Sie sollten den Termin nicht vergessen, Frau Nair."
+          ],
+          "why": "sollten",
+          "explain": "The Sie form is the same as the wir form: sollten."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.q3",
+          "q": "Make it advice with An deiner Stelle: Ich kaufe das teure Handy nicht.",
+          "accept": [
+            "An deiner Stelle würde ich das teure Handy nicht kaufen."
+          ],
+          "why": "An deiner Stelle würde ich das teure Handy nicht kaufen.",
+          "explain": "An deiner Stelle in position 1, würde in position 2, kaufen at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.q4",
+          "q": "Correct the mistake (friendly advice): Du sollst früher ins Bett gehen.",
+          "accept": [
+            "Du solltest früher ins Bett gehen."
+          ],
+          "why": "Du solltest früher ins Bett gehen.",
+          "explain": "Advice from you needs Konjunktiv II solltest."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.q5",
+          "q": "Wie wäre es mit ___ Tasse Tee? (eine)",
+          "accept": [
+            "einer",
+            "Wie wäre es mit einer Tasse Tee?"
+          ],
+          "why": "einer",
+          "explain": "mit takes the dative, and feminine eine becomes einer."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.q6",
+          "q": "Transform with Es wäre besser, ... zu ...: Du rufst die Hausverwaltung an.",
+          "accept": [
+            "Es wäre besser, die Hausverwaltung anzurufen."
+          ],
+          "why": "Es wäre besser, die Hausverwaltung anzurufen.",
+          "explain": "Comma, then zu inside the separable verb: anzurufen."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-42.q7",
+          "q": "In German: What would you do in my position?",
+          "accept": [
+            "Was würdest du an meiner Stelle machen?",
+            "Was würdest du an meiner Stelle tun?"
+          ],
+          "why": "Was würdest du an meiner Stelle machen?",
+          "explain": "Question word, würdest, infinitive at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-42.q8",
+          "q": "A friend writes: Ich bin immer so müde. Which answer uses three different advice patterns?",
+          "options": [
+            "Du solltest früher schlafen gehen. An deiner Stelle würde ich weniger Kaffee trinken. Wie wäre es mit einem Spaziergang?",
+            "Du sollst früher schlafen gehen. Du sollst weniger Kaffee trinken. Du sollst spazieren gehen.",
+            "Du solltest früher schlafen gehen. Du solltest weniger Kaffee trinken. Du solltest spazieren gehen."
+          ],
+          "answer": 0,
+          "why": "solltest, an deiner Stelle würde ich, wie wäre es mit.",
+          "explain": "Three different correct patterns count.",
+          "whyNot": [
+            "",
+            "sollst sounds like an order, and it's one pattern.",
+            "All correct, but it's the same pattern three times."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise three patterns: Du solltest ..., An deiner Stelle würde ich ... and Wie wäre es mit ...? With these three you can give advice about anything.",
+      "revisit": "a2-42.s.ways"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 2? Learn the sollte table. Missed 3 or 7? Practise the word order with würde: position 2, infinitive last. Missed 4? Review soll and sollte. Missed 5? mit always takes the dative. Missed 6? Revise zu with separable verbs from Lesson 30.",
+      "revisit": "a2-42.s.strength"
+    },
+    {
+      "min": 7,
+      "text": "You can now be a good friend in German. Use the whole range, from Du könntest to Am besten, so your advice fits the situation."
+    }
+  ],
+  "task": {
+    "text": "Ask a German speaker for advice this week: Was würdest du an meiner Stelle machen? It could be about a restaurant, a trip, a problem at work or where to buy something. Then give someone else a tip in German, using solltest or An deiner Stelle.",
+    "checklist": [
+      "One real question: Was würdest du an meiner Stelle machen?",
+      "One tip with solltest",
+      "One tip with An deiner Stelle"
+    ]
+  }
+}

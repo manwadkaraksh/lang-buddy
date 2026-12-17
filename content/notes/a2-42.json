@@ -1,0 +1,35 @@
+{
+  "key": "a2-42",
+  "lessonId": "a2-42",
+  "title": "Giving advice: solltest, an deiner Stelle, wie wäre es mit",
+  "topic": "Verbs",
+  "tags": [
+    "Ratschläge",
+    "sollte",
+    "Konjunktiv II",
+    "an deiner Stelle",
+    "wie wäre es mit",
+    "exam writing"
+  ],
+  "rule": "Friendly advice: Du solltest ... / An deiner Stelle würde ich ... / Wie wäre es mit + dative? Not du sollst, which sounds like an order.",
+  "body": "| Strength | Example |\n| --- | --- |\n| gentle | Du **könntest** ihn ja einfach fragen. |\n| friendly | **Wie wäre es mit** einem Spaziergang? |\n| clear | Du **solltest** eine Liste machen. |\n| personal | **An deiner Stelle würde ich** Stefan fragen. |\n| general | **Es wäre gut**, vorher anzurufen. |\n| practical | **Am besten** fragst du Stefan direkt. |\n| no choice | Du **musst** den Antrag abgeben. |\n\n- *sollte*: ich sollte, du solltest, er sollte, wir sollten, ihr solltet, sie sollten.\n- *An deiner Stelle* is position 1, so *würde* comes second.\n- *Du sollst* = someone else wants it. *Du solltest* = my advice.\n- Asking: *Was soll ich machen? Was würdest du an meiner Stelle machen? Hast du einen Tipp?*\n- With Sie: *Sie sollten, an Ihrer Stelle, Sie könnten.*\n\n**For the exam**\n\nIn Schreiben Teil 2 an answer to a friend needs three things: show understanding (*Das verstehe ich gut!*), two pieces of advice with different patterns, and an offer of help (*Wenn du möchtest, können wir ...*).",
+  "examples": [
+    {
+      "german": "Du solltest eine Liste mit deinen Erfolgen machen.",
+      "english": "You should make a list of your successes."
+    },
+    {
+      "german": "An deiner Stelle würde ich Stefan vorher fragen.",
+      "english": "If I were you, I'd ask Stefan beforehand."
+    },
+    {
+      "german": "Wie wäre es mit einem Spaziergang?",
+      "english": "How about a walk?"
+    },
+    {
+      "german": "Es wäre gut, ruhig zuzuhören.",
+      "english": "It would be good to listen calmly."
+    }
+  ],
+  "exceptions": "Not du sollst weniger Kaffee trinken: du solltest. No double modals: An deiner Stelle würde ich gehen. mit always takes the dative: mit einer Pause. sollte can also be the Präteritum: Ich sollte gestern anrufen (I was supposed to)."
+}

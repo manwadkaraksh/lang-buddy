@@ -1,0 +1,36 @@
+{
+  "key": "a2-36",
+  "lessonId": "a2-36",
+  "title": "Polite requests: könnten, würden, hätten, wäre",
+  "topic": "Verbs",
+  "tags": [
+    "Konjunktiv II",
+    "höflich",
+    "könnten",
+    "würden",
+    "hätten",
+    "Bitte",
+    "exam writing"
+  ],
+  "rule": "Make a request polite with the Konjunktiv II: Könnten/Würden Sie ... + infinitive at the end, Hätten Sie ...?, Wäre es möglich, ... zu ...?, Dürfte ich ...? Präteritum plus an umlaut.",
+  "body": "| Infinitive | Präteritum | Konjunktiv II |\n| --- | --- | --- |\n| können | konnte | **könnte** |\n| werden | wurde | **würde** |\n| haben | hatte | **hätte** |\n| sein | war | **wäre** |\n| dürfen | durfte | **dürfte** |\n\n- *Könnten Sie mir bitte die Rechnung **schicken**?*\n- *Hätten Sie kurz Zeit?* / *Ich hätte gern zwei Brötchen.*\n- *Wäre es möglich, den Termin **zu verschieben**?*\n- Softeners: *bitte, mal, kurz, vielleicht, eventuell.*\n- Du: *Könntest du ...?* Team: *Könntet ihr ...?*\n\n**For the exam**\n\nIn Schreiben Teil 2 a request to your team lead or an office needs at least two polite forms and a reason: *Ich hätte eine Bitte: Wäre es möglich, ... zu ...? Könnten wir kurz darüber sprechen?*",
+  "examples": [
+    {
+      "german": "Könntest du mir bitte den Testbericht schicken?",
+      "english": "Could you send me the test report, please?"
+    },
+    {
+      "german": "Hätten Sie kurz Zeit?",
+      "english": "Would you have a moment?"
+    },
+    {
+      "german": "Wäre es möglich, den Termin auf den Nachmittag zu verschieben?",
+      "english": "Would it be possible to move the appointment to the afternoon?"
+    },
+    {
+      "german": "Ich hätte gern einen Cappuccino.",
+      "english": "I'd like a cappuccino."
+    }
+  ],
+  "exceptions": "Konnten Sie is the past; Könnten Sie is the request (mind the umlaut). One polite verb is enough: not Würden Sie mir helfen können. Ich will is a demand: use Ich hätte gern or Ich möchte."
+}

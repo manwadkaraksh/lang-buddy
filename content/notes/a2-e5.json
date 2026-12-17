@@ -1,0 +1,31 @@
+{
+  "key": "a2-e5",
+  "lessonId": "a2-e5",
+  "title": "Cancelling a contract: the Kündigung",
+  "topic": "Phrases",
+  "tags": [
+    "Kündigung",
+    "formal letter",
+    "Vertrag",
+    "hiermit",
+    "fristgerecht",
+    "exam writing"
+  ],
+  "rule": "A Kündigung is a formula: subject with number, Sehr geehrte Damen und Herren, hiermit kündige ich ... fristgerecht zum nächstmöglichen Zeitpunkt, a request for confirmation, Mit freundlichen Grüßen.",
+  "body": "| Part | German |\n| --- | --- |\n| Subject | Kündigung meiner Mitgliedschaft, Mitgliedsnummer 48213 |\n| Greeting | Sehr geehrte Damen und Herren, |\n| Key sentence | hiermit kündige ich ... **fristgerecht zum nächstmöglichen Zeitpunkt**. |\n| Confirmation | Bitte bestätigen Sie mir die Kündigung schriftlich. |\n| Closing | Mit freundlichen Grüßen (no comma) |\n\n- Comma after the greeting, then a **small letter**.\n- *Hiermit* is position 1, so *kündige ich* follows (inversion).\n- *zum nächstmöglichen Zeitpunkt*: *zum* is dative, so *-en*.\n- *fristgerecht* = with proper notice; *fristlos* = without notice, only for serious reasons.\n- *Sehr geehrte Frau ...* but *Sehr geehrter Herr ...*\n- Extra polite: *Ich wäre Ihnen dankbar, wenn Sie mir die Kündigung bestätigen könnten.*\n- Keep proof, and wait for the *Kündigungsbestätigung*.\n\n**For the exam**\n\nIn Schreiben Teil 2 a formal email needs a subject line, *Sehr geehrte Damen und Herren,*, the key sentence, a request for written confirmation and *Mit freundlichen Grüßen*. Give no reasons.",
+  "examples": [
+    {
+      "german": "Hiermit kündige ich meinen Vertrag fristgerecht zum nächstmöglichen Zeitpunkt.",
+      "english": "I hereby cancel my contract with due notice at the earliest possible date."
+    },
+    {
+      "german": "Bitte senden Sie mir eine schriftliche Kündigungsbestätigung.",
+      "english": "Please send me a written confirmation of the cancellation."
+    },
+    {
+      "german": "Wie lang ist die Kündigungsfrist?",
+      "english": "How long is the notice period?"
+    }
+  ],
+  "exceptions": "Not Hiermit with a capital after the greeting comma: hiermit. No comma after Mit freundlichen Grüßen, and no MfG in a letter. Cancelling a flat or a job has its own rules and needs a signed paper letter."
+}

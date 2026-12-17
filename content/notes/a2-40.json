@@ -1,0 +1,35 @@
+{
+  "key": "a2-40",
+  "lessonId": "a2-40",
+  "title": "The passive in the past and with modals",
+  "topic": "Verbs",
+  "tags": [
+    "Passiv",
+    "wurde",
+    "worden",
+    "Modalverben",
+    "Amtsdeutsch",
+    "exam writing"
+  ],
+  "rule": "Past: wurde + Partizip II. With a modal: modal + Partizip II + werden. Perfekt: ist + Partizip II + worden (recognise it; say wurde yourself).",
+  "body": "| Form | Structure | Example |\n| --- | --- | --- |\n| Präsens | wird + participle | Die Heizung **wird** gewartet. |\n| Präteritum | wurde + participle | Das Haus **wurde** 1908 gebaut. |\n| Perfekt | ist + participle + **worden** | Die Fenster **sind** ausgetauscht **worden**. |\n| with a modal | modal + participle + **werden** | Die Fahrräder **müssen** entfernt **werden**. |\n\n- *worden* is the passive signal; *geworden* means *became*.\n- Two verbs at the end: participle first, then *werden*.\n- In a side clause: *dass die Fahrräder entfernt werden müssen.*\n- Everyday talk often uses *man* instead: *Man hat die Fenster ausgetauscht.*\n\n**For the exam**\n\nIn Lesen Teil 3 an official letter from the Hausverwaltung is full of passives. Find the participle, ignore *worden*, and you have the meaning. In Schreiben a notice for the stairwell needs at least two passives: *Der Hof wird aufgeräumt. Alte Möbel müssen geholt werden.*",
+  "examples": [
+    {
+      "german": "Das Haus wurde 1908 gebaut.",
+      "english": "The house was built in 1908."
+    },
+    {
+      "german": "Die Heizung muss noch gewartet werden.",
+      "english": "The heating still has to be serviced."
+    },
+    {
+      "german": "Ihr Antrag ist bearbeitet worden.",
+      "english": "Your application has been processed."
+    },
+    {
+      "german": "Man hat mein Fahrrad gestohlen.",
+      "english": "My bike was stolen."
+    }
+  ],
+  "exceptions": "Not geworden: worden. Not würde: wurde (würde means would). Not muss werden repariert: muss repariert werden. For yourself Ich bin 1998 geboren is the usual way; wurde geboren is for people who are no longer alive."
+}

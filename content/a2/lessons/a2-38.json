@@ -1,0 +1,1259 @@
+{
+  "id": "a2-38",
+  "number": "38",
+  "module": "a2-m8",
+  "title": "The sick, the new and the good",
+  "goal": "Turn adjectives into people and things (der Kranke, eine Bekannte, etwas Neues) and get their endings right.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya described a photo and got nine out of ten.",
+    "teaser": "A new client, and Spätzle at the club."
+  },
+  "words": [
+    {
+      "id": "w.kranke",
+      "de": "Kranke",
+      "en": "sick person, patient (der Kranke, die Kranke)",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.bekannte",
+      "de": "Bekannte",
+      "en": "acquaintance (der Bekannte, die Bekannte)",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.verwandte",
+      "de": "Verwandte",
+      "en": "relative (der Verwandte, die Verwandte)",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.jugendliche",
+      "de": "Jugendliche",
+      "en": "teenager, young person",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.erwachsene",
+      "de": "Erwachsene",
+      "en": "adult",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.verletzte",
+      "de": "Verletzte",
+      "en": "injured person",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.angestellte",
+      "de": "Angestellte",
+      "en": "employee",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.etwas-neues",
+      "de": "etwas Neues",
+      "en": "something new",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.nichts-besonderes",
+      "de": "nichts Besonderes",
+      "en": "nothing special",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.das-gute",
+      "de": "das Gute",
+      "en": "the good thing",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.gute-besserung",
+      "de": "Gute Besserung!",
+      "en": "Get well soon!",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.bruch",
+      "de": "Bruch",
+      "en": "fracture",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Brüche"
+    },
+    {
+      "id": "w.gips",
+      "de": "Gips",
+      "en": "cast, plaster",
+      "pos": "noun",
+      "article": "der"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-38.s.scene",
+      "type": "dialogue",
+      "title": "Room 14",
+      "caption": "Listen first without reading. Then listen again and read along. Notice the endings on words like Verwandte, Kranke and Neues: they are adjectives that have become nouns.",
+      "moments": [
+        {
+          "id": "a2-38.scene.m1",
+          "scene": "hospital",
+          "time": "day",
+          "place": "Saturday afternoon · Jonas fell off his skateboard yesterday, and Priya visits him in hospital",
+          "lines": [
+            {
+              "id": "a2-38.scene.m1.1",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Entschuldigung, ich suche meinen Mitbewohner. Er hatte gestern einen Unfall mit dem Skateboard.",
+              "en": "Excuse me, I'm looking for my flatmate. He had an accident on his skateboard yesterday."
+            },
+            {
+              "id": "a2-38.scene.m1.2",
+              "who": "aylin",
+              "mood": "surprised",
+              "de": "Priya! Was machst du denn hier? Ich arbeite auf dieser Station!",
+              "en": "Priya! What are you doing here? I work on this ward!"
+            },
+            {
+              "id": "a2-38.scene.m1.3",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Aylin! Ich bin keine Verwandte, nur seine Mitbewohnerin. Darf ich trotzdem rein?",
+              "en": "Aylin! I'm not a relative, just his flatmate. Can I still go in?"
+            },
+            {
+              "id": "a2-38.scene.m1.4",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Klar. Freunde und Bekannte dürfen bis 20 Uhr bleiben. Zimmer 14. Aber leise, hier liegen viele Kranke.",
+              "en": "Of course. Friends and acquaintances can stay until 8 pm. Room 14. But quietly, there are lots of sick people here."
+            }
+          ],
+          "collects": [
+            "w.verwandte",
+            "w.bekannte",
+            "w.kranke"
+          ]
+        },
+        {
+          "id": "a2-38.scene.m2",
+          "scene": "hospital",
+          "time": "day",
+          "place": "In room 14, Jonas has his arm in plaster",
+          "lines": [
+            {
+              "id": "a2-38.scene.m2.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Moin! Na, gibt's was Neues da draußen?",
+              "en": "Hi! So, anything new out there?"
+            },
+            {
+              "id": "a2-38.scene.m2.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Nichts Neue. Aber ich hab dir was Süßes mitgebracht.",
+              "en": "Nothing new. But I've brought you something sweet.",
+              "mistake": true
+            },
+            {
+              "id": "a2-38.scene.m2.3",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Nichts Neues, Priya. Mit -s, genau wie etwas Süßes.",
+              "en": "Nichts Neues, Priya. With an -s, just like etwas Süßes."
+            },
+            {
+              "id": "a2-38.scene.m2.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Der Arzt sagt, das Gute ist: Der Bruch ist nicht kompliziert.",
+              "en": "The doctor says the good thing is that the fracture isn't complicated."
+            },
+            {
+              "id": "a2-38.scene.m2.5",
+              "who": "aylin",
+              "mood": "neutral",
+              "de": "Und das Schlechte: sechs Wochen kein Skateboard.",
+              "en": "And the bad thing: six weeks without skateboarding."
+            },
+            {
+              "id": "a2-38.scene.m2.6",
+              "who": "jonas",
+              "mood": "surprised",
+              "de": "Sechs Wochen?! Bin ich jetzt ein Kranker? Ich fühl mich top!",
+              "en": "Six weeks?! Am I an invalid now? I feel great!"
+            },
+            {
+              "id": "a2-38.scene.m2.7",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Das sagen die Jugendlichen auch immer. Und eine Woche später sind sie wieder hier.",
+              "en": "The teenagers always say that too. And a week later they're back here."
+            },
+            {
+              "id": "a2-38.scene.m2.8",
+              "who": "jonas",
+              "mood": "confused",
+              "de": "Ich bin doch kein Jugendlicher mehr!",
+              "en": "I'm not a teenager any more!"
+            },
+            {
+              "id": "a2-38.scene.m2.9",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Eben. Und ein Erwachsener hört auf seine Pflegerin.",
+              "en": "Exactly. And a grown-up listens to his nurse."
+            }
+          ],
+          "collects": [
+            "w.etwas-neues",
+            "w.bruch",
+            "w.das-gute",
+            "w.jugendliche",
+            "w.erwachsene",
+            "w.gips"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-38.s.hoeren",
+      "type": "exercise",
+      "title": "At the hospital",
+      "skill": "hoeren",
+      "part": "Teil 1",
+      "intro": "Two bits from the hospital. Choose a, b or c. A tip: das Gute ist ... and das Schlechte ist ... introduce the key information. Hören Teil 1 often asks for exactly that.",
+      "source": {
+        "kind": "listen",
+        "place": "The ward",
+        "lines": [
+          {
+            "id": "a2-38.hoeren.1",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Freunde und Bekannte dürfen bis 20 Uhr bleiben. Zimmer 14.",
+            "en": "Friends and acquaintances can stay until 8 pm. Room 14."
+          },
+          {
+            "id": "a2-38.hoeren.2",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Der Arzt sagt, das Gute ist: Der Bruch ist nicht kompliziert.",
+            "en": "The doctor says the good thing is that the fracture isn't complicated."
+          },
+          {
+            "id": "a2-38.hoeren.3",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Und das Schlechte: sechs Wochen kein Skateboard.",
+            "en": "And the bad thing: six weeks without skateboarding."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-38.hoeren.q1",
+          "q": "Until when can visitors stay?",
+          "options": [
+            "18:00",
+            "20:00",
+            "22:00"
+          ],
+          "answer": 1,
+          "why": "bis 20 Uhr."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-38.hoeren.q2",
+          "q": "What's the good news about Jonas?",
+          "options": [
+            "He can go home today.",
+            "The fracture isn't complicated.",
+            "He can skate again soon."
+          ],
+          "answer": 1,
+          "why": "das Gute ist: Der Bruch ist nicht kompliziert."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-38.hoeren.q3",
+          "q": "How long can't Jonas skateboard?",
+          "options": [
+            "two weeks",
+            "four weeks",
+            "six weeks"
+          ],
+          "answer": 2,
+          "why": "sechs Wochen kein Skateboard."
+        }
+      ]
+    },
+    {
+      "id": "a2-38.s.idea",
+      "type": "explore",
+      "title": "Take away the noun, keep the ending",
+      "intro": "German turns almost any adjective into a noun. Drop the noun, give the adjective a capital letter, and keep exactly the ending it would have had. The gender tells you what kind of noun it is.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "With noun",
+          "As a noun",
+          "English"
+        ],
+        "deColumns": [
+          0,
+          1
+        ],
+        "rows": [
+          [
+            "der kranke Mann",
+            "der Kranke",
+            "the sick man"
+          ],
+          [
+            "eine kranke Frau",
+            "eine Kranke",
+            "a sick woman"
+          ],
+          [
+            "die kranken Leute",
+            "die Kranken",
+            "the sick (people)"
+          ],
+          [
+            "ein bekannter Mann",
+            "ein Bekannter",
+            "an acquaintance (male)"
+          ],
+          [
+            "das gute Ding",
+            "das Gute",
+            "the good thing"
+          ]
+        ]
+      },
+      "fact": "Masculine = a man, feminine = a woman, plural = people, neuter = an idea or a thing. The one that trips everyone up is masculine with ein: der Bekannte, but ein Bekannter."
+    },
+    {
+      "id": "a2-38.s.people",
+      "type": "explore",
+      "title": "The ones you'll actually use",
+      "intro": "Many of these are so common they're in the dictionary as nouns, but they still behave like adjectives. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-38.people.bekannte",
+            "label": "der / die Bekannte",
+            "de": "Ein Bekannter von mir sucht eine Wohnung.",
+            "detail": "An acquaintance. From bekannt (known). Masculine with ein: ein Bekannter.",
+            "listen": true
+          },
+          {
+            "id": "a2-38.people.verwandte",
+            "label": "der / die Verwandte",
+            "de": "Meine Verwandten wohnen alle in Pune.",
+            "detail": "A relative. From verwandt (related).",
+            "listen": true
+          },
+          {
+            "id": "a2-38.people.erwachsene",
+            "label": "der / die Erwachsene, Jugendliche",
+            "de": "Der Eintritt kostet für Erwachsene zehn Euro, für Jugendliche fünf.",
+            "detail": "Adult, teenager. In the plural with no article: Erwachsene, Jugendliche.",
+            "listen": true
+          },
+          {
+            "id": "a2-38.people.verletzte",
+            "label": "der / die Verletzte",
+            "de": "Bei dem Unfall gab es zum Glück keine Verletzten.",
+            "detail": "An injured person. You'll hear sentences like this on the radio news. Dative masculine: Wir haben einem Verletzten geholfen.",
+            "listen": true
+          },
+          {
+            "id": "a2-38.people.angestellte",
+            "label": "der / die Angestellte, Vorsitzende",
+            "de": "Unsere Vorsitzende heißt Ute Maier.",
+            "detail": "Employee, chair of a club. Some come from participles (angestellt, vorsitzend), so they look like verbs in disguise. Also: die Angehörigen, the family of a patient.",
+            "listen": true
+          },
+          {
+            "id": "a2-38.people.deutsche",
+            "label": "der / die Deutsche",
+            "de": "Er ist ein Deutscher. Sie ist eine Deutsche.",
+            "detail": "Deutsch is the only nationality that works like an adjective. The others are normal nouns: ein Inder, eine Inderin.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-38.s.things",
+      "type": "explore",
+      "title": "The neuter ones: ideas and things",
+      "intro": "This is where nominalised adjectives are most useful in everyday talk. After etwas, nichts, viel and wenig there's no article, so the adjective takes -es. After alles and after das it takes -e.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Pattern",
+          "Example",
+          "English"
+        ],
+        "deColumns": [
+          1
+        ],
+        "rows": [
+          [
+            "etwas / nichts / viel / wenig + -es",
+            "Nichts Besonderes. Ich möchte etwas Süßes.",
+            "Nothing special. I'd like something sweet."
+          ],
+          [
+            "Gibt's was Neues?",
+            "Nein, nichts Neues.",
+            "Anything new? No, nothing new."
+          ],
+          [
+            "alles + -e",
+            "Alles Gute zum Geburtstag!",
+            "Happy birthday!"
+          ],
+          [
+            "das + -e",
+            "Das Gute ist, dass der Bruch nicht kompliziert ist.",
+            "The good thing is that the fracture isn't complicated."
+          ],
+          [
+            "das + superlative",
+            "Das Wichtigste ist die Gesundheit.",
+            "The most important thing is your health."
+          ]
+        ]
+      },
+      "fact": "Das Gute ist, dass ... and Das Problem ist, dass ... are wonderful sentence starters for giving opinions. Use them in any discussion."
+    },
+    {
+      "id": "a2-38.s.think",
+      "type": "walkthrough",
+      "title": "Fix: nichts Neue",
+      "goal": "Nothing new.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-38.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "nichts Neue",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 26,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-38.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "etwas / nichts / viel → -es",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "b",
+                "text": "nichts Neues, etwas Süßes",
+                "at": [
+                  30,
+                  150
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "b",
+                "tone": "accent"
+              }
+            ]
+          },
+          {
+            "at": "a2-38.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "alles Gute (-e)",
+                "at": [
+                  30,
+                  215
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-38.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "der Bekannte / ein Bekannter",
+                "at": [
+                  30,
+                  275
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "dn",
+                "text": "masculine with ein: -er",
+                "at": [
+                  30,
+                  313
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-38.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "e",
+                "text": "das Gute ist, dass ...",
+                "at": [
+                  30,
+                  370
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-38.think.1",
+          "ask": "Priya said Nichts Neue. What's wrong?",
+          "answer": "After nichts there's no article, so the neuter adjective takes -es: nichts Neues.",
+          "why": "Aylin: With an -s, just like etwas Süßes."
+        },
+        {
+          "kind": "try",
+          "id": "a2-38.think.2",
+          "prompt": "I'd like something sweet:",
+          "options": [
+            "Ich möchte etwas Süßes.",
+            "Ich möchte etwas Süße.",
+            "Ich möchte etwas süßes."
+          ],
+          "answer": 0,
+          "explain": "etwas + capital letter + -es.",
+          "whyNot": [
+            "",
+            "After etwas the ending is -es.",
+            "As a noun, it's capitalised."
+          ],
+          "build": "Ich möchte **etwas Süßes**."
+        },
+        {
+          "kind": "try",
+          "id": "a2-38.think.3",
+          "prompt": "Happy birthday!",
+          "options": [
+            "Alles Gute zum Geburtstag!",
+            "Alles Gutes zum Geburtstag!",
+            "Etwas Gute zum Geburtstag!"
+          ],
+          "answer": 0,
+          "explain": "After alles the adjective takes -e.",
+          "whyNot": [
+            "",
+            "Only etwas, nichts, viel and wenig take -es.",
+            "The fixed phrase is Alles Gute."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-38.think.4",
+          "prompt": "My neighbour is a German man:",
+          "options": [
+            "Mein Nachbar ist ein Deutscher.",
+            "Mein Nachbar ist ein Deutsche.",
+            "Mein Nachbar ist ein Deutsch."
+          ],
+          "answer": 0,
+          "explain": "Masculine with ein needs -er.",
+          "whyNot": [
+            "",
+            "With ein, a masculine noun needs -er.",
+            "Capitalised, with an ending."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-38.think.5",
+          "prompt": "The adults, as one noun:",
+          "options": [
+            "die Erwachsenen",
+            "die Erwachsene",
+            "die erwachsenen"
+          ],
+          "answer": 0,
+          "explain": "Drop the noun, capitalise, keep the plural ending -en.",
+          "whyNot": [
+            "",
+            "The plural ending is -en.",
+            "As a noun, it's capitalised."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-38.think.6",
+          "ask": "So what are the three things to remember?",
+          "answer": "etwas/nichts/viel/wenig + -es. alles and das + -e. ein + masculine person: -er.",
+          "why": "Everything else is the adjective endings you already know."
+        }
+      ],
+      "finish": {
+        "de": "Nichts Neues. Aber ich hab dir etwas Süßes mitgebracht.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-38.s.practice",
+      "type": "practice",
+      "title": "Endings without the noun",
+      "rule": "Drop the noun, capitalise, keep the ending. etwas/nichts/viel/wenig + -es; alles and das + -e; ein + masculine person: -er.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-38.prac.q1",
+          "q": "Ein Bekannt___ von mir arbeitet in einem Krankenhaus.",
+          "accept": [
+            "er",
+            "Ein Bekannter von mir arbeitet in einem Krankenhaus."
+          ],
+          "why": "-er: masculine nominative with ein."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.prac.q2",
+          "q": "Wir haben einer Verletzt___ geholfen.",
+          "accept": [
+            "en",
+            "einer Verletzten"
+          ],
+          "why": "-en: dative feminine, after einer the adjective takes -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.prac.q3",
+          "q": "Ich habe heute nichts Besonder___ gemacht.",
+          "accept": [
+            "es",
+            "nichts Besonderes"
+          ],
+          "why": "-es: after nichts there is no article, so the neuter ending is -es."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.prac.q4",
+          "q": "Alles Gut___ zum Geburtstag!",
+          "accept": [
+            "e",
+            "Alles Gute"
+          ],
+          "why": "-e: after alles the adjective takes -e."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.prac.q5",
+          "q": "Correct the mistake: Mein Nachbar ist ein Deutsche.",
+          "accept": [
+            "Mein Nachbar ist ein Deutscher."
+          ],
+          "why": "Mein Nachbar ist ein Deutscher. Masculine with ein needs -er."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.prac.q6",
+          "q": "Make it one noun: die erwachsenen Menschen",
+          "accept": [
+            "die Erwachsenen"
+          ],
+          "why": "die Erwachsenen: drop the noun, capitalise, keep -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.prac.q7",
+          "q": "In German: The good thing is that the flat is cheap.",
+          "accept": [
+            "Das Gute ist, dass die Wohnung billig ist.",
+            "Das Gute ist, dass die Wohnung günstig ist."
+          ],
+          "why": "Das Gute ist, dass die Wohnung billig ist. dass sends the verb to the end."
+        }
+      ]
+    },
+    {
+      "id": "a2-38.s.cards",
+      "type": "flipCards",
+      "title": "Visiting someone",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-38.card.1",
+          "de": "Entschuldigung, ich suche ... Welches Zimmer?",
+          "back": "Ask for the room."
+        },
+        {
+          "id": "a2-38.card.2",
+          "de": "Wie fühlst du dich? Was sagt der Arzt?",
+          "back": "Ask how they are.",
+          "wordId": "w.kranke"
+        },
+        {
+          "id": "a2-38.card.3",
+          "de": "Ich habe dir etwas Süßes mitgebracht.",
+          "back": "Bring something.",
+          "wordId": "w.etwas-neues"
+        },
+        {
+          "id": "a2-38.card.4",
+          "de": "Gute Besserung!",
+          "back": "Wish them well.",
+          "wordId": "w.gute-besserung"
+        },
+        {
+          "id": "a2-38.card.5",
+          "de": "Gibt's was Neues? Nichts Besonderes.",
+          "back": "Ask for news, answer lightly.",
+          "wordId": "w.nichts-besonderes"
+        },
+        {
+          "id": "a2-38.card.6",
+          "de": "Brauchst du etwas? Soll ich dir etwas bringen?",
+          "back": "Offer help."
+        }
+      ]
+    },
+    {
+      "id": "a2-38.s.lesen",
+      "type": "exercise",
+      "title": "Visiting rules",
+      "skill": "lesen",
+      "part": "Teil 2",
+      "intro": "The information sheet for visitors at the hospital. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "heading": "Klinikum am Urban · Informationen für Besucher",
+          "headingEn": "Hospital information for visitors",
+          "body": [
+            {
+              "id": "a2-38.info.1",
+              "de": "Besuchszeiten: täglich 14–20 Uhr. Kinderstation: Eltern jederzeit.",
+              "en": "Visiting hours: daily 2 pm to 8 pm. Children's ward: parents at any time."
+            },
+            {
+              "id": "a2-38.info.2",
+              "de": "Pro Patient höchstens zwei Besucher gleichzeitig. Blumen bitte nicht auf die Intensivstation mitbringen.",
+              "en": "At most two visitors per patient at the same time. Please don't bring flowers to the intensive care unit."
+            },
+            {
+              "id": "a2-38.info.3",
+              "de": "Cafeteria (EG): 8–18 Uhr. Kiosk mit Zeitungen und Süßem: 7–21 Uhr.",
+              "en": "Cafeteria (ground floor): 8 am to 6 pm. Kiosk with newspapers and sweets: 7 am to 9 pm."
+            },
+            {
+              "id": "a2-38.info.4",
+              "de": "Parken: Parkhaus P2, 2 € pro Stunde.",
+              "en": "Parking: car park P2, 2 euros per hour."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-38.lesen.q1",
+          "q": "Priya, Maya and Carlos want to visit Jonas together.",
+          "options": [
+            "possible",
+            "not possible"
+          ],
+          "answer": 1,
+          "why": "Pro Patient höchstens zwei Besucher gleichzeitig: three is too many."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-38.lesen.q2",
+          "q": "Priya wants to buy chocolate at 20:30. Where?",
+          "options": [
+            "cafeteria",
+            "kiosk",
+            "nowhere"
+          ],
+          "answer": 1,
+          "why": "The kiosk with Süßem is open until 21 Uhr. The cafeteria closes at 18 Uhr."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-38.lesen.q3",
+          "q": "Can Priya bring flowers to Jonas (normal ward)?",
+          "options": [
+            "yes",
+            "no"
+          ],
+          "answer": 0,
+          "why": "Only the intensive care unit says no flowers."
+        }
+      ]
+    },
+    {
+      "id": "a2-38.s.schreiben",
+      "type": "yourTurn",
+      "title": "Get well soon",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Jonas is still in hospital. Write him a message (20 to 30 words).",
+      "points": [
+        "Wish him well.",
+        "Tell him something new from the flat (etwas Neues).",
+        "Say when you'll visit and what you'll bring."
+      ],
+      "words": [
+        "Gute Besserung!",
+        "Es gibt etwas Neues: ...",
+        "Ich besuche dich ... und bringe dir etwas Süßes mit."
+      ],
+      "wordTarget": {
+        "min": 20,
+        "max": 30
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-38.msg.1",
+              "who": "priya",
+              "de": "Hi Jonas, gute Besserung! Es gibt etwas Neues: Frau Schulz hat einen Kuchen für dich gebacken! Ich besuche dich morgen um 17 Uhr und bringe dir etwas Süßes mit. Priya",
+              "en": "Hi Jonas, get well soon! There's something new: Frau Schulz has baked a cake for you! I'll visit you tomorrow at 5 pm and bring you something sweet. Priya",
+              "time": "09:20"
+            },
+            {
+              "id": "a2-38.msg.2",
+              "who": "jonas",
+              "de": "Kuchen?! Dann bleibe ich gern noch eine Woche. Bring bitte mein Ladekabel mit!",
+              "en": "Cake?! Then I'll gladly stay another week. Please bring my charger!",
+              "time": "09:34"
+            }
+          ]
+        }
+      },
+      "tip": "etwas Neues and etwas Süßes: the -es after etwas. Gute Besserung! works for any illness or injury."
+    },
+    {
+      "id": "a2-38.s.sprechen",
+      "type": "yourTurn",
+      "title": "In hospital",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Exam style: four cards. Ask your partner a question with each word, and answer theirs.",
+      "points": [
+        "Krankenhaus?",
+        "Unfall?",
+        "Besuch?",
+        "Geschenk?"
+      ],
+      "words": [
+        "Warst du schon mal im Krankenhaus?",
+        "Hattest du einmal einen Unfall?",
+        "Wen besuchst du gern?",
+        "Was bringst du mit?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Warst du schon mal im Krankenhaus? Ja, als Kind, mit einem Bruch.",
+            "en": "Have you ever been in hospital? Yes, as a child, with a fracture."
+          },
+          {
+            "de": "Hattest du einmal einen Unfall? Nein, aber mein Mitbewohner ist vom Skateboard gefallen.",
+            "en": "Have you ever had an accident? No, but my flatmate fell off his skateboard."
+          },
+          {
+            "de": "Wen besuchst du gern? Meine Verwandten in Pune, wenn ich dort bin.",
+            "en": "Who do you like visiting? My relatives in Pune, when I'm there."
+          },
+          {
+            "de": "Was bringst du mit? Etwas Süßes, das geht immer.",
+            "en": "What do you bring? Something sweet, that always works."
+          }
+        ]
+      },
+      "tip": "Say what's new, what's good and what's bad: Das Gute ist, dass ... Das Schlechte ist, dass ..."
+    },
+    {
+      "id": "a2-38.s.bild",
+      "type": "yourTurn",
+      "title": "The hospital room",
+      "skill": "bild",
+      "task": "Describe the photo of a hospital room. Use at least three nominalised adjectives (der Kranke, etwas Süßes, das Gute ...).",
+      "points": [
+        "What can you see, and where?",
+        "Who would lie here, and who would visit?",
+        "Use der Kranke, etwas Süßes, das Gute."
+      ],
+      "words": [
+        "Das ist ein Krankenzimmer.",
+        "Im Bett liegt ein Kranker.",
+        "Man könnte etwas Süßes mitbringen.",
+        "Das Gute ist, dass ..."
+      ],
+      "picture": {
+        "id": "hospital-room",
+        "spots": [
+          {
+            "id": "hos-bett",
+            "x": 55,
+            "y": 65,
+            "article": "das",
+            "de": "Bett",
+            "en": "the bed"
+          },
+          {
+            "id": "hos-kissen",
+            "x": 37,
+            "y": 47,
+            "article": "das",
+            "de": "Kissen",
+            "en": "the pillow"
+          },
+          {
+            "id": "hos-tropf",
+            "x": 31,
+            "y": 33,
+            "article": "der",
+            "de": "Tropf",
+            "en": "the drip stand"
+          },
+          {
+            "id": "hos-vorhang",
+            "x": 78,
+            "y": 35,
+            "article": "der",
+            "de": "Vorhang",
+            "en": "the curtain"
+          },
+          {
+            "id": "hos-waschbecken",
+            "x": 85,
+            "y": 75,
+            "article": "das",
+            "de": "Waschbecken",
+            "en": "the sink"
+          },
+          {
+            "id": "hos-jacke",
+            "x": 63,
+            "y": 43,
+            "article": "die",
+            "de": "Jacke",
+            "en": "the jacket"
+          },
+          {
+            "id": "hos-handschuhe",
+            "x": 82,
+            "y": 33,
+            "article": "die",
+            "de": "Handschuhe",
+            "en": "the gloves"
+          },
+          {
+            "id": "hos-nachttisch",
+            "x": 22,
+            "y": 80,
+            "article": "der",
+            "de": "Nachttisch",
+            "en": "the bedside table"
+          },
+          {
+            "id": "hos-handtuch",
+            "x": 93,
+            "y": 40,
+            "article": "der",
+            "de": "Handtuchspender",
+            "en": "the towel dispenser"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Das ist ein Krankenzimmer. Heute ist das Bett leer, aber normalerweise liegt hier ein Kranker.",
+            "en": "This is a hospital room. Today the bed is empty, but normally a sick person lies here."
+          },
+          {
+            "de": "Neben dem Bett steht ein Tropf, und rechts gibt es ein Waschbecken.",
+            "en": "Next to the bed there's a drip stand, and on the right there's a sink."
+          },
+          {
+            "de": "An der Wand hängt eine schwarze Jacke, und daneben sieht man Handschuhe für die Pflegerinnen.",
+            "en": "A black jacket hangs on the wall, and next to it you can see gloves for the nurses."
+          },
+          {
+            "de": "Besucher könnten etwas Süßes mitbringen.",
+            "en": "Visitors could bring something sweet."
+          },
+          {
+            "de": "Das Gute ist, dass das Zimmer hell und sauber ist.",
+            "en": "The good thing is that the room is bright and clean."
+          }
+        ]
+      },
+      "tip": "After etwas the ending is -es: etwas Süßes. A masculine person with ein ends in -er: ein Kranker."
+    },
+    {
+      "id": "a2-38.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-38.mistake.1",
+          "when": "Room 14",
+          "setup": "Did you spot Priya's ending?",
+          "said": {
+            "id": "a2-38.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Nichts Neue.",
+            "en": "Nothing new."
+          },
+          "reply": {
+            "id": "a2-38.mistake.1.reply",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Nichts Neues, Priya. Mit -s, genau wie etwas Süßes.",
+            "en": "Nichts Neues, Priya. With an -s, just like etwas Süßes."
+          },
+          "fix": "After etwas, nichts, viel and wenig the ending is -es. Only alles takes -e: alles Gute."
+        },
+        {
+          "id": "a2-38.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos talks about his neighbour.",
+          "said": {
+            "id": "a2-38.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Mein Nachbar ist ein Deutsche.",
+            "en": "My neighbour is a German."
+          },
+          "reply": {
+            "id": "a2-38.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Ein Deutscher! Männlich mit ein: -er. Sie ist eine Deutsche, er ist ein Deutscher.",
+            "en": "Ein Deutscher! Masculine with ein: -er. She is eine Deutsche, he is ein Deutscher."
+          },
+          "fix": "Masculine with ein or kein needs -er: ein Deutscher, ein Bekannter, ein Erwachsener."
+        },
+        {
+          "id": "a2-38.mistake.3",
+          "when": "Jonas's get-well card",
+          "setup": "Carlos signs the card for the flat.",
+          "said": {
+            "id": "a2-38.mistake.3.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Alles Gutes, Jonas!",
+            "en": "All the best, Jonas!"
+          },
+          "reply": {
+            "id": "a2-38.mistake.3.reply",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Alles Gute, mit -e. Nur etwas, nichts, viel und wenig bekommen -es.",
+            "en": "Alles Gute, with -e. Only etwas, nichts, viel and wenig get -es."
+          },
+          "fix": "alles + -e: Alles Gute! Alles Liebe! The -es comes after etwas, nichts, viel, wenig."
+        }
+      ]
+    },
+    {
+      "id": "a2-38.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Deutsch is the only nationality in German that works like an adjective. You say der Deutsche but ein Deutscher, die Deutsche, die Deutschen. Every other nationality is an ordinary noun: der Inder, ein Inder, die Inderin; der Franzose, ein Franzose; der Brite, ein Brite. So when Priya says Ich bin Inderin and Jonas says Ich bin Deutscher, they're using two completely different kinds of word."
+    },
+    {
+      "id": "a2-38.s.quiz",
+      "type": "quiz",
+      "title": "Check your endings",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-38.q1",
+          "q": "Ein Bekannt___ von mir arbeitet in einem Krankenhaus.",
+          "accept": [
+            "er",
+            "Ein Bekannter von mir arbeitet in einem Krankenhaus."
+          ],
+          "why": "-er",
+          "explain": "Masculine nominative with ein needs the strong ending -er."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.q2",
+          "q": "Wir haben einer Verletzt___ geholfen.",
+          "accept": [
+            "en",
+            "einer Verletzten"
+          ],
+          "why": "-en",
+          "explain": "Dative feminine: after einer the adjective takes -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.q3",
+          "q": "Ich habe heute nichts Besonder___ gemacht.",
+          "accept": [
+            "es",
+            "nichts Besonderes"
+          ],
+          "why": "-es",
+          "explain": "After nichts there's no article, so the neuter ending is -es."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.q4",
+          "q": "Alles Gut___ zum Geburtstag!",
+          "accept": [
+            "e",
+            "Alles Gute"
+          ],
+          "why": "-e",
+          "explain": "After alles the adjective takes -e."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.q5",
+          "q": "Correct the mistake: Mein Nachbar ist ein Deutsche.",
+          "accept": [
+            "Mein Nachbar ist ein Deutscher."
+          ],
+          "why": "Mein Nachbar ist ein Deutscher.",
+          "explain": "Masculine with ein needs -er. With der it would be der Deutsche."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.q6",
+          "q": "Make it one noun: die erwachsenen Menschen",
+          "accept": [
+            "die Erwachsenen"
+          ],
+          "why": "die Erwachsenen",
+          "explain": "Drop the noun, capitalise, keep the plural ending -en."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-38.q7",
+          "q": "In German: The good thing is that the flat is cheap.",
+          "accept": [
+            "Das Gute ist, dass die Wohnung billig ist.",
+            "Das Gute ist, dass die Wohnung günstig ist."
+          ],
+          "why": "Das Gute ist, dass die Wohnung billig ist.",
+          "explain": "das Gute is the neuter idea, and dass sends the verb to the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-38.q8",
+          "q": "Which sentence has the right endings?",
+          "options": [
+            "Es gibt etwas Neues: Ein Bekannter von mir spielt auch dort.",
+            "Es gibt etwas Neue: Ein Bekannte von mir spielt auch dort.",
+            "Es gibt etwas Neues: Ein Bekannten von mir spielt auch dort."
+          ],
+          "answer": 0,
+          "why": "etwas Neues, and ein Bekannter.",
+          "explain": "-es after etwas, -er for masculine ein in the nominative.",
+          "whyNot": [
+            "",
+            "Both endings are wrong.",
+            "Nominative needs -er, not -en."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Start with four fixed phrases and use them daily: Gibt's was Neues? Nichts Besonderes. Alles Gute! Das Gute ist, dass ... Then add ein Bekannter or eine Bekannte von mir for talking about people.",
+      "revisit": "a2-38.s.things"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 5? Learn the masculine ein form by heart: ein Bekannter, ein Deutscher, ein Erwachsener. Missed 2 or 6? Revise the dative and plural, where almost everything is -en. Missed 3 or 4? Remember the pair: etwas and nichts take -es, alles takes -e.",
+      "revisit": "a2-38.s.idea"
+    },
+    {
+      "min": 7,
+      "text": "Your adjective endings are now strong enough to survive without their nouns. Impressive."
+    }
+  ],
+  "task": {
+    "text": "This week, when someone asks Was gibt's Neues? or Wie war dein Wochenende?, answer with Nichts Besonderes or etwas Neues. And write one birthday or get-well message in German with Alles Gute or Gute Besserung!",
+    "checklist": [
+      "Nichts Besonderes or etwas Neues in a real answer",
+      "One message with Alles Gute or Gute Besserung",
+      "One person word with the right ending, like ein Bekannter"
+    ]
+  }
+}

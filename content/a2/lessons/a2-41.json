@@ -1,0 +1,1344 @@
+{
+  "id": "a2-41",
+  "number": "41",
+  "module": "a2-m8",
+  "title": "Stir, never stop!",
+  "goal": "Read and write a German recipe: ingredients with quantities, and instructions in the imperative, the infinitive and the passive.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya read an official letter about the windows.",
+    "teaser": "If I were you, I'd sit down."
+  },
+  "words": [
+    {
+      "id": "w.zutaten",
+      "de": "Zutaten",
+      "en": "ingredients",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.zubereitung",
+      "de": "Zubereitung",
+      "en": "method, preparation",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.ruehren",
+      "de": "rühren",
+      "en": "to stir",
+      "pos": "verb",
+      "thirdPerson": "rührt"
+    },
+    {
+      "id": "w.nehmen",
+      "de": "nehmen",
+      "en": "to take",
+      "pos": "verb",
+      "thirdPerson": "nimmt"
+    },
+    {
+      "id": "w.essloeffel",
+      "de": "Esslöffel",
+      "en": "tablespoon",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Esslöffel"
+    },
+    {
+      "id": "w.dose",
+      "de": "Dose",
+      "en": "tin, can",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Dosen"
+    },
+    {
+      "id": "w.topf",
+      "de": "Topf",
+      "en": "pan, pot (with high sides)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Töpfe"
+    },
+    {
+      "id": "w.abkuehlen",
+      "de": "abkühlen lassen",
+      "en": "to let cool",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.formen",
+      "de": "formen",
+      "en": "to shape",
+      "pos": "verb",
+      "thirdPerson": "formt"
+    },
+    {
+      "id": "w.kugel",
+      "de": "Kugel",
+      "en": "ball",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kugeln"
+    },
+    {
+      "id": "w.hitze",
+      "de": "Hitze",
+      "en": "heat",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.rezept",
+      "de": "Rezept",
+      "en": "recipe, prescription",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Rezepte"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-41.s.scene",
+      "type": "dialogue",
+      "title": "Brigadeiro night",
+      "caption": "Listen first without reading. Then listen again and read along. Carlos gives his instructions in three ways without noticing: as orders, as cookbook infinitives and in the passive.",
+      "moments": [
+        {
+          "id": "a2-41.scene.m1",
+          "scene": "spaeti",
+          "time": "day",
+          "place": "Friday afternoon at the Späti",
+          "lines": [
+            {
+              "id": "a2-41.scene.m1.1",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Herr Öztürk, haben Sie gezuckerte Kondensmilch? Carlos braucht drei Dosen.",
+              "en": "Herr Öztürk, have you got sweetened condensed milk? Carlos needs three tins."
+            },
+            {
+              "id": "a2-41.scene.m1.2",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Für dich immer, Chefin! Wird heute gebacken?",
+              "en": "For you, always, boss! Baking today?"
+            },
+            {
+              "id": "a2-41.scene.m1.3",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Nein, gekocht. Brasilianisch!",
+              "en": "No, cooking. Brazilian!"
+            }
+          ],
+          "collects": [
+            "w.dose"
+          ]
+        },
+        {
+          "id": "a2-41.scene.m2",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "That evening in Carlos's kitchen",
+          "lines": [
+            {
+              "id": "a2-41.scene.m2.1",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Bem-vindos! Heute machen wir Brigadeiros. Nehmt eine Dose Kondensmilch, einen Esslöffel Butter und zwei Esslöffel Kakao.",
+              "en": "Welcome! Today we're making brigadeiros. Take a tin of condensed milk, a tablespoon of butter and two tablespoons of cocoa."
+            },
+            {
+              "id": "a2-41.scene.m2.2",
+              "who": "aylin",
+              "mood": "neutral",
+              "de": "Kommt das alles zusammen in einen Topf?",
+              "en": "Does it all go into one pan together?"
+            },
+            {
+              "id": "a2-41.scene.m2.3",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Genau. Und dann rührt ihr bei kleiner Hitze. Immer rühren, nie aufhören!",
+              "en": "Exactly. And then you stir it on a low heat. Always stir, never stop!"
+            },
+            {
+              "id": "a2-41.scene.m2.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Ich kann nur mit links rühren. Mein Arm steckt im Gips.",
+              "en": "I can only stir with my left hand. My arm is in plaster."
+            },
+            {
+              "id": "a2-41.scene.m2.5",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Kein Problem, meu amigo. Die Masse wird etwa zehn Minuten gerührt, bis sie sich vom Topfboden löst.",
+              "en": "No problem, my friend. The mixture is stirred for about ten minutes, until it comes away from the bottom of the pan."
+            },
+            {
+              "id": "a2-41.scene.m2.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ich schreibe mit: Zehn Minuten rühren. Wie im Kochbuch!",
+              "en": "I'm writing it down: Stir for ten minutes. Like in a cookbook!"
+            },
+            {
+              "id": "a2-41.scene.m2.7",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Dann lasst ihr die Masse abkühlen. Danach fettet ihr die Hände mit Butter ein.",
+              "en": "Then you let the mixture cool down. After that you grease your hands with butter."
+            },
+            {
+              "id": "a2-41.scene.m2.8",
+              "who": "aylin",
+              "mood": "neutral",
+              "de": "Und dann?",
+              "en": "And then?"
+            },
+            {
+              "id": "a2-41.scene.m2.9",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Kleine Kugeln formen und in Schokostreuseln wälzen. Fertig! Que delícia!",
+              "en": "Shape small balls and roll them in chocolate sprinkles. Done! Delicious!"
+            },
+            {
+              "id": "a2-41.scene.m2.10",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Wie viele Brigadeiros werden aus einer Dose gemacht?",
+              "en": "How many brigadeiros do you get from one tin?"
+            },
+            {
+              "id": "a2-41.scene.m2.11",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Ungefähr zwanzig. Aber bei Jonas nur fünfzehn. Er isst die Masse direkt aus dem Topf!",
+              "en": "About twenty. But with Jonas, only fifteen. He eats the mixture straight out of the pan!"
+            }
+          ],
+          "collects": [
+            "w.nehmen",
+            "w.essloeffel",
+            "w.topf",
+            "w.ruehren",
+            "w.hitze",
+            "w.abkuehlen",
+            "w.formen",
+            "w.kugel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-41.s.hoeren",
+      "type": "exercise",
+      "title": "Listening to the recipe",
+      "skill": "hoeren",
+      "part": "Teil 2",
+      "intro": "Carlos explains the recipe. How much, or how long? A tip: quantities come with units: Esslöffel (EL), Teelöffel (TL), Gramm, Liter, Prise, Dose, Becher. Note the unit, not only the number.",
+      "source": {
+        "kind": "listen",
+        "place": "Carlos's kitchen",
+        "lines": [
+          {
+            "id": "a2-41.hoeren.1",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Nehmt eine Dose Kondensmilch, einen Esslöffel Butter und zwei Esslöffel Kakao.",
+            "en": "Take a tin of condensed milk, a tablespoon of butter and two tablespoons of cocoa."
+          },
+          {
+            "id": "a2-41.hoeren.2",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Dann rührt ihr bei kleiner Hitze. Immer rühren, nie aufhören! Die Masse wird etwa zehn Minuten gerührt, bis sie sich vom Topfboden löst.",
+            "en": "Then you stir on a low heat. Always stir, never stop! The mixture is stirred for about ten minutes, until it comes away from the bottom of the pan."
+          },
+          {
+            "id": "a2-41.hoeren.3",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Wie viele Brigadeiros werden aus einer Dose gemacht?",
+            "en": "How many brigadeiros do you get from one tin?"
+          },
+          {
+            "id": "a2-41.hoeren.4",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Ungefähr zwanzig.",
+            "en": "About twenty."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-41.hoeren.q1",
+          "q": "Condensed milk: how much?",
+          "options": [
+            "one tin",
+            "two cups",
+            "one hour"
+          ],
+          "answer": 0,
+          "why": "eine Dose Kondensmilch."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-41.hoeren.q2",
+          "q": "Butter: how much?",
+          "options": [
+            "one tablespoon",
+            "two tablespoons",
+            "a pinch"
+          ],
+          "answer": 0,
+          "why": "einen Esslöffel Butter. The two tablespoons are for the cocoa."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-41.hoeren.q3",
+          "q": "Stirring: how long?",
+          "options": [
+            "about ten minutes",
+            "about twenty minutes",
+            "one hour"
+          ],
+          "answer": 0,
+          "why": "etwa zehn Minuten."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-41.hoeren.q4",
+          "q": "Brigadeiros per tin?",
+          "options": [
+            "about ten",
+            "about fifteen",
+            "about twenty"
+          ],
+          "answer": 2,
+          "why": "Ungefähr zwanzig. Fifteen is only the number with Jonas."
+        }
+      ]
+    },
+    {
+      "id": "a2-41.s.styles",
+      "type": "explore",
+      "title": "Four ways to give the same instruction",
+      "intro": "The same step can be an order, a cookbook infinitive or a passive. All are correct: pick one style and stay consistent.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Style",
+          "Example",
+          "Where you find it"
+        ],
+        "deColumns": [
+          1
+        ],
+        "rows": [
+          [
+            "Imperative (du / ihr)",
+            "Schneid die Zwiebeln klein.",
+            "a friend cooking with you, a blog"
+          ],
+          [
+            "Imperative (Sie)",
+            "Schneiden Sie die Zwiebeln klein.",
+            "older cookbooks, packets, courses"
+          ],
+          [
+            "Infinitive",
+            "Die Zwiebeln klein schneiden.",
+            "most printed recipes and websites"
+          ],
+          [
+            "Passive",
+            "Die Zwiebeln werden klein geschnitten.",
+            "describing how a dish is made"
+          ],
+          [
+            "man",
+            "Man schneidet die Zwiebeln klein.",
+            "explaining a family recipe aloud"
+          ]
+        ]
+      },
+      "fact": "The infinitive style is the cookbook favourite: no person, no conjugation. The object comes first and the infinitive goes at the end. Separable verbs stay joined: vorheizen, abschmecken, dazugeben."
+    },
+    {
+      "id": "a2-41.s.imperative",
+      "type": "explore",
+      "title": "The imperative",
+      "intro": "The du form has no -st and no du. Verbs that change e to i keep it: nimm, gib, iss. Verbs that change a to ä don't: fahr. Separable prefixes go to the end.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "Infinitive",
+          "du",
+          "ihr",
+          "Sie"
+        ],
+        "deColumns": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "nehmen",
+            "Nimm!",
+            "Nehmt!",
+            "Nehmen Sie!"
+          ],
+          [
+            "rühren",
+            "Rühr(e)!",
+            "Rührt!",
+            "Rühren Sie!"
+          ],
+          [
+            "geben",
+            "Gib!",
+            "Gebt!",
+            "Geben Sie!"
+          ],
+          [
+            "essen",
+            "Iss!",
+            "Esst!",
+            "Essen Sie!"
+          ],
+          [
+            "einfetten",
+            "Fette ... ein!",
+            "Fettet ... ein!",
+            "Fetten Sie ... ein!"
+          ]
+        ]
+      },
+      "fact": "Not Nehm: Nimm! Not Gebe: Gib! But fahren gives Fahr!, without the umlaut."
+    },
+    {
+      "id": "a2-41.s.units",
+      "type": "explore",
+      "title": "Quantities and units",
+      "intro": "Two grammar points hide here. There is no of in German: eine Dose Tomaten, 200 Gramm Mehl. And masculine and neuter measures stay singular after a number, while feminine ones take a plural. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-41.units.weights",
+            "label": "g, kg, ml, l",
+            "de": "500 Gramm Mehl, zwei Liter Wasser",
+            "detail": "Masculine and neuter measures stay singular: Gramm, Liter, Esslöffel, Stück. Never 500 Gramms.",
+            "listen": true
+          },
+          {
+            "id": "a2-41.units.spoons",
+            "label": "EL, TL",
+            "de": "drei Esslöffel Zucker, ein Teelöffel Salz",
+            "detail": "EL is Esslöffel (tablespoon), TL is Teelöffel (teaspoon).",
+            "listen": true
+          },
+          {
+            "id": "a2-41.units.feminine",
+            "label": "Dose, Tasse, Prise",
+            "de": "drei Dosen Kondensmilch, zwei Tassen Reis, zwei Prisen Salz",
+            "detail": "Feminine measures take a normal plural.",
+            "listen": true
+          },
+          {
+            "id": "a2-41.units.food",
+            "label": "Zehe, Bund, Stück, Becher",
+            "de": "eine Zehe Knoblauch, ein Bund Petersilie, ein Becher Sahne",
+            "detail": "A clove of garlic, a bunch of parsley, a pot of cream. No von.",
+            "listen": true
+          },
+          {
+            "id": "a2-41.units.taste",
+            "label": "nach Geschmack",
+            "de": "Mit Salz und Pfeffer nach Geschmack würzen.",
+            "detail": "To taste. Also: nach Belieben, etwas, ein bisschen.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-41.s.verbs",
+      "type": "explore",
+      "title": "Cooking verbs and heat",
+      "intro": "The verbs you need in the kitchen. köcheln lassen and abkühlen lassen use lassen + infinitive: you don't do the cooling, you let it happen.",
+      "body": {
+        "widget": "table",
+        "columns": [
+          "German",
+          "English"
+        ],
+        "deColumns": [
+          0
+        ],
+        "rows": [
+          [
+            "schälen, schneiden, waschen",
+            "to peel, to cut, to wash"
+          ],
+          [
+            "rühren, verrühren, mischen",
+            "to stir, to stir together, to mix"
+          ],
+          [
+            "dazugeben, hinzufügen",
+            "to add"
+          ],
+          [
+            "braten, backen, kochen",
+            "to fry, to bake, to cook or boil"
+          ],
+          [
+            "köcheln lassen, aufkochen",
+            "to simmer, to bring to the boil"
+          ],
+          [
+            "vorheizen, abschmecken, würzen",
+            "to preheat, to taste and adjust, to season"
+          ],
+          [
+            "bei kleiner / mittlerer / starker Hitze",
+            "on a low / medium / high heat"
+          ],
+          [
+            "Ober- und Unterhitze, Umluft",
+            "conventional heat, fan oven (usually a lower temperature)"
+          ]
+        ]
+      },
+      "fact": "Sequence words: zuerst, dann, danach, anschließend, inzwischen, zum Schluss. Structure of every recipe: title, servings, Zutaten, Zubereitung, and an optional Tipp."
+    },
+    {
+      "id": "a2-41.s.think",
+      "type": "walkthrough",
+      "title": "Fix: 500 Gramms Mehl",
+      "goal": "500 grams of flour and two cups of sugar.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-41.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "500 Gramms Mehl",
+                "at": [
+                  30,
+                  40
+                ],
+                "size": 26,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-41.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "500 Gramm Mehl",
+                "at": [
+                  30,
+                  100
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "a",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "masculine and neuter: singular, no von",
+                "at": [
+                  30,
+                  138
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-41.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "zwei Tassen Reis",
+                "at": [
+                  30,
+                  200
+                ],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "feminine: plural",
+                "at": [
+                  30,
+                  238
+                ],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-41.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Nimm! Gib! Iss!",
+                "at": [
+                  30,
+                  295
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          },
+          {
+            "at": "a2-41.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Den Backofen vorheizen.",
+                "at": [
+                  30,
+                  350
+                ],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-41.think.1",
+          "ask": "What's wrong with 500 Gramms Mehl?",
+          "answer": "Masculine and neuter measures stay singular after a number: 500 Gramm Mehl, zwei Liter Wasser. And there is no von.",
+          "why": "Feminine ones take a normal plural: zwei Tassen Reis."
+        },
+        {
+          "kind": "try",
+          "id": "a2-41.think.2",
+          "prompt": "Two cups of rice:",
+          "options": [
+            "zwei Tassen Reis",
+            "zwei Tasse Reis",
+            "zwei Tassen von Reis"
+          ],
+          "answer": 0,
+          "explain": "Feminine measure: plural, no von.",
+          "whyNot": [
+            "",
+            "Tasse is feminine and takes a plural.",
+            "German has no von here."
+          ],
+          "build": "zwei **Tassen** Reis"
+        },
+        {
+          "kind": "try",
+          "id": "a2-41.think.3",
+          "prompt": "The du imperative of nehmen:",
+          "options": [
+            "Nimm!",
+            "Nehm!",
+            "Nehme!"
+          ],
+          "answer": 0,
+          "explain": "nehmen changes e to i, and the imperative keeps it.",
+          "whyNot": [
+            "",
+            "Nimm is the form.",
+            "Nimm is the usual form."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-41.think.4",
+          "prompt": "Cookbook style: Preheat the oven.",
+          "options": [
+            "Den Backofen vorheizen.",
+            "Den Backofen heizen vor.",
+            "Den Backofen vorgeheizt."
+          ],
+          "answer": 0,
+          "explain": "Infinitive style: object first, separable verb joined at the end.",
+          "whyNot": [
+            "",
+            "Separable verbs stay together in the infinitive style.",
+            "A participle is not an instruction."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-41.think.5",
+          "prompt": "Passive: Man kocht die Nudeln zehn Minuten.",
+          "options": [
+            "Die Nudeln werden zehn Minuten gekocht.",
+            "Die Nudeln wird zehn Minuten gekocht.",
+            "Die Nudeln werden zehn Minuten kochen."
+          ],
+          "answer": 0,
+          "explain": "The object becomes the subject: plural werden, participle at the end.",
+          "whyNot": [
+            "",
+            "Plural subject: werden.",
+            "The participle gekocht belongs at the end."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-41.think.6",
+          "ask": "So what makes a German recipe?",
+          "answer": "Title, servings, Zutaten with units and no von, Zubereitung with one style of instruction, and sequence words.",
+          "why": "Zuerst ... schneiden. Dann ... kochen. Zum Schluss ... servieren."
+        }
+      ],
+      "finish": {
+        "de": "Immer rühren, nie aufhören!",
+        "who": "carlos"
+      }
+    },
+    {
+      "id": "a2-41.s.practice",
+      "type": "practice",
+      "title": "Instructions in the kitchen",
+      "rule": "du imperative: the stem, and e → i verbs keep it (nimm, gib, iss). Infinitive style: object first, infinitive last. Measures: no von, masculine and neuter singular, feminine plural.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-41.prac.q1",
+          "q": "du imperative: ___ die Kartoffeln! (schälen)",
+          "accept": [
+            "Schäl",
+            "Schäle",
+            "Schäl die Kartoffeln!",
+            "Schäle die Kartoffeln!"
+          ],
+          "why": "Schäl(e): the stem, with an optional -e."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.prac.q2",
+          "q": "du imperative: ___ eine Prise Salz dazu! (geben)",
+          "accept": [
+            "Gib",
+            "Gib eine Prise Salz dazu!"
+          ],
+          "why": "Gib: geben changes e to i (du gibst), and the imperative keeps it."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.prac.q3",
+          "q": "Infinitive style: Schneiden Sie die Zwiebeln klein.",
+          "accept": [
+            "Die Zwiebeln klein schneiden."
+          ],
+          "why": "Drop the person, put the infinitive at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.prac.q4",
+          "q": "Passive: Man kocht die Nudeln zehn Minuten.",
+          "accept": [
+            "Die Nudeln werden zehn Minuten gekocht."
+          ],
+          "why": "The object becomes the subject, plural werden, participle at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.prac.q5",
+          "q": "Correct the mistake: 500 Gramms Mehl und zwei Tasse Zucker",
+          "accept": [
+            "500 Gramm Mehl und zwei Tassen Zucker"
+          ],
+          "why": "Gramm stays singular, and the feminine Tasse takes a plural."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-41.prac.q6",
+          "q": "Den Backofen auf 200 Grad ___.",
+          "options": [
+            "vorheizen",
+            "heizen vor",
+            "vorgeheizt"
+          ],
+          "answer": 0,
+          "why": "Infinitive style: separable verbs stay joined at the end.",
+          "whyNot": [
+            "",
+            "The parts of a separable verb stay together here.",
+            "A participle is not an instruction."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.prac.q7",
+          "q": "As a cookbook: Add a tin of tomatoes and let it simmer for 15 minutes.",
+          "accept": [
+            "Eine Dose Tomaten dazugeben und 15 Minuten köcheln lassen.",
+            "Eine Dose Tomaten hinzufügen und 15 Minuten köcheln lassen."
+          ],
+          "why": "No von after Dose, and lassen + infinitive at the end."
+        }
+      ]
+    },
+    {
+      "id": "a2-41.s.cards",
+      "type": "flipCards",
+      "title": "Cooking together",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-41.card.1",
+          "de": "Was brauchen wir? Wie viel Butter?",
+          "back": "Ask for ingredients.",
+          "wordId": "w.zutaten"
+        },
+        {
+          "id": "a2-41.card.2",
+          "de": "Zuerst ..., dann ... Nicht vergessen: ...",
+          "back": "Give instructions."
+        },
+        {
+          "id": "a2-41.card.3",
+          "de": "Was soll ich machen? Soll ich rühren?",
+          "back": "Ask what to do.",
+          "wordId": "w.ruehren"
+        },
+        {
+          "id": "a2-41.card.4",
+          "de": "Ist das so richtig? Ist es schon fertig?",
+          "back": "Check."
+        },
+        {
+          "id": "a2-41.card.5",
+          "de": "Das schmeckt super! Ein bisschen mehr Salz?",
+          "back": "Taste."
+        },
+        {
+          "id": "a2-41.card.6",
+          "de": "Zutaten und Zubereitung",
+          "back": "The two parts of every recipe.",
+          "wordId": "w.zubereitung"
+        }
+      ]
+    },
+    {
+      "id": "a2-41.s.lesen",
+      "type": "exercise",
+      "title": "A recipe",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "A recipe for brigadeiros. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "heading": "Brigadeiros (ca. 20 Stück)",
+          "headingEn": "Brigadeiros (about 20)",
+          "body": [
+            {
+              "id": "a2-41.recipe.1",
+              "de": "Zutaten: 1 Dose gezuckerte Kondensmilch (397 g), 1 EL Butter, 2 EL Kakaopulver, Schokostreusel",
+              "en": "Ingredients: 1 tin sweetened condensed milk (397 g), 1 tbsp butter, 2 tbsp cocoa powder, chocolate sprinkles"
+            },
+            {
+              "id": "a2-41.recipe.2",
+              "de": "Zubereitung: Kondensmilch, Butter und Kakao in einen Topf geben. Bei kleiner Hitze ca. 10 Minuten ständig rühren, bis sich die Masse vom Topfboden löst.",
+              "en": "Method: Put the condensed milk, butter and cocoa in a pan. Stir constantly on a low heat for about 10 minutes, until the mixture comes away from the bottom of the pan."
+            },
+            {
+              "id": "a2-41.recipe.3",
+              "de": "Auf einen Teller geben und ca. 1 Stunde abkühlen lassen. Hände mit Butter einfetten, kleine Kugeln formen und in Schokostreuseln wälzen.",
+              "en": "Put on a plate and let cool for about 1 hour. Grease your hands with butter, shape small balls and roll them in chocolate sprinkles."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-41.lesen.q1",
+          "q": "Wie viele Esslöffel Kakao braucht man?",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 1,
+          "why": "2 EL Kakaopulver."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-41.lesen.q2",
+          "q": "Wie lange muss die Masse abkühlen?",
+          "options": [
+            "10 Minuten",
+            "1 Stunde",
+            "über Nacht"
+          ],
+          "answer": 1,
+          "why": "ca. 1 Stunde abkühlen lassen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-41.lesen.q3",
+          "q": "Was macht man mit den Händen?",
+          "options": [
+            "waschen",
+            "mit Butter einfetten",
+            "mit Kakao einreiben"
+          ],
+          "answer": 1,
+          "why": "Hände mit Butter einfetten."
+        }
+      ]
+    },
+    {
+      "id": "a2-41.s.schreiben",
+      "type": "yourTurn",
+      "title": "Your recipe",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Write a short recipe for a simple dish from your country (30 to 40 words) in the infinitive style: ingredients and 4 to 5 steps.",
+      "points": [
+        "Title and servings.",
+        "Zutaten with quantities.",
+        "Zubereitung in the infinitive."
+      ],
+      "words": [
+        "Zutaten:",
+        "Zubereitung:",
+        "... kochen. ... dazugeben.",
+        "Zum Schluss ... servieren."
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "note",
+          "heading": "Masala-Chai (2 Tassen)",
+          "headingEn": "Masala chai (2 cups)",
+          "body": [
+            {
+              "id": "a2-41.chai.1",
+              "de": "Zutaten: 300 ml Wasser, 200 ml Milch, 2 TL schwarzer Tee, 1 Stück Ingwer, 2 Kardamom, Zucker.",
+              "en": "Ingredients: 300 ml water, 200 ml milk, 2 tsp black tea, 1 piece of ginger, 2 cardamom pods, sugar."
+            },
+            {
+              "id": "a2-41.chai.2",
+              "de": "Zubereitung: Wasser mit Ingwer und Kardamom kochen. Tee dazugeben. 3 Minuten kochen. Milch und Zucker hinzufügen. Durch ein Sieb gießen.",
+              "en": "Method: Boil water with ginger and cardamom. Add the tea. Boil for 3 minutes. Add milk and sugar. Pour through a sieve."
+            }
+          ]
+        }
+      },
+      "tip": "No von after a measure: 300 ml Wasser. Separable verbs stay joined at the end: dazugeben, hinzufügen."
+    },
+    {
+      "id": "a2-41.s.sprechen",
+      "type": "yourTurn",
+      "title": "Dinner for friends",
+      "skill": "sprechen",
+      "part": "Teil 3",
+      "task": "Exam style: you're cooking dinner for friends together. Plan the menu, who buys what and when you start cooking.",
+      "points": [
+        "What do we cook?",
+        "Who buys what?",
+        "When do we start?",
+        "Who does what in the kitchen?"
+      ],
+      "words": [
+        "Wollen wir ... kochen?",
+        "Ich kaufe ..., und du ...?",
+        "Wann fangen wir an?",
+        "Soll ich rühren?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Wollen wir Dal kochen? Das ist einfach, und alle essen es gern.",
+            "en": "Shall we cook dal? It's easy, and everyone likes it."
+          },
+          {
+            "de": "Ich kaufe die Linsen, und du holst Zwiebeln und Gewürze?",
+            "en": "I'll buy the lentils, and you get onions and spices?"
+          },
+          {
+            "de": "Wann fangen wir an? Um sechs, dann essen wir um acht.",
+            "en": "When do we start? At six, then we eat at eight."
+          },
+          {
+            "de": "Soll ich die Zwiebeln schneiden? Dann rührst du die Linsen.",
+            "en": "Shall I cut the onions? Then you stir the lentils."
+          }
+        ]
+      },
+      "tip": "Also try TV chef: present a recipe with the imperative: Nehmt ..., rührt ..."
+    },
+    {
+      "id": "a2-41.s.bild",
+      "type": "yourTurn",
+      "title": "An old stove",
+      "skill": "bild",
+      "task": "Describe the photo of an old stove with pots and pans, then give a recipe for fried potatoes in three steps using the imperative.",
+      "points": [
+        "What can you see on the stove?",
+        "Name three ingredients.",
+        "Three steps in the imperative."
+      ],
+      "words": [
+        "Auf dem Herd steht ...",
+        "Nehmt ...",
+        "Schneidet ...",
+        "Bratet ... bei mittlerer Hitze."
+      ],
+      "picture": {
+        "id": "old-stove",
+        "spots": [
+          {
+            "id": "her-topf",
+            "x": 58,
+            "y": 15,
+            "article": "der",
+            "de": "Topf",
+            "en": "the pot"
+          },
+          {
+            "id": "her-pfanne",
+            "x": 38,
+            "y": 28,
+            "article": "die",
+            "de": "Pfanne",
+            "en": "the frying pan"
+          },
+          {
+            "id": "her-herdplatte",
+            "x": 56,
+            "y": 36,
+            "article": "die",
+            "de": "Herdplatte",
+            "en": "the hotplate"
+          },
+          {
+            "id": "her-backofen",
+            "x": 62,
+            "y": 58,
+            "article": "der",
+            "de": "Backofen",
+            "en": "the oven"
+          },
+          {
+            "id": "her-schuessel",
+            "x": 80,
+            "y": 22,
+            "article": "die",
+            "de": "Schüssel",
+            "en": "the bowl"
+          },
+          {
+            "id": "her-tuch",
+            "x": 89,
+            "y": 60,
+            "article": "das",
+            "de": "Geschirrtuch",
+            "en": "the tea towel"
+          },
+          {
+            "id": "her-schublade",
+            "x": 33,
+            "y": 70,
+            "article": "die",
+            "de": "Schublade",
+            "en": "the drawer"
+          },
+          {
+            "id": "her-fliesen",
+            "x": 25,
+            "y": 8,
+            "article": "die",
+            "de": "Fliesen",
+            "en": "the tiles"
+          },
+          {
+            "id": "her-karton",
+            "x": 95,
+            "y": 90,
+            "article": "der",
+            "de": "Karton",
+            "en": "the cardboard box"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen alten Herd. Oben steht ein großer Topf, und davor stehen zwei Pfannen.",
+            "en": "In the picture you can see an old cooker. On top stands a big pot, and in front of it two frying pans."
+          },
+          {
+            "de": "Rechts steht eine Schüssel, und an der Stange hängt ein Geschirrtuch.",
+            "en": "On the right stands a bowl, and a tea towel hangs on the rail."
+          },
+          {
+            "de": "Rezept: Nehmt Kartoffeln und schneidet sie in Scheiben.",
+            "en": "Recipe: Take potatoes and cut them into slices."
+          },
+          {
+            "de": "Bratet die Kartoffeln bei mittlerer Hitze in der Pfanne, und rührt immer wieder um.",
+            "en": "Fry the potatoes in the pan on a medium heat, and stir now and then."
+          }
+        ]
+      },
+      "tip": "Imperative for ihr: Nehmt, schneidet, bratet. Herd is the cooker, Backofen the oven inside, Topf has high sides, Pfanne is for frying."
+    },
+    {
+      "id": "a2-41.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-41.mistake.1",
+          "when": "Carlos's kitchen",
+          "setup": "Jonas reads out the shopping list.",
+          "said": {
+            "id": "a2-41.mistake.1.said",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Wir brauchen fünfhundert Gramms Mehl.",
+            "en": "We need five hundred grams of flour."
+          },
+          "reply": {
+            "id": "a2-41.mistake.1.reply",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Fünfhundert Gramm, meu amigo. Gramm bleibt immer Singular.",
+            "en": "Five hundred gram, my friend. Gramm always stays singular."
+          },
+          "fix": "Masculine and neuter measures stay singular after a number: 500 Gramm, zwei Liter, drei Esslöffel."
+        },
+        {
+          "id": "a2-41.mistake.2",
+          "when": "The A2 class",
+          "setup": "Priya practises giving instructions to a friend.",
+          "said": {
+            "id": "a2-41.mistake.2.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Nehm eine Dose Kondensmilch!",
+            "en": "Take a tin of condensed milk!"
+          },
+          "reply": {
+            "id": "a2-41.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Nimm, nicht nehm. Nehmen wird nimmst, und der Imperativ behält das i.",
+            "en": "Nimm, not nehm. Nehmen becomes nimmst, and the imperative keeps the i."
+          },
+          "fix": "The du imperative of nehmen is Nimm!, of geben Gib!, of essen Iss! But fahren gives Fahr!, without the umlaut."
+        },
+        {
+          "id": "a2-41.mistake.3",
+          "when": "The A2 class",
+          "setup": "Carlos writes a shopping note.",
+          "said": {
+            "id": "a2-41.mistake.3.said",
+            "who": "carlos",
+            "mood": "confused",
+            "de": "Eine Dose von Tomaten.",
+            "en": "A tin of tomatoes."
+          },
+          "reply": {
+            "id": "a2-41.mistake.3.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Eine Dose Tomaten. Im Deutschen gibt es hier kein von.",
+            "en": "Eine Dose Tomaten. German has no von here."
+          },
+          "fix": "No of in German: eine Dose Tomaten, ein Liter Milch, 200 Gramm Mehl."
+        }
+      ]
+    },
+    {
+      "id": "a2-41.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "In German, das Rezept means both recipe and prescription, so you get a Rezept from your grandmother and from your doctor. Both come from the Latin word recipe, which means take! It's an imperative, the very grammar of this lesson. Doctors used to write it at the top of prescriptions, which is where the pharmacy symbol ℞ comes from: an R with a line through its leg, short for recipe."
+    },
+    {
+      "id": "a2-41.s.quiz",
+      "type": "quiz",
+      "title": "Check your recipe German",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-41.q1",
+          "q": "du imperative: ___ die Kartoffeln! (schälen)",
+          "accept": [
+            "Schäl",
+            "Schäle",
+            "Schäl die Kartoffeln!",
+            "Schäle die Kartoffeln!"
+          ],
+          "why": "Schäl(e)",
+          "explain": "The du imperative is the stem, with an optional -e."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.q2",
+          "q": "du imperative: ___ eine Prise Salz dazu! (geben)",
+          "accept": [
+            "Gib",
+            "Gib eine Prise Salz dazu!"
+          ],
+          "why": "Gib",
+          "explain": "geben changes e to i (du gibst), and the imperative keeps it."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.q3",
+          "q": "Infinitive style: Schneiden Sie die Zwiebeln klein.",
+          "accept": [
+            "Die Zwiebeln klein schneiden."
+          ],
+          "why": "Die Zwiebeln klein schneiden.",
+          "explain": "Drop the person and the conjugation, put the infinitive at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.q4",
+          "q": "Passive: Man kocht die Nudeln zehn Minuten.",
+          "accept": [
+            "Die Nudeln werden zehn Minuten gekocht."
+          ],
+          "why": "Die Nudeln werden zehn Minuten gekocht.",
+          "explain": "The object becomes the subject, plural werden, participle at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.q5",
+          "q": "Correct the mistake: Für den Kuchen brauchst du 500 Gramms Mehl und zwei Tasse Zucker.",
+          "accept": [
+            "Für den Kuchen brauchst du 500 Gramm Mehl und zwei Tassen Zucker."
+          ],
+          "why": "500 Gramm Mehl und zwei Tassen Zucker",
+          "explain": "Gramm stays singular, the feminine Tasse takes a plural."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-41.q6",
+          "q": "Den Backofen auf 200 Grad ___.",
+          "options": [
+            "vorheizen",
+            "heizen vor",
+            "vorgeheizt"
+          ],
+          "answer": 0,
+          "why": "vorheizen",
+          "explain": "Infinitive style, and separable verbs stay joined at the end.",
+          "whyNot": [
+            "",
+            "The parts stay together here.",
+            "A participle is not an instruction."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-41.q7",
+          "q": "As a cookbook: Add a tin of tomatoes and let it simmer for 15 minutes.",
+          "accept": [
+            "Eine Dose Tomaten dazugeben und 15 Minuten köcheln lassen.",
+            "Eine Dose Tomaten hinzufügen und 15 Minuten köcheln lassen."
+          ],
+          "why": "Eine Dose Tomaten dazugeben und 15 Minuten köcheln lassen.",
+          "explain": "No of after Dose, and lassen + infinitive at the end."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-41.q8",
+          "q": "Which line belongs in the Zutaten?",
+          "options": [
+            "200 Gramm Mehl, 2 EL Zucker, eine Prise Salz",
+            "200 Gramms von Mehl, 2 Esslöffeln Zucker, eine Prise von Salz",
+            "Mehl 200 Gramm nehmen und dann rühren"
+          ],
+          "answer": 0,
+          "why": "Quantity, unit, food: no von.",
+          "explain": "Ingredients are a list of quantity + unit + food. Instructions go under Zubereitung.",
+          "whyNot": [
+            "",
+            "Gramms and von are both wrong.",
+            "That's an instruction, not an ingredient list."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise the skeleton of one recipe: Zutaten: 200 g ..., 1 EL ..., eine Prise Salz. Zubereitung: Zuerst ... schneiden. Dann ... kochen. Zum Schluss ... servieren. Fill it with any dish you know.",
+      "revisit": "a2-41.s.styles"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 2? Revise the imperative, especially e to i verbs (nimm, gib, iss). Missed 3, 6 or 7? Practise the infinitive style: object first, infinitive last, separable verbs joined. Missed 4? Go back to Lesson 39. Missed 5? Masculine and neuter measures stay singular after numbers.",
+      "revisit": "a2-41.s.imperative"
+    },
+    {
+      "min": 7,
+      "text": "You could write for a German cooking blog. Try reading a real recipe on a German website and see how many of these patterns you can find."
+    }
+  ],
+  "task": {
+    "text": "Cook something this week from a German recipe (try a German recipe website or the back of a packet). Then write the recipe of your favourite home dish in German and share it with a friend, a classmate or your family.",
+    "checklist": [
+      "One German recipe cooked",
+      "Own recipe with Zutaten and Zubereitung",
+      "No von after measures, infinitive at the end of each step"
+    ]
+  }
+}

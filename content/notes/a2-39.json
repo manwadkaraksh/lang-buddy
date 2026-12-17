@@ -1,0 +1,25 @@
+{
+  "key": "a2-39",
+  "lessonId": "a2-39",
+  "title": "The passive in the present: wird getestet",
+  "topic": "Verbs",
+  "tags": ["Passiv", "werden", "Partizip II", "von", "Prozess", "exam writing"],
+  "rule": "Passive: werden (position 2) + Partizip II (end). The accusative object becomes the subject; the agent comes with von + dative, or is left out: Der Code wird getestet.",
+  "body": "| Active | Passive |\n| --- | --- |\n| Der Bäcker backt **die Brötchen**. | **Die Brötchen** werden gebacken. |\n| Die Stadt holt **den Müll** ab. | **Der Müll** wird abgeholt. |\n| Meine Kollegin schreibt **den Bericht**. | Der Bericht wird **von meiner Kollegin** geschrieben. |\n| Man spricht hier Deutsch. | Hier wird Deutsch gesprochen. |\n\n- *wird* for a singular subject, *werden* for a plural one.\n- *von* takes the dative: *von mir, von ihm.*\n- The action is *werden*; *sein* is a finished state: *Die Tür wird geschlossen* vs *Die Tür ist geschlossen.*\n- Order the steps: *Zuerst wird ..., dann wird ..., zum Schluss werden ...*\n- Questions: *Wie wird das geschrieben?* Side clause: *weil jeder Fehler dokumentiert wird.*\n\n**For the exam**\n\nIn Schreiben Teil 2 a process (how a dish or drink is made) sounds organised with the passive and *zuerst, dann, zum Schluss*. Use at least three passive sentences.",
+  "examples": [
+    {
+      "german": "Der Code wird von den Entwicklern geschrieben.",
+      "english": "The code is written by the developers."
+    },
+    {
+      "german": "Jeder Fehler wird sofort dokumentiert.",
+      "english": "Every bug is documented straight away."
+    },
+    {
+      "german": "Hier wird Deutsch gesprochen.",
+      "english": "German is spoken here."
+    },
+    { "german": "Wie wird das geschrieben?", "english": "How is that spelt?" }
+  ],
+  "exceptions": "Never von ich: von mir. A plural subject needs werden: Die Tests werden durchgeführt. werden + infinitive is the future, werden + adjective means become. Ute's ned and bissle are Swabian: write nicht and bisschen."
+}

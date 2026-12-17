@@ -60,6 +60,8 @@ export function QuizView({
   linked,
   sayLessonCount,
   a1WordCount,
+  a2WordCount,
+  a2KnownCount,
   a1KnownCount,
   weakTopics,
   availability,
@@ -71,6 +73,9 @@ export function QuizView({
   sayLessonCount: number;
   /** How many words and phrases the A1 word list has. */
   a1WordCount: number;
+  /** The same for the A2 list (new words since A1). */
+  a2WordCount: number;
+  a2KnownCount: number | null;
   /** How many of them the learner knows from the A1 quiz; null before the quiz can run. */
   a1KnownCount: number | null;
   weakTopics: WeakTopicRow[];
@@ -246,6 +251,29 @@ export function QuizView({
                 )}
                 <Button asChild variant="outline">
                   <Link href="/practice/a1">Browse the A1 word list</Link>
+                </Button>
+              </div>
+            </section>
+
+            <section aria-labelledby="a2-words" className={`${CARD} lg:col-start-1`}>
+              <h2 id="a2-words" className={LABEL}>
+                A2 words
+              </h2>
+              <p className="text-title">The new words of A2, from A to Z.</p>
+              <p className="text-ink-2">
+                {a2KnownCount
+                  ? `You know ${a2KnownCount.toLocaleString("en")} of the ${a2WordCount.toLocaleString("en")} A2 words and phrases. `
+                  : `All ${a2WordCount.toLocaleString("en")} words and phrases of the A2 level, with their meaning and an example. `}
+                The words A1 already taught are in the A1 list. Open to you whichever lesson you are on.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                {a2KnownCount !== null && (
+                  <Button asChild variant="outline">
+                    <Link href="/practice/a2/quiz">Quiz me on A2 words</Link>
+                  </Button>
+                )}
+                <Button asChild variant="outline">
+                  <Link href="/practice/a2">Browse the A2 word list</Link>
                 </Button>
               </div>
             </section>

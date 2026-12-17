@@ -9,7 +9,7 @@ import { ListenButton } from "@/components/ListenButton";
 import { NoteModal, NoteModalTitle } from "@/components/NoteModal";
 import { TappableText } from "@/components/TappableText";
 import { Button } from "@/components/ui/button";
-import { THEME_LABELS, type A1Row } from "@/lib/vocabulary/browse";
+import { THEME_LABELS, levelLabel, type A1Row, type VocabularyLevel } from "@/lib/vocabulary/browse";
 import type { WordEntry } from "@/lib/words/types";
 
 type Loaded = { status: "loading" } | { status: "ready"; entry: WordEntry } | { status: "failed" };
@@ -19,7 +19,7 @@ type Loaded = { status: "loading" } | { status: "ready"; entry: WordEntry } | { 
  * Dictionary (meanings, forms, See full conjugation, Save); it comes from the stored Dictionary, never from Claude.
  * A phrase shows its meaning, when to use it and an example.
  */
-export function A1WordDialog({ row, onClose }: { row: A1Row; onClose: () => void }) {
+export function A1WordDialog({ level, row, onClose }: { level: VocabularyLevel; row: A1Row; onClose: () => void }) {
   const name = `${row.article ? `${row.article} ` : ""}${row.de}`;
 
   const header = (
@@ -35,7 +35,7 @@ export function A1WordDialog({ row, onClose }: { row: A1Row; onClose: () => void
   );
 
   return (
-    <NoteModal tone="curated" mobile="sheet" onClose={onClose} header={header} description={`${name}: ${row.english}. From the A1 word list.`}>
+    <NoteModal tone="curated" mobile="sheet" onClose={onClose} header={header} description={`${name}: ${row.english}. From the ${levelLabel(level)} word list.`}>
       {row.type === "phrase" ? <PhraseBody row={row} /> : <WordBody row={row} name={name} />}
     </NoteModal>
   );

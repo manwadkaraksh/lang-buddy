@@ -9,8 +9,8 @@ export const metadata = { title: "A1 vocabulary quiz" };
 /** Practice → A1 vocabulary quiz. Open to every learner, whatever their lesson or Collection. */
 export default async function Page() {
   const supabase = await createClient();
-  const sources = getA1Sources();
+  const sources = getA1Sources("a1");
   const typeCounts = Object.fromEntries((Object.keys(TYPE_LABELS) as A1Type[]).map((type) => [type, sources.filter((s) => s.type === type).length])) as Record<A1Type, number>;
   const themeCounts = Object.fromEntries((Object.keys(THEME_LABELS) as A1Theme[]).map((theme) => [theme, sources.filter((s) => s.item.theme === theme).length])) as Record<A1Theme, number>;
-  return <A1QuizView total={sources.length} known={await countKnownA1(supabase)} typeCounts={typeCounts} themeCounts={themeCounts} />;
+  return <A1QuizView level="a1" total={sources.length} known={await countKnownA1(supabase)} typeCounts={typeCounts} themeCounts={themeCounts} />;
 }

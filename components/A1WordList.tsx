@@ -22,12 +22,14 @@ import {
   appliedA1Filters,
   filterRows,
   lettersOf,
+  levelLabel,
   visibleRows,
   withoutA1Filter,
   type A1Browse,
   type A1Row,
   type A1Theme,
   type A1Type,
+  type VocabularyLevel,
 } from "@/lib/vocabulary/browse";
 
 const LINK =
@@ -47,15 +49,18 @@ function countBy<K extends string>(rows: A1Row[], keys: K[], keyOf: (row: A1Row)
  * A row opens the word's card. The Dictionary itself is separate and has every German word.
  */
 export function A1WordList({
+  level,
   rows,
   initialBrowse,
   knownIds,
 }: {
+  level: VocabularyLevel;
   rows: A1Row[];
   initialBrowse: A1Browse;
   /** Items known from the A1 quiz; null before the quiz can run. */
   knownIds: string[] | null;
 }) {
+  const name = levelLabel(level);
   const saved = useSavedWords();
   const isDesktop = useMediaQuery("(min-width: 768px)");
   const [browse, setBrowse] = useState(initialBrowse);
@@ -120,9 +125,9 @@ export function A1WordList({
       <BackLink href="/practice">Practice</BackLink>
 
       <header className="space-y-1">
-        <h1 className="font-german text-title-lg">A1 word list</h1>
+        <h1 className="font-german text-title-lg">{name} word list</h1>
         <p className="text-ink-2">
-          The {rows.length.toLocaleString("en")} words and phrases you need for A1. Looking for another word?{" "}
+          The {rows.length.toLocaleString("en")} words and phrases you need for {name}{level === "a2" ? " that are new since A1" : ""}. Looking for another word?{" "}
           <Link href="/dictionary" className="text-brand-ink underline underline-offset-4 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring">
             Search the Dictionary
           </Link>
@@ -133,7 +138,7 @@ export function A1WordList({
       <div className="flex items-center gap-2 md:gap-3">
         <div className="min-w-0 flex-1">
           <Label htmlFor="a1-search" className="sr-only">
-            Search the A1 word list
+            Search the {name} word list
           </Label>
           <SearchInput
             id="a1-search"
@@ -142,7 +147,7 @@ export function A1WordList({
             value={browse.query}
             onChange={(event) => setBrowse((prev) => ({ ...prev, query: event.target.value }))}
             onClear={() => setBrowse((prev) => ({ ...prev, query: "" }))}
-            placeholder={isDesktop ? "Search the A1 list in German or English" : "Search the A1 list"}
+            placeholder={isDesktop ? `Search the ${name} list in German or English` : `Search the ${name} list`}
           />
         </div>
         <A1WordFilters
@@ -192,7 +197,7 @@ export function A1WordList({
           <div className="space-y-2 rounded-lg border border-line bg-surface p-5 md:p-6">
             {isSearching ? (
               <>
-                <p>No A1 words match &ldquo;{browse.query.trim()}&rdquo;.</p>
+                <p>No {name} words match &ldquo;{browse.query.trim()}&rdquo;.</p>
                 <div className="flex flex-wrap items-center gap-x-4">
                   {isSingleWord(browse.query.trim()) && (
                     <Link href={`/dictionary?q=${encodeURIComponent(browse.query.trim())}`} className={LINK}>
@@ -216,7 +221,7 @@ export function A1WordList({
         )}
       </div>
 
-      {openRow && <A1WordDialog row={openRow} onClose={close} />}
+      {openRow && <A1WordDialog level={level} row={openRow} onClose={close} />}
     </section>
   );
 }

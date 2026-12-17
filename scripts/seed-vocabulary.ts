@@ -20,7 +20,14 @@ if (!url || !secret) {
   process.exit(1);
 }
 
-const list = Vocabulary.parse(JSON.parse(readFileSync(join(process.cwd(), "content", "a1", "vocabulary.json"), "utf-8")));
+// VOCAB_LEVEL=a2 seeds the A2 list. Its spellings that the A1 list already has are skipped, so an A1 entry is never overwritten.
+const level = process.env.VOCAB_LEVEL === "a2" ? "a2" : "a1";
+const readList = (name: string) => Vocabulary.parse(JSON.parse(readFileSync(join(process.cwd(), "content", name, "vocabulary.json"), "utf-8")));
+const list = readList(level);
+if (level === "a2") {
+  const a1 = readList("a1");
+  for (const spelling of Object.keys(list.spellings)) if (spelling in a1.spellings) delete list.spellings[spelling];
+}
 
 function fail(step: string, message: string): never {
   process.stderr.write(`${step} failed: ${message}\n`);
@@ -49,7 +56,7 @@ async function main() {
         tags: entry.tags,
         senses: entry.senses,
         inflections: entry.inflections,
-        source: "a1-list",
+        source: `${level}-list`,
       })),
     );
     // Two spellings can find the same entry (Bekannte, bekannte); upsert each lemma and part of speech once.
@@ -75,7 +82,7 @@ async function main() {
     if (searchedError) fail("Marking spellings as searched", searchedError.message);
   }
 
-  process.stdout.write(`Seeded ${entryCount} entries for ${spellings.length} spellings from the A1 word list.\n`);
+  process.stdout.write(`Seeded ${entryCount} entries for ${spellings.length} spellings from the ${level.toUpperCase()} word list.\n`);
 }
 
 void main();

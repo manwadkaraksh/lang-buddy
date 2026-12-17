@@ -154,12 +154,12 @@ const PREVIEW_PICTURES = new Set<string>(
   (preview?.steps ?? []).flatMap((step) => [step.type === "exercise" && step.source.kind === "sign" ? step.source.picture : "", step.type === "yourTurn" ? (step.picture?.id ?? "") : ""]).filter(Boolean),
 );
 PREVIEW_PICTURES.forEach((id) => usePicture(id, previewFile, "steps"));
-const a1WordIds = new Set<string>(); // the A1 word list covers A1 lesson words only
+const levelWordIds: Record<string, Set<string>> = { a1: new Set(), a2: new Set() }; // each word list covers its own level's lesson words
 
 for (const { file, lesson } of lessons.values()) {
   const level = levelOf(lesson.id) ?? DEFAULT_LEVEL;
   const castIds = castIdsOf.get(lesson.id) ?? new Set<string>();
-  if (level === "a1") lesson.words.forEach((word) => a1WordIds.add(word.id));
+  lesson.words.forEach((word) => levelWordIds[level]?.add(word.id));
   const raw = readJson(file) as Record<string, unknown>;
   const { words, ...rest } = raw;
   // Board item ids are local to one board (checked by validateBoard), so they stay out of the course-wide id check.
@@ -333,15 +333,22 @@ for (const id of lessons.keys()) {
   if (!noteOf.has(id)) fail(notesDir, "", `lesson ${id} has no note`);
 }
 
-// The A1 word list: every lesson word is in it, ids are unique, and every word points to a real entry.
-const a1Dir = join(root, "content", "a1");
-const vocabularyFile = join(a1Dir, "vocabulary.json");
-const vocabulary = existsSync(vocabularyFile) ? parseWith(Vocabulary, vocabularyFile) : undefined;
-if (vocabulary) {
-  const listIds = new Set<string>();
+// The word lists (content/a1/vocabulary.json, content/a2/vocabulary.json): every lesson word of the level is in the list of its
+// level or an earlier one, ids are unique across the lists, and every word points to a real entry.
+const listIdsByLevel: Record<string, Set<string>> = {};
+const listIds = new Set<string>();
+for (const listLevel of ["a1", "a2"]) {
+  const levelDir = join(root, "content", listLevel);
+  const vocabularyFile = join(levelDir, "vocabulary.json");
+  const vocabulary = existsSync(vocabularyFile) ? parseWith(Vocabulary, vocabularyFile) : undefined;
+  if (!vocabulary) continue;
+  const levelName = listLevel.toUpperCase();
+  const ownIds = new Set<string>();
+  listIdsByLevel[listLevel] = ownIds;
   vocabulary.items.forEach((item, i) => {
     if (listIds.has(item.id)) fail(vocabularyFile, `items[${i}].id`, `"${item.id}" is used twice`);
     listIds.add(item.id);
+    ownIds.add(item.id);
     if (item.firstLesson && !lessons.has(item.firstLesson)) fail(vocabularyFile, `items[${i}].firstLesson`, `"${item.firstLesson}" is not a lesson`);
     if (item.kind === "word") {
       const entries = vocabulary.spellings[item.spelling!];
@@ -350,18 +357,18 @@ if (vocabulary) {
       }
     }
   });
-  for (const id of a1WordIds) {
-    if (!listIds.has(id)) fail(vocabularyFile, "items", `lesson word "${id}" is not in the A1 word list (npm run vocab)`);
+  for (const id of levelWordIds[listLevel]) {
+    if (!listIds.has(id)) fail(vocabularyFile, "items", `lesson word "${id}" is not in the ${levelName} word list (VOCAB_LEVEL=${listLevel} npm run vocab)`);
   }
 
   // The quiz's fill-the-gap questions: one per list word at most, each passing the same checks as when it was made.
-  const gapsFile = join(a1Dir, "vocabulary-gaps.json");
+  const gapsFile = join(levelDir, "vocabulary-gaps.json");
   const gaps = existsSync(gapsFile) ? parseWith(VocabularyGaps, gapsFile) : undefined;
   for (const [id, gap] of Object.entries(gaps?.gaps ?? {})) {
     const item = vocabulary.items.find((candidate) => candidate.id === id);
     const entry = item?.entry && vocabulary.spellings[item.spelling!]?.find((e) => e.lemma === item.entry!.lemma && e.partOfSpeech === item.entry!.partOfSpeech);
     if (!entry) {
-      fail(gapsFile, `gaps.${id}`, "is not a word of the A1 word list");
+      fail(gapsFile, `gaps.${id}`, `is not a word of the ${levelName} word list`);
       continue;
     }
     for (const problem of checkGap(gap, entry)) fail(gapsFile, `gaps.${id}`, problem);

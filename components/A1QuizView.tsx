@@ -15,7 +15,7 @@ import { Label } from "@/components/ui/label";
 import { Select } from "@/components/ui/select";
 import type { A1Round, A1RoundLength } from "@/lib/quiz/a1-select";
 import type { QuizQuestion } from "@/lib/quiz/types";
-import { THEME_LABELS, TYPE_LABELS, type A1Theme, type A1Type } from "@/lib/vocabulary/browse";
+import { THEME_LABELS, TYPE_LABELS, levelLabel, type A1Theme, type A1Type, type VocabularyLevel } from "@/lib/vocabulary/browse";
 
 // Joined as a plain string: twMerge (inside cn) would drop the custom text-label size when a colour follows it.
 const LABEL = "text-label uppercase text-ink-2";
@@ -29,7 +29,7 @@ type Stage =
   | { name: "summary"; results: QuizResult[]; unsavedCount: number };
 
 const FAILURE_COPY: Record<Extract<StartA1QuizResult, { ok: false }>["reason"], string> = {
-  not_ready: "The A1 quiz is not ready yet. Try again a little later.",
+  not_ready: "The word quiz is not ready yet. Try again a little later.",
   failed: "We couldn't start the quiz. Try again.",
 };
 
@@ -46,17 +46,20 @@ const recordA1: (question: QuizQuestion, correct: boolean) => Promise<{ ok: bool
  * missed ones, then new ones. Every answer shows the word, its meaning and an example; so do the results.
  */
 export function A1QuizView({
+  level,
   total,
   known,
   typeCounts,
   themeCounts,
 }: {
+  level: VocabularyLevel;
   total: number;
   /** Null before the progress table exists (migration 0030): the quiz cannot start yet. */
   known: number | null;
   typeCounts: Record<A1Type, number>;
   themeCounts: Record<A1Theme, number>;
 }) {
+  const name = levelLabel(level);
   const router = useRouter();
   const [stage, setStage] = useState<Stage>({ name: "idle", error: null });
   const [round, setRound] = useState<A1Round>({ kind: "mixed" });
@@ -66,7 +69,7 @@ export function A1QuizView({
     setStage({ name: "loading" });
     let result: StartA1QuizResult;
     try {
-      result = await startA1Quiz({ round: roundInput(round), length });
+      result = await startA1Quiz({ round: roundInput(round), length, level });
     } catch {
       result = { ok: false, reason: "failed" };
     }
@@ -80,8 +83,8 @@ export function A1QuizView({
     <PageContainer className="max-w-2xl space-y-6">
       <BackLink href="/practice">Practice</BackLink>
       <header className="space-y-2">
-        <h1 className="font-german text-title-lg">A1 vocabulary quiz</h1>
-        <p className="text-ink-2">Articles, meanings, verb forms, pronouns and phrases from the A1 word list.</p>
+        <h1 className="font-german text-title-lg">{name} vocabulary quiz</h1>
+        <p className="text-ink-2">Articles, meanings, verb forms, pronouns and phrases from the {name} word list.</p>
       </header>
 
       {stage.name === "running" && (
@@ -117,14 +120,14 @@ export function A1QuizView({
         <>
           <section aria-labelledby="a1-known" className={CARD}>
             <h2 id="a1-known" className={LABEL}>
-              Your A1 words
+              Your {name} words
             </h2>
             {known === null ? (
-              <p className="text-title">The A1 quiz is not ready yet. Try again a little later.</p>
+              <p className="text-title">The {name} quiz is not ready yet. Try again a little later.</p>
             ) : (
               <>
                 <p className="text-title">
-                  You know {known.toLocaleString("en")} of {total.toLocaleString("en")} A1 words and phrases.
+                  You know {known.toLocaleString("en")} of {total.toLocaleString("en")} {name} words and phrases.
                 </p>
                 <div aria-hidden className="h-2 overflow-hidden rounded-full bg-secondary">
                   <div className="h-full rounded-full bg-brand" style={{ width: `${Math.max(known > 0 ? 2 : 0, (known / total) * 100)}%` }} />

@@ -4,6 +4,10 @@ import { foldForSearch, normalizeForSearch } from "@/lib/words/list";
 
 // Browsing the A1 word list (Practice → A1 word list): plain functions, shared by the page and its tests.
 
+/** The levels that have a word list. */
+export type VocabularyLevel = "a1" | "a2";
+export const levelLabel = (level: VocabularyLevel) => level.toUpperCase();
+
 export type A1Type = "noun" | "verb" | "adjective" | "other" | "phrase";
 export type A1Theme = (typeof VOCABULARY_THEMES)[number];
 

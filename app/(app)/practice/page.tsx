@@ -19,7 +19,7 @@ export const metadata = { title: "Practice" };
 export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const params = await searchParams;
   const supabase = await createClient();
-  const [counts, allNotes, weak, progress, a1Known] = await Promise.all([
+  const [counts, allNotes, weak, progress, a1Known, a2Known] = await Promise.all([
     getWordCounts(supabase),
     getAllNotes(supabase),
     // Without the ranking the page just has no Focus next card.
@@ -28,7 +28,8 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
       return [];
     }),
     getLessonProgress(supabase),
-    countKnownA1(supabase),
+    countKnownA1(supabase, "a1"),
+    countKnownA1(supabase, "a2"),
   ]);
 
   // Quizzes only draw on notes for lessons the learner has finished.
@@ -49,7 +50,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
       dueCount={counts.due}
       linked={linked}
       sayLessonCount={progress.filter((row) => row.status === "completed").length}
-      a1WordCount={getA1Rows().length}
+      a1WordCount={getA1Rows("a1").length}
+      a2WordCount={getA1Rows("a2").length}
+      a2KnownCount={a2Known}
       a1KnownCount={a1Known}
       weakTopics={weak.map((entry) => ({ topic: entry.topic, insight: weakTopicInsight(entry) }))}
       availability={topicAvailability(counts, notes)}

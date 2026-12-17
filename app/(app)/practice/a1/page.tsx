@@ -10,14 +10,14 @@ export const metadata = { title: "A1 word list" };
 
 /** Practice → A1 word list: every word and phrase of the A1 level, from A to Z. Open to every learner. */
 export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
-  const rows = getA1Rows();
+  const rows = getA1Rows("a1");
   const initialBrowse = parseA1Browse(await searchParams, lettersOf(rows));
   // Without the progress table (migration 0030) the list simply has no "known" marks.
   const loaded = await loadA1Progress(await createClient()).catch(() => ({ isReady: false as const }));
   const knownIds = loaded.isReady ? [...loaded.progress.values()].filter(isKnown).map((row) => row.itemId) : null;
   return (
     <PageContainer className="flex min-h-0 flex-col">
-      <A1WordList rows={rows} initialBrowse={initialBrowse} knownIds={knownIds} />
+      <A1WordList level="a1" rows={rows} initialBrowse={initialBrowse} knownIds={knownIds} />
     </PageContainer>
   );
 }

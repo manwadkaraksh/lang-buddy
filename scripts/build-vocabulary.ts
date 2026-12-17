@@ -20,7 +20,7 @@ import { getAnthropic } from "../lib/ai/client";
 import { VOCABULARY_MODEL } from "../lib/ai/models";
 import { costMicros } from "../lib/ai/pricing";
 import {
-  PHRASE_SYSTEM_PROMPT,
+  phraseSystemPrompt,
   buildVocabularySystemPrompt,
   phraseRequestText,
   phraseSchema,
@@ -34,9 +34,11 @@ import { Vocabulary, VocabularyEntry, type VocabularyItem } from "../lib/content
 import { cleanInflections, cleanSenses, cleanTags } from "../lib/words/entry-content";
 
 const root = process.cwd();
-const courseDir = join(root, "content", "a1");
+// VOCAB_LEVEL=a2 builds the A2 list: the words of the A2 lessons that the A1 list does not already have.
+const level = process.env.VOCAB_LEVEL === "a2" ? "a2" : "a1";
+const courseDir = join(root, "content", level);
 const listFile = join(courseDir, "vocabulary.json");
-const workDir = join(root, "docs", "vocabulary");
+const workDir = level === "a1" ? join(root, "docs", "vocabulary") : join(root, "docs", "vocabulary", level);
 const draftFile = join(workDir, "draft.json");
 const batchFile = join(workDir, "batch.json");
 const reviewFile = join(workDir, "review.md");
@@ -69,7 +71,7 @@ type DraftItem = {
 const LESSON_POS: Record<string, string | undefined> = { noun: "noun", verb: "verb", adj: "adjective", adv: "adverb", number: "numeral" };
 
 // "ät" is how @ is said aloud: worth knowing, but not a Dictionary word.
-const PHRASE_IDS = new Set(["w.aet"]);
+const PHRASE_IDS = new Set(["w.aet", "w.daily", "w.patient", "w.spitzen", "w.brigadeiro"]);
 const isPhrase = (de: string) => /\s/.test(de.replace(/^sich\s+/, "")) || /[.!?]$/.test(de);
 const spellingOf = (de: string) => de.replace(/^sich\s+/, "").toLowerCase();
 const slug = (de: string) =>
@@ -86,6 +88,8 @@ function collect() {
   const course = Course.parse(readJson(join(courseDir, "course.json")));
   const items: DraftItem[] = [];
   const ids = new Set<string>();
+  // A word the A1 list already has keeps its A1 entry, so a later level only lists new words.
+  if (level !== "a1") for (const item of Vocabulary.parse(readJson(join(root, "content", "a1", "vocabulary.json"))).items) ids.add(item.id);
 
   for (const lessonId of course.modules.flatMap((module) => module.lessonIds)) {
     const lesson = readJson<{ words: LessonWord[] }>(join(courseDir, "lessons", `${lessonId}.json`));
@@ -108,7 +112,8 @@ function collect() {
     }
   }
 
-  const { words } = readJson<{ words: string[] }>(join(courseDir, "vocabulary-additions.json"));
+  const additionsFile = join(courseDir, "vocabulary-additions.json");
+  const { words } = existsSync(additionsFile) ? readJson<{ words: string[] }>(additionsFile) : { words: [] };
   for (const raw of words) {
     const match = raw.match(/^(der|die|das)\s+(.+)$/);
     const article = match?.[1] as DraftItem["article"];
@@ -164,7 +169,7 @@ async function submit(isConfirmed: boolean, isPilot: boolean) {
     phrases = phrases.slice(0, PILOT_PHRASES);
   }
 
-  const wordSystem = buildVocabularySystemPrompt();
+  const wordSystem = buildVocabularySystemPrompt(level.toUpperCase());
   const requests: Anthropic.Messages.Batches.BatchCreateParams.Request[] = [];
   const state: BatchState = { id: "", requests: {} };
 
@@ -185,7 +190,7 @@ async function submit(isConfirmed: boolean, isPilot: boolean) {
   phrases.forEach((item, index) => {
     const customId = `p-${index}`;
     state.requests[customId] = { type: "phrase", de: item.de };
-    requests.push({ custom_id: customId, params: params(PHRASE_SYSTEM_PROMPT, phraseRequestText(item.de, item.en), zodOutputFormat(phraseSchema)) });
+    requests.push({ custom_id: customId, params: params(phraseSystemPrompt(level.toUpperCase()),phraseRequestText(item.de, item.en), zodOutputFormat(phraseSchema)) });
   });
 
   // A rough estimate at batch prices (half the normal price): about 1,500 tokens in and 2,000 out per word, 300 and 500 per phrase.

@@ -7,7 +7,7 @@ import { parseA1Round, pickA1Round } from "@/lib/quiz/a1-select";
 import { gradeReview } from "@/lib/quiz/grade";
 import { A1_FORMATS, type QuizQuestion } from "@/lib/quiz/types";
 import { createClient } from "@/lib/supabase/server";
-import { a1EntryRef, getA1Sources } from "@/lib/vocabulary/list";
+import { a1EntryRef, getA1Sources, levelOfItem } from "@/lib/vocabulary/list";
 import { A1_PROGRESS_SELECT, loadA1Progress, toReviewSnapshot, type A1ProgressRow } from "@/lib/vocabulary/progress";
 import { findEntryByLemma } from "@/lib/words/dictionary";
 import type { WordEntry } from "@/lib/words/types";
@@ -44,6 +44,7 @@ export type StartA1QuizResult = { ok: true; questions: QuizQuestion[] } | { ok: 
 const startSchema = z.object({
   round: z.object({ kind: z.string().max(20), value: z.string().max(40).optional() }),
   length: z.union([z.literal(10), z.literal(20)]),
+  level: z.enum(["a1", "a2"]).default("a1"),
 });
 
 /**
@@ -63,7 +64,7 @@ export async function startA1Quiz(input: unknown): Promise<StartA1QuizResult> {
   try {
     const loaded = await loadA1Progress(supabase);
     if (!loaded.isReady) return { ok: false, reason: "not_ready" };
-    const sources = getA1Sources();
+    const sources = getA1Sources(parsed.data.level);
     const candidates = sources.map((source) => ({ id: source.item.id, type: source.type, theme: source.item.theme }));
     const ids = pickA1Round(candidates, loaded.progress, parseA1Round(parsed.data.round), parsed.data.length);
     const byId = new Map(sources.map((source) => [source.item.id, source]));
@@ -90,7 +91,8 @@ const answerSchema = z.object({
 export async function recordA1Answer(input: z.input<typeof answerSchema>): Promise<{ ok: boolean }> {
   const parsed = answerSchema.safeParse(input);
   if (!parsed.success) return { ok: false };
-  const source = getA1Sources().find((candidate) => candidate.item.id === parsed.data.itemId);
+  const level = levelOfItem(parsed.data.itemId);
+  const source = level ? getA1Sources(level).find((candidate) => candidate.item.id === parsed.data.itemId) : undefined;
   if (!source) return { ok: false };
 
   const supabase = await createClient();

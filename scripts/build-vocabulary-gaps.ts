@@ -25,9 +25,11 @@ import { checkGap } from "../lib/content/vocabulary-checks";
 import { Vocabulary, VocabularyGaps, type VocabularyEntry, type VocabularyGap, type VocabularyItem } from "../lib/content/vocabulary-schema";
 
 const root = process.cwd();
-const listFile = join(root, "content", "a1", "vocabulary.json");
-const gapsFile = join(root, "content", "a1", "vocabulary-gaps.json");
-const workDir = join(root, "docs", "vocabulary");
+// VOCAB_LEVEL=a2 writes the questions of the A2 list.
+const level = process.env.VOCAB_LEVEL === "a2" ? "a2" : "a1";
+const listFile = join(root, "content", level, "vocabulary.json");
+const gapsFile = join(root, "content", level, "vocabulary-gaps.json");
+const workDir = level === "a1" ? join(root, "docs", "vocabulary") : join(root, "docs", "vocabulary", level);
 const batchFile = join(workDir, "gaps-batch.json");
 const checkBatchFile = join(workDir, "gaps-check-batch.json");
 const reviewFile = join(workDir, "gaps-review.md");
@@ -73,7 +75,7 @@ async function submit(isConfirmed: boolean, isPilot: boolean) {
         model: VOCABULARY_MODEL,
         max_tokens: 16000,
         // The same system prompt for every request, cached for an hour, as batches can take a while.
-        system: [{ type: "text" as const, text: GAP_SYSTEM_PROMPT, cache_control: { type: "ephemeral" as const, ttl: "1h" as const } }],
+        system: [{ type: "text" as const, text: GAP_SYSTEM_PROMPT.replaceAll("A1", level.toUpperCase()), cache_control: { type: "ephemeral" as const, ttl: "1h" as const } }],
         messages: [
           {
             role: "user" as const,
@@ -187,7 +189,7 @@ async function check(isConfirmed: boolean) {
       params: {
         model: VOCABULARY_MODEL,
         max_tokens: 4000,
-        system: [{ type: "text" as const, text: GAP_CHECK_PROMPT, cache_control: { type: "ephemeral" as const, ttl: "1h" as const } }],
+        system: [{ type: "text" as const, text: GAP_CHECK_PROMPT.replaceAll("A1", level.toUpperCase()), cache_control: { type: "ephemeral" as const, ttl: "1h" as const } }],
         messages: [{ role: "user" as const, content: gapCheckRequestText({ sentence: gap.sentence, english: gap.english, options: optionsOf(gap) }) }],
         output_config: { effort: "medium" as const, format: zodOutputFormat(gapCheckSchema) },
       },

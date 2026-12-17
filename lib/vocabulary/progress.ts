@@ -2,6 +2,8 @@ import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { fetchAllRows } from "@/lib/supabase/fetch-all";
 import { isKnown, type A1Progress } from "@/lib/quiz/a1-select";
+import { getA1Rows } from "@/lib/vocabulary/list";
+import type { VocabularyLevel } from "@/lib/vocabulary/browse";
 import type { ReviewSnapshot } from "@/lib/words/snapshot";
 
 // The learner's progress on the A1 word list (a1_progress, migration 0030). snake_case stops here.
@@ -47,9 +49,12 @@ export async function loadA1Progress(supabase: SupabaseClient): Promise<A1Progre
 }
 
 /** How many list items the learner knows, or null before migration 0030 is applied (or if reading fails). */
-export async function countKnownA1(supabase: SupabaseClient): Promise<number | null> {
+export async function countKnownA1(supabase: SupabaseClient, level: VocabularyLevel = "a1"): Promise<number | null> {
   const loaded = await loadA1Progress(supabase).catch(() => ({ isReady: false as const }));
-  return loaded.isReady ? [...loaded.progress.values()].filter(isKnown).length : null;
+  if (!loaded.isReady) return null;
+  // The progress table holds every level; ids are unique across them, so a level counts only its own words.
+  const ids = new Set(getA1Rows(level).map((row) => row.id));
+  return [...loaded.progress.values()].filter((row) => ids.has(row.itemId) && isKnown(row)).length;
 }
 
 /** One row as the FSRS card the grader takes. */

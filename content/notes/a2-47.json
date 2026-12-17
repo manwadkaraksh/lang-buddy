@@ -1,0 +1,31 @@
+{
+  "key": "a2-47",
+  "lessonId": "a2-47",
+  "title": "The semi-formal email (Sie)",
+  "topic": "Phrases",
+  "tags": [
+    "Schreiben Teil 2",
+    "Sie",
+    "E-Mail",
+    "Anrede",
+    "halbformell",
+    "exam writing"
+  ],
+  "rule": "A semi-formal email to someone you say Sie to: Lieber Herr / Liebe Frau + surname, Sie, Ihnen and Ihr with capitals, Viele Grüße and your full name, about 30 to 40 words, three points.",
+  "body": "| | Informal | Semi-formal | Formal |\n| --- | --- | --- | --- |\n| Greeting | Liebe Sara, | Lieber Herr Brandt, | Sehr geehrte Frau Kowalski, |\n| You | du, dir, dein | Sie, Ihnen, Ihr | Sie, Ihnen, Ihr |\n| Sign-off | Liebe Grüße | Viele Grüße | Mit freundlichen Grüßen |\n\n- du to Sie: *Kannst du mir helfen?* → *Können Sie mir helfen?*; *deine Hilfe* → *Ihre Hilfe*.\n- *Herr* takes *-n* outside the nominative: *an Herrn Brandt*.\n- Phrases: *Leider kann ich am ... nicht ..., weil ...*, *Könnten Sie mir bitte ...?*, *Vielen Dank im Voraus*, *Ich freue mich auf Ihre Antwort.*\n- No *LG* or *HDL* to a teacher or landlord.\n\n**For the exam**\n\nSchreiben Teil 2: decide on *Sie* before the first word and never mix it with *du*. Cover all three points, 30 to 40 words, greeting with the surname, sign-off without a comma and your full name. Verb last after *weil*, *dass* and *ob*.",
+  "examples": [
+    {
+      "german": "Können Sie mir bitte die Hausaufgaben schicken?",
+      "english": "Could you please send me the homework?"
+    },
+    {
+      "german": "Vielen Dank für Ihre Einladung!",
+      "english": "Thank you for your invitation!"
+    },
+    {
+      "german": "Ich habe eine E-Mail an Herrn Brandt geschrieben.",
+      "english": "I wrote an email to Herr Brandt."
+    }
+  ],
+  "exceptions": "Not Hallo Herr Brandt, kannst du: pick Sie. Not an Herr Brandt: an Herrn Brandt. Können sie with a small s means they. Sehr geehrter is for official letters, not a weekly teacher."
+}

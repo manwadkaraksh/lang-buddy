@@ -1,0 +1,31 @@
+{
+  "key": "a2-43",
+  "lessonId": "a2-43",
+  "title": "Schreiben Teil 1: the three-point message",
+  "topic": "Phrases",
+  "tags": [
+    "Schreiben Teil 1",
+    "SMS",
+    "Nachricht",
+    "weil",
+    "denn",
+    "exam writing"
+  ],
+  "rule": "A Teil 1 message is 20 to 30 words, written to a friend with du: a greeting, one sentence for each of the three points, and a sign-off with no comma.",
+  "body": "| Part | Example |\n| --- | --- |\n| Anrede | Liebe Sara, / Lieber Ben, / Hallo Tom, |\n| Point 1 | leider kann ich morgen nicht kommen. |\n| Point 2 | Ich muss bis 20 Uhr arbeiten. |\n| Point 3 | Hast du am Freitag Zeit? |\n| Gruß | Viele Grüße / Priya |\n\n- *Liebe* + woman, *Lieber* + man; *Hallo* + name is always safe.\n- Comma after the greeting, then a small letter; no comma after the sign-off.\n- *weil* sends the verb to the end; *denn* doesn't: *..., weil ich krank bin* / *..., denn ich bin krank.*\n- Jobs: *Leider kann ich ... nicht*, *Ich komme ungefähr ... später*, *Wollen wir ...?*, *Kannst du ...?*, *Hast du Lust, ... zu ...?*, *Vielen Dank für ...!*\n- Write *Liebe Grüße*, not *LG*, in the exam.\n\n**For the exam**\n\nIn Schreiben Teil 1 tick off the three points with a pencil before you write. A message that forgets a point loses the most marks. Stay with *du*, and aim for 20 to 30 words.",
+  "examples": [
+    {
+      "german": "Leider kann ich am Samstag nicht, weil meine Mutter zu Besuch kommt.",
+      "english": "I can't on Saturday, I'm afraid, because my mother is visiting."
+    },
+    {
+      "german": "Kannst du mir bitte zehn Euro leihen?",
+      "english": "Could you lend me ten euros, please?"
+    },
+    {
+      "german": "Ich lade dich am Freitag zum Essen ein.",
+      "english": "I'm inviting you to dinner on Friday."
+    }
+  ],
+  "exceptions": "Not weil ich bin krank in writing: weil ich krank bin. Not Liebe Ben: Lieber Ben. Not Können Sie to a friend: Kannst du. In the exam write Liebe Grüße in full."
+}

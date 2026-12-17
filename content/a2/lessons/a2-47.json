@@ -1,0 +1,1286 @@
+{
+  "id": "a2-47",
+  "number": "47",
+  "module": "a2-m9",
+  "title": "Lieber Herr Brandt, not hey Jonas",
+  "goal": "Write a short semi-formal email of about 30 to 40 words to someone you call Sie, covering three points, as in Schreiben Teil 2 of the Goethe-Zertifikat A2.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya and Jonas packed for Rügen and got the weather forecast.",
+    "teaser": "An email to the teacher, and a red pen."
+  },
+  "words": [
+    {
+      "id": "w.halbformell",
+      "de": "halbformell",
+      "en": "semi-formal",
+      "pos": "adj"
+    },
+    {
+      "id": "w.anrede-formell",
+      "de": "sehr geehrte",
+      "en": "dear (formal)",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.mit-freundlichen-gruessen",
+      "de": "Mit freundlichen Grüßen",
+      "en": "Yours sincerely",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.viele-gruesse",
+      "de": "Viele Grüße",
+      "en": "best wishes",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.dienstreise",
+      "de": "Dienstreise",
+      "en": "business trip",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Dienstreisen"
+    },
+    {
+      "id": "w.hausaufgaben",
+      "de": "Hausaufgaben",
+      "en": "homework",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.vermieter",
+      "de": "Vermieter",
+      "en": "landlord",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Vermieter"
+    },
+    {
+      "id": "w.verschieben",
+      "de": "verschieben",
+      "en": "to postpone, to move",
+      "pos": "verb",
+      "thirdPerson": "verschiebt"
+    },
+    {
+      "id": "w.absagen",
+      "de": "absagen",
+      "en": "to cancel, to decline",
+      "pos": "verb",
+      "thirdPerson": "sagt ab"
+    },
+    {
+      "id": "w.antwort",
+      "de": "Antwort",
+      "en": "answer, reply",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Antworten"
+    },
+    {
+      "id": "w.im-voraus",
+      "de": "im Voraus",
+      "en": "in advance",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.duzen",
+      "de": "duzen",
+      "en": "to say du to",
+      "pos": "verb",
+      "thirdPerson": "duzt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-47.s.scene",
+      "type": "dialogue",
+      "title": "Lena checks the register",
+      "caption": "Listen first without reading. Then listen again and read along. Same three points as a text to Jonas, a completely different coat of paint.",
+      "moments": [
+        {
+          "id": "a2-47.scene.m1",
+          "scene": "office",
+          "time": "day",
+          "place": "Monday, at the office · Priya is typing an email",
+          "lines": [
+            {
+              "id": "a2-47.scene.m1.1",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Was schreibst du da?",
+              "en": "What are you writing there?"
+            },
+            {
+              "id": "a2-47.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Eine E-Mail an Herrn Brandt, meinen Deutschlehrer. Nächsten Mittwoch habe ich eine Dienstreise nach Hamburg, und da ist der Kurs.",
+              "en": "An email to Herr Brandt, my German teacher. Next Wednesday I've got a business trip to Hamburg, and that's when the class is."
+            },
+            {
+              "id": "a2-47.scene.m1.3",
+              "who": "lena",
+              "mood": "surprised",
+              "de": "Lass mal sehen. Hallo Herr Brandt, kannst du mir die Hausaufgaben schicken? Priya! Du sagst doch Sie zu ihm!",
+              "en": "Let me see. Hello Herr Brandt, can you send me the homework? Priya! You say Sie to him!"
+            },
+            {
+              "id": "a2-47.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Stimmt. Also: Können Sie mir bitte die Hausaufgaben schicken?",
+              "en": "True. So: Could you please send me the homework?"
+            },
+            {
+              "id": "a2-47.scene.m1.5",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Besser. Und Hallo Herr Brandt geht, aber Lieber Herr Brandt ist schöner.",
+              "en": "Better. And Hallo Herr Brandt is OK, but Lieber Herr Brandt is nicer."
+            },
+            {
+              "id": "a2-47.scene.m1.6",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Nicht Sehr geehrter Herr Brandt?",
+              "en": "Not Sehr geehrter Herr Brandt?"
+            },
+            {
+              "id": "a2-47.scene.m1.7",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Das ist für Frau Kowalski und das Finanzamt. Herr Brandt ist nett, aber du sagst Sie. Das ist halbformell.",
+              "en": "That's for Frau Kowalski, our property manager, and the tax office. Herr Brandt is nice, but you say Sie. That's semi-formal."
+            },
+            {
+              "id": "a2-47.scene.m1.8",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Lena hat recht. Ich habe am Anfang an meinen Vermieter HDL geschrieben. Ich dachte, das heißt Have a delightful lunch.",
+              "en": "Lena's right. At the start I wrote HDL to my landlord. I thought it meant Have a delightful lunch. It means love you."
+            },
+            {
+              "id": "a2-47.scene.m1.9",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Am Ende schreibst du Viele Grüße oder Herzliche Grüße.",
+              "en": "At the end you write Best wishes or Kind regards."
+            },
+            {
+              "id": "a2-47.scene.m1.10",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und Mit freundlichen Grüßen?",
+              "en": "And Yours sincerely?"
+            },
+            {
+              "id": "a2-47.scene.m1.11",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Geht auch. Passt aber besser zu Sehr geehrter.",
+              "en": "That works too. But it goes better with Sehr geehrter."
+            }
+          ],
+          "collects": [
+            "w.halbformell",
+            "w.dienstreise",
+            "w.hausaufgaben",
+            "w.vermieter",
+            "w.viele-gruesse",
+            "w.mit-freundlichen-gruessen"
+          ]
+        },
+        {
+          "id": "a2-47.scene.m2",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "Tuesday evening · Herr Brandt's reply arrives",
+          "lines": [
+            {
+              "id": "a2-47.scene.m2.1",
+              "who": "priya",
+              "mood": "happy",
+              "stage": "(reading the email)",
+              "de": "Er schreibt: Liebe Frau Nair, vielen Dank für Ihre Nachricht. Gute Reise nach Hamburg! Die Hausaufgaben schicke ich Ihnen am Donnerstag.",
+              "en": "He writes: Dear Ms Nair, thank you for your message. Have a good trip to Hamburg! I'll send you the homework on Thursday."
+            }
+          ],
+          "collects": ["w.antwort"]
+        }
+      ]
+    },
+    {
+      "id": "a2-47.s.hoeren",
+      "type": "exercise",
+      "title": "du or Sie?",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Who is speaking to whom? Choose a, b or c. A tip: register shows in three places: the greeting, the pronoun (Sie or du) and the closing. Any one of them gives you the answer.",
+      "source": {
+        "kind": "listen",
+        "place": "Three messages",
+        "lines": [
+          {
+            "id": "a2-47.hoeren.1",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Lieber Herr Brandt, nächsten Mittwoch habe ich eine Dienstreise. Können Sie mir bitte die Hausaufgaben schicken?",
+            "en": "Dear Herr Brandt, next Wednesday I have a business trip. Could you please send me the homework?"
+          },
+          {
+            "id": "a2-47.hoeren.2",
+            "who": "narrator",
+            "de": "Sehr geehrte Frau Nair, vielen Dank für Ihre Bestellung. Ihr Paket wird morgen geliefert.",
+            "en": "Dear Ms Nair, thank you for your order. Your parcel will be delivered tomorrow."
+          },
+          {
+            "id": "a2-47.hoeren.3",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Guten Tag, ich bin Priya aus dem zweiten Stock. Ich wollte mich kurz vorstellen. Wenn Sie etwas brauchen, klingeln Sie gern!",
+            "en": "Hello, I'm Priya from the second floor. I wanted to introduce myself briefly. If you need anything, do ring the bell!"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-47.hoeren.q1",
+          "q": "Message 1: who is speaking to whom?",
+          "options": [
+            "Priya to Jonas",
+            "Priya to Herr Brandt",
+            "Priya to an official"
+          ],
+          "answer": 1,
+          "why": "Lieber Herr Brandt ... Können Sie."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-47.hoeren.q2",
+          "q": "Message 2 comes from:",
+          "options": ["a friend", "a teacher", "a company"],
+          "answer": 2,
+          "why": "Sehr geehrte Frau Nair, Ihre Bestellung: a company."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-47.hoeren.q3",
+          "q": "Message 3 is addressed to:",
+          "options": [
+            "a colleague she knows well",
+            "a new neighbour",
+            "her mother"
+          ],
+          "answer": 1,
+          "why": "Guten Tag, ich bin Priya aus dem zweiten Stock: a new neighbour."
+        }
+      ]
+    },
+    {
+      "id": "a2-47.s.registers",
+      "type": "explore",
+      "title": "Three registers",
+      "intro": "Teil 2: an email of about 30 to 40 words to someone you say Sie to, with three points. The middle column is your Teil 2 home. Decide the register before you write the first word.",
+      "body": {
+        "widget": "table",
+        "columns": ["", "Informal (Teil 1)", "Semi-formal (Teil 2)", "Formal"],
+        "deColumns": [1, 2, 3],
+        "rows": [
+          [
+            "Who",
+            "friends, family",
+            "teacher, boss, landlord you know",
+            "authorities, companies, strangers"
+          ],
+          [
+            "Greeting",
+            "Hallo Ben, / Liebe Sara,",
+            "Lieber Herr Brandt, / Liebe Frau Roth,",
+            "Sehr geehrte Frau Kowalski, / Sehr geehrte Damen und Herren,"
+          ],
+          [
+            "You",
+            "du, dich, dir, dein",
+            "Sie, Sie, Ihnen, Ihr",
+            "Sie, Sie, Ihnen, Ihr"
+          ],
+          [
+            "Sign-off",
+            "Liebe Grüße / Bis bald",
+            "Viele Grüße / Herzliche Grüße",
+            "Mit freundlichen Grüßen"
+          ],
+          ["Name", "first name", "first name and surname", "full name"]
+        ]
+      },
+      "fact": "The greeting uses the surname with Herr or Frau. Sie, Ihnen, Ihr are always capitalised: that's how you tell you (Sie) from they (sie)."
+    },
+    {
+      "id": "a2-47.s.convert",
+      "type": "explore",
+      "title": "du into Sie",
+      "intro": "Every du-word has a partner. If you change one, change them all. Read your email once only looking for these words.",
+      "body": {
+        "widget": "table",
+        "columns": ["du version", "Sie version"],
+        "deColumns": [0, 1],
+        "rows": [
+          ["Kannst du mir helfen?", "Können Sie mir helfen?"],
+          ["Hast du Zeit?", "Haben Sie Zeit?"],
+          ["Ich schreibe dir, weil ...", "Ich schreibe Ihnen, weil ..."],
+          ["Ich frage dich, ob ...", "Ich frage Sie, ob ..."],
+          ["Danke für deine Hilfe.", "Danke für Ihre Hilfe."],
+          ["Wie geht es dir?", "Wie geht es Ihnen?"],
+          ["Ruf mich an!", "Rufen Sie mich bitte an."],
+          [
+            "Schick mir bitte die Datei.",
+            "Könnten Sie mir bitte die Datei schicken?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a2-47.s.bank",
+      "type": "explore",
+      "title": "Phrase bank for Teil 2",
+      "intro": "Learn two phrases per job.",
+      "body": {
+        "widget": "table",
+        "columns": ["Job", "Phrases"],
+        "deColumns": [1],
+        "rows": [
+          [
+            "Opening",
+            "Ich schreibe Ihnen, weil ... / Vielen Dank für Ihre E-Mail."
+          ],
+          [
+            "Declining, apologising",
+            "Leider kann ich am ... nicht ... / Es tut mir leid, aber ... / Ich muss leider absagen."
+          ],
+          [
+            "Asking for information",
+            "Ich möchte Sie fragen, ob ... / Können Sie mir bitte sagen, wann ...?"
+          ],
+          [
+            "Polite requests",
+            "Könnten Sie mir bitte ... schicken? / Wäre es möglich, ...?"
+          ],
+          [
+            "Changing an appointment",
+            "Können wir den Termin verschieben? / Hätten Sie am ... Zeit?"
+          ],
+          ["Thanking", "Vielen Dank für Ihre Einladung / Ihre Hilfe."],
+          ["Offering", "Ich kann gern ... mitbringen. / Soll ich ...?"],
+          [
+            "Closing",
+            "Ich freue mich auf Ihre Antwort. / Vielen Dank im Voraus."
+          ]
+        ]
+      },
+      "fact": "The Teil 2 checklist: three points ticked on the task sheet; greeting with surname and a comma; small letter after it; every you is Sie, Ihnen, Ihr; verbs match; verb last after weil, dass, ob; sign-off without a comma and your full name; about 30 to 40 words."
+    },
+    {
+      "id": "a2-47.s.model",
+      "type": "explore",
+      "title": "Priya's final email",
+      "intro": "About 38 words. Three points: absence, request, return.",
+      "body": {
+        "widget": "table",
+        "columns": ["Part", "Text"],
+        "deColumns": [1],
+        "rows": [
+          ["Greeting", "Lieber Herr Brandt,"],
+          [
+            "Point 1 and reason",
+            "leider kann ich nächsten Mittwoch nicht zum Kurs kommen, weil ich eine Dienstreise nach Hamburg habe."
+          ],
+          [
+            "Point 2: request",
+            "Können Sie mir bitte die Hausaufgaben schicken?"
+          ],
+          ["Point 3: return", "In der Woche danach bin ich wieder da."],
+          ["Sign-off", "Viele Grüße / Priya Nair"]
+        ]
+      }
+    },
+    {
+      "id": "a2-47.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Hallo Herr Brandt, kannst du ...",
+      "goal": "A semi-formal email without a mix of du and Sie.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-47.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Hallo Herr Brandt, kannst du ...",
+                "at": [30, 40],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-47.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Lieber Herr Brandt, können Sie ...",
+                "at": [30, 100],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "a",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "decide on Sie first",
+                "at": [30, 138],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-47.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "eine E-Mail an Herrn Brandt",
+                "at": [30, 200],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "Herr + n outside the nominative",
+                "at": [30, 238],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-47.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Danke für Ihre Hilfe.",
+                "at": [30, 295],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "capital I",
+                "at": [30, 333],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-47.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Viele Grüße",
+                "at": [30, 365],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-47.think.1",
+          "ask": "What's wrong with Hallo Herr Brandt, kannst du ...?",
+          "answer": "It mixes du and Sie. A mix is the most common Teil 2 slip. Decide on Sie before you write a single word: Lieber Herr Brandt, können Sie ...",
+          "why": "Read the task: teacher, landlord, boss or someone you don't know well means Sie."
+        },
+        {
+          "kind": "try",
+          "id": "a2-47.think.2",
+          "prompt": "Change into Sie: Kannst du mir deine Telefonnummer geben?",
+          "options": [
+            "Können Sie mir Ihre Telefonnummer geben?",
+            "Kannst Sie mir Ihre Telefonnummer geben?",
+            "Können Sie mir deine Telefonnummer geben?"
+          ],
+          "answer": 0,
+          "explain": "Both the verb and the possessive change.",
+          "whyNot": [
+            "",
+            "The verb must change too.",
+            "The possessive must change too."
+          ],
+          "build": "**Können Sie** mir **Ihre** Telefonnummer geben?"
+        },
+        {
+          "kind": "try",
+          "id": "a2-47.think.3",
+          "prompt": "I wrote an email to Herr Brandt:",
+          "options": ["an Herrn Brandt", "an Herr Brandt", "an Herren Brandt"],
+          "answer": 0,
+          "explain": "Herr takes -n outside the nominative. In the greeting it's still Herr, because a greeting is nominative.",
+          "whyNot": ["", "The -n is missing.", "Not a form."]
+        },
+        {
+          "kind": "try",
+          "id": "a2-47.think.4",
+          "prompt": "Best sign-off for a semi-formal email:",
+          "options": ["Viele Grüße", "LG", "Bis gleich, Süße"],
+          "answer": 0,
+          "explain": "Viele Grüße or Herzliche Grüße.",
+          "whyNot": [
+            "",
+            "LG is for friends' texts.",
+            "Only for someone very close."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-47.think.5",
+          "prompt": "Can they help me? (not you!)",
+          "options": [
+            "Können sie mir helfen?",
+            "Können Sie mir helfen?",
+            "Kannst sie mir helfen?"
+          ],
+          "answer": 0,
+          "explain": "A small s means they. A capital S would mean you.",
+          "whyNot": [
+            "",
+            "That means: Can you help me?",
+            "The verb doesn't match."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-47.think.6",
+          "ask": "One email to learn by heart?",
+          "answer": "Liebe Frau ..., leider kann ich am ... nicht ..., weil ... Können Sie mir bitte ...? Vielen Dank! Viele Grüße, ...",
+          "why": "It works for most Teil 2 tasks."
+        }
+      ],
+      "finish": {
+        "de": "Lieber Herr Brandt, können Sie mir bitte die Hausaufgaben schicken?",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-47.s.practice",
+      "type": "practice",
+      "title": "du and Sie",
+      "rule": "Decide on Sie first. Greeting with Herr or Frau and the surname. Sie, Ihnen, Ihr are capitalised. Herr takes -n outside the nominative. Viele Grüße, never LG.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-47.prac.q1",
+          "q": "Best greeting for your teacher Herr Krause:",
+          "options": [
+            "Lieber Krause,",
+            "Lieber Herr Krause,",
+            "Liebe Herr Krause,"
+          ],
+          "answer": 1,
+          "why": "Surname with Herr, and Lieber for a man.",
+          "whyNot": [
+            "Without Herr it sounds rude.",
+            "",
+            "Liebe is the female ending."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.prac.q2",
+          "q": "Change into the Sie form: Kannst du mir deine Telefonnummer geben?",
+          "accept": ["Können Sie mir Ihre Telefonnummer geben?"],
+          "why": "Both the verb and the possessive change."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.prac.q3",
+          "q": "Ich schreibe ___, weil ich eine Frage habe. (to Frau Roth)",
+          "accept": ["Ihnen", "Ich schreibe Ihnen, weil ich eine Frage habe."],
+          "why": "schreiben + dative: dir becomes Ihnen."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.prac.q4",
+          "q": "Correct the mistake: Ich habe eine E-Mail an Herr Brandt geschrieben.",
+          "accept": ["Ich habe eine E-Mail an Herrn Brandt geschrieben."],
+          "why": "Herr takes -n outside the nominative."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-47.prac.q5",
+          "q": "Best sign-off for a semi-formal email:",
+          "options": ["LG", "Viele Grüße", "Bis gleich, Süße"],
+          "answer": 1,
+          "why": "Viele Grüße.",
+          "whyNot": ["For friends' texts.", "", "For someone very close."]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.prac.q6",
+          "q": "Indirect question: Wann beginnt der Kurs? Können Sie mir sagen, ...",
+          "accept": ["Können Sie mir sagen, wann der Kurs beginnt?"],
+          "why": "In the indirect question the verb goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.prac.q7",
+          "q": "In German (formal): Thank you for your help. I'm looking forward to your reply.",
+          "accept": [
+            "Vielen Dank für Ihre Hilfe. Ich freue mich auf Ihre Antwort."
+          ],
+          "why": "sich freuen auf, because the answer is in the future."
+        }
+      ]
+    },
+    {
+      "id": "a2-47.s.cards",
+      "type": "flipCards",
+      "title": "Semi-formal emails",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-47.card.1",
+          "de": "Vielen Dank für Ihre Nachricht. Ich schreibe Ihnen, weil ...",
+          "back": "Start."
+        },
+        {
+          "id": "a2-47.card.2",
+          "de": "Leider kann ich am ... nicht kommen, weil ...",
+          "back": "Can't come.",
+          "wordId": "w.absagen"
+        },
+        {
+          "id": "a2-47.card.3",
+          "de": "Können Sie mir bitte ...? Könnten Sie ...?",
+          "back": "Ask."
+        },
+        {
+          "id": "a2-47.card.4",
+          "de": "Wäre es möglich, ...? Passt Ihnen ...?",
+          "back": "Suggest.",
+          "wordId": "w.verschieben"
+        },
+        {
+          "id": "a2-47.card.5",
+          "de": "Vielen Dank im Voraus!",
+          "back": "Thank.",
+          "wordId": "w.im-voraus"
+        },
+        {
+          "id": "a2-47.card.6",
+          "de": "Viele Grüße / Herzliche Grüße, Priya Nair",
+          "back": "Close.",
+          "wordId": "w.viele-gruesse"
+        }
+      ]
+    },
+    {
+      "id": "a2-47.s.lesen",
+      "type": "exercise",
+      "title": "The reply",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "Herr Brandt replies to Priya. Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "email",
+          "from": "Thomas Brandt",
+          "to": "Priya Nair",
+          "subject": "Hausaufgaben",
+          "subjectEn": "Homework",
+          "greeting": {
+            "id": "a2-47.mail.greeting",
+            "de": "Liebe Frau Nair,",
+            "en": "Dear Ms Nair,"
+          },
+          "body": [
+            {
+              "id": "a2-47.mail.1",
+              "de": "vielen Dank für Ihre Nachricht. Gute Reise nach Hamburg! Die Hausaufgaben finden Sie im Kursbuch auf Seite 84, Übungen 3 bis 5.",
+              "en": "thank you for your message. Have a good trip to Hamburg! You'll find the homework in the course book on page 84, exercises 3 to 5."
+            },
+            {
+              "id": "a2-47.mail.2",
+              "de": "Am Mittwoch wiederholen wir die Passivformen, bitte lesen Sie dazu das Kapitel 12. Wenn Sie Fragen haben, schreiben Sie mir gern. Am Montag sehen wir uns dann wieder.",
+              "en": "On Wednesday we'll revise the passive forms, please read chapter 12 for that. If you have questions, do write to me. We'll see each other again on Monday."
+            }
+          ],
+          "closing": {
+            "id": "a2-47.mail.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Thomas Brandt"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-47.lesen.q1",
+          "q": "Wo findet Priya die Hausaufgaben?",
+          "options": ["online", "im Kursbuch", "bei Carlos"],
+          "answer": 1,
+          "why": "im Kursbuch auf Seite 84."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-47.lesen.q2",
+          "q": "Was macht der Kurs am Mittwoch?",
+          "options": ["einen Test", "eine Wiederholung", "einen Ausflug"],
+          "answer": 1,
+          "why": "Am Mittwoch wiederholen wir die Passivformen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-47.lesen.q3",
+          "q": "Wann ist der nächste Kurs für Priya?",
+          "options": ["Mittwoch", "Freitag", "Montag"],
+          "answer": 2,
+          "why": "Am Montag sehen wir uns dann wieder."
+        }
+      ]
+    },
+    {
+      "id": "a2-47.s.schreiben-a",
+      "type": "yourTurn",
+      "title": "Task A: the plants",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Your neighbour Frau Schulz watered your plants while you were away. Thank her, tell her about your holiday, invite her for coffee (30 to 40 words).",
+      "points": [
+        "Thank her.",
+        "Tell her about your holiday.",
+        "Invite her for coffee."
+      ],
+      "words": [
+        "Liebe Frau Schulz,",
+        "vielen Dank, dass Sie ... gegossen haben",
+        "Möchten Sie am Sonntag zum Kaffee kommen?",
+        "Herzliche Grüße"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Frau Schulz",
+          "subject": "Vielen Dank",
+          "subjectEn": "Many thanks",
+          "greeting": {
+            "id": "a2-47.ma.greeting",
+            "de": "Liebe Frau Schulz,",
+            "en": "Dear Frau Schulz,"
+          },
+          "body": [
+            {
+              "id": "a2-47.ma.1",
+              "de": "vielen Dank, dass Sie unsere Pflanzen gegossen haben! Rügen war wunderschön, aber das Wetter war sehr wechselhaft.",
+              "en": "thank you for watering our plants! Rügen was beautiful, but the weather was very changeable."
+            },
+            {
+              "id": "a2-47.ma.2",
+              "de": "Möchten Sie am Sonntag zum Kaffee kommen? Ich bringe Kuchen aus Binz mit.",
+              "en": "Would you like to come for coffee on Sunday? I'll bring cake from Binz."
+            }
+          ],
+          "closing": {
+            "id": "a2-47.ma.closing",
+            "de": "Herzliche Grüße",
+            "en": "Kind regards"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "Sie, Ihnen, Ihr: capital letters throughout. Three points, three sentences."
+    },
+    {
+      "id": "a2-47.s.schreiben-b",
+      "type": "yourTurn",
+      "title": "Task B: the tournament",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Frau Bauer, the chairwoman of your badminton club (you say Sie), organised a tournament. You can't come. Apologise, give a reason, ask about the next date (30 to 40 words).",
+      "points": ["Apologise.", "Give a reason.", "Ask about the next date."],
+      "words": [
+        "Liebe Frau Bauer,",
+        "leider kann ich am Samstag nicht kommen, weil ...",
+        "Wann ist das nächste Turnier?",
+        "Viele Grüße"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Frau Bauer",
+          "subject": "Das Turnier am Samstag",
+          "subjectEn": "The tournament on Saturday",
+          "greeting": {
+            "id": "a2-47.mb.greeting",
+            "de": "Liebe Frau Bauer,",
+            "en": "Dear Frau Bauer,"
+          },
+          "body": [
+            {
+              "id": "a2-47.mb.1",
+              "de": "leider kann ich am Samstag nicht zum Turnier kommen, weil ich eine Dienstreise habe. Das tut mir sehr leid!",
+              "en": "I can't come to the tournament on Saturday, I'm afraid, because I have a business trip. I'm very sorry!"
+            },
+            {
+              "id": "a2-47.mb.2",
+              "de": "Wann ist das nächste Turnier? Ich bin dann bestimmt dabei.",
+              "en": "When is the next tournament? I'll definitely be there then."
+            }
+          ],
+          "closing": {
+            "id": "a2-47.mb.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "weil sends the verb to the end: weil ich eine Dienstreise habe."
+    },
+    {
+      "id": "a2-47.s.schreiben-c",
+      "type": "yourTurn",
+      "title": "Task C: the coffee machine",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Your colleague Herr Wagner (new, you say Sie) asked for help with the coffee machine. Explain where the instructions are, offer to show him, suggest a time (30 to 40 words).",
+      "points": [
+        "Say where the instructions are.",
+        "Offer to show him.",
+        "Suggest a time."
+      ],
+      "words": [
+        "Lieber Herr Wagner,",
+        "die Anleitung liegt in der Küche",
+        "Ich kann Ihnen die Maschine gern zeigen.",
+        "Passt Ihnen morgen um 10 Uhr?"
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Herr Wagner",
+          "subject": "Die Kaffeemaschine",
+          "subjectEn": "The coffee machine",
+          "greeting": {
+            "id": "a2-47.mc.greeting",
+            "de": "Lieber Herr Wagner,",
+            "en": "Dear Herr Wagner,"
+          },
+          "body": [
+            {
+              "id": "a2-47.mc.1",
+              "de": "die Anleitung für die Kaffeemaschine liegt in der Küche, in der Schublade links. Ich kann Ihnen die Maschine aber auch gern zeigen.",
+              "en": "the instructions for the coffee machine are in the kitchen, in the drawer on the left. But I'm also happy to show you the machine."
+            },
+            {
+              "id": "a2-47.mc.2",
+              "de": "Passt Ihnen morgen um 10 Uhr?",
+              "en": "Does tomorrow at 10 suit you?"
+            }
+          ],
+          "closing": {
+            "id": "a2-47.mc.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "Ihnen takes the dative: Ich zeige Ihnen die Maschine."
+    },
+    {
+      "id": "a2-47.s.sprechen",
+      "type": "yourTurn",
+      "title": "Register switch",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Answer the cards Wohnort? Beruf? Hobby? Sprachen? formally with an examiner (Sie), then informally with a partner (du).",
+      "points": ["Wohnort?", "Beruf?", "Hobby?", "Sprachen?"],
+      "words": [
+        "Wo wohnen Sie? Ich wohne in ...",
+        "Was sind Sie von Beruf?",
+        "Was machen Sie in Ihrer Freizeit?",
+        "Welche Sprachen sprechen Sie?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich wohne in Berlin, in einer Wohngemeinschaft mit meinem Mitbewohner Jonas.",
+            "en": "I live in Berlin, in a flat share with my flatmate Jonas."
+          },
+          {
+            "de": "Ich bin Softwaretesterin. Ich arbeite bei einer Firma in Mitte.",
+            "en": "I'm a software tester. I work at a company in Mitte."
+          },
+          {
+            "de": "In meiner Freizeit spiele ich Badminton und koche gern.",
+            "en": "In my free time I play badminton and like cooking."
+          },
+          {
+            "de": "Ich spreche Englisch, Tamil und Hindi, und ich lerne Deutsch.",
+            "en": "I speak English, Tamil and Hindi, and I'm learning German."
+          }
+        ]
+      },
+      "tip": "Offer the du with Wollen wir uns duzen? Usually the older or more senior person offers."
+    },
+    {
+      "id": "a2-47.s.bild",
+      "type": "yourTurn",
+      "title": "The email check",
+      "skill": "bild",
+      "task": "Describe the photo of a desk with a laptop. Then correct Priya's email: Hallo Herr Brandt, kannst du mir bitte die Hausaufgaben schicken? LG Priya.",
+      "points": [
+        "What can you see on the desk?",
+        "Which three things are wrong in the email?",
+        "Write the corrected email in Sie."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Der Fehler ist ...",
+        "Lieber Herr Brandt, ...",
+        "Viele Grüße"
+      ],
+      "picture": {
+        "id": "laptop-desk",
+        "spots": [
+          {
+            "id": "ld-laptop",
+            "x": 62,
+            "y": 52,
+            "article": "der",
+            "de": "Laptop",
+            "en": "the laptop"
+          },
+          {
+            "id": "ld-tisch",
+            "x": 78,
+            "y": 76,
+            "article": "der",
+            "de": "Tisch",
+            "en": "the desk"
+          },
+          {
+            "id": "ld-pflanze",
+            "x": 38,
+            "y": 45,
+            "article": "die",
+            "de": "Pflanze",
+            "en": "the plant"
+          },
+          {
+            "id": "ld-vorhang",
+            "x": 55,
+            "y": 20,
+            "article": "der",
+            "de": "Vorhang",
+            "en": "the curtain"
+          },
+          {
+            "id": "ld-lampe",
+            "x": 66,
+            "y": 12,
+            "article": "die",
+            "de": "Lampe",
+            "en": "the lamp"
+          },
+          {
+            "id": "ld-bildschirm",
+            "x": 90,
+            "y": 25,
+            "article": "der",
+            "de": "Bildschirm",
+            "en": "the monitor"
+          },
+          {
+            "id": "ld-fenster",
+            "x": 15,
+            "y": 15,
+            "article": "das",
+            "de": "Fenster",
+            "en": "the window"
+          },
+          {
+            "id": "ld-tastatur",
+            "x": 54,
+            "y": 66,
+            "article": "die",
+            "de": "Tastatur",
+            "en": "the keyboard"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen Schreibtisch am Fenster. Auf dem Tisch steht ein offener Laptop.",
+            "en": "In the picture you can see a desk by the window. An open laptop stands on the desk."
+          },
+          {
+            "de": "Links steht eine kleine Pflanze, und hinten rechts sieht man eine Lampe und einen großen Bildschirm.",
+            "en": "On the left there's a small plant, and at the back on the right you can see a lamp and a big monitor."
+          },
+          {
+            "de": "Priya schreibt hier eine E-Mail an Herrn Brandt. Drei Fehler: Hallo statt Lieber, kannst du statt Können Sie, LG statt Viele Grüße.",
+            "en": "Priya writes an email to Herr Brandt here. Three mistakes: Hallo instead of Lieber, kannst du instead of Können Sie, LG instead of Viele Grüße."
+          },
+          {
+            "de": "Richtig ist: Lieber Herr Brandt, können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Priya Nair.",
+            "en": "Correct is: Lieber Herr Brandt, können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Priya Nair."
+          }
+        ]
+      },
+      "tip": "Decide on Sie before the first word. Capital S in Sie, Ihnen, Ihr. No LG to a teacher."
+    },
+    {
+      "id": "a2-47.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-47.mistake.1",
+          "when": "The office",
+          "setup": "Priya's first draft to her teacher.",
+          "said": {
+            "id": "a2-47.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Hallo Herr Brandt, kannst du mir die Hausaufgaben schicken?",
+            "en": "Hello Herr Brandt, can you send me the homework?"
+          },
+          "reply": {
+            "id": "a2-47.mistake.1.reply",
+            "who": "lena",
+            "mood": "surprised",
+            "de": "Du sagst doch Sie zu ihm! Können Sie mir bitte die Hausaufgaben schicken?",
+            "en": "You say Sie to him! Können Sie mir bitte die Hausaufgaben schicken?"
+          },
+          "fix": "Decide on Sie before you write the first word. Never mix du and Sie."
+        },
+        {
+          "id": "a2-47.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos writes about an email to the teacher.",
+          "said": {
+            "id": "a2-47.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Ich habe eine E-Mail an Herr Brandt geschrieben.",
+            "en": "I wrote an email to Herr Brandt."
+          },
+          "reply": {
+            "id": "a2-47.mistake.2.reply",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "An Herrn Brandt, mit n. Nur in der Anrede bleibt es Herr.",
+            "en": "An Herrn Brandt, with an n. Only in the greeting does it stay Herr."
+          },
+          "fix": "Herr takes -n in the accusative and dative. In the greeting it's still Lieber Herr Brandt."
+        },
+        {
+          "id": "a2-47.mistake.3",
+          "when": "The office",
+          "setup": "Maya remembers her first email to her landlord.",
+          "said": {
+            "id": "a2-47.mistake.3.said",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Danke für die Reparatur! HDL, Maya",
+            "en": "Thanks for the repair! HDL, Maya"
+          },
+          "reply": {
+            "id": "a2-47.mistake.3.reply",
+            "who": "lena",
+            "mood": "happy",
+            "de": "HDL heißt Hab dich lieb. Für den Vermieter: Viele Grüße.",
+            "en": "HDL means Hab dich lieb. For the landlord: Viele Grüße."
+          },
+          "fix": "No abbreviations: LG, VG and HDL belong in texts to friends, never to a landlord."
+        }
+      ]
+    },
+    {
+      "id": "a2-47.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Since the spelling reform was revised in 2006, you're allowed to capitalise the informal du in letters and emails if you like: Lieber Ben, ich danke Dir für Deine Hilfe. It's optional, and many people use it as a little sign of warmth in personal letters. The formal Sie, Ihnen, Ihr, on the other hand, must always be capitalised."
+    },
+    {
+      "id": "a2-47.s.quiz",
+      "type": "quiz",
+      "title": "Check your register",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-47.q1",
+          "q": "Best greeting for an email to your teacher Herr Krause:",
+          "options": [
+            "Lieber Krause,",
+            "Lieber Herr Krause,",
+            "Liebe Herr Krause,"
+          ],
+          "answer": 1,
+          "why": "Lieber Herr Krause,",
+          "explain": "Surname with Herr, and Lieber for a man.",
+          "whyNot": [
+            "Dropping Herr sounds rude.",
+            "",
+            "Liebe is the female ending."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.q2",
+          "q": "Change into the Sie form: Kannst du mir deine Telefonnummer geben?",
+          "accept": ["Können Sie mir Ihre Telefonnummer geben?"],
+          "why": "Können Sie mir Ihre Telefonnummer geben?",
+          "explain": "Both the verb (können) and the possessive (Ihre) must change."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.q3",
+          "q": "Ich schreibe ___, weil ich eine Frage habe. (to Frau Roth)",
+          "accept": ["Ihnen", "Ich schreibe Ihnen, weil ich eine Frage habe."],
+          "why": "Ihnen",
+          "explain": "schreiben + dative person: dir becomes Ihnen."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.q4",
+          "q": "Correct the mistake: Ich habe eine E-Mail an Herr Brandt geschrieben.",
+          "accept": ["Ich habe eine E-Mail an Herrn Brandt geschrieben."],
+          "why": "Herrn Brandt",
+          "explain": "Herr takes -n outside the nominative."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-47.q5",
+          "q": "Best sign-off for a semi-formal email:",
+          "options": ["LG", "Viele Grüße", "Bis gleich, Süße"],
+          "answer": 1,
+          "why": "Viele Grüße",
+          "explain": "LG is for friends' texts, the third is for someone you're very close to.",
+          "whyNot": ["", "", ""]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.q6",
+          "q": "Indirect question: Wann beginnt der Kurs? Können Sie mir sagen, ...",
+          "accept": ["Können Sie mir sagen, wann der Kurs beginnt?"],
+          "why": "Können Sie mir sagen, wann der Kurs beginnt?",
+          "explain": "In the indirect question the verb goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-47.q7",
+          "q": "In German (formal): Thank you for your help. I'm looking forward to your reply.",
+          "accept": [
+            "Vielen Dank für Ihre Hilfe. Ich freue mich auf Ihre Antwort."
+          ],
+          "why": "Vielen Dank für Ihre Hilfe. Ich freue mich auf Ihre Antwort.",
+          "explain": "sich freuen auf, because the answer is in the future."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-47.q8",
+          "q": "Your boss Frau Weber: you're ill, can't come, ask to move the meeting, say when you'll be back. Which email is right?",
+          "options": [
+            "Liebe Frau Weber, leider kann ich heute nicht ins Büro kommen, weil ich krank bin. Können wir das Meeting auf Donnerstag verschieben? Ich bin wahrscheinlich am Mittwoch wieder da. Viele Grüße, Priya Nair",
+            "Hallo Frau Weber, ich bin krank. Kannst du das Meeting verschieben? LG, Priya",
+            "Liebe Frau Weber, ich kann nicht kommen, weil ich bin krank. Können Sie das Meeting verschieben? Viele Grüße, Priya Nair"
+          ],
+          "answer": 0,
+          "why": "Three points, Sie throughout, verb at the end after weil.",
+          "explain": "Check every you form and the verb at the end after weil.",
+          "whyNot": [
+            "",
+            "It mixes du and Sie, and uses LG.",
+            "weil ich bin krank: the verb must be at the end, and the point about the return is missing."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn one email by heart and adapt it: Liebe Frau ..., leider kann ich am ... nicht ..., weil ... Können Sie mir bitte ...? Vielen Dank! Viele Grüße, ... It works for most Teil 2 tasks.",
+      "revisit": "a2-47.s.registers"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 5? Learn the register table, middle column. Missed 2, 3 or 7? Drill the du to Sie table until it's automatic. Missed 4? Remember Herrn after prepositions. Missed 6? Revise Lesson 16, indirect questions.",
+      "revisit": "a2-47.s.convert"
+    },
+    {
+      "min": 7,
+      "text": "Teil 2 is under control. Practise two more tasks against the clock with the checklist."
+    }
+  ],
+  "task": {
+    "text": "Write one real semi-formal email in German this week: to your German teacher, a club, a landlord, or a local business, asking a question or changing an appointment. Run it through the eight-point checklist before you press send.",
+    "checklist": [
+      "Sie decided before the first word",
+      "Three points covered",
+      "Greeting with Herr or Frau and the surname",
+      "Sign-off with Viele Grüße and my full name"
+    ]
+  }
+}

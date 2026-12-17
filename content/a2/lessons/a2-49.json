@@ -1,0 +1,1180 @@
+{
+  "id": "a2-49",
+  "number": "49",
+  "module": "a2-m9",
+  "title": "Friday, half past eight, dal",
+  "goal": "Plan something with another person: suggest, accept, say no with a reason and offer an alternative, as in Sprechen Teil 3 of the Goethe-Zertifikat A2.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya sent a postcard from Rügen and told the story of the trip.",
+    "teaser": "A party, and a plan for the whole kitchen."
+  },
+  "words": [
+    {
+      "id": "w.vorschlagen",
+      "de": "vorschlagen",
+      "en": "to suggest",
+      "pos": "verb",
+      "thirdPerson": "schlägt vor"
+    },
+    {
+      "id": "w.passen",
+      "de": "passen",
+      "en": "to suit, to fit",
+      "pos": "verb",
+      "thirdPerson": "passt"
+    },
+    {
+      "id": "w.abgemacht",
+      "de": "Abgemacht!",
+      "en": "agreed, it's a deal",
+      "pos": "adj"
+    },
+    {
+      "id": "w.einverstanden",
+      "de": "einverstanden",
+      "en": "agreed",
+      "pos": "adj"
+    },
+    {
+      "id": "w.termin",
+      "de": "Termin",
+      "en": "appointment",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Termine"
+    },
+    {
+      "id": "w.sich-kuemmern",
+      "de": "sich kümmern um",
+      "en": "to take care of",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.verabredet",
+      "de": "verabredet",
+      "en": "having plans, arranged to meet",
+      "pos": "adj"
+    },
+    {
+      "id": "w.getraenk",
+      "de": "Getränk",
+      "en": "drink",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Getränke"
+    },
+    {
+      "id": "w.nachtisch",
+      "de": "Nachtisch",
+      "en": "dessert",
+      "pos": "noun",
+      "article": "der"
+    },
+    {
+      "id": "w.einladen",
+      "de": "einladen",
+      "en": "to invite",
+      "pos": "verb",
+      "thirdPerson": "lädt ein"
+    },
+    {
+      "id": "w.treffen",
+      "de": "treffen",
+      "en": "to meet",
+      "pos": "verb",
+      "thirdPerson": "trifft sich"
+    },
+    {
+      "id": "w.kalender",
+      "de": "Kalender",
+      "en": "calendar",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kalender"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-49.s.scene",
+      "type": "dialogue",
+      "title": "Two calendars, one party",
+      "caption": "Listen first without reading. Then listen again and read along. A suggestion, a refusal with a reason, a new suggestion, an agreement and a summary: almost line by line what Sprechen Teil 3 asks you to do.",
+      "moments": [
+        {
+          "id": "a2-49.scene.m1",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "Early September, the kitchen · Priya and Jonas each have their phone calendar open",
+          "lines": [
+            {
+              "id": "a2-49.scene.m1.1",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Jonas, in drei Wochen wohne ich genau ein Jahr hier. Das müssen wir feiern!",
+              "en": "Jonas, in three weeks I'll have lived here for exactly a year. We have to celebrate!"
+            },
+            {
+              "id": "a2-49.scene.m1.2",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Logo! Wann hast du Zeit?",
+              "en": "Obviously! When are you free?"
+            },
+            {
+              "id": "a2-49.scene.m1.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Wie wäre es mit Samstag in drei Wochen?",
+              "en": "How about Saturday in three weeks?"
+            },
+            {
+              "id": "a2-49.scene.m1.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Da kann ich leider nicht. Da bin ich bei meiner Oma in Hamburg. Sie wird neunzig.",
+              "en": "I can't then, unfortunately. I'm at my gran's in Hamburg. She's turning ninety."
+            },
+            {
+              "id": "a2-49.scene.m1.5",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Oh, wie schön! Und am Freitag davor?",
+              "en": "Oh, how lovely! And the Friday before?"
+            },
+            {
+              "id": "a2-49.scene.m1.6",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Freitag passt mir. Aber erst ab acht. Bis sieben muss ich arbeiten.",
+              "en": "Friday works for me. But only from eight. I have to work until seven."
+            },
+            {
+              "id": "a2-49.scene.m1.7",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Sagen wir halb neun?",
+              "en": "Shall we say half past eight?"
+            },
+            {
+              "id": "a2-49.scene.m1.8",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Abgemacht. Und das Essen?",
+              "en": "Deal. And the food?"
+            },
+            {
+              "id": "a2-49.scene.m1.9",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Wir könnten zusammen kochen. Carlos hilft bestimmt auch.",
+              "en": "We could cook together. Carlos will definitely help too."
+            },
+            {
+              "id": "a2-49.scene.m1.10",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Oder wir bestellen einfach Pizza?",
+              "en": "Or we just order pizza?"
+            },
+            {
+              "id": "a2-49.scene.m1.11",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Pizza? Auf meiner Party? Ich hätte lieber indisches Essen. Ich koche Dal, und Carlos macht den Nachtisch.",
+              "en": "Pizza? At my party? I'd prefer Indian food. I'll cook dal, and Carlos can do dessert."
+            },
+            {
+              "id": "a2-49.scene.m1.12",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Okay, einverstanden. Dann kümmere ich mich um die Getränke. Herr Öztürk macht uns bestimmt einen guten Preis.",
+              "en": "OK, agreed. Then I'll take care of the drinks. Herr Öztürk will definitely give us a good price."
+            },
+            {
+              "id": "a2-49.scene.m1.13",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und Frau Schulz? Die Musik ...",
+              "en": "And Frau Schulz? The music ..."
+            },
+            {
+              "id": "a2-49.scene.m1.14",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Lass sie uns einfach einladen. Dann beschwert sie sich bestimmt nicht.",
+              "en": "Let's just invite her. Then she definitely won't complain."
+            },
+            {
+              "id": "a2-49.scene.m1.15",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Genial! Also: Freitag, halb neun, Dal, Nachtisch, Getränke und Frau Schulz.",
+              "en": "Brilliant! So: Friday, half past eight, dal, dessert, drinks and Frau Schulz."
+            },
+            {
+              "id": "a2-49.scene.m1.16",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Läuft!",
+              "en": "Sorted!"
+            }
+          ],
+          "collects": [
+            "w.kalender",
+            "w.abgemacht",
+            "w.einverstanden",
+            "w.sich-kuemmern",
+            "w.getraenk",
+            "w.nachtisch",
+            "w.einladen",
+            "w.passen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-49.s.hoeren",
+      "type": "exercise",
+      "title": "Planning the party",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Two friends plan a party. Choose a, b or c. A tip: planning conversations try several options. The answer is what's agreed at the end (Abgemacht! Einverstanden.), not the first suggestion.",
+      "source": {
+        "kind": "listen",
+        "place": "The kitchen",
+        "lines": [
+          {
+            "id": "a2-49.hoeren.1",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Wie wäre es mit Samstag in drei Wochen?",
+            "en": "How about Saturday in three weeks?"
+          },
+          {
+            "id": "a2-49.hoeren.2",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Da kann ich leider nicht. Da bin ich bei meiner Oma in Hamburg. Sie wird neunzig.",
+            "en": "I can't then, unfortunately. I'm at my gran's in Hamburg. She's turning ninety."
+          },
+          {
+            "id": "a2-49.hoeren.3",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Und am Freitag davor?",
+            "en": "And the Friday before?"
+          },
+          {
+            "id": "a2-49.hoeren.4",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Freitag passt mir. Aber erst ab acht. Bis sieben muss ich arbeiten.",
+            "en": "Friday works for me. But only from eight. I have to work until seven."
+          },
+          {
+            "id": "a2-49.hoeren.5",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Sagen wir halb neun? Ich koche Dal, und Carlos macht den Nachtisch.",
+            "en": "Shall we say half past eight? I'll cook dal, and Carlos can do dessert."
+          },
+          {
+            "id": "a2-49.hoeren.6",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Abgemacht. Okay, dann kümmere ich mich um die Getränke.",
+            "en": "Deal. OK, then I'll take care of the drinks."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-49.hoeren.q1",
+          "q": "Why can't Jonas come on Saturday?",
+          "options": [
+            "He has to work.",
+            "He's at his grandmother's.",
+            "He's ill."
+          ],
+          "answer": 1,
+          "why": "Da bin ich bei meiner Oma in Hamburg."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-49.hoeren.q2",
+          "q": "When does the party start?",
+          "options": ["Friday 19:00", "Friday 20:30", "Saturday 20:30"],
+          "answer": 1,
+          "why": "Freitag, halb neun."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-49.hoeren.q3",
+          "q": "What is Jonas responsible for?",
+          "options": ["the dessert", "the dal", "the drinks"],
+          "answer": 2,
+          "why": "Dann kümmere ich mich um die Getränke."
+        }
+      ]
+    },
+    {
+      "id": "a2-49.s.moves",
+      "type": "explore",
+      "title": "The five moves of Teil 3",
+      "intro": "In Teil 3 you and your partner plan something together. Often each of you has a diary page with some times filled in, and you can't see the other's page. Talk until you find a time and agree on the details. Tap each move.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-49.moves.suggest",
+            "label": "1. Suggest",
+            "de": "Wollen wir ...? Wie wäre es mit ...? Hast du am ... um ... Zeit? Wir könnten ...",
+            "detail": "Konjunktiv II sounds friendly and open: Wie wäre es mit Freitag? Lass uns ... is also common.",
+            "listen": true
+          },
+          {
+            "id": "a2-49.moves.refuse",
+            "label": "2. Refuse with a reason",
+            "de": "Da kann ich leider nicht. Um drei habe ich einen Termin beim Zahnarzt.",
+            "detail": "A bare Nein sounds rude. Always give a reason: Da muss ich arbeiten. Tut mir leid, da bin ich schon verabredet.",
+            "listen": true
+          },
+          {
+            "id": "a2-49.moves.counter",
+            "label": "3. Counter-suggest",
+            "de": "Aber um fünf habe ich Zeit. Und was ist mit Sonntag?",
+            "detail": "Offer an alternative: Geht es vielleicht etwas später? Ich hätte lieber ...",
+            "listen": true
+          },
+          {
+            "id": "a2-49.moves.agree",
+            "label": "4. Agree",
+            "de": "Gute Idee! Das passt mir gut. Einverstanden. Abgemacht!",
+            "detail": "Show you've accepted: Super, so machen wir das.",
+            "listen": true
+          },
+          {
+            "id": "a2-49.moves.summary",
+            "label": "5. Summarise",
+            "de": "Also, dann treffen wir uns um halb neun am Freitag.",
+            "detail": "Also, dann ... makes it clear you've reached an agreement. Share tasks: Ich kümmere mich um ...",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-49.s.time",
+      "type": "explore",
+      "title": "The grammar of time",
+      "intro": "Clock times take um, days take am. Half past is halb of the next hour: halb neun is 8:30.",
+      "body": {
+        "widget": "table",
+        "columns": ["Preposition", "Use", "Example"],
+        "deColumns": [0, 2],
+        "rows": [
+          ["um", "clock time", "um halb neun"],
+          ["am", "days, parts of the day", "am Freitag, am Nachmittag"],
+          ["ab", "from (open-ended)", "ab acht Uhr"],
+          ["bis", "until", "bis sieben"],
+          ["von ... bis", "from ... to", "von zwei bis vier"],
+          ["zwischen ... und", "between", "zwischen drei und fünf"],
+          ["gegen", "around (approximately)", "gegen sechs"],
+          [
+            "vor / nach + dative",
+            "before / after",
+            "vor dem Kurs, nach der Arbeit"
+          ]
+        ]
+      },
+      "fact": "Viertel nach drei is 3:15, Viertel vor vier is 3:45. In speech 14:30 is halb drei. After a time phrase in position 1 the verb is second: Am Freitag habe ich Zeit. Dann treffen wir uns um halb neun."
+    },
+    {
+      "id": "a2-49.s.talk",
+      "type": "explore",
+      "title": "An exam-style conversation",
+      "intro": "Your friend Mia is in hospital. You and your partner want to visit her together on Saturday. Look at what both speakers do: every no comes with a reason and a new idea, both ask questions, and they summarise at the end.",
+      "body": {
+        "widget": "table",
+        "columns": ["Who", "German"],
+        "deColumns": [1],
+        "rows": [
+          [
+            "A",
+            "Hallo! Wollen wir Mia am Samstagvormittag besuchen? Um zehn vielleicht?"
+          ],
+          [
+            "B",
+            "Da kann ich leider nicht. Von zehn bis zwölf habe ich Deutschkurs. Geht es am Nachmittag?"
+          ],
+          [
+            "A",
+            "Am Nachmittag ist gut. Um eins esse ich bei meiner Oma, aber um zwei habe ich Zeit. Passt dir das?"
+          ],
+          [
+            "B",
+            "Um zwei passt mir gut. Um drei muss ich zum Friseur. Wir haben also eine Stunde."
+          ],
+          ["A", "Eine Stunde ist genug. Sollen wir ihr etwas mitbringen?"],
+          ["B", "Gute Idee! Wie wäre es mit Blumen? Oder lieber Schokolade?"],
+          ["A", "Lieber Schokolade. Ich kaufe sie, okay?"],
+          ["B", "Super. Also: Samstag um zwei im Krankenhaus."],
+          ["A", "Abgemacht. Bis Samstag!"]
+        ]
+      },
+      "fact": "React, don't recite: answer what your partner says, even with a small Ah, okay or Schade! It's fine not to understand: Wie bitte? Kannst du das bitte wiederholen? Ask Und du? or Was meinst du? regularly."
+    },
+    {
+      "id": "a2-49.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Freitag passt mich",
+      "goal": "A clean refusal and agreement.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-49.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Freitag passt mich.",
+                "at": [30, 40],
+                "size": 26,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-49.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Freitag passt mir.",
+                "at": [30, 100],
+                "size": 26,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "a",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "passen takes the dative",
+                "at": [30, 138],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-49.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "am Montag · um zehn Uhr",
+                "at": [30, 200],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "days: am · clock: um",
+                "at": [30, 238],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-49.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Dann treffen wir uns um halb neun.",
+                "at": [30, 295],
+                "size": 22,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "dann in position 1: verb second",
+                "at": [30, 333],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-49.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Lass uns zusammen kochen!",
+                "at": [30, 365],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-49.think.1",
+          "ask": "What's wrong with Freitag passt mich?",
+          "answer": "passen takes the dative: Freitag passt mir. With Sie it is Passt Ihnen das?",
+          "why": "Das passt mir."
+        },
+        {
+          "kind": "try",
+          "id": "a2-49.think.2",
+          "prompt": "Refuse politely at three, you are working:",
+          "options": [
+            "Um drei kann ich leider nicht, da arbeite ich. Aber um sechs habe ich Zeit.",
+            "Nein.",
+            "Ich habe keine Zeit."
+          ],
+          "answer": 0,
+          "explain": "A reason and an alternative keep the conversation alive.",
+          "whyNot": [
+            "",
+            "Correct German but ends the planning.",
+            "Correct German but ends the planning."
+          ],
+          "build": "**Um drei** kann ich leider nicht, **da arbeite ich**. Aber um sechs habe ich Zeit."
+        },
+        {
+          "kind": "try",
+          "id": "a2-49.think.3",
+          "prompt": "On Monday at ten I have an appointment:",
+          "options": [
+            "Am Montag habe ich um zehn Uhr einen Termin.",
+            "Um Montag habe ich am zehn Uhr einen Termin.",
+            "Am Montag habe ich am zehn Uhr einen Termin."
+          ],
+          "answer": 0,
+          "explain": "Days take am, clock times take um.",
+          "whyNot": ["", "The two are swapped.", "Clock times take um."]
+        },
+        {
+          "kind": "try",
+          "id": "a2-49.think.4",
+          "prompt": "Then we meet at half past eight:",
+          "options": [
+            "Dann treffen wir uns um halb neun.",
+            "Dann wir treffen uns um halb neun.",
+            "Dann treffen uns wir um halb neun."
+          ],
+          "answer": 0,
+          "explain": "Dann in position 1 means the verb is second and the subject follows.",
+          "whyNot": [
+            "",
+            "The verb must be second.",
+            "The subject comes before uns."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-49.think.5",
+          "prompt": "To one friend: Let's cook together!",
+          "options": [
+            "Lass uns zusammen kochen!",
+            "Lassen uns zusammen kochen!",
+            "Lass uns zusammen gekocht!"
+          ],
+          "answer": 0,
+          "explain": "Lass uns + infinitive at the end. To two people: Lasst uns.",
+          "whyNot": [
+            "",
+            "Lassen is not used with du.",
+            "The infinitive goes at the end."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-49.think.6",
+          "ask": "Four lines to survive any Teil 3?",
+          "answer": "Wollen wir ...? Da kann ich leider nicht, da ... Aber um ... habe ich Zeit. Also, dann ... Abgemacht!",
+          "why": "Suggest, refuse with a reason, counter-suggest, summarise."
+        }
+      ],
+      "finish": {
+        "de": "Also: Freitag, halb neun, Dal, Nachtisch, Getränke und Frau Schulz.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-49.s.practice",
+      "type": "practice",
+      "title": "Planning phrases",
+      "rule": "Wie wäre es mit ...? passen takes the dative. am for days, um for clock times. Dann in position 1: verb second. Lass uns + infinitive. Refuse with a reason and an alternative.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-49.prac.q1",
+          "q": "Wie ___ es mit Sonntag?",
+          "accept": ["wäre", "Wie wäre es mit Sonntag?"],
+          "why": "Wie wäre es mit ...? is a fixed Konjunktiv II phrase."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.prac.q2",
+          "q": "___ Montag habe ich ___ zehn Uhr einen Termin. (am / um)",
+          "accept": ["Am, um", "Am um", "am, um"],
+          "why": "Days take am, clock times take um."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.prac.q3",
+          "q": "Correct the mistake: Samstag passt mich nicht.",
+          "accept": ["Samstag passt mir nicht."],
+          "why": "passen takes the dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.prac.q4",
+          "q": "Correct the word order: Dann wir treffen uns um halb neun.",
+          "accept": ["Dann treffen wir uns um halb neun."],
+          "why": "Dann in position 1 means the verb is second."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-49.prac.q5",
+          "q": "Best reaction to Wollen wir um drei ins Kino gehen? if you're busy:",
+          "options": [
+            "Nein.",
+            "Um drei kann ich leider nicht, da arbeite ich. Aber um sechs habe ich Zeit.",
+            "Ich habe keine Zeit."
+          ],
+          "answer": 1,
+          "why": "A reason and an alternative keep the conversation alive.",
+          "whyNot": ["Ends the planning.", "", "Ends the planning."]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.prac.q6",
+          "q": "Use Lass uns: Wir kochen zusammen.",
+          "accept": ["Lass uns zusammen kochen!", "Lass uns zusammen kochen."],
+          "why": "Lass uns + infinitive at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.prac.q7",
+          "q": "In German: How about half past four? I have to work until four.",
+          "accept": [
+            "Wie wäre es mit halb fünf? Bis vier muss ich arbeiten.",
+            "Wie wäre es mit halb fünf? Ich muss bis vier arbeiten."
+          ],
+          "why": "halb fünf is 4:30."
+        }
+      ]
+    },
+    {
+      "id": "a2-49.s.cards",
+      "type": "flipCards",
+      "title": "Organising",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-49.card.1",
+          "de": "Wer kümmert sich um ...? Ich kümmere mich um ...",
+          "back": "Share tasks.",
+          "wordId": "w.sich-kuemmern"
+        },
+        {
+          "id": "a2-49.card.2",
+          "de": "Ich kann ... mitbringen / übernehmen.",
+          "back": "Offer."
+        },
+        {
+          "id": "a2-49.card.3",
+          "de": "Ich hätte lieber ... Ich würde lieber ...",
+          "back": "Prefer."
+        },
+        {
+          "id": "a2-49.card.4",
+          "de": "Okay, einverstanden.",
+          "back": "Accept a compromise.",
+          "wordId": "w.einverstanden"
+        },
+        {
+          "id": "a2-49.card.5",
+          "de": "Super, dann bis Freitag!",
+          "back": "Close."
+        },
+        {
+          "id": "a2-49.card.6",
+          "de": "Wie bitte? Kannst du das bitte wiederholen?",
+          "back": "When you didn't understand."
+        }
+      ]
+    },
+    {
+      "id": "a2-49.s.lesen",
+      "type": "exercise",
+      "title": "Two diary pages",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "Two diary pages for Friday. Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "screen",
+          "heading": "Freitag · Priya | Jonas",
+          "lines": [
+            {
+              "id": "a2-49.diary.1",
+              "de": "17:00 Priya: Badminton | Jonas: Arbeit",
+              "en": "17:00 Priya: badminton | Jonas: work"
+            },
+            {
+              "id": "a2-49.diary.2",
+              "de": "18:00 Priya: Badminton | Jonas: Arbeit",
+              "en": "18:00 Priya: badminton | Jonas: work"
+            },
+            {
+              "id": "a2-49.diary.3",
+              "de": "19:00 Priya: einkaufen | Jonas: Arbeit",
+              "en": "19:00 Priya: shopping | Jonas: work"
+            },
+            {
+              "id": "a2-49.diary.4",
+              "de": "20:00 Priya: frei | Jonas: frei",
+              "en": "20:00 Priya: free | Jonas: free"
+            },
+            {
+              "id": "a2-49.diary.5",
+              "de": "21:00 Priya: frei | Jonas: Kino mit Lena",
+              "en": "21:00 Priya: free | Jonas: cinema with Lena"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-49.lesen.q1",
+          "q": "When can both of them meet on Friday?",
+          "options": ["17:00", "19:00", "20:00"],
+          "answer": 2,
+          "why": "At 20:00 both are free."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-49.lesen.q2",
+          "q": "What is Jonas doing at 21:00?",
+          "options": ["working", "going to the cinema", "badminton"],
+          "answer": 1,
+          "why": "Kino mit Lena."
+        }
+      ]
+    },
+    {
+      "id": "a2-49.s.schreiben",
+      "type": "yourTurn",
+      "title": "The invitation",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Write the invitation to Priya's one-year party for Herr Brandt (Sie, 30 to 40 words).",
+      "points": [
+        "Why you're celebrating.",
+        "When and where.",
+        "What he can bring (or not)."
+      ],
+      "words": [
+        "Lieber Herr Brandt,",
+        "Ich möchte feiern, dass ...",
+        "Die Party ist am Freitag um ...",
+        "Sie müssen nichts mitbringen."
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Herr Brandt",
+          "subject": "Einladung zu meiner Party",
+          "subjectEn": "Invitation to my party",
+          "greeting": {
+            "id": "a2-49.inv.greeting",
+            "de": "Lieber Herr Brandt,",
+            "en": "Dear Herr Brandt,"
+          },
+          "body": [
+            {
+              "id": "a2-49.inv.1",
+              "de": "vor einem Jahr bin ich nach Berlin gekommen. Das möchte ich feiern! Die Party ist am Freitag, den 13. September, ab 20:30 Uhr bei mir.",
+              "en": "a year ago I came to Berlin. I'd like to celebrate that! The party is on Friday 13 September, from 8:30 pm at my place."
+            },
+            {
+              "id": "a2-49.inv.2",
+              "de": "Sie müssen nichts mitbringen.",
+              "en": "You don't have to bring anything."
+            }
+          ],
+          "closing": {
+            "id": "a2-49.inv.closing",
+            "de": "Herzliche Grüße",
+            "en": "Kind regards"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "am for the day, ab or um for the time. Sie müssen nichts mitbringen: you don't have to bring anything."
+    },
+    {
+      "id": "a2-49.s.sprechen",
+      "type": "yourTurn",
+      "title": "Plan it!",
+      "skill": "sprechen",
+      "part": "Teil 3",
+      "task": "Use the diary pages above (A = Priya, B = Jonas) and plan a meeting to buy the party drinks. Use all five moves.",
+      "points": [
+        "Suggest a time.",
+        "Refuse with a reason and counter-suggest.",
+        "Agree.",
+        "Summarise."
+      ],
+      "words": [
+        "Wollen wir ...?",
+        "Da kann ich leider nicht, da ...",
+        "Aber um ... habe ich Zeit.",
+        "Also, dann ... Abgemacht!"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Wollen wir am Freitag die Getränke kaufen? Um fünf vielleicht?",
+            "en": "Shall we buy the drinks on Friday? At five perhaps?"
+          },
+          {
+            "de": "Da kann ich leider nicht, da habe ich Badminton. Und bis sieben arbeitest du, oder?",
+            "en": "I can't then, I'm afraid, I have badminton. And you're working until seven, aren't you?"
+          },
+          {
+            "de": "Dann geht es um acht. Passt dir das?",
+            "en": "Then eight works. Does that suit you?"
+          },
+          {
+            "de": "Um acht passt mir gut. Also, dann treffen wir uns um acht beim Späti. Abgemacht!",
+            "en": "Eight suits me fine. So we meet at eight at the Späti. Deal!"
+          }
+        ]
+      },
+      "tip": "Share the talking: Und du? Was meinst du? A partner who is quiet gets a friendly question, and that counts positively for you."
+    },
+    {
+      "id": "a2-49.s.bild",
+      "type": "yourTurn",
+      "title": "Planning on the desk",
+      "skill": "bild",
+      "task": "Describe the photo of a desk with a laptop, a diary and a phone. Then plan a meeting with a partner: suggest, refuse with a reason, agree.",
+      "points": [
+        "What can you see on the desk?",
+        "Which things help you plan?",
+        "Plan a time with a partner: suggest, say no with a reason, agree."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Wollen wir ...?",
+        "Da kann ich leider nicht, weil ...",
+        "Abgemacht!"
+      ],
+      "picture": {
+        "id": "notebook-desk",
+        "spots": [
+          {
+            "id": "nd-stift",
+            "x": 12,
+            "y": 40,
+            "article": "der",
+            "de": "Stift",
+            "en": "the pen"
+          },
+          {
+            "id": "nd-laptop",
+            "x": 30,
+            "y": 25,
+            "article": "der",
+            "de": "Laptop",
+            "en": "the laptop"
+          },
+          {
+            "id": "nd-notiz",
+            "x": 28,
+            "y": 88,
+            "article": "die",
+            "de": "Haftnotiz",
+            "en": "the sticky note"
+          },
+          {
+            "id": "nd-kalender",
+            "x": 82,
+            "y": 68,
+            "article": "der",
+            "de": "Terminkalender",
+            "en": "the diary"
+          },
+          {
+            "id": "nd-handy",
+            "x": 90,
+            "y": 95,
+            "article": "das",
+            "de": "Handy",
+            "en": "the phone"
+          },
+          {
+            "id": "nd-marker",
+            "x": 92,
+            "y": 10,
+            "article": "der",
+            "de": "Textmarker",
+            "en": "the highlighter"
+          },
+          {
+            "id": "nd-tastatur",
+            "x": 15,
+            "y": 12,
+            "article": "die",
+            "de": "Tastatur",
+            "en": "the keyboard"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen Holztisch. Links liegt ein Laptop, und daneben ein grüner Stift.",
+            "en": "In the picture you can see a wooden table. On the left lies a laptop, and next to it a green pen."
+          },
+          {
+            "de": "Rechts liegt ein Terminkalender. Oben sieht man bunte Haftstreifen und einen Textmarker, und unten ein Handy.",
+            "en": "On the right lies a diary. At the top you can see colourful sticky tabs and a highlighter, and at the bottom a phone."
+          },
+          {
+            "de": "Wollen wir am Freitag um fünf Uhr die Getränke kaufen? Da kann ich leider nicht, weil ich Badminton habe.",
+            "en": "Shall we buy the drinks on Friday at five? I can't then, I'm afraid, because I have badminton."
+          },
+          {
+            "de": "Dann geht es um acht. Abgemacht!",
+            "en": "Then eight works. Deal!"
+          }
+        ]
+      },
+      "tip": "Suggest, refuse with a reason, counter-suggest, agree: that is Sprechen Teil 3."
+    },
+    {
+      "id": "a2-49.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-49.mistake.1",
+          "when": "The A2 class",
+          "setup": "Priya practises Sprechen Teil 3 with Aylin.",
+          "said": {
+            "id": "a2-49.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Freitag passt mich.",
+            "en": "Friday suits me."
+          },
+          "reply": {
+            "id": "a2-49.mistake.1.reply",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Passt mir. Passen nimmt den Dativ.",
+            "en": "Passt mir. Passen takes the dative."
+          },
+          "fix": "passen + dative: Das passt mir. Passt dir das? Passt Ihnen das?"
+        },
+        {
+          "id": "a2-49.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos suggests a time.",
+          "said": {
+            "id": "a2-49.mistake.2.said",
+            "who": "carlos",
+            "mood": "confused",
+            "de": "Um Freitag habe ich am acht Uhr Zeit.",
+            "en": "On Friday I have time at eight."
+          },
+          "reply": {
+            "id": "a2-49.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Am Freitag, um acht Uhr. Tage mit am, Uhrzeiten mit um.",
+            "en": "Am Freitag, um acht Uhr. Days with am, clock times with um."
+          },
+          "fix": "am for days, um for clock times."
+        },
+        {
+          "id": "a2-49.mistake.3",
+          "when": "The A2 class",
+          "setup": "Carlos answers a suggestion.",
+          "said": {
+            "id": "a2-49.mistake.3.said",
+            "who": "carlos",
+            "mood": "neutral",
+            "de": "Ich habe keine Zeit.",
+            "en": "I have no time."
+          },
+          "reply": {
+            "id": "a2-49.mistake.3.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Richtig, aber das beendet das Gespräch. Sagen Sie: Um drei habe ich keine Zeit, da arbeite ich. Aber um fünf geht es.",
+            "en": "Correct, but that ends the conversation. Say: Um drei habe ich keine Zeit, da arbeite ich. Aber um fünf geht es."
+          },
+          "fix": "Always add a reason and an option."
+        }
+      ]
+    },
+    {
+      "id": "a2-49.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Germans plan around their public holidays with real skill. When a holiday falls on a Thursday, such as Ascension Day (Christi Himmelfahrt), many people take the Friday off too. That free Friday is called a Brückentag, a bridge day, because it bridges the gap to the weekend. Holidays differ by federal state, so a Brückentag in Bavaria isn't always one in Berlin."
+    },
+    {
+      "id": "a2-49.s.quiz",
+      "type": "quiz",
+      "title": "Check your planning",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-49.q1",
+          "q": "Wie ___ es mit Sonntag?",
+          "accept": ["wäre", "Wie wäre es mit Sonntag?"],
+          "why": "wäre",
+          "explain": "Wie wäre es mit ...? is a fixed Konjunktiv II phrase for suggestions."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.q2",
+          "q": "Fill with am or um: ___ Montag habe ich ___ zehn Uhr einen Termin.",
+          "accept": ["Am, um", "Am um", "am, um"],
+          "why": "Am Montag habe ich um zehn Uhr einen Termin.",
+          "explain": "Days take am, clock times take um."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.q3",
+          "q": "Correct the mistake: Samstag passt mich nicht.",
+          "accept": ["Samstag passt mir nicht."],
+          "why": "Samstag passt mir nicht.",
+          "explain": "passen takes the dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.q4",
+          "q": "Correct the word order: Dann wir treffen uns um halb neun.",
+          "accept": ["Dann treffen wir uns um halb neun."],
+          "why": "Dann treffen wir uns um halb neun.",
+          "explain": "Dann sits in position 1, so the verb is second and the subject follows."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-49.q5",
+          "q": "Best reaction to Wollen wir um drei ins Kino gehen? if you're busy:",
+          "options": [
+            "Nein.",
+            "Um drei kann ich leider nicht, da arbeite ich. Aber um sechs habe ich Zeit.",
+            "Ich habe keine Zeit."
+          ],
+          "answer": 1,
+          "why": "A reason and an alternative.",
+          "explain": "A refusal with a reason and an alternative keeps the conversation alive. The others are correct German but end the planning.",
+          "whyNot": ["", "", "Ends the planning."]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.q6",
+          "q": "Use Lass uns: Wir kochen zusammen.",
+          "accept": ["Lass uns zusammen kochen!", "Lass uns zusammen kochen."],
+          "why": "Lass uns zusammen kochen!",
+          "explain": "Lass uns + infinitive at the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-49.q7",
+          "q": "In German: How about half past four? I have to work until four.",
+          "accept": [
+            "Wie wäre es mit halb fünf? Bis vier muss ich arbeiten.",
+            "Wie wäre es mit halb fünf? Ich muss bis vier arbeiten."
+          ],
+          "why": "Wie wäre es mit halb fünf? Bis vier muss ich arbeiten.",
+          "explain": "Remember halb fünf is 4:30."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-49.q8",
+          "q": "Which dialogue has all five moves: suggestion, refusal with reason, alternative, agreement, summary?",
+          "options": [
+            "A: Wollen wir am Sonntag schwimmen gehen? Um zehn? B: Da kann ich leider nicht, da helfe ich meiner Schwester. Geht es um zwei? A: Um zwei passt mir gut. Also Sonntag um zwei!",
+            "A: Schwimmen? B: Nein. A: Okay.",
+            "A: Wir gehen am Sonntag schwimmen. B: Ich habe keine Zeit."
+          ],
+          "answer": 0,
+          "why": "All five moves.",
+          "explain": "Check each move: suggestion, refusal with reason, alternative, agreement, summary.",
+          "whyNot": [
+            "",
+            "No reason, no alternative, no summary.",
+            "Ends the planning."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn four lines and you can survive any Teil 3: Wollen wir ...? Da kann ich leider nicht, da ... Aber um ... habe ich Zeit. Also, dann ... Abgemacht!",
+      "revisit": "a2-49.s.moves"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1 or 6? Learn the suggestion phrases. Missed 2 or 7? Revise the time table and halb. Missed 3? passen + dative. Missed 4? Verb second after dann. Missed 5 or 8? Practise refusal + reason + alternative out loud until it's one breath.",
+      "revisit": "a2-49.s.time"
+    },
+    {
+      "min": 7,
+      "text": "You're ready for Teil 3. Find a partner (a classmate or a tandem partner) and do three practice tasks with real diary pages."
+    }
+  ],
+  "task": {
+    "text": "Plan one real meeting in German this week: coffee with a classmate, a call with a tandem partner, or a time to visit someone. Do it by voice, not by text, and use at least one refusal with a reason and one Wie wäre es mit ...?",
+    "checklist": [
+      "One meeting planned by voice",
+      "One refusal with a reason",
+      "One Wie wäre es mit ...?"
+    ]
+  }
+}

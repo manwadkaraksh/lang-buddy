@@ -1,0 +1,1165 @@
+{
+  "id": "a2-48",
+  "number": "48",
+  "module": "a2-m9",
+  "title": "Greetings from Rügen",
+  "goal": "Tell someone about a trip, in writing (a postcard) and out loud, mixing the Perfekt and the Präteritum the way Germans really do.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya wrote a semi-formal email to Herr Brandt and learned to say Sie in writing.",
+    "teaser": "A postcard that arrives before the sender."
+  },
+  "words": [
+    {
+      "id": "w.postkarte",
+      "de": "Postkarte",
+      "en": "postcard",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Postkarten"
+    },
+    {
+      "id": "w.urlaub",
+      "de": "Urlaub",
+      "en": "holiday",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Urlaube"
+    },
+    {
+      "id": "w.kreidefelsen",
+      "de": "Kreidefelsen",
+      "en": "chalk cliffs",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.wandern",
+      "de": "wandern",
+      "en": "to hike",
+      "pos": "verb",
+      "thirdPerson": "wandert"
+    },
+    {
+      "id": "w.uebernachten",
+      "de": "übernachten",
+      "en": "to stay overnight",
+      "pos": "verb",
+      "thirdPerson": "übernachtet"
+    },
+    {
+      "id": "w.ferienwohnung",
+      "de": "Ferienwohnung",
+      "en": "holiday flat",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Ferienwohnungen"
+    },
+    {
+      "id": "w.pension",
+      "de": "Pension",
+      "en": "guesthouse",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Pensionen"
+    },
+    {
+      "id": "w.fischbroetchen",
+      "de": "Fischbrötchen",
+      "en": "fish roll",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fischbrötchen"
+    },
+    {
+      "id": "w.zum-glueck",
+      "de": "zum Glück",
+      "en": "luckily",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.sich-lohnen",
+      "de": "sich lohnen",
+      "en": "to be worth it",
+      "pos": "verb",
+      "thirdPerson": "lohnt sich"
+    },
+    {
+      "id": "w.highlight",
+      "de": "Highlight",
+      "en": "highlight",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Highlights"
+    },
+    {
+      "id": "w.ankommen",
+      "de": "ankommen",
+      "en": "to arrive",
+      "pos": "verb",
+      "thirdPerson": "kommt an"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-48.s.scene",
+      "type": "dialogue",
+      "title": "Rain in Binz, and a postcard",
+      "caption": "Listen first without reading. Then listen again and read along. What matters on a postcard: war, gab es and hatte in the Präteritum, everything else in the Perfekt.",
+      "moments": [
+        {
+          "id": "a2-48.scene.m1",
+          "scene": "cafe",
+          "time": "day",
+          "place": "Sunday morning in a café in Binz, on the island of Rügen. It's pouring",
+          "lines": [
+            {
+              "id": "a2-48.scene.m1.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Herr Öztürk hatte recht. Vier Jahreszeiten an einem Tag.",
+              "en": "Herr Öztürk was right. Four seasons in one day."
+            },
+            {
+              "id": "a2-48.scene.m1.2",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Egal. Ich schreibe jetzt eine Postkarte an Frau Schulz. Sie gießt ja unsere Pflanzen.",
+              "en": "Never mind. I'm going to write a postcard to Frau Schulz. She's watering our plants, after all."
+            },
+            {
+              "id": "a2-48.scene.m1.3",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Was schreibst du?",
+              "en": "What are you writing?"
+            },
+            {
+              "id": "a2-48.scene.m1.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Liebe Frau Schulz, viele Grüße aus Binz! Am Freitag haben wir mit dem Zug nach Rügen gefahren ...",
+              "en": "Dear Frau Schulz, greetings from Binz! On Friday we've travelled by train to Rügen ...",
+              "mistake": true
+            },
+            {
+              "id": "a2-48.scene.m1.5",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Sind wir gefahren. Fahren ist Bewegung, Priya.",
+              "en": "It's sind wir gefahren. Travelling is movement, Priya."
+            },
+            {
+              "id": "a2-48.scene.m1.6",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Ach ja. ... sind wir mit dem Zug nach Rügen gefahren. Zuerst war das Wetter super.",
+              "en": "Oh yes. ... we travelled to Rügen by train. At first the weather was great."
+            },
+            {
+              "id": "a2-48.scene.m1.7",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Und dann gab es Regen. Schreib das auch!",
+              "en": "And then there was rain. Write that too!"
+            },
+            {
+              "id": "a2-48.scene.m1.8",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Am Samstag sind wir zu den Kreidefelsen gewandert. Sie waren wunderschön! Wir haben jeden Tag Fisch gegessen.",
+              "en": "On Saturday we hiked to the chalk cliffs. They were beautiful! We ate fish every day."
+            },
+            {
+              "id": "a2-48.scene.m1.9",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Jonas, wie viele Fischbrötchen hattest du eigentlich?",
+              "en": "Jonas, how many fish rolls did you actually have?"
+            },
+            {
+              "id": "a2-48.scene.m1.10",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Sieben. Aber wer zählt schon?",
+              "en": "Seven. But who's counting?"
+            },
+            {
+              "id": "a2-48.scene.m1.11",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Vielen Dank, dass Sie unsere Pflanzen gießen! Herzliche Grüße, Ihre Priya.",
+              "en": "Thank you so much for watering our plants! Warm wishes, your Priya."
+            }
+          ],
+          "collects": [
+            "w.postkarte",
+            "w.kreidefelsen",
+            "w.wandern",
+            "w.fischbroetchen"
+          ]
+        },
+        {
+          "id": "a2-48.scene.m2",
+          "scene": "stairwell",
+          "time": "evening",
+          "place": "Tuesday, back in Berlin, on the stairs",
+          "lines": [
+            {
+              "id": "a2-48.scene.m2.1",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Frau Nair! Ihre Karte ist heute angekommen. Wie schön! Sie sind ja schneller als die Post.",
+              "en": "Ms Nair! Your card arrived today. How lovely! You got here faster than the post!"
+            }
+          ],
+          "collects": ["w.ankommen"]
+        }
+      ]
+    },
+    {
+      "id": "a2-48.s.hoeren",
+      "type": "exercise",
+      "title": "The Rügen trip",
+      "skill": "hoeren",
+      "part": "Teil 2",
+      "intro": "What happened on which day? Match each day with what happened. A tip: wollten ... aber means it didn't happen. The boat trip is mentioned but is not an answer. Two options are not used.",
+      "source": {
+        "kind": "listen",
+        "place": "Priya tells the story",
+        "lines": [
+          {
+            "id": "a2-48.hoeren.1",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Am Freitag sind wir mit dem Zug nach Rügen gefahren. Das Wetter war super. Am Samstag sind wir zu den Kreidefelsen gewandert, wunderschön!",
+            "en": "On Friday we travelled to Rügen by train. The weather was great. On Saturday we hiked to the chalk cliffs, beautiful!"
+          },
+          {
+            "id": "a2-48.hoeren.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Eine Bootsfahrt wollten wir auch machen, aber es war zu windig. Am Sonntag hat es den ganzen Tag geregnet, also waren wir im Museum. Und am Montag sind wir zurück nach Berlin gefahren.",
+            "en": "We wanted to take a boat trip too, but it was too windy. On Sunday it rained all day, so we were in the museum. And on Monday we went back to Berlin."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-48.hoeren.q1",
+          "q": "Friday",
+          "options": [
+            "train to Rügen, sunny weather",
+            "hike to the chalk cliffs",
+            "travel back to Berlin",
+            "bike tour"
+          ],
+          "answer": 0,
+          "why": "Am Freitag sind wir mit dem Zug nach Rügen gefahren."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-48.hoeren.q2",
+          "q": "Saturday",
+          "options": [
+            "hike to the chalk cliffs",
+            "rain all day, museum",
+            "boat trip",
+            "train to Rügen, sunny weather"
+          ],
+          "answer": 0,
+          "why": "Am Samstag sind wir zu den Kreidefelsen gewandert."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-48.hoeren.q3",
+          "q": "Sunday",
+          "options": [
+            "rain all day, museum",
+            "travel back to Berlin",
+            "bike tour",
+            "hike to the chalk cliffs"
+          ],
+          "answer": 0,
+          "why": "Am Sonntag hat es geregnet, also waren wir im Museum."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-48.hoeren.q4",
+          "q": "Monday",
+          "options": [
+            "travel back to Berlin",
+            "boat trip",
+            "train to Rügen, sunny weather",
+            "rain all day, museum"
+          ],
+          "answer": 0,
+          "why": "Am Montag sind wir zurück nach Berlin gefahren."
+        }
+      ]
+    },
+    {
+      "id": "a2-48.s.mix",
+      "type": "explore",
+      "title": "The real-life mix",
+      "intro": "Spoken German and informal writing use the Perfekt for most verbs. But a few very common verbs are almost always in the Präteritum, because it is short and the Perfekt is clunky.",
+      "body": {
+        "widget": "table",
+        "columns": ["Verb", "Präteritum (use this)", "Perfekt (heavier)"],
+        "deColumns": [1, 2],
+        "rows": [
+          ["sein", "Das Wetter war super.", "Das Wetter ist super gewesen."],
+          ["haben", "Wir hatten viel Glück.", "Wir haben viel Glück gehabt."],
+          [
+            "es gibt",
+            "Es gab jeden Tag Fisch.",
+            "Es hat jeden Tag Fisch gegeben."
+          ],
+          [
+            "modal verbs",
+            "Wir wollten baden, aber wir konnten nicht.",
+            "Wir haben baden wollen."
+          ]
+        ]
+      },
+      "fact": "Everything else goes in the Perfekt: Wir sind gewandert, wir haben gegessen, wir haben fotografiert. Movement from A to B takes sein."
+    },
+    {
+      "id": "a2-48.s.card",
+      "type": "explore",
+      "title": "The postcard",
+      "intro": "Tap each part.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-48.card.place",
+            "label": "Place and date",
+            "de": "Binz, 19. Juli",
+            "detail": "Top right or top left.",
+            "listen": true
+          },
+          {
+            "id": "a2-48.card.greet",
+            "label": "Greeting and opening",
+            "de": "Liebe Frau Schulz, viele Grüße aus Binz!",
+            "detail": "Hallo ihr Lieben is for several friends.",
+            "listen": true
+          },
+          {
+            "id": "a2-48.card.past",
+            "label": "What you did",
+            "de": "Am Samstag sind wir zu den Kreidefelsen gewandert. Sie waren wunderschön.",
+            "detail": "Perfekt for actions, Präteritum for war, hatte and gab es.",
+            "listen": true
+          },
+          {
+            "id": "a2-48.card.now",
+            "label": "How it is now",
+            "de": "Hier ist es toll, nur heute regnet es.",
+            "detail": "The present describes what it's like where you are.",
+            "listen": true
+          },
+          {
+            "id": "a2-48.card.plan",
+            "label": "Plans",
+            "de": "Morgen fahren wir zurück.",
+            "detail": "Present plus a time word.",
+            "listen": true
+          },
+          {
+            "id": "a2-48.card.sign",
+            "label": "Sign-off",
+            "de": "Herzliche Grüße, Ihre Priya / Liebe Grüße, deine Priya",
+            "detail": "The possessive follows the reader (Ihre to Sie, deine to du, eure to ihr) and the ending follows the writer: a woman signs deine, a man dein.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-48.s.story",
+      "type": "explore",
+      "title": "The travel story formula",
+      "intro": "A good travel story, spoken or written, has four parts.",
+      "body": {
+        "widget": "table",
+        "columns": ["Part", "Content", "Example"],
+        "deColumns": [2],
+        "rows": [
+          [
+            "1. Where, when, with whom",
+            "the basics",
+            "Im Juli bin ich mit Jonas nach Rügen gefahren."
+          ],
+          [
+            "2. What you did",
+            "2 or 3 activities, Perfekt",
+            "Wir sind gewandert und haben jeden Tag Fischbrötchen gegessen."
+          ],
+          [
+            "3. A highlight or problem",
+            "war / hatte / gab es",
+            "Am Sonntag gab es Regen, aber das Museum war toll."
+          ],
+          [
+            "4. Your opinion",
+            "feelings, recommendation",
+            "Es war wunderschön. Ich möchte wieder hinfahren!"
+          ]
+        ]
+      },
+      "fact": "Glue words: zuerst, dann, danach, später, am nächsten Morgen, zum Schluss, leider, zum Glück. In position 1 they send the verb to position 2: Danach sind wir an den Strand gegangen."
+    },
+    {
+      "id": "a2-48.s.think",
+      "type": "walkthrough",
+      "title": "Fix: haben wir gefahren",
+      "goal": "Tell the trip correctly.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-48.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Wir haben nach Rügen gefahren.",
+                "at": [30, 40],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              {
+                "do": "strike",
+                "target": "w"
+              }
+            ]
+          },
+          {
+            "at": "a2-48.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Wir sind nach Rügen gefahren.",
+                "at": [30, 100],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "underline",
+                "target": "a",
+                "tone": "accent"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "movement A to B: sein",
+                "at": [30, 138],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-48.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Das Wetter war super.",
+                "at": [30, 200],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "war, hatte, gab es",
+                "at": [30, 238],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-48.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Wir haben Fisch gegessen.",
+                "at": [30, 295],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "not gegesst",
+                "at": [30, 333],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-48.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Herzliche Grüße, Ihre Priya",
+                "at": [30, 365],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-48.think.1",
+          "ask": "What did Jonas correct?",
+          "answer": "Travelling from A to B takes sein: Wir sind nach Rügen gefahren. (Ich habe das Auto gefahren has an object and takes haben.)",
+          "why": "Fahren is movement."
+        },
+        {
+          "kind": "try",
+          "id": "a2-48.think.2",
+          "prompt": "We swam in the sea every day:",
+          "options": [
+            "Wir sind jeden Tag im Meer geschwommen.",
+            "Wir haben jeden Tag im Meer geschwommen.",
+            "Wir waren jeden Tag im Meer geschwimmen."
+          ],
+          "answer": 0,
+          "explain": "schwimmen is movement and takes sein.",
+          "whyNot": ["", "haben is wrong here.", "Not a Perfekt form."],
+          "build": "Wir **sind** jeden Tag im Meer **geschwommen**."
+        },
+        {
+          "kind": "try",
+          "id": "a2-48.think.3",
+          "prompt": "It gives music every evening, in the past:",
+          "options": [
+            "Es gab jeden Abend Musik.",
+            "Es hat jeden Abend Musik gegeben.",
+            "Es gibt jeden Abend Musik gewesen."
+          ],
+          "answer": 0,
+          "explain": "es gab is much lighter than Es hat gegeben.",
+          "whyNot": ["", "Possible but heavy.", "Not a form."]
+        },
+        {
+          "kind": "try",
+          "id": "a2-48.think.4",
+          "prompt": "Past participle of essen:",
+          "options": ["gegessen", "gegesst", "geessen"],
+          "answer": 0,
+          "explain": "essen has an irregular participle.",
+          "whyNot": ["", "A classic mistake.", "Not a form."]
+        },
+        {
+          "kind": "try",
+          "id": "a2-48.think.5",
+          "prompt": "Jonas signs a card to Frau Schulz:",
+          "options": ["Ihr Jonas", "Ihre Jonas", "Dein Jonas"],
+          "answer": 0,
+          "explain": "Frau Schulz gets Ihr, and Jonas is a man, so no -e.",
+          "whyNot": ["", "Jonas is a man.", "Dein is for du."]
+        },
+        {
+          "kind": "step",
+          "id": "a2-48.think.6",
+          "ask": "A ready-made story?",
+          "answer": "Ich war in ... Wir sind mit dem ... gefahren. Das Wetter war ... Wir haben ... gegessen. Es war toll.",
+          "why": "Change the details."
+        }
+      ],
+      "finish": {
+        "de": "Am Freitag sind wir mit dem Zug nach Rügen gefahren.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-48.s.practice",
+      "type": "practice",
+      "title": "Telling the trip",
+      "rule": "Movement from A to B takes sein in the Perfekt. war, hatte, gab es in the Präteritum, everything else in the Perfekt. A glue word in position 1 puts the verb second. Ihr for Sie, dein for du.",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-48.prac.q1",
+          "q": "Wir ___ jeden Tag im Meer geschwommen.",
+          "options": ["sind", "haben", "waren"],
+          "answer": 0,
+          "why": "schwimmen is movement and takes sein.",
+          "whyNot": [
+            "",
+            "haben is wrong here.",
+            "waren doesn't make the Perfekt."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.prac.q2",
+          "q": "Das Hotel ___ (sein) sehr schön, und wir ___ (haben) einen Balkon.",
+          "accept": ["war, hatten", "war hatten", "war ... hatten"],
+          "why": "sein and haben go in the Präteritum, even in speech."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.prac.q3",
+          "q": "The natural past: Es gibt jeden Abend Musik.",
+          "accept": ["Es gab jeden Abend Musik."],
+          "why": "es gibt becomes es gab."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.prac.q4",
+          "q": "Correct the mistake: Am Freitag wir sind nach Rügen gefahren.",
+          "accept": ["Am Freitag sind wir nach Rügen gefahren."],
+          "why": "With Am Freitag in position 1, the verb takes position 2."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.prac.q5",
+          "q": "Correct the mistake: Ich habe so viel Fisch gegesst!",
+          "accept": [
+            "Ich habe so viel Fisch gegessen!",
+            "Ich habe so viel Fisch gegessen."
+          ],
+          "why": "essen has an irregular participle."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-48.prac.q6",
+          "q": "The sign-off for Jonas writing to Frau Schulz:",
+          "options": ["Dein Jonas", "Ihre Jonas", "Ihr Jonas"],
+          "answer": 2,
+          "why": "Frau Schulz gets Ihr, and Jonas is a man.",
+          "whyNot": ["Dein is for du.", "Jonas is a man.", ""]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.prac.q7",
+          "q": "In German: On the last evening it rained, but luckily we had a good book.",
+          "accept": [
+            "Am letzten Abend hat es geregnet, aber zum Glück hatten wir ein gutes Buch."
+          ],
+          "why": "Weather verb in the Perfekt, haben in the Präteritum, verb second after Am letzten Abend."
+        }
+      ]
+    },
+    {
+      "id": "a2-48.s.cards",
+      "type": "flipCards",
+      "title": "Holiday phrases",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-48.card.1",
+          "de": "Wir sind mit dem Zug nach ... gefahren.",
+          "back": "Where and how."
+        },
+        {
+          "id": "a2-48.card.2",
+          "de": "Wir haben in einer Ferienwohnung übernachtet.",
+          "back": "Where you stayed.",
+          "wordId": "w.uebernachten"
+        },
+        {
+          "id": "a2-48.card.3",
+          "de": "Wir sind gewandert und geschwommen.",
+          "back": "Activities.",
+          "wordId": "w.wandern"
+        },
+        {
+          "id": "a2-48.card.4",
+          "de": "Das Wetter war super / wechselhaft / schrecklich.",
+          "back": "Weather."
+        },
+        {
+          "id": "a2-48.card.5",
+          "de": "Am schönsten war ... Das Beste war ...",
+          "back": "Highlight.",
+          "wordId": "w.highlight"
+        },
+        {
+          "id": "a2-48.card.6",
+          "de": "Es hat sich wirklich gelohnt.",
+          "back": "Opinion.",
+          "wordId": "w.sich-lohnen"
+        }
+      ]
+    },
+    {
+      "id": "a2-48.s.lesen",
+      "type": "exercise",
+      "title": "A postcard",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "Priya's postcard to Frau Schulz. Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "letter",
+          "who": "priya",
+          "place": "Binz",
+          "date": "19. Juli",
+          "greeting": {
+            "id": "a2-48.card.greeting",
+            "de": "Liebe Frau Schulz,",
+            "en": "Dear Frau Schulz,"
+          },
+          "body": [
+            {
+              "id": "a2-48.cardtext.1",
+              "de": "viele Grüße aus Binz! Am Freitag sind wir mit dem Zug nach Rügen gefahren. Zuerst war das Wetter super, wir waren sogar schwimmen.",
+              "en": "greetings from Binz! On Friday we travelled to Rügen by train. At first the weather was great, we even went swimming."
+            },
+            {
+              "id": "a2-48.cardtext.2",
+              "de": "Am Samstag sind wir zu den Kreidefelsen gewandert. Sie waren wunderschön! Jonas hat jeden Tag Fischbrötchen gegessen, sieben Stück! Leider hat es am Sonntag geregnet. Vielen Dank, dass Sie unsere Pflanzen gießen!",
+              "en": "On Saturday we hiked to the chalk cliffs. They were beautiful! Jonas ate fish rolls every day, seven of them! Unfortunately it rained on Sunday. Thank you for watering our plants!"
+            }
+          ],
+          "closing": {
+            "id": "a2-48.cardtext.closing",
+            "de": "Herzliche Grüße",
+            "en": "Warm wishes"
+          },
+          "signature": "Ihre Priya"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-48.lesen.q1",
+          "q": "Wie sind sie nach Rügen gefahren?",
+          "options": ["mit dem Auto", "mit dem Zug", "mit dem Bus"],
+          "answer": 1,
+          "why": "mit dem Zug."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-48.lesen.q2",
+          "q": "Was haben sie am Samstag gemacht?",
+          "options": [
+            "Sie sind geschwommen.",
+            "Sie sind gewandert.",
+            "Sie waren im Museum."
+          ],
+          "answer": 1,
+          "why": "Am Samstag sind wir zu den Kreidefelsen gewandert."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-48.lesen.q3",
+          "q": "Was macht Frau Schulz?",
+          "options": [
+            "Sie ist auch auf Rügen.",
+            "Sie gießt die Pflanzen.",
+            "Sie isst Fischbrötchen."
+          ],
+          "answer": 1,
+          "why": "Vielen Dank, dass Sie unsere Pflanzen gießen."
+        }
+      ]
+    },
+    {
+      "id": "a2-48.s.schreiben",
+      "type": "yourTurn",
+      "title": "Your postcard",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Write a postcard to your teacher Herr Brandt from a holiday (30 to 40 words).",
+      "points": [
+        "Where are you, and how did you get there?",
+        "What have you done?",
+        "How is the weather / what do you like most?"
+      ],
+      "words": [
+        "Lieber Herr Brandt,",
+        "viele Grüße von der Ostsee!",
+        "Wir sind ... gefahren / gewandert.",
+        "Das Wetter ist ..."
+      ],
+      "wordTarget": {
+        "min": 30,
+        "max": 40
+      },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "letter",
+          "who": "priya",
+          "place": "Binz",
+          "date": "20. Juli",
+          "greeting": {
+            "id": "a2-48.mc.greeting",
+            "de": "Lieber Herr Brandt,",
+            "en": "Dear Herr Brandt,"
+          },
+          "body": [
+            {
+              "id": "a2-48.mc.1",
+              "de": "viele Grüße von der Ostsee! Wir sind mit dem Zug nach Rügen gefahren. Wir sind zu den Kreidefelsen gewandert und haben viel Fisch gegessen.",
+              "en": "greetings from the Baltic! We travelled to Rügen by train. We hiked to the chalk cliffs and ate a lot of fish."
+            },
+            {
+              "id": "a2-48.mc.2",
+              "de": "Das Wetter ist wechselhaft, aber das Meer ist wunderschön!",
+              "en": "The weather is changeable, but the sea is beautiful!"
+            }
+          ],
+          "closing": {
+            "id": "a2-48.mc.closing",
+            "de": "Herzliche Grüße",
+            "en": "Warm wishes"
+          },
+          "signature": "Ihre Priya Nair"
+        }
+      },
+      "tip": "Sie are the pronouns for Herr Brandt and Ihre in the sign-off. Perfekt for what you did, present for how it is now."
+    },
+    {
+      "id": "a2-48.s.sprechen",
+      "type": "yourTurn",
+      "title": "My last trip",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Card: Urlaub. Talk for about a minute and answer all four questions.",
+      "points": [
+        "Wohin bist du gefahren?",
+        "Mit wem?",
+        "Was hast du gemacht?",
+        "Was hat dir (nicht) gefallen?"
+      ],
+      "words": [
+        "Ich bin nach ... gefahren.",
+        "Ich war mit ... da.",
+        "Wir sind ... gewandert.",
+        "Am schönsten war ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Ich bin ein langes Wochenende nach Rügen gefahren, mit dem Zug.",
+            "en": "I went to Rügen for a long weekend, by train."
+          },
+          {
+            "de": "Ich war mit meinem Mitbewohner Jonas da. Wir haben in einer kleinen Pension in Binz übernachtet.",
+            "en": "I was there with my flatmate Jonas. We stayed in a small guesthouse in Binz."
+          },
+          {
+            "de": "Wir sind zu den Kreidefelsen gewandert und haben jeden Tag Fisch gegessen.",
+            "en": "We hiked to the chalk cliffs and ate fish every day."
+          },
+          {
+            "de": "Am schönsten war die Wanderung. Am Sonntag hat es leider geregnet, aber es hat sich total gelohnt.",
+            "en": "The hike was the best. On Sunday it unfortunately rained, but it was totally worth it."
+          }
+        ]
+      },
+      "tip": "Use the four-part formula. Then recommend a place in your country to your partner."
+    },
+    {
+      "id": "a2-48.s.bild",
+      "type": "yourTurn",
+      "title": "The pier at Binz",
+      "skill": "bild",
+      "task": "Describe the photo of the pier at Binz. Then tell the story of the trip in five sentences in the Perfekt.",
+      "points": [
+        "What can you see, and where?",
+        "What is the weather like?",
+        "Five sentences about the trip: sind gefahren, haben gegessen, war ..."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Im Hintergrund ...",
+        "Wir sind ... gefahren.",
+        "Das Wetter war ..."
+      ],
+      "picture": {
+        "id": "binz-pier",
+        "spots": [
+          {
+            "id": "bp-schild",
+            "x": 45,
+            "y": 12,
+            "article": "das",
+            "de": "Schild",
+            "en": "the sign"
+          },
+          {
+            "id": "bp-meer",
+            "x": 85,
+            "y": 56,
+            "article": "das",
+            "de": "Meer",
+            "en": "the sea"
+          },
+          {
+            "id": "bp-wolken",
+            "x": 45,
+            "y": 38,
+            "article": "die",
+            "de": "Wolken",
+            "en": "the clouds"
+          },
+          {
+            "id": "bp-ring",
+            "x": 24,
+            "y": 58,
+            "article": "der",
+            "de": "Rettungsring",
+            "en": "the life ring"
+          },
+          {
+            "id": "bp-gelaender",
+            "x": 90,
+            "y": 72,
+            "article": "das",
+            "de": "Geländer",
+            "en": "the railing"
+          },
+          {
+            "id": "bp-leute",
+            "x": 8,
+            "y": 62,
+            "article": "die",
+            "de": "Leute",
+            "en": "the people"
+          },
+          {
+            "id": "bp-holz",
+            "x": 50,
+            "y": 88,
+            "article": "der",
+            "de": "Holzboden",
+            "en": "the wooden deck"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Das ist die Seebrücke von Binz. Oben hängt ein Schild mit den Worten Seebad Binz.",
+            "en": "This is the pier at Binz. At the top hangs a sign saying Seebad Binz."
+          },
+          {
+            "de": "Der Himmel ist grau und bewölkt, und im Hintergrund sieht man das Meer. Links stehen ein paar Leute.",
+            "en": "The sky is grey and cloudy, and in the background you can see the sea. On the left a few people stand."
+          },
+          {
+            "de": "Wir sind am Freitag mit dem Zug nach Rügen gefahren. Das Wetter war zuerst super.",
+            "en": "On Friday we went to Rügen by train. At first the weather was great."
+          },
+          {
+            "de": "Am Samstag sind wir zu den Kreidefelsen gewandert, und wir haben viel Fisch gegessen. Am Sonntag hat es geregnet.",
+            "en": "On Saturday we hiked to the chalk cliffs, and we ate a lot of fish. On Sunday it rained."
+          }
+        ]
+      },
+      "tip": "sein for movement (sind gefahren, gewandert), war and hatte in the Präteritum, everything else in the Perfekt."
+    },
+    {
+      "id": "a2-48.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-48.mistake.1",
+          "when": "A café in Binz",
+          "setup": "Priya writes her postcard.",
+          "said": {
+            "id": "a2-48.mistake.1.said",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Wir haben mit dem Zug nach Rügen gefahren.",
+            "en": "We travelled to Rügen by train."
+          },
+          "reply": {
+            "id": "a2-48.mistake.1.reply",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Sind gefahren. Fahren ist Bewegung, also sein.",
+            "en": "Sind gefahren. Fahren is movement, so sein."
+          },
+          "fix": "Travel from A to B takes sein. Only with a direct object (Ich habe das Auto gefahren) it takes haben."
+        },
+        {
+          "id": "a2-48.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos tells the class about the weather.",
+          "said": {
+            "id": "a2-48.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Das Wetter hat super gewesen.",
+            "en": "The weather was great."
+          },
+          "reply": {
+            "id": "a2-48.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Das Wetter war super. Sein hat kein hat: ist gewesen, und noch besser: einfach war.",
+            "en": "Das Wetter war super. Sein doesn't take haben: it's ist gewesen, and even better: simply war."
+          },
+          "fix": "Use war, hatte and gab es instead of the heavy Perfekt."
+        },
+        {
+          "id": "a2-48.mistake.3",
+          "when": "The A2 class",
+          "setup": "Aylin tells the class about her dinner.",
+          "said": {
+            "id": "a2-48.mistake.3.said",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Wir haben Fisch gegesst.",
+            "en": "We ate fish."
+          },
+          "reply": {
+            "id": "a2-48.mistake.3.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Gegessen, mit zwei s und en. Und bei fotografieren gibt es kein ge-: fotografiert.",
+            "en": "Gegessen, with en at the end. And fotografieren has no ge-: fotografiert."
+          },
+          "fix": "Irregular participles: gegessen, geschwommen, gegangen, gefahren, getrunken. No ge- with -ieren: fotografiert."
+        }
+      ]
+    },
+    {
+      "id": "a2-48.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "Rügen is Germany's largest island. Its white chalk cliffs in the Jasmund National Park became famous through the Romantic painter Caspar David Friedrich, whose painting Kreidefelsen auf Rügen (Chalk Cliffs on Rügen), from around 1818, is one of the best-known images in German art. Friedrich was born in 1774 in Greifswald, not far from the island."
+    },
+    {
+      "id": "a2-48.s.quiz",
+      "type": "quiz",
+      "title": "Check your trip",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-48.q1",
+          "q": "Wir ___ jeden Tag im Meer geschwommen.",
+          "options": ["sind", "haben"],
+          "answer": 0,
+          "why": "sind",
+          "explain": "schwimmen is a movement verb and takes sein in the Perfekt.",
+          "whyNot": ["", "haben is wrong here."]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.q2",
+          "q": "Präteritum: Das Hotel ___ (sein) sehr schön, und wir ___ (haben) einen Balkon.",
+          "accept": ["war, hatten", "war hatten", "war ... hatten"],
+          "why": "war ... hatten",
+          "explain": "sein and haben are the verbs Germans usually put in the Präteritum, even in speech."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.q3",
+          "q": "The natural past: Es gibt jeden Abend Musik.",
+          "accept": ["Es gab jeden Abend Musik."],
+          "why": "Es gab jeden Abend Musik.",
+          "explain": "es gibt becomes es gab: much lighter than Es hat ... gegeben."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.q4",
+          "q": "Correct the mistake: Am Freitag wir sind nach Rügen gefahren.",
+          "accept": ["Am Freitag sind wir nach Rügen gefahren."],
+          "why": "Am Freitag sind wir nach Rügen gefahren.",
+          "explain": "With Am Freitag in position 1, the verb takes position 2 and the subject follows."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.q5",
+          "q": "Correct the mistake: Ich habe so viel Fisch gegesst!",
+          "accept": [
+            "Ich habe so viel Fisch gegessen!",
+            "Ich habe so viel Fisch gegessen."
+          ],
+          "why": "gegessen",
+          "explain": "essen has an irregular participle."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-48.q6",
+          "q": "The sign-off for Jonas writing to Frau Schulz:",
+          "options": ["Dein Jonas", "Ihre Jonas", "Ihr Jonas"],
+          "answer": 2,
+          "why": "Ihr Jonas",
+          "explain": "Frau Schulz gets Ihr, and Jonas is a man, so no -e.",
+          "whyNot": ["Dein is for du.", "Jonas is a man.", ""]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-48.q7",
+          "q": "In German: On the last evening it rained, but luckily we had a good book.",
+          "accept": [
+            "Am letzten Abend hat es geregnet, aber zum Glück hatten wir ein gutes Buch."
+          ],
+          "why": "Am letzten Abend hat es geregnet, aber zum Glück hatten wir ein gutes Buch.",
+          "explain": "Weather verb in the Perfekt with haben, haben itself in the Präteritum, and the verb second after Am letzten Abend."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-48.q8",
+          "q": "Which postcard sentence mix is natural?",
+          "options": [
+            "Wir sind nach Lissabon geflogen. Das Wetter war super, und wir haben Pastéis gegessen.",
+            "Wir haben nach Lissabon geflogen. Das Wetter hat super gewesen, und wir sind Pastéis gegessen.",
+            "Wir sind nach Lissabon flogen. Das Wetter war super, und wir waren Pastéis essen."
+          ],
+          "answer": 0,
+          "why": "sein for movement, war for the weather, haben + gegessen.",
+          "explain": "Check the sein/haben choice and the Präteritum for war.",
+          "whyNot": [
+            "",
+            "Wrong auxiliaries and hat gewesen.",
+            "Not a Perfekt form."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Memorise one ready-made story and change the details: Ich war in ... Wir sind mit dem ... gefahren. Das Wetter war ... Wir haben ... gegessen. Es war toll.",
+      "revisit": "a2-48.s.story"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1? Revise the sein verbs. Missed 2, 3 or 7? Reread the real-life mix. Missed 4? A glue word in position 1 means verb second. Missed 5? Make a list of ten irregular participles. Missed 6? Check the possessive on the card.",
+      "revisit": "a2-48.s.mix"
+    },
+    {
+      "min": 7,
+      "text": "Wunderbar. You're ready for every Wie war dein Urlaub? conversation."
+    }
+  ],
+  "task": {
+    "text": "Send a real postcard in German this month, to a neighbour, a teacher or a friend. If you can't travel, write one from your own town as if you were a tourist. And next Monday, tell a colleague or classmate about your weekend using at least one war, one hatte and two Perfekt verbs.",
+    "checklist": [
+      "A postcard written or sent",
+      "One war, one hatte, two Perfekt verbs spoken",
+      "Sein for movement"
+    ]
+  }
+}

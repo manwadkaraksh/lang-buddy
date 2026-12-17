@@ -1,0 +1,31 @@
+{
+  "key": "a2-p9",
+  "lessonId": "a2-p9",
+  "title": "Your complete A2 mock exam: the checklist",
+  "topic": "Other",
+  "tags": [
+    "exam",
+    "Goethe A2",
+    "telc A2",
+    "mock exam",
+    "Checkliste",
+    "exam writing"
+  ],
+  "rule": "The A2 exam has four parts, Lesen, Hören, Schreiben and Sprechen, and you need about 60 percent in each part to pass; do the official model test once under exam conditions before you book.",
+  "body": "**Hören tips**\n\n- Underline the region, day or person in each question before you listen.\n- In a planning conversation the answer is what is agreed at the end (*Abgemacht!*).\n- *wollten ... aber* means it did not happen.\n\n**Lesen tips**\n\n- In Teil 4 check what the ad really offers: a choir is not a Brazilian band, so the answer is *x*.\n- *UG* is the basement, *EG* the ground floor, *1. OG* the first floor.\n\n**For the exam** (Schreiben and Sprechen)\n\n- **Teil 1 message** (20 to 30 words, *du*): three points, one sentence each, greeting, sign-off with no comma.\n- **Teil 2 email** (30 to 40 words, *Sie*): three points, *Lieber Herr ...*, *Ihre*, *Viele Grüße* and your full name.\n- **Sprechen Teil 3**: suggest, refuse with a reason, counter-suggest, agree, summarise. Both partners in the mock are free at 12:00 and 17:00.\n\n**Score**\n\n- 64 to 80 of 80: you are ready, book the exam.\n- 48 to 63: a pass; redo the exam practice where you lost points.\n- Below 48: take the mock again in three weeks.",
+  "examples": [
+    {
+      "german": "Leider kann ich heute Abend nicht ins Kino kommen, weil ich Fieber habe.",
+      "english": "I can't come to the cinema tonight, I'm afraid, because I have a fever."
+    },
+    {
+      "german": "Können Sie mir bitte sagen, wie viel der Kurs kostet?",
+      "english": "Could you please tell me how much the course costs?"
+    },
+    {
+      "german": "Wie wäre es um zwölf? Da habe ich Zeit.",
+      "english": "How about twelve? I'm free then."
+    }
+  ],
+  "exceptions": "The mock is optional and never blocks anything. Check current exam dates, prices and registration rules with your exam centre."
+}

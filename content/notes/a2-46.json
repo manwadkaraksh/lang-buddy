@@ -1,0 +1,31 @@
+{
+  "key": "a2-46",
+  "lessonId": "a2-46",
+  "title": "The weather forecast",
+  "topic": "Phrases",
+  "tags": [
+    "Wetter",
+    "sollen",
+    "Wettervorhersage",
+    "aufziehen",
+    "Grad",
+    "exam writing"
+  ],
+  "rule": "Weather uses es (Es regnet). To report a forecast use sollen (Morgen soll es regnen); degrees are plural (Es sind 25 Grad); your own body takes mir ist (Mir ist kalt).",
+  "body": "| Noun | Adjective |\n| --- | --- |\n| die Sonne | sonnig |\n| die Wolke | wolkig / bewölkt |\n| der Wind | windig |\n| der Nebel | neblig |\n| der Sturm | stürmisch |\n\n- *Morgen regnet es.* / *Morgen wird es heiß.* / *Morgen **soll** es regnen.*\n- *Die Höchstwerte liegen bei 28 Grad.* *minus 5 Grad.*\n- *Am Nachmittag **ziehen** Wolken **auf**.* (separable)\n- *Gewitter* has thunder and lightning; *Sturm* is a gale.\n- Region and time: *im Norden*, *an der Küste*, *am Abend*, *im Laufe des Tages*.\n- Likelihood: *zeitweise*, *örtlich*, *vereinzelt*, *teils ... teils ...*, *möglich*.\n- Plans: *Wenn es regnet, gehen wir ins Museum.*\n\n**For the exam**\n\nIn Schreiben Teil 1 about the weather, report the forecast with *soll* (*Laut Wetterbericht soll es regnen*), suggest an alternative and ask what your friend thinks. Three points, 20 to 30 words.",
+  "examples": [
+    {
+      "german": "Morgen soll es sonnig werden.",
+      "english": "It's supposed to be sunny tomorrow."
+    },
+    {
+      "german": "Am Samstag ziehen von Westen Wolken auf.",
+      "english": "On Saturday clouds will move in from the west."
+    },
+    {
+      "german": "Mir ist kalt.",
+      "english": "I'm cold."
+    }
+  ],
+  "exceptions": "Not Ich bin kalt: Mir ist kalt. Not Es ist 25 Grad: Es sind 25 Grad. Not aufziehen Wolken: Wolken ziehen auf. In the south Es hat 30 Grad is common."
+}

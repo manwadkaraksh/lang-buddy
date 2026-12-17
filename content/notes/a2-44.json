@@ -1,0 +1,35 @@
+{
+  "key": "a2-44",
+  "lessonId": "a2-44",
+  "title": "Feelings and their prepositions",
+  "topic": "Verbs",
+  "tags": [
+    "Gefühle",
+    "sich freuen",
+    "Präpositionen",
+    "reflexive verbs",
+    "wo- da-",
+    "exam writing"
+  ],
+  "rule": "Learn feelings as chunks: sich freuen auf (future) / über (now) / für (a person), Angst haben vor + dative, stolz sein auf + accusative, zufrieden sein mit + dative.",
+  "body": "| Chunk | Case | Example |\n| --- | --- | --- |\n| sich freuen **auf** | Akk | Ich freue mich **auf** den Urlaub. |\n| sich freuen **über** | Akk | Ich freue mich **über** das Feedback. |\n| sich freuen **für** | Akk | Ich freue mich **für** dich! |\n| sich ärgern **über** | Akk | Ich ärgere mich **über** den Streik. |\n| Angst haben **vor** | Dat | Ich habe Angst **vor** dem Gespräch. |\n| stolz sein **auf** | Akk | Ich bin stolz **auf** dich. |\n| zufrieden sein **mit** | Dat | Wir sind zufrieden **mit** deiner Arbeit. |\n| sich interessieren **für** | Akk | Ich interessiere mich **für** Fotografie. |\n\n- Reflexive pronouns: *mich, dich, sich, uns, euch, sich.*\n- Things: *Worauf freust du dich? Darauf.* People: *Auf wen bist du stolz? Auf dich.*\n- *Ich freue mich darauf, dich zu sehen.* With *dass* you can drop *darüber*.\n- *sauer sein auf* a person, *sich ärgern über* a situation.\n\n**For the exam**\n\nIn Schreiben Teil 1 a congratulation needs the right preposition: *Ich freue mich so für dich!* A reply to an email with news reacts to the news (*Herzlichen Glückwunsch!*), answers the question and says if you can come.",
+  "examples": [
+    {
+      "german": "Ich freue mich über das Feedback.",
+      "english": "I'm happy about the feedback."
+    },
+    {
+      "german": "Ich habe Angst vor diesem Gespräch.",
+      "english": "I'm afraid of this meeting."
+    },
+    {
+      "german": "Wir sind sehr zufrieden mit deiner Arbeit.",
+      "english": "We're very happy with your work."
+    },
+    {
+      "german": "Worauf freust du dich?",
+      "english": "What are you looking forward to?"
+    }
+  ],
+  "exceptions": "Not für das Feedback: über. Not Angst von: Angst vor. Not darauf for a person: Auf wen? Auf dich. Mir ist langweilig means I'm bored; Ich bin langweilig means I'm boring."
+}

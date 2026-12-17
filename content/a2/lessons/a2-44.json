@@ -1,0 +1,1171 @@
+{
+  "id": "a2-44",
+  "number": "44",
+  "module": "a2-m9",
+  "title": "So proud, so relieved",
+  "goal": "Say how you feel and what about, using reflexive verbs and adjectives that come with fixed prepositions: sich freuen über, Angst haben vor, stolz sein auf.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya wrote three-point messages for the exam.",
+    "teaser": "A pilot, a footballer and a team lead."
+  },
+  "words": [
+    {
+      "id": "w.sich-freuen",
+      "de": "sich freuen",
+      "en": "to be happy, to look forward",
+      "pos": "verb",
+      "thirdPerson": "freut sich"
+    },
+    { "id": "w.stolz", "de": "stolz", "en": "proud", "pos": "adj" },
+    {
+      "id": "w.erleichtert",
+      "de": "erleichtert",
+      "en": "relieved",
+      "pos": "adj"
+    },
+    {
+      "id": "w.zufrieden",
+      "de": "zufrieden",
+      "en": "satisfied, content",
+      "pos": "adj"
+    },
+    {
+      "id": "w.angst",
+      "de": "Angst",
+      "en": "fear",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Ängste"
+    },
+    {
+      "id": "w.sich-aergern",
+      "de": "sich ärgern",
+      "en": "to be annoyed",
+      "pos": "verb",
+      "thirdPerson": "ärgert sich"
+    },
+    {
+      "id": "w.enttaeuscht",
+      "de": "enttäuscht",
+      "en": "disappointed",
+      "pos": "adj"
+    },
+    { "id": "w.sauer", "de": "sauer", "en": "cross, annoyed", "pos": "adj" },
+    {
+      "id": "w.gluckwunsch",
+      "de": "Glückwunsch",
+      "en": "congratulations",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Glückwünsche"
+    },
+    {
+      "id": "w.unbefristet",
+      "de": "unbefristet",
+      "en": "permanent, open-ended",
+      "pos": "adj"
+    },
+    {
+      "id": "w.sich-sorgen-machen",
+      "de": "sich Sorgen machen um",
+      "en": "to worry about",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.sich-interessieren",
+      "de": "sich interessieren für",
+      "en": "to be interested in",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-44.s.scene",
+      "type": "dialogue",
+      "title": "The meeting room, Friday, 10 am",
+      "caption": "Listen first without reading. Then listen again and read along. One good day, six feelings, and a mistake Stefan fixes in two words: über, not für.",
+      "moments": [
+        {
+          "id": "a2-44.scene.m1",
+          "scene": "office",
+          "time": "morning",
+          "place": "Friday, 10 am · the meeting room",
+          "lines": [
+            {
+              "id": "a2-44.scene.m1.1",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "So, Priya. Ich mach's kurz: Dein Vertrag wird unbefristet. Herzlichen Glückwunsch!",
+              "en": "Right, Priya. I'll keep it short: your contract is becoming permanent. Congratulations!"
+            },
+            {
+              "id": "a2-44.scene.m1.2",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Wirklich? Oh, ich bin so erleichtert! Ich hatte solche Angst vor diesem Gespräch.",
+              "en": "Really? Oh, I'm so relieved! I was so scared of this meeting."
+            },
+            {
+              "id": "a2-44.scene.m1.3",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Warum denn? Wir sind sehr zufrieden mit deiner Arbeit. Du findest Bugs, die sonst niemand findet.",
+              "en": "Why? We're very happy with your work. You find bugs that nobody else finds."
+            },
+            {
+              "id": "a2-44.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Danke! Ich freue mich wirklich für das Feedback.",
+              "en": "Thanks! I'm really happy for the feedback.",
+              "mistake": true
+            },
+            {
+              "id": "a2-44.scene.m1.5",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Über das Feedback. Aber gern.",
+              "en": "About the feedback. But you're welcome."
+            }
+          ],
+          "collects": [
+            "w.unbefristet",
+            "w.gluckwunsch",
+            "w.erleichtert",
+            "w.angst",
+            "w.zufrieden"
+          ]
+        },
+        {
+          "id": "a2-44.scene.m2",
+          "scene": "office",
+          "time": "morning",
+          "place": "Later, at the coffee machine",
+          "lines": [
+            {
+              "id": "a2-44.scene.m2.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Und? Erzähl!",
+              "en": "Well? Tell me!"
+            },
+            {
+              "id": "a2-44.scene.m2.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Unbefristet! Ich bin total stolz auf mich.",
+              "en": "Permanent! I'm really proud of myself."
+            },
+            {
+              "id": "a2-44.scene.m2.3",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Und Stefan hat mich korrigiert: über das Feedback, nicht für.",
+              "en": "And Stefan corrected me: über das Feedback, not für."
+            },
+            {
+              "id": "a2-44.scene.m2.4",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Yes! Ich freue mich so für dich! Und keine Sorge: Am Anfang habe ich für und über auch immer verwechselt.",
+              "en": "Yes! I'm so happy for you! And don't worry: at the start I always mixed up für and über too."
+            },
+            {
+              "id": "a2-44.scene.m2.5",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Servus! Hab ich's richtig gehört? Glückwunsch! Ich ärgere mich nur über eins: Jetzt hast du keine Ausrede mehr. Du musst Kuchen mitbringen!",
+              "en": "Hi! Did I hear that right? Congrats! I'm only annoyed about one thing: now you've got no excuse left. You have to bring cake!"
+            }
+          ],
+          "collects": ["w.stolz", "w.sich-aergern"]
+        },
+        {
+          "id": "a2-44.scene.m3",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "That evening, a video call to Pune",
+          "lines": [
+            {
+              "id": "a2-44.scene.m3.1",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Priya! Du siehst so glücklich aus!",
+              "en": "Priya! You look so happy!"
+            },
+            {
+              "id": "a2-44.scene.m3.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Bin ich auch, Amma. Und ich freue mich schon auf den Urlaub an der Ostsee.",
+              "en": "I am, Amma. And I'm already looking forward to the holiday on the Baltic coast."
+            },
+            {
+              "id": "a2-44.scene.m3.3",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Ich bin stolz auf dich. Habe ich das richtig gesagt?",
+              "en": "I'm proud of you. Did I say that right?"
+            },
+            {
+              "id": "a2-44.scene.m3.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Perfekt, Amma.",
+              "en": "Perfect, Amma."
+            }
+          ],
+          "collects": ["w.sich-freuen"]
+        }
+      ]
+    },
+    {
+      "id": "a2-44.s.hoeren",
+      "type": "exercise",
+      "title": "How do they feel?",
+      "skill": "hoeren",
+      "part": "Teil 2",
+      "intro": "How does each person feel? A tip: feelings come with fixed prepositions (Angst vor, stolz auf, sich freuen über, auf, für). If you know them, you understand faster. One option is not used.",
+      "source": {
+        "kind": "listen",
+        "place": "The office and a video call",
+        "lines": [
+          {
+            "id": "a2-44.hoeren.1",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Oh, ich bin so erleichtert! Ich hatte solche Angst vor diesem Gespräch.",
+            "en": "Oh, I'm so relieved! I was so scared of this meeting."
+          },
+          {
+            "id": "a2-44.hoeren.2",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Yes! Ich freue mich so für dich!",
+            "en": "Yes! I'm so happy for you!"
+          },
+          {
+            "id": "a2-44.hoeren.3",
+            "who": "lena",
+            "mood": "neutral",
+            "de": "Glückwunsch! Ich ärgere mich nur über eins: Jetzt hast du keine Ausrede mehr für Fehler!",
+            "en": "Congrats! I'm only annoyed about one thing: now you've got no excuse for mistakes!"
+          },
+          {
+            "id": "a2-44.hoeren.4",
+            "who": "amma",
+            "mood": "happy",
+            "de": "Priya, ich bin stolz auf dich.",
+            "en": "Priya, I'm proud of you."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-44.hoeren.q1",
+          "q": "Priya after the meeting",
+          "options": [
+            "relieved",
+            "happy for someone",
+            "annoyed about one thing",
+            "bored"
+          ],
+          "answer": 0,
+          "why": "ich bin so erleichtert."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.hoeren.q2",
+          "q": "Maya",
+          "options": [
+            "relieved",
+            "happy for Priya",
+            "annoyed about one thing",
+            "bored"
+          ],
+          "answer": 1,
+          "why": "Ich freue mich so für dich!"
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.hoeren.q3",
+          "q": "Lena",
+          "options": [
+            "relieved",
+            "happy for Priya",
+            "annoyed about one thing",
+            "bored"
+          ],
+          "answer": 2,
+          "why": "Ich ärgere mich nur über eins."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.hoeren.q4",
+          "q": "Amma",
+          "options": [
+            "worried",
+            "proud of Priya",
+            "annoyed about one thing",
+            "bored"
+          ],
+          "answer": 1,
+          "why": "ich bin stolz auf dich."
+        }
+      ]
+    },
+    {
+      "id": "a2-44.s.why",
+      "type": "explore",
+      "title": "Feelings come with prepositions",
+      "intro": "English says happy about, scared of, proud of. German has its own fixed partners, and each comes with a fixed case. Don't learn stolz or sich freuen alone: learn verb + preposition + case as one block. The reflexive pronoun matches the subject: ich mich, du dich, er sich, wir uns, ihr euch, sie sich.",
+      "body": {
+        "widget": "table",
+        "columns": ["Chunk", "Case", "Example"],
+        "deColumns": [0, 2],
+        "rows": [
+          ["sich freuen über", "Akk", "Ich freue mich über das Geschenk."],
+          ["sich freuen auf", "Akk", "Wir freuen uns auf den Urlaub."],
+          ["sich freuen für", "Akk", "Ich freue mich für dich!"],
+          ["sich ärgern über", "Akk", "Jonas ärgert sich über die Bahn."],
+          ["sich Sorgen machen um", "Akk", "Amma macht sich Sorgen um mich."],
+          [
+            "sich interessieren für",
+            "Akk",
+            "Carlos interessiert sich für Fußball."
+          ],
+          ["Angst haben vor", "Dat", "Ich habe Angst vor der Prüfung."],
+          ["stolz sein auf", "Akk", "Frau Schulz ist stolz auf ihren Enkel."],
+          [
+            "zufrieden sein mit",
+            "Dat",
+            "Stefan ist zufrieden mit dem Projekt."
+          ],
+          ["enttäuscht sein von", "Dat", "Ich bin enttäuscht von dem Film."],
+          ["sauer sein auf", "Akk", "Bist du sauer auf mich?"]
+        ]
+      },
+      "fact": "Learn the chunks like a phone number. The case after the preposition is fixed too: vor and mit and von take the dative, auf and über and für take the accusative here."
+    },
+    {
+      "id": "a2-44.s.freuen",
+      "type": "explore",
+      "title": "The über / auf / für trick",
+      "intro": "This is the pair that trips everybody up, Maya included. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-44.freuen.ueber",
+            "label": "sich freuen über",
+            "de": "Ich freue mich über deinen Besuch.",
+            "detail": "It's here already, or it happened: you're here, and I'm happy.",
+            "listen": true
+          },
+          {
+            "id": "a2-44.freuen.auf",
+            "label": "sich freuen auf",
+            "de": "Ich freue mich auf deinen Besuch.",
+            "detail": "It's coming: you're coming next week, and I'm looking forward to it. auf is like looking up the road at something coming towards you.",
+            "listen": true
+          },
+          {
+            "id": "a2-44.freuen.fuer",
+            "label": "sich freuen für",
+            "de": "Ich freue mich für dich.",
+            "detail": "A person had good luck: happy for you. Things take über, never für.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-44.s.words",
+      "type": "explore",
+      "title": "Feeling words, and how to ask",
+      "intro": "When the thing is not a person, German glues the preposition onto wo- for questions and da- for it or that. Before a vowel add an r: worüber, darauf. For people keep the preposition and use a normal pronoun: Auf wen bist du stolz? Auf dich.",
+      "body": {
+        "widget": "table",
+        "columns": ["Preposition", "Question", "Answer"],
+        "deColumns": [1, 2],
+        "rows": [
+          ["über", "Worüber freust du dich?", "Ich freue mich darüber."],
+          ["auf", "Worauf freust du dich?", "Ich freue mich darauf."],
+          ["vor", "Wovor hast du Angst?", "Ich habe keine Angst davor."],
+          ["mit", "Womit bist du zufrieden?", "Ich bin damit zufrieden."],
+          [
+            "für",
+            "Wofür interessierst du dich?",
+            "Ich interessiere mich dafür."
+          ]
+        ]
+      },
+      "fact": "A da-word can also point forward to a clause: Ich freue mich darauf, dich zu sehen. Ich habe Angst davor, Fehler zu machen. With a dass clause you can drop it: Ich freue mich, dass du da bist."
+    },
+    {
+      "id": "a2-44.s.adjectives",
+      "type": "explore",
+      "title": "Feeling words without a preposition",
+      "intro": "Strengthen them with words you know: ein bisschen nervös, ziemlich gestresst, total begeistert, so erleichtert.",
+      "body": {
+        "widget": "table",
+        "columns": ["Positive", "Negative", "In between"],
+        "deColumns": [0, 1, 2],
+        "rows": [
+          ["glücklich", "traurig", "nervös"],
+          ["froh", "enttäuscht", "aufgeregt"],
+          ["erleichtert", "sauer, wütend", "überrascht"],
+          ["begeistert", "gestresst", "müde"],
+          ["zufrieden", "einsam", "neugierig"]
+        ]
+      },
+      "fact": "aufgeregt can be happy excitement or nervous jitters. For pure joy about something coming, Germans say Ich freue mich riesig darauf!"
+    },
+    {
+      "id": "a2-44.s.think",
+      "type": "walkthrough",
+      "title": "Fix: Ich freue mich für das Feedback",
+      "goal": "I'm happy about the feedback.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-44.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "w",
+                "text": "Ich freue mich für das Feedback.",
+                "at": [30, 40],
+                "size": 24,
+                "tone": "muted",
+                "lang": "de"
+              },
+              { "do": "strike", "target": "w" }
+            ]
+          },
+          {
+            "at": "a2-44.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Ich freue mich über das Feedback.",
+                "at": [30, 100],
+                "size": 24,
+                "lang": "de"
+              },
+              { "do": "underline", "target": "a", "tone": "accent" },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "für = a person. über = a thing, now",
+                "at": [30, 138],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-44.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Ich freue mich auf den Urlaub.",
+                "at": [30, 200],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "auf = in the future",
+                "at": [30, 238],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-44.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Angst vor der Prüfung",
+                "at": [30, 295],
+                "size": 24,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "vor + dative, never von",
+                "at": [30, 333],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-44.think.5",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Worauf freust du dich?",
+                "at": [30, 365],
+                "size": 24,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "step",
+          "id": "a2-44.think.1",
+          "ask": "Why did Stefan correct Priya?",
+          "answer": "für is for people only. A thing that makes you happy takes über: Ich freue mich über das Feedback.",
+          "why": "Ich freue mich für dich. Ich freue mich über das Feedback."
+        },
+        {
+          "kind": "try",
+          "id": "a2-44.think.2",
+          "prompt": "Your friend comes to visit next week and you're looking forward to it:",
+          "options": [
+            "Ich freue mich auf deinen Besuch.",
+            "Ich freue mich über deinen Besuch.",
+            "Ich freue mich für deinen Besuch."
+          ],
+          "answer": 0,
+          "explain": "The visit is in the future: auf.",
+          "whyNot": [
+            "",
+            "über is for something already here.",
+            "für is for people."
+          ],
+          "build": "Ich freue mich **auf** deinen Besuch."
+        },
+        {
+          "kind": "try",
+          "id": "a2-44.think.3",
+          "prompt": "The flowers are here and you're happy about them:",
+          "options": [
+            "Ich freue mich über die Blumen.",
+            "Ich freue mich auf die Blumen.",
+            "Ich freue mich für die Blumen."
+          ],
+          "answer": 0,
+          "explain": "They are here already: über.",
+          "whyNot": ["", "auf is for something coming.", "für is for people."]
+        },
+        {
+          "kind": "try",
+          "id": "a2-44.think.4",
+          "prompt": "I'm afraid of the exam:",
+          "options": [
+            "Ich habe Angst vor der Prüfung.",
+            "Ich habe Angst von der Prüfung.",
+            "Ich habe Angst auf die Prüfung."
+          ],
+          "answer": 0,
+          "explain": "Angst haben vor + dative.",
+          "whyNot": [
+            "",
+            "von is not the partner of Angst.",
+            "auf is not the partner of Angst."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-44.think.5",
+          "prompt": "Ask what someone is interested in (Ich interessiere mich für Fotografie):",
+          "options": [
+            "Wofür interessierst du dich?",
+            "Worauf interessierst du dich?",
+            "Was interessierst du dich?"
+          ],
+          "answer": 0,
+          "explain": "für + wo = wofür.",
+          "whyNot": [
+            "",
+            "The preposition is für, so wofür.",
+            "The preposition is missing."
+          ]
+        },
+        {
+          "kind": "step",
+          "id": "a2-44.think.6",
+          "ask": "So what are the three blocks to learn first?",
+          "answer": "Ich freue mich auf ... (future) · Ich freue mich über ... (now) · Ich habe Angst vor ... (dative).",
+          "why": "Everything else can wait."
+        }
+      ],
+      "finish": { "de": "Ich freue mich über das Feedback.", "who": "priya" }
+    },
+    {
+      "id": "a2-44.s.practice",
+      "type": "practice",
+      "title": "Feelings and prepositions",
+      "rule": "sich freuen auf (future), über (now), für (a person). Angst haben vor + dative. stolz sein auf + accusative. The reflexive pronoun matches the subject. wo(r)- for questions, da(r)- for answers.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-44.prac.q1",
+          "q": "Wir freuen ___ auf die Party.",
+          "accept": ["uns", "Wir freuen uns auf die Party."],
+          "why": "wir takes uns."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.prac.q2",
+          "q": "Ich freue mich ___ deinen Besuch nächste Woche.",
+          "options": ["auf", "über", "für"],
+          "answer": 0,
+          "why": "The visit is in the future: auf.",
+          "whyNot": [
+            "",
+            "über is for something already here.",
+            "für is for people."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.prac.q3",
+          "q": "Danke für die Blumen! Ich freue mich sehr ___ die Blumen.",
+          "options": ["über", "auf", "für"],
+          "answer": 0,
+          "why": "The flowers are already here: über.",
+          "whyNot": ["", "auf is for something coming.", "für is for people."]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-44.prac.q4",
+          "q": "Correct the mistake: Ich habe Angst von der Prüfung.",
+          "accept": ["Ich habe Angst vor der Prüfung."],
+          "why": "Angst haben vor + dative."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-44.prac.q5",
+          "q": "Ask with a wo-word: Ich interessiere mich für Fotografie.",
+          "accept": [
+            "Wofür interessierst du dich?",
+            "Wofür interessieren Sie sich?"
+          ],
+          "why": "für is a thing here, so wofür."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.prac.q6",
+          "q": "Ich bin sauer ___ Jonas.",
+          "options": ["auf", "über", "mit"],
+          "answer": 0,
+          "why": "sauer sein auf + accusative, for a person.",
+          "whyNot": [
+            "",
+            "über is for situations: sich ärgern über.",
+            "mit is not the partner of sauer."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-44.prac.q7",
+          "q": "In German: She is proud of her daughter.",
+          "accept": ["Sie ist stolz auf ihre Tochter."],
+          "why": "stolz auf + accusative."
+        }
+      ]
+    },
+    {
+      "id": "a2-44.s.cards",
+      "type": "flipCards",
+      "title": "Sharing news",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-44.card.1",
+          "de": "Stell dir vor: ...! Ich habe tolle Neuigkeiten!",
+          "back": "Share good news."
+        },
+        {
+          "id": "a2-44.card.2",
+          "de": "Herzlichen Glückwunsch! Das freut mich für dich!",
+          "back": "React to good news.",
+          "wordId": "w.gluckwunsch"
+        },
+        {
+          "id": "a2-44.card.3",
+          "de": "Leider ... Ich bin ein bisschen enttäuscht, weil ...",
+          "back": "Share bad news.",
+          "wordId": "w.enttaeuscht"
+        },
+        {
+          "id": "a2-44.card.4",
+          "de": "Das tut mir leid. Oh nein! Kopf hoch!",
+          "back": "React to bad news."
+        },
+        {
+          "id": "a2-44.card.5",
+          "de": "Ich bin so erleichtert / stolz / nervös.",
+          "back": "Say how you feel.",
+          "wordId": "w.erleichtert"
+        },
+        {
+          "id": "a2-44.card.6",
+          "de": "Mach dir keine Sorgen. Das wird schon.",
+          "back": "Comfort someone.",
+          "wordId": "w.sich-sorgen-machen"
+        }
+      ]
+    },
+    {
+      "id": "a2-44.s.lesen",
+      "type": "exercise",
+      "title": "An email with news",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "Aylin writes to Priya. Read it, then choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "email",
+          "from": "Aylin",
+          "to": "Priya Nair",
+          "subject": "Tolle Neuigkeiten!",
+          "subjectEn": "Great news!",
+          "greeting": {
+            "id": "a2-44.mail.greeting",
+            "de": "Liebe Priya,",
+            "en": "Dear Priya,"
+          },
+          "body": [
+            {
+              "id": "a2-44.mail.1",
+              "de": "ich habe tolle Neuigkeiten: Ich habe die Prüfung als Pflegefachfrau in Deutschland bestanden! Jetzt ist meine Ausbildung aus der Türkei endlich anerkannt.",
+              "en": "I have great news: I've passed the exam as a nurse in Germany! Now my training from Turkey is finally recognised."
+            },
+            {
+              "id": "a2-44.mail.2",
+              "de": "Ich bin so erleichtert, ich hatte zwei Jahre lang Angst vor dieser Prüfung. Am Samstag feiern wir bei mir. Ich freue mich schon sehr darauf, dich zu sehen! Bringst du dein Dal mit?",
+              "en": "I'm so relieved, I was afraid of this exam for two years. On Saturday we're celebrating at mine. I'm already really looking forward to seeing you! Will you bring your dal?"
+            }
+          ],
+          "closing": {
+            "id": "a2-44.mail.closing",
+            "de": "Liebe Grüße",
+            "en": "Love"
+          },
+          "signature": "Aylin"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-44.lesen.q1",
+          "q": "Warum ist Aylin erleichtert?",
+          "options": [
+            "Sie hat eine neue Wohnung.",
+            "Sie hat die Prüfung bestanden.",
+            "Sie fährt in die Türkei."
+          ],
+          "answer": 1,
+          "why": "Ich habe die Prüfung bestanden."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.lesen.q2",
+          "q": "Wie lange hatte sie Angst?",
+          "options": ["zwei Wochen", "zwei Monate", "zwei Jahre"],
+          "answer": 2,
+          "why": "zwei Jahre lang Angst vor dieser Prüfung."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.lesen.q3",
+          "q": "Worauf freut sich Aylin?",
+          "options": ["auf die Arbeit", "auf Priya", "auf die Türkei"],
+          "answer": 1,
+          "why": "Ich freue mich schon sehr darauf, dich zu sehen."
+        }
+      ]
+    },
+    {
+      "id": "a2-44.s.schreiben",
+      "type": "yourTurn",
+      "title": "Congratulations",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "Answer Aylin (20 to 30 words).",
+      "points": [
+        "Congratulate her and say how you feel.",
+        "Say if you can come on Saturday.",
+        "Answer her question about the dal."
+      ],
+      "words": [
+        "Liebe Aylin,",
+        "Herzlichen Glückwunsch! Ich freue mich so für dich!",
+        "Am Samstag komme ich gern.",
+        "Ich bringe mein Dal mit."
+      ],
+      "wordTarget": { "min": 20, "max": 30 },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-44.chat.1",
+              "who": "priya",
+              "de": "Liebe Aylin, herzlichen Glückwunsch! Ich freue mich so für dich! Am Samstag komme ich sehr gern. Und natürlich bringe ich mein Dal mit, einen großen Topf! Viele Grüße, Priya",
+              "en": "Dear Aylin, congratulations! I'm so happy for you! I'm very glad to come on Saturday. And of course I'll bring my dal, a big pot! Best wishes, Priya",
+              "time": "19:20"
+            }
+          ]
+        }
+      },
+      "tip": "Ich freue mich für dich: für goes with a person. Three points, three sentences."
+    },
+    {
+      "id": "a2-44.s.sprechen",
+      "type": "yourTurn",
+      "title": "A happy day",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Card: Ein glücklicher Tag. Talk for about a minute. Answer all four questions.",
+      "points": [
+        "Was ist passiert?",
+        "Wann?",
+        "Mit wem hast du gefeiert?",
+        "Wie hast du dich gefühlt?"
+      ],
+      "words": [
+        "Ich habe ... bekommen / bestanden.",
+        "Das war am ...",
+        "Wir haben ... gefeiert.",
+        "Ich war so erleichtert / stolz."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Mein Vertrag wurde unbefristet. Das hat mir mein Teamleiter am Freitag gesagt.",
+            "en": "My contract became permanent. My team lead told me on Friday."
+          },
+          {
+            "de": "Das war am Freitagvormittag, im Besprechungsraum.",
+            "en": "That was on Friday morning, in the meeting room."
+          },
+          {
+            "de": "Ich habe mit meinen Kollegen Kuchen gegessen, und abends habe ich mit meiner Mutter telefoniert.",
+            "en": "I ate cake with my colleagues, and in the evening I phoned my mother."
+          },
+          {
+            "de": "Ich war so erleichtert und stolz auf mich. Ich hatte vorher Angst vor dem Gespräch.",
+            "en": "I was so relieved and proud of myself. Before that I was afraid of the meeting."
+          }
+        ]
+      },
+      "tip": "Say how you feel with the right prepositions: stolz auf mich, Angst vor dem Gespräch."
+    },
+    {
+      "id": "a2-44.s.bild",
+      "type": "yourTurn",
+      "title": "The meeting room",
+      "skill": "bild",
+      "task": "Describe the photo of a meeting room. Then say how Priya feels after her meeting, with prepositions: stolz auf, erleichtert, Angst vor.",
+      "points": [
+        "What can you see, and where?",
+        "Who would sit here, and what would they talk about?",
+        "Say how Priya feels, with the right prepositions."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Hier könnte man ...",
+        "Ich bin stolz auf ...",
+        "Ich hatte Angst vor ..."
+      ],
+      "picture": {
+        "id": "meeting-room-wood",
+        "spots": [
+          {
+            "id": "mr-tisch",
+            "x": 55,
+            "y": 52,
+            "article": "der",
+            "de": "Tisch",
+            "en": "the table"
+          },
+          {
+            "id": "mr-stuhl",
+            "x": 47,
+            "y": 75,
+            "article": "der",
+            "de": "Stuhl",
+            "en": "the chair"
+          },
+          {
+            "id": "mr-klima",
+            "x": 64,
+            "y": 12,
+            "article": "die",
+            "de": "Klimaanlage",
+            "en": "the air conditioner"
+          },
+          {
+            "id": "mr-bildschirm",
+            "x": 90,
+            "y": 30,
+            "article": "der",
+            "de": "Bildschirm",
+            "en": "the screen"
+          },
+          {
+            "id": "mr-regal",
+            "x": 80,
+            "y": 42,
+            "article": "das",
+            "de": "Regal",
+            "en": "the shelf"
+          },
+          {
+            "id": "mr-glaswand",
+            "x": 7,
+            "y": 30,
+            "article": "die",
+            "de": "Glaswand",
+            "en": "the glass wall"
+          },
+          {
+            "id": "mr-boden",
+            "x": 50,
+            "y": 95,
+            "article": "der",
+            "de": "Boden",
+            "en": "the floor"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Das ist ein Besprechungsraum mit einem langen Holztisch und vielen Stühlen.",
+            "en": "This is a meeting room with a long wooden table and many chairs."
+          },
+          {
+            "de": "An der Wand hängt ein großes Plakat. Rechts sieht man einen Bildschirm und ein weißes Regal.",
+            "en": "On the wall hangs a big poster. On the right you can see a screen and a white shelf."
+          },
+          {
+            "de": "Hier könnte Stefan mit Priya sprechen. Er ist zufrieden mit ihrer Arbeit.",
+            "en": "Stefan could talk to Priya here. He is satisfied with her work."
+          },
+          {
+            "de": "Priya ist erleichtert und stolz auf sich. Sie hatte Angst vor dem Gespräch.",
+            "en": "Priya is relieved and proud of herself. She was afraid of the meeting."
+          }
+        ]
+      },
+      "tip": "stolz auf + accusative, Angst haben vor + dative, sich freuen über for something that is here."
+    },
+    {
+      "id": "a2-44.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-44.mistake.1",
+          "when": "The meeting room",
+          "setup": "Priya thanks Stefan for the feedback.",
+          "said": {
+            "id": "a2-44.mistake.1.said",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Ich freue mich wirklich für das Feedback.",
+            "en": "I'm really happy about the feedback."
+          },
+          "reply": {
+            "id": "a2-44.mistake.1.reply",
+            "who": "stefan",
+            "mood": "neutral",
+            "de": "Über das Feedback. Für ist nur für Personen.",
+            "en": "Über das Feedback. Für is only for people."
+          },
+          "fix": "für is for people: Ich freue mich für dich. Things take über: Ich freue mich über das Feedback."
+        },
+        {
+          "id": "a2-44.mistake.2",
+          "when": "The A2 class",
+          "setup": "Carlos talks about the exam.",
+          "said": {
+            "id": "a2-44.mistake.2.said",
+            "who": "carlos",
+            "mood": "confused",
+            "de": "Ich habe Angst von der Prüfung.",
+            "en": "I'm afraid of the exam."
+          },
+          "reply": {
+            "id": "a2-44.mistake.2.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Angst vor der Prüfung. Vor mit dem Dativ, nie von.",
+            "en": "Angst vor der Prüfung. Vor with the dative, never von."
+          },
+          "fix": "Angst haben vor + dative."
+        },
+        {
+          "id": "a2-44.mistake.3",
+          "when": "The A2 class",
+          "setup": "Aylin tells the class how she feels today.",
+          "said": {
+            "id": "a2-44.mistake.3.said",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Ich bin sauer über Jonas.",
+            "en": "I'm cross with Jonas."
+          },
+          "reply": {
+            "id": "a2-44.mistake.3.reply",
+            "who": "brandt",
+            "mood": "happy",
+            "de": "Auf Jonas: sauer sein auf. Mit Situationen sagen Sie: sich ärgern über.",
+            "en": "Auf Jonas: sauer sein auf. For situations you say: sich ärgern über."
+          },
+          "fix": "sauer sein auf + a person. sich ärgern über + a situation. With a team lead, Ich bin ein bisschen enttäuscht is safer than sauer."
+        }
+      ]
+    },
+    {
+      "id": "a2-44.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "German has a famous saying: Vorfreude ist die schönste Freude, anticipation is the greatest joy. It's the feeling of sich freuen auf. English borrowed Schadenfreude, pleasure at someone else's bad luck, but German has a friendly counterpart too: Mitfreude, being happy for someone, sich mitfreuen. Maya does a lot of Mitfreude in this lesson."
+    },
+    {
+      "id": "a2-44.s.quiz",
+      "type": "quiz",
+      "title": "Check your feelings",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-44.q1",
+          "q": "Wir freuen ___ auf die Party.",
+          "accept": ["uns", "Wir freuen uns auf die Party."],
+          "why": "uns",
+          "explain": "wir takes uns. The reflexive pronoun always matches the subject."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.q2",
+          "q": "Ich freue mich ___ deinen Besuch nächste Woche.",
+          "options": ["auf", "über"],
+          "answer": 0,
+          "why": "auf",
+          "explain": "The visit is in the future, so you're looking forward to it.",
+          "whyNot": ["", "über is for something already here."]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.q3",
+          "q": "Danke für die Blumen! Ich freue mich sehr ___ die Blumen.",
+          "options": ["über", "auf"],
+          "answer": 0,
+          "why": "über",
+          "explain": "The flowers are already here: you're happy about them.",
+          "whyNot": ["", "auf is for something in the future."]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-44.q4",
+          "q": "Correct the mistake: Ich habe Angst von der Prüfung.",
+          "accept": ["Ich habe Angst vor der Prüfung."],
+          "why": "Ich habe Angst vor der Prüfung.",
+          "explain": "Angst haben goes with vor + dative, never von."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-44.q5",
+          "q": "Ask with a wo-word: Ich interessiere mich für Fotografie.",
+          "accept": [
+            "Wofür interessierst du dich?",
+            "Wofür interessieren Sie sich?"
+          ],
+          "why": "Wofür interessierst du dich?",
+          "explain": "für is a thing here (photography), so it becomes wofür."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.q6",
+          "q": "Ich bin sauer ___ Jonas.",
+          "options": ["über", "auf", "mit"],
+          "answer": 1,
+          "why": "auf",
+          "explain": "sauer sein auf + accusative, for a person you're cross with.",
+          "whyNot": [
+            "Situations take sich ärgern über.",
+            "",
+            "mit is not the partner."
+          ]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-44.q7",
+          "q": "In German: She is proud of her daughter.",
+          "accept": ["Sie ist stolz auf ihre Tochter."],
+          "why": "Sie ist stolz auf ihre Tochter.",
+          "explain": "stolz auf + accusative, and a feminine possessive doesn't change in the accusative: ihre Tochter."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-44.q8",
+          "q": "Which three sentences have the right prepositions?",
+          "options": [
+            "Ich freue mich über das gute Wetter. Ich freue mich auf das Wochenende. Ich ärgere mich über meinen Nachbarn.",
+            "Ich freue mich für das gute Wetter. Ich freue mich über das Wochenende. Ich ärgere mich auf meinen Nachbarn.",
+            "Ich freue mich auf das gute Wetter. Ich freue mich für das Wochenende. Ich ärgere mich mit meinen Nachbarn."
+          ],
+          "answer": 0,
+          "why": "über for something here, auf for the future, ärgern über.",
+          "explain": "Check the prepositions first, then the case after them.",
+          "whyNot": [
+            "",
+            "für is for people, and ärgern takes über.",
+            "The weather is here already, and ärgern takes über."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Learn just three blocks this week and say them every day: Ich freue mich auf ... (future), Ich freue mich über ... (now), Ich habe Angst vor ... (+ dative). Everything else can wait.",
+      "revisit": "a2-44.s.freuen"
+    },
+    {
+      "min": 4,
+      "text": "Nearly there. Missed 1? Revise the reflexive pronouns. Missed 2 or 3? Reread the über / auf trick. Missed 4, 6 or 7? Write the chunks on flashcards, preposition on the back. Missed 5? Practise the wo(r)- table, with the extra r before a vowel.",
+      "revisit": "a2-44.s.why"
+    },
+    {
+      "min": 7,
+      "text": "Brilliant. Start using Worauf freust du dich? as a conversation starter: Germans love answering it."
+    }
+  ],
+  "task": {
+    "text": "Ask three people this week Worauf freust du dich? or Worauf freuen Sie sich? (a classmate, a colleague, a shop owner you chat with) and answer the question yourself too.",
+    "checklist": [
+      "Worauf freust du dich? asked three times",
+      "My own answer with auf",
+      "One sentence with über for something that is here"
+    ]
+  }
+}

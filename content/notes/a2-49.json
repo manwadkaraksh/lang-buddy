@@ -1,0 +1,31 @@
+{
+  "key": "a2-49",
+  "lessonId": "a2-49",
+  "title": "Planning together (Sprechen Teil 3)",
+  "topic": "Phrases",
+  "tags": [
+    "Sprechen Teil 3",
+    "planen",
+    "Uhrzeit",
+    "passen",
+    "vorschlagen",
+    "exam writing"
+  ],
+  "rule": "Planning has five moves: suggest, refuse with a reason, counter-suggest, agree, summarise. Use am for days, um for clock times, and passen with the dative.",
+  "body": "| Move | Phrases |\n| --- | --- |\n| Suggest | Wollen wir ...? Wie wäre es mit ...? Wir könnten ... Lass uns ... |\n| Refuse with a reason | Da kann ich leider nicht, da ... |\n| Counter-suggest | Aber um ... habe ich Zeit. |\n| Agree | Einverstanden. Abgemacht! Das passt mir gut. |\n| Summarise | Also, dann treffen wir uns um ... |\n\n- *am* Freitag, *um* halb neun, *ab* acht, *bis* sieben, *von ... bis ...*, *zwischen ... und ...*, *gegen* sechs.\n- *halb neun* = 8:30. *Viertel nach drei* = 3:15.\n- *Passt **dir** das? Das passt **mir**.* (dative)\n- After *Dann* or a time phrase in position 1 the verb is second.\n- Tasks: *Ich kümmere mich um ...* *Ich hätte lieber ...*\n\n**For the exam**\n\nIn Sprechen Teil 3 react to your partner, give a reason with every refusal, ask *Und du?* and finish with *Also, dann ...*. For a written invitation (Schreiben Teil 2) give the reason, the day and time, and say what the guest can bring.",
+  "examples": [
+    {
+      "german": "Da kann ich leider nicht, da muss ich arbeiten.",
+      "english": "I can't then, I'm afraid, I have to work."
+    },
+    {
+      "german": "Freitag passt mir. Aber erst ab acht.",
+      "english": "Friday works for me. But only from eight."
+    },
+    {
+      "german": "Also, dann treffen wir uns um halb neun.",
+      "english": "So, we meet at half past eight."
+    }
+  ],
+  "exceptions": "Not passt mich: passt mir. Not um Freitag or am acht Uhr: am Freitag, um acht Uhr. Not Ich habe keine Zeit alone: add a reason and an alternative. Lass uns (du), Lasst uns (ihr), Lassen Sie uns (Sie)."
+}

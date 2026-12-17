@@ -538,6 +538,94 @@
       "source": "https://commons.wikimedia.org/wiki/File:Coffee_in_Montreal_(Unsplash).jpg",
       "licence": "CC0",
       "site": "Wikimedia Commons"
+    },
+    {
+      "id": "train-interior",
+      "file": "/learn/photos/train-interior.webp",
+      "alt": "The inside of a city train carriage in the evening. Passengers sit on yellow and grey seats along both sides: two people chatting on the left, a woman in a grey jacket looking at her phone on the right. Silver handrails curve overhead, a display with the next stop glows at the top, and a long aisle leads to the far end.",
+      "width": 1200,
+      "height": 900,
+      "author": "Chris Light",
+      "source": "https://commons.wikimedia.org/wiki/File:MVG_C_interior_19-05-23_726.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "laptop-desk",
+      "file": "/learn/photos/laptop-desk.webp",
+      "alt": "A tidy wooden desk by a window, with an open laptop in the middle. On the left stands a small green plant, behind it hang a beige curtain and a white desk lamp, and a large monitor fills the right edge.",
+      "width": 1200,
+      "height": 800,
+      "author": "Norbert Levajsics levajsics",
+      "source": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_neat_desk_(Unsplash).jpg",
+      "licence": "CC0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "binz-pier",
+      "file": "/learn/photos/binz-pier.webp",
+      "alt": "The entrance of the pier at Binz under a grey, cloudy sky. A sign saying Seebad Binz hangs between two posts above a long wooden deck with railings. A few people stand at the far end and on the left, red life rings hang on the posts, and the sea stretches out behind.",
+      "width": 1200,
+      "height": 900,
+      "author": "Lukas Beck",
+      "source": "https://commons.wikimedia.org/wiki/File:Seebr%C3%BCcke_in_Binz_auf_der_Insel_R%C3%BCgen.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "notebook-desk",
+      "file": "/learn/photos/notebook-desk.webp",
+      "alt": "A wooden desk seen from above. A dark laptop fills the top left, with a green pen below it and a green sticky note. On the right lie a red diary with the letters ABC, coloured sticky tabs, a yellow highlighter and a white phone.",
+      "width": 1200,
+      "height": 800,
+      "author": "www.Pixel.la Free Stock Photos",
+      "source": "https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg",
+      "licence": "CC0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "sellin-beach-chairs",
+      "file": "/learn/photos/sellin-beach-chairs.webp",
+      "alt": "Rows of white roofed wicker beach chairs, called Strandkörbe, on light sand. Each has a number painted on it, and a small child in an orange and grey jacket walks between them at the bottom left.",
+      "width": 1200,
+      "height": 495,
+      "author": "Dietmar Rabich",
+      "source": "https://commons.wikimedia.org/wiki/File:Sellin,_Strandk%C3%B6rbe_am_Hauptstrand_--_2009_--_1177.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "meeting-room-wood",
+      "file": "/learn/photos/meeting-room-wood.webp",
+      "alt": "A meeting room with a long wooden table and eight wooden chairs with cream seats. On the white wall behind hangs a large poster with a timeline, with two air conditioners above it. On the right stand a big dark screen and a white honeycomb shelf with books, and on the left a glass wall.",
+      "width": 1200,
+      "height": 900,
+      "author": "Hoai Chonag Fornai",
+      "source": "https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Nanshan_Shekou_Sea_World_Dang_Qun_Office_meeting_room_wooden_furniture_night_April_2025_R12S_02.jpg",
+      "licence": "CC0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "school-class-teacher",
+      "file": "/learn/photos/school-class-teacher.webp",
+      "alt": "A busy classroom. A woman in a green jacket sits on a stool at the front, in front of a large whiteboard with writing on it. A flag hangs from the wall. Pupils sit at desks with open books, and a boy and a girl sit on the floor against the wall. A teacher's desk stands by the window on the left.",
+      "width": 1200,
+      "height": 900,
+      "author": "Harrison Keely",
+      "source": "https://commons.wikimedia.org/wiki/File:Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg",
+      "licence": "CC BY 4.0",
+      "site": "Wikimedia Commons"
+    },
+    {
+      "id": "party-feast",
+      "file": "/learn/photos/party-feast.webp",
+      "alt": "A table covered with party food: round plates of pizza, noodles, fried chicken, spring rolls and golden snack balls. In the middle stands a white cake decorated like a suit with a black bow tie, next to a small boxed present, in front of long brown curtains.",
+      "width": 1200,
+      "height": 781,
+      "author": "Sannidhishetty",
+      "source": "https://commons.wikimedia.org/wiki/File:Birthday_Party_Feast_Spread.jpg",
+      "licence": "CC BY-SA 4.0",
+      "site": "Wikimedia Commons"
     }
   ]
 }

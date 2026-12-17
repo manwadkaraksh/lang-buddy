@@ -1,0 +1,1449 @@
+{
+  "id": "a2-50",
+  "number": "50",
+  "module": "a2-m9",
+  "title": "The one-year party",
+  "goal": "Follow and join ten short real-life conversations at a party, and see how much of your A2 German you now use without thinking.",
+  "minutes": 30,
+  "story": {
+    "previously": "Priya planned her party: Friday, half past eight, dal.",
+    "teaser": "Ten conversations, and one big question: is she ready?"
+  },
+  "words": [
+    {
+      "id": "w.glueckwunsch-zu",
+      "de": "Herzlichen Glückwunsch",
+      "en": "congratulations",
+      "pos": "phrase"
+    },
+    {
+      "id": "w.pfand",
+      "de": "Pfand",
+      "en": "bottle deposit",
+      "pos": "noun",
+      "article": "das"
+    },
+    {
+      "id": "w.vase",
+      "de": "Vase",
+      "en": "vase",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Vasen"
+    },
+    {
+      "id": "w.nachtruhe",
+      "de": "Nachtruhe",
+      "en": "quiet hours",
+      "pos": "noun",
+      "article": "die"
+    },
+    {
+      "id": "w.brigadeiro",
+      "de": "Brigadeiro",
+      "en": "brigadeiro (chocolate ball)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Brigadeiros"
+    },
+    {
+      "id": "w.gelber-sack",
+      "de": "gelber Sack",
+      "en": "yellow bag (for packaging)",
+      "pos": "noun",
+      "article": "der"
+    },
+    { "id": "w.prost", "de": "Prost!", "en": "cheers", "pos": "phrase" },
+    {
+      "id": "w.verpassen",
+      "de": "verpassen",
+      "en": "to miss",
+      "pos": "verb",
+      "thirdPerson": "verpasst"
+    },
+    {
+      "id": "w.bestehen",
+      "de": "bestehen",
+      "en": "to pass (an exam)",
+      "pos": "verb",
+      "thirdPerson": "besteht"
+    },
+    {
+      "id": "w.aufpassen",
+      "de": "aufpassen",
+      "en": "to look after, to pay attention",
+      "pos": "verb",
+      "thirdPerson": "passt auf"
+    },
+    {
+      "id": "w.azubi",
+      "de": "Azubi",
+      "en": "trainee",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Azubis"
+    },
+    {
+      "id": "w.die-daumen-druecken",
+      "de": "die Daumen drücken",
+      "en": "to keep fingers crossed",
+      "pos": "phrase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a2-50.s.scene",
+      "type": "dialogue",
+      "title": "Ten conversations in one evening",
+      "caption": "Friday evening, half past eight. The flat smells of dal and the doorbell keeps ringing. Listen first without reading. Then listen again and read along. Notice who says what to whom, and how formal they are.",
+      "moments": [
+        {
+          "id": "a2-50.scene.m1",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "1 · The drinks arrive",
+          "lines": [
+            {
+              "id": "a2-50.scene.m1.1",
+              "who": "ozturk",
+              "mood": "happy",
+              "de": "Chefin! Zwei Kisten Wasser, eine Kiste Saft und Limo. Wohin damit?",
+              "en": "Boss! Two crates of water, one crate of juice and lemonade. Where do you want them?"
+            },
+            {
+              "id": "a2-50.scene.m1.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Stellen Sie sie bitte in die Küche. Vielen Dank, Herr Öztürk!",
+              "en": "Please put them in the kitchen. Thank you so much, Herr Öztürk!"
+            },
+            {
+              "id": "a2-50.scene.m1.3",
+              "who": "ozturk",
+              "mood": "neutral",
+              "de": "Die leeren Flaschen bringst du mir morgen zurück. Da ist Pfand drauf.",
+              "en": "Bring me the empty bottles tomorrow. There's a deposit on them."
+            },
+            {
+              "id": "a2-50.scene.m1.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Mach ich. Und Sie bleiben doch, oder?",
+              "en": "Will do. And you're staying, aren't you?"
+            },
+            {
+              "id": "a2-50.scene.m1.5",
+              "who": "ozturk",
+              "mood": "neutral",
+              "de": "Nur auf ein Glas. Mein Neffe passt auf den Laden auf.",
+              "en": "Just for one drink. My nephew is minding the shop."
+            }
+          ],
+          "collects": ["w.pfand"]
+        },
+        {
+          "id": "a2-50.scene.m2",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "2 · Frau Schulz arrives",
+          "lines": [
+            {
+              "id": "a2-50.scene.m2.1",
+              "who": "schulz",
+              "mood": "happy",
+              "de": "Guten Abend, Frau Nair. Herzlichen Glückwunsch zu Ihrem ersten Jahr in Berlin! Die Blumen sind für Sie.",
+              "en": "Good evening, Ms Nair. Congratulations on your first year in Berlin! The flowers are for you."
+            },
+            {
+              "id": "a2-50.scene.m2.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Wie schön, danke! Kommen Sie rein.",
+              "en": "How lovely, thank you! Come in."
+            },
+            {
+              "id": "a2-50.scene.m2.3",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Hätten Sie vielleicht eine Vase?",
+              "en": "Would you have a vase, perhaps?"
+            },
+            {
+              "id": "a2-50.scene.m2.4",
+              "who": "priya",
+              "mood": "neutral",
+              "de": "Natürlich. Jonas, weißt du, wo die Vase ist?",
+              "en": "Of course. Jonas, do you know where the vase is?"
+            },
+            {
+              "id": "a2-50.scene.m2.5",
+              "who": "schulz",
+              "mood": "neutral",
+              "de": "Ich bleibe übrigens bis zehn. Um zehn beginnt ja die Nachtruhe.",
+              "en": "By the way, I'll stay until ten. Quiet hours start at ten, after all."
+            }
+          ],
+          "collects": ["w.vase", "w.nachtruhe", "w.glueckwunsch-zu"]
+        },
+        {
+          "id": "a2-50.scene.m3",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "3 · Carlos brings dessert",
+          "lines": [
+            {
+              "id": "a2-50.scene.m3.1",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Olá! Ich habe Brigadeiros mitgebracht. Das sind brasilianische Schokoladenkugeln.",
+              "en": "Hi! I've brought brigadeiros. They're Brazilian chocolate balls."
+            },
+            {
+              "id": "a2-50.scene.m3.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Lecker! Wie macht man die?",
+              "en": "Yum! How do you make them?"
+            },
+            {
+              "id": "a2-50.scene.m3.3",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Kondensmilch, Kakao und Butter werden zusammen gekocht. Dann werden kleine Kugeln gerollt. Fácil!",
+              "en": "Condensed milk, cocoa and butter are cooked together. Then little balls are rolled. Easy!"
+            },
+            {
+              "id": "a2-50.scene.m3.4",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Und die werden in Brasilien auf jedem Geburtstag gegessen?",
+              "en": "And they're eaten at every birthday in Brazil?"
+            },
+            {
+              "id": "a2-50.scene.m3.5",
+              "who": "carlos",
+              "mood": "happy",
+              "de": "Auf jedem! Eine Party ohne Brigadeiros ist keine Party.",
+              "en": "Every single one! A party without brigadeiros isn't a party."
+            }
+          ],
+          "collects": ["w.brigadeiro"]
+        },
+        {
+          "id": "a2-50.scene.m4",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "4 · Lena and the bins",
+          "lines": [
+            {
+              "id": "a2-50.scene.m4.1",
+              "who": "lena",
+              "mood": "neutral",
+              "de": "Servus! Priya, wo ist der gelbe Sack?",
+              "en": "Hi! Priya, where's the yellow bag?"
+            },
+            {
+              "id": "a2-50.scene.m4.2",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Unter der Spüle. Warum?",
+              "en": "Under the sink. Why?"
+            },
+            {
+              "id": "a2-50.scene.m4.3",
+              "who": "lena",
+              "mood": "surprised",
+              "de": "Weil hier alle die Joghurtbecher in den Restmüll werfen! Die Verpackungen, die aus Plastik sind, kommen in den gelben Sack. Die Flaschen, auf denen Pfand ist, kommen in die Kiste.",
+              "en": "Because everyone here is throwing yoghurt pots in the general waste! Packaging that's made of plastic goes in the yellow bag. Bottles that have a deposit go in the crate."
+            },
+            {
+              "id": "a2-50.scene.m4.4",
+              "who": "jonas",
+              "mood": "neutral",
+              "de": "Lena, es ist eine Party.",
+              "en": "Lena, it's a party."
+            },
+            {
+              "id": "a2-50.scene.m4.5",
+              "who": "lena",
+              "mood": "happy",
+              "de": "Eben! Gerade auf einer Party!",
+              "en": "Exactly! Especially at a party!"
+            }
+          ],
+          "collects": ["w.gelber-sack"]
+        },
+        {
+          "id": "a2-50.scene.m5",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "5 · The team lead's toast",
+          "lines": [
+            {
+              "id": "a2-50.scene.m5.1",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "Darf ich kurz was sagen? Priya, vor einem Jahr hast du kein Wort Berlinerisch verstanden.",
+              "en": "May I say something quickly? Priya, a year ago you didn't understand a word of Berlin dialect."
+            },
+            {
+              "id": "a2-50.scene.m5.2",
+              "who": "stefan",
+              "mood": "happy",
+              "de": "Heute findest du die Bugs, die sonst keiner findet, und ab Oktober leitest du das Testteam. Ohne dich wäre unser Projekt nur halb so gut.",
+              "en": "Today you find the bugs nobody else finds, and from October you're leading the test team. Without you our project would be only half as good."
+            },
+            {
+              "id": "a2-50.scene.m5.3",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Stefan, jetzt werde ich rot.",
+              "en": "Stefan, now I'm blushing."
+            },
+            {
+              "id": "a2-50.scene.m5.4",
+              "who": "stefan",
+              "mood": "neutral",
+              "de": "Musst du nicht. Ich sage nur, was stimmt. Prost!",
+              "en": "No need. I'm only saying what's true. Cheers!"
+            }
+          ],
+          "collects": ["w.prost"]
+        },
+        {
+          "id": "a2-50.scene.m6",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "6 · Ute arrives late",
+          "lines": [
+            {
+              "id": "a2-50.scene.m6.1",
+              "who": "ute",
+              "mood": "happy",
+              "de": "Grüß Gott, Priya! Entschuldigung, ich bin spät dran.",
+              "en": "Hello, Priya! Sorry, I'm running late."
+            },
+            {
+              "id": "a2-50.scene.m6.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Kein Problem! Schön, dass du da bist.",
+              "en": "No problem! Lovely that you're here."
+            },
+            {
+              "id": "a2-50.scene.m6.3",
+              "who": "ute",
+              "mood": "happy",
+              "de": "Obwohl ich morgen früh ein Turnier hab, bin ich gekommen. Das wollte ich ned verpassen.",
+              "en": "Even though I've got a tournament tomorrow morning, I came. I didn't want to miss this."
+            },
+            {
+              "id": "a2-50.scene.m6.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Dann darfst du ned zu lang bleiben!",
+              "en": "Then you mustn't stay too long!"
+            },
+            {
+              "id": "a2-50.scene.m6.5",
+              "who": "ute",
+              "mood": "surprised",
+              "de": "Oh, Priya schwäbelt! Jetzt bist du eine von uns.",
+              "en": "Oh, Priya's speaking Swabian! Now you're one of us."
+            }
+          ],
+          "collects": ["w.verpassen"]
+        },
+        {
+          "id": "a2-50.scene.m7",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "7 · The teacher's verdict",
+          "lines": [
+            {
+              "id": "a2-50.scene.m7.1",
+              "who": "brandt",
+              "mood": "neutral",
+              "de": "Frau Nair, nächste Woche ist die Prüfung. Sind Sie nervös?",
+              "en": "Ms Nair, the exam is next week. Are you nervous?"
+            },
+            {
+              "id": "a2-50.scene.m7.2",
+              "who": "priya",
+              "mood": "confused",
+              "de": "Ein bisschen. Ich habe Angst vor dem Hörverstehen.",
+              "en": "A little. I'm afraid of the listening part."
+            },
+            {
+              "id": "a2-50.scene.m7.3",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Ich habe Ihnen heute Abend eine Stunde zugehört. Wenn Sie in der Prüfung so sprechen, bestehen Sie problemlos.",
+              "en": "I've listened to you for an hour this evening. If you speak like this in the exam, you'll pass with no problem."
+            },
+            {
+              "id": "a2-50.scene.m7.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Das sagen Sie nur, weil Sie Dal gegessen haben.",
+              "en": "You're only saying that because you've eaten dal."
+            },
+            {
+              "id": "a2-50.scene.m7.5",
+              "who": "brandt",
+              "mood": "happy",
+              "de": "Das auch. Aber vor allem, weil es stimmt.",
+              "en": "That too. But mainly because it's true."
+            }
+          ],
+          "collects": ["w.bestehen"]
+        },
+        {
+          "id": "a2-50.scene.m8",
+          "scene": "kitchen",
+          "time": "evening",
+          "place": "8 · A year ago",
+          "lines": [
+            {
+              "id": "a2-50.scene.m8.1",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Weißt du noch? Als du angekommen bist, hattest du nur zwei Koffer.",
+              "en": "Do you remember? When you arrived, you only had two suitcases."
+            },
+            {
+              "id": "a2-50.scene.m8.2",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Und deine alten Zettel in der Küche! Der Kühlschrank, die Tür ...",
+              "en": "And your old notes in the kitchen! The fridge, the door ..."
+            },
+            {
+              "id": "a2-50.scene.m8.3",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Die hängen ja immer noch. Und du sagst inzwischen Mir ist kalt statt Ich bin kalt.",
+              "en": "They're still up, you know. And by now you say Mir ist kalt instead of Ich bin kalt."
+            },
+            {
+              "id": "a2-50.scene.m8.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Fast immer.",
+              "en": "Almost always."
+            },
+            {
+              "id": "a2-50.scene.m8.5",
+              "who": "maya",
+              "mood": "happy",
+              "de": "Ich habe das nach zwei Jahren noch falsch gesagt. Ganz ehrlich: Du bist schneller als ich damals.",
+              "en": "I was still getting that wrong after two years. Honestly: you're faster than I was back then."
+            }
+          ]
+        },
+        {
+          "id": "a2-50.scene.m9",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "9 · Amma joins by video",
+          "lines": [
+            {
+              "id": "a2-50.scene.m9.1",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Moin, Frau Nair! Schön, Sie zu sehen!",
+              "en": "Hi, Mrs Nair! Lovely to see you!"
+            },
+            {
+              "id": "a2-50.scene.m9.2",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Moin, Jonas! Ist es nicht Abend in Berlin?",
+              "en": "Moin, Jonas! Isn't it evening in Berlin?"
+            },
+            {
+              "id": "a2-50.scene.m9.3",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "In Hamburg sagt man Moin den ganzen Tag.",
+              "en": "In Hamburg we say Moin all day long."
+            },
+            {
+              "id": "a2-50.scene.m9.4",
+              "who": "amma",
+              "mood": "happy",
+              "de": "Danke, dass du auf Priya aufpasst.",
+              "en": "Thank you for looking after Priya."
+            },
+            {
+              "id": "a2-50.scene.m9.5",
+              "who": "jonas",
+              "mood": "happy",
+              "de": "Ehrlich gesagt passt sie auf mich auf. Ohne sie würde ich nur Pizza essen.",
+              "en": "To be honest, she looks after me. Without her I'd only eat pizza."
+            }
+          ],
+          "collects": ["w.aufpassen"]
+        },
+        {
+          "id": "a2-50.scene.m10",
+          "scene": "living-room",
+          "time": "evening",
+          "place": "10 · A new arrival",
+          "lines": [
+            {
+              "id": "a2-50.scene.m10.1",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Priya, weißt du was? Nächsten Monat fängt bei uns auf Station ein neuer Azubi an.",
+              "en": "Priya, guess what? Next month a new trainee starts on our ward."
+            },
+            {
+              "id": "a2-50.scene.m10.2",
+              "who": "priya",
+              "mood": "surprised",
+              "de": "Ja? Woher kommt er?",
+              "en": "Really? Where's he from?"
+            },
+            {
+              "id": "a2-50.scene.m10.3",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Aus Ghana. Er heißt Kofi und macht die Ausbildung zum Pflegefachmann. Er spricht schon gut Deutsch, so wie du jetzt.",
+              "en": "From Ghana. He's called Kofi and he's training to be a nurse. He already speaks good German, like you do now."
+            },
+            {
+              "id": "a2-50.scene.m10.4",
+              "who": "priya",
+              "mood": "happy",
+              "de": "Dann muss ich ihm unbedingt den Späti zeigen. Und ich erkläre ihm, dass man sich freuen über sagt, nicht für!",
+              "en": "Then I absolutely have to show him the Späti. And I'll explain to him that you say sich freuen über, not für!"
+            },
+            {
+              "id": "a2-50.scene.m10.5",
+              "who": "aylin",
+              "mood": "happy",
+              "de": "Siehst du? Vor einem Jahr warst du die Neue. Jetzt bist du die Expertin.",
+              "en": "See? A year ago you were the new one. Now you're the expert."
+            }
+          ],
+          "collects": ["w.azubi"]
+        }
+      ]
+    },
+    {
+      "id": "a2-50.s.hoeren",
+      "type": "exercise",
+      "title": "Party talk",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Four short extracts. Choose a, b or c. A tip: at A2 you hear many voices and topics in a row. Treat each dialogue as a new start, and don't let one you missed distract you from the next.",
+      "source": {
+        "kind": "listen",
+        "place": "Priya's party",
+        "lines": [
+          {
+            "id": "a2-50.hoeren.1",
+            "who": "ozturk",
+            "mood": "happy",
+            "de": "Chefin! Zwei Kisten Wasser, eine Kiste Saft und Limo. Wohin damit?",
+            "en": "Boss! Two crates of water, one crate of juice and lemonade. Where do you want them?"
+          },
+          {
+            "id": "a2-50.hoeren.2",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Ich bleibe übrigens bis zehn. Um zehn beginnt ja die Nachtruhe.",
+            "en": "By the way, I'll stay until ten. Quiet hours start at ten, after all."
+          },
+          {
+            "id": "a2-50.hoeren.3",
+            "who": "stefan",
+            "mood": "happy",
+            "de": "Heute findest du die Bugs, die sonst keiner findet, und ab Oktober leitest du das Testteam.",
+            "en": "Today you find the bugs nobody else finds, and from October you're leading the test team."
+          },
+          {
+            "id": "a2-50.hoeren.4",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Nächsten Monat fängt bei uns auf Station ein neuer Azubi an. Aus Ghana. Er heißt Kofi und macht die Ausbildung zum Pflegefachmann.",
+            "en": "Next month a new trainee starts on our ward. From Ghana. He's called Kofi and he's training to be a nurse."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-50.hoeren.q1",
+          "q": "What does Herr Öztürk bring?",
+          "options": ["food", "drinks", "flowers"],
+          "answer": 1,
+          "why": "Kisten Wasser, Saft und Limo."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.hoeren.q2",
+          "q": "Until when does Frau Schulz stay?",
+          "options": ["9 pm", "10 pm", "midnight"],
+          "answer": 1,
+          "why": "Ich bleibe übrigens bis zehn."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.hoeren.q3",
+          "q": "What will Priya do from October?",
+          "options": [
+            "start a new course",
+            "lead the test team",
+            "move to Hamburg"
+          ],
+          "answer": 1,
+          "why": "Ab Oktober leitest du das Testteam."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.hoeren.q4",
+          "q": "Who is starting at Aylin's hospital next month?",
+          "options": [
+            "a new doctor",
+            "a trainee nurse from Ghana",
+            "Priya's cousin"
+          ],
+          "answer": 1,
+          "why": "Ein neuer Azubi aus Ghana, Pflegefachmann."
+        }
+      ]
+    },
+    {
+      "id": "a2-50.s.map",
+      "type": "explore",
+      "title": "One year of A2 in one evening",
+      "intro": "You've just read ten conversations, and almost every A2 structure turned up in them. If one row feels uncertain, it tells you which lesson to revisit before the exam.",
+      "body": {
+        "widget": "table",
+        "columns": ["Structure", "Example from tonight"],
+        "deColumns": [1],
+        "rows": [
+          [
+            "Subordinate clauses: verb to the end",
+            "Weißt du, wo die Vase ist? / Danke, dass du auf Priya aufpasst."
+          ],
+          ["Wechselpräpositionen", "Stellen Sie sie in die Küche."],
+          ["Konjunktiv II", "Hätten Sie eine Vase? / Ohne dich wäre ..."],
+          ["Passive", "Die werden auf jedem Geburtstag gegessen."],
+          ["Relative clauses", "Die Flaschen, auf denen Pfand ist, ..."],
+          ["Verbs with prepositions", "Angst vor dem Hörverstehen"],
+          ["werden as become", "Jetzt werde ich rot."],
+          ["obwohl and wenn", "Obwohl ich morgen ein Turnier hab, ..."],
+          [
+            "als in the past, war and hatte",
+            "Als du angekommen bist, hattest du ..."
+          ],
+          ["Adjectives as nouns", "Du warst die Neue."],
+          [
+            "Register: du, Sie and dialect",
+            "Frau Schulz's Sie, Ute's ned, Jonas's Moin"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a2-50.s.small",
+      "type": "explore",
+      "title": "Party German",
+      "intro": "Grammar gets you into a conversation; these phrases keep you in it. Tap each one.",
+      "body": {
+        "widget": "items",
+        "items": [
+          {
+            "id": "a2-50.small.greet",
+            "label": "Greeting a guest",
+            "de": "Schön, dass du da bist! Komm rein! Fühl dich wie zu Hause.",
+            "detail": "Welcome people warmly.",
+            "listen": true
+          },
+          {
+            "id": "a2-50.small.offer",
+            "label": "Offering",
+            "de": "Möchtest du was trinken? Nimm dir ruhig noch was.",
+            "detail": "Do help yourself.",
+            "listen": true
+          },
+          {
+            "id": "a2-50.small.start",
+            "label": "Starting a chat",
+            "de": "Woher kennst du Priya? Was machst du so? Worauf freust du dich gerade?",
+            "detail": "Germans often start with practical topics and move to opinions later.",
+            "listen": true
+          },
+          {
+            "id": "a2-50.small.react",
+            "label": "Reacting",
+            "de": "Echt? Ach so! Wie cool! Das kenne ich. Ernsthaft?",
+            "detail": "Short reactions keep a chat going.",
+            "listen": true
+          },
+          {
+            "id": "a2-50.small.toast",
+            "label": "Toasting",
+            "de": "Prost! Zum Wohl! Auf Priya!",
+            "detail": "Look people in the eye when you say Prost: clink, look, then drink.",
+            "listen": true
+          },
+          {
+            "id": "a2-50.small.leave",
+            "label": "Leaving",
+            "de": "Ich mach mich dann mal auf den Weg. Danke für den schönen Abend!",
+            "detail": "Saying goodbye to each person is normal, and it can take half an hour.",
+            "listen": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-50.s.think",
+      "type": "walkthrough",
+      "title": "Try the toolkit",
+      "goal": "Four sentences, four A2 tools.",
+      "board": {
+        "moves": [
+          {
+            "at": "a2-50.think.1",
+            "draw": [
+              {
+                "do": "write",
+                "id": "a",
+                "text": "Stellen Sie die Kiste in die Küche.",
+                "at": [30, 40],
+                "size": 22,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "an",
+                "text": "movement: accusative",
+                "at": [30, 78],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-50.think.2",
+            "draw": [
+              {
+                "do": "write",
+                "id": "b",
+                "text": "Weißt du, wo die Vase ist?",
+                "at": [30, 140],
+                "size": 22,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "bn",
+                "text": "verb to the end",
+                "at": [30, 178],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-50.think.3",
+            "draw": [
+              {
+                "do": "write",
+                "id": "c",
+                "text": "Die werden gegessen.",
+                "at": [30, 240],
+                "size": 22,
+                "lang": "de"
+              },
+              {
+                "do": "write",
+                "id": "cn",
+                "text": "passive: werden + participle",
+                "at": [30, 278],
+                "size": 18,
+                "tone": "accent",
+                "lang": "en"
+              }
+            ]
+          },
+          {
+            "at": "a2-50.think.4",
+            "draw": [
+              {
+                "do": "write",
+                "id": "d",
+                "text": "Ich habe Angst vor der Prüfung.",
+                "at": [30, 340],
+                "size": 22,
+                "lang": "de"
+              }
+            ]
+          }
+        ]
+      },
+      "moves": [
+        {
+          "kind": "try",
+          "id": "a2-50.think.1",
+          "prompt": "Please put the crate in the kitchen:",
+          "options": [
+            "Stellen Sie die Kiste bitte in die Küche.",
+            "Stellen Sie die Kiste bitte in der Küche.",
+            "Stehen Sie die Kiste bitte in die Küche."
+          ],
+          "answer": 0,
+          "explain": "stellen is movement towards a place, so the Wechselpräposition takes the accusative.",
+          "whyNot": [
+            "",
+            "In der Küche answers where, not where to.",
+            "stehen is not the verb for putting."
+          ],
+          "build": "... **in die** Küche."
+        },
+        {
+          "kind": "try",
+          "id": "a2-50.think.2",
+          "prompt": "Do you know where the vase is?",
+          "options": [
+            "Weißt du, wo die Vase ist?",
+            "Weißt du, wo ist die Vase?",
+            "Weißt du, wo die Vase steht ist?"
+          ],
+          "answer": 0,
+          "explain": "The question word becomes a conjunction and the verb goes to the end.",
+          "whyNot": ["", "The verb must be at the end.", "Only one verb."]
+        },
+        {
+          "kind": "try",
+          "id": "a2-50.think.3",
+          "prompt": "People eat brigadeiros at every birthday:",
+          "options": [
+            "Brigadeiros werden auf jedem Geburtstag gegessen.",
+            "Brigadeiros sind auf jedem Geburtstag gegessen.",
+            "Brigadeiros haben auf jedem Geburtstag gegessen."
+          ],
+          "answer": 0,
+          "explain": "Passive: werden + Partizip II. A plural subject takes werden.",
+          "whyNot": [
+            "",
+            "sein would be a state, not an action.",
+            "haben makes the active Perfekt."
+          ]
+        },
+        {
+          "kind": "try",
+          "id": "a2-50.think.4",
+          "prompt": "Priya is afraid of the exam. Ich habe Angst ___ der Prüfung.",
+          "options": ["vor", "von", "über"],
+          "answer": 0,
+          "explain": "Angst haben vor + dative.",
+          "whyNot": ["", "von is not the partner.", "über is not the partner."]
+        },
+        {
+          "kind": "step",
+          "id": "a2-50.think.5",
+          "ask": "If a row on the map feels uncertain, what do you do?",
+          "answer": "Go back to the lesson named in that row and revise it before the exam.",
+          "why": "The map tells you which lesson to revisit."
+        }
+      ],
+      "finish": {
+        "de": "Danke für den schönen Abend! Ich mach mich dann mal auf den Weg.",
+        "who": "priya"
+      }
+    },
+    {
+      "id": "a2-50.s.practice",
+      "type": "practice",
+      "title": "The A2 toolkit",
+      "rule": "Wechselpräpositionen: movement takes the accusative. Indirect questions send the verb to the end. The passive is werden + Partizip II. als for one event in the past. Angst haben vor + dative.",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-50.prac.q1",
+          "q": "Stellen Sie die Kiste bitte ___ Küche. (preposition and article)",
+          "accept": [
+            "in die",
+            "in die Küche",
+            "Stellen Sie die Kiste bitte in die Küche."
+          ],
+          "why": "stellen is movement towards a place: accusative."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-50.prac.q2",
+          "q": "Make the question indirect: Wo ist die Vase? Weißt du, ...",
+          "accept": ["Weißt du, wo die Vase ist?"],
+          "why": "The verb goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-50.prac.q3",
+          "q": "Passive: Man isst Brigadeiros auf jedem Geburtstag.",
+          "accept": ["Brigadeiros werden auf jedem Geburtstag gegessen."],
+          "why": "man + active becomes werden + Partizip II."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-50.prac.q4",
+          "q": "Correct the mistake: Obwohl ich habe morgen ein Turnier, ich bin gekommen.",
+          "accept": ["Obwohl ich morgen ein Turnier habe, bin ich gekommen."],
+          "why": "Verb at the end of the obwohl clause; the main clause starts with its verb."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.prac.q5",
+          "q": "___ Priya in Berlin angekommen ist, hatte sie zwei Koffer.",
+          "options": ["Als", "Wenn", "Wann"],
+          "answer": 0,
+          "why": "A single event in the past takes als.",
+          "whyNot": [
+            "",
+            "wenn is for repeated events, the present or future.",
+            "wann is a question word."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.prac.q6",
+          "q": "Ich habe Angst ___ der Prüfung.",
+          "options": ["von", "vor", "über"],
+          "answer": 1,
+          "why": "Angst haben vor + dative.",
+          "whyNot": ["Not the partner.", "", "Not the partner."]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-50.prac.q7",
+          "q": "In German: Thank you for the lovely evening! I'll head off now.",
+          "accept": [
+            "Danke für den schönen Abend! Ich mach mich dann mal auf den Weg.",
+            "Danke für den schönen Abend! Ich mache mich dann mal auf den Weg."
+          ],
+          "why": "für + accusative; the leaving phrase is fixed."
+        }
+      ]
+    },
+    {
+      "id": "a2-50.s.cards",
+      "type": "flipCards",
+      "title": "Party small talk",
+      "prompt": "Say each phrase out loud. Then flip the card to see when to use it.",
+      "cards": [
+        {
+          "id": "a2-50.card.1",
+          "de": "Schön, dass du da bist! Kommt rein!",
+          "back": "Welcome."
+        },
+        {
+          "id": "a2-50.card.2",
+          "de": "Wie schön, danke! Das wäre doch nicht nötig gewesen.",
+          "back": "Thank for a gift."
+        },
+        {
+          "id": "a2-50.card.3",
+          "de": "Woher kennst du Priya? Was machst du so?",
+          "back": "Open a conversation."
+        },
+        {
+          "id": "a2-50.card.4",
+          "de": "Das schmeckt super! Tolle Party!",
+          "back": "Compliment."
+        },
+        {
+          "id": "a2-50.card.5",
+          "de": "Auf Priya! Prost!",
+          "back": "Toast.",
+          "wordId": "w.prost"
+        },
+        {
+          "id": "a2-50.card.6",
+          "de": "Ich muss leider los. Danke für den schönen Abend!",
+          "back": "Leave."
+        }
+      ]
+    },
+    {
+      "id": "a2-50.s.lesen",
+      "type": "exercise",
+      "title": "A card",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "A card from Priya's flat, team and neighbours. Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "letter",
+          "who": "narrator",
+          "greeting": {
+            "id": "a2-50.cardtext.greeting",
+            "de": "Liebe Priya,",
+            "en": "Dear Priya,"
+          },
+          "body": [
+            {
+              "id": "a2-50.cardtext.1",
+              "de": "herzlichen Glückwunsch zu deinem ersten Jahr in Berlin! Als du angekommen bist, hattest du zwei Koffer und viele Fragen. Heute hast du eine WG, ein Team, einen Verein und so viele Freunde.",
+              "en": "congratulations on your first year in Berlin! When you arrived you had two suitcases and lots of questions. Today you have a flat share, a team, a club and so many friends."
+            },
+            {
+              "id": "a2-50.cardtext.2",
+              "de": "Wir sind alle sehr stolz auf dich. Für die Prüfung nächste Woche drücken wir dir die Daumen! Und danach feiern wir noch einmal, versprochen.",
+              "en": "We're all very proud of you. For the exam next week we're keeping our fingers crossed for you! And afterwards we'll celebrate again, promise."
+            }
+          ],
+          "closing": {
+            "id": "a2-50.cardtext.closing",
+            "de": "Alles Liebe",
+            "en": "All the best"
+          },
+          "signature": "Deine WG, dein Team und deine Nachbarn"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-50.lesen.q1",
+          "q": "Was hatte Priya, als sie ankam?",
+          "options": ["eine Wohnung", "zwei Koffer", "viele Freunde"],
+          "answer": 1,
+          "why": "Zwei Koffer und viele Fragen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.lesen.q2",
+          "q": "Was passiert nächste Woche?",
+          "options": [
+            "Priya zieht um.",
+            "Priya hat eine Prüfung.",
+            "Priya fliegt nach Indien."
+          ],
+          "answer": 1,
+          "why": "Für die Prüfung nächste Woche."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.lesen.q3",
+          "q": "Wir drücken dir die Daumen bedeutet:",
+          "options": [
+            "Wir wünschen dir Glück.",
+            "Wir helfen dir beim Umzug.",
+            "Wir sind traurig."
+          ],
+          "answer": 0,
+          "why": "Die Daumen drücken: to keep one's fingers crossed."
+        }
+      ]
+    },
+    {
+      "id": "a2-50.s.schreiben",
+      "type": "yourTurn",
+      "title": "Thank you",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Write a thank-you email to Frau Schulz after the party (30 to 40 words).",
+      "points": [
+        "Thank her for coming and for the flowers.",
+        "Say what you liked most about the evening.",
+        "Invite her to celebrate after your exam."
+      ],
+      "words": [
+        "Liebe Frau Schulz,",
+        "vielen Dank, dass Sie gekommen sind",
+        "Am besten hat mir gefallen, dass ...",
+        "Nach meiner Prüfung möchte ich Sie einladen."
+      ],
+      "wordTarget": { "min": 30, "max": 40 },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Frau Schulz",
+          "subject": "Vielen Dank",
+          "subjectEn": "Many thanks",
+          "greeting": {
+            "id": "a2-50.thanks.greeting",
+            "de": "Liebe Frau Schulz,",
+            "en": "Dear Frau Schulz,"
+          },
+          "body": [
+            {
+              "id": "a2-50.thanks.1",
+              "de": "vielen Dank, dass Sie zu meiner Party gekommen sind, und für die wunderschönen Blumen! Am besten hat mir gefallen, dass alle zusammen gelacht haben.",
+              "en": "thank you for coming to my party, and for the beautiful flowers! What I liked best was that everyone laughed together."
+            },
+            {
+              "id": "a2-50.thanks.2",
+              "de": "Nach meiner Prüfung möchte ich Sie zum Essen einladen.",
+              "en": "After my exam I'd like to invite you for a meal."
+            }
+          ],
+          "closing": {
+            "id": "a2-50.thanks.closing",
+            "de": "Herzliche Grüße",
+            "en": "Kind regards"
+          },
+          "signature": "Ihre Priya"
+        }
+      },
+      "tip": "Sie, Ihnen, Ihr throughout. dass sends the verb to the end."
+    },
+    {
+      "id": "a2-50.s.sprechen",
+      "type": "yourTurn",
+      "title": "My first year",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Card: Mein erstes Jahr in ... Talk for about a minute and answer all four questions. Then give a short toast of four sentences.",
+      "points": [
+        "Wie war der Anfang?",
+        "Was war schwierig?",
+        "Was hast du gelernt?",
+        "Was ist heute anders?"
+      ],
+      "words": [
+        "Am Anfang war es ...",
+        "Schwierig war, dass ...",
+        "Ich habe gelernt, dass ...",
+        "Heute kann ich ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Am Anfang war alles neu. Ich hatte nur zwei Koffer und kein Wort Berlinerisch.",
+            "en": "At the start everything was new. I only had two suitcases and not a word of Berlin dialect."
+          },
+          {
+            "de": "Schwierig war, dass ich die Artikel nicht gekannt habe und viele Behördenbriefe nicht verstanden habe.",
+            "en": "What was hard was that I didn't know the articles and didn't understand many official letters."
+          },
+          {
+            "de": "Ich habe gelernt, dass man in Deutschland Pfand zurückbringt und Sie sagt, wenn man jemanden nicht kennt.",
+            "en": "I learned that in Germany you return deposit bottles and say Sie if you don't know someone."
+          },
+          {
+            "de": "Heute habe ich eine WG, ein Team und viele Freunde. Ich bin stolz darauf!",
+            "en": "Today I have a flat share, a team and many friends. I'm proud of that!"
+          }
+        ]
+      },
+      "tip": "Toast: Auf Priya! Prost! Four sentences, eye contact."
+    },
+    {
+      "id": "a2-50.s.bild",
+      "type": "yourTurn",
+      "title": "The living room",
+      "skill": "bild",
+      "task": "Describe the photo of a living room in the evening, as if Priya's party were about to start. Use eight to ten sentences and as many A2 structures as you can: relative clauses, weil, dass, the passive, guesses.",
+      "points": [
+        "What can you see, and where?",
+        "Who will come, and what will they bring?",
+        "Use a relative clause, weil, dass and one passive sentence."
+      ],
+      "words": [
+        "Auf dem Bild sieht man ...",
+        "Ich glaube, dass ...",
+        "Das Sofa, auf dem ... sitzen",
+        "Die Getränke werden ... gebracht."
+      ],
+      "picture": {
+        "id": "party-feast",
+        "spots": [
+          {
+            "id": "pf-torte",
+            "x": 55,
+            "y": 30,
+            "article": "die",
+            "de": "Torte",
+            "en": "the cake"
+          },
+          {
+            "id": "pf-pizza",
+            "x": 35,
+            "y": 50,
+            "article": "die",
+            "de": "Pizza",
+            "en": "the pizza"
+          },
+          {
+            "id": "pf-nudeln",
+            "x": 70,
+            "y": 72,
+            "article": "die",
+            "de": "Nudeln",
+            "en": "the noodles"
+          },
+          {
+            "id": "pf-teller",
+            "x": 45,
+            "y": 76,
+            "article": "der",
+            "de": "Teller",
+            "en": "the plate"
+          },
+          {
+            "id": "pf-vorhang",
+            "x": 60,
+            "y": 10,
+            "article": "der",
+            "de": "Vorhang",
+            "en": "the curtain"
+          },
+          {
+            "id": "pf-tischdecke",
+            "x": 8,
+            "y": 92,
+            "article": "die",
+            "de": "Tischdecke",
+            "en": "the tablecloth"
+          },
+          {
+            "id": "pf-geschenk",
+            "x": 43,
+            "y": 27,
+            "article": "das",
+            "de": "Geschenk",
+            "en": "the present"
+          },
+          {
+            "id": "pf-fruehlingsrollen",
+            "x": 10,
+            "y": 72,
+            "article": "die",
+            "de": "Frühlingsrollen",
+            "en": "the spring rolls"
+          }
+        ]
+      },
+      "model": {
+        "who": "narrator",
+        "lines": [
+          {
+            "de": "Auf dem Bild sieht man einen Tisch, auf dem sehr viel Essen steht. Es ist sicher eine Party.",
+            "en": "In the picture you can see a table with a great deal of food on it. It is surely a party."
+          },
+          {
+            "de": "In der Mitte steht eine Torte, die wie ein Anzug aussieht. Daneben liegt ein kleines Geschenk.",
+            "en": "In the middle stands a cake that looks like a suit. Next to it lies a small present."
+          },
+          {
+            "de": "Links und rechts stehen Teller mit Pizza, Nudeln und Frühlingsrollen.",
+            "en": "On the left and right there are plates with pizza, noodles and spring rolls."
+          },
+          {
+            "de": "Ich glaube, dass die Gäste hungrig sind, weil das Essen so gut aussieht.",
+            "en": "I think the guests are hungry, because the food looks so good."
+          },
+          {
+            "de": "Bei Priya werden Dal und Brigadeiros gegessen, und die Getränke werden von Herrn Öztürk gebracht.",
+            "en": "At Priya's, dal and brigadeiros are eaten, and the drinks are brought by Herr Öztürk."
+          },
+          {
+            "de": "Frau Schulz kommt trotzdem, obwohl sie die Nachtruhe mag!",
+            "en": "Frau Schulz comes anyway, although she likes quiet hours!"
+          }
+        ]
+      },
+      "tip": "Use the A2 toolkit: relative clause, weil, dass, werden + participle, obwohl."
+    },
+    {
+      "id": "a2-50.s.mistakes",
+      "type": "mistakes",
+      "title": "Watch out",
+      "items": [
+        {
+          "id": "a2-50.mistake.1",
+          "when": "The party",
+          "setup": "Carlos gives a toast.",
+          "said": {
+            "id": "a2-50.mistake.1.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Prost!",
+            "en": "Cheers!"
+          },
+          "reply": {
+            "id": "a2-50.mistake.1.reply",
+            "who": "ute",
+            "mood": "neutral",
+            "de": "Und schau mir dabei in die Augen, Carlos. Sonst bringt es Pech.",
+            "en": "And look me in the eye while you do it, Carlos. Otherwise it brings bad luck."
+          },
+          "fix": "Look people in the eye when you say Prost. Clink, look, then drink."
+        },
+        {
+          "id": "a2-50.mistake.2",
+          "when": "The party",
+          "setup": "Carlos asks Maya how she is.",
+          "said": {
+            "id": "a2-50.mistake.2.said",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Wie geht's?",
+            "en": "How are you?"
+          },
+          "reply": {
+            "id": "a2-50.mistake.2.reply",
+            "who": "maya",
+            "mood": "happy",
+            "de": "Willst du das wirklich wissen? Das dauert zehn Minuten!",
+            "en": "Do you really want to know? That takes ten minutes!"
+          },
+          "fix": "Wie geht's? is often a real question in Germany, and people may answer honestly."
+        },
+        {
+          "id": "a2-50.mistake.3",
+          "when": "The party",
+          "setup": "Priya says goodnight to Frau Schulz.",
+          "said": {
+            "id": "a2-50.mistake.3.said",
+            "who": "schulz",
+            "mood": "neutral",
+            "de": "Gute Nacht, Frau Nair.",
+            "en": "Good night, Ms Nair."
+          },
+          "reply": {
+            "id": "a2-50.mistake.3.reply",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Gute Nacht! ... Möchten Sie noch ein Stück Kuchen?",
+            "en": "Good night! ... Would you like another piece of cake?"
+          },
+          "fix": "Leaving takes time in Germany. Say goodbye to each person, and keep Sie with Frau Schulz until she offers du."
+        }
+      ]
+    },
+    {
+      "id": "a2-50.s.fact",
+      "type": "fact",
+      "title": "Fun fact",
+      "text": "The German Pfand system really works: most plastic bottles and cans carry a deposit, and you return them at machines in supermarkets. In cities like Berlin you'll often see people leave empty deposit bottles next to a bin instead of inside it, so that anyone who collects bottles can take them without digging through the rubbish. Some cities even have special holders on bins for exactly this."
+    },
+    {
+      "id": "a2-50.s.quiz",
+      "type": "quiz",
+      "title": "Check your A2",
+      "questions": [
+        {
+          "kind": "typed",
+          "id": "a2-50.q1",
+          "q": "Stellen Sie die Kiste bitte ___ Küche. (preposition and article)",
+          "accept": [
+            "in die",
+            "in die Küche",
+            "Stellen Sie die Kiste bitte in die Küche."
+          ],
+          "why": "in die",
+          "explain": "stellen is movement towards a place (where to?), so the Wechselpräposition takes the accusative."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-50.q2",
+          "q": "Make the question indirect: Wo ist die Vase? Weißt du, ...",
+          "accept": ["Weißt du, wo die Vase ist?"],
+          "why": "Weißt du, wo die Vase ist?",
+          "explain": "The question word becomes a conjunction and the verb goes to the end."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-50.q3",
+          "q": "Transform into the passive: Man isst Brigadeiros auf jedem Geburtstag.",
+          "accept": ["Brigadeiros werden auf jedem Geburtstag gegessen."],
+          "why": "Brigadeiros werden auf jedem Geburtstag gegessen.",
+          "explain": "man + active becomes werden + Partizip II, and the plural subject takes werden."
+        },
+        {
+          "kind": "typed",
+          "id": "a2-50.q4",
+          "q": "Correct the mistake: Obwohl ich habe morgen ein Turnier, ich bin gekommen.",
+          "accept": ["Obwohl ich morgen ein Turnier habe, bin ich gekommen."],
+          "why": "Obwohl ich morgen ein Turnier habe, bin ich gekommen.",
+          "explain": "The obwohl clause has the verb at the end; it takes position 1 of the whole sentence, so the main clause starts with its verb."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.q5",
+          "q": "___ Priya in Berlin angekommen ist, hatte sie zwei Koffer.",
+          "options": ["Als", "Wenn"],
+          "answer": 0,
+          "why": "Als",
+          "explain": "A single event in the past takes als. wenn is for repeated past events or the present and future.",
+          "whyNot": ["", "wenn is for repeated events."]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.q6",
+          "q": "Ich habe Angst ___ der Prüfung.",
+          "options": ["von", "vor", "über"],
+          "answer": 1,
+          "why": "vor",
+          "explain": "Angst haben vor + dative.",
+          "whyNot": ["Not the partner.", "", "Not the partner."]
+        },
+        {
+          "kind": "typed",
+          "id": "a2-50.q7",
+          "q": "In German: Thank you for the lovely evening! I'll head off now.",
+          "accept": [
+            "Danke für den schönen Abend! Ich mach mich dann mal auf den Weg.",
+            "Danke für den schönen Abend! Ich mache mich dann mal auf den Weg."
+          ],
+          "why": "Danke für den schönen Abend! Ich mach mich dann mal auf den Weg.",
+          "explain": "für + accusative (den schönen Abend); the leaving phrase is fixed."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-50.q8",
+          "q": "At the party you meet a guest your age. Which opening is right?",
+          "options": [
+            "Hallo, ich bin Sam. Woher kennst du Priya?",
+            "Guten Tag, ich bin Sam. Woher kennen Sie Priya?",
+            "Hallo, Sam bin ich. Woher du kennst Priya?"
+          ],
+          "answer": 0,
+          "why": "du with people your age, verb second.",
+          "explain": "Check verb positions and that you've used du, as people of similar age do at a party.",
+          "whyNot": [
+            "",
+            "Sie is for elders until they offer du.",
+            "Wrong word order."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "Don't panic. Go back to the three most useful A2 patterns and drill them for a week: verb to the end after weil, dass, wenn; Könnten Sie ...? / Hätten Sie ...?; and the Perfekt with war and hatte. Then try this quiz again.",
+      "revisit": "a2-50.s.map"
+    },
+    {
+      "min": 4,
+      "text": "Use the map table: each wrong answer points to a row. 1 is Wechselpräpositionen, 2 indirect questions, 3 the passive, 4 obwohl word order, 5 als and wenn, 6 verbs with prepositions, 7 and 8 everyday phrases and the du register.",
+      "revisit": "a2-50.s.map"
+    },
+    {
+      "min": 7,
+      "text": "A2 is yours. You're ready for the exam and, more importantly, for real conversations."
+    }
+  ],
+  "task": {
+    "text": "Go to a social event this month where German is spoken: a Stammtisch, a language café, a club evening, a neighbour's party. Have at least three conversations, and leave with the full German goodbye: Danke für den schönen Abend! Ich mach mich dann mal auf den Weg.",
+    "checklist": [
+      "Three conversations in German",
+      "Woher kennst du ...? used once",
+      "The full goodbye"
+    ]
+  }
+}

@@ -1,0 +1,1089 @@
+{
+  "id": "a2-p9",
+  "number": "P9",
+  "module": "a2-m9",
+  "title": "Your complete A2 mock exam",
+  "goal": "Sit a full-length mock of the A2 exam under exam conditions: Lesen, Hören, Schreiben and Sprechen, with topics from all nine modules, in the Goethe and telc format.",
+  "minutes": 30,
+  "story": {},
+  "words": [],
+  "steps": [
+    {
+      "id": "a2-p9.s.intro",
+      "type": "fact",
+      "title": "How this mock exam works",
+      "text": "This is the finale: a mock exam in the format of the Goethe-Zertifikat A2 (telc Deutsch A2 is very similar), with topics from all nine modules. In the real exam, Lesen takes about 30 minutes, Hören about 30, Schreiben about 30 and Sprechen about 15, in pairs. Here each part is shorter, but the four tasks per skill are the real ones. Do it in one sitting with a timer and without a dictionary, and listen to each recording only as often as the task says. To pass the real exam you need about 60 percent in each part, so aim for that here too. The official model test (Übungssatz) on the Goethe-Institut website shows the exact layout and scoring: do it as well before your exam. It is optional, and it never blocks anything."
+    },
+    {
+      "id": "a2-p9.s.lesen1",
+      "type": "exercise",
+      "title": "Lesen: a newspaper article",
+      "skill": "lesen",
+      "part": "Teil 1",
+      "intro": "A short article. Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "heading": "Ein Jahr in Berlin: Neue Nachbarn, neue Freunde",
+          "headingEn": "A year in Berlin: new neighbours, new friends",
+          "body": [
+            {
+              "id": "a2-p9.news.1",
+              "de": "Jedes Jahr ziehen Tausende Menschen aus dem Ausland nach Berlin, viele davon für einen Job in der IT-Branche. Eine Studie der Stadt zeigt jetzt: Wer Deutsch lernt, fühlt sich nach einem Jahr deutlich wohler in der Stadt.",
+              "en": "Every year thousands of people from abroad move to Berlin, many of them for a job in IT. A study by the city now shows: those who learn German feel much more at home in the city after a year."
+            },
+            {
+              "id": "a2-p9.news.2",
+              "de": "70 Prozent der Befragten, die einen Deutschkurs besuchen, sagen, sie haben deutsche Freunde. Bei Menschen ohne Kurs sind es nur 30 Prozent. Besonders wichtig sind laut der Studie Vereine, zum Beispiel Sport- oder Musikvereine: Dort lernt man Menschen außerhalb der Arbeit kennen.",
+              "en": "70 percent of those surveyed who attend a German course say they have German friends. For people without a course it is only 30 percent. According to the study, clubs are especially important, for example sports or music clubs: there you meet people outside work."
+            },
+            {
+              "id": "a2-p9.news.3",
+              "de": "Ein Problem bleibt aber die Wohnungssuche. Viele Neue wohnen im ersten Jahr in einer WG, weil Wohnungen zu teuer sind.",
+              "en": "One problem remains, however: the search for a flat. Many newcomers live in a flat share in their first year because flats are too expensive."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen1.q1",
+          "q": "Viele Menschen kommen nach Berlin,",
+          "options": [
+            "um zu studieren.",
+            "um in der IT zu arbeiten.",
+            "um Urlaub zu machen."
+          ],
+          "answer": 1,
+          "why": "viele davon für einen Job in der IT-Branche."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen1.q2",
+          "q": "Die Studie zeigt: Menschen, die Deutsch lernen,",
+          "options": [
+            "fühlen sich wohler.",
+            "verdienen mehr.",
+            "ziehen schneller weg."
+          ],
+          "answer": 0,
+          "why": "fühlt sich nach einem Jahr deutlich wohler."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen1.q3",
+          "q": "Wie viele Menschen ohne Kurs haben deutsche Freunde?",
+          "options": ["30 %", "50 %", "70 %"],
+          "answer": 0,
+          "why": "Bei Menschen ohne Kurs sind es nur 30 Prozent."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen1.q4",
+          "q": "Warum sind Vereine wichtig?",
+          "options": [
+            "Sie sind billig.",
+            "Man trifft Menschen außerhalb der Arbeit.",
+            "Man lernt dort Deutsch."
+          ],
+          "answer": 1,
+          "why": "Dort lernt man Menschen außerhalb der Arbeit kennen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen1.q5",
+          "q": "Warum wohnen viele Neue in einer WG?",
+          "options": [
+            "Sie wollen Freunde finden.",
+            "Wohnungen sind zu teuer.",
+            "Sie bleiben nur kurz."
+          ],
+          "answer": 1,
+          "why": "weil Wohnungen zu teuer sind."
+        }
+      ]
+    },
+    {
+      "id": "a2-p9.s.lesen2",
+      "type": "exercise",
+      "title": "Lesen: a directory",
+      "skill": "lesen",
+      "part": "Teil 2",
+      "intro": "The directory of a shopping centre. Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "screen",
+          "heading": "Einkaufszentrum Ostkreuz · Wegweiser",
+          "lines": [
+            {
+              "id": "a2-p9.dir.1",
+              "de": "UG: Supermarkt, Drogerie, Apotheke, Parkhaus",
+              "en": "Basement: supermarket, drugstore, pharmacy, car park"
+            },
+            {
+              "id": "a2-p9.dir.2",
+              "de": "EG: Information, Bäckerei, Café, Blumen, Post / Paketstation",
+              "en": "Ground floor: information, bakery, café, flowers, post office / parcel station"
+            },
+            {
+              "id": "a2-p9.dir.3",
+              "de": "1. OG: Mode für Damen und Herren, Schuhe, Optiker",
+              "en": "1st floor: fashion for women and men, shoes, optician"
+            },
+            {
+              "id": "a2-p9.dir.4",
+              "de": "2. OG: Elektronik, Handys, Bücher, Spielwaren",
+              "en": "2nd floor: electronics, mobile phones, books, toys"
+            },
+            {
+              "id": "a2-p9.dir.5",
+              "de": "3. OG: Restaurants, Kino, Fitnessstudio",
+              "en": "3rd floor: restaurants, cinema, gym"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen2.q1",
+          "q": "You need medicine for a cold.",
+          "options": ["UG", "EG", "1. OG"],
+          "answer": 0,
+          "why": "UG: Apotheke."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen2.q2",
+          "q": "You want to send a parcel.",
+          "options": ["UG", "EG", "2. OG"],
+          "answer": 1,
+          "why": "EG: Post / Paketstation."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen2.q3",
+          "q": "Your glasses are broken.",
+          "options": ["EG", "1. OG", "2. OG"],
+          "answer": 1,
+          "why": "1. OG: Optiker."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen2.q4",
+          "q": "You want a new phone case.",
+          "options": ["1. OG", "2. OG", "3. OG"],
+          "answer": 1,
+          "why": "2. OG: Handys."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen2.q5",
+          "q": "You want to watch a film after shopping.",
+          "options": ["EG", "2. OG", "3. OG"],
+          "answer": 2,
+          "why": "3. OG: Kino."
+        }
+      ]
+    },
+    {
+      "id": "a2-p9.s.lesen3",
+      "type": "exercise",
+      "title": "Lesen: an email",
+      "skill": "lesen",
+      "part": "Teil 3",
+      "intro": "An email from Aylin. Choose a, b or c.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "email",
+          "from": "Aylin",
+          "to": "Priya Nair",
+          "subject": "Eine Frage wegen Kofi",
+          "subjectEn": "A question about Kofi",
+          "greeting": {
+            "id": "a2-p9.mail.greeting",
+            "de": "Liebe Priya,",
+            "en": "Dear Priya,"
+          },
+          "body": [
+            {
+              "id": "a2-p9.mail.1",
+              "de": "vielen Dank für die tolle Party! Es war so schön, alle zu sehen. Ich schreibe dir, weil ich eine Frage habe. Kofi, der neue Azubi auf meiner Station, sucht ein Zimmer. Er wohnt im Moment bei seinem Onkel in Spandau, aber der Weg zum Krankenhaus dauert über eine Stunde.",
+              "en": "thank you for the great party! It was so lovely to see everyone. I'm writing because I have a question. Kofi, the new trainee on my ward, is looking for a room. He lives with his uncle in Spandau at the moment, but the way to the hospital takes over an hour."
+            },
+            {
+              "id": "a2-p9.mail.2",
+              "de": "Weißt du, ob in eurem Haus eine Wohnung oder ein WG-Zimmer frei wird? Jonas hat auf der Party gesagt, dass jemand im dritten Stock auszieht. Kofi ist ruhig, ordentlich und kocht sehr gut. Er kann ab 1. Oktober einziehen und bis 500 Euro warm bezahlen. Kannst du vielleicht Frau Schulz fragen? Sie weiß ja immer alles!",
+              "en": "Do you know whether a flat or a flat-share room is becoming free in your building? Jonas said at the party that someone on the third floor is moving out. Kofi is quiet, tidy and cooks very well. He can move in from 1 October and pay up to 500 euros all-inclusive. Could you perhaps ask Frau Schulz? She always knows everything!"
+            }
+          ],
+          "closing": {
+            "id": "a2-p9.mail.closing",
+            "de": "Viele Grüße und viel Glück in der Prüfung!",
+            "en": "Best wishes and good luck in the exam!"
+          },
+          "signature": "Aylin"
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen3.q1",
+          "q": "Warum schreibt Aylin?",
+          "options": [
+            "Sie sucht ein Zimmer.",
+            "Ein Kollege sucht ein Zimmer.",
+            "Sie möchte umziehen."
+          ],
+          "answer": 1,
+          "why": "Kofi, der neue Azubi auf meiner Station, sucht ein Zimmer."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen3.q2",
+          "q": "Wo wohnt Kofi jetzt?",
+          "options": ["bei seinem Onkel", "im Krankenhaus", "in einer WG"],
+          "answer": 0,
+          "why": "Er wohnt im Moment bei seinem Onkel in Spandau."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen3.q3",
+          "q": "Was ist Kofis Problem?",
+          "options": [
+            "Die Miete ist zu hoch.",
+            "Der Weg zur Arbeit ist zu lang.",
+            "Er versteht sich nicht mit seinem Onkel."
+          ],
+          "answer": 1,
+          "why": "Der Weg zum Krankenhaus dauert über eine Stunde."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen3.q4",
+          "q": "Wie viel kann Kofi bezahlen?",
+          "options": ["bis 400 €", "bis 500 €", "mehr als 500 €"],
+          "answer": 1,
+          "why": "bis 500 Euro warm."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen3.q5",
+          "q": "Wen soll Priya fragen?",
+          "options": ["Jonas", "die Hausverwaltung", "Frau Schulz"],
+          "answer": 2,
+          "why": "Kannst du vielleicht Frau Schulz fragen?"
+        }
+      ]
+    },
+    {
+      "id": "a2-p9.s.lesen4",
+      "type": "exercise",
+      "title": "Lesen: ads",
+      "skill": "lesen",
+      "part": "Teil 4",
+      "intro": "Which ad fits each person? One person finds nothing: choose x.",
+      "source": {
+        "kind": "written",
+        "written": {
+          "format": "note",
+          "heading": "Anzeigen",
+          "headingEn": "Ads",
+          "body": [
+            {
+              "id": "a2-p9.ads.a",
+              "de": "a) Fahrradbörse Kreuzberg: jeden 1. Samstag im Monat, Hunderte gebrauchte Räder ab 50 €.",
+              "en": "a) Kreuzberg bicycle market: every first Saturday of the month, hundreds of used bikes from 50 €."
+            },
+            {
+              "id": "a2-p9.ads.b",
+              "de": "b) Handy-Kurs für Senioren: Keine Angst vor dem Smartphone! Nachbarschaftshaus, Di 10–12 Uhr, kostenlos.",
+              "en": "b) Mobile phone course for seniors: Don't be afraid of the smartphone! Neighbourhood centre, Tue 10 to 12, free of charge."
+            },
+            {
+              "id": "a2-p9.ads.c",
+              "de": "c) Familienurlaub an der Ostsee: Ferienwohnungen für 4–6 Personen, Kinder unter 6 kostenlos.",
+              "en": "c) Family holiday on the Baltic: holiday flats for 4 to 6 people, children under 6 free of charge."
+            },
+            {
+              "id": "a2-p9.ads.d",
+              "de": "d) Kochschule Gewürz: Indisch kochen, Samstag 11–15 Uhr, alle Zutaten inklusive.",
+              "en": "d) Gewürz cooking school: Indian cooking, Saturday 11 am to 3 pm, all ingredients included."
+            },
+            {
+              "id": "a2-p9.ads.e",
+              "de": "e) Chor sucht Stimmen: Wir singen Pop und Jazz, Probe donnerstags.",
+              "en": "e) Choir looking for voices: we sing pop and jazz, rehearsal on Thursdays."
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen4.q1",
+          "q": "Maya möchte am Wochenende einen Kochkurs mit indischem Essen machen.",
+          "options": ["b", "d", "e", "x"],
+          "answer": 1,
+          "why": "d: Indisch kochen, Samstag."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen4.q2",
+          "q": "Jonas sucht ein gebrauchtes Fahrrad, weil er kein Auto mehr hat.",
+          "options": ["a", "c", "d", "x"],
+          "answer": 0,
+          "why": "a: gebrauchte Räder."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen4.q3",
+          "q": "Frau Schulz möchte lernen, wie man ein Smartphone benutzt.",
+          "options": ["a", "b", "c", "e"],
+          "answer": 1,
+          "why": "b: Handy-Kurs für Senioren."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen4.q4",
+          "q": "Carlos sucht Musiker für eine brasilianische Band.",
+          "options": ["c", "d", "e", "x"],
+          "answer": 3,
+          "why": "x: the choir sings pop and jazz, it isn't a Brazilian band."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.lesen4.q5",
+          "q": "Stefan möchte mit seinen Neffen in den Ferien ans Meer fahren.",
+          "options": ["a", "c", "d", "e"],
+          "answer": 1,
+          "why": "c: Familienurlaub an der Ostsee."
+        }
+      ]
+    },
+    {
+      "id": "a2-p9.s.hoeren1",
+      "type": "exercise",
+      "title": "Hören: short texts",
+      "skill": "hoeren",
+      "part": "Teil 1",
+      "intro": "Five short recordings. Choose a, b or c. In the exam you hear each text twice, so listen twice here as well.",
+      "source": {
+        "kind": "listen",
+        "place": "Five short recordings",
+        "lines": [
+          {
+            "id": "a2-p9.hoeren1.1",
+            "who": "extra",
+            "name": "Doctor's practice",
+            "look": 3,
+            "mood": "neutral",
+            "de": "Hausarztpraxis am Park, guten Tag. Frau Dr. Hoffmann ist bis Freitag im Urlaub. Die Vertretung übernimmt die Praxis Dr. Meier in der Bergstraße 4. Ab Montag sind wir wieder für Sie da.",
+            "en": "Park doctor's practice, hello. Dr Hoffmann is on holiday until Friday. Dr Meier's practice at Bergstraße 4 is covering. From Monday we're here for you again."
+          },
+          {
+            "id": "a2-p9.hoeren1.2",
+            "who": "extra",
+            "name": "Station announcement",
+            "look": 2,
+            "mood": "neutral",
+            "de": "Achtung an Gleis 7: Der ICE nach Hamburg fährt heute nicht von Gleis 7, sondern von Gleis 14. Ich wiederhole: Gleis 14.",
+            "en": "Attention at platform 7: today the ICE to Hamburg doesn't leave from platform 7 but from platform 14. I repeat: platform 14."
+          },
+          {
+            "id": "a2-p9.hoeren1.3",
+            "who": "extra",
+            "name": "Radio",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Am Samstag bleibt es noch sonnig und warm. Am Sonntag ziehen von Westen Wolken auf, und am Nachmittag regnet es in ganz Berlin.",
+            "en": "On Saturday it stays sunny and warm. On Sunday clouds move in from the west, and in the afternoon it rains in the whole of Berlin."
+          },
+          {
+            "id": "a2-p9.hoeren1.4",
+            "who": "extra",
+            "name": "Bank",
+            "look": 0,
+            "mood": "neutral",
+            "de": "Guten Tag, Frau Nair, hier ist die Berliner Bank. Für Ihren Termin am Donnerstag bringen Sie bitte Ihren Reisepass mit. Den Arbeitsvertrag haben wir schon.",
+            "en": "Hello, Ms Nair, this is the Berliner Bank. For your appointment on Thursday please bring your passport. We already have your employment contract."
+          },
+          {
+            "id": "a2-p9.hoeren1.5",
+            "who": "extra",
+            "name": "Adult education centre",
+            "look": 1,
+            "mood": "neutral",
+            "de": "Hallo, hier ist die Volkshochschule. Der B1-Kurs beginnt nicht am Montag, sondern am Dienstag, wie immer um halb sieben.",
+            "en": "Hello, this is the adult education centre. The B1 course doesn't start on Monday but on Tuesday, as always at half past six."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren1.q1",
+          "q": "What does the doctor's practice say?",
+          "options": [
+            "The practice is closed today.",
+            "The doctor is on holiday until Friday.",
+            "Appointments only online."
+          ],
+          "answer": 1,
+          "why": "Frau Dr. Hoffmann ist bis Freitag im Urlaub."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren1.q2",
+          "q": "Which platform does the train to Hamburg leave from?",
+          "options": ["4", "7", "14"],
+          "answer": 2,
+          "why": "Gleis 14."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren1.q3",
+          "q": "What will the weather be like on Sunday?",
+          "options": ["sunny", "cloudy with rain", "stormy"],
+          "answer": 1,
+          "why": "Wolken ziehen auf, am Nachmittag regnet es."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren1.q4",
+          "q": "What should Priya bring to the bank?",
+          "options": ["her passport", "her payslip", "her rental contract"],
+          "answer": 0,
+          "why": "Bringen Sie bitte Ihren Reisepass mit."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren1.q5",
+          "q": "When does the course start?",
+          "options": ["Monday 18:00", "Tuesday 18:30", "Wednesday 18:00"],
+          "answer": 1,
+          "why": "Am Dienstag, um halb sieben."
+        }
+      ]
+    },
+    {
+      "id": "a2-p9.s.hoeren2",
+      "type": "exercise",
+      "title": "Hören: a conversation",
+      "skill": "hoeren",
+      "part": "Teil 2",
+      "intro": "Priya tells Maya what everyone gave her for her one-year party. Who gave what? Choose the right present for each person.",
+      "source": {
+        "kind": "listen",
+        "place": "The kitchen",
+        "lines": [
+          {
+            "id": "a2-p9.hoeren2.1",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Frau Schulz hat mir Blumen gebracht, wunderschön. Herr Öztürk hat alle Getränke organisiert, das war sein Geschenk. Stefan hat mir ein Buch geschenkt, Berlin für Fortgeschrittene, ha!",
+            "en": "Frau Schulz brought me flowers, beautiful. Herr Öztürk organised all the drinks, that was his present. Stefan gave me a book, Berlin for Advanced Learners, ha!"
+          },
+          {
+            "id": "a2-p9.hoeren2.2",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Und Lena? Natürlich einen gelben Sack, mit einer Schleife! Sie meinte, das ist ein Witz, aber ich glaube, sie meint es ernst. Ute wollte mir zuerst Pralinen schenken, aber dann hat sie mir einen neuen Schläger gegeben. Meiner ist ja schon ganz alt.",
+            "en": "And Lena? A yellow bag, of course, with a bow! She said it's a joke, but I think she means it seriously. Ute first wanted to give me chocolates, but then she gave me a new racket. Mine is quite old."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren2.q1",
+          "q": "Frau Schulz",
+          "options": ["flowers", "a mug", "a scarf", "a cake"],
+          "answer": 0,
+          "why": "Blumen."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren2.q2",
+          "q": "Herr Öztürk",
+          "options": ["a cake", "drinks", "a scarf", "a mug"],
+          "answer": 1,
+          "why": "Getränke."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren2.q3",
+          "q": "Stefan",
+          "options": ["a mug", "a scarf", "a book about Berlin", "chocolates"],
+          "answer": 2,
+          "why": "Berlin für Fortgeschrittene."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren2.q4",
+          "q": "Lena",
+          "options": ["a scarf", "a cake", "a mug", "a yellow recycling bag"],
+          "answer": 3,
+          "why": "einen gelben Sack, mit einer Schleife."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren2.q5",
+          "q": "Ute",
+          "options": ["a badminton racket", "chocolates", "a cake", "a scarf"],
+          "answer": 0,
+          "why": "Ute wollte zuerst Pralinen schenken, aber dann gab sie einen Schläger."
+        }
+      ]
+    },
+    {
+      "id": "a2-p9.s.hoeren3",
+      "type": "exercise",
+      "title": "Hören: short dialogues",
+      "skill": "hoeren",
+      "part": "Teil 3",
+      "intro": "Five short dialogues. Choose a, b or c. In the exam you hear each dialogue once.",
+      "source": {
+        "kind": "listen",
+        "place": "Five short dialogues",
+        "lines": [
+          {
+            "id": "a2-p9.hoeren3.1",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Pizza heute?",
+            "en": "Pizza today?"
+          },
+          {
+            "id": "a2-p9.hoeren3.2",
+            "who": "jonas",
+            "mood": "neutral",
+            "de": "Nee, ich hatte gestern schon Pizza. Machst du Dal? Bitte!",
+            "en": "No, I already had pizza yesterday. Will you make dal? Please!"
+          },
+          {
+            "id": "a2-p9.hoeren3.3",
+            "who": "priya",
+            "mood": "confused",
+            "de": "Wo sind meine Schlüssel? Auf dem Tisch? In der Tasche?",
+            "en": "Where are my keys? On the table? In the bag?"
+          },
+          {
+            "id": "a2-p9.hoeren3.4",
+            "who": "jonas",
+            "mood": "happy",
+            "de": "Priya, sie stecken noch in der Tür!",
+            "en": "Priya, they're still in the door!"
+          },
+          {
+            "id": "a2-p9.hoeren3.5",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Fährst du immer mit der U-Bahn?",
+            "en": "Do you always take the U-Bahn?"
+          },
+          {
+            "id": "a2-p9.hoeren3.6",
+            "who": "carlos",
+            "mood": "happy",
+            "de": "Früher ja. Seit dem Sommer fahre ich mit dem Rad. Es geht schneller.",
+            "en": "I used to. Since the summer I go by bike. It's faster."
+          },
+          {
+            "id": "a2-p9.hoeren3.7",
+            "who": "aylin",
+            "mood": "neutral",
+            "de": "Das Kleid ist schön, aber zu teuer. Die Schuhe passen nicht.",
+            "en": "The dress is lovely, but too expensive. The shoes don't fit."
+          },
+          {
+            "id": "a2-p9.hoeren3.8",
+            "who": "maya",
+            "mood": "neutral",
+            "de": "Und die Jacke?",
+            "en": "And the jacket?"
+          },
+          {
+            "id": "a2-p9.hoeren3.9",
+            "who": "aylin",
+            "mood": "happy",
+            "de": "Die ist perfekt. Die nehme ich.",
+            "en": "It's perfect. I'll take it."
+          },
+          {
+            "id": "a2-p9.hoeren3.10",
+            "who": "brandt",
+            "mood": "neutral",
+            "de": "Frau Nair, haben Sie nach dem Kurs kurz Zeit? Ich möchte mit Ihnen über den B1-Kurs sprechen.",
+            "en": "Ms Nair, do you have a moment after the course? I'd like to talk to you about the B1 course."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren3.q1",
+          "q": "What does Jonas want to eat?",
+          "options": ["pizza", "dal", "Döner"],
+          "answer": 1,
+          "why": "Machst du Dal? Bitte!"
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren3.q2",
+          "q": "Where are Priya's keys?",
+          "options": ["on the table", "in her bag", "in the door"],
+          "answer": 2,
+          "why": "sie stecken noch in der Tür."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren3.q3",
+          "q": "How does Carlos get to work?",
+          "options": ["by bike", "by U-Bahn", "on foot"],
+          "answer": 0,
+          "why": "Seit dem Sommer fahre ich mit dem Rad."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren3.q4",
+          "q": "What does Aylin buy?",
+          "options": ["a dress", "shoes", "a jacket"],
+          "answer": 2,
+          "why": "Die Jacke: Die nehme ich."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren3.q5",
+          "q": "When does Herr Brandt want to see Priya?",
+          "options": ["before the course", "after the course", "tomorrow"],
+          "answer": 1,
+          "why": "Haben Sie nach dem Kurs kurz Zeit?"
+        }
+      ]
+    },
+    {
+      "id": "a2-p9.s.hoeren4",
+      "type": "exercise",
+      "title": "Hören: an interview",
+      "skill": "hoeren",
+      "part": "Teil 4",
+      "intro": "A radio interview with Priya about her first year in Berlin. Ja oder nein? In the exam you hear the interview twice.",
+      "source": {
+        "kind": "listen",
+        "place": "A radio interview",
+        "lines": [
+          {
+            "id": "a2-p9.hoeren4.1",
+            "who": "extra",
+            "name": "Radio presenter",
+            "look": 3,
+            "mood": "happy",
+            "de": "Frau Nair, Sie leben seit einem Jahr in Berlin. Wie war der Anfang?",
+            "en": "Ms Nair, you've been living in Berlin for a year. How was the start?"
+          },
+          {
+            "id": "a2-p9.hoeren4.2",
+            "who": "priya",
+            "mood": "neutral",
+            "de": "Schwierig! Als ich ankam, habe ich fast nichts verstanden. Im Späti konnte ich nur Eine Cola, bitte sagen.",
+            "en": "Difficult! When I arrived I understood almost nothing. At the Späti I could only say A cola, please."
+          },
+          {
+            "id": "a2-p9.hoeren4.3",
+            "who": "extra",
+            "name": "Radio presenter",
+            "look": 3,
+            "mood": "happy",
+            "de": "Und wie haben Sie Freunde gefunden?",
+            "en": "And how did you find friends?"
+          },
+          {
+            "id": "a2-p9.hoeren4.4",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Durch meine WG, meinen Deutschkurs und den Badmintonverein. Ein Verein ist super, weil man dort Leute trifft, die nicht aus der Arbeit sind.",
+            "en": "Through my flat share, my German course and the badminton club. A club is great because you meet people there who aren't from work."
+          },
+          {
+            "id": "a2-p9.hoeren4.5",
+            "who": "extra",
+            "name": "Radio presenter",
+            "look": 3,
+            "mood": "happy",
+            "de": "Bleiben Sie in Berlin?",
+            "en": "Are you staying in Berlin?"
+          },
+          {
+            "id": "a2-p9.hoeren4.6",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Auf jeden Fall! Nächstes Jahr leite ich ein Team, und ich mache die B1-Prüfung.",
+            "en": "Definitely! Next year I'll lead a team, and I'll take the B1 exam."
+          },
+          {
+            "id": "a2-p9.hoeren4.7",
+            "who": "extra",
+            "name": "Radio presenter",
+            "look": 3,
+            "mood": "happy",
+            "de": "Was raten Sie anderen?",
+            "en": "What do you advise others?"
+          },
+          {
+            "id": "a2-p9.hoeren4.8",
+            "who": "priya",
+            "mood": "happy",
+            "de": "Sprechen, sprechen, sprechen! Fehler sind normal. Ich mache jeden Tag Fehler, und meine Nachbarin korrigiert mich sehr freundlich.",
+            "en": "Speak, speak, speak! Mistakes are normal. I make mistakes every day, and my neighbour corrects me very kindly."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren4.q1",
+          "q": "Priya ist vor einem Jahr nach Berlin gekommen.",
+          "options": ["Ja", "Nein"],
+          "answer": 0,
+          "why": "seit einem Jahr in Berlin."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren4.q2",
+          "q": "Am Anfang hat sie fast alles verstanden.",
+          "options": ["Ja", "Nein"],
+          "answer": 1,
+          "why": "Sie hat fast nichts verstanden."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren4.q3",
+          "q": "Sie findet, dass ein Verein gut ist, um Leute kennenzulernen.",
+          "options": ["Ja", "Nein"],
+          "answer": 0,
+          "why": "Ein Verein ist super."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren4.q4",
+          "q": "Sie möchte nächstes Jahr zurück nach Indien.",
+          "options": ["Ja", "Nein"],
+          "answer": 1,
+          "why": "Sie bleibt in Berlin und leitet ein Team."
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.hoeren4.q5",
+          "q": "Sie empfiehlt, Fehler zu machen und weiterzusprechen.",
+          "options": ["Ja", "Nein"],
+          "answer": 0,
+          "why": "Sprechen, sprechen, sprechen! Fehler sind normal."
+        }
+      ]
+    },
+    {
+      "id": "a2-p9.s.schreiben1",
+      "type": "yourTurn",
+      "title": "Schreiben: a short message",
+      "skill": "schreiben",
+      "part": "Teil 1",
+      "task": "You were supposed to meet your friend Carlos at the cinema tonight, but you're ill. Write to him (20 to 30 words).",
+      "points": [
+        "Tell him you can't come and why.",
+        "Apologise.",
+        "Suggest another day."
+      ],
+      "words": [
+        "Lieber Carlos,",
+        "leider kann ich ... nicht kommen, weil ...",
+        "Es tut mir leid!",
+        "Hast du am ... Zeit?"
+      ],
+      "wordTarget": { "min": 20, "max": 30 },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "chat",
+          "messages": [
+            {
+              "id": "a2-p9.chat.1",
+              "who": "priya",
+              "de": "Lieber Carlos, leider kann ich heute Abend nicht ins Kino kommen, weil ich Fieber habe. Es tut mir wirklich leid! Hast du am Samstag Zeit? Viele Grüße, Priya",
+              "en": "Dear Carlos, I can't come to the cinema tonight, I'm afraid, because I have a fever. I'm really sorry! Do you have time on Saturday? Best wishes, Priya",
+              "time": "17:40"
+            }
+          ]
+        }
+      },
+      "tip": "Each content point counts. Then: du throughout, greeting and sign-off, understandable connected sentences. weil sends the verb to the end."
+    },
+    {
+      "id": "a2-p9.s.schreiben2",
+      "type": "yourTurn",
+      "title": "Schreiben: an email",
+      "skill": "schreiben",
+      "part": "Teil 2",
+      "task": "Your German teacher Herr Brandt has asked whether you want to join the B1 course in October. Write to him (30 to 40 words).",
+      "points": [
+        "Thank him and say whether you want to take part.",
+        "Explain why.",
+        "Ask how much the course costs."
+      ],
+      "words": [
+        "Lieber Herr Brandt,",
+        "vielen Dank für Ihre Nachricht!",
+        "Ich möchte ..., weil ...",
+        "Können Sie mir bitte sagen, wie viel ...?"
+      ],
+      "wordTarget": { "min": 30, "max": 40 },
+      "model": {
+        "who": "priya",
+        "written": {
+          "format": "email",
+          "from": "Priya Nair",
+          "to": "Herr Brandt",
+          "subject": "Der B1-Kurs",
+          "subjectEn": "The B1 course",
+          "greeting": {
+            "id": "a2-p9.reply.greeting",
+            "de": "Lieber Herr Brandt,",
+            "en": "Dear Herr Brandt,"
+          },
+          "body": [
+            {
+              "id": "a2-p9.reply.1",
+              "de": "vielen Dank für Ihre Nachricht! Ich möchte sehr gern am B1-Kurs teilnehmen, weil ich bei der Arbeit mehr Deutsch sprechen möchte.",
+              "en": "thank you for your message! I'd very much like to take part in the B1 course, because I want to speak more German at work."
+            },
+            {
+              "id": "a2-p9.reply.2",
+              "de": "Können Sie mir bitte sagen, wie viel der Kurs kostet?",
+              "en": "Could you please tell me how much the course costs?"
+            }
+          ],
+          "closing": {
+            "id": "a2-p9.reply.closing",
+            "de": "Viele Grüße",
+            "en": "Best wishes"
+          },
+          "signature": "Priya Nair"
+        }
+      },
+      "tip": "Sie, Ihnen, Ihr with capitals. Indirect question: wie viel der Kurs kostet, with the verb at the end."
+    },
+    {
+      "id": "a2-p9.s.sprechen1",
+      "type": "yourTurn",
+      "title": "Sprechen: ask and answer",
+      "skill": "sprechen",
+      "part": "Teil 1",
+      "task": "Topic: Mein Alltag. With a partner, draw two cards, ask a question with each word, and answer your partner's questions.",
+      "points": [
+        "Wohnung?",
+        "Arbeit?",
+        "Wochenende?",
+        "Essen?",
+        "Sport?",
+        "Urlaub?",
+        "Freunde?",
+        "Deutsch lernen?"
+      ],
+      "words": [
+        "Wo wohnst du?",
+        "Was machst du beruflich?",
+        "Was machst du am Wochenende?",
+        "Welchen Sport machst du gern?"
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "Welchen Sport machst du gern? Ich spiele Badminton, zweimal pro Woche.",
+            "en": "Which sport do you like? I play badminton, twice a week."
+          },
+          {
+            "de": "Was machst du am Wochenende? Meistens koche ich mit meinen Freunden, oder ich gehe wandern.",
+            "en": "What do you do at the weekend? Mostly I cook with my friends, or I go hiking."
+          },
+          {
+            "de": "Wo wohnst du? Ich wohne in einer WG in Berlin, seit einem Jahr.",
+            "en": "Where do you live? I live in a flat share in Berlin, for a year now."
+          }
+        ]
+      },
+      "tip": "Ask a real question with each card word, and answer in full sentences. Ask back: Und du?"
+    },
+    {
+      "id": "a2-p9.s.sprechen2",
+      "type": "yourTurn",
+      "title": "Sprechen: talk about yourself",
+      "skill": "sprechen",
+      "part": "Teil 2",
+      "task": "Choose card A (Meine Freizeit) or card B (Mein Wohnort). Speak for about one to two minutes and cover all four points. Afterwards your partner asks one or two questions.",
+      "points": [
+        "A: Was machst du gern? Mit wem? Wie oft? Was möchtest du einmal ausprobieren?",
+        "B: Wo wohnst du? Seit wann? Was gefällt dir dort? Was gefällt dir nicht so gut?"
+      ],
+      "words": [
+        "In meiner Freizeit ...",
+        "Ich ... mit ...",
+        "Ich ... zweimal pro Woche.",
+        "Ich würde gern einmal ... ausprobieren."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "In meiner Freizeit spiele ich gern Badminton und koche. Ich spiele mit meinen Freunden aus dem Verein.",
+            "en": "In my free time I like playing badminton and cooking. I play with my friends from the club."
+          },
+          {
+            "de": "Ich spiele zweimal pro Woche, und am Freitag koche ich oft mit meinem Mitbewohner.",
+            "en": "I play twice a week, and on Fridays I often cook with my flatmate."
+          },
+          {
+            "de": "Ich würde gern einmal Klettern ausprobieren. Ich habe ein bisschen Angst, aber ich freue mich darauf.",
+            "en": "I'd like to try climbing once. I'm a bit scared, but I'm looking forward to it."
+          }
+        ]
+      },
+      "tip": "Cover every point on the card. Use weil, dass and a Perfekt sentence if you can."
+    },
+    {
+      "id": "a2-p9.s.sprechen3",
+      "type": "yourTurn",
+      "title": "Sprechen: plan something together",
+      "skill": "sprechen",
+      "part": "Teil 3",
+      "task": "Your friend Kofi is moving into the flat share on Saturday. Plan together when you can help. Partner A is busy 9:00 to 10:00 (breakfast with Maya), 13:00 to 14:00 (lunch at Frau Schulz's) and from 18:00 (video call with Amma). Partner B is busy at 8:00 (jogging), 10:00 to 11:00 (hairdresser) and 15:00 to 16:00 (badminton). Each partner looks only at their own diary.",
+      "points": [
+        "Suggest a time.",
+        "Say why you can't and suggest another.",
+        "Agree on a time.",
+        "Summarise."
+      ],
+      "words": [
+        "Wollen wir um ... helfen?",
+        "Da kann ich leider nicht, weil ...",
+        "Wie wäre es um ...?",
+        "Also, wir treffen uns um ..."
+      ],
+      "model": {
+        "who": "priya",
+        "lines": [
+          {
+            "de": "A: Wollen wir um zehn Uhr bei Kofi helfen?",
+            "en": "A: Shall we help Kofi at ten?"
+          },
+          {
+            "de": "B: Da kann ich leider nicht, weil ich beim Friseur bin. Und um neun?",
+            "en": "B: I can't then, I'm afraid, because I'm at the hairdresser's. What about nine?"
+          },
+          {
+            "de": "A: Um neun frühstücke ich mit Maya. Wie wäre es um zwölf? Da habe ich Zeit.",
+            "en": "A: At nine I'm having breakfast with Maya. How about twelve? I'm free then."
+          },
+          {
+            "de": "B: Um zwölf passt mir gut. Also, wir treffen uns um zwölf Uhr bei Kofi und helfen bis um eins.",
+            "en": "B: Twelve suits me fine. So we meet at twelve at Kofi's and help until one."
+          }
+        ]
+      },
+      "tip": "Both are free at 12:00 and at 17:00. A good dialogue suggests one, checks it and summarises."
+    },
+    {
+      "id": "a2-p9.s.dialog",
+      "type": "quiz",
+      "title": "Dialogtraining",
+      "questions": [
+        {
+          "kind": "choice",
+          "id": "a2-p9.dialog.q1",
+          "q": "Priya: Ich möchte ___ werden. (a bare job)",
+          "options": ["Teamleiterin", "eine Teamleiterin", "die Teamleiterin"],
+          "answer": 0,
+          "why": "Teamleiterin",
+          "explain": "A bare job title needs no article (Lesson 45).",
+          "whyNot": [
+            "",
+            "The article is not needed.",
+            "The article is not needed."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.dialog.q2",
+          "q": "Stefan: Ich freue mich ___ das Feedback.",
+          "options": ["über", "auf", "für"],
+          "answer": 0,
+          "why": "über",
+          "explain": "Something already here takes über; für is for people (Lesson 44).",
+          "whyNot": [
+            "",
+            "auf is for something in the future.",
+            "für is for people."
+          ]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.dialog.q3",
+          "q": "Priya: Morgen ___ es sonnig werden. (the radio says so)",
+          "options": ["soll", "will", "muss"],
+          "answer": 0,
+          "why": "soll",
+          "explain": "soll reports what the forecast says (Lesson 46).",
+          "whyNot": ["", "will means wants to.", "muss means has to."]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.dialog.q4",
+          "q": "Priya to Herr Brandt: Können ___ mir bitte die Hausaufgaben schicken?",
+          "options": ["Sie", "du", "sie"],
+          "answer": 0,
+          "why": "Sie",
+          "explain": "A teacher gets Sie, with a capital letter (Lesson 47).",
+          "whyNot": ["", "du is for friends.", "A small s would mean they."]
+        },
+        {
+          "kind": "choice",
+          "id": "a2-p9.dialog.q5",
+          "q": "Jonas: Wir ___ am Freitag nach Rügen gefahren.",
+          "options": ["sind", "haben", "waren"],
+          "answer": 0,
+          "why": "sind",
+          "explain": "Movement from A to B takes sein in the Perfekt (Lesson 48).",
+          "whyNot": [
+            "",
+            "haben is wrong for movement.",
+            "waren does not make the Perfekt."
+          ]
+        }
+      ]
+    }
+  ],
+  "scoreBands": [
+    {
+      "min": 0,
+      "text": "The Dialogtraining mixes Module 9's grammar. Go back to the lesson for each one you missed: no article with a job in Lesson 45, feelings with über, auf and für in Lesson 44, soll in Lesson 46, Sie in Lesson 47 and sein for movement in Lesson 48.",
+      "revisit": "a2-p9.s.dialog"
+    },
+    {
+      "min": 4,
+      "text": "You know this module's grammar. In the real exam, aim for at least 60 percent in each part: 12 out of 20 here in Lesen and in Hören. If you were below that, redo the Prüfungstraining of the modules where you lost the most points. 64 to 80 points in the whole mock and you're ready; 48 to 63 is a pass; below 48, take the mock again in three weeks."
+    }
+  ],
+  "task": {
+    "text": "Plan your own one year with German celebration, in German, in three parts. First, send a short message (20 to 30 words) inviting a friend, with the date, the time and something they should bring. Second, write a semi-formal email (30 to 40 words) to a teacher or neighbour you call Sie, inviting them and asking if they have any dietary wishes. Third, with a partner or out loud on your own, plan the evening together: find a time when you're both free, decide on the food and agree who brings what. Then record a three-minute voice note in German about your year with the language: where you started, something that was hard, something you're proud of, and what you'd like to do next. Listen back and note three things you'd say differently: those are your first B1 goals.",
+    "checklist": [
+      "The invitation message: three points, du",
+      "The semi-formal email: three points, Sie throughout",
+      "The planning conversation: a refusal with a reason and an agreement",
+      "The three-minute voice note, and three B1 goals"
+    ]
+  }
+}

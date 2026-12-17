@@ -125,9 +125,11 @@ describe("the course view", () => {
   });
 
   it("leaves out modules with no lessons yet, so a level being built shows only its ready modules", () => {
-    const a2 = getCourse("a2");
+    const full = getCourse("a2");
+    // A2 is now finished, so pretend its last module is not built yet
+    const a2 = { ...full, modules: full.modules.map((m, i) => (i === full.modules.length - 1 ? { ...m, lessonIds: [] } : m)) };
     const ready = a2.modules.filter((m) => m.lessonIds.length > 0);
-    expect(ready.length).toBeLessThan(a2.modules.length); // A2 is still being built
+    expect(ready.length).toBeLessThan(a2.modules.length);
     const view = buildCourseView(a2, getLesson, [], "priya");
     expect(view.modules.map((m) => m.id)).toEqual(ready.map((m) => m.id));
     expect(view.modules.every((m) => m.lessons.length > 0)).toBe(true);

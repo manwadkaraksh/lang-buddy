@@ -1,0 +1,28 @@
+{
+  "key": "a2-45",
+  "lessonId": "a2-45",
+  "title": "Jobs, wishes and dreams",
+  "topic": "Phrases",
+  "tags": [
+    "Beruf",
+    "werden",
+    "als",
+    "female job titles",
+    "Traumberuf",
+    "exam writing"
+  ],
+  "rule": "A bare job title takes no article (Ich bin Testerin); als names a role; werden means to become; women's titles add -in, often with an umlaut.",
+  "body": "- *Ich bin Testerin.* / *Ich möchte Teamleiterin werden.* No *ein*. With an adjective it returns: *eine gute Testerin.*\n- *Ich arbeite **als** Testerin **bei** CodeWerk **in** Berlin.*\n- *werden*: ich werde, du wirst, er wird. Perfekt with *sein*: *Ich bin Lehrer geworden.*\n- *Als Kind **wollte** ich Astronautin **werden**.*\n- Softer wish: *Ich würde gern als Fotografin arbeiten.*\n\n| Man | Woman |\n| --- | --- |\n| der Lehrer | die Lehrerin |\n| der Arzt | die Ärztin |\n| der Koch | die Köchin |\n| der Kaufmann | die Kauffrau |\n\n- Ads: *(m/w/d)* = male, female, diverse.\n\n**For the exam**\n\nIn a reply to a job offer (Schreiben Teil 2) thank, say yes or no with a reason (*weil ...*), and ask one question. Write *Ich möchte Teamleiterin werden* with no article.",
+  "examples": [
+    {
+      "german": "Ich arbeite als Softwaretesterin.",
+      "english": "I work as a software tester."
+    },
+    {
+      "german": "Als Kind wollte ich Astronautin werden.",
+      "english": "As a child I wanted to be an astronaut."
+    },
+    { "german": "Sie ist eine gute Köchin.", "english": "She is a good chef." }
+  ],
+  "exceptions": "Not eine Teamleiterin werden: no article. Not arbeiten wie: als. Not bekommen for to become: werden. Chef is the boss; Koch is the cook."
+}

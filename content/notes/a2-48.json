@@ -1,0 +1,31 @@
+{
+  "key": "a2-48",
+  "lessonId": "a2-48",
+  "title": "Telling a trip: the postcard and the story",
+  "topic": "Verbs",
+  "tags": [
+    "Urlaub",
+    "Perfekt",
+    "Präteritum",
+    "Postkarte",
+    "sein haben",
+    "exam writing"
+  ],
+  "rule": "Tell a trip in the Perfekt (sein for movement from A to B), but use the Präteritum for war, hatte, es gab and the modal verbs; a postcard describes the place now in the present.",
+  "body": "| Verb | Use |\n| --- | --- |\n| sein | *Das Wetter **war** super.* |\n| haben | *Wir **hatten** viel Glück.* |\n| es gibt | *Es **gab** jeden Tag Fisch.* |\n| modals | *Wir **wollten** baden, aber wir **konnten** nicht.* |\n\n- *Wir **sind** nach Rügen **gefahren**, **gewandert**, **geschwommen**.* Movement takes *sein*.\n- *Wir **haben** Fisch **gegessen**, **fotografiert**.* No *ge-* with *-ieren*.\n- Four parts: where and with whom; what you did; a highlight or problem; your opinion.\n- Glue words: *zuerst, dann, danach, später, zum Schluss, leider, zum Glück*. In position 1 the verb comes second.\n- Postcard sign-off: *Ihre Priya* (to Sie), *deine Priya* (to du), *eure Priya* (to ihr); the ending follows the writer.\n\n**For the exam**\n\nA postcard to your teacher is Schreiben Teil 2: use *Sie*, *Ihre* in the sign-off and cover three points in 30 to 40 words: where you are and how you got there, what you have done, and the weather or what you like most.",
+  "examples": [
+    {
+      "german": "Am Freitag sind wir mit dem Zug nach Rügen gefahren.",
+      "english": "On Friday we travelled to Rügen by train."
+    },
+    {
+      "german": "Das Wetter war zuerst super.",
+      "english": "At first the weather was great."
+    },
+    {
+      "german": "Es hat sich wirklich gelohnt.",
+      "english": "It was really worth it."
+    }
+  ],
+  "exceptions": "Not haben gefahren: sind gefahren (but Ich habe das Auto gefahren). Not hat gewesen: war. Not gegesst: gegessen. Ihre for Sie, deine for du."
+}

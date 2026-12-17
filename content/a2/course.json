@@ -128,7 +128,17 @@
       "subtitle": "Feelings, jobs, weather, travel and planning together",
       "description": "Priya's first year ends with a new role, a weekend on Rügen and a party. By the end you can write short messages and emails, talk about feelings, jobs, weather and travel, and plan something together, as in the A2 exam.",
       "task": "Plan a party with a friend: agree on a day, a time and who brings what.",
-      "lessonIds": []
+      "lessonIds": [
+        "a2-43",
+        "a2-44",
+        "a2-45",
+        "a2-46",
+        "a2-47",
+        "a2-48",
+        "a2-49",
+        "a2-50",
+        "a2-p9"
+      ]
     }
   ]
 }
